@@ -1,0 +1,188 @@
+{
+  "v": 1,
+  "id": "u05-caverna",
+  "n": 5,
+  "volta": 1,
+  "estado": "pronta",
+  "titulo": "A caverna de Platão",
+  "curto": "A caverna",
+  "pergunta": "E se o que eu vejo for só a sombra?",
+  "resumo": "Atenas mata um homem que perguntava demais. O aluno dele escreve a imagem mais famosa da filosofia: gente presa numa caverna, achando que sombras são o mundo.",
+  "dominio": "filosofia",
+  "dominios2": ["letras", "arte"],
+  "ancora": {"no": "platao", "lugar": "Atenas", "ano": -399, "quando_txt": "399 a.C., o ano da morte de Sócrates"},
+  "nos": ["socrates", "platao", "aristoteles", "sofistas", "plotino", "agostinho", "nietzsche", "geo-atenas", "tragedia-grega", "cinema"],
+  "enquanto_isso": [
+    {"no": "upanixades", "texto": "No vale do Ganges, textos já perguntavam se o eu de cada um e o fundo do mundo não seriam a mesma coisa. Outra caverna, outra saída."},
+    {"no": "confucio", "texto": "Na China, os discípulos de Confúcio juntavam as falas do mestre. Ele também não escreveu nada, como Sócrates."}
+  ],
+  "revisao_externa": null,
+  "sessoes": [
+    {"id": "s1", "tipo": "porta", "titulo": "A porta", "minutos": 20, "blocos": [
+      {"t": "foto", "img": "i-escola-atenas-volpato"},
+      {"t": "texto", "id": "b1", "titulo": "Dois homens no alto da escada", "texto": [
+        "No centro desta cena, dois homens andam juntos. Um aponta para o alto. O outro estende a mão para a frente, para o chão do mundo. Costuma-se ver neles Platão e Aristóteles, como Rafael os imaginou quase dois mil anos depois.",
+        "Esta unidade começa com uma morte em Atenas e uma pergunta que nunca mais saiu da filosofia: e se o que eu vejo for só a sombra?"
+      ], "afirma": ["f10"]},
+      {"t": "aposta", "id": "ap1", "pergunta": "Como você saberia que está numa caverna?", "dica": "Duas linhas. Pense numa vez em que você descobriu que acreditava numa sombra. A sua aposta volta no fim da volta."}
+    ]},
+    {"id": "s2", "tipo": "chao", "titulo": "Onde e quando", "minutos": 15, "blocos": [
+      {"t": "peca", "peca": "linha-local", "args": {"nos": ["socrates", "sofistas", "platao", "aristoteles", "plotino", "agostinho", "nietzsche"], "titulo": "De Sócrates a Nietzsche"}, "descricao": "Uma faixa do tempo com sete linhas: Sócrates (469 a 399 a.C.), os sofistas, Platão (429 a 347 a.C.), Aristóteles (384 a 322 a.C.), Plotino (século 3), Agostinho (354 a 430) e Nietzsche (1844 a 1900). Os três primeiros cabem na mesma cidade e no mesmo século."},
+      {"t": "video", "video": "v-atenas-3d"},
+      {"t": "enquanto"}
+    ]},
+    {"id": "s3", "tipo": "ideia", "titulo": "Sócrates: perguntar até doer", "minutos": 30, "blocos": [
+      {"t": "foto", "img": "i-morte-socrates"},
+      {"t": "texto", "id": "b2", "titulo": "O homem que não escreveu nada", "texto": [
+        "Sócrates viveu de 469 a 399 a.C. e não deixou uma linha escrita. Tudo o que sabemos dele vem de outros: da comédia de Aristófanes, de Xenofonte e, sobretudo, dos diálogos de Platão.",
+        "O método dele era perguntar. O que é a coragem? O que é a justiça? A pessoa respondia com segurança, e as perguntas seguintes mostravam que a resposta não parava em pé.",
+        "Na mesma Atenas circulavam os sofistas, mestres de discurso. Um dos mais importantes, Protágoras, dizia: o homem é a medida de todas as coisas. Nos diálogos de Platão, Sócrates discute com vários deles.",
+        "Em 399 a.C., foi acusado de não respeitar os deuses da cidade, de trazer divindades novas e de corromper os jovens. O júri o condenou e ele morreu bebendo cicuta. Depois do veredito, ainda disse que a vida sem exame não vale a pena ser vivida."
+      ], "afirma": ["f1", "f15", "f2", "f3"], "margem": {"ao_mesmo_tempo": ["confucio", "budismo"], "fios": ["c-sofistas-socrates"]}},
+      {"t": "peca", "peca": "passo-a-passo", "args": {"titulo": "Uma conversa com Sócrates", "passos": [
+        {"titulo": "Ele pergunta", "texto": "O que é a coragem? A pergunta parece fácil."},
+        {"titulo": "Você responde", "texto": "Coragem é não fugir do perigo. Você tem certeza."},
+        {"titulo": "Ele pergunta de novo", "texto": "E quem recua para atacar melhor depois, não é corajoso? A sua resposta bate de frente com outra coisa em que você acredita."},
+        {"titulo": "Sobra a dúvida", "texto": "Você não sabe mais o que é coragem. Agora, sim, dá para procurar."}
+      ], "fonte": "s1"}, "descricao": "Quatro quadros de uma conversa no estilo de Sócrates: a pergunta, a resposta segura, a pergunta que derruba a resposta e a dúvida que sobra. O exemplo da coragem é do diálogo Laques, de Platão."},
+      {"t": "citacao", "texto": "Conversar todo dia sobre a virtude e sobre as outras coisas de que vocês me ouvem falar, examinando a mim e aos outros, é o maior bem para um homem; e a vida sem exame não vale a pena ser vivida.", "obra": "Apologia de Sócrates", "onde": "38a", "autor": "Platão", "tradutor": "tradução do Aprendiz a partir da versão inglesa de Harold North Fowler", "fonte": "s6"},
+      {"t": "video", "video": "v-condenacao-socrates"},
+      {"t": "jogo", "jogo": "escreva", "id": "j1", "texto": "Escreva um diálogo curto, no estilo de Sócrates, com alguém que trabalha com você. Comece com uma pergunta simples sobre o trabalho dele, do tipo o que é um bom atendimento, e faça mais três perguntas até a resposta tremer."}
+    ]},
+    {"id": "s4", "tipo": "ideia", "titulo": "A caverna", "minutos": 30, "blocos": [
+      {"t": "peca", "peca": "caverna", "args": {
+        "titulo": "Da sombra ao sol, e a volta",
+        "obra": "A República, livro VII",
+        "etapas": [
+          {"id": "sombras", "texto": "Presos desde crianças pelas pernas e pelo pescoço, só conseguem olhar para a frente. Na parede do fundo, veem sombras e acham que aquilo é tudo.", "onde": "514a a 515c"},
+          {"id": "fogo", "texto": "Atrás deles, mais alto, arde um fogo. Entre o fogo e os presos há uma mureta, como a dos teatros de bonecos. Por trás dela passam homens carregando figuras de pedra e de madeira.", "onde": "514b a 515a"},
+          {"id": "subida", "texto": "Um deles é solto e obrigado a se virar. A luz dói. Ele não consegue ver as coisas cujas sombras via antes.", "onde": "515c"},
+          {"id": "sol", "texto": "Lá fora, precisa se acostumar: primeiro as sombras, depois os reflexos na água, as coisas, o céu à noite e, por fim, o próprio sol.", "onde": "516a a 516b"},
+          {"id": "volta", "texto": "Se voltasse ao lugar, com os olhos ainda cegos do escuro, os outros ririam dele. E, se pudessem, matariam quem tentasse soltá-los e levá-los para cima.", "onde": "517a"}
+        ],
+        "fonte": "s2"
+      }, "descricao": "A caverna em corte, como um palco. Cinco paradas: os presos olhando sombras na parede (514a a 515c); o fogo, a mureta e os carregadores de figuras (514b a 515a); um preso solto, ofuscado pela luz (515c); lá fora, os olhos se acostumando até ver o sol (516a a 516b); e a volta, quando os outros riem dele e ameaçam matá-lo (517a)."},
+      {"t": "texto", "id": "b3", "titulo": "Uma imagem da educação", "texto": [
+        "No começo do livro VII da República, Sócrates pede para comparar a nossa natureza, quanto à educação e à falta dela, com gente presa numa caverna.",
+        "O fim da história é o mais duro. Quem saiu volta para ajudar, e os de dentro riem dele. Quem leu a Apologia lembra: Atenas fez coisa parecida com Sócrates.",
+        "O tradutor Paul Shorey resume assim: a caverna ilustra o contraste entre o mundo que os sentidos mostram e o mundo que só o pensamento alcança."
+      ], "afirma": ["f4", "f5", "f6"], "margem": {"ao_mesmo_tempo": ["upanixades"], "fios": ["c-platao-plotino"]}},
+      {"t": "citacao", "texto": "Imagine homens morando numa espécie de caverna debaixo da terra, com uma entrada comprida aberta para a luz em toda a largura. Estão ali desde crianças, com as pernas e o pescoço acorrentados, de modo que ficam sempre no mesmo lugar.", "obra": "A República", "onde": "livro VII, 514a a 514b", "autor": "Platão", "tradutor": "tradução do Aprendiz a partir da versão inglesa de Paul Shorey", "fonte": "s2"},
+      {"t": "video", "video": "v-caverna-ted"},
+      {"t": "jogo", "jogo": "imagine", "id": "j2", "texto": "Você passou a vida olhando a parede. Conhece cada sombra pelo nome e ganha elogios por adivinhar qual vem depois. Um dia, alguém solta a sua corrente e vira a sua cabeça. A luz queima. Lá fora o ar é frio e tudo tem cor demais. Aos poucos, os olhos se acostumam.", "decisao": "Você volta para contar aos outros, sabendo que vão rir de você?"}
+    ]},
+    {"id": "s5", "tipo": "ideia", "titulo": "A alma, a cidade, a escrita e os herdeiros", "minutos": 30, "blocos": [
+      {"t": "texto", "id": "b4", "titulo": "Três partes da alma, uma cidade justa", "texto": [
+        "Na República, toda alma tem três partes: a razão, o ânimo e o apetite. A cidade justa teria a mesma ordem, com quem viu o sol no governo.",
+        "Em 1945, Karl Popper leu ali um projeto totalitário. Outros respondem que Platão queria o bem de cada cidadão. A discussão segue."
+      ], "afirma": ["f7", "f8"]},
+      {"t": "texto", "id": "b5", "titulo": "Contra a escrita, por escrito", "texto": [
+        "No Fedro, Sócrates conta um mito egípcio. O deus Theuth oferece as letras ao rei Tamus como um remédio para a memória. O rei recusa: as letras vão dar esquecimento, porque as pessoas vão confiar em marcas de fora e deixar de lembrar por dentro.",
+        "A graça é que Platão escreveu isso. E escreveu cheio de mitos e cenas, embora desconfiasse dos poetas."
+      ], "afirma": ["f9"]},
+      {"t": "citacao", "texto": "Você inventou um remédio não para a memória, mas para o lembrete; e oferece aos alunos a aparência da sabedoria, não a sabedoria.", "obra": "Fedro", "onde": "275a", "autor": "Platão", "tradutor": "tradução do Aprendiz a partir da versão inglesa de Harold N. Fowler", "fonte": "s7"},
+      {"t": "foto", "img": "i-busto-platao"},
+      {"t": "texto", "id": "b6", "titulo": "O que veio dele", "texto": [
+        "Aristóteles chegou a Atenas com uns 17 anos para estudar na Academia de Platão e ficou ligado a ela até a morte do mestre, em 347 a.C. Depois tomou caminho próprio. Ao criticar a ideia de um bem único, escreveu que os que introduziram as formas eram amigos dele, mas que é preciso honrar a verdade antes dos amigos.",
+        "Seis séculos depois, Plotino, nascido no Egito, pôs no alto de tudo o Um, ou o Bem. Agostinho, nascido em Tagaste, na África romana, conta que livros dos platônicos ajudaram a sua conversão.",
+        "No século 19, Nietzsche atacou: para ele, o cristianismo era platonismo para o povo."
+      ], "afirma": ["f10", "f11", "f12", "f13"], "margem": {"ao_mesmo_tempo": ["confucio"], "fios": ["c-plotino-agostinho", "c-platao-nietzsche"]}},
+      {"t": "foto", "img": "i-platao-caverna-khamsa"},
+      {"t": "texto", "id": "b7", "titulo": "Platão na caverna, na Índia mogol", "texto": [
+        "Nesta página de um manuscrito persa feito na Índia em 1597 e 1598, Alexandre visita o sábio Platão na caverna dele, na montanha.",
+        "Aqui a caverna parece ter mudado de sentido: virou o lugar do sábio que se retira do mundo. Ideias viajam e chegam diferentes."
+      ], "afirma": ["f14"]},
+      {"t": "jogo", "jogo": "aposta", "id": "j3", "conexao": "c-platao-tragedia"}
+    ]},
+    {"id": "s6", "tipo": "casa", "titulo": "Lição de casa", "blocos": [
+      {"t": "filme", "filme": "f-matrix"},
+      {"t": "filme", "filme": "f-truman"},
+      {"t": "livro", "livro": "l-republica-vii"},
+      {"t": "livro", "livro": "l-apologia-38a"},
+      {"t": "livro", "livro": "l-fedro-theuth"}
+    ]},
+    {"id": "s7", "tipo": "debate", "titulo": "Debate e mão na massa", "blocos": [
+      {"t": "debate", "debate": "d1"},
+      {"t": "debate", "debate": "d2"},
+      {"t": "exercicio", "id": "x1", "titulo": "A sua caverna", "texto": "Qual é uma sombra que você toma por coisa? Desenhe a sua caverna de hoje: quem segura os bonecos, onde fica o fogo, onde é a saída. Depois escreva duas linhas: o que doeria em sair?"},
+      {"t": "fios"}
+    ]}
+  ],
+  "afirmacoes": [
+    {"id": "f1", "tipo": "fato", "texto": "Sócrates viveu de 469 a 399 a.C. e não escreveu nada. Tudo o que sabemos dele é de segunda mão; as três fontes principais são Aristófanes, Xenofonte e Platão.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f2", "tipo": "fato", "texto": "Meleto acusou Sócrates de irreverência aos deuses, de que teria resultado a corrupção dos jovens: ele não acreditaria nos deuses da cidade e traria divindades novas. O júri o considerou culpado e ele morreu bebendo cicuta.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f3", "tipo": "fato", "texto": "Na Apologia (38a), depois do veredito, Sócrates diz que conversar todo dia sobre a virtude é o maior bem para um homem e que a vida sem exame não vale a pena ser vivida.", "fonte": "s6", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f4", "tipo": "fato", "texto": "A alegoria abre o livro VII da República (514a): Sócrates pede que se compare a nossa natureza, quanto à educação e à falta dela, a homens presos desde a infância numa morada subterrânea.", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f5", "tipo": "fato", "texto": "No texto, os presos veem as sombras de figuras carregadas atrás de uma mureta, à luz de um fogo (514b a 515a). O que é solto sofre com a luz (515c), se acostuma por etapas até ver o sol (516a a 516b) e, se voltasse, provocaria riso; quem tentasse soltar os outros e levá-los para cima seria morto, se eles pudessem (517a).", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f6", "tipo": "leitura", "texto": "A imagem da caverna ilustra o contraste entre o mundo percebido pelos sentidos e o mundo do pensamento.", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "Paul Shorey, em nota à tradução inglesa da República", "conferido_em": "2026-12-06"},
+    {"id": "f7", "tipo": "fato", "texto": "Segundo a República, toda alma humana tem três partes: razão, ânimo e apetite.", "fonte": "s5", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f8", "tipo": "disputa", "texto": "A cidade da República é totalitária?", "fonte": "s5", "certeza": "alta", "ressalva": "", "de_quem": "Karl Popper e os que responderam a ele", "conferido_em": "2026-12-06", "lados": [
+      {"texto": "Os governantes da cidade ideal buscam a unidade da cidade como um todo, sem olhar para os interesses de cada cidadão: é um projeto totalitário.", "de_quem": "Karl Popper (1945) e outros críticos", "fonte": "s5"},
+      {"texto": "Para Platão, o bem da cidade é a soma do bem dos cidadãos; qualquer controle é paternalista, não totalitário.", "de_quem": "Gregory Vlastos (1977)", "fonte": "s5"},
+      {"texto": "Uma leitura mista: o bem da cidade e o de cada um se definem em separado, mas coincidem na cidade ideal, à custa de propaganda.", "de_quem": "estudiosos como Morrison (2001), resumidos no verbete da SEP", "fonte": "s5"}
+    ]},
+    {"id": "f9", "tipo": "fato", "texto": "No Fedro (274c a 275a), Sócrates conta que o deus egípcio Theuth ofereceu as letras ao rei Tamus como remédio para a memória, e que o rei respondeu que elas produziriam esquecimento: um remédio para o lembrete, não para a memória.", "fonte": "s7", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f10", "tipo": "fato", "texto": "Aristóteles nasceu em Estagira em 384 a.C. e foi a Atenas com cerca de 17 anos para estudar na Academia de Platão, à qual ficou ligado até a morte de Platão, em 347 a.C. Na Ética a Nicômaco (1096a), ao se afastar da ideia platônica de um bem único, escreve que os que introduziram as formas são amigos dele, mas que é preciso honrar a verdade antes dos amigos.", "fonte": "s4", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f11", "tipo": "fato", "texto": "Plotino era natural do Egito; pelo relato do aluno Porfírio, infere-se que nasceu em 204. Estudou em Alexandria. O primeiro princípio de tudo, para ele, é o Um, ou o Bem.", "fonte": "s8", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f12", "tipo": "fato", "texto": "Agostinho nasceu em 354 em Tagaste, na África romana (hoje Souk Ahras, na Argélia). Ele conta nas Confissões que a sua conversão foi muito ajudada pela leitura dos livros dos platônicos e pelas cartas de Paulo.", "fonte": "s9", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f13", "tipo": "leitura", "texto": "O cristianismo é platonismo para o povo.", "fonte": "s10", "certeza": "alta", "ressalva": "", "de_quem": "Friedrich Nietzsche, no prefácio de Além do bem e do mal (1886)", "conferido_em": "2026-12-06"},
+    {"id": "f14", "tipo": "fato", "texto": "Uma página de um Khamsa do poeta Amir Khusrau Dihlavi, feita na Índia em 1597 e 1598, mostra Alexandre visitando o sábio Platão na sua caverna da montanha.", "fonte": "s12", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f15", "tipo": "fato", "texto": "Protágoras, um dos sofistas mais importantes, abria o livro Verdade com a frase: o homem é a medida de todas as coisas, das que são, que são, e das que não são, que não são.", "fonte": "s11", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"}
+  ],
+  "lentes": [],
+  "principios": [
+    {"id": "p1", "texto": "O que vemos pode não ser o que é.", "origem": "Platão, República VII, 514a a 517a", "objecao": "Se tudo pode ser sombra, de onde vem a certeza de que existe um sol lá fora? Quem saiu pode estar só numa caverna maior."},
+    {"id": "p2", "texto": "A vida sem exame não vale a pena ser vivida.", "origem": "Platão, Apologia de Sócrates, 38a", "objecao": "Muita gente vive bem sem filosofar, cuidando dos outros e trabalhando. Dizer que essa vida não vale pode ser desprezo de quem tem tempo para pensar."},
+    {"id": "p3", "texto": "Escrever não é o mesmo que saber.", "origem": "Platão, Fedro, 274c a 275b", "objecao": "Platão escreveu isso. Sem a escrita, não saberíamos nada de Sócrates nem dessa crítica."}
+  ],
+  "debates": [
+    {"id": "d1", "filme": "f-matrix", "antes": "Quem escolhe a pílula azul está errado?", "depois": [
+      "O que Neo vê quando acorda fora da simulação, e como o corpo dele reage?",
+      "O filme copia a caverna de Platão ou muda o sentido dela? Quem é o fogo, quem segura os bonecos?",
+      "Você trocaria uma vida confortável e falsa por uma vida dura e verdadeira?"
+    ], "posicoes": [
+      {"titulo": "A verdade vale a dor", "argumento": "Uma vida que não sabe onde está não é escolhida por quem a vive. Só quem vê a caverna pode decidir ficar nela ou sair."},
+      {"titulo": "Ninguém deve ser arrancado", "argumento": "Se a ilusão não fere ninguém, tirar alguém dela à força é uma violência. Até Platão admite que a luz dói e que os de dentro não querem sair."}
+    ], "principio": "p1"},
+    {"id": "d2", "filme": "f-truman", "antes": "O que prende Truman: a parede do cenário ou o medo?", "depois": [
+      "Que coisas o programa usa para manter Truman na ilha?",
+      "Na caverna de Platão, quem seria o criador do programa: o fogo, os carregadores de bonecos ou outra coisa?",
+      "Qual é a parede pintada de céu na sua vida?"
+    ], "posicoes": [
+      {"titulo": "O medo é a corrente", "argumento": "A parede só segura quem não chega até ela. O programa planta o medo da água, e é esse medo que faz o trabalho das correntes."},
+      {"titulo": "A parede é real, e é dos outros", "argumento": "Truman não escolheu o cenário. Dizer que o problema é o medo dele é culpar a vítima; quem montou a caverna tem a maior parte da culpa."}
+    ], "principio": "p2"}
+  ],
+  "eixos": {
+    "divino": "Acima de tudo está o Bem, como o sol fora da caverna.",
+    "morte": "Sócrates morre sem medo. Para Platão, a alma sobrevive ao corpo.",
+    "poder": "Na cidade justa da República, quem viu o sol deveria governar. Popper viu nisso o começo da tirania.",
+    "beleza": "Platão desconfia dos poetas e das imagens que copiam imagens, e escreve como poeta.",
+    "palavra": "A escrita é remédio e veneno: lembra, mas não pensa por você."
+  },
+  "cartoes": [
+    {"id": "k1", "tipo": "pergunta", "frente": "Em que livro da República está a caverna?", "verso": "No livro VII, a partir de 514a."},
+    {"id": "k2", "tipo": "pergunta", "frente": "O que os presos veem na parede da caverna?", "verso": "Sombras de figuras carregadas atrás de uma mureta, à luz de um fogo que está atrás deles."},
+    {"id": "k3", "tipo": "onde", "frente": "Em que cidade Sócrates foi julgado e morreu?", "no": "socrates"},
+    {"id": "k4", "tipo": "pergunta", "frente": "O que Sócrates diz da vida sem exame, na Apologia?", "verso": "Que ela não vale a pena ser vivida (38a)."},
+    {"id": "k5", "tipo": "pergunta", "frente": "No Fedro, por que o rei Tamus desconfia do presente de Theuth?", "verso": "Porque as letras trariam esquecimento: seriam remédio para o lembrete, não para a memória."},
+    {"id": "k6", "tipo": "onde", "frente": "Onde nasceu Agostinho, que leu Platão pelos platônicos?", "no": "agostinho"},
+    {"id": "k7", "tipo": "conexao", "conexao": "c-platao-nietzsche"},
+    {"id": "k8", "tipo": "principio", "principio": "p1"},
+    {"id": "k9", "tipo": "sua-resposta", "aposta": "ap1", "dias": [21, 365]}
+  ],
+  "fontes": [
+    {"id": "s1", "titulo": "Stanford Encyclopedia of Philosophy, verbete Socrates", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/socrates/", "visto_em": "2026-12-06"},
+    {"id": "s2", "titulo": "Platão, República, livro VII, 514a a 517a, texto grego e tradução inglesa de Paul Shorey, com as notas dele (Perseus)", "tipo": "primaria", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0168:book=7:section=514a", "visto_em": "2026-12-06"},
+    {"id": "s3", "titulo": "Stanford Encyclopedia of Philosophy, verbete Plato (revisão de 2026)", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/plato/", "visto_em": "2026-12-06"},
+    {"id": "s4", "titulo": "Stanford Encyclopedia of Philosophy, verbete Aristotle", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/aristotle/", "visto_em": "2026-12-06"},
+    {"id": "s5", "titulo": "Stanford Encyclopedia of Philosophy, verbete Plato's Ethics and Politics in The Republic", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/plato-ethics-politics/", "visto_em": "2026-12-06"},
+    {"id": "s6", "titulo": "Platão, Apologia de Sócrates, 38a, tradução inglesa de Harold North Fowler (Perseus)", "tipo": "primaria", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=38a", "visto_em": "2026-12-06"},
+    {"id": "s7", "titulo": "Platão, Fedro, 274c a 275a, tradução inglesa de Harold N. Fowler (Perseus)", "tipo": "primaria", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=274c", "visto_em": "2026-12-06"},
+    {"id": "s8", "titulo": "Stanford Encyclopedia of Philosophy, verbete Plotinus", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/plotinus/", "visto_em": "2026-12-06"},
+    {"id": "s9", "titulo": "Stanford Encyclopedia of Philosophy, verbete Augustine of Hippo", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/augustine/", "visto_em": "2026-12-06"},
+    {"id": "s10", "titulo": "Friedrich Nietzsche, Beyond Good and Evil, prefácio, tradução inglesa de Helen Zimmern (Projeto Gutenberg)", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/4363", "visto_em": "2026-12-06"},
+    {"id": "s11", "titulo": "Stanford Encyclopedia of Philosophy, verbete The Sophists", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/sophists/", "visto_em": "2026-12-06"},
+    {"id": "s12", "titulo": "The Metropolitan Museum of Art, Alexander Visits the Sage Plato in his Mountain Cave, folha de um Khamsa de Amir Khusrau Dihlavi (13.228.30)", "tipo": "museu", "url": "https://www.metmuseum.org/art/collection/search/446564", "visto_em": "2026-12-06"}
+  ]
+}

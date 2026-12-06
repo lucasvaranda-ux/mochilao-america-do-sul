@@ -1,0 +1,147 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U9, Umbanda (frente E3, 06/12/2026). Inclui a forte 12 da trilha (umbanda é palavra banto) e a 11 (de Paris ao terreiro): a frente F não precisa repeti-las em fortes.json.",
+ "conexoes": [
+  {
+   "id": "c-u09-umbanda-quimbundo",
+   "de": "fe-banto-congo",
+   "para": "umbanda",
+   "tipo": "palavra",
+   "tipos2": [
+    "rota"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Umbanda é palavra de Angola",
+   "texto": "Em quimbundo, umbanda é a ciência e a arte de curar e de adivinhar, e vem de kimbanda, o curandeiro. Nas macumbas do Rio dos anos 1930, umbanda era o nome do chefe do culto e de uma das linhas.",
+   "aposta": "De que língua vem a palavra umbanda, e o que ela quer dizer lá?",
+   "rota": [
+    [
+     -8.84,
+     13.23
+    ],
+    [
+     -22.91,
+     -43.17
+    ]
+   ],
+   "fonte": {
+    "titulo": "Héli Chatelain, Folk-tales of Angola (1894), nota 180; Arthur Ramos, O negro brasileiro (1940)",
+    "url": "https://archive.org/details/folktalesofangol00chat"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u09-kardec-umbanda",
+   "de": "espiritismo",
+   "para": "umbanda",
+   "tipo": "influencia",
+   "tipos2": [
+    "rota",
+    "fusao"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "De Paris ao terreiro",
+   "texto": "No começo, conta Reginaldo Prandi, a Umbanda se chamou espiritismo de umbanda, e ainda hoje muitos umbandistas se dizem espíritas. O congresso de 1941 tinha esse nome: Primeiro Congresso Brasileiro do Espiritismo de Umbanda.",
+   "aposta": "A Umbanda nasceu com que outro nome?",
+   "rota": [
+    [
+     48.86,
+     2.35
+    ],
+    [
+     -22.89,
+     -43.12
+    ]
+   ],
+   "fonte": {
+    "titulo": "Reginaldo Prandi, O Brasil com axé, Estudos Avançados (2004)",
+    "url": "https://www.scielo.br/j/ea/a/tFh5DWhR8wWVWNsXL4Z9yxv/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u09-macumba-umbanda",
+   "de": "macumba-carioca",
+   "para": "umbanda",
+   "tipo": "fusao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Das macumbas à federação",
+   "texto": "Nos anos 1930, Arthur Ramos achou nas macumbas do Rio chefes chamados umbanda, linhas de Umbanda, de Quimbanda e de caboclo. Em 1941, a Federação Espírita de Umbanda fazia o seu primeiro congresso na mesma cidade.",
+   "fonte": {
+    "titulo": "Arthur Ramos, O negro brasileiro (1940)",
+    "url": "https://archive.org/details/onegrobrasileiro"
+   },
+   "certeza": "media",
+   "ressalva": "Ramos e o congresso foram abertos, e Prandi (2004) descreve a Umbanda como síntese de candomblés bantos e de caboclo com o espiritismo; que a federação saiu das macumbas é leitura de estudiosos que não foram abertos.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u09-ramos-macumba",
+   "de": "lente-brasil",
+   "para": "macumba-carioca",
+   "tipo": "lente",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um caderno nas macumbas",
+   "texto": "Arthur Ramos estudou as macumbas do Rio nos anos 1930 e anotou palavras de Angola, linhas e cantos. O olhar de fora começava a ver regra e história onde antes se via só feitiçaria.",
+   "fonte": {
+    "titulo": "Arthur Ramos, O negro brasileiro (1940)",
+    "url": "https://archive.org/details/onegrobrasileiro"
+   },
+   "certeza": "media",
+   "ressalva": "O que Ramos anotou foi visto; a comparação com o olhar de antes é leitura do Aprendiz.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u09-durkheim-umbanda",
+   "de": "lente-durkheim",
+   "para": "umbanda",
+   "tipo": "lente",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "O sagrado que une",
+   "texto": "Para Durkheim, religião é crença e prática em torno do sagrado que une as pessoas numa comunidade. Lida assim, uma gira seria antes de tudo uma comunidade que se junta.",
+   "fonte": {
+    "titulo": "Émile Durkheim, Les formes élémentaires de la vie religieuse (1912)",
+    "url": "https://archive.org/details/Les_Formes_elementaires_de_la_vie_religieuse"
+   },
+   "certeza": "media",
+   "ressalva": "Durkheim não escreveu sobre a Umbanda; a aplicação é do Aprendiz.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u09-exu-diabo",
+   "de": "orixas-ioruba",
+   "para": "quimbanda",
+   "tipo": "releitura",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "O mesmo engano dos dois lados do mar",
+   "texto": "Missionários chamaram Exu de diabo na terra iorubá, contou Leo Frobenius em 1913. No Brasil, exus e pombagiras foram identificados por engano como figuras do diabo, diz Reginaldo Prandi. O mal-entendido atravessou o mar junto com o nome.",
+   "aposta": "O que missionários na África e pastores no Brasil disseram de Exu?",
+   "certeza": "media",
+   "ressalva": "As duas pontas foram vistas nas fontes (Frobenius, 1913; Prandi, 2004); juntar as duas é aproximação do Aprendiz.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u09-sanscrito-umbanda",
+   "de": "sanscrito-panini",
+   "para": "umbanda",
+   "tipo": "palavra",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "A etimologia que buscava a Índia",
+   "texto": "Em 1941, uma tese do congresso de Umbanda dizia que a palavra vinha do sânscrito, de aum bandha. Os dicionários de quimbundo de 1894 e 1903 mostram outra origem: umbanda é a arte de curar, em Angola.",
+   "certeza": "media",
+   "ressalva": "As duas pontas foram vistas: a tese de 1941 e os dicionários de quimbundo de 1894 e 1903. A ligação entre o sânscrito e a palavra é a da tese, que os dicionários não apoiam: esta conexão conta a história de uma ideia, não uma origem.",
+   "de_quem": "Tenda Espírita Mirim, 1941"
+  }
+ ]
+}

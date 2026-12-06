@@ -1,0 +1,35 @@
+{
+  "v": 1,
+  "sobre": "A trilha: três voltas, cada uma com uma pergunta. A versão 1 é a volta 1. Cada unidade listada aqui vale pelo seu arquivo em fonte/u/ quando ele existe; sem o arquivo, aparece como planejada, com os dados abaixo.",
+  "voltas": [
+    {
+      "id": "v1", "n": 1, "titulo": "O mapa", "aberta": true,
+      "pergunta": "De onde vem o que eu penso e creio sem saber?",
+      "unidades": ["u01-mao-na-parede", "u02-barro", "u03-deuses-na-cidade", "u04-cinco-vozes", "u05-caverna", "u06-ouro-janela", "u07-lingua", "u08-atlantico", "u09-umbanda", "u10-vida-boa"]
+    },
+    {
+      "id": "v2", "n": 2, "titulo": "As viagens", "aberta": false,
+      "pergunta": "Como as ideias viajam e mudam de roupa?",
+      "unidades": [],
+      "previstas": ["O segredo", "A regra", "Bagdá e Córdoba", "O Buda viaja", "A China de Confúcio e do Tao", "Roma e os estoicos", "De seita a império", "Catedrais e Mali", "Renascimento e Reforma", "As Américas antes e depois de 1492", "Barroco e Minas", "As Luzes", "Romantismo e nação", "Modernismo e a Semana de 22", "Kardec no Brasil", "O século das guerras", "A filosofia brasileira de hoje"]
+    },
+    {
+      "id": "v3", "n": 3, "titulo": "Os porquês", "aberta": false,
+      "pergunta": "Por que cada uma é como é?",
+      "unidades": [],
+      "previstas": ["Com Durkheim", "Com Weber", "Com Marx", "Com Eliade", "Com Geertz", "Com Boyer", "Com Harris"]
+    }
+  ],
+  "unidades": [
+    {"id": "u01-mao-na-parede", "n": 1, "volta": 1, "titulo": "A mão na parede", "curto": "A mão na parede", "pergunta": "Por que alguém desceu ao escuro para pintar um animal?", "dominio": "arte", "dominios2": ["fe", "historia"], "ancora": "chauvet"},
+    {"id": "u02-barro", "n": 2, "volta": 1, "titulo": "O barro que guarda a voz", "curto": "O barro", "pergunta": "O que muda numa cabeça, e num deus, quando a palavra passa a ficar?", "dominio": "letras", "dominios2": ["historia", "fe"], "ancora": "fichas-cuneiforme"},
+    {"id": "u03-deuses-na-cidade", "n": 3, "volta": 1, "titulo": "Os deuses moram na cidade", "curto": "Deuses na cidade", "pergunta": "Por que o rio de um povo se parece com os deuses dele?", "dominio": "fe", "dominios2": ["terra", "historia"], "ancora": "geo-nilo", "curta": true},
+    {"id": "u04-cinco-vozes", "n": 4, "volta": 1, "titulo": "Cinco vozes, nenhuma carta", "curto": "Cinco vozes", "pergunta": "Por que tanta gente, tão longe, começou a desconfiar do mundo ao mesmo tempo?", "dominio": "filosofia", "dominios2": ["fe", "historia"], "ancora": "era-axial"},
+    {"id": "u05-caverna", "n": 5, "volta": 1, "titulo": "A caverna de Platão", "curto": "A caverna", "pergunta": "E se o que eu vejo for só a sombra?", "dominio": "filosofia", "dominios2": ["letras", "arte"], "ancora": "platao"},
+    {"id": "u06-ouro-janela", "n": 6, "volta": 1, "titulo": "Do ouro à janela", "curto": "Do ouro à janela", "pergunta": "Por que cada época pinta tão diferente, se o olho é o mesmo?", "dominio": "arte", "dominios2": ["fe", "filosofia"], "ancora": "arte-bizantina"},
+    {"id": "u07-lingua", "n": 7, "volta": 1, "titulo": "A língua que ninguém decidiu", "curto": "A língua", "pergunta": "Em que dia o latim virou português?", "dominio": "letras", "dominios2": ["historia", "terra"], "ancora": "indo-europeu"},
+    {"id": "u08-atlantico", "n": 8, "volta": 1, "titulo": "O Atlântico negro", "curto": "O Atlântico negro", "pergunta": "O que atravessa o mar quando tudo foi tirado de alguém?", "dominio": "fe", "dominios2": ["historia", "letras"], "ancora": "orixas-ioruba"},
+    {"id": "u09-umbanda", "n": 9, "volta": 1, "titulo": "Umbanda: uma fé brasileira e as suas muitas explicações", "curto": "Umbanda", "pergunta": "Por que a Umbanda é como é? E quem tem o direito de responder?", "dominio": "fe", "dominios2": ["historia", "lente"], "ancora": "umbanda"},
+    {"id": "u10-vida-boa", "n": 10, "volta": 1, "titulo": "A vida que vale a pena", "curto": "A vida boa", "pergunta": "Depois de tudo isso, como eu vivo amanhã de manhã?", "dominio": "filosofia", "dominios2": ["letras"], "ancora": "clovis-de-barros"}
+  ]
+}

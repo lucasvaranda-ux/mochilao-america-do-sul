@@ -1,0 +1,184 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U7, A língua que ninguém decidiu (frente E3, 06/12/2026). Inclui a forte 6 da trilha (a família de Jones): a frente F não precisa repeti-la em fortes.json.",
+ "conexoes": [
+  {
+   "id": "c-u07-jones-familia",
+   "de": "indo-europeu",
+   "para": "sanscrito-panini",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Primos de uma fonte comum",
+   "texto": "Em 1786, William Jones disse que o sânscrito, o grego e o latim se parecem demais para ser acaso: teriam nascido de uma fonte comum, que talvez já não exista.",
+   "aposta": "Que língua da Índia William Jones achou parecida demais com o grego e o latim?",
+   "fonte": {
+    "titulo": "William Jones, Third Anniversary Discourse (1786), em Asiatick Researches, vol. 1",
+    "url": "https://archive.org/details/in.gov.ignca.25079"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u07-mae-mater",
+   "de": "indo-europeu",
+   "para": "latim-romances",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Mãe vem de longe",
+   "texto": "Mãe vem do latim mater, e o latim, para Jones, era irmão do sânscrito e do grego. Quem diz mãe repete uma palavra de família muito antiga.",
+   "fonte": {
+    "titulo": "F. Adolpho Coelho, Diccionario manual etymologico (1890), verbete Mãe; e o discurso de Jones (1786)",
+    "url": "https://archive.org/details/II.ADOLFOCOELHODICCIONARIOMANUALETYMOLOGICODALINGUAPORTUGUEZALETRASFZ"
+   },
+   "certeza": "media",
+   "ressalva": "A origem latina de mãe está no dicionário; a ligação com a família de Jones é do Aprendiz, e a forma sânscrita da palavra não foi vista numa fonte.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u07-acucar-caminho",
+   "de": "arabe-traducoes",
+   "para": "portugues-brasileiro",
+   "tipo": "palavra",
+   "tipos2": [
+    "rota"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O doce que atravessou quatro línguas",
+   "texto": "Açúcar vem do árabe as-sukkar, que veio do persa, do prácrito e do sânscrito çarkara. A palavra andou da Índia a Lisboa antes de chegar ao Brasil.",
+   "aposta": "A palavra açúcar passou por quantas línguas antes do português?",
+   "rota": [
+    [
+     25.3,
+     83.0
+    ],
+    [
+     32.6,
+     51.7
+    ],
+    [
+     33.3,
+     44.4
+    ],
+    [
+     38.72,
+     -9.14
+    ],
+    [
+     -12.97,
+     -38.51
+    ]
+   ],
+   "fonte": {
+    "titulo": "F. Adolpho Coelho, Diccionario manual etymologico (1890), verbete Açúcar",
+    "url": "https://archive.org/details/I.ADOLFOCOELHODICCIONARIOMANUALETYMOLOGICODALINGUAPORTUGUEZALETRASAE"
+   },
+   "certeza": "media",
+   "ressalva": "A cadeia de línguas está no dicionário; os lugares do caminho e a chegada ao Brasil são aproximação do Aprendiz.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u07-diretorio",
+   "de": "tupi-lingua-geral",
+   "para": "portugues-brasileiro",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A lei que mandou trocar de língua",
+   "texto": "Em 1757, o Diretório dos Índios chamou o uso da língua geral de invenção abominável e diabólica e mandou ensinar só português nas povoações e nas escolas.",
+   "aposta": "Uma lei pode mudar a língua que um povo fala em casa?",
+   "fonte": {
+    "titulo": "Directorio que se deve observar nas povoaçoens dos indios (1758), parágrafo 6",
+    "url": "https://archive.org/details/directorioquesed00port"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u07-quimbundo-brasil",
+   "de": "expansao-banto",
+   "para": "portugues-brasileiro",
+   "tipo": "palavra",
+   "tipos2": [
+    "rota"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Angola na boca do Brasil",
+   "texto": "Moleque vem de muleke, rapaz, no bundo, como o dicionário de 1890 chama o quimbundo de Angola. Em quimbundo, feira se diz kitanda, e o filho mais novo, kasule.",
+   "rota": [
+    [
+     -8.84,
+     13.23
+    ],
+    [
+     -22.91,
+     -43.17
+    ]
+   ],
+   "fonte": {
+    "titulo": "F. Adolpho Coelho (1890), verbete Moleque; J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903)",
+    "url": "https://archive.org/details/diccionarioport00nascgoog"
+   },
+   "certeza": "media",
+   "ressalva": "Os dois dicionários foram abertos; que bundo é o nome antigo do quimbundo está na gramática de Héli Chatelain (1888), e a chegada das palavras ao Rio é aproximação do Aprendiz.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u07-ioruba-bahia",
+   "de": "orixas-ioruba",
+   "para": "portugues-brasileiro",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Ler iorubá na Bahia",
+   "texto": "Em 1896, havia na Bahia quem tivesse aprendido em Lagos a ler e a escrever em iorubá, a língua que servia ao culto dos orixás.",
+   "fonte": {
+    "titulo": "Nina Rodrigues, O animismo fetichista dos negros baianos (1896; ed. 1935)",
+    "url": "https://archive.org/details/animismofetichista"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u07-oxala-duas",
+   "de": "arabe-traducoes",
+   "para": "orixas-ioruba",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "Oxalá e Oxalá",
+   "texto": "Oxalá, a interjeição, vem do árabe e quer dizer se Deus quiser. E Oxalá, o orixá? Manuel Querino ligava o nome ao árabe, pelos malês da Bahia. Arthur Ramos discordou: para ele, Oxalá é Orixalá encurtado, o grande orixá.",
+   "aposta": "Oxalá, se Deus quiser, e Oxalá, o orixá, são a mesma palavra?",
+   "certeza": "media",
+   "ressalva": "A origem árabe da interjeição está no dicionário de Coelho; a discussão sobre o nome do orixá é a de Arthur Ramos, que cita Querino. Estudos de linguistas mais novos não foram abertos.",
+   "de_quem": "",
+   "fonte": {
+    "titulo": "Arthur Ramos, O negro brasileiro (2ª ed., 1940), capítulo sobre os orixás; e F. Adolpho Coelho (1890), verbete Oxalá",
+    "url": "https://archive.org/details/onegrobrasileiro"
+   }
+  },
+  {
+   "id": "c-u07-tupi-rio",
+   "de": "tupi-lingua-geral",
+   "para": "geo-salvador-rio",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um mapa que fala tupi",
+   "texto": "Guanabara, barra da baía; Ipanema, água ruim. Até carioca, o nome de quem nasce no Rio, Theodoro Sampaio leu como palavra tupi: ele leu no mapa do Rio a língua que se falava antes do português.",
+   "fonte": {
+    "titulo": "Theodoro Sampaio, O tupi na geographia nacional (1901)",
+    "url": "https://archive.org/details/otupnageographi00sampgoog"
+   },
+   "certeza": "media",
+   "ressalva": "As leituras de Sampaio são de 1901; etimologias mais novas, que às vezes discordam, não foram abertas.",
+   "de_quem": ""
+  }
+ ]
+}

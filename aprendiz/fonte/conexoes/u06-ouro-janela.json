@@ -1,0 +1,30 @@
+{
+  "v": 1,
+  "sobre": "Conexões da U6, Do ouro à janela. Pesquisa da frente E2 em 06/12/2026.",
+  "conexoes": [
+    {"id": "c-bizantina-renascimento", "de": "arte-bizantina", "para": "renascimento", "tipo": "reacao", "base": "documentada", "dirigida": true,
+     "titulo": "Contra a maneira grega",
+     "texto": "Nas Vidas dos artistas, Vasari escreveu que Giotto baniu a rude maneira grega e reviveu a pintura do natural. Na história contada em Florença, a janela nasceu contra o ícone.",
+     "aposta": "Como um florentino do século 16 chamava o estilo dos ícones?",
+     "fonte": {"titulo": "Giorgio Vasari, Lives, volume 1, vida de Giotto (Projeto Gutenberg)", "url": "https://www.gutenberg.org/ebooks/25326"},
+     "certeza": "alta", "ressalva": "", "de_quem": ""},
+    {"id": "c-china-florenca", "de": "arte-china", "para": "renascimento", "tipo": "mesma-pergunta", "base": "leitura", "dirigida": false,
+     "titulo": "Duas respostas para o mesmo papel",
+     "texto": "Como pôr o espaço numa superfície plana? Florença escolhe um olho parado; a China escolhe um olho que passeia. A pergunta é a mesma, sem contato provado entre as duas oficinas.",
+     "aposta": "O que um pintor de montanhas chinês e um pintor de Florença discutiriam se se encontrassem?",
+     "certeza": "media", "ressalva": "Aproximação do Aprendiz a partir de Vasari e do verbete da SEP sobre pintura chinesa; nenhuma fonte compara as duas diretamente.", "de_quem": ""},
+    {"id": "c-bizantina-ortodoxia", "de": "arte-bizantina", "para": "ortodoxia", "tipo": "influencia", "base": "leitura", "dirigida": true,
+     "titulo": "O ouro que continuou",
+     "texto": "A tradição dos ícones seguiu nas igrejas ortodoxas, da Grécia à Rússia, onde Andrei Rublev pintou no começo do século 15, e continuou depois que Constantinopla caiu.",
+     "certeza": "baixa", "ressalva": "Ligação conhecida, mas a fonte que a afirme não foi aberta nesta pesquisa; o vídeo do Museum of Russian Icons não foi assistido.", "de_quem": "historiadores da arte cristã"},
+    {"id": "c-platao-icone", "de": "platao", "para": "arte-bizantina", "tipo": "influencia", "base": "leitura", "dirigida": true,
+     "titulo": "Uma janela para o que não se vê",
+     "texto": "O ícone quer mostrar o que está além do que se vê, como o sol de fora da caverna. O Aprendiz arrisca ler isso como herança platônica, passando pelos neoplatônicos cristãos.",
+     "aposta": "O que um ícone com fundo de ouro tem a ver com a caverna de Platão?",
+     "certeza": "baixa", "ressalva": "Leitura do Aprendiz; a fonte que a defenda, com o caminho de Platão até a teologia do ícone, não foi aberta.", "de_quem": "leitura do Aprendiz"},
+    {"id": "c-fotografia-janela", "de": "realismo-fotografia", "para": "pos-impressionismo", "tipo": "choque", "base": "leitura", "dirigida": true,
+     "titulo": "A máquina que quebrou a janela",
+     "texto": "Se uma máquina copia o mundo melhor que a mão, para que pintar a janela? Uma leitura comum diz que a fotografia empurrou os pintores para longe da cópia: a cor de Van Gogh, a geometria de Cézanne.",
+     "certeza": "baixa", "ressalva": "Leitura frequente em manuais de história da arte; nenhuma fonte foi aberta para ela nesta pesquisa, e ela é discutida.", "de_quem": "manuais de história da arte"}
+  ]
+}

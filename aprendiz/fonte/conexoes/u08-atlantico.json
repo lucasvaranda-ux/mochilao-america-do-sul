@@ -1,0 +1,139 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U8, O Atlântico negro (frente E3, 06/12/2026).",
+ "conexoes": [
+  {
+   "id": "c-u08-ifa-candomble",
+   "de": "orixas-ioruba",
+   "para": "candomble",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Os orixás desembarcam na Bahia",
+   "texto": "Em 1896, Nina Rodrigues anotou que a forma principal do culto africano na Bahia era a iorubá, servida pela língua iorubá, e que a Bahia ainda negociava direto com Lagos.",
+   "aposta": "Por que a língua de uma cidade africana ainda era ensinada em Salvador no fim do século 19?",
+   "rota": [
+    [
+     6.45,
+     3.39
+    ],
+    [
+     -12.97,
+     -38.51
+    ]
+   ],
+   "fonte": {
+    "titulo": "Nina Rodrigues, O animismo fetichista dos negros baianos (1896; ed. 1935)",
+    "url": "https://archive.org/details/animismofetichista"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u08-ogum-sao-jorge",
+   "de": "orixas-ioruba",
+   "para": "catolicismo-popular",
+   "tipo": "fusao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um guerreiro, dois santos",
+   "texto": "Arthur Ramos registrou que Ogum, orixá guerreiro, era Santo Antônio na Bahia e São Jorge no Rio de Janeiro: o mesmo orixá, um santo diferente em cada cidade.",
+   "aposta": "Ogum é orixá da guerra. Que santo católico você acha que ele ganhou no Rio, e por quê?",
+   "fonte": {
+    "titulo": "Arthur Ramos, O negro brasileiro (2ª ed., 1940)",
+    "url": "https://archive.org/details/onegrobrasileiro"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u08-trafico-portos",
+   "de": "trafico-atlantico",
+   "para": "geo-salvador-rio",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Dez milhões de chegadas",
+   "texto": "Pelas estimativas da base SlaveVoyages, cerca de 12,5 milhões de africanos foram embarcados e cerca de 10,7 milhões desembarcaram, quase todos nas Américas. Salvador e o Rio estavam entre os portos de chegada.",
+   "fonte": {
+    "titulo": "SlaveVoyages, apresentação da base do tráfico transatlântico",
+    "url": "https://www.slavevoyages.org/voyage/database"
+   },
+   "certeza": "media",
+   "ressalva": "Os números vêm da apresentação da base, vista no código da página; a parte sobre Salvador e o Rio se apoia em Nina Rodrigues e Arthur Ramos, não nos números da base.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u08-daome-haiti",
+   "de": "vodum-fon",
+   "para": "vodu-santeria",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Do Daomé ao Haiti",
+   "texto": "Em 1937, Arthur Ramos escreveu que a religião dos negros do Haiti mostrava elementos do antigo Daomé, o culto vodu, e que em Cuba e no Brasil a herança iorubá era mais visível.",
+   "fonte": {
+    "titulo": "Arthur Ramos, As culturas negras no Novo Mundo (ed. 1946)",
+    "url": "https://archive.org/details/asculturasnegrasnonovomundo"
+   },
+   "certeza": "media",
+   "ressalva": "Visão de 1937; estudos posteriores não foram abertos.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u08-congo-cruz",
+   "de": "fe-banto-congo",
+   "para": "catolicismo-popular",
+   "tipo": "fusao",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "A cruz já vinha traduzida",
+   "texto": "O rei do Congo foi batizado por volta de 1491, e artistas do Congo fundiam crucifixos de latão nos séculos 16 e 17. Parte da mistura entre santos e forças africanas pode ter começado na África, antes da travessia.",
+   "aposta": "A mistura entre santos e forças africanas começou no Brasil ou antes?",
+   "fonte": {
+    "titulo": "Lopes e Pigafetta, Relação do Reino do Congo (1591), e o crucifixo Kongo do Met",
+    "url": "https://archive.org/details/reportofkingdomo00lope"
+   },
+   "certeza": "media",
+   "ressalva": "Aproximação do Aprendiz entre o relato de 1591, os crucifixos e o catolicismo popular do Brasil; nenhuma das fontes faz essa ponte.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u08-nina-candomble",
+   "de": "lente-brasil",
+   "para": "candomble",
+   "tipo": "lente",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O médico que olhou de cima",
+   "texto": "Nina Rodrigues foi dos primeiros a escrever sobre os candomblés da Bahia, em 1896. Registrou muito do que viu, mas com a ciência racista da época, que falava em raças inferiores.",
+   "fonte": {
+    "titulo": "Nina Rodrigues, O animismo fetichista dos negros baianos (1896; ed. 1935)",
+    "url": "https://archive.org/details/animismofetichista"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u08-exu-ifa",
+   "de": "oralidade-africana",
+   "para": "orixas-ioruba",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Dezesseis vezes dezesseis",
+   "texto": "Na história que Leo Frobenius ouviu por volta de 1910, Exu ganha dezesseis cocos de dendezeiro e ouve dezesseis ditos em cada um de dezesseis lugares. Assim os homens recebem o oráculo de Ifá, com os seus 256 odus.",
+   "aposta": "Quem, nas histórias iorubás, trouxe o oráculo de Ifá para os homens?",
+   "fonte": {
+    "titulo": "Leo Frobenius, The Voice of Africa, vol. 1 (1913), p. 229 a 231",
+    "url": "https://archive.org/details/voiceofafricabei01frobuoft"
+   },
+   "certeza": "media",
+   "ressalva": "A história chega pela escrita de um etnólogo europeu da época colonial; a ligação com os 256 odus é conta do Aprendiz.",
+   "de_quem": ""
+  }
+ ]
+}

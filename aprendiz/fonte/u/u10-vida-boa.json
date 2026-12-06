@@ -1,0 +1,194 @@
+{
+  "v": 1,
+  "id": "u10-vida-boa",
+  "n": 10,
+  "volta": 1,
+  "estado": "pronta",
+  "titulo": "A vida que vale a pena",
+  "curto": "A vida boa",
+  "pergunta": "Depois de tudo isso, como eu vivo amanhã de manhã?",
+  "resumo": "Aristóteles, os estoicos, Epicuro, Espinosa e Nietzsche respondem como viver, e um professor de São Paulo leva a pergunta para salas cheias, como Sócrates na ágora.",
+  "dominio": "filosofia",
+  "dominios2": ["letras"],
+  "ancora": {"no": "clovis-de-barros", "lugar": "São Paulo e a ágora de Atenas", "ano": 2012, "quando_txt": "hoje, e 2.400 anos atrás"},
+  "nos": ["aristoteles", "estoicos", "epicuro", "espinosa", "nietzsche", "clovis-de-barros", "filosofia-no-brasil", "socrates", "chauvet", "filosofia-africana"],
+  "enquanto_isso": [
+    {"no": "filosofia-africana", "texto": "Em akan, língua de Gana, de alguém cruel ou egoísta se diz onnye onipa: ele não é uma pessoa. Ser pessoa, ali, é coisa que se conquista vivendo com os outros."},
+    {"no": "confucio", "texto": "Na China, os Analectos de Confúcio seguem lidos há mais de dois mil anos como um manual para se tornar gente. A pergunta desta unidade também é a deles."}
+  ],
+  "revisao_externa": null,
+  "sessoes": [
+    {"id": "s1", "tipo": "porta", "titulo": "A porta", "minutos": 20, "blocos": [
+      {"t": "foto", "img": "i-aristoteles-rembrandt"},
+      {"t": "texto", "id": "b1", "titulo": "A mão na cabeça do poeta", "texto": [
+        "Rembrandt pintou Aristóteles com a mão pousada num busto de Homero. Um filósofo tocando um poeta morto séculos antes.",
+        "Esta unidade fecha a volta. Depois das cavernas, dos deuses, das cinco vozes e da caverna de Platão, sobra a pergunta mais simples e mais difícil: como eu vivo amanhã de manhã?"
+      ], "afirma": ["f1"]},
+      {"t": "aposta", "id": "ap1", "pergunta": "Depois de tudo o que você viu nesta volta, o que faz uma vida valer a pena? Escreva antes de ler.", "dica": "Três linhas, sem citar ninguém. Ela volta para você daqui a três semanas e daqui a um ano."}
+    ]},
+    {"id": "s2", "tipo": "chao", "titulo": "Onde e quando", "minutos": 15, "blocos": [
+      {"t": "peca", "peca": "linha-local", "args": {"nos": ["socrates", "aristoteles", "epicuro", "estoicos", "espinosa", "nietzsche", "clovis-de-barros"], "titulo": "De Atenas a São Paulo"}, "descricao": "Uma faixa do tempo com sete linhas: Sócrates, Aristóteles, Epicuro, os estoicos (de Zenão, por volta de 300 a.C., a Marco Aurélio), Espinosa (1632 a 1677), Nietzsche (1844 a 1900) e Clóvis de Barros Filho, vivo hoje. A mesma pergunta atravessa 2.400 anos."},
+      {"t": "enquanto"}
+    ]},
+    {"id": "s3", "tipo": "ideia", "titulo": "Aristóteles: feliz é quem faz", "minutos": 30, "blocos": [
+      {"t": "texto", "id": "b2", "titulo": "Uma andorinha não faz a primavera", "texto": [
+        "Para Aristóteles, felicidade não é um estado, como um humor bom. É atividade: a alma agindo bem, segundo a virtude, numa vida inteira. Uma andorinha não faz a primavera (o nosso ditado diz verão), e um dia bom não faz uma vida feliz.",
+        "E a virtude do caráter não nasce pronta. Vem do hábito. O próprio nome, ética, vem da palavra grega para hábito."
+      ], "afirma": ["f1", "f2"], "margem": {"ao_mesmo_tempo": ["confucio"], "fios": ["c-confucio-filosofia-africana"]}},
+      {"t": "peca", "peca": "passo-a-passo", "args": {"titulo": "Do ato ao caráter", "passos": [
+        {"titulo": "Um ato", "texto": "Hoje você fala a verdade quando seria mais fácil mentir. Custa."},
+        {"titulo": "De novo", "texto": "Amanhã, de novo. E depois. Cada vez custa um pouco menos."},
+        {"titulo": "Hábito", "texto": "Um dia você nota que nem pensou: a verdade saiu sozinha."},
+        {"titulo": "Caráter", "texto": "Agora é quem você é. Para Aristóteles, a virtude moral nasce assim, do hábito."}
+      ], "fonte": "s2"}, "descricao": "Quatro quadros: um ato difícil, a repetição, o hábito e o caráter. Ilustram a frase de Aristóteles de que a virtude moral é produto do hábito (Ética a Nicômaco II, 1)."},
+      {"t": "citacao", "texto": "O bem do homem é a atividade da alma de acordo com a virtude. E isso numa vida inteira, porque uma andorinha não faz a primavera, nem um dia bonito.", "obra": "Ética a Nicômaco", "onde": "I, 7, 1098a", "autor": "Aristóteles", "tradutor": "tradução do Aprendiz a partir da versão inglesa de H. Rackham", "fonte": "s1"},
+      {"t": "video", "video": "v-virtude-clovis"}
+    ]},
+    {"id": "s4", "tipo": "ideia", "titulo": "Estoicos e Epicuro: o que depende de mim", "minutos": 30, "blocos": [
+      {"t": "foto", "img": "i-crisipo-cabeca"},
+      {"t": "texto", "id": "b3", "titulo": "Duas escolas, uma cidade", "texto": [
+        "Por volta de 300 a.C., em Atenas, Zenão de Cítio fundou a escola estoica. Ela competia com outra, aberta pouco antes por Epicuro.",
+        "Das obras dos primeiros estoicos quase nada sobrou. Os livros inteiros que chegaram são de três autores do tempo do Império Romano: Sêneca, Epicteto e Marco Aurélio. Um tinha sido escravo; outro era o imperador."
+      ], "afirma": ["f3", "f4"], "margem": {"fios": ["c-epicuro-estoicos"]}},
+      {"t": "foto", "img": "i-marco-aurelio-aureo"},
+      {"t": "texto", "id": "b4", "titulo": "O escravo que ensinou liberdade", "texto": [
+        "Epicteto nasceu nos anos 50, em Hierápolis, na atual Turquia, e foi escravo de um homem da corte de Nero. Ganhou a liberdade, ensinou em Roma, teve de sair da cidade, provavelmente expulso com os outros filósofos, e abriu uma escola em Nicópolis, na Grécia.",
+        "Os livros com as aulas dele foram escritos, diz o prefácio, pelo aluno Arriano. O Manual, um resumo curto delas, começa separando o que depende de nós do que não depende."
+      ], "afirma": ["f5", "f6"]},
+      {"t": "citacao", "texto": "Há coisas que dependem de nós e coisas que não dependem. Dependem de nós a opinião, a intenção, o desejo e a aversão: tudo o que é obra nossa. Não dependem de nós o corpo, os bens, a fama e os cargos: tudo o que não é obra nossa.", "obra": "Manual (Encheirídion)", "onde": "capítulo 1", "autor": "Epicteto", "tradutor": "tradução do Aprendiz a partir da versão inglesa de Thomas Wentworth Higginson", "fonte": "s3"},
+      {"t": "foto", "img": "i-epicuro-cabeca"},
+      {"t": "texto", "id": "b5", "titulo": "Um jardim contra o medo", "texto": [
+        "Epicuro comprou em Atenas uma propriedade que ficou conhecida como o Jardim, e o nome passou para a escola. O maior inimigo, para ele, é o medo, sobretudo o da morte.",
+        "O argumento é curto: enquanto existimos, a morte não está; quando a morte chega, nós não estamos. A morte não é nada para nós."
+      ], "afirma": ["f7"]},
+      {"t": "jogo", "jogo": "escreva", "id": "j1", "texto": "Escreva o seu manual de três regras, no estilo de Epicteto, para a manhã de amanhã. Cada regra começa separando o que depende de você do que não depende."}
+    ]},
+    {"id": "s5", "tipo": "ideia", "titulo": "Espinosa e Nietzsche: alegria e eterno retorno", "minutos": 30, "blocos": [
+      {"t": "texto", "id": "b6", "titulo": "Alegria é ficar mais forte", "texto": [
+        "Em 1656, a comunidade judaica sefardita de Amsterdã expulsou Baruch Espinosa com a sentença mais dura que já tinha dado. Ele seguiu escrevendo e morreu em 1677, em Haia.",
+        "Na Ética, a alegria não é um prêmio: é uma passagem. Passar a uma potência maior de agir é alegria; passar a uma menor é tristeza. Nesse ponto, a ética dele lembra a dos estoicos."
+      ], "afirma": ["f8", "f9", "f10"], "margem": {"fios": ["c-espinosa-judaismo"]}},
+      {"t": "peca", "peca": "potencia", "args": {
+        "titulo": "O medidor e o anel",
+        "acontecimentos": ["Um amigo ligou para saber de você", "Perdi o ônibus", "Aprendi uma palavra nova", "Briguei por mensagem", "Terminei uma tarefa difícil", "Dormi mal", "Ri de uma piada boba", "Recebi uma crítica injusta"],
+        "quadros": 12,
+        "rotulos": {"mais": "alegria: passar a uma potência maior", "menos": "tristeza: passar a uma potência menor"},
+        "pergunta": "Você quer isto mais uma vez, e incontáveis vezes?",
+        "id": "potencia"
+      }, "descricao": "Duas brincadeiras com o dia de ontem. No medidor, você arrasta acontecimentos para o lado da alegria (passar a uma potência maior, como diz Espinosa) ou da tristeza (passar a uma menor) e vê a potência subir e descer, sem número. No anel, o dia vira doze quadros girando, com a pergunta de Nietzsche no meio: você quer isto mais uma vez, e incontáveis vezes?"},
+      {"t": "video", "video": "v-conatus-clovis"},
+      {"t": "video", "video": "v-alegrias-cafe"},
+      {"t": "texto", "id": "b7", "titulo": "O peso mais pesado", "texto": [
+        "Em A gaia ciência, Nietzsche imagina um demônio que entra na sua solidão e diz: esta vida, como você a vive agora, você vai viver de novo, igual, incontáveis vezes.",
+        "Você se jogaria no chão e amaldiçoaria o demônio? Ou responderia que nunca ouviu nada tão divino? Nietzsche sugeria que o eterno retorno era o seu pensamento mais importante, mas o apresenta como hipótese, como pergunta."
+      ], "afirma": ["f11", "f12"], "margem": {"fios": ["c-platao-nietzsche"]}},
+      {"t": "citacao", "texto": "A pergunta diante de tudo e de cada coisa, você quer isto mais uma vez e incontáveis vezes?, pesaria sobre o seu agir como o peso mais pesado.", "obra": "A gaia ciência", "onde": "aforismo 341", "autor": "Friedrich Nietzsche", "tradutor": "tradução do Aprendiz a partir da versão inglesa de Thomas Common", "fonte": "s9"},
+      {"t": "jogo", "jogo": "imagine", "id": "j2", "texto": "É uma noite comum. Você está sozinho, cansado, mexendo no celular. Uma voz sem corpo diz no seu ouvido: este dia de hoje, com o ônibus perdido, a conversa boa no almoço e a dor de cabeça, você vai viver de novo, igual, para sempre. Nada muda, nem a ordem.", "decisao": "O que você responde à voz, e o que você faria diferente amanhã sabendo disso?"}
+    ]},
+    {"id": "s6", "tipo": "ideia", "titulo": "A filosofia volta para a praça", "minutos": 25, "blocos": [
+      {"t": "texto", "id": "b8", "titulo": "Um professor de ética em sala cheia", "texto": [
+        "Clóvis de Barros Filho é professor de ética. Em 2012, a nota da editora o apresentava como professor livre-docente na área de Ética da Escola de Comunicações e Artes da USP. Com Arthur Meucci, escreveu A vida que vale a pena ser vivida.",
+        "No canal dele na internet há aulas sobre Aristóteles, Espinosa e Heráclito. Lembra Sócrates na ágora, conversando com quem passava.",
+        "Há quem pergunte se isso ainda é filosofia ou se vira autoajuda. A pergunta é boa, e a unidade não responde por você."
+      ], "afirma": ["f13"], "margem": {"fios": ["c-socrates-clovis"]}},
+      {"t": "video", "video": "v-autoajuda-ponde"},
+      {"t": "texto", "id": "b9", "titulo": "Ninguém nasce pessoa", "texto": [
+        "Em akan, língua de Gana, quando alguém age com crueldade ou egoísmo, se diz onnye onipa: ele não é uma pessoa. A pessoa continua sendo humana, mas falhou em ser pessoa.",
+        "O filósofo nigeriano Ifeanyi Menkiti escreveu que, na África tradicional, ser pessoa é algo que se alcança, na medida em que se participa da vida em comum. Confúcio, Aristóteles e os akan chegaram perto da mesma ideia por caminhos diferentes."
+      ], "afirma": ["f14"], "margem": {"fios": ["c-confucio-filosofia-africana"]}},
+      {"t": "jogo", "jogo": "aposta", "id": "j3", "conexao": "c-chauvet-clovis"}
+    ]},
+    {"id": "s7", "tipo": "debate", "titulo": "Lição de casa, debate e a carta final", "blocos": [
+      {"t": "filme", "filme": "f-feitico-tempo"},
+      {"t": "filme", "filme": "f-viver"},
+      {"t": "livro", "livro": "l-vida-que-vale"},
+      {"t": "livro", "livro": "l-etica-nicomaco"},
+      {"t": "livro", "livro": "l-manual-epicteto"},
+      {"t": "livro", "livro": "l-gaia-ciencia-341"},
+      {"t": "debate", "debate": "d1"},
+      {"t": "debate", "debate": "d2"},
+      {"t": "debate", "debate": "d3"},
+      {"t": "exercicio", "id": "x1", "titulo": "A carta para a mão na parede", "texto": "Escreva a carta final da volta para quem pintou a mão na parede da caverna de Chauvet, há mais de 30 mil anos. O que você contaria do que aconteceu desde então? O que você perguntaria? Antes de escrever, releia a aposta que você fez na primeira unidade."},
+      {"t": "fios"}
+    ]}
+  ],
+  "afirmacoes": [
+    {"id": "f1", "tipo": "fato", "texto": "Na Ética a Nicômaco (I, 7, 1098a), Aristóteles conclui que o bem do homem é a atividade da alma de acordo com a virtude, e que isso pede uma vida inteira: uma andorinha não faz a primavera, nem um dia bonito.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f2", "tipo": "fato", "texto": "No livro II (1103a), Aristóteles diz que a virtude intelectual nasce e cresce pelo ensino, e a virtude moral é produto do hábito, de onde vem o próprio nome (ethos).", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f3", "tipo": "fato", "texto": "A escola estoica foi fundada por volta de 300 a.C. por Zenão de Cítio, leitor dos diálogos socráticos, e competia com a escola aberta pouco antes em Atenas por Epicuro.", "fonte": "s5", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f4", "tipo": "fato", "texto": "As únicas obras estoicas completas que sobreviveram são de autores do tempo do Império: Sêneca, Epicteto e Marco Aurélio.", "fonte": "s5", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f5", "tipo": "fato", "texto": "Epicteto nasceu nos anos 50 d.C. em Hierápolis, na Ásia Menor, e foi escravo de Epafrodito, administrador da corte de Nero. Libertado, passou a ensinar em Roma, foi obrigado a deixar a cidade, provavelmente pelo édito de Domiciano contra os filósofos (89), e abriu escola em Nicópolis, onde ensinou até morrer, por volta de 135.", "fonte": "s4", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f6", "tipo": "fato", "texto": "Os Discursos de Epicteto não foram escritos por ele: segundo o prefácio, quem os escreveu foi o aluno Arriano, para guardar o efeito das aulas. O Manual é um resumo curto dos Discursos.", "fonte": "s4", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f7", "tipo": "fato", "texto": "Epicuro (341 a 270 a.C.) voltou a Atenas em 307 ou 306 a.C. e comprou a propriedade que ficou conhecida como o Jardim, nome que passou para a escola. Ele insiste que a morte não é nada para nós, porque, enquanto existimos, a morte não está e, quando ela vem, nós não estamos (Carta a Meneceu, 124 a 125).", "fonte": "s6", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f8", "tipo": "fato", "texto": "Em 27 de julho de 1656, Espinosa recebeu o herem, a excomunhão mais dura já pronunciada pela comunidade sefardita de Amsterdã, e ela nunca foi revogada. Ele morreu em 1677, em Haia.", "fonte": "s7", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f9", "tipo": "fato", "texto": "Na parte III da Ética, Espinosa define a alegria como a passagem de uma perfeição menor para uma maior, e a tristeza como a passagem de uma perfeição maior para uma menor.", "fonte": "s8", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f10", "tipo": "leitura", "texto": "Para Espinosa, a alegria é a passagem a uma capacidade maior de agir, e a ética dele é, até certo ponto, estoica, lembrando Cícero e Sêneca.", "fonte": "s7", "certeza": "alta", "ressalva": "", "de_quem": "o verbete Baruch Spinoza da Stanford Encyclopedia of Philosophy", "conferido_em": "2026-12-06"},
+    {"id": "f11", "tipo": "fato", "texto": "No aforismo 341 de A gaia ciência, um demônio propõe que a pessoa viva a mesma vida de novo, incontáveis vezes, sem nada novo, e Nietzsche pergunta se ela o amaldiçoaria ou o chamaria de deus.", "fonte": "s9", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f12", "tipo": "leitura", "texto": "Nietzsche sugeria que o eterno retorno era o seu pensamento mais importante, mas nas obras publicadas ele aparece como hipótese (A gaia ciência, 341) ou de modo alusivo e metafórico.", "fonte": "s10", "certeza": "alta", "ressalva": "", "de_quem": "o verbete Friedrich Nietzsche da Stanford Encyclopedia of Philosophy", "conferido_em": "2026-12-06"},
+    {"id": "f13", "tipo": "fato", "texto": "Em 2012, a nota sobre o autor de A vida que vale a pena ser vivida (Vozes), escrito com Arthur Meucci, apresentava Clóvis de Barros Filho como professor livre-docente na área de Ética da ECA-USP e coordenador do mestrado da ESPM.", "fonte": "s11", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"},
+    {"id": "f14", "tipo": "fato", "texto": "Em akan, de quem age com crueldade ou egoísmo se diz onnye onipa, ele não é uma pessoa; em iorubá há uma expressão parecida. O filósofo nigeriano Ifeanyi Menkiti escreveu que, nas sociedades africanas tradicionais, ser pessoa é algo que se alcança participando da vida em comum.", "fonte": "s12", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-06"}
+  ],
+  "lentes": [],
+  "principios": [
+    {"id": "p1", "texto": "A virtude é hábito: a gente fica bom fazendo.", "origem": "Aristóteles, Ética a Nicômaco II, 1 (1103a)", "objecao": "Hábito também prende: quem só repete vira máquina. E há momentos em que o certo é romper, não repetir."},
+    {"id": "p2", "texto": "Separe o que depende de você do que não depende.", "origem": "Epicteto, Manual, 1", "objecao": "Quase nada depende só de nós, e quase nada não depende nada de nós. Aceitar demais o que não depende pode virar conformismo com a injustiça."},
+    {"id": "p3", "texto": "Alegria é passar a uma potência maior.", "origem": "Espinosa, Ética III, definições dos afetos 2 e 3", "objecao": "Nem tudo o que aumenta a minha potência é bom para os outros. E há tristezas que ensinam mais que alegrias."}
+  ],
+  "debates": [
+    {"id": "d1", "filme": "f-feitico-tempo", "antes": "Phil sai do dia repetido quando fica bom ou quando para de querer sair?", "depois": [
+      "O que Phil faz com o tempo nas primeiras repetições, e o que faz nas últimas?",
+      "O filme ilustra a virtude como hábito, de Aristóteles, ou o eterno retorno, de Nietzsche?",
+      "Se o seu ontem se repetisse para sempre, o que você mudaria hoje?"
+    ], "posicoes": [
+      {"titulo": "Sai porque ficou bom", "argumento": "Dia após dia, Phil repete atos bons até que eles viram o caráter dele. É Aristóteles em comédia: ninguém vira bom num dia, e ele teve milhares."},
+      {"titulo": "Sai porque aceitou o dia", "argumento": "Enquanto ele quer escapar, o dia volta. Quando passa a amar aquele mesmo dia, a armadilha some. É a pergunta de Nietzsche: você quer isto de novo?"}
+    ], "principio": "p1"},
+    {"id": "d2", "filme": "f-viver", "antes": "Por que o filme mata o protagonista no meio e deixa os outros contarem a história?", "depois": [
+      "O que o senhor Watanabe faz depois de saber que vai morrer, e o que os colegas dizem no velório?",
+      "O filme mostra uma alegria que vem de fazer algo pelos outros ou de mudar por dentro?",
+      "O que você faria nos próximos meses se soubesse que são os últimos?"
+    ], "posicoes": [
+      {"titulo": "A vida vale pelo que se faz", "argumento": "O parquinho fica. Os colegas discutem, prometem mudar e não mudam, mas a obra está lá. O sentido está no que se deixa feito, como na atividade de Aristóteles."},
+      {"titulo": "A vida vale pelo que se sente", "argumento": "A última cena é um homem cantando num balanço, na neve. Ele não está fazendo nada útil: está alegre. A potência dele subiu, como diria Espinosa, e isso basta."}
+    ], "principio": "p3"},
+    {"id": "d3", "livro": "l-vida-que-vale", "antes": "Filosofia contada para muita gente ainda é filosofia, ou vira autoajuda?", "depois": [
+      "Que filósofos o livro usa para pensar o que é uma vida que vale a pena?",
+      "Qual é a diferença entre um conselho e um argumento?",
+      "Que ideia de filosofia mudou alguma coisa no seu dia, e como você sabe que não foi só consolo?"
+    ], "posicoes": [
+      {"titulo": "É filosofia, e da boa", "argumento": "Sócrates falava com quem passava na ágora, sem diploma nem livro. Levar a pergunta sobre como viver para fora da universidade é voltar à origem da filosofia."},
+      {"titulo": "Vira autoajuda quando promete", "argumento": "Filosofia termina em dúvida e em argumento que pode ser atacado. Quando a fala promete resultado, simplifica o autor para caber num conselho e esconde a objeção, vira outra coisa."}
+    ], "principio": "p2"}
+  ],
+  "eixos": {
+    "divino": "Para Espinosa, Deus é a natureza. Para Nietzsche, é preciso viver sem a garantia de um céu.",
+    "morte": "Para Epicuro, a morte não é nada para nós. Em Viver, de Kurosawa, é ela que dá pressa de viver.",
+    "poder": "Epicteto foi escravo e ensinou que o corpo e o cargo não dependem de nós. Entre os estoicos que sobreviveram por inteiro há também um imperador.",
+    "beleza": "Nietzsche pede que você ame a sua vida a ponto de querê-la de novo, igual, como se pede bis de uma música.",
+    "palavra": "Sócrates não escrevia, e as aulas de Epicteto foram escritas por um aluno. Hoje a filosofia volta a ser fala, em sala cheia e na internet."
+  },
+  "cartoes": [
+    {"id": "k1", "tipo": "pergunta", "frente": "Para Aristóteles, de onde vem a virtude moral?", "verso": "Do hábito. O próprio nome, ética, vem de ethos, hábito."},
+    {"id": "k2", "tipo": "pergunta", "frente": "O que depende de nós, segundo o Manual de Epicteto?", "verso": "Opinião, intenção, desejo e aversão. Corpo, bens, fama e cargos não dependem."},
+    {"id": "k3", "tipo": "pergunta", "frente": "O que é alegria para Espinosa?", "verso": "A passagem de uma perfeição menor para uma maior: uma potência maior de agir."},
+    {"id": "k4", "tipo": "pergunta", "frente": "Que pergunta pesa como o peso mais pesado em A gaia ciência, 341?", "verso": "Você quer isto mais uma vez, e incontáveis vezes?"},
+    {"id": "k5", "tipo": "onde", "frente": "Em que cidade Epicuro comprou o Jardim?", "no": "epicuro"},
+    {"id": "k6", "tipo": "conexao", "conexao": "c-confucio-filosofia-africana"},
+    {"id": "k7", "tipo": "principio", "principio": "p2"},
+    {"id": "k8", "tipo": "sua-resposta", "aposta": "ap1", "dias": [21, 365]}
+  ],
+  "fontes": [
+    {"id": "s1", "titulo": "Aristóteles, Ética a Nicômaco, I, 7, 15 e 16 (1098a), tradução inglesa de H. Rackham (Perseus)", "tipo": "primaria", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0054:book=1:chapter=7:section=15", "visto_em": "2026-12-06"},
+    {"id": "s2", "titulo": "Aristóteles, Ética a Nicômaco, II, 1, 1 (1103a), tradução inglesa de H. Rackham (Perseus)", "tipo": "primaria", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0054:book=2:chapter=1:section=1", "visto_em": "2026-12-06"},
+    {"id": "s3", "titulo": "Epicteto, The Enchiridion, capítulo 1, tradução de Thomas Wentworth Higginson (Projeto Gutenberg)", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/45109", "visto_em": "2026-12-06"},
+    {"id": "s4", "titulo": "Stanford Encyclopedia of Philosophy, verbete Epictetus", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/epictetus/", "visto_em": "2026-12-06"},
+    {"id": "s5", "titulo": "Stanford Encyclopedia of Philosophy, verbete Stoicism", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/stoicism/", "visto_em": "2026-12-06"},
+    {"id": "s6", "titulo": "Stanford Encyclopedia of Philosophy, verbete Epicurus", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/epicurus/", "visto_em": "2026-12-06"},
+    {"id": "s7", "titulo": "Stanford Encyclopedia of Philosophy, verbete Baruch Spinoza", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/spinoza/", "visto_em": "2026-12-06"},
+    {"id": "s8", "titulo": "Espinosa, Ethics, parte III, definições dos afetos 2 e 3, tradução inglesa de R. H. M. Elwes (Projeto Gutenberg)", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/3800", "visto_em": "2026-12-06"},
+    {"id": "s9", "titulo": "Friedrich Nietzsche, The Joyful Wisdom (A gaia ciência), aforismo 341, tradução inglesa de Thomas Common (Projeto Gutenberg)", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/52881", "visto_em": "2026-12-06"},
+    {"id": "s10", "titulo": "Stanford Encyclopedia of Philosophy, verbete Friedrich Nietzsche", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/nietzsche/", "visto_em": "2026-12-06"},
+    {"id": "s11", "titulo": "Clóvis de Barros Filho e Arthur Meucci, A vida que vale a pena ser vivida (Vozes, 2012), ficha e nota sobre o autor no Google Livros", "tipo": "secundaria", "url": "https://books.google.com/books?vid=ISBN9788532644848", "visto_em": "2026-12-06"},
+    {"id": "s12", "titulo": "Stanford Encyclopedia of Philosophy, verbete African Ethics (seção Moral Personhood)", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/african-ethics/", "visto_em": "2026-12-06"}
+  ]
+}

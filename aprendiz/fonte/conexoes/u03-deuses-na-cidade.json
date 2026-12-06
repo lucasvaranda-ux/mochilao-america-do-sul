@@ -1,0 +1,72 @@
+{
+ "v": 1,
+ "sobre": "Conexões da U3, Os deuses moram na cidade (frente E1, 2026-12-06).",
+ "conexoes": [
+  {
+   "id": "c-u03-nilo-religiao",
+   "de": "geo-nilo",
+   "para": "religiao-egipcia",
+   "tipo": "lente",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "Um rio que sobe na hora certa",
+   "texto": "Para uma tese de 1946, o Nilo regular combina com uma fé de ordem e confiança, e os rios bravos da Mesopotâmia, com deuses difíceis. Uma leitura sedutora, que pede desconfiança.",
+   "aposta": "Um rio que sobe sozinho todo ano e outro que pode afogar a cidade: como seriam os deuses de cada um?",
+   "fonte": {
+    "titulo": "Henri Frankfort e outros, The Intellectual Adventure of Ancient Man, 1946",
+    "url": "https://archive.org/details/intellectual_adventure"
+   },
+   "certeza": "baixa",
+   "ressalva": "De memória: o livro existe (ficha no archive.org), mas o texto não foi aberto nesta pesquisa.",
+   "de_quem": "Henri Frankfort, Thorkild Jacobsen e John Wilson"
+  },
+  {
+   "id": "c-u03-templo-tabuas",
+   "de": "religiao-sumeria",
+   "para": "fichas-cuneiforme",
+   "tipo": "tecnica",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "As contas do deus",
+   "texto": "As tábuas mais antigas foram achadas em Uruk, no entulho usado para nivelar a área do templo Eanna. Logo passaram a registrar o que se dava aos templos e o que se repartia como ração aos trabalhadores. O templo precisava contar, e a escrita ajudou.",
+   "fonte": {
+    "titulo": "Museu do ISAC, Universidade de Chicago: Visible Language, parte I",
+    "url": "https://artsandculture.google.com/story/rwWhZTdobl0nLA"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u03-siduri-eclesiastes",
+   "de": "gilgamesh",
+   "para": "biblia-hebraica",
+   "tipo": "mesma-pergunta",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "Come o teu pão com alegria",
+   "texto": "O conselho da taberneira a Gilgamesh, comer, festejar e cuidar de quem se ama porque a morte é certa, lembra o livro do Eclesiastes, notaram Jastrow e Clay em 1920. Sem contato provado entre os dois textos.",
+   "fonte": {
+    "titulo": "Morris Jastrow e Albert T. Clay, An Old Babylonian Version of the Gilgamesh Epic, 1920",
+    "url": "https://www.gutenberg.org/ebooks/11000"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u03-mortos",
+   "de": "sepultamentos-qafzeh",
+   "para": "religiao-egipcia",
+   "tipo": "mesma-pergunta",
+   "base": "leitura",
+   "dirigida": false,
+   "titulo": "Do ocre à balança",
+   "texto": "Cem mil anos separam os mortos enterrados com ocre em Israel do julgamento com balança do Egito. A pergunta é a mesma: o que acontece com quem morre? Sem contato provado: é para treinar o olho.",
+   "certeza": "media",
+   "ressalva": "Aproximação do Aprendiz, sem fonte que a defenda; as duas pontas têm fonte nas unidades 1 e 3.",
+   "de_quem": "leitura do Aprendiz"
+  }
+ ],
+ "fios": []
+}

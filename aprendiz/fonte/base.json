@@ -1,0 +1,139 @@
+{
+  "v": 1,
+  "sobre": "Dicionário do Aprendiz: domínios, eras, regiões, perguntas, tipos de conexão, lentes e os rótulos que a página mostra. Os limites das eras são rascunho de 06/12/2026; a frente de conferência fecha.",
+  "hoje": 2026,
+  "escala": {"tipo": "log-anos-atras", "hoje": 2026, "min": 30, "max": 250000, "sobre": "x vai de 0 (o mais antigo) a 1 (agora), pela escala logarítmica de anos atrás; abaixo de 30 anos atrás tudo fica em 1"},
+  "dominios": [
+    {"id": "fe", "nome": "Fé", "glifo": "chama", "descricao": "Crenças, ritos e tradições religiosas, das cavernas às de hoje."},
+    {"id": "filosofia", "nome": "Filosofia", "glifo": "circulo", "descricao": "Pensar o mundo e a vida com argumento."},
+    {"id": "arte", "nome": "Arte", "glifo": "losango", "descricao": "Imagem, forma, música e cinema."},
+    {"id": "historia", "nome": "História", "glifo": "quadrado", "descricao": "Povos, impérios, travessias e mudanças grandes."},
+    {"id": "letras", "nome": "Letras e línguas", "glifo": "folha", "descricao": "Línguas, escritas e literatura."},
+    {"id": "terra", "nome": "Terra", "glifo": "triangulo", "descricao": "Rios, mares, rotas e cidades-encruzilhada."},
+    {"id": "lente", "nome": "Lentes", "glifo": "hexagono", "descricao": "As teorias que tentam explicar por que cada fé e cada cultura é como é."}
+  ],
+  "eras": [
+    {"id": "origens", "nome": "Antes da escrita", "inicio": -200000, "fim": -3500},
+    {"id": "cidades", "nome": "Primeiras cidades", "inicio": -3500, "fim": -800},
+    {"id": "mestres", "nome": "Mestres e impérios antigos", "inicio": -800, "fim": 500, "rotulos_por_regiao": {"china": "Zhou, Qin e Han"}},
+    {"id": "medios", "nome": "Mundos do meio", "inicio": 500, "fim": 1400},
+    {"id": "travessias", "nome": "Renascimentos e travessias", "inicio": 1400, "fim": 1700},
+    {"id": "luzes", "nome": "Luzes e revoluções", "inicio": 1700, "fim": 1870},
+    {"id": "moderna", "nome": "Modernidade", "inicio": 1870, "fim": 1990},
+    {"id": "agora", "nome": "Agora", "inicio": 1990, "fim": 2026}
+  ],
+  "continentes": [
+    {"id": "africa", "nome": "África"},
+    {"id": "americas", "nome": "Américas"},
+    {"id": "asia", "nome": "Ásia"},
+    {"id": "europa", "nome": "Europa"},
+    {"id": "oceania", "nome": "Oceania"},
+    {"id": "mundo", "nome": "Vários lugares"}
+  ],
+  "regioes": [
+    {"id": "africa-norte", "nome": "Egito e norte da África", "continente": "africa"},
+    {"id": "africa-oeste", "nome": "África ocidental e Sahel", "continente": "africa"},
+    {"id": "africa-centro-sul", "nome": "África central e austral", "continente": "africa"},
+    {"id": "africa-leste", "nome": "África oriental", "continente": "africa"},
+    {"id": "america-norte", "nome": "América do Norte", "continente": "americas"},
+    {"id": "mesoamerica-caribe", "nome": "México, América Central e Caribe", "continente": "americas"},
+    {"id": "america-sul", "nome": "América do Sul", "continente": "americas"},
+    {"id": "brasil", "nome": "Brasil", "continente": "americas"},
+    {"id": "oriente-medio", "nome": "Crescente Fértil, Levante e Anatólia", "continente": "asia"},
+    {"id": "persia", "nome": "Irã e Ásia Central", "continente": "asia"},
+    {"id": "estepe", "nome": "Estepe e Sibéria", "continente": "asia"},
+    {"id": "india", "nome": "Índia e arredores", "continente": "asia"},
+    {"id": "china", "nome": "China, Tibete e Mongólia", "continente": "asia"},
+    {"id": "japao-coreia", "nome": "Japão e Coreia", "continente": "asia"},
+    {"id": "sudeste-asiatico", "nome": "Sudeste Asiático", "continente": "asia"},
+    {"id": "europa-sul", "nome": "Sul da Europa", "continente": "europa"},
+    {"id": "europa-oeste", "nome": "Europa ocidental", "continente": "europa"},
+    {"id": "europa-norte", "nome": "Norte e leste da Europa", "continente": "europa"},
+    {"id": "oceania", "nome": "Austrália e Oceania", "continente": "oceania"},
+    {"id": "oceanos", "nome": "Mares e oceanos", "continente": "mundo"},
+    {"id": "mundo", "nome": "Vários lugares", "continente": "mundo"}
+  ],
+  "perguntas": [
+    {"id": "o-que-e-real", "texto": "O que é real?"},
+    {"id": "o-que-acontece-quando-morro", "texto": "O que acontece quando eu morro?"},
+    {"id": "de-onde-veio-o-mundo", "texto": "De onde veio o mundo?"},
+    {"id": "como-viver-bem", "texto": "Como viver bem?"},
+    {"id": "como-viver-junto", "texto": "Como viver junto?"},
+    {"id": "por-que-existe-o-mal", "texto": "Por que existe o mal?"},
+    {"id": "quem-sou-eu", "texto": "Quem sou eu?"},
+    {"id": "o-que-e-belo", "texto": "O que é belo?"},
+    {"id": "como-sei-que-sei", "texto": "Como sei que sei?"},
+    {"id": "como-falar-do-indizivel", "texto": "Como falar do que não se diz?"}
+  ],
+  "tracos": {
+    "cheia": "linha cheia",
+    "cheia-dupla": "linha cheia com seta dupla",
+    "pontilhada": "linha pontilhada",
+    "tracejada": "linha tracejada",
+    "tracejada-fina": "linha tracejada fina"
+  },
+  "tipos_conexao": {
+    "mestre": {"nome": "ensinou diretamente", "traco": "cheia"},
+    "influencia": {"nome": "leu, ouviu, herdou", "traco": "cheia"},
+    "reacao": {"nome": "nasceu contra", "traco": "cheia-dupla"},
+    "fusao": {"nome": "duas coisas viraram uma terceira", "traco": "cheia"},
+    "traducao": {"nome": "passou de uma língua para outra", "traco": "pontilhada"},
+    "mesma-pergunta": {"nome": "mesma pergunta, sem contato provado", "traco": "tracejada", "sem_contato": true},
+    "contemporaneos": {"nome": "viveram ao mesmo tempo, sem se conhecer", "traco": "tracejada", "sem_contato": true},
+    "mesmo-lugar": {"nome": "mesmo chão, eras diferentes", "traco": "tracejada"},
+    "rota": {"nome": "viajou por comércio, migração, conquista ou cativeiro", "traco": "pontilhada"},
+    "tecnica": {"nome": "uma invenção tornou a outra possível", "traco": "cheia"},
+    "palavra": {"nome": "uma palavra que atravessou", "traco": "pontilhada"},
+    "forma": {"nome": "parecido no desenho, sem parentesco provado", "traco": "tracejada-fina", "sem_contato": true},
+    "lente": {"nome": "uma teoria que explica (ou que o nó desafia)", "traco": "tracejada"},
+    "releitura": {"nome": "alguém muito depois reinventou", "traco": "cheia-dupla"},
+    "choque": {"nome": "um acontecimento que mudou a arte e a ideia", "traco": "cheia-dupla"}
+  },
+  "bases_conexao": {
+    "documentada": "história documentada, com fonte",
+    "leitura": "leitura do Aprendiz"
+  },
+  "lentes": [
+    {"id": "tradicao", "nome": "A tradição sobre si"},
+    {"id": "historia", "nome": "História"},
+    {"id": "antropologia", "nome": "Antropologia"},
+    {"id": "sociologia", "nome": "Sociologia"},
+    {"id": "ecologia", "nome": "Ecologia e economia"},
+    {"id": "cognitiva", "nome": "Ciência cognitiva"}
+  ],
+  "graus": {
+    "alta": {"rotulo": "", "sobre": "a fonte confirma o que está escrito"},
+    "media": {"rotulo": "conferido em parte", "sobre": "a ressalva diz o que ficou de fora"},
+    "baixa": {"rotulo": "de memória, sem fonte conferida", "sobre": "é o que os manuais dizem, mas não foi visto numa fonte"}
+  },
+  "tipos_afirmacao": {
+    "fato": {"nome": "fato"},
+    "leitura": {"nome": "leitura", "prefixo": "Na leitura de"},
+    "tradicao": {"nome": "o que a tradição conta", "prefixo": "A tradição conta que"},
+    "disputa": {"nome": "o que se discute", "prefixo": "Aqui há discussão"}
+  },
+  "tipos_no": {
+    "pessoa": "pessoa", "tradicao": "tradição", "escola": "escola ou grupo", "periodo": "período ou estilo", "obra": "obra",
+    "escrita": "escrita", "lingua": "língua", "evento": "acontecimento", "lugar": "lugar", "rota": "rota", "lente": "teoria"
+  },
+  "tipos_sessao": {
+    "porta": "A porta", "chao": "O chão", "ideia": "Ideia", "casa": "Lição de casa", "debate": "Debate", "mao": "Mão na massa", "fios": "Fios"
+  },
+  "jogos": {
+    "aposta": "Aposta antes de ver",
+    "imagine": "Imagine-se em",
+    "escreva": "Escreva como",
+    "cartas": "Cartas entre mundos",
+    "desenhe": "Desenhe"
+  },
+  "tipos_cartao": {
+    "pergunta": "pergunta",
+    "conexao": "conexão",
+    "onde": "onde e quando",
+    "principio": "princípio e objeção",
+    "sua-resposta": "a sua resposta antiga"
+  },
+  "vozes": {"de_dentro": "voz de dentro", "de_fora": "voz de fora", "neutra": "neutra"},
+  "cenas": ["tocha", "boi-vira-a", "cinco-vozes", "caverna", "tres-janelas", "palavra-viaja", "correntes", "tres-raizes", "potencia"],
+  "pecas_genericas": ["mapa-mundo", "linha-local", "rede", "regua", "lentes", "dois-lados", "arvore", "passo-a-passo"]
+}

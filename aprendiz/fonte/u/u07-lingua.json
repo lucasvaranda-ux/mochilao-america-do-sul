@@ -1,0 +1,893 @@
+{
+ "v": 1,
+ "id": "u07-lingua",
+ "n": 7,
+ "volta": 1,
+ "estado": "pronta",
+ "titulo": "A língua que ninguém decidiu",
+ "curto": "A língua",
+ "pergunta": "Em que dia o latim virou português?",
+ "resumo": "Da família de línguas que William Jones viu em 1786 às palavras árabes, tupis, quimbundas e iorubás que o português do Brasil carrega, e à língua geral que uma lei mandou calar.",
+ "dominio": "letras",
+ "dominios2": [
+  "historia",
+  "terra"
+ ],
+ "ancora": {
+  "no": "indo-europeu",
+  "lugar": "da estepe a Roma, à Galiza e ao Brasil",
+  "ano": 1786,
+  "quando_txt": "1786, quando a família foi notada"
+ },
+ "nos": [
+  "indo-europeu",
+  "sanscrito-panini",
+  "latim-romances",
+  "galego-portugues",
+  "arabe-traducoes",
+  "tupi-lingua-geral",
+  "expansao-banto",
+  "portugues-brasileiro"
+ ],
+ "enquanto_isso": [
+  {
+   "no": "escrita-maia-quipu",
+   "texto": "Do outro lado do oceano, enquanto o latim falado ia virando romance, escribas maias escreviam com glifos, uma escrita inventada do zero nas Américas."
+  },
+  {
+   "no": "oralidade-africana",
+   "texto": "Na África ocidental, saber e história passavam de boca em boca, guardados de cor por especialistas da palavra, como os versos de Ifá."
+  }
+ ],
+ "revisao_externa": null,
+ "sessoes": [
+  {
+   "id": "s1",
+   "tipo": "porta",
+   "titulo": "A porta",
+   "minutos": 20,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u07-testamento-afonso-ii"
+    },
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Em que dia o latim virou português?",
+     "texto": [
+      "Em nenhum. Não houve um dia em que alguém acordou falando português. O latim falado na península foi mudando de boca em boca, por séculos, até que ninguém mais o chamasse de latim.",
+      "E a língua não parou de mudar. No Brasil, ela recebeu palavras do árabe, que já tinham vindo com ela de Portugal, e do tupi, do quimbundo e do iorubá, que chegaram aqui.",
+      "Esta unidade segue palavras de viagem. Cada uma que você diz carrega um mapa."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "aposta",
+     "id": "ap1",
+     "pergunta": "Em que dia você acha que o latim virou português? E quem decidiu?",
+     "dica": "Duas linhas bastam. A sua aposta volta no fim da unidade e daqui a um ano."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tipo": "chao",
+   "titulo": "Uma família espalhada",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "enquanto"
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Um discurso em Calcutá",
+     "texto": [
+      "Em 2 de fevereiro de 1786, em Calcutá, William Jones leu um discurso sobre os hindus e falou do sânscrito, a língua antiga da Índia.",
+      "Jones disse que o sânscrito, o grego e o latim se parecem demais para ser acaso, nas raízes dos verbos e nas formas da gramática. Para ele, as três nasceram de uma fonte comum, que talvez já não exista. E talvez também o gótico, o celta e o persa antigo.",
+      "O português vem do latim. Então, pela ideia de Jones, é parente distante do sânscrito, do grego, do gótico e do persa antigo."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ],
+     "margem": {
+      "fios": [
+       "c-u07-jones-familia"
+      ]
+     }
+    },
+    {
+     "t": "peca",
+     "peca": "arvore",
+     "args": {
+      "titulo": "A família de Jones",
+      "raiz": {
+       "nome": "uma fonte comum, que talvez já não exista",
+       "nota": "Assim William Jones chamou, em 1786, a origem comum do sânscrito, do grego e do latim. É a família que hoje se chama indo-europeia.",
+       "no": "indo-europeu",
+       "filhos": [
+        {
+         "nome": "sânscrito",
+         "no": "sanscrito-panini"
+        },
+        {
+         "nome": "grego"
+        },
+        {
+         "nome": "latim",
+         "no": "latim-romances",
+         "filhos": [
+          {
+           "nome": "português",
+           "no": "portugues-brasileiro"
+          }
+         ]
+        },
+        {
+         "nome": "gótico"
+        },
+        {
+         "nome": "celta"
+        },
+        {
+         "nome": "persa antigo"
+        }
+       ]
+      },
+      "destaque": [
+       "latim",
+       "português"
+      ],
+      "fonte": "s1"
+     },
+     "descricao": "Uma árvore de família com a raiz chamada uma fonte comum, que talvez já não exista, como disse William Jones em 1786. Dela saem seis ramos: sânscrito, grego, latim, gótico, celta e persa antigo. Do latim sai o português, que começa aceso."
+    },
+    {
+     "t": "citacao",
+     "texto": "A língua sânscrita, seja qual for a sua antiguidade, tem uma estrutura maravilhosa: mais perfeita que o grego, mais rica que o latim e mais refinada que os dois; e, no entanto, tão parecida com ambos, nas raízes dos verbos e nas formas da gramática, que não poderia ser obra do acaso.",
+     "obra": "The Third Anniversary Discourse, on the Hindus",
+     "onde": "Asiatick Researches, volume 1, discurso lido em 2 de fevereiro de 1786",
+     "autor": "William Jones",
+     "tradutor": "tradução nossa, do inglês",
+     "fonte": "s1"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tipo": "ideia",
+   "titulo": "Não houve um dia",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Palavra por palavra",
+     "texto": [
+      "Abra um dicionário etimológico e o latim aparece por baixo de quase tudo. Em Adolpho Coelho, de 1890: noite vem de nox, mãe vem de mater.",
+      "Por volta de 1300, essa língua já tinha poesia própria. O rei Dom Dinis escrevia cantigas de amigo, em que uma moça pergunta pelo amigo que foi embora."
+     ],
+     "afirma": [
+      "f3",
+      "f14"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Ai flores, ai flores do verde pino, se sabedes novas do meu amigo! Ai Deus, e u é?",
+     "obra": "Cancioneiro d'el Rei Dom Denis",
+     "onde": "cantiga XCII, versos 1 a 3",
+     "autor": "Dom Dinis",
+     "fonte": "s9"
+    },
+    {
+     "t": "peca",
+     "peca": "palavra-viaja",
+     "args": {
+      "titulo": "Seis palavras de viagem",
+      "palavras": [
+       {
+        "palavra": "açúcar",
+        "paradas": [
+         {
+          "forma": "çarkara",
+          "lingua": "sânscrito",
+          "lugar": "norte da Índia",
+          "lat": 25.3,
+          "lon": 83.0
+         },
+         {
+          "forma": "chakara",
+          "lingua": "persa",
+          "lugar": "Pérsia",
+          "lat": 32.6,
+          "lon": 51.7
+         },
+         {
+          "forma": "as-sukkar",
+          "lingua": "árabe",
+          "lugar": "Bagdá",
+          "lat": 33.3,
+          "lon": 44.4
+         },
+         {
+          "forma": "açúcar",
+          "lingua": "português",
+          "lugar": "Lisboa",
+          "lat": 38.72,
+          "lon": -9.14
+         }
+        ],
+        "nota": "Do persa, a palavra também foi ao latim, saccharum. Os lugares no mapa só situam as línguas.",
+        "fonte": "s2"
+       },
+       {
+        "palavra": "arroz",
+        "paradas": [
+         {
+          "forma": "oryza",
+          "lingua": "grego",
+          "lugar": "Atenas",
+          "lat": 37.98,
+          "lon": 23.73
+         },
+         {
+          "forma": "arrozz",
+          "lingua": "árabe",
+          "lugar": "Córdoba",
+          "lat": 37.88,
+          "lon": -4.78
+         },
+         {
+          "forma": "arroz",
+          "lingua": "português",
+          "lugar": "Lisboa",
+          "lat": 38.72,
+          "lon": -9.14
+         }
+        ],
+        "nota": "O dicionário dá o árabe arrozz e liga a palavra ao grego oryza. Os lugares no mapa só situam as línguas.",
+        "fonte": "s2"
+       },
+       {
+        "palavra": "noite",
+        "paradas": [
+         {
+          "forma": "nox",
+          "lingua": "latim",
+          "lugar": "Roma",
+          "lat": 41.9,
+          "lon": 12.5
+         },
+         {
+          "forma": "noite",
+          "lingua": "português",
+          "lugar": "Lisboa",
+          "lat": 38.72,
+          "lon": -9.14
+         }
+        ],
+        "nota": "O dicionário dá a forma nox; não há um dia em que uma virou a outra.",
+        "fonte": "s3"
+       },
+       {
+        "palavra": "oxalá",
+        "paradas": [
+         {
+          "forma": "in châ'llah",
+          "lingua": "árabe",
+          "lugar": "Córdoba",
+          "lat": 37.88,
+          "lon": -4.78
+         },
+         {
+          "forma": "oxalá",
+          "lingua": "português",
+          "lugar": "Lisboa",
+          "lat": 38.72,
+          "lon": -9.14
+         }
+        ],
+        "nota": "Quer dizer se Deus quiser.",
+        "fonte": "s3"
+       },
+       {
+        "palavra": "moleque",
+        "paradas": [
+         {
+          "forma": "muleke",
+          "lingua": "quimbundo",
+          "lugar": "Angola",
+          "lat": -8.84,
+          "lon": 13.23
+         },
+         {
+          "forma": "moleque",
+          "lingua": "português do Brasil",
+          "lugar": "Rio de Janeiro",
+          "lat": -22.91,
+          "lon": -43.17
+         }
+        ],
+        "nota": "Em quimbundo, rapaz. O dicionário de 1890 chama a língua de bundo, nome antigo do quimbundo.",
+        "fonte": "s3"
+       },
+       {
+        "palavra": "tapioca",
+        "paradas": [
+         {
+          "forma": "typioca",
+          "lingua": "tupi",
+          "lugar": "costa do Brasil",
+          "lat": -23.0,
+          "lon": -44.5
+         },
+         {
+          "forma": "tapioca",
+          "lingua": "português do Brasil",
+          "lugar": "São Paulo",
+          "lat": -23.55,
+          "lon": -46.63
+         }
+        ],
+        "nota": "O que assenta do suco espremido da mandioca, segundo Theodoro Sampaio.",
+        "fonte": "s6"
+       }
+      ]
+     },
+     "descricao": "Um mapa por onde viajam seis palavras. Açúcar sai do sânscrito, passa pelo persa e pelo árabe e chega ao português. Arroz vem do grego pelo árabe. Noite vem do latim nox. Oxalá vem do árabe in châ'llah. Moleque vem do quimbundo, de Angola. Tapioca vem do tupi. Cada forma vem de um dicionário etimológico ou de um estudioso da língua tupi, citado na unidade."
+    },
+    {
+     "t": "video",
+     "video": "v-u07-galindo-ufpr"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j1",
+     "conexao": "c-u07-acucar-caminho"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tipo": "ideia",
+   "titulo": "O árabe dentro do português",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u07-corao-andaluz"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Al, al, al",
+     "texto": [
+      "Este Corão foi copiado na Espanha, em árabe, por volta do século 13. A língua que virou o português guardou muitas palavras árabes. Repare no começo delas: alface, azeite, álgebra, algodão, arroz. Al é o artigo árabe, como o nosso o.",
+      "Açúcar fez a viagem mais longa: saiu do sânscrito, passou pelo prácrito, pelo persa e pelo árabe antes de chegar ao português. E oxalá, que a gente diz sem pensar, é in châ'llah: se Deus quiser."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-u07-oxala-duas"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tipo": "ideia",
+   "titulo": "Tupi, quimbundo e iorubá",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Sem fé, sem lei, sem rei?",
+     "texto": [
+      "O padre José de Anchieta escreveu a gramática da língua mais falada na costa do Brasil. No primeiro capítulo, anota que ela não tinha, entre outras, as letras f, l e z, nem r dobrado.",
+      "Cronistas fizeram disso um preconceito: diziam que os tupis não tinham fé, nem lei, nem rei, porque não tinham as letras. Em 1901, Theodoro Sampaio lembrou a frase e afirmou que os tupis tinham a sua mitologia.",
+      "Os primeiros colonizadores, diz o próprio Diretório dos Índios, espalharam o uso da língua que chamaram de geral. Em 1757, o Diretório chamou isso de invenção abominável e diabólica e mandou ensinar só português nas povoações. Mesmo assim, ela ficou nos nomes: Ipanema, água ruim; Curitiba, pinhal; e na cozinha, como a tapioca."
+     ],
+     "afirma": [
+      "f9",
+      "f10",
+      "f11",
+      "f12"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u07-mandioca-rugendas"
+    },
+    {
+     "t": "video",
+     "video": "v-u07-nheengatu-usp"
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Angola e Lagos na boca do Brasil",
+     "texto": [
+      "Do outro lado do Atlântico vieram outras palavras. Moleque vem do quimbundo, a língua de Angola, onde muleke quer dizer rapaz. Em quimbundo, feira é kitanda, e o filho mais novo é kasule.",
+      "Na Bahia de 1896, havia quem tivesse ido a Lagos aprender a ler e a escrever em iorubá, a língua dos orixás. O português do Brasil é feito também dessas viagens."
+     ],
+     "afirma": [
+      "f7",
+      "f8",
+      "f13",
+      "f15"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u07-caixa-kongo"
+    },
+    {
+     "t": "video",
+     "video": "v-u07-yeda-museu"
+    },
+    {
+     "t": "jogo",
+     "jogo": "imagine",
+     "id": "j2",
+     "texto": "Pará, 1760. Você tem 10 anos e mora numa aldeia virada povoação. Em casa, todos falam a língua geral. Na escola nova, o mestre diz que agora só se fala português. Você ouve a sua avó cantar baixinho, à noite, na língua proibida.",
+     "decisao": "Você aprende a cantiga da avó escondido ou deixa a língua de casa para trás?"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tipo": "casa",
+   "titulo": "Lição de casa",
+   "blocos": [
+    {
+     "t": "filme",
+     "filme": "f-u07-hans-staden"
+    },
+    {
+     "t": "filme",
+     "filme": "f-u07-desmundo"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u07-latim-em-po"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u07-cancioneiro"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u07-diretorio"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u07-falares"
+    },
+    {
+     "t": "debate",
+     "debate": "d1"
+    },
+    {
+     "t": "debate",
+     "debate": "d2"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tipo": "mao",
+   "titulo": "Mão na massa",
+   "blocos": [
+    {
+     "t": "exercicio",
+     "id": "x1",
+     "titulo": "Dez palavras do seu dia",
+     "texto": "Anote dez palavras que você disse hoje. Para cada uma, aposte a origem antes de abrir qualquer dicionário: latim, árabe, tupi, uma língua africana, outra? Depois confira num dicionário etimológico e marque quantas você acertou. Qual delas fez a viagem mais longa?"
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "j3",
+     "texto": "Escreva um bilhete de cinco linhas usando o máximo de palavras que apareceram nesta unidade e que vieram do tupi, do quimbundo ou do árabe: tapioca, moleque, açúcar, alface, arroz, oxalá. Leia em voz alta. Soa estrangeiro?"
+    },
+    {
+     "t": "jogo",
+     "jogo": "desenhe",
+     "id": "j4",
+     "texto": "Desenhe a árvore da sua família de palavras: escolha uma palavra de que você gosta, ponha-a na copa e desenhe nas raízes as formas antigas que você descobrir num dicionário."
+    },
+    {
+     "t": "fios"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Em 2 de fevereiro de 1786, em Calcutá, William Jones disse que o sânscrito, o grego e o latim se parecem demais, nas raízes dos verbos e nas formas da gramática, para ser acaso. Para ele, as três línguas nasceram de uma fonte comum, que talvez já não exista.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "No mesmo discurso, Jones achou razões, menos fortes, para pôr na mesma família o gótico, o celta e o persa antigo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Num dicionário etimológico de 1890, noite vem do latim nox, e mãe, do latim mater.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Açúcar vem do árabe as-sukkar, que veio do persa, que veio do prácrito, que veio do sânscrito çarkara. Do persa, a mesma palavra foi ao latim, saccharum, e ao grego, sákkharon.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Do árabe vieram alface (al-khass), azeite (az-zeit), álgebra (al-djebr, que quer dizer redução), algodão (al-kotõn) e arroz (arrozz, o artigo al com rozz, palavra que o dicionário liga ao grego oryza).",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Oxalá, a interjeição, vem do árabe in châ'llah: se Deus quiser.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Moleque, diz o dicionário de 1890, vem de muleke, que quer dizer rapaz no bundo, a língua de Angola. Bundo, ou bunda, era o nome que os portugueses davam ao quimbundo.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "O verbete está no dicionário de Adolpho Coelho, que chama a língua de bundo; que bundo é o mesmo que quimbundo está na gramática de Héli Chatelain, de 1888 (fonte s11).",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Num dicionário de português e quimbundo de 1903, feira se diz kitanda, e o filho caçula, o último, se diz kasule.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Na gramática do padre José de Anchieta, a língua mais falada na costa do Brasil não tinha, entre outras, as letras f, l e z, nem r dobrado. Ele anota um jeito de pronunciar os verbos que valia dos potiguaras da Paraíba aos tamoios do Rio de Janeiro.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Lido na edição fac-similar de 1874; uma das letras da lista ficou ilegível na cópia digitalizada, e a data da primeira edição, 1595, não foi vista numa fonte aberta.",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Theodoro Sampaio contou, em 1901, que os primeiros cronistas diziam que os tupis não tinham fé, nem lei, nem rei, porque na língua deles não havia as letras f, l e r. Ele mesmo afirmou que os tupis tinham a sua mitologia.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "O Diretório dos Índios, assinado no Pará em 1757 e impresso em Lisboa em 1758, diz que os primeiros colonizadores espalharam o uso da língua que chamaram de geral, e chama isso de invenção verdadeiramente abominável e diabólica. Mandou que nas povoações só se usasse o português, inclusive nas escolas.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Segundo Theodoro Sampaio, Ipanema quer dizer água ruim, Curitiba quer dizer pinhal, e tapioca vem de typioca, o resíduo que assenta do suco espremido da mandioca.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f13",
+   "tipo": "fato",
+   "texto": "Em 1896, havia na Bahia negros que tinham aprendido em Lagos a ler e a escrever em iorubá, e a língua iorubá servia ao culto dos orixás, contou Nina Rodrigues.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f14",
+   "tipo": "fato",
+   "texto": "Uma das cantigas de amigo do rei Dom Dinis, que reinou em Portugal entre os séculos 13 e 14, começa assim: Ai flores, ai flores do verde pino, se sabedes novas do meu amigo!",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "O texto da cantiga foi lido na edição de 1892; as datas do reinado de Dom Dinis vêm do catálogo da edição, que dá 1261 e 1325 como nascimento e morte.",
+   "de_quem": "",
+   "conferido_em": "2026-12-06"
+  },
+  {
+   "id": "f15",
+   "tipo": "leitura",
+   "texto": "Arthur Ramos descreveu os bantos como povos diversos, unidos sobretudo pela língua: falam línguas com traços comuns, como nomes divididos em classes marcadas por prefixos.",
+   "fonte": "s10",
+   "certeza": "media",
+   "ressalva": "É a descrição de 1937, com termos da época; estudos de linguística mais novos não foram abertos.",
+   "de_quem": "Arthur Ramos, 1937",
+   "conferido_em": "2026-12-06"
+  }
+ ],
+ "lentes": [],
+ "principios": [
+  {
+   "id": "p1",
+   "texto": "Ninguém decide sozinho quando uma língua vira outra: a mudança é feita por todos e por ninguém.",
+   "origem": "O latim que virou português palavra por palavra, sem dia marcado, como mostram os dicionários etimológicos.",
+   "objecao": "Leis e escolas também decidem: o Diretório de 1757 mandou trocar a língua geral pelo português, e em boa parte conseguiu."
+  },
+  {
+   "id": "p2",
+   "texto": "Toda palavra é um fóssil de um encontro.",
+   "origem": "Açúcar, alface, moleque, tapioca: cada uma guarda a passagem de um povo por outro.",
+   "objecao": "Semelhança engana: oxalá, do árabe, e Oxalá, o orixá, soam igual, mas para Arthur Ramos o nome do orixá vem de Orixalá, o grande orixá."
+  }
+ ],
+ "debates": [
+  {
+   "id": "d1",
+   "filme": "f-u07-hans-staden",
+   "antes": "Como é ouvir uma história do Brasil numa língua que você não entende?",
+   "depois": [
+    "Que línguas se falam no filme, e quem fala cada uma?",
+    "O filme mostra os tupis pelos olhos de quem: deles mesmos ou do alemão que escreveu as memórias?",
+    "Que palavra tupi você usa todo dia sem pensar de onde veio?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Falar tupi devolve a voz",
+     "argumento": "Ouvir a língua no lugar da tradução lembra que o Brasil teve outro idioma antes do português, e que ele era de gente, não de cenário."
+    },
+    {
+     "titulo": "A voz ainda é do europeu",
+     "argumento": "O filme parte do livro de um europeu prisioneiro. A língua muda, mas quem conta e quem escolhe o que é estranho continua sendo o de fora."
+    }
+   ],
+   "principio": "p2"
+  },
+  {
+   "id": "d2",
+   "filme": "f-u07-desmundo",
+   "antes": "Um português antigo num filme aproxima ou afasta o passado?",
+   "depois": [
+    "Que português se fala no filme, e o que a legenda faz por quem assiste?",
+    "Ouvir uma língua estranha muda o que você sente pelas personagens?",
+    "Que palavra da sua avó já soa antiga para você?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Estranhar ensina",
+     "argumento": "Quando a língua soa estranha, a gente percebe que o passado era outro mundo, e não o presente com roupa de época."
+    },
+    {
+     "titulo": "A língua antiga vira enfeite",
+     "argumento": "Ninguém sabe ao certo como se falava. Um português antigo inventado pode dar ar de verdade a uma reconstrução."
+    }
+   ],
+   "principio": "p1"
+  }
+ ],
+ "eixos": {
+  "divino": "Oxalá quer dizer se Deus quiser, em árabe. Oxalá também é um orixá, e para Arthur Ramos esse nome vem de outro lugar: Orixalá, o grande orixá.",
+  "morte": "Línguas também morrem: o Diretório de 1757 mandou calar a língua geral nas povoações.",
+  "poder": "Quem manda escolhe a língua da escola, mas não consegue mandar na boca de todo mundo.",
+  "beleza": "Um rei de Portugal escrevia cantigas de amigo na língua que viraria o português.",
+  "palavra": "Cada palavra guarda o caminho que fez: do sânscrito ao açúcar, do quimbundo ao moleque, do tupi à tapioca."
+ },
+ "cartoes": [
+  {
+   "id": "k1",
+   "tipo": "pergunta",
+   "frente": "Que três línguas William Jones disse, em 1786, que vinham de uma fonte comum?",
+   "verso": "O sânscrito, o grego e o latim; e talvez o gótico, o celta e o persa antigo."
+  },
+  {
+   "id": "k2",
+   "tipo": "pergunta",
+   "frente": "Por que línguas passou a palavra açúcar até chegar ao português?",
+   "verso": "Sânscrito, prácrito, persa e árabe."
+  },
+  {
+   "id": "k3",
+   "tipo": "onde",
+   "frente": "Onde se escreveram as cantigas de amigo de Dom Dinis?",
+   "no": "galego-portugues"
+  },
+  {
+   "id": "k4",
+   "tipo": "pergunta",
+   "frente": "O que o Diretório dos Índios mandou fazer com a língua geral?",
+   "verso": "Proibi-la nas povoações e nas escolas e pôr o português no lugar. Chamou o uso dela de invenção abominável e diabólica.",
+   "img": "i-u07-mandioca-rugendas"
+  },
+  {
+   "id": "k5",
+   "tipo": "pergunta",
+   "frente": "De que língua vem moleque, e o que quer dizer lá?",
+   "verso": "Do quimbundo, de Angola: rapaz."
+  },
+  {
+   "id": "k6",
+   "tipo": "conexao",
+   "conexao": "c-u07-acucar-caminho"
+  },
+  {
+   "id": "k7",
+   "tipo": "principio",
+   "principio": "p1"
+  },
+  {
+   "id": "k8",
+   "tipo": "pergunta",
+   "frente": "O que quer dizer Ipanema, segundo Theodoro Sampaio?",
+   "verso": "Água ruim."
+  },
+  {
+   "id": "k9",
+   "tipo": "sua-resposta",
+   "aposta": "ap1",
+   "dias": [
+    21,
+    365
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "William Jones, The Third Anniversary Discourse, on the Hindus, lido em 2 de fevereiro de 1786; em Asiatick Researches, volume 1 (Calcutá, 1788)",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.gov.ignca.25079",
+   "autor": "William Jones",
+   "ano": 1786,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s2",
+   "titulo": "F. Adolpho Coelho, Diccionario manual etymologico da lingua portugueza (Lisboa, 1890), parte I, letras A a E",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/I.ADOLFOCOELHODICCIONARIOMANUALETYMOLOGICODALINGUAPORTUGUEZALETRASAE",
+   "autor": "F. Adolpho Coelho",
+   "ano": 1890,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s3",
+   "titulo": "F. Adolpho Coelho, Diccionario manual etymologico da lingua portugueza (Lisboa, 1890), parte II, letras F a Z",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/II.ADOLFOCOELHODICCIONARIOMANUALETYMOLOGICODALINGUAPORTUGUEZALETRASFZ",
+   "autor": "F. Adolpho Coelho",
+   "ano": 1890,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s4",
+   "titulo": "J. Pereira do Nascimento, Diccionario portuguez-kimbundu (Huíla, 1903), verbetes Feira e Filho",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/diccionarioport00nascgoog",
+   "autor": "J. Pereira do Nascimento",
+   "ano": 1903,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s5",
+   "titulo": "José de Anchieta, Arte de grammatica da lingua mais usada na costa do Brasil, edição fac-similar de Julius Platzmann (Leipzig, 1874), capítulo I",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/artedegrammatica00anch",
+   "autor": "José de Anchieta",
+   "ano": 1595,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s6",
+   "titulo": "Theodoro Sampaio, O tupi na geographia nacional (São Paulo, 1901)",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/otupnageographi00sampgoog",
+   "autor": "Theodoro Sampaio",
+   "ano": 1901,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s7",
+   "titulo": "Directorio que se deve observar nas povoaçoens dos indios do Pará, e Maranhaõ (Lisboa, 1758), parágrafos 6 a 8",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/directorioquesed00port",
+   "ano": 1758,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s8",
+   "titulo": "Raimundo Nina Rodrigues, O animismo fetichista dos negros baianos (1896; edição de 1935)",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/animismofetichista",
+   "autor": "Raimundo Nina Rodrigues",
+   "ano": 1896,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s9",
+   "titulo": "Cancioneiro d'el Rei Dom Denis, edição de Henry R. Lang (Halle, 1892), cantiga XCII",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cancioneirodelre00diniuoft",
+   "autor": "Dom Dinis",
+   "ano": 1892,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s10",
+   "titulo": "Arthur Ramos, As culturas negras no Novo Mundo (1937; edição de 1946), capítulo sobre os povos africanos",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/asculturasnegrasnonovomundo",
+   "autor": "Arthur Ramos",
+   "ano": 1946,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s11",
+   "titulo": "Héli Chatelain, Kimbundu grammar: grammatica elementar do kimbundu ou lingua de Angola (Genebra, 1888 e 1889), introdução",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/kimbundugrammar00chatgoog",
+   "autor": "Héli Chatelain",
+   "ano": 1888,
+   "visto_em": "2026-12-06"
+  }
+ ]
+}

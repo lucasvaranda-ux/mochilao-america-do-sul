@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "Aprendiz",
+  "short_name": "Aprendiz",
+  "description": "Filosofia, fé, arte, história e línguas no mesmo mapa: uma trilha para seguir e um atlas para brincar.",
+  "lang": "pt-BR",
+  "start_url": "/#/trilha",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f2e8",
+  "theme_color": "#f7f2e8",
+  "icons": [
+    {
+      "src": "/aprendiz/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/aprendiz/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/aprendiz/icone-mask-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/aprendiz/icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

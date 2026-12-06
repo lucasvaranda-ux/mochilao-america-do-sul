@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>Banco de prova das peças</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/aprendiz/aprendiz.css">
+<link rel="stylesheet" href="/aprendiz/css/d.css">
+</head>
+<body class="banco">
+<!-- Banco de prova das peças do Aprendiz (frente D).
+     /aprendiz/pecas/teste.html?p=<peça>[&tema=claro|escuro][&reduzido=1][&vazio=1][&u=<unidade>]
+       p        = nome da peça (sem p: a lista de todas)
+       tema     = força o tema (sem ele: o do sistema)
+       reduzido = 1 faz a peça nascer como com movimento reduzido (U.reduz = true)
+       vazio    = 1 monta a peça sem args (ela deve mostrar o desenho sem dados ou sumir)
+       u        = id de uma unidade de verdade: usa os args do primeiro bloco dessa peça na unidade
+     Sem u, os args são EXEMPLOS (aprendiz/pecas/teste/banco.js): servem só para testar o desenho e não são conteúdo conferido. -->
+<a class="pula" href="#palco">Pular para a peça</a>
+<header class="banco-topo">
+  <div class="miolo">
+    <p class="banco-k">Aprendiz · banco de prova das peças</p>
+    <h1 id="banco-tit">Peças</h1>
+    <p class="banco-aviso" id="banco-aviso" hidden></p>
+    <nav class="banco-nav" id="banco-nav" aria-label="Escolher a peça"></nav>
+  </div>
+</header>
+<main id="palco" class="banco-palco">
+  <div class="miolo">
+    <div id="p"></div>
+    <div id="banco-extra"></div>
+  </div>
+</main>
+<div id="ao-vivo" class="so-leitor" aria-live="polite"></div>
+<script src="/aprendiz/base.js"></script>
+<script src="/aprendiz/pecas/teste/banco.js"></script>
+</body>
+</html>

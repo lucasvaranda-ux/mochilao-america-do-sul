@@ -2,6 +2,7 @@
 // Whatch (whatch.madeinbr.app e os endereços de teste) → /telas; Inv (inv.madeinbr.app) → /inv;
 // Estudos (estudos.madeinbr.app) → /estudos (estante particular: a página é só a porta, o conteúdo é cifrado).
 // Egito (egito.madeinbr.app) → /egito (estudo público, de hoje para trás).
+// Aprendiz (aprendiz.madeinbr.app) → /aprendiz (trilha e atlas de estudos; troca também o manifesto, que no endereço próprio começa em "/").
 // A regra de reescrita do vercel.json não basta: na raiz, o index.html do mochilão vence. Aqui roda antes dos arquivos.
 // O HTML sai com o título, a descrição e a imagem do app já no código, para a prévia do link (WhatsApp, iMessage),
 // que não roda o JavaScript da página. Nos outros endereços (mochilao.madeinbr.app), não faz nada.
@@ -34,6 +35,18 @@ const APPS = [
     desc: 'O Egito lido como se escava: de 2026 até antes de existir o Nilo, camada por camada, com fotos, mapas e fontes.',
     icone: '/egito/icone.svg', apple: '/egito/icone-180.png', og: '/egito/og.jpg',
     cab: { 'x-robots-tag': 'noindex' }
+  },
+  {
+    re: /^aprendiz(\.|-|$)/, path: '/aprendiz', interno: 'x-aprendiz-interno',
+    titulo: 'Aprendiz',
+    desc: 'Filosofia, fé, arte, história e línguas no mesmo mapa: uma trilha para seguir e um atlas para brincar.',
+    icone: '/aprendiz/icone.svg', apple: '/aprendiz/icone-180.png', og: '/aprendiz/og.jpg',
+    manifest: '/aprendiz/manifest-app.webmanifest',
+    // a mesma política do <meta> de aprendiz.html, mais a que impede embutir (frame-ancestors só vale no cabeçalho)
+    cab: {
+      'x-robots-tag': 'noindex', 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'x-frame-options': 'DENY',
+      'content-security-policy': "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
+    }
   }
 ];
 
@@ -54,7 +67,8 @@ export default async function middleware(request) {
       .replace(/<meta name="description"[^>]*>/, '')
       .replace(/<title>[^<]*<\/title>/, `<title>${A.titulo}</title>${meta}`)
       .replace(/<link rel="icon"[^>]*>/, `<link rel="icon" type="image/svg+xml" href="${A.icone}">`)
-      .replace(/<link rel="apple-touch-icon" href="[^"]*">/, `<link rel="apple-touch-icon" href="${A.apple}">`);
+      .replace(/<link rel="apple-touch-icon" href="[^"]*">/, `<link rel="apple-touch-icon" href="${A.apple}">`)
+      .replace(/<link rel="manifest" href="[^"]*">/, m => A.manifest ? `<link rel="manifest" href="${A.manifest}">` : m);
     return new Response(html, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=0, must-revalidate', ...(A.cab || {}) } });
   } catch {
     // se a busca falhar, o app abre do mesmo jeito (sem a prévia certa)

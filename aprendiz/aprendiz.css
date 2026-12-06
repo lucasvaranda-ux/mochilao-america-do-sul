@@ -1,0 +1,189 @@
+/* Aprendiz: fundação do estilo (frente A). Só tokens, base e utilidades.
+   O layout de cada modo mora em aprendiz/css/b.css, c.css e d.css (uma frente por arquivo).
+
+   Dois eixos de cor:
+   - tema da pessoa: claro "papel" e escuro "noite" (Sistema · Claro · Escuro). <html data-theme="light|dark"> força um tema.
+   - domínio do conteúdo: --d-<domínio>; num bloco com data-dominio="<id>", --acento vira a cor do domínio.
+   - era: --e-<era> é um tom de fundo suave; num bloco com data-era="<id>", --era vira esse tom.
+
+   As peças (aprendiz/pecas/*.js) usam SÓ estas variáveis:
+   --fundo --s1 --s2 --tinta --tinta2 --linha --acento --acento2 --sobre-acento --era
+   e, para comparar domínios na mesma tela, --d-fe --d-filosofia --d-arte --d-historia --d-letras --d-terra --d-lente.
+
+   As 7 cores de domínio passaram, em 06/12/2026, no validador da skill dataviz na ordem dos domínios
+   (claro: daltonismo ΔE 8,6 ou mais entre vizinhas, visão normal 16,3; escuro, depois de baixar fé, história e lentes
+   para a faixa de luminosidade do tema (OKLCH L 0,665): daltonismo 7,1 entre Terra e Lentes, aviso aceito porque o glifo
+   vai sempre junto, visão normal 15,6), com texto 4,5:1 ou mais
+   sobre fundo, s1 e s2 e 3:1 ou mais sobre os oito tons de era. Todas juntas, par a par, não passam:
+   por isso o glifo, o rótulo e a legenda são obrigatórios. O teste (scripts/aprendiz.teste.mjs) refaz o contraste. */
+
+:root {
+  /* tema claro: papel */
+  --fundo: #f7f2e8; --s1: #fffdf8; --s2: #ece4d4;
+  --tinta: #1d1a16; --tinta2: #5a5348; --linha: #d8cdb8;
+  --acento: #1d1a16; --acento2: #5a5348; --sobre-acento: #fffdf8;
+  --era: #ece4d4;
+  --vidro: rgba(247, 242, 232, .9); --veu: rgba(29, 26, 22, .42);
+  --sombra: 0 1px 2px rgba(29, 26, 22, .06), 0 8px 24px rgba(29, 26, 22, .08);
+
+  /* domínios (cor de marca e de texto; nunca a única pista: vem sempre com o glifo) */
+  --d-fe: #7b5b01; --d-filosofia: #3453d3; --d-arte: #763463; --d-historia: #c51b32;
+  --d-letras: #046b0e; --d-terra: #136b94; --d-lente: #5a31a1;
+
+  /* eras (tom de fundo) */
+  --e-origens: #e9dcc9; --e-cidades: #ecdfbf; --e-mestres: #dfe6ee; --e-medios: #e8dcea;
+  --e-travessias: #f0dcd2; --e-luzes: #dcebe4; --e-moderna: #e2e2ea; --e-agora: #dfeaf0;
+
+  /* tipografia e medidas */
+  --serifa: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --sem: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --gut: 16px;
+  --topo: 56px;
+  --barra: 64px;
+  --regua: 72px;
+  --leitura: 68ch;
+  --raio: 14px;
+  --raio-p: 8px;
+  --toque: 44px;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    /* tema escuro: noite */
+    --fundo: #0d1016; --s1: #161a22; --s2: #1f2530;
+    --tinta: #eef0f4; --tinta2: #a9b1bf; --linha: #2c3442;
+    --acento: #eef0f4; --acento2: #a9b1bf; --sobre-acento: #0d1016;
+    --era: #1f2530;
+    --vidro: rgba(13, 16, 22, .88); --veu: rgba(0, 0, 0, .62);
+    --sombra: none;
+    --d-fe: #ba8c02; --d-filosofia: #668af9; --d-arte: #d462b2; --d-historia: #e8673e;
+    --d-letras: #0ab074; --d-terra: #2d95be; --d-lente: #9d7aef;
+    --e-origens: #2a1d14; --e-cidades: #2b2410; --e-mestres: #141f30; --e-medios: #24162b;
+    --e-travessias: #2e1712; --e-luzes: #10261f; --e-moderna: #1a1b26; --e-agora: #0f2029;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --fundo: #0d1016; --s1: #161a22; --s2: #1f2530;
+  --tinta: #eef0f4; --tinta2: #a9b1bf; --linha: #2c3442;
+  --acento: #eef0f4; --acento2: #a9b1bf; --sobre-acento: #0d1016;
+  --era: #1f2530;
+  --vidro: rgba(13, 16, 22, .88); --veu: rgba(0, 0, 0, .62);
+  --sombra: none;
+  --d-fe: #ba8c02; --d-filosofia: #668af9; --d-arte: #d462b2; --d-historia: #e8673e;
+  --d-letras: #0ab074; --d-terra: #2d95be; --d-lente: #9d7aef;
+  --e-origens: #2a1d14; --e-cidades: #2b2410; --e-mestres: #141f30; --e-medios: #24162b;
+  --e-travessias: #2e1712; --e-luzes: #10261f; --e-moderna: #1a1b26; --e-agora: #0f2029;
+  color-scheme: dark;
+}
+
+/* domínio e era de um bloco */
+[data-dominio="fe"] { --acento: var(--d-fe); }
+[data-dominio="filosofia"] { --acento: var(--d-filosofia); }
+[data-dominio="arte"] { --acento: var(--d-arte); }
+[data-dominio="historia"] { --acento: var(--d-historia); }
+[data-dominio="letras"] { --acento: var(--d-letras); }
+[data-dominio="terra"] { --acento: var(--d-terra); }
+[data-dominio="lente"] { --acento: var(--d-lente); }
+[data-era="origens"] { --era: var(--e-origens); }
+[data-era="cidades"] { --era: var(--e-cidades); }
+[data-era="mestres"] { --era: var(--e-mestres); }
+[data-era="medios"] { --era: var(--e-medios); }
+[data-era="travessias"] { --era: var(--e-travessias); }
+[data-era="luzes"] { --era: var(--e-luzes); }
+[data-era="moderna"] { --era: var(--e-moderna); }
+[data-era="agora"] { --era: var(--e-agora); }
+
+@media (prefers-contrast: more) {
+  :root { --tinta2: var(--tinta); --linha: var(--tinta2); }
+}
+
+/* ---------- base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fundo); }
+body {
+  margin: 0; background: var(--fundo); color: var(--tinta);
+  font: 400 17px/1.62 var(--sem); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+}
+@media (min-width: 900px) { body { font-size: 16px; } }
+h1, h2, h3, h4 { font-family: var(--serifa); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
+p { margin: 0 0 1em; }
+img, svg, video { max-width: 100%; }
+img { display: block; height: auto; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; border-radius: 4px; }
+::selection { background: color-mix(in srgb, var(--acento) 24%, transparent); }
+
+/* ---------- utilidades ---------- */
+.so-leitor { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.pula { position: absolute; left: -999px; top: 8px; z-index: 200; padding: 10px 14px; border-radius: var(--raio-p); background: var(--tinta); color: var(--fundo); }
+.pula:focus { left: 8px; }
+.serifa { font-family: var(--serifa); }
+.num { font-variant-numeric: tabular-nums; }
+.fraco { color: var(--tinta2); }
+.pequeno { font-size: 13px; line-height: 1.45; }
+.leitura { max-width: var(--leitura); font-size: 17px; line-height: 1.62; }
+@media (min-width: 900px) { .leitura { font-size: 18px; } }
+.miolo { width: min(1440px, 100% - 2 * var(--gut)); margin-inline: auto; }
+
+/* botões e chips (alvo de toque de 44 px) */
+.bt {
+  min-height: var(--toque); padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border: 1px solid var(--linha); border-radius: 999px; background: var(--s1); color: var(--tinta); font-weight: 600; font-size: 15px;
+  text-decoration: none; transition: background .15s ease, border-color .15s ease;
+}
+.bt:hover { border-color: var(--tinta2); }
+.bt[aria-pressed="true"], .bt.pri { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+.bt:disabled { opacity: .5; cursor: default; }
+.chip {
+  min-height: 36px; padding: 0 12px; display: inline-flex; align-items: center; gap: 6px; position: relative;
+  border: 1px solid var(--linha); border-radius: 999px; background: transparent; color: var(--tinta); font-size: 14px; font-weight: 600;
+}
+.chip::before { content: ''; position: absolute; inset: -4px 0; }
+.chip[aria-pressed="true"] { background: var(--s2); border-color: var(--acento); }
+
+/* cartão */
+.cartao { background: var(--s1); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px; box-shadow: var(--sombra); }
+
+/* glifo de domínio (U.glifo): herda a cor do texto ou do --acento */
+.glifo { width: 1em; height: 1em; flex: none; display: inline-block; vertical-align: -0.12em; fill: currentColor; }
+.glifo.cor { fill: var(--acento); }
+.dom { display: inline-flex; align-items: center; gap: 6px; color: var(--tinta2); font-size: 13px; font-weight: 600; }
+.dom .glifo { fill: var(--acento); }
+
+/* selos de conferência e de leitura */
+.selo { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; line-height: 1.6;
+  border: 1px solid var(--linha); color: var(--tinta2); background: var(--s1); white-space: nowrap; }
+.selo.media { border-style: dashed; }
+.selo.baixa { border-style: dotted; }
+.selo.leitura { border-style: dashed; color: var(--tinta); }
+.selo.pendente { border-color: var(--acento); color: var(--tinta); }
+.ressalva { color: var(--tinta2); font-size: 13px; }
+
+/* peças: o contêiner que APRENDIZ.montaPeca preenche */
+.peca { position: relative; margin: 20px 0; }
+.peca.carregando { min-height: 120px; background: var(--s2); border-radius: var(--raio); }
+.peca.vazia { display: none; }
+.peca svg { display: block; width: 100%; height: auto; }
+.pc-tabela { margin-top: 10px; font-size: 14px; }
+.pc-tabela summary { cursor: pointer; color: var(--tinta2); font-weight: 600; min-height: var(--toque); display: flex; align-items: center; }
+.pc-tabela table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.pc-tabela th, .pc-tabela td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--linha); }
+.pc-fonte { font-size: 12.5px; color: var(--tinta2); margin: 8px 0 0; }
+.pc-botoes { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.pc-botoes button { min-height: var(--toque); padding: 0 14px; border-radius: 999px; border: 1px solid var(--linha); background: var(--s1); font-weight: 600; font-size: 14px; }
+.pc-botoes button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+.pc-desc { font-size: 14px; color: var(--tinta2); margin: 8px 0 0; }
+
+/* estados de carga e erro */
+.erro-carga { padding: 20px; border: 1px dashed var(--linha); border-radius: var(--raio); color: var(--tinta2); }
+.erro-carga .bt { margin-top: 10px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,485 @@
+// Teste do Aprendiz: esquema e referências da fonte (aprendiz/fonte/), os dados gerados (aprendiz/dados/),
+// o código (sem montar HTML a partir de texto, sem endereço de fora), as cores (contraste nos dois temas),
+// a base (aprendiz/base.js) e o mapa (aprendiz/mapa/mundo.json). Não usa rede.
+// Rodar: node scripts/aprendiz.teste.mjs            (unidade planejada sem arquivo e falta de conteúdo mínimo só avisam)
+//        node scripts/aprendiz.teste.mjs --estrito  (para a entrega: os avisos viram falha)
+// Frente A escreveu a primeira parte; a frente F1 (encaixe e dados) escreveu a seção "resto" (dados gerados, fortes, fios, mídias,
+// filmes-onde, cores das frentes, revisão e guarda). A frente F2 (entrega) escreveu a hospedagem: middleware.js, vercel.json,
+// o service worker, o manifesto, os ícones e a imagem da prévia.
+import { readFile, readdir, access } from 'node:fs/promises';
+import vm from 'node:vm';
+import { leFonte, valida, gera, xTempo as xTempoRobo, LICENCA_OK } from './aprendiz-atlas.mjs';
+import { projeta as projetaMapa, PROJ as PROJ_MAPA } from './aprendiz-mapa.mjs';
+
+const estrito = process.argv.includes('--estrito');
+let falhas = 0;
+const ok = (c, m) => { if (!c) falhas++; console.log((c ? 'OK   ' : 'FALHA') + ' ' + m); return c; };
+const info = m => console.log('     ' + m);
+const raiz = new URL('..', import.meta.url);
+const le = async p => readFile(new URL(p, raiz), 'utf8');
+const existe = async p => access(new URL(p, raiz)).then(() => true, () => false);
+async function arvore(dir) {
+  const fora = [];
+  if (!(await existe(dir))) return fora;
+  for (const e of await readdir(new URL(dir, raiz), { withFileTypes: true })) {
+    const p = dir + e.name;
+    if (e.isDirectory()) fora.push(...await arvore(p + '/')); else fora.push(p);
+  }
+  return fora.sort();
+}
+
+// ---------- fonte: esquema, referências e regras ----------
+const F = await leFonte(raiz);
+const { erros, avisos } = valida(F, { estrito });
+const CATS = [
+  ['leitura', 'arquivos de fonte/ são JSON válido'],
+  ['base', 'base.json: 7 domínios, 8 eras sem buraco, regiões, 10 perguntas, 15 tipos de conexão, 6 lentes'],
+  ['nos', 'nós: esquema, datas (início antes do fim), regiões, esqueleto "baixa" com ressalva, aberto com fonte, 240 ou mais'],
+  ['remendos', 'remendos em fonte/nos-abertos/: só nós que existem (ou "novo": true), um grupo por nó'],
+  ['trilha', 'trilha.json: três voltas, unidades com ficha e âncora que existe'],
+  ['midias', 'mídias: vídeo com id do YouTube, título, canal, trecho e oEmbed; filme com ano e IMDb; livro com tradutor; imagem com licença livre e os dois arquivos'],
+  ['conexoes', 'conexões e fios: tipo conhecido, leitura nunca "alta", documentada com fonte, "sem contato provado", sem duplicata'],
+  ['unidades', 'unidades: esquema, sessões e blocos, afirmações com fonte, grau e tipo, referências (nó, mídia, peça, conexão, princípio, aposta)'],
+  ['ilhadas', 'toda unidade com 3 conexões ou mais, uma para outro domínio e uma para outra era'],
+  ['fe', 'fé: 3 lentes ou mais, a da tradição primeiro e com 80% do tamanho; voz de dentro e de fora'],
+  ['texto', 'texto: sem travessão, sem "<", "de memória" e "conferir" só na ressalva, endereços só https']
+];
+const porCat = c => erros.filter(e => e.cat === c);
+for (const [c, rot] of CATS) {
+  const l = porCat(c);
+  ok(l.length === 0, rot + (l.length ? '\n        ' + l.slice(0, 6).map(e => e.msg).join('\n        ') + (l.length > 6 ? '\n        (e mais ' + (l.length - 6) + ')' : '') : ''));
+}
+const minimos = (estrito ? erros : avisos).filter(e => e.cat === 'minimo');
+const planejadas = (estrito ? erros : avisos).filter(e => e.cat === 'planejadas');
+if (estrito) {
+  ok(minimos.length === 0, 'cada unidade com o mínimo de conteúdo da seção 2 do plano' + (minimos.length ? '\n        ' + minimos.slice(0, 8).map(e => e.msg).join('\n        ') : ''));
+  ok(planejadas.length === 0, 'as unidades da trilha têm arquivo' + (planejadas.length ? ' (faltam ' + planejadas.length + ')' : ''));
+} else {
+  if (minimos.length) info('aviso: ' + minimos.length + ' falta(s) de conteúdo mínimo (vira falha com --estrito)');
+  if (planejadas.length) info('aviso: ' + planejadas.length + ' unidade(s) da trilha ainda sem arquivo (vira falha com --estrito)');
+}
+const outrasCats = erros.filter(e => !CATS.some(([c]) => c === e.cat) && !['minimo', 'planejadas'].includes(e.cat));
+ok(outrasCats.length === 0, 'nenhum outro erro de validação' + (outrasCats.length ? ': ' + outrasCats[0].msg : ''));
+
+// ---------- dados gerados ----------
+if (erros.every(e => ['minimo', 'planejadas'].includes(e.cat))) {
+  const saida = gera(F);
+  const dif = [];
+  for (const [nome, texto] of Object.entries(saida)) {
+    const disco = await readFile(new URL('aprendiz/dados/' + nome, raiz), 'utf8').catch(() => null);
+    if (disco !== texto) dif.push(nome);
+  }
+  ok(dif.length === 0, 'aprendiz/dados/ é igual ao que scripts/aprendiz-atlas.mjs gera' + (dif.length ? ' (rode o script; diferentes: ' + dif.slice(0, 4).join(', ') + ')' : ''));
+  const noDisco = (await arvore('aprendiz/dados/')).map(p => p.replace('aprendiz/dados/', ''));
+  const conhecidos = new Set([...Object.keys(saida), 'filmes-onde.json', 'videos-estado.json']);
+  const sobra = noDisco.filter(p => !conhecidos.has(p));
+  ok(sobra.length === 0, 'nada sobrando em aprendiz/dados/' + (sobra.length ? ': ' + sobra.join(', ') : ''));
+  const atlas = JSON.parse(saida['atlas.json']);
+  ok(atlas.nos.every(n => Array.isArray(n.xy) && n.xy.every(v => v >= 0 && v <= 1) && n.era && n.continente), 'todo nó do atlas tem era, continente e posição na constelação (0 a 1)');
+  ok(atlas.unidades.filter(u => !u.exemplo).length === F.trilha.unidades.length, 'o atlas lista as ' + F.trilha.unidades.length + ' unidades da trilha (com arquivo ou planejadas)');
+  const abertos = atlas.nos.filter(n => n.estado === 'aberto').length;
+  info(atlas.nos.length + ' nós (' + abertos + ' abertos), ' + F.unidades.length + ' unidade(s) com arquivo, ' + F.conexoes.length + ' conexões, ' + F.fios.length + ' fio(s); atlas.json com ' + (saida['atlas.json'].length / 1024).toFixed(0) + ' KB');
+} else ok(false, 'aprendiz/dados/ não foi comparado: a fonte tem erros');
+
+// ---------- código ----------
+const codigo = (await arvore('aprendiz/')).filter(p => /\.(js|html|css)$/.test(p) && !p.startsWith('aprendiz/lib/'));
+if (await existe('aprendiz.html')) codigo.push('aprendiz.html');
+const textos = {};
+for (const p of codigo) textos[p] = await le(p);
+const perigo = codigo.filter(p => /\.(js|html)$/.test(p) && /innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\s*\(|new\s+Function\s*\(/.test(textos[p]));
+ok(perigo.length === 0, 'nenhum innerHTML, insertAdjacentHTML, document.write ou eval em aprendiz/ (' + codigo.length + ' arquivos)' + (perigo.length ? ': ' + perigo.join(', ') : ''));
+const HOSTS = new Set(['fonts.googleapis.com', 'fonts.gstatic.com', 'www.youtube-nocookie.com', 'www.youtube.com', 'www.w3.org', 'egito.madeinbr.app', 'aprendiz.madeinbr.app']);
+const forasteiros = [];
+for (const p of codigo) for (const m of textos[p].matchAll(/https?:\/\/([a-z0-9.-]+)/gi)) if (!HOSTS.has(m[1].toLowerCase())) forasteiros.push(p + ': ' + m[1]);
+ok(forasteiros.length === 0, 'nenhum endereço de fora no código além das fontes do Google e do YouTube (link e youtube-nocookie)' + (forasteiros.length ? ': ' + forasteiros.slice(0, 4).join('; ') : ''));
+const iife = codigo.filter(p => /^aprendiz\/(base\.js|modos\/.+\.js|pecas\/.+\.js)$/.test(p)).filter(p => {
+  const t = textos[p].replace(/^\s*(\/\/[^\n]*\n|\/\*[\s\S]*?\*\/\s*)*/, '').trim();
+  return !(/^\(function\b/.test(t) && /\}\)\([^)]*\);?$/.test(t));
+});
+ok(iife.length === 0, 'base.js, modos e peças: um IIFE por arquivo' + (iife.length ? ': ' + iife.join(', ') : ''));
+const pecasArq = codigo.filter(p => /^aprendiz\/pecas\/[a-z0-9-]+\.js$/.test(p));
+const semRegistro = pecasArq.filter(p => { const nome = p.slice(15, -3); return !new RegExp("APRENDIZ\\.peca\\(\\s*'" + nome + "'").test(textos[p]); });
+ok(semRegistro.length === 0, 'cada aprendiz/pecas/<nome>.js registra a peça com o próprio nome (' + pecasArq.length + ' peças)' + (semRegistro.length ? ': ' + semRegistro.join(', ') : ''));
+const semArgs = pecasArq.filter(p => !/^\s*(\/\/|\*).*\bargs\b/m.test(textos[p].split('\n').slice(0, 40).join('\n')));
+ok(semArgs.length === 0, 'cada peça documenta os args no comentário do começo do arquivo' + (semArgs.length ? ': ' + semArgs.join(', ') : ''));
+const modosArq = codigo.filter(p => /^aprendiz\/modos\/[a-z0-9-]+\.js$/.test(p));
+const modoSem = modosArq.filter(p => { const nome = p.slice(15, -3); return !new RegExp("APRENDIZ\\.modo\\(\\s*'" + nome + "'").test(textos[p]); });
+ok(modoSem.length === 0, 'cada aprendiz/modos/<nome>.js registra o modo com o próprio nome (' + modosArq.length + ' modos)' + (modoSem.length ? ': ' + modoSem.join(', ') : ''));
+const styleInline = codigo.filter(p => /\.(html)$/.test(p) && /\sstyle\s*=\s*["']|<style[\s>]/i.test(textos[p]));
+ok(styleInline.length === 0, 'nenhum style="..." nem <style> nas páginas (a CSP só aceita estilo de arquivo)' + (styleInline.length ? ': ' + styleInline.join(', ') : ''));
+
+// ---------- base.js num navegador de mentira ----------
+const eventos = [];
+class EvFalso { constructor(tipo, o) { this.type = tipo; this.detail = o && o.detail; this.cancelable = !!(o && o.cancelable); this.defaultPrevented = false; } preventDefault() { if (this.cancelable) this.defaultPrevented = true; } }
+const janela = { location: { hash: '' }, matchMedia: () => ({ matches: false }), dispatchEvent(ev) { eventos.push(ev); (janela._ouvintes[ev.type] || []).forEach(f => f(ev)); return !ev.defaultPrevented; }, _ouvintes: {}, addEventListener(t, f) { (janela._ouvintes[t] = janela._ouvintes[t] || []).push(f); } };
+const ctx = vm.createContext({ window: janela, CustomEvent: EvFalso, console, setTimeout, document: {} });
+let A = null;
+try { vm.runInContext(await le('aprendiz/base.js'), ctx, { filename: 'base.js' }); A = janela.APRENDIZ; } catch (e) { console.log('     ' + e.message); }
+if (ok(!!A, 'aprendiz/base.js carrega e publica window.APRENDIZ')) {
+  const api = ['peca', 'carregaPeca', 'montaPeca', 'vigiaPeca', 'modo', 'carregaModo', 'dados', 'carregaScript', 'focar', 'limpaFoco', 'noRecorte', 'domLigado', 'ir', 'lerRota', 'montaRota', 'emite'];
+  const ut = ['h', 's', 'limpa', 'link', 'urlOk', 'ano', 'atras', 'xTempo', 'anoDeX', 'eraDe', 'hoje', 'projeta', 'norm', 'sorteio', 'glifo', 'aoVer', 'aoMedir', 'tabela', 'fonte', 'botoes', 'escala', 'escalaLog'];
+  ok(api.every(k => typeof A[k] === 'function') && ut.every(k => typeof A.util[k] === 'function') && A.foco && 'no' in A.foco, 'a API da base tem tudo o que o contrato promete');
+  const esc = F.base.escala;
+  const anos = [-200000, -40000, -3500, -428, -1, 1, 500, 1500, 1900, 2000, 2026];
+  ok(anos.every(a => Math.abs(A.util.xTempo(a, esc) - xTempoRobo(a, esc)) < 1e-12) && anos.every(a => Math.abs(A.util.xTempo(a) - xTempoRobo(a, esc)) < 1e-12), 'a escala do tempo da página é a mesma do robô');
+  ok([-40000, -428, 500, 1900].every(a => Math.abs(A.util.anoDeX(A.util.xTempo(a)) - a) <= Math.max(1, Math.abs(a) * 1e-6)), 'anoDeX desfaz xTempo');
+  const pts = [[37.97, 23.73], [-22.9, -43.2], [64, -150], [-33.9, 151.2], [0, 0]];
+  ok(pts.every(([la, lo]) => { const a = A.util.projeta(la, lo), b = projetaMapa(la, lo); return Math.abs(a[0] - b[0]) < 1e-9 && Math.abs(a[1] - b[1]) < 1e-9; }), 'a projeção da página é a mesma do mapa (Equal Earth)');
+  const r = A.lerRota('#/atlas?v=mapa&no=platao&anos=-800..-200&dom=filosofia,fe&__proto__=x');
+  ok(r.modo === 'atlas' && r.q.v === 'mapa' && r.foco.no === 'platao' && String(r.foco.anos) === '-800,-200' && r.foco.dominios.join() === 'filosofia,fe' && Object.keys(r.q).join() === 'v,no,anos,dom', 'lerRota lê modo, consulta e foco do #');
+  ok(A.montaRota({ modo: 'atlas', q: { v: 'mapa' } }, r.foco) === '#/atlas?v=mapa&no=platao&anos=-800..-200&dom=filosofia,fe', 'montaRota escreve o mesmo # que lerRota lê');
+  ok(A.lerRota('#/u/u00-exemplo/s3').modo === 'u' && A.lerRota('#/u/u00-exemplo/s3').partes.join() === 'u00-exemplo,s3' && A.lerRota('#/qualquer').modo === 'trilha', 'rota da unidade e rota desconhecida (vai para a trilha)');
+  const lixo = A.limpaFoco({ no: '<b>', unidade: 'constructor x', anos: ['a', 3], dominios: ['fe', 'fe', '../x'] });
+  ok(lixo.no === null && lixo.unidade === null && lixo.anos === null && lixo.dominios.join() === 'fe', 'limpaFoco joga fora o que não é id, ano ou domínio');
+  eventos.length = 0;
+  const mudou = A.focar({ no: 'platao', anos: [-200, -800] }, 'teste'), repetiu = A.focar({ no: 'platao' }, 'teste');
+  ok(mudou && !repetiu && eventos.length === 1 && eventos[0].type === 'aprendiz:foco' && eventos[0].detail.foco.anos.join() === '-800,-200' && eventos[0].detail.origem === 'teste', 'focar muda o foco, ordena os anos e emite "aprendiz:foco" uma vez');
+  eventos.length = 0;
+  A.ir('atlas?v=fios');
+  ok(janela.location.hash === '#/atlas?v=fios' && eventos[0].type === 'aprendiz:ir', 'ir() emite "aprendiz:ir" e troca o #');
+  janela.addEventListener('aprendiz:ir', ev => ev.preventDefault());
+  A.ir('casa');
+  ok(janela.location.hash === '#/atlas?v=fios', 'quem cancela "aprendiz:ir" fica com a navegação');
+  const s1 = A.util.sorteio('abc'), s2 = A.util.sorteio('abc');
+  ok([1, 2, 3].every(() => s1() === s2()) && A.util.norm('Ação  Égua') === 'acao egua', 'sorteio reproduzível e busca sem acento');
+}
+
+// ---------- mapa ----------
+let mundo = null;
+try { mundo = JSON.parse(await le('aprendiz/mapa/mundo.json')); } catch (e) { /* falha abaixo */ }
+if (ok(!!mundo, 'aprendiz/mapa/mundo.json existe e é JSON')) {
+  ok(mundo.proj && mundo.proj.nome === 'equal-earth' && Math.abs(mundo.proj.k - PROJ_MAPA.k) < 1e-5 && Math.abs(mundo.proj.cy - PROJ_MAPA.cy) < 1e-5 && mundo.viewBox === '0 0 ' + PROJ_MAPA.largura + ' ' + PROJ_MAPA.altura, 'mundo.json na projeção Equal Earth, com o mesmo viewBox do script');
+  ok(typeof mundo.terra === 'string' && /^M[\d. ]+l/.test(mundo.terra) && mundo.terra.length > 10000 && !/[^Mlz\d. -]/.test(mundo.terra), 'terra como caminho SVG simples');
+  const rios = new Set((mundo.rios || []).map(r => r.id));
+  ok(['nilo', 'eufrates', 'tigre', 'indo', 'ganges', 'amarelo', 'yangtze', 'amazonas', 'sao_francisco', 'niger', 'congo'].every(r => rios.has(r)) && mundo.rios.every(r => r.nome && /^M/.test(r.d)), 'os grandes rios estão lá, com nome');
+  const tam = JSON.stringify(mundo).length;
+  ok(tam < 80 * 1024, 'mundo.json leve (' + (tam / 1024).toFixed(0) + ' KB)');
+  ok(/Natural Earth/.test(JSON.stringify(mundo.fonte)), 'mundo.json diz a fonte (Natural Earth)');
+}
+
+// ---------- cores (contraste a partir do CSS, nos dois temas) ----------
+const css = await le('aprendiz/aprendiz.css');
+const bloco = (inicio) => { const i = css.indexOf(inicio); if (i < 0) return null; const a = css.indexOf('{', i), b = css.indexOf('}', a); return css.slice(a + 1, b); };
+const vars = t => Object.fromEntries([...(t || '').matchAll(/--([a-z0-9-]+):\s*(#[0-9a-fA-F]{6})\b/g)].map(m => [m[1], m[2].toLowerCase()]));
+const claro = vars(bloco(':root {')), escuro = vars(bloco(':root[data-theme="dark"] {'));
+const escuroMidia = vars(bloco(':root:not([data-theme="light"]) {'));
+ok(Object.keys(escuro).length > 20 && JSON.stringify(escuro) === JSON.stringify(escuroMidia), 'o tema escuro é o mesmo no prefers-color-scheme e no data-theme="dark"');
+const lum = hx => { const c = [1, 3, 5].map(i => parseInt(hx.slice(i, i + 2), 16) / 255).map(v => v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+const contraste = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+const DOMS = F.base.dominios.map(d => 'd-' + d.id), ERAS = F.base.eras.map(e => 'e-' + e.id);
+for (const [nome, T] of [['claro', claro], ['escuro', escuro]]) {
+  const faltam = ['fundo', 's1', 's2', 'tinta', 'tinta2', 'linha', 'sobre-acento', ...DOMS, ...ERAS].filter(k => !T[k]);
+  if (!ok(faltam.length === 0, 'tema ' + nome + ': todos os tokens existem' + (faltam.length ? ' (faltam ' + faltam.join(', ') + ')' : ''))) continue;
+  const sup = ['fundo', 's1', 's2'];
+  const pior = (cores, fundos) => Math.min(...cores.flatMap(c => fundos.map(f => contraste(T[c], T[f]))));
+  const p1 = pior(['tinta', 'tinta2'], [...sup, ...ERAS]);
+  ok(p1 >= 4.5, 'tema ' + nome + ': tinta e tinta2 sobre fundo, s1, s2 e as eras passam de 4,5 (pior ' + p1.toFixed(2) + ')');
+  const p2 = pior(DOMS, sup);
+  ok(p2 >= 4.5, 'tema ' + nome + ': as 7 cores de domínio como texto sobre fundo, s1 e s2 passam de 4,5 (pior ' + p2.toFixed(2) + ')');
+  const p3 = pior(DOMS, ERAS);
+  ok(p3 >= 3, 'tema ' + nome + ': as cores de domínio como marca sobre os tons de era passam de 3 (pior ' + p3.toFixed(2) + ')');
+  const p4 = Math.min(...DOMS.map(d => contraste(T['sobre-acento'], T[d])));
+  ok(p4 >= 4.5, 'tema ' + nome + ': texto sobre botão da cor do domínio passa de 4,5 (pior ' + p4.toFixed(2) + ')');
+}
+ok(F.base.dominios.every(d => new RegExp('\\[data-dominio="' + d.id + '"\\]\\s*\\{\\s*--acento:\\s*var\\(--d-' + d.id + '\\)').test(css)) && F.base.eras.every(e => new RegExp('\\[data-era="' + e.id + '"\\]\\s*\\{\\s*--era:\\s*var\\(--e-' + e.id + '\\)').test(css)), 'data-dominio e data-era trocam --acento e --era');
+ok(/Fraunces/.test(css) && /Plus Jakarta Sans/.test(css), 'tipografia: Fraunces e Plus Jakarta Sans');
+
+// ---------- resto (frente F1, encaixe e dados): conferência independente dos dados, das conexões fortes e dos fios,
+// das mídias, da página sem a unidade de exemplo, das cores das frentes, de revisao.js e de guarda.js.
+const lerJ = async p => JSON.parse(await le(p));
+const DADOS = { atlas: await lerJ('aprendiz/dados/atlas.json').catch(() => null), conexoes: await lerJ('aprendiz/dados/conexoes.json').catch(() => null), midias: await lerJ('aprendiz/dados/midias.json').catch(() => null) };
+const US = [];
+for (const p of (await arvore('aprendiz/dados/u/')).filter(p => p.endsWith('.json'))) US.push(await lerJ(p));
+if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerados: atlas, conexões, mídias e ' + US.length + ' unidades')) {
+  const NO = new Map(DADOS.atlas.nos.map(n => [n.id, n]));
+  const B = F.base, eras = B.eras;
+  const regiao = new Map(B.regioes.map(r => [r.id, r.continente]));
+  const eraDe = a => (eras.find(e => a >= e.inicio && a < e.fim) || (a < eras[0].inicio ? eras[0] : eras[eras.length - 1])).id;
+  const httpsOk = u => u == null || u === '' || /^https:\/\/[^\s<>"']+$/.test(u);
+  const DATA = /^\d{4}-\d{2}-\d{2}$/;
+  const ordem = F.trilha.voltas.flatMap(v => v.unidades);
+  const UM = new Map(US.map(u => [u.id, u]));
+
+  // --- a unidade de exemplo não é publicada ---
+  const restosEx = [...(await arvore('aprendiz/fonte/')), ...(await arvore('aprendiz/dados/')), ...(await arvore('aprendiz/img/')), ...(await arvore('aprendiz/pecas/'))].filter(p => /u00|pecas\/exemplo\.js$/.test(p));
+  ok(restosEx.length === 0 && !DADOS.atlas.unidades.some(u => u.exemplo) && !DADOS.conexoes.conexoes.some(c => /u00/.test(c.grupo)) && !DADOS.midias.imagens.some(m => /u00/.test(m.id)), 'a unidade de exemplo (u00) saiu de fonte/, dados/, img/ e pecas/' + (restosEx.length ? ': ' + restosEx.slice(0, 4).join(', ') : ''));
+  ok(!(await existe('aprendiz/fonte/nos-abertos/')) || (await arvore('aprendiz/fonte/nos-abertos/')).length === 0, 'os remendos de nos-abertos/ foram juntados em nos.json (a pasta está vazia)');
+
+  // --- afirmações (de novo, sobre os dados gerados) ---
+  const probA = [], contagem = [];
+  for (const id of ordem) {
+    const u = UM.get(id); if (!u) { probA.push(id + ': sem dados'); continue; }
+    const fontes = new Set(u.fontes.map(f => f.id)); const g = { alta: 0, media: 0, baixa: 0 };
+    for (const f of u.fontes) if (!httpsOk(f.url) || !DATA.test(f.visto_em || '')) probA.push(u.id + ' fonte ' + f.id + ': url https e visto_em');
+    for (const a of u.afirmacoes) {
+      g[a.certeza] = (g[a.certeza] || 0) + 1;
+      if (!fontes.has(a.fonte) || !['alta', 'media', 'baixa'].includes(a.certeza) || !['fato', 'leitura', 'tradicao', 'disputa'].includes(a.tipo)) probA.push(u.id + ' ' + a.id + ': fonte, grau e tipo');
+      if (a.certeza !== 'alta' && !(a.ressalva || '').trim()) probA.push(u.id + ' ' + a.id + ': ' + a.certeza + ' sem ressalva');
+      if (['leitura', 'tradicao', 'disputa'].includes(a.tipo) && !(a.de_quem || '').trim()) probA.push(u.id + ' ' + a.id + ': ' + a.tipo + ' sem de_quem');
+      if (a.tipo === 'disputa' && !((a.lados || []).length >= 2 && a.lados.every(l => fontes.has(l.fonte) && l.de_quem))) probA.push(u.id + ' ' + a.id + ': disputa sem dois lados com fonte');
+      if (a.certeza !== 'baixa' && !DATA.test(a.conferido_em || '')) probA.push(u.id + ' ' + a.id + ': sem conferido_em');
+    }
+    contagem.push(u.id.slice(0, 3).toUpperCase() + ' ' + g.alta + '/' + g.media + '/' + g.baixa);
+  }
+  ok(probA.length === 0, 'afirmações: fonte da unidade, grau, tipo, ressalva em media e baixa, de_quem, disputa com dois lados, data da conferência' + (probA.length ? '\n        ' + probA.slice(0, 6).join('\n        ') : ''));
+  info('afirmações alta/media/baixa: ' + contagem.join(' · '));
+
+  // --- nós ---
+  const probN = [];
+  for (const n of DADOS.atlas.nos) {
+    if (n.fim !== null && n.inicio > n.fim) probN.push(n.id + ': início depois do fim');
+    if (n.estado === 'aberto' && !(n.fontes.length && n.fontes.every(f => f.titulo && httpsOk(f.url) && DATA.test(f.visto_em || '')))) probN.push(n.id + ': aberto sem fonte completa');
+    if (n.estado === 'esqueleto' && (n.certeza !== 'baixa' || !n.ressalva || n.fontes.length)) probN.push(n.id + ': esqueleto fora da regra');
+  }
+  ok(DADOS.atlas.nos.length >= 240 && probN.length === 0, 'nós: ' + DADOS.atlas.nos.length + ' no atlas, datas em ordem, aberto com fonte, esqueleto "baixa"' + (probN.length ? '\n        ' + probN.slice(0, 6).join('\n        ') : ''));
+  const fechados = US.flatMap(u => u.nos.filter(id => NO.get(id)?.estado !== 'aberto').map(id => u.id + ' > ' + id));
+  ok(fechados.length === 0, 'todo nó que uma unidade lista está aberto, com texto e fonte' + (fechados.length ? ': ' + fechados.slice(0, 6).join(', ') : ''));
+  const donoErrado = DADOS.atlas.nos.filter(n => (n.unidade || null) !== (ordem.find(id => UM.get(id)?.nos.includes(n.id)) || null));
+  ok(donoErrado.length === 0, 'o campo "unidade" de cada nó é a primeira unidade da trilha que o lista' + (donoErrado.length ? ': ' + donoErrado.slice(0, 5).map(n => n.id).join(', ') : ''));
+  const semOutro = US.filter(u => { const c = regiao.get(NO.get(u.ancora.no)?.regiao); return (u.enquanto_isso || []).filter(x => { const k = regiao.get(NO.get(x.no)?.regiao); return k && k !== 'mundo' && k !== c; }).length < 2; });
+  ok(semOutro.length === 0, 'toda unidade tem "enquanto isso" com 2 nós de outro continente que a âncora' + (semOutro.length ? ': ' + semOutro.map(u => u.id).join(', ') : ''));
+
+  // --- conexões ---
+  const C = DADOS.conexoes.conexoes, TIPOS = B.tipos_conexao, CID = new Map(C.map(c => [c.id, c]));
+  const probC = [], pares = new Set();
+  for (const c of C) {
+    if (!TIPOS[c.tipo] || !(c.tipos2 || []).every(t => TIPOS[t])) probC.push(c.id + ': tipo desconhecido');
+    if (c.base === 'leitura' && c.certeza === 'alta') probC.push(c.id + ': leitura alta');
+    if (c.base === 'documentada' && !(c.fonte && c.fonte.titulo && /^https:\/\//.test(c.fonte.url || ''))) probC.push(c.id + ': documentada sem fonte com endereço');
+    if (c.certeza !== 'alta' && !(c.ressalva || '').trim()) probC.push(c.id + ': ' + c.certeza + ' sem ressalva');
+    if ([c.tipo, ...(c.tipos2 || [])].some(t => ['forma', 'mesma-pergunta', 'contemporaneos'].includes(t)) && c.base === 'documentada' && !/sem contato provado/i.test(c.texto)) probC.push(c.id + ': ' + c.tipo + ' documentada sem "sem contato provado"');
+    const par = [c.de, c.para].sort().join('|') + '|' + c.tipo; if (pares.has(par)) probC.push(c.id + ': duplicada'); pares.add(par);
+    if (!NO.has(c.de) || !NO.has(c.para) || !(c.passa_por || []).every(p => NO.has(p))) probC.push(c.id + ': nó inexistente');
+  }
+  ok(probC.length === 0, 'conexões: tipo conhecido, leitura nunca "alta", documentada com fonte, "sem contato provado", sem duplicata' + (probC.length ? '\n        ' + probC.slice(0, 6).join('\n        ') : ''));
+  const ilhas = US.map(u => { const s = new Set(u.nos); const t = C.filter(c => s.has(c.de) || s.has(c.para)); const dom = t.some(c => NO.get(c.de).dominio !== NO.get(c.para).dominio), era = t.some(c => eraDe(NO.get(c.de).inicio) !== eraDe(NO.get(c.para).inicio)); return { id: u.id, n: t.length, dom, era }; });
+  ok(ilhas.every(x => x.n >= 3 && x.dom && x.era), 'toda unidade com 3 conexões ou mais, uma para outro domínio e uma para outra era' + (ilhas.some(x => !(x.n >= 3 && x.dom && x.era)) ? ': ' + ilhas.filter(x => !(x.n >= 3 && x.dom && x.era)).map(x => x.id).join(', ') : ''));
+  info('conexões: ' + C.length + ' no total (' + C.filter(c => c.base === 'documentada').length + ' documentadas, ' + C.filter(c => c.base === 'leitura').length + ' leituras); por unidade: ' + ilhas.map(x => x.id.slice(0, 3).toUpperCase() + ' ' + x.n).join(' · '));
+  ok(C.length >= 60 && C.length <= 120, 'o atlas tem de 60 a 90 conexões, como o plano pede (folga até 120): ' + C.length);
+  // as 15 fortes da trilha (desenho da trilha, seção 3): a 10 caiu na conferência e as reservas entraram
+  const FORTES = { 1: 'c-u02-cabeca-de-boi', 2: 'c-forte-buda-de-toga', 3: 'c-forte-aristoteles-deserto', 4: 'c-forte-cinco-vozes', 5: 'c-u02-diluvio', 6: 'c-u07-jones-familia', 7: 'c-forte-paraiso', 8: 'c-forte-prensa-teses', 9: 'c-forte-onda-arles', 10: 'c-forte-schopenhauer-upanixades', 11: 'c-u09-kardec-umbanda', 12: 'c-u09-umbanda-quimbundo', 13: 'c-u01-gobekli-agricultura', 14: 'c-forte-vulcao-frankenstein', 15: 'c-forte-dezesseis', reserva: 'c-forte-kandinsky-teosofia' };
+  const faltaF = Object.entries(FORTES).filter(([, id]) => !CID.has(id));
+  ok(faltaF.length === 0, 'as 15 conexões fortes estão no atlas (com a reserva no lugar da que caiu)' + (faltaF.length ? ': faltam ' + faltaF.map(([k, id]) => k + ' ' + id).join(', ') : ''));
+  const fortesArq = C.filter(c => c.grupo === 'fortes');
+  ok(fortesArq.length >= 8 && fortesArq.every(c => c.aposta && c.titulo) && fortesArq.filter(c => c.base === 'documentada').every(c => c.certeza !== 'baixa'), 'fortes.json: cada forte tem título e aposta; as documentadas não são "baixa" (' + fortesArq.length + ' no arquivo)');
+  // os cinco fios prontos do plano (seção 2)
+  const FIOS = { 'Luz e sombra': ['u01', 'u05', 'u06'], 'A palavra que fica': ['u02', 'u05', 'u07'], 'Quem pode falar com o invisível': ['u01', 'u03', 'u08', 'u09'], 'Como viver': ['u04', 'u05', 'u10'], 'O que atravessa o mar': ['u07', 'u08', 'u09'] };
+  const fios = DADOS.conexoes.fios, probF = [];
+  for (const [tit, us] of Object.entries(FIOS)) {
+    const f = fios.find(x => x.titulo === tit);
+    if (!f) { probF.push('falta "' + tit + '"'); continue; }
+    const usF = [...new Set(f.passos.map(p => (p.unidade || '').slice(0, 3)))].sort();
+    if (usF.join() !== us.join()) probF.push(tit + ': passa por ' + usF.join(',') + ' (o plano pede ' + us.join(',') + ')');
+    f.passos.forEach((p, i) => { if (!NO.has(p.no)) probF.push(tit + ': nó ' + p.no); if (p.unidade && !UM.get(p.unidade)?.nos.includes(p.no)) probF.push(tit + ': ' + p.no + ' não está na lista de ' + p.unidade); if (i < f.passos.length - 1 && !(p.ponte || '').trim()) probF.push(tit + ': passo ' + (i + 1) + ' sem ponte'); });
+  }
+  ok(probF.length === 0 && fios.length === 5, 'os 5 fios prontos do plano, cada um pelas unidades pedidas, com ponte entre os passos' + (probF.length ? ': ' + probF.slice(0, 4).join('; ') : ''));
+
+  // --- fé ---
+  const probFe = [];
+  for (const u of US.filter(u => u.dominio === 'fe')) {
+    const L = u.lentes || [], trad = L.find(l => l.id === 'tradicao'), outras = L.filter(l => l.id !== 'tradicao');
+    const media = outras.reduce((s, l) => s + l.diz.length, 0) / Math.max(1, outras.length);
+    if (L.length < 3 || L[0].id !== 'tradicao' || !L.every(l => (l.objecao || '').trim()) || !trad || trad.diz.length < 0.8 * media) probFe.push(u.id + ': lentes');
+    const vozes = [...u.midias.videos, ...u.midias.livros].map(m => m.voz);
+    if (!vozes.includes('de_dentro') || !vozes.includes('de_fora')) probFe.push(u.id + ': voz de dentro e de fora');
+  }
+  if ((UM.get('u09-umbanda')?.lentes || []).length !== 6) probFe.push('u09: as seis lentes');
+  for (const id of ['u08-atlantico', 'u09-umbanda']) { const r = UM.get(id)?.revisao_externa; if (!(r && r.pendente === true && /terreiro/.test(r.texto || ''))) probFe.push(id + ': selo "ainda não lida por alguém de terreiro"'); }
+  ok(probFe.length === 0, 'fé: lentes com a da tradição primeiro e do mesmo tamanho, objeção em todas, vozes de dentro e de fora, U9 com as seis, U8 e U9 com o selo de revisão pendente' + (probFe.length ? ': ' + probFe.join('; ') : ''));
+
+  // --- mídias ---
+  const M = DADOS.midias, probM = [];
+  const ytOk = y => /^[A-Za-z0-9_-]{11}$/.test(y || '');
+  for (const v of M.videos) {
+    if (!ytOk(v.yt) || !v.titulo || !v.canal || !v.resumo || !v.por_que || !DATA.test(v.oembed_em || '') || !(v.de < v.ate)) probM.push(v.id + ': vídeo incompleto');
+    const irmaos = M.videos.filter(x => x.id !== v.id && x.pedido_por.some(u => v.pedido_por.includes(u)));
+    for (const r of v.reservas || []) if (r === v.yt || r === v.id || irmaos.some(x => x.yt === r || x.id === r)) probM.push(v.id + ': a reserva ' + r + ' é o próprio vídeo ou outro vídeo da mesma unidade');
+  }
+  for (const f of M.filmes) if (!(f.ano >= 1888) || !/^tt\d{7,8}$/.test(f.imdb || '') || !f.direcao) probM.push(f.id + ': filme sem ano, IMDb ou direção');
+  for (const l of M.livros) if (!l.autor || !l.trecho || (l.lingua_original !== 'pt' && !(l.edicao && l.edicao.tradutor))) probM.push(l.id + ': livro sem autor, trecho ou tradutor');
+  const webp = buf => { // largura e altura do cabeçalho do WebP (VP8, VP8L ou VP8X)
+    if (buf.toString('ascii', 0, 4) !== 'RIFF' || buf.toString('ascii', 8, 12) !== 'WEBP') return null;
+    const c = buf.toString('ascii', 12, 16);
+    if (c === 'VP8X') return [1 + buf.readUIntLE(24, 3), 1 + buf.readUIntLE(27, 3)];
+    if (c === 'VP8 ') return [buf.readUInt16LE(26) & 0x3fff, buf.readUInt16LE(28) & 0x3fff];
+    if (c === 'VP8L') { const b = buf.readUInt32LE(21); return [(b & 0x3fff) + 1, ((b >> 14) & 0x3fff) + 1]; }
+    return null;
+  };
+  for (const i of M.imagens) {
+    if (!(i.alt || '').trim() || !i.autor || !/^https:\/\//.test(i.pagina || '') || !LICENCA_OK.test(i.licenca || '')) probM.push(i.id + ': imagem sem alt, autor, página ou licença livre');
+    const g = await readFile(new URL('aprendiz/img/' + i.arquivo + '-1280.webp', raiz)).then(webp, () => null), p = await readFile(new URL('aprendiz/img/' + i.arquivo + '-640.webp', raiz)).then(webp, () => null);
+    if (!g || g[0] !== i.largura || g[1] !== i.altura) probM.push(i.id + ': a ficha diz ' + i.largura + '×' + i.altura + ', o arquivo de 1280 tem ' + (g ? g.join('×') : 'nada'));
+    if (!p || p[0] > 640) probM.push(i.id + ': o arquivo de 640 passa de 640 px');
+  }
+  const naoUsadas = [...M.filmes, ...M.livros, ...M.videos, ...M.imagens].filter(m => !m.pedido_por.length);
+  ok(probM.length === 0, 'mídias: vídeo completo e sem reserva repetida, filme com ano e IMDb, livro com tradutor, imagem com licença livre e medidas iguais às do arquivo' + (probM.length ? '\n        ' + probM.slice(0, 6).join('\n        ') : ''));
+  ok(naoUsadas.length === 0, 'toda mídia publicada é pedida por alguma unidade' + (naoUsadas.length ? ': ' + naoUsadas.slice(0, 5).map(m => m.id).join(', ') : ''));
+  info(M.filmes.length + ' filmes, ' + M.livros.length + ' livros, ' + M.videos.length + ' vídeos, ' + M.imagens.length + ' imagens');
+  // onde assistir (scripts/aprendiz-filmes.mjs)
+  let fo = null;
+  try {
+    const { geraFilmesOnde } = await import('./aprendiz-filmes.mjs');
+    const { texto } = await geraFilmesOnde(raiz);
+    const disco = await le('aprendiz/dados/filmes-onde.json').catch(() => null);
+    ok(disco === texto, 'aprendiz/dados/filmes-onde.json é igual ao que scripts/aprendiz-filmes.mjs gera');
+    fo = JSON.parse(texto);
+  } catch (e) { ok(false, 'scripts/aprendiz-filmes.mjs roda: ' + e.message); }
+  if (fo) {
+    const usados = new Set(M.filmes.filter(f => f.pedido_por.length).map(f => f.imdb));
+    const ruins = Object.entries(fo.itens).filter(([k, it]) => !usados.has(k) || (it.cartaz && !/^\/telas\/cartazes\/[a-f0-9]{16}\.webp$/.test(it.cartaz)) || (it.link && !/^https:\/\/www\.themoviedb\.org\//.test(it.link)));
+    const semArq = [];
+    for (const it of Object.values(fo.itens)) if (it.cartaz && !(await existe(it.cartaz.slice(1)))) semArq.push(it.filme);
+    ok(ruins.length === 0 && semArq.length === 0 && Object.keys(fo.itens).length === usados.size, 'filmes-onde: só os filmes das unidades, cartaz que existe no site, link só do TMDB (' + Object.values(fo.itens).filter(i => i.cartaz).length + ' com cartaz)');
+  }
+
+  // --- texto, de novo sobre tudo o que vai para a página ---
+  const probT = [];
+  const varre = (o, onde, k = '') => {
+    if (typeof o === 'string') { if (/[—–]/.test(o)) probT.push(onde + ' (' + k + '): travessão'); if (o.includes('<')) probT.push(onde + ' (' + k + '): "<"'); if (k !== 'ressalva' && k !== 'sobre' && /de mem[óo]ria|\bconferir\b/i.test(o)) probT.push(onde + ' (' + k + '): "de memória" ou "conferir"'); return; }
+    if (Array.isArray(o)) return o.forEach(x => varre(x, onde, k));
+    if (o && typeof o === 'object') for (const [kk, v] of Object.entries(o)) varre(v, onde, kk);
+  };
+  varre(DADOS.conexoes, 'conexoes.json'); varre(DADOS.midias, 'midias.json'); varre(DADOS.atlas.nos, 'atlas.json'); US.forEach(u => varre(u, 'u/' + u.id));
+  ok(probT.length === 0, 'texto dos dados gerados: sem travessão, sem "<", "de memória" e "conferir" só na ressalva' + (probT.length ? ': ' + probT.slice(0, 4).join('; ') : ''));
+
+  // --- código: a CSP da página só deixa sair para as fontes do Google e o youtube-nocookie ---
+  const csp = ((textos['aprendiz.html'] || '').match(/http-equiv="Content-Security-Policy"\s+content="([^"]+)"/) || [])[1] || '';
+  const hostsCsp = [...csp.matchAll(/https:\/\/([a-z0-9.-]+)/g)].map(m => m[1]);
+  ok(csp && /connect-src 'self'/.test(csp) && /script-src 'self'(;|$)/.test(csp) && /img-src 'self' data:/.test(csp) && hostsCsp.every(h => ['fonts.googleapis.com', 'fonts.gstatic.com', 'www.youtube-nocookie.com'].includes(h)), 'a CSP de aprendiz.html só abre para fora as fontes do Google e o youtube-nocookie.com (' + [...new Set(hostsCsp)].join(', ') + ')');
+
+  // --- cores dos CSS das frentes (b, c, d): nenhuma cor nova; tinta legível sobre toda mistura opaca ---
+  const cssF = {}; for (const p of codigo.filter(p => /^aprendiz\/css\/.+\.css$/.test(p))) cssF[p] = textos[p];
+  const literais = Object.entries(cssF).flatMap(([p, t]) => [...t.matchAll(/#[0-9a-fA-F]{3,8}\b|rgba?\(([^)]*)\)|hsla?\(/g)].filter(m => !(m[1] && /^\s*(0,\s*0,\s*0|255,\s*255,\s*255),\s*[.\d]+\s*$/.test(m[1]))).map(m => p + ': ' + m[0]));
+  ok(literais.length === 0, 'css/b.css, c.css e d.css não criam cor nova (só tokens, misturas de tokens e sombras pretas ou brancas)' + (literais.length ? ': ' + literais.slice(0, 4).join('; ') : ''));
+  const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const lumR = c => { const v = c.map(x => x / 255).map(x => x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+  const conR = (a, b) => { const x = lumR(a), y = lumR(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  let piorMix = 99, ondeMix = '';
+  for (const [p, t] of Object.entries(cssF)) for (const m of t.matchAll(/(?:fill|background(?:-color)?)\s*:\s*color-mix\(in srgb,\s*var\(--([a-z0-9-]+)\)\s*(\d+)%,\s*var\(--([a-z0-9-]+)\)\s*\)/g)) {
+    for (const [tema, T] of [['claro', claro], ['escuro', escuro]]) for (const ac of (m[1] === 'acento' ? DOMS : [m[1]])) {
+      const a = T[ac], b = T[m[3] === 'acento' ? DOMS[0] : m[3]]; if (!a || !b) continue;
+      const q = +m[2] / 100, mix = rgb(a).map((x, i) => x * q + rgb(b)[i] * (1 - q));
+      for (const tk of ['tinta']) { const c = conR(rgb(T[tk]), mix); if (c < piorMix) { piorMix = c; ondeMix = p + ' ' + m[0].slice(0, 60) + ' (' + tema + ', ' + ac + ')'; } }
+    }
+  }
+  ok(piorMix >= 4.5, 'a tinta passa de 4,5 sobre toda mistura opaca de cor dos CSS das frentes, nos dois temas e com o acento de cada domínio (pior ' + piorMix.toFixed(2) + (piorMix < 4.5 ? ': ' + ondeMix : '') + ')');
+}
+
+// ---------- revisao.js (datas fixas) e guarda.js (estado estragado, chaves perigosas) ----------
+{
+  const { createRequire } = await import('node:module');
+  const req = createRequire(import.meta.url);
+  let R = null, G = null;
+  try { R = req(new URL('../aprendiz/revisao.js', import.meta.url).pathname); G = req(new URL('../aprendiz/guarda.js', import.meta.url).pathname); } catch (e) { info(e.message); }
+  if (ok(R && G && typeof R.responde === 'function' && typeof G.cria === 'function', 'revisao.js e guarda.js carregam no Node (module.exports)')) {
+    let c = R.novo('2026-12-06'), d = c.prox; const saltos = [R.diasEntre('2026-12-06', d)];
+    for (let i = 0; i < 7; i++) { c = R.responde(c, 'lembrei', d); saltos.push(R.diasEntre(d, c.prox)); d = c.prox; }
+    ok(saltos.join() === '1,3,7,21,60,180,365,365', 'revisão: degraus 1, 3, 7, 21, 60, 180, 365 e depois uma vez por ano (' + saltos.join() + ')');
+    const q = R.responde({ d: 3, prox: '2027-01-01', erros: 0, ult: null }, 'quase', '2027-01-01');
+    const e = R.responde({ d: 5, prox: '2027-01-01', erros: 2, ult: null }, 'esqueci', '2027-01-01');
+    ok(q.d === 3 && q.prox === '2027-01-22' && e.d === 0 && e.prox === '2027-01-02' && e.erros === 3, 'revisão: Quase repete o degrau; Esqueci volta ao primeiro e conta o erro');
+    ok(R.somaDias('2026-12-31', 1) === '2027-01-01' && R.somaDias('2028-02-28', 1) === '2028-02-29' && R.somaDias('2027-02-28', 1) === '2027-03-01' && R.somaDias('2028-02-29', 365) === '2029-02-28' && !R.dataOk('2027-02-29') && R.dataOk('2028-02-29') && !R.dataOk('2026-13-01'), 'revisão: virada de ano, 29 de fevereiro e datas inválidas');
+    const cs = {}; for (let i = 0; i < 30; i++) cs['u0' + (i % 3) + '.k' + i] = { d: 0, prox: R.somaDias('2026-12-01', i % 7), erros: 0, ult: null };
+    cs['u09.kx'] = { d: 0, prox: '2027-05-01', erros: 0, ult: null };
+    const f = R.fila(cs, '2026-12-06', { dominioDe: k => k.slice(0, 3) });
+    ok(f.fila.length === 20 && f.resto === f.total - 20 && f.fila.indexOf('u09.kx') < 0 && f.fila[0].slice(0, 3) !== f.fila[1].slice(0, 3), 'revisão: teto de 20 por dia, mais antigos primeiro intercalando domínios, o futuro fica fora');
+    const s = R.novo('2026-12-06', R.planoDe([21, 365]));
+    ok(s.prox === '2026-12-27' && R.responde(s, 'lembrei', s.prox).prox === '2027-12-06', 'revisão: "a sua resposta antiga" volta no dia 21 e no dia 365');
+    const L = G.limpaEstado({ v: 9, ui: { tema: 'roxo', teto: 999, atlas: 'mapa' }, feitas: { constructor: { sessoes: ['s1'] }, 'u05-caverna': { sessoes: ['s1', 's1', '<b>'] }, x: 3 }, cartoes: { 'u05-caverna.k1': { d: 99, prox: '2026-02-30' }, 'u05-caverna.k2': { d: 3, prox: '2026-12-07' }, 'constructor.k1': { d: 0, prox: '2026-12-07' }, '__proto__.k1': { d: 0, prox: '2026-12-07' } }, casa: { 'f-x': 'lido', 'f-y': 'bla' }, sessoes: [['2026-12-06', 30], ['2026-12-06', 15], ['x', 3]] });
+    ok(L.ui.atlas === 'mapa' && !('tema' in L.ui) && !('teto' in L.ui) && Object.keys(L.feitas).join() === 'u05-caverna' && L.feitas['u05-caverna'].sessoes.join() === 's1' && Object.keys(L.cartoes).join() === 'u05-caverna.k2' && L.casa['f-x'] === 'visto' && L.sessoes.length === 1 && L.sessoes[0][1] === 45 && !Object.prototype.hasOwnProperty.call(L.cartoes, '__proto__.k1'), 'guarda: limpaEstado tira preferência estranha, data inválida, "constructor" e "__proto__", soma os minutos do dia');
+    const N = G.limpaNotas({ notas: [{ id: 'n1', u: 'u05-caverna', bloco: 's3.b1', texto: 'x'.repeat(9000) }, { id: 'n1', u: 'u05-caverna', bloco: 'b1', texto: 'dup' }, { id: 'n2', u: '../x', bloco: 'b1', texto: 'x' }], respostas: { 'u05-caverna.j1': { texto: 'ok' }, 'constructor.x': { texto: 'não' } } });
+    ok(N.notas.length === 1 && N.notas[0].texto.length === 4000 && Object.keys(N.respostas).join() === 'u05-caverna.j1' && JSON.stringify(G.limpaEstado('lixo')).length > 10 && G.limpaNotas(null).notas.length === 0, 'guarda: notas cortadas em 4.000 letras, ids repetidos e chaves perigosas fora, lixo vira estado vazio');
+    const mem = { aprendiz_v1: '{nao é json' };
+    const g = G.cria({ getItem: k => (k in mem ? mem[k] : null), setItem: (k, v) => { mem[k] = String(v); }, removeItem: k => { delete mem[k]; } });
+    g.aposta('u05-caverna.ap1', 'sombras'); g.nota({ u: 'u05-caverna', bloco: 's3-1', texto: 'nota' });
+    const entram = g.entraCartoes('u05-caverna', [{ id: 'k1' }, { id: 'k5', plano: R.planoDe([21, 365]) }], '2026-12-06', R);
+    const exp = JSON.parse(JSON.stringify(g.exporta()));
+    g.apagaTudo(); const apagou = Object.keys(g.estado().cartoes).length === 0; const voltou = g.desfaz() && Object.keys(g.estado().cartoes).length === 2;
+    g.nota({ u: 'u05-caverna', bloco: 's3-1', texto: 'outra' }); const r = g.importa(exp, 'juntar');
+    ok(g.ok() && entram === 2 && exp.app === 'aprendiz' && apagou && voltou && r.ok && g.notas().length === 2 && g.aposta('u05-caverna.ap1').texto === 'sombras' && !G.analisa({ app: 'outro' }).ok, 'guarda: JSON estragado não derruba; cartões entram; exportar, apagar com Desfazer e importar juntando');
+  }
+}
+
+
+// ---------- hospedagem (frente F2): middleware, vercel.json, service worker, manifesto, ícones e prévia ----------
+{
+  const { default: middleware, config } = await import('../middleware.js');
+  const V = JSON.parse(await le('vercel.json'));
+  const html = await le('aprendiz.html');
+  const metaCsp = (html.match(/http-equiv="Content-Security-Policy"\s+content="([^"]+)"/) || [])[1] || '';
+  const dirs = p => Object.fromEntries(p.split(';').map(x => x.trim()).filter(Boolean).map(x => [x.split(/\s+/)[0], x.split(/\s+/).slice(1).sort().join(' ')]));
+  const mesmaCsp = (cab, meta) => { const a = dirs(cab), b = dirs(meta); return a['frame-ancestors'] === "'none'" && Object.keys(b).length >= 10 && Object.keys(b).every(k => a[k] === b[k]) && Object.keys(a).every(k => k === 'frame-ancestors' || k in b); };
+  ok(/<meta name="robots" content="noindex">/.test(html), 'aprendiz.html fora dos buscadores (<meta name="robots" content="noindex">)');
+
+  // middleware: na raiz de aprendiz.madeinbr.app, busca /aprendiz com o cabeçalho interno e devolve com título, prévia e manifesto do app
+  const fetch0 = globalThis.fetch, pedidos = [];
+  globalThis.fetch = async (u, o) => { pedidos.push({ u: String(u), h: (o && o.headers) || {} }); return new Response(html, { status: 200, headers: { 'content-type': 'text/html' } }); };
+  try {
+    ok(JSON.stringify(config.matcher) === '["/"]', 'o middleware só roda na raiz');
+    let r = await middleware(new Request('https://aprendiz.madeinbr.app/'));
+    const h1 = await r.text();
+    ok(pedidos.length === 1 && pedidos[0].u === 'https://aprendiz.madeinbr.app/aprendiz' && pedidos[0].h['x-aprendiz-interno'] === '1', 'na raiz de aprendiz.madeinbr.app, o middleware busca /aprendiz com o cabeçalho interno');
+    ok(/<title>Aprendiz<\/title>/.test(h1) && /og:image" content="https:\/\/aprendiz\.madeinbr\.app\/aprendiz\/og\.jpg"/.test(h1) && /og:url" content="https:\/\/aprendiz\.madeinbr\.app\/"/.test(h1), 'título e prévia do link (og:image do próprio endereço)');
+    ok(/<link rel="manifest" href="\/aprendiz\/manifest-app\.webmanifest">/.test(h1) && !/manifest\.webmanifest"/.test(h1.replace('manifest-app.webmanifest', '')), 'no endereço do app, o manifesto é o que começa em "/"');
+    ok(r.headers.get('x-robots-tag') === 'noindex' && r.headers.get('x-content-type-options') === 'nosniff' && r.headers.get('x-frame-options') === 'DENY' && /must-revalidate/.test(r.headers.get('cache-control') || ''), 'cabeçalhos do middleware: noindex, nosniff, sem embutir, sempre conferido');
+    ok(mesmaCsp(r.headers.get('content-security-policy') || '', metaCsp), 'a CSP do middleware é a do <meta> da casca, mais frame-ancestors');
+    pedidos.length = 0; r = await middleware(new Request('https://aprendiz-git-ramo-conta.vercel.app/'));
+    ok(pedidos.length === 1 && pedidos[0].u.endsWith('/aprendiz'), 'endereço de teste que começa com "aprendiz-" também abre o app');
+    pedidos.length = 0; r = await middleware(new Request('https://aprendizagem.exemplo.com/'));
+    ok(pedidos.length === 0 && r.headers.get('x-middleware-next') === '1', 'um endereço que só começa parecido não vira o app');
+    pedidos.length = 0; r = await middleware(new Request('https://mochilao.madeinbr.app/'));
+    ok(pedidos.length === 0 && r.headers.get('x-middleware-next') === '1', 'no endereço do mochilão o middleware não faz nada');
+    pedidos.length = 0; r = await middleware(new Request('https://egito.madeinbr.app/')); const hE = await r.text();
+    ok(pedidos[0].u === 'https://egito.madeinbr.app/egito' && !r.headers.get('content-security-policy') && !/manifest-app/.test(hE), 'o Egito continua igual (sem a CSP e o manifesto do Aprendiz)');
+    globalThis.fetch = async () => { throw new Error('caiu'); };
+    r = await middleware(new Request('https://aprendiz.madeinbr.app/'));
+    ok(r.headers.get('x-middleware-rewrite') === 'https://aprendiz.madeinbr.app/aprendiz', 'se a busca falhar, reescreve para /aprendiz');
+  } finally { globalThis.fetch = fetch0; }
+
+  // vercel.json (conversão mínima das fontes, como nos testes do Egito e do Estudos)
+  const re = src => new RegExp('^' + src.replace(/\/:[a-z]+\(/g, '/(') + '$');
+  const casaHost = (regra, host) => (regra.has || []).every(h => h.type !== 'host' || new RegExp('^' + h.value + '$').test(host));
+  const redir = (host, caminho, cab = {}) => { const x = V.redirects.find(q => casaHost(q, host) && (q.missing || []).every(m => m.type !== 'header' || !(m.key in cab)) && re(q.source).test(caminho)); return x ? x.destination : null; };
+  const cabs = (host, caminho) => { const o = {}; V.headers.filter(q => casaHost(q, host) && re(q.source).test(caminho)).forEach(q => q.headers.forEach(h => { o[h.key.toLowerCase()] = h.value; })); return o; };
+  const AP = 'aprendiz.madeinbr.app', AT = 'aprendiz-git-ramo-conta.vercel.app', M = 'mochilao.madeinbr.app';
+  ok(['/aprendiz', '/aprendiz.html', '/telas', '/index.html', '/egito', '/estudos', '/inv', '/peru'].every(c => redir(AP, c) === '/') && redir(AT, '/aprendiz') === '/', 'no endereço do Aprendiz, as outras páginas do repositório voltam para a raiz');
+  ok(redir(AP, '/aprendiz', { 'x-aprendiz-interno': '1' }) === null, 'a busca do middleware (com o cabeçalho interno) não é redirecionada');
+  ok(['/aprendiz/dados/atlas.json', '/aprendiz/img/i-u01-capivara-640.webp', '/aprendiz/sw.js', '/aprendiz/pecas/teste.html', '/telas/cartazes/ef98f5a489a0940f.webp', '/telas/posteres.json'].every(c => redir(AP, c) === null), 'dados, fotos, o service worker, o banco de prova e os cartazes do Whatch não são redirecionados');
+  ok(redir(M, '/aprendiz') === null && ['inv.madeinbr.app', 'whatch.madeinbr.app', 'estudos.madeinbr.app', 'egito.madeinbr.app'].every(h => redir(h, '/aprendiz') === '/'), 'no mochilão /aprendiz abre; nos outros apps volta para a raiz deles');
+  let c = cabs(AP, '/');
+  ok(c['x-robots-tag'] === 'noindex' && c['x-content-type-options'] === 'nosniff' && c['x-frame-options'] === 'DENY' && mesmaCsp(c['content-security-policy'] || '', metaCsp), 'no endereço do Aprendiz, toda resposta sai com noindex, nosniff e a CSP do <meta> (mais frame-ancestors)');
+  c = cabs(M, '/aprendiz');
+  ok(c['x-robots-tag'] === 'noindex' && mesmaCsp(c['content-security-policy'] || '', metaCsp) && /must-revalidate/.test(c['cache-control'] || ''), 'em mochilao.madeinbr.app/aprendiz: noindex, a mesma CSP e sempre conferida');
+  ok(cabs(AP, '/aprendiz/sw.js')['service-worker-allowed'] === '/' && /must-revalidate/.test(cabs(AP, '/aprendiz/sw.js')['cache-control'] || ''), 'o service worker pode valer para a raiz do endereço (Service-Worker-Allowed: /) e não fica velho');
+  ok(/must-revalidate/.test(cabs(M, '/aprendiz/dados/atlas.json')['cache-control'] || '') && /must-revalidate/.test(cabs(M, '/aprendiz/pecas/tocha.js')['cache-control'] || '') && /max-age=2592000/.test(cabs(M, '/aprendiz/img/i-u01-capivara-640.webp')['cache-control'] || '') && /max-age=86400/.test(cabs(M, '/aprendiz/og.jpg')['cache-control'] || ''), 'cache: dados e código sempre conferidos, fotos por 30 dias, ícones por um dia');
+  ok(/application\/manifest\+json/.test(cabs(M, '/aprendiz/manifest.webmanifest')['content-type'] || '') && /application\/manifest\+json/.test(cabs(M, '/aprendiz/manifest-app.webmanifest')['content-type'] || ''), 'os dois manifestos saem como application/manifest+json');
+  ok(cabs(AP, '/aprendiz/dados/u/u05-caverna.json')['x-robots-tag'] === 'noindex' && cabs(M, '/aprendiz/dados/atlas.json')['x-robots-tag'] === 'noindex', 'os arquivos do app também ficam fora dos buscadores');
+  ok(!cabs(M, '/telas')['content-security-policy'] && !cabs(M, '/egito')['content-security-policy'] && !cabs('egito.madeinbr.app', '/')['content-security-policy'], 'nos outros apps, nada muda nos cabeçalhos');
+
+  // manifestos, ícones e prévia
+  const png = async p => { const b = await readFile(new URL(p, raiz)); return b.subarray(1, 4).toString('latin1') === 'PNG' ? [b.readUInt32BE(16), b.readUInt32BE(20)] : null; };
+  const jpg = async p => { const b = await readFile(new URL(p, raiz)); if (b[0] !== 0xff || b[1] !== 0xd8) return null; for (let i = 2; i < b.length - 9;) { if (b[i] !== 0xff) return null; const t = b[i + 1], n = b.readUInt16BE(i + 2); if (t >= 0xc0 && t <= 0xc3) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; i += 2 + n; } return null; };
+  const tam = { 'aprendiz/icone-180.png': 180, 'aprendiz/icone-192.png': 192, 'aprendiz/icone-512.png': 512, 'aprendiz/icone-mask-512.png': 512 };
+  let icOk = await existe('aprendiz/icone.svg') && /<svg[^>]+viewBox/.test(await le('aprendiz/icone.svg'));
+  for (const [p, t] of Object.entries(tam)) { const d = await png(p).catch(() => null); if (!d || d[0] !== t || d[1] !== t) icOk = false; }
+  ok(icOk, 'ícones: icone.svg e PNG de 180, 192 e 512 (e o de máscara) nas medidas certas');
+  const og = await jpg('aprendiz/og.jpg').catch(() => null);
+  ok(og && og[0] === 1200 && og[1] === 630, 'imagem da prévia: og.jpg de 1200 por 630 (' + (og ? og.join(' x ') : 'não achei') + ')');
+  const man = await lerJ('aprendiz/manifest.webmanifest').catch(() => null), manA = await lerJ('aprendiz/manifest-app.webmanifest').catch(() => null);
+  let icMan = true; for (const m of [man, manA]) for (const i of (m && m.icons) || []) if (!(await existe(i.src.replace(/^\//, '')))) icMan = false;
+  ok(man && manA && man.scope === '/aprendiz' && /^\/aprendiz(#|$)/.test(man.start_url) && manA.scope === '/' && /^\/(#|$)/.test(manA.start_url) && man.lang === 'pt-BR' && man.icons.some(i => i.purpose === 'maskable') && icMan && JSON.stringify(man.icons) === JSON.stringify(manA.icons), 'manifestos: /aprendiz em mochilao.madeinbr.app e / no endereço do app, com os mesmos ícones (todos existem)');
+  ok(/<link rel="manifest" href="\/aprendiz\/manifest\.webmanifest">/.test(html) && /<link rel="apple-touch-icon" href="\/aprendiz\/icone-180\.png">/.test(html) && /og:image" content="https:\/\/[a-z.]+\/aprendiz\/og\.jpg"/.test(html), 'a casca liga o manifesto, o ícone da tela de início e a imagem da prévia');
+
+  // service worker
+  const sw = await le('aprendiz/sw.js'), app = await le('aprendiz/app.js');
+  const lista = nome => { const m = sw.match(new RegExp('var ' + nome + " = \\[([^\\]]*)\\]")); return m ? [...m[1].matchAll(/'([a-z0-9-]+)'/g)].map(x => x[1]) : []; };
+  const modosArqs = (await arvore('aprendiz/modos/')).filter(p => p.endsWith('.js')).map(p => p.slice(15, -3));
+  const pecasArqs = (await arvore('aprendiz/pecas/')).filter(p => /^aprendiz\/pecas\/[a-z0-9-]+\.js$/.test(p)).map(p => p.slice(15, -3));
+  ok(JSON.stringify(lista('MODOS').sort()) === JSON.stringify(modosArqs.sort()) && JSON.stringify(lista('PECAS').sort()) === JSON.stringify(pecasArqs.sort()), 'o service worker guarda todos os modos (' + modosArqs.length + ') e todas as peças (' + pecasArqs.length + ')');
+  const fixos = [...sw.matchAll(/R \+ '([a-z0-9/._-]+)'/g)].map(m => 'aprendiz/' + m[1]).filter(p => !/\/$/.test(p) && /\.[a-z]+$/.test(p));
+  const faltam = []; for (const p of fixos) if (!(await existe(p))) faltam.push(p);
+  ok(fixos.length >= 15 && faltam.length === 0, 'todo arquivo fixo da casca do service worker existe (' + fixos.length + (faltam.length ? '; faltam ' + faltam.join(', ') : '') + ')');
+  ok(/var VERSAO = 'v\d+'/.test(sw) && /aprendiz-casca-/.test(sw) && /'aprendiz-dados'/.test(sw) && /'aprendiz-img'/.test(sw) && !/status === 404/.test(sw) && /tipo === 'guardar'/.test(sw), 'service worker: VERSAO, três caches (casca, dados, imagens), "guardar" e 404 tratado como erro comum');
+  ok(/register\('\/aprendiz\/sw\.js', \{ scope: ehApp\(\) \? '\/' : '\/aprendiz' \}\)/.test(app) && /tipo: 'guardar'/.test(app), 'a página registra /aprendiz/sw.js com escopo "/" no endereço do app e "/aprendiz" fora dele, e pede para guardar a trilha');
+}
+console.log(falhas ? `\n${falhas} FALHA(S)` : '\nTUDO OK'); process.exit(falhas ? 1 : 0);

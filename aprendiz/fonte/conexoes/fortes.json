@@ -1,0 +1,109 @@
+{
+ "v": 1,
+ "sobre": "As conexões fortes da trilha (desenho da trilha, seção 3) que não estão nos arquivos das unidades, conferidas pela frente F1 em 06/12/2026. Já estão nas unidades: 1 (c-u02-cabeca-de-boi), 5 (c-u02-diluvio), 6 (c-u07-jones-familia e c-u07-mae-mater), 11 (c-u09-kardec-umbanda), 12 (c-u09-umbanda-quimbundo) e 13 (c-u01-gobekli-agricultura). A 10 (Epicteto e Marco Aurélio) caiu: os dois estão no mesmo nó e nenhuma fonte aberta liga Epicteto à terapia cognitiva; entraram as reservas Schopenhauer e as Upanixades, e Kandinsky e a teosofia. A 14 virou leitura e a 15 é leitura desde o desenho.",
+ "conexoes": [
+  {
+   "id": "c-forte-buda-de-toga",
+   "de": "arte-grega", "para": "arte-gandara",
+   "tipo": "fusao", "tipos2": ["rota"], "base": "documentada", "dirigida": true,
+   "titulo": "O Buda de toga",
+   "texto": "Em Gandara, onde hoje ficam o Afeganistão e o Paquistão, escultores budistas juntaram o jeito grego de modelar o corpo aos sinais indianos do Buda: o coque da sabedoria e o tufo de pelos entre os olhos. O manto cai em dobras que lembram a toga romana. A região ficava no cruzamento das rotas entre Roma e a China Han.",
+   "aposta": "Uma estátua do Buda feita há 1.800 anos: o que nela vem da Grécia?",
+   "passa_por": ["budismo"],
+   "fonte": {"titulo": "Art Institute of Chicago, fichas de Buda caminhando (153239), Buda pregando (151085) e Cabeça de bodisatva (153532), de Gandara", "url": "https://www.artic.edu/artworks/153239"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-aristoteles-deserto",
+   "de": "aristoteles", "para": "tomas-aquino",
+   "tipo": "traducao", "tipos2": ["rota"], "base": "documentada", "dirigida": true,
+   "titulo": "Aristóteles deu a volta pelo deserto",
+   "texto": "Cristãos da Síria verteram Aristóteles do grego para o siríaco. Em Bagdá, tradutores como Hunayn ibn Ishaq, cristão, passaram a obra ao árabe. Em Córdoba, Ibn Rushd comentou quase tudo. Em Toledo, no século 12, cristãos com a ajuda de sábios judeus traduziram do árabe para o latim, e os comentários de Ibn Rushd chegaram por volta de 1220. Tomás de Aquino lia Aristóteles com o Comentador ao lado, e discordava dele onde a Igreja discordava.",
+   "aposta": "Por onde um livro grego passou para chegar a um frade de Paris?",
+   "passa_por": ["falsafa", "arabe-traducoes", "geo-bagda-cordoba", "averrois-maimonides"],
+   "rota": [[37.98, 23.73], [37.16, 38.79], [33.34, 44.4], [37.88, -4.78], [39.86, -4.02], [48.85, 2.34]],
+   "fonte": {"titulo": "Stanford Encyclopedia of Philosophy, verbetes Influence of Arabic and Islamic Philosophy on the Latin West, Greek Sources in Arabic and Islamic Philosophy e Ibn Rushd", "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-cinco-vozes",
+   "de": "heraclito", "para": "confucio",
+   "tipo": "contemporaneos", "base": "documentada", "dirigida": false,
+   "titulo": "Cinco vozes, nenhuma carta",
+   "texto": "Por volta de 500 a.C., Heráclito ensinava em Éfeso e Confúcio ensinava na China. Sem contato provado: não há sinal de que um soubesse do outro. Karl Jaspers chamou esse tempo, de 800 a 200 a.C., de era axial. Se foi acaso ou algo em comum, a tese segue em debate.",
+   "aposta": "Heráclito e Confúcio viveram no mesmo século. Algum dos dois soube do outro?",
+   "fonte": {"titulo": "Stanford Encyclopedia of Philosophy, verbetes Heraclitus, Confucius e Comparative Philosophy of Religion", "url": "https://plato.stanford.edu/entries/confucius/"},
+   "certeza": "media", "ressalva": "As datas de Confúcio são as tradicionais, e as de Heráclito vêm de quando ele estava ativo. A era axial é tese debatida (ver a unidade 4).", "de_quem": ""
+  },
+  {
+   "id": "c-forte-paraiso",
+   "de": "imperio-persa", "para": "biblia-hebraica",
+   "tipo": "palavra", "tipos2": ["traducao"], "base": "documentada", "dirigida": true,
+   "titulo": "O paraíso era um parque",
+   "texto": "Paraíso vem do grego paradeisos, uma palavra do Oriente. O primeiro grego a usá-la, Xenofonte, falava sempre dos parques murados dos reis e nobres persas. Na tradução grega da Bíblia hebraica, a palavra vira o jardim do Éden; depois, a morada dos bem-aventurados. Se ideias persas também entraram na fé de Israel, é outra pergunta.",
+   "aposta": "De onde vem a palavra paraíso?",
+   "fonte": {"titulo": "Liddell, Scott e Jones, A Greek-English Lexicon, verbete paradeisos (Perseus)", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=para/deisos"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-prensa-teses",
+   "de": "papel-imprensa", "para": "reforma",
+   "tipo": "tecnica", "base": "documentada", "dirigida": true,
+   "titulo": "A prensa que espalhou as teses",
+   "texto": "Em 1517, Lutero escreveu 95 teses contra as indulgências, para um debate. A história de que ele as pregou na porta da igreja é lenda: parece que só as mandou ao arcebispo de Mainz. Foi graças às versões impressas que elas logo correram longe.",
+   "aposta": "O que fez as teses de um professor de Wittenberg correrem a Alemanha?",
+   "fonte": {"titulo": "Stanford Encyclopedia of Philosophy, verbete Martin Luther", "url": "https://plato.stanford.edu/entries/luther/"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-onda-arles",
+   "de": "ukiyo-e", "para": "pos-impressionismo",
+   "tipo": "influencia", "base": "documentada", "dirigida": true,
+   "titulo": "O Japão que Van Gogh viu em Arles",
+   "texto": "De Arles, Van Gogh escreveu a Émile Bernard que a região lhe parecia tão bonita quanto o Japão, e que, mesmo que os japoneses não avançassem na própria terra, a arte deles continuava na França. Queria pintar à maneira japonesa, em cores chapadas, uma ao lado da outra, e desenhar como nas estampas de crepe.",
+   "aposta": "Em Arles, no sul da França, que outro país Van Gogh dizia enxergar?",
+   "fonte": {"titulo": "Vincent van Gogh, The Letters of a Post-Impressionist, tradução de Anthony M. Ludovici, cartas a Émile Bernard (Project Gutenberg)", "url": "https://www.gutenberg.org/ebooks/40393"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-vulcao-frankenstein",
+   "de": "tambora", "para": "romantismo-literario",
+   "tipo": "choque", "base": "leitura", "dirigida": true,
+   "titulo": "O vulcão e o verão sem sol",
+   "texto": "Em abril de 1815, o Tambora explode na Indonésia. No verão de 1816, na Suíça, vizinha de Lord Byron, Mary Shelley conta que choveu sem parar e que, presos em casa, cada um prometeu escrever uma história de fantasma. A dela virou Frankenstein. Ligar as duas pontas é a leitura de quem estuda o clima daquele ano.",
+   "aposta": "O que um vulcão na Indonésia pode ter a ver com Frankenstein?",
+   "fonte": {"titulo": "Mary Shelley, introdução de 1831 a Frankenstein, e Thomas Stamford Raffles, The History of Java (1817), no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/42324"},
+   "certeza": "baixa", "ressalva": "As duas pontas estão nas fontes: a erupção em Raffles e o verão chuvoso em Mary Shelley, que não fala do vulcão. A ligação entre a erupção e o frio de 1816 é a explicação corrente da ciência do clima, mas nenhuma fonte dela foi aberta nesta conferência.", "de_quem": "Leitura do Aprendiz, a partir da explicação corrente da ciência do clima"
+  },
+  {
+   "id": "c-forte-dezesseis",
+   "de": "orixas-ioruba", "para": "classicos-chineses",
+   "tipo": "forma", "tipos2": ["mesma-pergunta"], "base": "leitura", "dirigida": false,
+   "titulo": "Dezesseis vezes dezesseis",
+   "texto": "O saber de Ifá se guarda em 256 odus, dezesseis vezes dezesseis. O Livro das Mutações, na China, tem 64 hexagramas, feitos de seis linhas que são inteiras ou partidas. Os dois números são potências de dois. Sem contato provado e sem parentesco: é para treinar o olho, sabendo que semelhança não é origem.",
+   "aposta": "Ifá e o Livro das Mutações: são parentes?",
+   "fonte": {"titulo": "UNESCO, Ifa divination system (patrimônio imaterial); Stanford Encyclopedia of Philosophy, verbete Chinese Philosophy of Change (Yijing)", "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146"},
+   "certeza": "media", "ressalva": "Os números estão nas fontes. A comparação é nossa. Que Leibniz viu no Livro das Mutações o seu sistema binário é história conhecida, mas nenhuma fonte dela foi aberta nesta conferência, e por isso ficou fora do texto.", "de_quem": "Leitura do Aprendiz"
+  },
+  {
+   "id": "c-forte-schopenhauer-upanixades",
+   "de": "upanixades", "para": "schopenhauer",
+   "tipo": "traducao", "tipos2": ["influencia"], "base": "documentada", "dirigida": true,
+   "titulo": "As Upanixades em latim, via persa",
+   "texto": "A primeira tradução das Upanixades para uma língua da Europa fez uma volta: Dara Shikoh, com sábios hindus, as passou do sânscrito para o persa, e Anquetil-Duperron, em 1801, do persa para o latim. Foi esse livro que Schopenhauer começou a ler em março de 1814 e que, já velho, ainda lia antes de dormir.",
+   "aposta": "Em que língua Schopenhauer leu as Upanixades?",
+   "fonte": {"titulo": "Stanford Encyclopedia of Philosophy, verbete Arthur Schopenhauer", "url": "https://plato.stanford.edu/entries/schopenhauer/"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-kandinsky-teosofia",
+   "de": "teosofia", "para": "abstracao",
+   "tipo": "influencia", "base": "documentada", "dirigida": true,
+   "titulo": "A teosofia na pintura que fala como música",
+   "texto": "No livro Do Espiritual na Arte, Kandinsky cita Madame Blavatsky e a Sociedade Teosófica como sinal de um grande movimento espiritual e resume a doutrina dela. O tradutor inglês do livro escreveu que Kandinsky pinta música.",
+   "aposta": "O que um livro de esoterismo tem a ver com a pintura sem figura?",
+   "fonte": {"titulo": "Wassily Kandinsky, Concerning the Spiritual in Art, tradução de Michael Sadleir (Project Gutenberg)", "url": "https://www.gutenberg.org/ebooks/5321"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  }
+ ]
+}
