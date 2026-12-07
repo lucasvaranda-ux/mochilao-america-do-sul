@@ -1,0 +1,127 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U26, O século das guerras (frente G6 da volta 2, 06/12/2026). A c-u26-agostinho-arendt faz o papel da forte c-forte-arendt-agostinho do desenho.",
+ "conexoes": [
+  {
+   "id": "c-u26-agostinho-arendt",
+   "de": "agostinho",
+   "para": "arendt",
+   "tipo": "releitura",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A tese de uma judia alemã sobre um bispo africano",
+   "texto": "O primeiro livro de Hannah Arendt, a tese orientada por Jaspers e publicada em 1929, é sobre o conceito de amor em Agostinho, o bispo de Hipona, no norte da África.",
+   "aposta": "O que um bispo do norte da África, do século 5, tem a ver com uma pensadora judia que fugiu do nazismo?",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Hannah Arendt",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u26-socrates-arendt",
+   "de": "socrates",
+   "para": "arendt",
+   "tipo": "releitura",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "Pensar é conversar consigo mesmo",
+   "texto": "Arendt escreveu que Eichmann não conseguia pensar, e que pensar é como ter uma conversa interior consigo mesmo; quem não aguenta viver em desacordo consigo mesmo recusa certos atos. A ideia do diálogo interior vem de Sócrates.",
+   "fonte": {
+    "titulo": "Internet Encyclopedia of Philosophy e Stanford Encyclopedia of Philosophy, verbetes Hannah Arendt",
+    "url": "https://iep.utm.edu/hannah-arendt/"
+   },
+   "certeza": "media",
+   "ressalva": "As duas enciclopédias falam do diálogo de mim comigo mesmo e de quem não pode fugir de si, mas não citam Sócrates; a ponte com Sócrates é do Aprendiz. Arendt a faz em A vida do espírito, livro que não foi aberto nesta pesquisa.",
+   "de_quem": "Leitura do Aprendiz, a partir de Hannah Arendt"
+  },
+  {
+   "id": "c-u26-shoah-declaracao",
+   "de": "shoah",
+   "para": "declaracao-1948",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Uma lista contra a repetição",
+   "texto": "A Declaração Universal dos Direitos Humanos, adotada em 10 de dezembro de 1948, foi movida expressamente pela vontade de impedir que se repetissem atrocidades como o Holocausto.",
+   "fonte": {
+    "titulo": "Internet Encyclopedia of Philosophy, verbete Human Rights",
+    "url": "https://iep.utm.edu/hum-rts/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u26-imperialismo-shoah",
+   "de": "imperialismo",
+   "para": "shoah",
+   "tipo": "releitura",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "As colônias antes dos campos",
+   "texto": "Em As origens do totalitarismo, Arendt diz que o imperialismo do século 19 preparou o terreno para o totalitarismo do século 20. Fanon e Césaire, vindos das colônias, fizeram a mesma pergunta por outro lado: o que vale o humanismo de quem domina outros povos?",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbetes Hannah Arendt e Frantz Fanon",
+    "url": "https://plato.stanford.edu/entries/arendt/"
+   },
+   "certeza": "media",
+   "ressalva": "A frase sobre o imperialismo é da Stanford sobre Arendt; juntar a ela Fanon e Césaire é aproximação do Aprendiz, que a Stanford sobre Fanon só sugere ao falar do humanismo.",
+   "de_quem": "Hannah Arendt; a aproximação com Fanon e Césaire é do Aprendiz"
+  },
+  {
+   "id": "c-u26-exilio-frankfurt",
+   "de": "exilio-1933",
+   "para": "foucault-frankfurt",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A Escola de Frankfurt na Califórnia",
+   "texto": "O Instituto de Pesquisa Social, fundado em Frankfurt em 1923, seguiu trabalhando no exílio. Adorno saiu da Alemanha em 1934, passou por Oxford e Nova York e escreveu com Horkheimer, de 1939 a 1944, no sul da Califórnia, a Dialética do esclarecimento.",
+   "rota": [
+    [
+     50.11,
+     8.68
+    ],
+    [
+     51.75,
+     -1.26
+    ],
+    [
+     40.71,
+     -74.0
+    ],
+    [
+     34.05,
+     -118.24
+    ]
+   ],
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbetes Theodor W. Adorno e Critical Theory",
+    "url": "https://plato.stanford.edu/entries/adorno/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u26-guerra-existencialismo",
+   "de": "guerras-mundiais",
+   "para": "fenomenologia-existencialismo",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Uma filosofia nascida das ruínas",
+   "texto": "O existencialismo explodiu na França do meio do século 20 tendo ao fundo a Segunda Guerra, os campos de morte e a bomba atômica; a palavra foi lançada em 1943.",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Existentialism",
+    "url": "https://plato.stanford.edu/entries/existentialism/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  }
+ ]
+}

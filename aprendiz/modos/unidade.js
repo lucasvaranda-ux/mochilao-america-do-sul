@@ -26,6 +26,15 @@
     return (hh ? hh + ':' + String(mm).padStart(2, '0') : String(mm)) + ':' + String(ss).padStart(2, '0');
   }
   function nomeNo(id) { var n = app().no ? app().no(id) : null; return n ? (n.titulo || n.curto || id) : id; }
+  // título com artigo depois de preposição: "a O Zohar" vira "ao Zohar", "de A Regra" vira "da Regra"; sem preposição, o artigo fica minúsculo
+  var CONTRAI = { de: { o: 'do', a: 'da', os: 'dos', as: 'das' }, a: { o: 'ao', a: 'à', os: 'aos', as: 'às' }, em: { o: 'no', a: 'na', os: 'nos', as: 'nas' }, por: { o: 'pelo', a: 'pela', os: 'pelos', as: 'pelas' } };
+  function comPrep(prep, t) {
+    t = txt(t); var m = /^(O|A|Os|As) (\S.*)$/.exec(t);
+    if (!m) return prep ? prep + ' ' + t : t;
+    var art = m[1].toLowerCase();
+    return (prep ? (CONTRAI[prep] ? CONTRAI[prep][art] : prep + ' ' + art) : art) + ' ' + m[2];
+  }
+  function oQueLiga(de, para) { return 'O que liga ' + comPrep('', nomeNo(de)) + ' ' + comPrep('a', nomeNo(para)) + '?'; }
   function cada(lista, fn) { (lista || []).forEach(function (x, i) { try { fn(x, i); } catch (e) { if (window.console) console.warn('unidade: item', e); } }); }
 
   // ---------- grau, fonte, afirmação ----------
@@ -87,6 +96,52 @@
       o.rotulo ? h('label', { for: id, class: 'campo-rot' }, o.rotulo) : null,
       ta,
       h('div', { class: 'campo-pe' }, h('button', { type: 'button', class: 'bt' + (o.pri ? ' pri' : ''), onclick: grava }, o.botao || 'Guardar'), st));
+  }
+
+  // ---------- as três perguntas da viagem (jogo de id fixo "jv", a última tela de cada unidade da volta 2) ----------
+  // A resposta vai para o Caderno (As viagens). Na última unidade da volta, abaixo do campo, a lista das respostas
+  // de todas as unidades da volta, na ordem da trilha, refeita quando a pessoa escreve.
+  function voltaDaUnidade(atlas, id) {
+    var vs = (atlas && atlas.trilha && atlas.trilha.voltas) || [];
+    return vs.filter(function (v) { return (v.unidades || []).indexOf(id) >= 0; })[0] || null;
+  }
+  function jv(el, b, C, k) {
+    el.classList.add('bl-jv');
+    el.appendChild(campo({ chave: k, linhas: 4, dica: 'O que viajou?\nPor onde?\nO que virou?' }));
+    var v = voltaDaUnidade(C.atlas, C.u.id);
+    var us = v ? (v.unidades || []) : [];
+    var ultima = us.length > 1 && us[us.length - 1] === C.u.id;
+    if (!ultima) {
+      el.appendChild(h('p', { class: 'pequeno fraco' }, 'Esta resposta vai para o Caderno, em ', h('a', { href: '#/caderno?s=viagens', 'data-ir': 'caderno?s=viagens' }, 'As viagens'), ', junto com as das outras unidades da volta.'));
+      return el;
+    }
+    var porId = {};
+    ((C.atlas && C.atlas.unidades) || []).forEach(function (u) { porId[u.id] = u; });
+    var caixa = h('div', { class: 'jv-todas' });
+    function lista() {
+      U.limpa(caixa);
+      var feitas = us.filter(function (id) { return (G().resposta(id + '.jv') || '').trim(); }).length;
+      caixa.appendChild(h('h3', null, 'As suas viagens'));
+      caixa.appendChild(h('p', { class: 'pequeno fraco' }, feitas + ' de ' + us.length + ' unidades respondidas. É assim que a volta responde à própria pergunta: com as suas palavras.'));
+      var ol = h('ol', { class: 'jv-lista' });
+      cada(us, function (id) {
+        var u = porId[id], r = (G().resposta(id + '.jv') || '').trim();
+        ol.appendChild(h('li', { class: 'jv-it' + (r ? '' : ' vazio'), 'data-dominio': u ? u.dominio : null },
+          h('p', { class: 'jv-u' }, u ? U.glifo(u.dominio) : null, ' ', h('a', { href: '#/u/' + id, 'data-ir': '#/u/' + id }, (u ? u.n + ' · ' + txt(u.curto || u.titulo) : id))),
+          r ? h('p', { class: 'jv-r' }, r) : h('p', { class: 'pequeno fraco' }, 'Ainda em branco.')));
+      });
+      caixa.appendChild(ol);
+      caixa.appendChild(h('p', { class: 'pequeno' }, h('a', { href: '#/caderno?s=viagens', 'data-ir': 'caderno?s=viagens' }, 'Ver no Caderno →')));
+    }
+    lista();
+    el.appendChild(caixa);
+    var ouve = function (ev) {
+      if (!document.body.contains(el)) { window.removeEventListener('aprendiz:guarda', ouve); return; }
+      var o = ev.detail && ev.detail.o_que;
+      if (!o || /resposta|importa|apaga/.test(o)) { try { lista(); } catch (e) { /* nada */ } }
+    };
+    window.addEventListener('aprendiz:guarda', ouve);
+    return el;
   }
 
   // ---------- mídia: cartaz, capa, onde assistir ----------
@@ -447,7 +502,7 @@
     },
     jogo: function (b, C) {
       var k = C.u.id + '.' + b.id;
-      var nome = (C.atlas.jogos && C.atlas.jogos[b.jogo]) || 'Jogo';
+      var nome = b.id === 'jv' ? 'As três perguntas da viagem' : (C.atlas.jogos && C.atlas.jogos[b.jogo]) || 'Jogo';
       var el = h('div', { class: 'bl-jogo jogo-' + txt(b.jogo) }, h('p', { class: 'k' }, nome));
       if (b.jogo === 'aposta') {
         var c = por(C.u.conexoes, b.conexao);
@@ -482,6 +537,7 @@
         return el;
       }
       el.appendChild(h('p', null, txt(b.texto)));
+      if (b.id === 'jv') return jv(el, b, C, k);
       el.appendChild(campo({ chave: k, linhas: 6 }));
       return el;
     },
@@ -664,7 +720,7 @@
   }
   function frenteCartao(k, C) {
     if (k.tipo === 'pergunta' || k.tipo === 'onde') return txt(k.frente);
-    if (k.tipo === 'conexao') { var c = por(C.u.conexoes, k.conexao); return c ? 'O que liga ' + nomeNo(c.de) + ' a ' + nomeNo(c.para) + '?' : 'Uma conexão'; }
+    if (k.tipo === 'conexao') { var c = por(C.u.conexoes, k.conexao); return c ? oQueLiga(c.de, c.para) : 'Uma conexão'; }
     if (k.tipo === 'principio') { var p = por(C.u.principios, k.principio); return p ? '"' + txt(p.texto) + '" Qual é a melhor objeção?' : 'Um princípio'; }
     if (k.tipo === 'sua-resposta') return 'A sua aposta volta daqui a ' + (k.dias || [21, 365]).join(' e ') + ' dias.';
     return '';
@@ -1042,6 +1098,6 @@
     grau: grau, linkFonte: linkFonte, afirmacao: afirmacao, campo: campo,
     cartaz: cartaz, capa: capa, cartaFilme: cartaFilme, cartaLivro: cartaLivro, ondeAssistir: ondeAssistir, carregaFO: carregaFO, itemFO: itemFO,
     estadoCasa: estadoCasa, debate: debate, cartaoVideo: cartaoVideo, foto: foto, credito: credito, traco: traco, conexaoCartao: conexaoCartao,
-    nomeNo: nomeNo, dataBR: dataBR, frenteCartao: frenteCartao, cartoesDa: cartoesDa, por: por
+    nomeNo: nomeNo, comPrep: comPrep, oQueLiga: oQueLiga, dataBR: dataBR, frenteCartao: frenteCartao, cartoesDa: cartoesDa, por: por
   };
 })();

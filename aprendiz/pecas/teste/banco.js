@@ -175,7 +175,16 @@
       ]
     } }
   };
-  var ORDEM = ['tocha', 'boi-vira-a', 'cinco-vozes', 'caverna', 'tres-janelas', 'palavra-viaja', 'correntes', 'tres-raizes', 'potencia', 'lentes', 'dois-lados', 'arvore', 'passo-a-passo'];
+  // as cenas da volta 2 (aprendiz/pecas/teste/banco2.js, carregado antes deste arquivo): também são EXEMPLOS
+  var V2 = window.APRENDIZ_BANCO2 || null;
+  try {
+    if (V2) {
+      Object.keys(V2.ex || {}).forEach(function (k) { EX[k] = V2.ex[k]; });
+      UNIDADE.fontes = UNIDADE.fontes.concat(V2.fontes || []);
+    }
+  } catch (e) { V2 = null; }
+  var ORDEM = ['tocha', 'boi-vira-a', 'cinco-vozes', 'caverna', 'tres-janelas', 'palavra-viaja', 'correntes', 'tres-raizes', 'potencia', 'lentes', 'dois-lados', 'arvore', 'passo-a-passo']
+    .concat(V2 && Array.isArray(V2.ordem) ? V2.ordem : []);
 
   // ---------- consulta ----------
   var q = {};
@@ -252,10 +261,16 @@
   aviso.textContent = q.vazio === '1'
     ? 'Sem args: a peça deve mostrar só o desenho, sem nenhum dado, ou sumir.'
     : 'Dados de EXEMPLO, só para testar o desenho. Não são conteúdo conferido: cada número, data, letra e etimologia de verdade vem da pesquisa, com fonte.';
-  pAtlas.then(function (atlas) {
+  // as fotos de exemplo (buda-muda) são mídias publicadas: vêm de midias.json, com o crédito delas
+  var pMidias = V2 && V2.imagens && V2.imagens.length ? A.dados('midias').catch(function () { return null; }) : Promise.resolve(null);
+  Promise.all([pAtlas, pMidias]).then(function (r) {
+    var atlas = r[0], midias = r[1];
     var args = q.vazio === '1' ? {} : JSON.parse(JSON.stringify(ex.args || {}));
     var unidade = q.vazio === '1' ? null : JSON.parse(JSON.stringify(UNIDADE));
     if (unidade) unidade.dominio = ex.dominio || unidade.dominio;
+    try {
+      if (unidade && midias) unidade.midias = { filmes: [], livros: [], videos: [], imagens: (midias.imagens || []).filter(function (i) { return V2.imagens.indexOf(i.id) >= 0; }) };
+    } catch (e) {}
     return monta(args, unidade, atlas);
   }).catch(function (e) { alvo.textContent = 'Erro: ' + (e && e.message); pronto(); });
 })();

@@ -1,0 +1,862 @@
+{
+ "v": 1,
+ "id": "u18-catedrais-mali",
+ "n": 18,
+ "volta": 2,
+ "estado": "pronta",
+ "titulo": "Catedrais e Mali",
+ "curto": "Catedrais e Mali",
+ "pergunta": "O que ligava Chartres a Tombuctu nos mesmos séculos?",
+ "resumo": "Enquanto a França erguia catedrais de vidro, o Mali mandava ouro pelo Saara, lia livros em árabe e guardava a sua fundação na voz; o ouro, o sal, os livros e a peste ligavam os dois mundos.",
+ "dominio": "historia",
+ "dominios2": [
+  "arte",
+  "fe"
+ ],
+ "ancora": {
+  "no": "imperios-africanos",
+  "lugar": "Mali, a caminho de Meca pelo Cairo",
+  "ano": 1324,
+  "quando_txt": "1324"
+ },
+ "nos": [
+  "imperios-africanos",
+  "geo-saara",
+  "mansa-musa",
+  "tombuctu",
+  "epopeia-sundiata",
+  "oralidade-africana",
+  "chartres",
+  "romanico-gotico",
+  "catolicismo-medieval",
+  "idade-media-europa",
+  "hildegarda",
+  "dante-vernaculo",
+  "averrois-maimonides",
+  "tomas-aquino",
+  "expansao-isla",
+  "peste-negra",
+  "neoconfucionismo",
+  "america-antes"
+ ],
+ "enquanto_isso": [
+  {
+   "no": "neoconfucionismo",
+   "texto": "Na China, nesses mesmos séculos, Zhu Xi relia Confúcio depois do budismo, e no século 14 a leitura dele virou matéria dos exames do governo. A unidade A China de Confúcio e do Tao conta essa história."
+  },
+  {
+   "no": "america-antes",
+   "texto": "Nas Américas, no vale de Lambayeque, no norte do Peru, ourives faziam entre 1100 e 1470 facas de cerimônia em ouro com uma figura que se pensa ser Naymlap, o fundador lendário do vale. Sem contato provado nem com a Europa nem com o Mali."
+  }
+ ],
+ "revisao_externa": null,
+ "sessoes": [
+  {
+   "id": "s1",
+   "tipo": "porta",
+   "titulo": "A porta",
+   "minutos": 20,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u18-chartres-1852"
+    },
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Dois mundos na mesma régua",
+     "texto": [
+      "Em 1324, um rei do Mali passou pelo Cairo a caminho de Meca com tanto ouro que, décadas depois, a história ainda era contada no Cairo e no norte da África. Nos mesmos anos, os vitrais de Chartres já brilhavam havia um século.",
+      "A pergunta desta unidade é o que ligava esses dois mundos. Não é uma lista do que cada um construiu. São o ouro e o sal que atravessavam o Saara; os livros em árabe, que no Mali se aprendiam de cor e que, na Europa, traziam Aristóteles comentado; e uma história que se guardava na voz. Contato direto entre Chartres e Tombuctu, nenhuma fonte desta unidade mostra.",
+      "Daqui em diante, a volta segue reta no tempo: estamos entre 1100 e 1400."
+     ],
+     "afirma": []
+    },
+    {
+     "t": "aposta",
+     "id": "ap1",
+     "pergunta": "Quem era a pessoa mais rica do mundo em 1324, e como alguém daquela época poderia saber disso?",
+     "dica": "Escreva o seu palpite e de onde viria a informação: quem viu, quem contou, quem anotou."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tipo": "chao",
+   "titulo": "O deserto e o mar",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Caminhos",
+     "texto": [
+      "O Saara não era um muro. Caravanas de camelos levavam ouro do Sahel para o norte, como o de Mansa Musa no Cairo, e o viajante que descia ao Mali levava sal e contas de vidro.",
+      "Ibn Battuta, que atravessou o deserto em 1352, conta que em Taghaza as casas e a mesquita eram feitas de blocos de sal, tirado da mina por escravizados, e que no Mali o sal servia de moeda. O comércio do deserto também levava pessoas: na volta, em 1353, Ibn Battuta seguiu numa caravana com seiscentas mulheres escravizadas."
+     ],
+     "afirma": [
+      "f12"
+     ],
+     "margem": {
+      "fios": [
+       "c-u18-saara-ouro"
+      ]
+     }
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "imperios-africanos",
+       "tombuctu",
+       "mansa-musa",
+       "geo-saara",
+       "chartres",
+       "hildegarda",
+       "dante-vernaculo",
+       "expansao-isla"
+      ],
+      "conexoes": [
+       "c-u18-saara-ouro"
+      ],
+      "recorte": "auto"
+     },
+     "descricao": "Um mapa da Europa, do Mediterrâneo e da África Ocidental com Chartres, o Reno de Hildegarda, a Itália de Dante, o Saara, Tombuctu e o Mali, e a rota do ouro de Mansa Musa até o Cairo e Meca."
+    },
+    {
+     "t": "peca",
+     "peca": "linha-local",
+     "args": {
+      "nos": [
+       "hildegarda",
+       "chartres",
+       "epopeia-sundiata",
+       "mansa-musa",
+       "tombuctu",
+       "dante-vernaculo",
+       "peste-negra"
+      ],
+      "de": 1090,
+      "ate": 1400,
+      "titulo": "Os dois mundos na mesma régua"
+     },
+     "descricao": "Uma linha do tempo de 1090 a 1400 com Hildegarda, a catedral de Chartres, a epopeia de Sundiata, Mansa Musa, Tombuctu, Dante e a peste negra."
+    },
+    {
+     "t": "enquanto"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tipo": "ideia",
+   "titulo": "Pedra e luz",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Um abade e a luz",
+     "texto": [
+      "Em 11 de junho de 1144, foi dedicada a igreja da abadia de Saint-Denis, perto de Paris, reconstruída pelo abade Suger. É contada como o primeiro grande monumento gótico, e a sua oficina de vitrais liderou por meio século.",
+      "Uma leitura diz que Suger se inspirou num autor cristão antigo, o Pseudo-Dionísio, para quem a beleza e a luz do mundo refletem a beleza de Deus. É uma leitura de historiadores, não uma certeza. Olhe o vitral e pense: a luz que entra é só luz?"
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u18-vitral"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A parede que vira vidro",
+     "texto": [
+      "Em 1194, a catedral românica de Chartres queimou. Escaparam a cripta de 1020 e a fachada oeste, e logo começou a catedral gótica.",
+      "O segredo é levar o peso para fora. Arcobotantes, como braços de pedra, seguram o empuxo das abóbadas nos pilares de fora; a parede, aliviada, pode virar uma tela de vidro colorido. Chartres foi pioneira nos arcobotantes de arco duplo e guarda vitrais sobretudo dos séculos 12 e 13."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "pedra-e-barro",
+     "args": {
+      "titulo": "Ao mesmo tempo",
+      "de": 1000,
+      "ate": 1400,
+      "esquerda": {
+       "titulo": "Pedra e vidro",
+       "etapas": [
+        {
+         "ano": 1020,
+         "quando_txt": "1020",
+         "forma": "arco-redondo",
+         "titulo": "A cripta de Fulberto",
+         "texto": "A igreja românica do bispo Fulberto queimou em 1194. A grande cripta de 1020, feita no tempo dele, ainda existe.",
+         "no": "romanico-gotico",
+         "fonte": "s1"
+        },
+        {
+         "ano": 1144,
+         "quando_txt": "1144",
+         "forma": "ogiva",
+         "titulo": "Saint-Denis",
+         "texto": "Em 11 de junho de 1144 é dedicada a igreja do abade Suger: o primeiro grande monumento gótico.",
+         "no": "catolicismo-medieval",
+         "fonte": "s1"
+        },
+        {
+         "ano": 1194,
+         "quando_txt": "1194",
+         "forma": "arcobotante",
+         "titulo": "Chartres depois do fogo",
+         "texto": "A catedral românica queima. A nova é pioneira nos arcobotantes de arco duplo, que levam o peso das abóbadas para fora.",
+         "no": "chartres",
+         "fonte": "s1"
+        },
+        {
+         "ano": 1220,
+         "quando_txt": "séculos 12 e 13",
+         "forma": "vitral",
+         "titulo": "Paredes de vidro",
+         "texto": "Aliviada do peso, a parede vira tela de vidro colorido. Chartres guarda vitrais sobretudo dos séculos 12 e 13.",
+         "no": "chartres",
+         "fonte": "s1"
+        }
+       ]
+      },
+      "direita": {
+       "titulo": "Palavra, ouro e sal",
+       "etapas": [
+        {
+         "ano": 1235,
+         "quando_txt": "1235",
+         "forma": "griot",
+         "titulo": "O rei leão",
+         "texto": "Sundiata, que Ibn Khaldun chama de Mari-Djata, vence o rei dos Sossos; as notas de Gibb dão a batalha em 1235. A fundação do Mali passa de boca em boca.",
+         "no": "epopeia-sundiata",
+         "fonte": "s5"
+        },
+        {
+         "ano": 1324,
+         "quando_txt": "1324",
+         "forma": "ouro",
+         "titulo": "A peregrinação",
+         "texto": "Mansa Musa vai a Meca. Segundo um intérprete do Mali no Cairo, citado por Ibn Khaldun, o rei levou oitenta cargas de ouro em pó.",
+         "no": "mansa-musa",
+         "fonte": "s4"
+        },
+        {
+         "ano": 1352,
+         "quando_txt": "1352",
+         "forma": "caravana",
+         "titulo": "Sal por ouro",
+         "texto": "Ibn Battuta atravessa o Saara. Em Taghaza, as casas são de sal; no Mali, o sal serve de moeda.",
+         "no": "geo-saara",
+         "fonte": "s5"
+        },
+        {
+         "ano": 1353,
+         "quando_txt": "1352 e 1353",
+         "forma": "manuscrito",
+         "titulo": "Decorar o livro",
+         "texto": "Na capital do Mali, as crianças decoram o Corão; Ibn Battuta visita em Tombuctu o túmulo de um poeta de Granada.",
+         "no": "tombuctu",
+         "fonte": "s5"
+        }
+       ]
+      }
+     },
+     "descricao": "Duas metades na mesma régua de 1000 a 1400. À esquerda, uma parede que você levanta: o arco redondo da cripta de 1020, a ogiva de Saint-Denis em 1144, os arcobotantes de Chartres depois de 1194 e as paredes de vidro. À direita, o Sahel: Sundiata vence os Sossos, Mansa Musa leva ouro a Meca em 1324, Ibn Battuta atravessa o deserto do sal em 1352 e vê crianças decorando o Corão. Um cursor anda nas duas metades ao mesmo tempo; a cena não diz que um lado influenciou o outro."
+    },
+    {
+     "t": "video",
+     "video": "v-u18-chartres"
+    },
+    {
+     "t": "foto",
+     "img": "i-u18-chartres-portal"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tipo": "ideia",
+   "titulo": "Barro, ouro e palavra",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O rei leão",
+     "texto": [
+      "Ibn Khaldun, historiador do norte da África, escreveu no fim do século 14 que o rei mais poderoso do Mali foi o que venceu os Sossos, Mari-Djata, e anotou que djata quer dizer leão. É o Sundiata da epopeia.",
+      "A tradição manden conta que, depois de uma grande vitória, o fundador do Mali e os sábios proclamaram em Kurukan Fuga uma carta de convivência, guardada na voz e repetida até hoje em cerimônias perto de Kangaba. Em 1960, Djibril Tamsir Niane publicou a epopeia em francês."
+     ],
+     "afirma": [
+      "f6",
+      "f5",
+      "f7"
+     ],
+     "margem": {
+      "fios": [
+       "c-u18-griot-corte"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O ouro no Cairo",
+     "texto": [
+      "Mansa Musa foi a Meca em 1324. Segundo um intérprete do Mali no Cairo, citado por Ibn Khaldun, o rei chegou com oitenta cargas de ouro em pó. É um número de ouvir dizer, e assim deve ser lido: a frase o homem mais rico da história, que circula hoje, não vem de nenhuma das fontes desta unidade.",
+      "Na volta, Musa trouxe o poeta Abu Ishaq es-Sahili, de al-Andalus, que construiu para ele uma sala com cúpula, rebocada e pintada. Ibn Battuta, quase trinta anos depois, viu o túmulo desse poeta de Granada em Tombuctu."
+     ],
+     "afirma": [
+      "f8",
+      "f9"
+     ],
+     "margem": {
+      "fios": [
+       "c-u18-sahili-tombuctu"
+      ]
+     }
+    },
+    {
+     "t": "video",
+     "video": "v-u18-mansa-musa"
+    },
+    {
+     "t": "foto",
+     "img": "i-u18-jenne-jeno"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Um estrangeiro na corte",
+     "texto": [
+      "Ibn Battuta passou oito meses no Mali, em 1352 e 1353. Elogiou a segurança e a justiça do país e contou que as crianças que demoravam a decorar o Corão ficavam acorrentadas até saber.",
+      "Viu também os poetas da corte diante do rei; contaram-lhe que os poemas lembravam os feitos dos reis de antes e pediam que ele fizesse coisas boas, de que se lembrariam depois dele. Achou ridículas as roupas de pássaro dos poetas: o olhar de fora também viaja, e também deve ser lido com cuidado."
+     ],
+     "afirma": [
+      "f10",
+      "f11"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Este trono em que você se senta foi o deste rei e daquele rei; tais foram os feitos de um, tais os do outro. Faça você também coisas boas, cuja memória fique depois de você.",
+     "obra": "Viagens",
+     "onde": "a corte do Mali, 1352",
+     "autor": "Ibn Battuta, repetindo o que lhe disseram dos poetas",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa de H. A. R. Gibb",
+     "fonte": "s5"
+    },
+    {
+     "t": "foto",
+     "img": "i-u18-corao-nigeria"
+    },
+    {
+     "t": "video",
+     "video": "v-u18-manuscritos"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tipo": "ideia",
+   "titulo": "A escola, a língua e a peste",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Universidades e mestres",
+     "texto": [
+      "Na Europa, escolas de direito, de medicina e de teologia viraram universidades em Bolonha e em Paris. A data de fundação de Bolonha, 1088, é a escolhida para uma festa no século 19: o historiador Rashdall já escrevia em 1895 que não há prova de que o mestre Irnério ensinasse direito ali tão cedo.",
+      "Do outro lado do deserto, o saber andava com mestres e livros em árabe, como Ibn Battuta mostra no Mali. Na Europa, Aristóteles chegava junto com os comentadores árabes: Dante põe Avicena e Averróis, que fez o grande comentário, entre os sábios do limbo."
+     ],
+     "afirma": [
+      "f14",
+      "f13"
+     ],
+     "margem": {
+      "fios": [
+       "c-u18-dante-averrois"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Uma abadessa no Reno",
+     "texto": [
+      "No século 12, perto de Bingen, no Reno, a abadessa Hildegarda escreveu em dez anos um livro de visões, o Scivias, e compôs cantos com melodia a partir do canto gregoriano que aprendeu no mosteiro.",
+      "A Igreja não deixava uma mulher pregar como os padres, lembra o biógrafo Paul Franche, em 1903. Ela ensinou de outro jeito: pelos livros, pelos cantos, por muitas cartas, até ao imperador Frederico, e por viagens de missão."
+     ],
+     "afirma": []
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A peste",
+     "texto": [
+      "Em 1348, conta Boccaccio, a peste chegou a Florença vinda do Oriente, e nenhuma sabedoria nem providência humana a deteve. Ele mesmo hesita entre duas explicações: as estrelas, ou a ira de Deus pelos pecados.",
+      "Boccaccio diz que ela tinha aparecido anos antes no Oriente e veio se espalhando para o Ocidente. Os números de mortos variam muito entre os estudiosos; o Aprendiz não os repete sem uma fonte que os sustente."
+     ],
+     "afirma": [
+      "f15"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tipo": "casa",
+   "titulo": "Lição de casa e debate",
+   "minutos": 40,
+   "blocos": [
+    {
+     "t": "filme",
+     "filme": "f-u18-setimo-selo"
+    },
+    {
+     "t": "filme",
+     "filme": "f-u18-narradores"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u18-battuta"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u18-inferno"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u18-sundiata"
+    },
+    {
+     "t": "debate",
+     "debate": "d1"
+    },
+    {
+     "t": "debate",
+     "debate": "d2"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tipo": "mao",
+   "titulo": "Mão na massa e fios",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "exercicio",
+     "id": "x1",
+     "titulo": "A história de um antepassado",
+     "texto": "Peça a alguém mais velho da sua família que conte a história de um antepassado. Escreva do jeito que ouviu. Depois peça a outra pessoa a mesma história e anote o que mudou de uma versão para a outra: os nomes, os lugares, o fim."
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j1",
+     "conexao": "c-u18-saara-ouro"
+    },
+    {
+     "t": "jogo",
+     "jogo": "imagine",
+     "id": "j2",
+     "texto": "Cairo, 1324. Uma caravana enorme entra na cidade: o rei do Mali vai a Meca. Você é cambista no mercado e ouve falar das cargas de ouro do rei.",
+     "decisao": "O que você faz com o preço do ouro nos próximos dias? E o que você conta aos seus netos?"
+    },
+    {
+     "t": "jogo",
+     "jogo": "desenhe",
+     "id": "j3",
+     "texto": "Desenhe um arco redondo e um arco quebrado, a ogiva. Em cada um, desenhe uma seta mostrando para onde você acha que vai o peso. Depois desenhe um arcobotante segurando a parede de fora."
+    },
+    {
+     "t": "jogo",
+     "jogo": "cartas",
+     "id": "j4",
+     "de": "tomas-aquino",
+     "para": "tombuctu",
+     "texto": "Tomás de Aquino ensinava em Paris. No Mali, nos mesmos séculos, crianças decoravam o Corão e o saber passava por mestres e livros em árabe, conta Ibn Battuta. Não se sabe de nenhum contato entre os dois mundos. Escreva uma carta de Tomás a um mestre de Tombuctu perguntando como ele ensina, e a resposta, em três linhas."
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "jv",
+     "texto": "O que viajou? Por onde? O que virou?"
+    },
+    {
+     "t": "fios"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "A igreja da abadia de Saint-Denis, reconstruída pelo abade Suger, foi dedicada em 11 de junho de 1144 e é contada como o primeiro grande monumento gótico; a oficina de vitrais de Saint-Denis liderou por meio século.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f2",
+   "tipo": "leitura",
+   "texto": "O gosto do Pseudo-Dionísio pela beleza e pela luz do mundo, visto como reflexo da beleza divina, teria inspirado o programa do abade Suger para uma arquitetura nova, a catedral gótica.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "O verbete afirma a ligação sem discutir; historiadores da arte a contestam, mas essas leituras não foram abertas aqui.",
+   "de_quem": "Stanford Encyclopedia of Philosophy, verbete Pseudo-Dionysius",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Em Chartres, a catedral românica do bispo Fulberto queimou em 1194; a grande cripta de 1020 e a fachada oeste escaparam do fogo, e a catedral gótica começou logo depois. Chartres supera todas as catedrais na riqueza dos vitrais, quase todos dos séculos 12 e 13.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "No gótico, arcobotantes levam boa parte do empuxo das abóbadas para os pilares de fora; as paredes, aliviadas, viram telas de vidro colorido. Chartres foi pioneira nos arcobotantes de arco duplo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "A tradição manden conta que, no começo do século 13, depois de uma grande vitória, o fundador do império mandinga e a assembleia dos sábios proclamaram em Kurukan Fuga a Carta do Manden, transmitida de pai para filho nas linhagens malinquês até hoje.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "A UNESCO registra a tradição; a data e as palavras da Carta dependem dessa transmissão oral, e a sua antiguidade como texto é discutida.",
+   "de_quem": "Tradição oral manden, como a UNESCO a registra",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Ibn Khaldun, no fim do século 14, escreve que o rei mais poderoso do Mali foi o que venceu os Sossos e tomou o seu reino, Mari-Djata, e anota que djata quer dizer leão na língua deles.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Em 1960, Djibril Tamsir Niane publicou em Paris, pela Présence Africaine, Soundjata ou l'épopée mandingue, a epopeia da fundação do Mali; a tradução inglesa saiu em Londres em 1965.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Editora e anos vistos pela pesquisa na ficha da Open Library, que na conferência não abriu; a ficha do Internet Archive confirma a tradução inglesa de Londres, 1965 (Longman, tradutor G. D. Pickett). O livro não foi aberto, e por isso não se diz aqui de que griô Niane ouviu a epopeia.",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Segundo Ibn Khaldun, Mansa Musa fez a peregrinação a Meca no ano 724 da hégira (1324). Ele cita o que contava um intérprete do Mali no Cairo: o rei chegou com oitenta cargas de ouro em pó, cada uma de três quintais.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "O número é o que o intérprete contou a Ibn Khaldun; é testemunho de ouvir dizer, não conta conferida.",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Ibn Khaldun conta que Mansa Musa trouxe de Meca o poeta Abu Ishaq es-Sahili, de al-Andalus, que construiu para ele uma sala quadrada com cúpula, rebocada e pintada, coisa nova no país; e Ibn Battuta viu o túmulo desse poeta de Granada em Tombuctu.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Ibn Battuta esteve na capital do Mali de 28 de junho de 1352 a 27 de fevereiro de 1353, no reinado de Mansa Sulayman, irmão de Mansa Musa. Elogia a segurança e a justiça do país e conta que as crianças que demoravam a decorar o Corão ficavam acorrentadas até saber.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Na corte do Mali, conta Ibn Battuta, poetas se apresentavam diante do rei. Disseram ao viajante que os poemas lembravam os feitos dos reis anteriores e pediam ao rei que fizesse coisas boas, de que se lembrariam depois dele, e que o costume era antigo, de antes do Islã.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Em Taghaza, no meio do Saara, Ibn Battuta viu casas e mesquita feitas de blocos de sal, tirados de uma mina por escravizados; no Mali, o sal servia de moeda, e um viajante levava sal e contas de vidro, não ouro nem prata. Na volta, em 1353, ele seguiu numa caravana com seiscentas mulheres escravizadas.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f13",
+   "tipo": "fato",
+   "texto": "No limbo do Inferno, entre os sábios que não foram batizados, Dante põe Avicena e Averróis, que fez o grande comentário, ao lado de Sócrates e Platão.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f14",
+   "tipo": "fato",
+   "texto": "Hastings Rashdall escreveu em 1895 que não há prova de que Irnério, o mestre de direito de Bolonha, já ensinasse em 1088, o ano escolhido para a festa dos oitocentos anos da universidade.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f15",
+   "tipo": "fato",
+   "texto": "Boccaccio abre o Decameron com a peste que chegou a Florença em 1348, vinda do Oriente, e diz que nenhuma sabedoria nem providência humana conseguiu detê-la.",
+   "fonte": "s10",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  }
+ ],
+ "lentes": [],
+ "principios": [
+  {
+   "id": "p1",
+   "texto": "Toda obra grande tem um dono, uma fé e uma conta.",
+   "origem": "Leitura do Aprendiz sobre Chartres e a sala de Mansa Musa",
+   "objecao": "Reduzir Chartres à conta é não ver por que ela comove quem entra; a fé não é só o pretexto da obra."
+  },
+  {
+   "id": "p2",
+   "texto": "Sem escrita não quer dizer sem história.",
+   "origem": "Leitura do Aprendiz sobre a epopeia de Sundiata e a Carta do Manden",
+   "objecao": "A tradição oral muda a cada boca; como usá-la como fonte sem saber o que mudou?"
+  }
+ ],
+ "debates": [
+  {
+   "id": "d1",
+   "filme": "f-u18-narradores",
+   "antes": "O griô é historiador?",
+   "depois": [
+    "No filme, quem decide o que entra no livro da história do povoado?",
+    "Uma história contada de boca em boca, que muda a cada vez, vale menos que um documento escrito?",
+    "Que história da sua família só existe porque alguém conta?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "É arquivo vivo",
+     "argumento": "Quem guarda genealogias, leis e feitos com disciplina de ofício, e é cobrado por isso na frente de todos, é historiador do seu povo, mesmo sem papel."
+    },
+    {
+     "titulo": "É literatura",
+     "argumento": "Canta para quem paga e ajusta o passado ao gosto do presente; serve para conhecer o que um povo quer lembrar, não o que aconteceu."
+    }
+   ],
+   "principio": "p2"
+  },
+  {
+   "id": "d2",
+   "filme": "f-u18-setimo-selo",
+   "antes": "Diante de uma catástrofe, a fé ajuda ou atrapalha?",
+   "depois": [
+    "Que respostas à peste aparecem no filme, e quem dá cada uma?",
+    "Boccaccio hesita entre as estrelas e a ira de Deus. O cavaleiro do filme hesita entre o quê?",
+    "Numa crise que você viveu, o que ajudou mais: uma explicação ou a companhia de alguém?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Ajuda",
+     "argumento": "Dá sentido ao que parece não ter, junta as pessoas, sustenta o cuidado com os doentes quando tudo o mais falha."
+    },
+    {
+     "titulo": "Atrapalha",
+     "argumento": "Lê a doença como castigo, procura culpados e desvia a atenção do que se podia fazer; o medo vira procissão e perseguição."
+    }
+   ],
+   "principio": "p1"
+  }
+ ],
+ "eixos": {
+  "divino": "A luz dos vitrais como imagem de Deus, para Suger; a peregrinação a Meca e o Corão decorado, no Mali; as visões de Hildegarda.",
+  "morte": "A peste de 1348, que nenhuma sabedoria detém; Sundiata e os reis antigos lembrados para depois da morte.",
+  "poder": "O rei que leva ouro a Meca, o abade que constrói, o poeta que diz ao rei: faça coisas boas, de que se lembrem.",
+  "beleza": "A parede que vira vidro em Chartres; a sala com cúpula pintada que o poeta de Granada fez para Mansa Musa.",
+  "palavra": "O griô que guarda a fundação na voz, o Corão decorado, o Inferno escrito em italiano e o grande comentário de Averróis."
+ },
+ "cartoes": [
+  {
+   "id": "k1",
+   "tipo": "pergunta",
+   "frente": "O que o arcobotante permite fazer com a parede?",
+   "verso": "Levar o empuxo das abóbadas para os pilares de fora, deixando a parede livre para os vitrais."
+  },
+  {
+   "id": "k2",
+   "tipo": "pergunta",
+   "frente": "Em que ano queimou a catedral românica de Chartres?",
+   "verso": "Em 1194; a cripta de 1020 e a fachada oeste escaparam."
+  },
+  {
+   "id": "k3",
+   "tipo": "pergunta",
+   "frente": "O que quer dizer djata, segundo Ibn Khaldun?",
+   "verso": "Leão: Mari-Djata é o Sundiata da epopeia."
+  },
+  {
+   "id": "k4",
+   "tipo": "pergunta",
+   "frente": "O que aconteceu em 1324?",
+   "verso": "Mansa Musa, rei do Mali, fez a peregrinação a Meca passando pelo Cairo."
+  },
+  {
+   "id": "k5",
+   "tipo": "pergunta",
+   "frente": "De que eram feitas as casas de Taghaza, segundo Ibn Battuta?",
+   "verso": "De blocos de sal, com telhado de couro de camelo."
+  },
+  {
+   "id": "k6",
+   "tipo": "onde",
+   "frente": "Onde Ibn Battuta viu o túmulo do poeta de Granada que trabalhou para Mansa Musa?",
+   "no": "tombuctu"
+  },
+  {
+   "id": "k7",
+   "tipo": "onde",
+   "frente": "Onde fica a catedral que guarda vitrais dos séculos 12 e 13?",
+   "no": "chartres"
+  },
+  {
+   "id": "k8",
+   "tipo": "principio",
+   "principio": "p2"
+  },
+  {
+   "id": "k9",
+   "tipo": "sua-resposta",
+   "aposta": "ap1",
+   "dias": [
+    21,
+    365
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Elizabeth Boyle O'Reilly, How France Built Her Cathedrals (1921), capítulos sobre Saint-Denis e Chartres (Projeto Gutenberg)",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/41687",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s2",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Pseudo-Dionysius the Areopagite",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/pseudo-dionysius-areopagite/",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s3",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial: a Carta do Manden, proclamada em Kurukan Fuga",
+   "tipo": "de-dentro",
+   "url": "https://ich.unesco.org/en/RL/manden-charter-proclaimed-in-kurukan-fuga-00290",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s4",
+   "titulo": "Ibn Khaldun, Histoire des Berbères, tradução francesa do barão de Slane, volume 2 (1854), capítulo sobre os reis do Mali, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/bub_gb_3dYOAAAAQAAJ",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s5",
+   "titulo": "Ibn Battuta, Travels in Asia and Africa 1325-1354, seleção e tradução de H. A. R. Gibb (1929), com notas, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/pli.kerala.rare.27987",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s6",
+   "titulo": "Open Library, ficha da obra Soundjata, ou l'épopée mandingue, de Djibril Tamsir Niane (1960)",
+   "tipo": "dados",
+   "url": "https://openlibrary.org/works/OL4523903W",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s7",
+   "titulo": "Dante Alighieri, Inferno, canto 4, tradução inglesa de Henry Wadsworth Longfellow (Projeto Gutenberg)",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1001",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s8",
+   "titulo": "Hastings Rashdall, The Universities of Europe in the Middle Ages, volume 1 (1895), capítulo sobre Bolonha, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/universitiesofeu01rash",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s9",
+   "titulo": "Paul Franche, Sainte Hildegarde (1098-1179), biografia publicada em Paris em 1903, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/saintehildegarde00fran",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s10",
+   "titulo": "Giovanni Boccaccio, Decameron, introdução da primeira jornada, tradução inglesa de John Payne (Projeto Gutenberg)",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/23700",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s11",
+   "titulo": "Art Institute of Chicago, Fragment of a Kneeling Figure, Jenné-Jeno (1983.917), ficha e procedência",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/100938",
+   "visto_em": "2026-12-07"
+  }
+ ]
+}

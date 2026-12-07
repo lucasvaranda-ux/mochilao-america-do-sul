@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U18, Catedrais e Mali (frente G3 da volta 2, 06/12/2026).",
+ "conexoes": [
+  {
+   "id": "c-u18-saara-ouro",
+   "de": "geo-saara",
+   "para": "mansa-musa",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "rota": [
+    [
+     12.65,
+     -8.0
+    ],
+    [
+     16.77,
+     -3.01
+    ],
+    [
+     23.6,
+     -5.0
+    ],
+    [
+     30.04,
+     31.24
+    ],
+    [
+     21.42,
+     39.83
+    ]
+   ],
+   "titulo": "O ouro atravessa a areia",
+   "texto": "Ibn Khaldun cita um intérprete do Mali no Cairo: nas viagens longas, como a de Meca, o rei do Mali usava camelos, e Mansa Musa chegou, em 1324, com oitenta cargas de ouro em pó.",
+   "aposta": "Por onde passou o ouro de Mansa Musa até chegar ao Cairo, e o que vinha no caminho contrário?",
+   "fonte": {
+    "titulo": "Ibn Khaldun, Histoire des Berbères, tradução do barão de Slane, volume 2 (1854), no Internet Archive",
+    "url": "https://archive.org/details/bub_gb_3dYOAAAAQAAJ"
+   },
+   "certeza": "media",
+   "ressalva": "O caminho desenhado, por Tombuctu e Taghaza até o Cairo e Meca, é só para situar; as fontes não dão o itinerário da caravana de 1324.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u18-griot-corte",
+   "de": "oralidade-africana",
+   "para": "epopeia-sundiata",
+   "tipo": "influencia",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "A memória dita diante do rei",
+   "texto": "Em 1352, Ibn Battuta viu, na corte do Mali, poetas recitarem diante do rei os feitos dos reis de antes; disseram-lhe que o costume era anterior ao Islã. A fundação do Mali por Sundiata chegou ao século 20 por essa via, a da palavra dita de cor.",
+   "fonte": {
+    "titulo": "Ibn Battuta, Travels in Asia and Africa, tradução de H. A. R. Gibb (1929), no Internet Archive",
+    "url": "https://archive.org/details/pli.kerala.rare.27987"
+   },
+   "certeza": "media",
+   "ressalva": "Ibn Battuta descreve os poetas da corte, não a epopeia de Sundiata; a ligação entre os dois é leitura do Aprendiz.",
+   "de_quem": "Leitura do Aprendiz"
+  },
+  {
+   "id": "c-u18-chartres-tombuctu",
+   "de": "chartres",
+   "para": "tombuctu",
+   "tipo": "contemporaneos",
+   "base": "leitura",
+   "dirigida": false,
+   "titulo": "Dois canteiros, o mesmo século",
+   "texto": "Enquanto Chartres ganhava vitrais, o Mali crescia sobre o ouro e o estudo do Corão. Sem contato provado entre os dois lugares. O que corria entre os dois mundos era o ouro do Sahel, levado para o norte, e os livros de Aristóteles comentados em árabe, lidos na Europa.",
+   "certeza": "media",
+   "ressalva": "Aproximação do Aprendiz; nenhuma fonte liga diretamente Chartres e Tombuctu.",
+   "de_quem": "Leitura do Aprendiz"
+  },
+  {
+   "id": "c-u18-dante-averrois",
+   "de": "averrois-maimonides",
+   "para": "dante-vernaculo",
+   "tipo": "releitura",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O Comentador no limbo",
+   "texto": "No canto 4 do Inferno, entre os sábios do limbo, Dante põe Avicena e Averróis, que fez o grande comentário de Aristóteles, ao lado de Sócrates e Platão: um poeta cristão escrevendo em italiano junta dois filósofos muçulmanos aos sábios gregos.",
+   "fonte": {
+    "titulo": "Dante Alighieri, Inferno, canto 4, tradução de Longfellow (Projeto Gutenberg)",
+    "url": "https://www.gutenberg.org/ebooks/1001"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u18-sahili-tombuctu",
+   "de": "expansao-isla",
+   "para": "tombuctu",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "rota": [
+    [
+     37.18,
+     -3.6
+    ],
+    [
+     21.42,
+     39.83
+    ],
+    [
+     12.65,
+     -8.0
+    ],
+    [
+     16.77,
+     -3.01
+    ]
+   ],
+   "titulo": "Um poeta de Granada em Tombuctu",
+   "texto": "Ibn Khaldun conta que Mansa Musa conheceu em Meca o poeta Abu Ishaq es-Sahili, de al-Andalus, e o levou para o Mali, onde ele construiu uma sala com cúpula. Ibn Battuta viu o túmulo do poeta de Granada em Tombuctu.",
+   "fonte": {
+    "titulo": "Ibn Khaldun, Histoire des Berbères, volume 2 (1854), e Ibn Battuta, tradução de Gibb (1929), no Internet Archive",
+    "url": "https://archive.org/details/bub_gb_3dYOAAAAQAAJ"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  }
+ ]
+}

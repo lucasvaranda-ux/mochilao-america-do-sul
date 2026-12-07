@@ -35,6 +35,15 @@
   function fimDe(n) { return n.fim == null ? U.HOJE : n.fim; }
   function entreAnos(a, b) { var d = Math.abs(b - a) - (Math.min(a, b) < 0 && Math.max(a, b) > 0 ? 1 : 0); return Math.max(0, d); }
   function anosTxt(d) { return d === 1 ? '1 ano' : U.compacto(d) + ' anos'; }
+  // título com artigo depois de preposição: "de Os tradutores" vira "dos tradutores"; sem preposição, o artigo fica minúsculo
+  var CONTRAI = { de: { o: 'do', a: 'da', os: 'dos', as: 'das' }, a: { o: 'ao', a: 'à', os: 'aos', as: 'às' } };
+  function comPrep(prep, t) {
+    t = t == null ? '' : String(t); var m = /^(O|A|Os|As) (\S.*)$/.exec(t);
+    if (!m) return prep ? prep + ' ' + t : t;
+    var art = m[1].toLowerCase();
+    return (prep ? (CONTRAI[prep] ? CONTRAI[prep][art] : prep + ' ' + art) : art) + ' ' + m[2];
+  }
+  function semArtigo(t) { var m = /^(O|A|Os|As) (\S.*)$/.exec(t == null ? '' : String(t)); return m ? { art: m[1].toLowerCase(), resto: m[2] } : { art: '', resto: t == null ? '' : String(t) }; }
   function anoTxt(a) { return a === 1 ? 'ano 1' : U.ano(a); }
 
   APRENDIZ.modo('brincar', {
@@ -383,14 +392,14 @@
     // tempo e espaço: fatos tirados das datas e coordenadas do atlas
     var fa = fimDe(a), fb = fimDe(b), tempo;
     if (a.inicio <= fb && b.inicio <= fa) tempo = 'Pelas datas do atlas, os dois existiram ao mesmo tempo' + ((a.estado !== 'aberto' || b.estado !== 'aberto') ? ' (datas ainda não conferidas).' : '.');
-    else { var pri = a.inicio < b.inicio ? a : b, seg = pri === a ? b : a; tempo = anosTxt(entreAnos(fimDe(pri), seg.inicio)) + ' separam o fim de ' + pri.titulo + ' do começo de ' + seg.titulo + ', pelas datas do atlas.'; }
+    else { var pri = a.inicio < b.inicio ? a : b, seg = pri === a ? b : a; tempo = anosTxt(entreAnos(fimDe(pri), seg.inicio)) + ' separam o fim ' + comPrep('de', pri.titulo) + ' do começo ' + comPrep('de', seg.titulo) + ', pelas datas do atlas.'; }
     var km = isFinite(a.lat) && isFinite(b.lat) ? distKm(a.lat, a.lon, b.lat, b.lon) : null;
     pontes.appendChild(h('div', { class: 'br-ponte br-fatos' }, h('p', { class: 'br-passo-tx', text: tempo }), km != null ? h('p', { class: 'br-passo-tx', text: km < 30 ? 'No mesmo lugar, ou quase.' : 'Em linha reta, ' + U.int(Math.round(km / 10) * 10) + ' km entre um e outro.' }) : null));
     // o vazio
     var chave = 'brincar.dois.' + a.id + '.' + b.id;
     var vazio = h('div', { class: 'br-vazio' });
     vazio.appendChild(h('h3', { class: 'br-h3', text: diretas.length ? 'E você, o que vê?' : 'Não achamos ligação direta. O que você vê?' }));
-    var ta = h('textarea', { class: 'br-ta', rows: '4', maxlength: '1000', 'aria-label': 'O que liga ' + a.titulo + ' e ' + b.titulo + ', para você' });
+    var ta = h('textarea', { class: 'br-ta', rows: '4', maxlength: '1000', 'aria-label': 'O que liga ' + comPrep('', a.titulo) + ' e ' + comPrep('', b.titulo) + ', para você' });
     ta.value = guardaResp(chave) || '';
     var info = h('span', { class: 'fraco pequeno', 'aria-live': 'polite' });
     vazio.appendChild(ta);
@@ -621,7 +630,7 @@
 
     var cab = h('div', { class: 'br-sur-cab' },
       h('p', { class: 'fraco pequeno', text: 'Me surpreenda' }),
-      h('h2', { class: 'br-h2' }, 'De ', h('span', { 'data-dominio': a.dominio, class: 'br-nome' }, U.glifo(a.dominio), a.titulo), ' a ', h('span', { 'data-dominio': b.dominio, class: 'br-nome' }, U.glifo(b.dominio), b.titulo)),
+      h('h2', { class: 'br-h2' }, (function () { var x = semArtigo(a.titulo).art; return x ? { o: 'Do ', a: 'Da ', os: 'Dos ', as: 'Das ' }[x] : 'De '; })(), h('span', { 'data-dominio': a.dominio, class: 'br-nome' }, U.glifo(a.dominio), semArtigo(a.titulo).resto), (function () { var x = semArtigo(b.titulo).art; return x ? { o: ' ao ', a: ' à ', os: ' aos ', as: ' às ' }[x] : ' a '; })(), h('span', { 'data-dominio': b.dominio, class: 'br-nome' }, U.glifo(b.dominio), semArtigo(b.titulo).resto)),
       h('p', { class: 'fraco', text: k + (k === 1 ? ' passo' : ' passos') + ' pela teia · ' + anosTxt(entreAnos(a.inicio, b.inicio)) + ' de distância' + (a.continente !== b.continente && ix.cont[a.continente] && ix.cont[b.continente] ? ', de ' + ix.cont[a.continente].nome + ' a ' + ix.cont[b.continente].nome : '') }));
     palco.appendChild(cab);
     var grade = h('div', { class: 'br-sur' });
@@ -664,7 +673,7 @@
       cartao.appendChild(h('p', { class: 'fraco pequeno num', text: 'Passo ' + (st.i + 1) + ' de ' + k }));
       cartao.appendChild(cartaoNo(atual, { h: 'h3', semAtlas: true }));
       if (st.escolha == null) {
-        cartao.appendChild(h('p', { class: 'br-aposta-p', text: 'Aposta: qual é o próximo passo a caminho de ' + b.titulo + '?' }));
+        cartao.appendChild(h('p', { class: 'br-aposta-p', text: 'Aposta: qual é o próximo passo a caminho ' + comPrep('de', b.titulo) + '?' }));
         var r2 = U.sorteio('surpresa:' + s + ':' + st.i);
         var vizs = Object.keys(ix.teia[atual.id] || {}).filter(function (id) { return cam.indexOf(id) < 0; }).map(function (id) { return ix.porId[id]; });
         var resto = ix.nos.filter(function (n) { return cam.indexOf(n.id) < 0 && vizs.indexOf(n) < 0; });

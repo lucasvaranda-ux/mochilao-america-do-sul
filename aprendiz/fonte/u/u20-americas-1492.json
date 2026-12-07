@@ -1,0 +1,988 @@
+{
+ "v": 1,
+ "id": "u20-americas-1492",
+ "n": 20,
+ "volta": 2,
+ "estado": "pronta",
+ "titulo": "As Américas antes e depois de 1492",
+ "curto": "As Américas e 1492",
+ "pergunta": "O que já existia aqui, e o que atravessou o mar nos dois sentidos?",
+ "resumo": "Uma cidade sobre um lago, um império de cordões com nós e uma floresta cheia de gente; depois de 1492, plantas, bichos e doenças cruzam o Atlântico e um filósofo grego é chamado para decidir quem é gente.",
+ "dominio": "historia",
+ "dominios2": [
+  "fe",
+  "terra"
+ ],
+ "ancora": {
+  "no": "america-antes",
+  "lugar": "Tenochtitlán",
+  "ano": 1492,
+  "quando_txt": "1492"
+ },
+ "nos": [
+  "america-antes",
+  "religiao-olmeca-maia",
+  "tenochtitlan",
+  "tawantinsuyu",
+  "amazonia-antiga",
+  "troca-colombiana",
+  "valladolid-1550",
+  "brasil-colonia",
+  "navegacoes",
+  "escrita-maia-quipu",
+  "fe-tupi-guarani",
+  "aristoteles",
+  "reforma",
+  "imperios-africanos",
+  "renascimento"
+ ],
+ "enquanto_isso": [
+  {
+   "no": "imperios-africanos",
+   "texto": "Na África do oeste, nos mesmos anos, o Sahel era terra de grandes impérios ligados ao comércio do deserto, sem notícia nenhuma das Américas."
+  },
+  {
+   "no": "renascimento",
+   "texto": "Na Itália, em 1492, o Renascimento estava no auge, e os pintores olhavam para Roma antiga enquanto os navios olhavam para o oeste."
+  }
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um pensador indígena."
+ },
+ "eixos": {
+  "divino": "Uma águia num cacto mostra onde fundar a cidade; frades chegam com outro Deus e procuram palavras para o pecado numa língua que não as tinha.",
+  "morte": "Uma queda de população enorme em qualquer conta: doença, guerra, escravização e fome, em números que ninguém fecha.",
+  "poder": "Um império de cordões com nós, um mercado de sessenta mil pessoas, e um debate na Espanha sobre quem pode ser dominado.",
+  "beleza": "A terra como casa das pinturas, para um sábio nahua; vasos maias, jarras incas, códices pintados.",
+  "palavra": "O quipu guarda contas sem alfabeto; o milho se chama maíz nas Antilhas e sara nos Andes; um livro de frade vira arma de protestante."
+ },
+ "sessoes": [
+  {
+   "id": "s1",
+   "tipo": "porta",
+   "titulo": "A porta",
+   "minutos": 20,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u20-codice-florentino"
+    },
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Antes da palavra descobrimento",
+     "texto": [
+      "Em 1492, quando os navios de Colombo chegaram ao Caribe, havia nas Américas cidades sobre lagos, impérios de montanha amarrados por estradas e cordões com nós, e uma floresta cheia de gente. Ninguém aqui esperava ser descoberto.",
+      "Nesta unidade, o que viaja é quase tudo: gente, doenças, plantas, bichos, santos, palavras, prata. O caminho é o Atlântico, nos dois sentidos. A roupa nova aparece dos dois lados: o milho e a papa dos Andes atravessam para o leste, o trigo e a vaca chegam ao Peru, e um filósofo grego é chamado para decidir quem é gente.",
+      "Comece pelos números, que são difíceis. Depois venha conhecer os três mundos que já estavam aqui."
+     ],
+     "afirma": []
+    },
+    {
+     "t": "video",
+     "video": "v-u20-neves-glf"
+    },
+    {
+     "t": "aposta",
+     "id": "ap1",
+     "pergunta": "Quantas pessoas viviam nas Américas antes de 1492? Mais ou menos que na Europa?",
+     "dica": "Arrisque um número ou uma comparação. Você volta a esta resposta no fim da unidade."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tipo": "chao",
+   "titulo": "O chão: três mundos e um mar",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Onde e quando",
+     "texto": [
+      "No vale do México, os mexicas fundam Tenochtitlán numa ilha do lago Texcoco, por volta de 1325 ou 1345. Nos Andes, os incas montam no século 15 um império que chega a um terço da América do Sul. Na floresta e no litoral do que hoje é o Brasil, milhões de pessoas de centenas de povos falam línguas tupi, jê, karib e aruak.",
+      "Depois de 1492 o mar vira estrada. Em 1500 a frota de Cabral, a caminho da Índia, chega a Porto Seguro. Em 1511 um frade denuncia a violência numa ilha do Caribe. Em 1550 dois homens discutem na Espanha se os povos daqui podem ser dominados à força.",
+      "Olhe a linha do tempo e o mapa, e repare na outra margem: o que acontecia na África e na Europa nos mesmos anos."
+     ],
+     "afirma": [
+      "f1",
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-local",
+     "args": {
+      "nos": [
+       "america-antes",
+       "religiao-olmeca-maia",
+       "tenochtitlan",
+       "tawantinsuyu",
+       "amazonia-antiga",
+       "navegacoes",
+       "troca-colombiana",
+       "valladolid-1550",
+       "brasil-colonia"
+      ],
+      "de": 1300,
+      "ate": 1620,
+      "titulo": "As Américas de 1300 a 1620"
+     },
+     "descricao": "Uma linha do tempo de 1300 a 1620: as Américas antes de 1492, a fé mesoamericana, Tenochtitlán, o império inca, a Amazônia habitada, as navegações, a troca entre os dois lados do Atlântico, o debate de Valladolid e o Brasil colônia."
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "tenochtitlan",
+       "tawantinsuyu",
+       "amazonia-antiga",
+       "troca-colombiana",
+       "valladolid-1550",
+       "brasil-colonia",
+       "imperios-africanos",
+       "renascimento"
+      ],
+      "recorte": "atlantico"
+     },
+     "descricao": "Um mapa do Atlântico com Tenochtitlán, Cusco, a Amazônia e o litoral do Brasil de um lado, e do outro Valladolid, Florença e os impérios do Sahel na África."
+    },
+    {
+     "t": "enquanto"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tipo": "ideia",
+   "titulo": "Três mundos",
+   "minutos": 35,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u20-templo-mexica"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Uma cidade sobre a água",
+     "texto": [
+      "Conta a tradição mexica que o povo andou muito, guiado pelo seu deus, até ver numa ilha do lago Texcoco uma águia pousada num cacto, com uma serpente no bico. Ali construíram Tenochtitlán. A água vinha de Chapultepec, em terra firme, e calçadas ligavam a ilha às margens.",
+      "Em 1520, Cortés escreveu ao imperador Carlos V sobre o mercado da cidade: uma praça duas vezes maior que a de Salamanca, com mais de sessenta mil pessoas comprando e vendendo todo dia. Feche os olhos e tente ouvir esse barulho."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Os conhecedores das coisas",
+     "texto": [
+      "Os mexicas e outros povos de língua náuatle tinham sábios, os tlamatinime, os conhecedores das coisas. Para o filósofo James Maffie, a pergunta deles era: como manter o equilíbrio andando sobre a terra escorregadia?",
+      "Um deles, Aquiauhtzin, chamou a terra de casa das pinturas: tudo o que há na terra seria como uma pintura feita pelo sagrado, e passageira. Antes de ler o que os europeus escreveram sobre esses povos, vale ouvir como eles mesmos pensavam o mundo."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u20-urpu-inca"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Um império de cordões",
+     "texto": [
+      "Nos Andes, os incas chegaram a governar até um terço da América do Sul, de nove a dezesseis milhões de pessoas, num império chamado Tawantinsuyu. Não usavam a roda nem uma escrita formal.",
+      "Guardavam as contas no quipu: cordões coloridos com nós em fileiras de unidades, dezenas, centenas e milhares, sob o cuidado do quipucamayu. Quem conta isso é o Inca Garcilaso de la Vega, que cresceu em Cuzco e chamava o império dos incas de sua terra natal."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-u20-quipu-imperio"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A floresta cheia de gente",
+     "texto": [
+      "No território do Brasil, em 1500, viviam milhões de pessoas, de centenas de povos e línguas. Os primeiros cronistas falam de multidões no litoral e de populações densas na Amazônia. Ninguém sabe o número exato, e os estudiosos discordam muito.",
+      "Os povos do litoral não ficaram assombrados com os recém-chegados: mostraram curiosidade e hospitalidade, quiseram trocar e souberam se defender."
+     ],
+     "afirma": [
+      "f7",
+      "f10"
+     ]
+    },
+    {
+     "t": "video",
+     "video": "v-u20-reporter-eco"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tipo": "ideia",
+   "titulo": "A troca",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O que atravessou o mar",
+     "texto": [
+      "Depois de 1492, plantas, bichos e doenças cruzaram o Atlântico nos dois sentidos. O Inca Garcilaso fez duas listas para o Peru: o que já havia, como o milho, a papa e a pimenta, e o que não havia, como vacas, cavalos, trigo e uvas. Ele sabe até o nome da mulher que levou o primeiro trigo.",
+      "Na cena abaixo, leve cada cartão para a margem de onde ele saiu. Alguns vão surpreender. E repare numa coisa: a doença saiu de uma margem, e a morte em massa aconteceu na outra."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "troca-1492",
+     "args": {
+      "titulo": "De que margem saiu?",
+      "margens": {
+       "oeste": "Américas",
+       "leste": "África, Europa e Ásia"
+      },
+      "itens": [
+       {
+        "nome": "milho",
+        "tipo": "planta",
+        "de": "oeste",
+        "nota": "No Peru se chamava sara e fazia as vezes de pão, conta Garcilaso.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "batata",
+        "tipo": "planta",
+        "de": "oeste",
+        "nota": "A papa, que os povos dos Andes plantavam onde o milho não crescia.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "pimenta",
+        "tipo": "planta",
+        "de": "oeste",
+        "nota": "O uchu, que na Espanha chamavam pimenta das Índias.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "tabaco",
+        "tipo": "planta",
+        "de": "oeste",
+        "nota": "Garcilaso o põe entre as plantas que o Peru tinha antes dos espanhóis.",
+        "fonte": "s4",
+        "comida": false
+       },
+       {
+        "nome": "coca",
+        "tipo": "planta",
+        "de": "oeste",
+        "nota": "A cuca, folha que Garcilaso chama de principal riqueza do comércio no Peru.",
+        "fonte": "s4",
+        "comida": false
+       },
+       {
+        "nome": "cavalo",
+        "tipo": "animal",
+        "de": "leste",
+        "nota": "Garcilaso o lista entre as coisas que não existiam no Peru antes da conquista.",
+        "fonte": "s4",
+        "comida": false
+       },
+       {
+        "nome": "vaca",
+        "tipo": "animal",
+        "de": "leste",
+        "nota": "Muitas foram trazidas logo depois da conquista e se espalharam pelo país.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "porco",
+        "tipo": "animal",
+        "de": "leste",
+        "nota": "No começo uma porca valia mais que uma cabra, depois os porcos se multiplicaram depressa.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "trigo",
+        "tipo": "planta",
+        "de": "leste",
+        "nota": "Quem o levou primeiro ao Peru foi uma senhora chamada María de Escobar, diz Garcilaso.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "uva",
+        "tipo": "planta",
+        "de": "leste",
+        "nota": "A videira chegou ao Peru por um dos primeiros conquistadores, que a mandou buscar nas Canárias.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "azeitona",
+        "tipo": "planta",
+        "de": "leste",
+        "nota": "Em 1560, de cem mudas de oliveira trazidas de Sevilha, só três chegaram vivas.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "cana-de-açúcar",
+        "tipo": "planta",
+        "de": "leste",
+        "nota": "Não havia no Peru; a primeira fazenda de cana foi na província de Huánuco.",
+        "fonte": "s4"
+       },
+       {
+        "nome": "varíola",
+        "tipo": "doenca",
+        "de": "leste",
+        "nota": "Chegou com os europeus e andou pelas rotas de troca dos próprios povos indígenas, até gente que nunca tinha visto um europeu.",
+        "fonte": "s5"
+       },
+       {
+        "nome": "sarampo",
+        "tipo": "doenca",
+        "de": "leste",
+        "nota": "Uma das doenças levadas da Europa que devastaram o Tawantinsuyu.",
+        "fonte": "s3"
+       },
+       {
+        "nome": "sífilis",
+        "tipo": "doenca",
+        "de": "disputa",
+        "nota": "Uma nota antiga ao Cândido diz que se contava que ela veio da ilha Espanhola com homens de Colombo. É o que se dizia, não uma prova; a origem é discutida.",
+        "fonte": "s11"
+       }
+      ],
+      "id": "troca"
+     },
+     "descricao": "O Atlântico com as duas margens, Américas a oeste e África, Europa e Ásia a leste. Você leva cada cartão para a margem de onde ele saiu: milho, batata, pimenta, tabaco e coca saíram das Américas; cavalo, vaca, porco, trigo, uva, azeitona e cana-de-açúcar vieram do outro lado, assim como a varíola e o sarampo. A sífilis fica no meio, porque a origem dela é discutida. Cada cartão traz a fonte."
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Os números da catástrofe",
+     "texto": [
+      "Para o México, as estimativas da população na época da conquista vão de 4,5 a 25 milhões. Quase um século depois, em 1605, restava cerca de 1 milhão. A diferença entre os números mostra quanto os estudiosos discordam; o tamanho da queda, em qualquer conta, é enorme.",
+      "Varíola, sarampo, gripe e outras doenças mataram muito. Povos inteiros devem ter morrido sem nunca ver um europeu, porque a doença andava pelas rotas de troca indígenas. Mas a doença não veio sozinha: veio com guerra, escravização e fome, e Portugal viu nos indígenas, desde o começo, mão de obra escrava."
+     ],
+     "afirma": [
+      "f8",
+      "f9",
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tipo": "ideia",
+   "titulo": "Quem é gente?",
+   "minutos": 35,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Um sermão numa ilha",
+     "texto": [
+      "No quarto domingo do Advento de 1511, 21 de dezembro, o frade Antonio de Montesinos subiu ao púlpito na ilha Espanhola e disse aos espanhóis que eles viviam e morriam em pecado mortal pelas crueldades contra os indígenas.",
+      "Na plateia estava um colono chamado Bartolomé de las Casas. Ele entrou para a mesma ordem dos dominicanos e passou a vida acusando a conquista."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "imagine",
+     "id": "j1",
+     "texto": "Você é intérprete nahua de um frade, na Cidade do México, poucos anos depois da conquista. Ele pede a palavra da sua língua para pecado. Você procura, e nenhuma cabe direito.",
+     "decisao": "Que palavra você escolhe, e o que se perde na troca?"
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Aristóteles no banco das testemunhas",
+     "texto": [
+      "Em 1550 e 1551, em Valladolid, uma junta reunida por ordem do imperador Carlos V ouviu dois homens. Juan Ginés de Sepúlveda, que nunca tinha ido à América, usou a ideia de Aristóteles de que há quem seja escravo por natureza para defender a conquista.",
+      "Las Casas respondeu que essa categoria não se aplicava aos povos da América e que a conquista era injusta. Ninguém foi declarado vencedor. Um livro escrito em Atenas quase dois mil anos antes foi chamado para decidir quem era gente."
+     ],
+     "afirma": [
+      "f13"
+     ],
+     "margem": {
+      "fios": [
+       "c-u20-aristoteles-valladolid"
+      ]
+     }
+    },
+    {
+     "t": "peca",
+     "peca": "dois-lados",
+     "args": {
+      "titulo": "Valladolid, 1550: quem é gente?",
+      "esquerda": {
+       "titulo": "Sepúlveda",
+       "itens": [
+        {
+         "rotulo": "a viagem",
+         "texto": "Nunca foi à América."
+        },
+        {
+         "rotulo": "o autor antigo",
+         "texto": "Aristóteles: há quem seja escravo por natureza, e os índios seriam assim."
+        },
+        {
+         "rotulo": "a conclusão",
+         "texto": "A conquista é guerra justa, e os colonizadores podem tomar terras e bens."
+        }
+       ]
+      },
+      "direita": {
+       "titulo": "Las Casas",
+       "itens": [
+        {
+         "rotulo": "a viagem",
+         "texto": "Estava na ilha Espanhola em 1511 e ouviu o sermão de Montesinos."
+        },
+        {
+         "rotulo": "o autor antigo",
+         "texto": "A categoria de escravo por natureza, de Aristóteles, não se aplica aos índios."
+        },
+        {
+         "rotulo": "a conclusão",
+         "texto": "A conquista é injusta; nem a Espanha nem a Igreja mandam em quem não aceitou Cristo."
+        }
+       ]
+      },
+      "pontes": [
+       "Os dois discutiram em Valladolid, diante da mesma junta.",
+       "Nenhum vencedor foi declarado."
+      ],
+      "fonte": "s7"
+     },
+     "descricao": "Dois lados do debate de Valladolid, em 1550. À esquerda, Sepúlveda: nunca foi à América, usa Aristóteles e o escravo por natureza, e chama a conquista de guerra justa. À direita, Las Casas: ouviu Montesinos em 1511, diz que a categoria de Aristóteles não vale para os povos da América e chama a conquista de injusta. Nenhum vencedor foi declarado."
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A sombra de Las Casas",
+     "texto": [
+      "Las Casas também errou. A pedido de colonos de Santo Domingo, recomendou ao rei trazer africanos escravizados para pôr no lugar dos indígenas. Anos depois escreveu, na sua História das Índias, que logo se arrependeu, porque o cativeiro dos negros era tão injusto quanto o dos índios."
+     ],
+     "afirma": [
+      "f14"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Um livro que trocou de dono",
+     "texto": [
+      "A Brevíssima relação da destruição das Índias, de Las Casas, viajou pela Europa. Em 1689 saiu em Londres uma edição inglesa cujo título fala das crueldades do partido papista espanhol; a página de rosto diz que antes o livro já tinha passado ao latim, ao alemão, ao holandês e ao francês.",
+      "O livro de um frade católico, dirigido ao príncipe herdeiro da Espanha, virou arma dos protestantes contra a Espanha. A ideia viajou e mudou de roupa."
+     ],
+     "afirma": [
+      "f15"
+     ],
+     "margem": {
+      "fios": [
+       "c-u20-brevissima-reforma"
+      ]
+     }
+    },
+    {
+     "t": "video",
+     "video": "v-u20-krenak-itau"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tipo": "casa",
+   "titulo": "Lição de casa e debate",
+   "minutos": 40,
+   "blocos": [
+    {
+     "t": "filme",
+     "filme": "f-u20-missao"
+    },
+    {
+     "t": "filme",
+     "filme": "f-u20-abraco-serpente"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u20-comentarios-reais"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u20-cartas-cortes"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u20-brevissima"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u20-queda-ceu"
+    },
+    {
+     "t": "debate",
+     "debate": "d1"
+    },
+    {
+     "t": "debate",
+     "debate": "d2"
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Uma enciclopédia em duas línguas",
+     "texto": [
+      "A página da abertura desta unidade é do Códice Florentino, a enciclopédia sobre o povo e a cultura do centro do México que o franciscano Bernardino de Sahagún, chegado ao México em 1529, montou em doze livros. O livro 9 fala dos mercadores, os pochteca, que viajavam longe atrás de bens preciosos e de notícias, e dos artistas da pluma.",
+      "Sahagún disse ter encontrado filosofia e filósofos entre os mexicas. Repare: quem escreve é um frade, mas o assunto é o que os povos daqui sabiam."
+     ],
+     "afirma": []
+    },
+    {
+     "t": "foto",
+     "img": "i-u20-vaso-maia"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tipo": "mao",
+   "titulo": "Mão na massa e fios",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "exercicio",
+     "id": "x1",
+     "titulo": "O seu prato",
+     "texto": "Pegue o seu almoço de ontem e liste cada ingrediente. Ao lado de cada um, escreva de que margem do Atlântico ele saiu: das Américas, da África, da Europa ou da Ásia. Use a lista da cena da troca como gabarito, e escreva não sei quando não souber."
+    },
+    {
+     "t": "jogo",
+     "jogo": "cartas",
+     "id": "j2",
+     "de": "tawantinsuyu",
+     "para": "fichas-cuneiforme",
+     "texto": "Um quipucamayu, o encarregado dos cordões com nós no império inca, escreve a um escriba de Uruk, que fazia contas em fichas de barro cinco mil anos antes. Os dois guardam números sem usar o nosso alfabeto. O que um perguntaria ao outro?"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j3",
+     "conexao": "c-u20-aristoteles-valladolid"
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "jv",
+     "texto": "O que viajou? Por onde? O que virou?"
+    },
+    {
+     "t": "fios"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Conta a tradição mexica que o povo, guiado pelo deus Huitzilopochtli, chegou em 1325 ou 1345 a ilhas pantanosas do lago Texcoco e viu ali uma águia pousada num cacto, com uma serpente no bico. Era o sinal de onde construir a cidade. A imagem está hoje na bandeira do México.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a tradição mexica, como a resume a Biblioteca do Congresso dos EUA",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Tenochtitlán foi construída numa ilha do lago Texcoco. A água vinha de Chapultepec, em terra firme, e calçadas ligavam a ilha às margens.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Na segunda carta ao imperador, datada de 30 de outubro de 1520, Cortés descreve em Tenochtitlán uma praça de mercado duas vezes maior que a de Salamanca, cercada de arcadas, onde mais de sessenta mil pessoas compravam e vendiam todo dia: comida, joias de ouro e prata, pedras, ossos, conchas e penas.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Os incas chegaram a controlar até um terço da América do Sul, com nove a dezesseis milhões de pessoas sob o seu governo, num império chamado Tawantinsuyu. Fizeram isso sem a roda e sem escrita formal: guardavam as contas no quipu, um sistema de cordões com nós.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O Inca Garcilaso de la Vega, que chama o império dos incas de sua terra natal, explica que quipu quer dizer nó. Os cordões tinham cores, e os nós ficavam em fileiras de unidades, dezenas, centenas e milhares. Quem cuidava deles era o quipucamayu, o encarregado das contas.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Para o filósofo James Maffie, os sábios nahuas, os tlamatinime, conhecedores das coisas, tinham uma pergunta central: como manter o equilíbrio andando sobre a terra escorregadia? Um deles, Aquiauhtzin, chamou a terra de casa das pinturas.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "James Maffie, na Internet Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f7",
+   "tipo": "disputa",
+   "texto": "Ninguém sabe quantas pessoas viviam no território do Brasil em 1500. Sabe-se que eram milhões, de centenas de povos e línguas, e que eram mais que toda a gente de Portugal.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Brazil: a country study, que compara as estimativas",
+   "conferido_em": "2026-12-07",
+   "lados": [
+    {
+     "texto": "William Denevan sugere 3.625.000 pessoas só na bacia amazônica do Brasil e mais 4,8 milhões nas outras regiões; outras estimativas põem 5 milhões só na Amazônia.",
+     "de_quem": "William M. Denevan, demógrafo",
+     "fonte": "s5"
+    },
+    {
+     "texto": "John Hemming, mais cauteloso, calcula 2.431.000 pessoas para o Brasil inteiro, contando os povos conhecidos.",
+     "de_quem": "John Hemming, historiador britânico",
+     "fonte": "s5"
+    }
+   ]
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Para o México, as estimativas da população na época da conquista vão de 4,5 a 25 milhões, conforme a fonte. Quase um século depois, em 1605, doença e guerra tinham deixado cerca de 1 milhão.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Varíola, sarampo, tuberculose, febre tifoide, disenteria e gripe mataram dezenas de milhares no Brasil. Povos inteiros devem ter sido destruídos sem nunca ter visto um europeu, porque a doença viajava pelas rotas de troca entre os próprios povos indígenas.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Longe de ficar assombrados com os recém-chegados, os povos do litoral mostraram curiosidade e hospitalidade, vontade de trocar e capacidade de se defender. Portugal, desde o começo, viu neles mão de obra escrava, e os europeus usaram as diferenças entre os povos para fazer alianças.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Garcilaso faz duas listas. O que o Peru tinha antes dos espanhóis: o milho, que lá se chamava sara, a papa, que servia de pão, o uchu, que na Espanha chamavam pimenta das Índias, a coca e o tabaco. O que não havia: vacas, porcos, ovelhas, cavalos, trigo, uvas, oliveiras e cana-de-açúcar. Ele diz até quem trouxe o trigo: uma senhora chamada María de Escobar.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Em 21 de dezembro de 1511, na ilha Espanhola, o frade dominicano Antonio de Montesinos disse num sermão aos espanhóis que eles viviam e morriam em pecado mortal pelas crueldades contra os indígenas. Um dos ouvintes era Bartolomé de las Casas, que entrou para os dominicanos e se tornou o crítico mais duro da conquista.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f13",
+   "tipo": "fato",
+   "texto": "No debate de Valladolid, em 1550 e 1551, Juan Ginés de Sepúlveda, que nunca foi à América, defendeu a conquista como guerra justa. Las Casas respondeu que ela era injusta e que a categoria de escravo por natureza, de Aristóteles, não se aplicava aos povos da América. Nenhum vencedor foi declarado.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f14",
+   "tipo": "fato",
+   "texto": "Las Casas aceitou um pedido de colonos de Santo Domingo e recomendou ao rei trazer africanos escravizados para substituir os indígenas. Mais tarde, na História das Índias, escreveu que logo se arrependeu, ao ver que o cativeiro dos negros era tão injusto quanto o dos índios.",
+   "fonte": "s10",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f15",
+   "tipo": "fato",
+   "texto": "A Brevíssima relação de Las Casas, dirigida ao príncipe herdeiro da Espanha, viajou. Em 1689 saiu em Londres uma edição inglesa cujo título fala das crueldades do partido papista espanhol, e cuja página de rosto diz que o livro já tinha passado ao latim, ao alemão, ao holandês e ao francês. O livro de um frade católico saiu na Inglaterra como ataque ao papado.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  }
+ ],
+ "lentes": [],
+ "principios": [
+  {
+   "id": "p1",
+   "texto": "Descobrir é verbo de quem chegou.",
+   "origem": "Leitura do Aprendiz sobre a palavra descobrimento",
+   "objecao": "Trocar a palavra não muda o fato de que os dois lados do Atlântico não se conheciam, e que 1492 mudou a vida dos dois."
+  },
+  {
+   "id": "p2",
+   "texto": "A troca não foi escolha de ninguém e mudou a vida de todos.",
+   "origem": "Leitura do Aprendiz sobre a troca colombiana",
+   "objecao": "Chamar de troca o que incluiu conquista, epidemia e escravidão amacia o que aconteceu."
+  }
+ ],
+ "debates": [
+  {
+   "id": "d1",
+   "filme": "f-u20-missao",
+   "antes": "Las Casas é herói?",
+   "depois": [
+    "No filme, quem fala pelos guaranis, e quando eles falam por si mesmos?",
+    "Um missionário que defende os indígenas, mas quer convertê-los, está do lado de quem?",
+    "Quando você defendeu alguém, falou por ele ou deixou que ele falasse?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Herói",
+     "argumento": "Num tempo em que muitos achavam natural escravizar os povos da América, ele disse em público, na Espanha, que eles eram gente por inteiro e que a conquista era injusta."
+    },
+    {
+     "titulo": "Herói com sombra",
+     "argumento": "Queria convertê-los, não deixá-los como eram. E chegou a recomendar trazer africanos escravizados no lugar dos indígenas, coisa de que ele mesmo depois se arrependeu por escrito."
+    }
+   ],
+   "principio": "p1"
+  },
+  {
+   "id": "d2",
+   "filme": "f-u20-abraco-serpente",
+   "antes": "Quem conta a viagem?",
+   "depois": [
+    "No filme, o que o xamã sabe que os viajantes estrangeiros não sabem?",
+    "Os diários dos exploradores são fonte para a história. Que outra fonte conta a mesma viagem?",
+    "Que história da sua família só existe porque alguém lembrou e contou?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "O diário do viajante",
+     "argumento": "O que ficou escrito, com data e lugar, é a base da história. Sem os diários, muita coisa estaria perdida."
+    },
+    {
+     "titulo": "A memória de quem estava lá",
+     "argumento": "O viajante só vê o que entende. Quem vive na floresta guarda outra versão, na fala, nos cantos e nos lugares, e ela também é fonte."
+    }
+   ],
+   "principio": "p2"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "k1",
+   "tipo": "pergunta",
+   "frente": "Que sinal, segundo a tradição mexica, mostrou onde fundar Tenochtitlán?",
+   "verso": "Uma águia pousada num cacto, com uma serpente no bico, numa ilha do lago Texcoco. A imagem está na bandeira do México."
+  },
+  {
+   "id": "k2",
+   "tipo": "pergunta",
+   "frente": "O que Cortés escreveu sobre o mercado de Tenochtitlán, em 1520?",
+   "verso": "Que a praça era duas vezes maior que a de Salamanca e que mais de sessenta mil pessoas compravam e vendiam ali todo dia."
+  },
+  {
+   "id": "k3",
+   "tipo": "pergunta",
+   "frente": "O que é um quipu, e quem cuidava dele?",
+   "verso": "Cordões coloridos com nós, que guardavam contas em unidades, dezenas, centenas e milhares. Quem cuidava era o quipucamayu.",
+   "img": "i-u20-urpu-inca"
+  },
+  {
+   "id": "k4",
+   "tipo": "pergunta",
+   "frente": "Quantas pessoas viviam no território do Brasil em 1500?",
+   "verso": "Ninguém sabe. Eram milhões, mais que em Portugal; as estimativas vão de cerca de 2,4 milhões (Hemming) a mais de 8 milhões (Denevan)."
+  },
+  {
+   "id": "k5",
+   "tipo": "pergunta",
+   "frente": "Três coisas que o Peru tinha antes de 1492 e três que chegaram de fora, segundo Garcilaso.",
+   "verso": "Tinha milho, papa e uchu (pimenta). Chegaram vacas, cavalos e trigo, entre outras."
+  },
+  {
+   "id": "k6",
+   "tipo": "pergunta",
+   "frente": "O que disse o frade Montesinos em dezembro de 1511?",
+   "verso": "Que os espanhóis da ilha Espanhola viviam em pecado mortal pelas crueldades contra os indígenas. Las Casas estava ouvindo."
+  },
+  {
+   "id": "k7",
+   "tipo": "pergunta",
+   "frente": "Quem discutiu em Valladolid, em 1550, e que autor antigo foi chamado ao debate?",
+   "verso": "Sepúlveda e Las Casas; Aristóteles, com a ideia de escravo por natureza. Nenhum vencedor foi declarado."
+  },
+  {
+   "id": "k8",
+   "tipo": "onde",
+   "frente": "Onde ficava Tenochtitlán?",
+   "no": "tenochtitlan"
+  },
+  {
+   "id": "k9",
+   "tipo": "onde",
+   "frente": "Qual era a capital do Tawantinsuyu?",
+   "no": "tawantinsuyu"
+  },
+  {
+   "id": "k10",
+   "tipo": "sua-resposta",
+   "aposta": "ap1",
+   "dias": [
+    21,
+    365
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Mexico: a country study (Biblioteca do Congresso dos EUA, 1985), cap. 1 e cap. 2",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/mexico-a-country-study",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s2",
+   "titulo": "Hernán Cortés, segunda carta de relação, 30 de outubro de 1520, na tradução de F. A. MacNutt (1908), volume 1",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/fernandocorteshi01cort",
+   "autor": "Hernán Cortés",
+   "ano": 1520,
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s3",
+   "titulo": "Peru: a country study (Biblioteca do Congresso dos EUA, 4ª edição, 1993), cap. 1",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/perucountrystudy00huds_0",
+   "autor": "Rex A. Hudson (org.)",
+   "ano": 1993,
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s4",
+   "titulo": "Inca Garcilaso de la Vega, Comentários reais dos incas (1609), tradução de C. R. Markham (1869), volume 2, livros 6, 8 e 9",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/firstpartofroyal02vega",
+   "autor": "Inca Garcilaso de la Vega",
+   "ano": 1609,
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s5",
+   "titulo": "Brazil: a country study (Biblioteca do Congresso dos EUA, 1998), cap. 1, A população indígena",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/brazilcountrystu00huds_0",
+   "autor": "Rex A. Hudson (org.)",
+   "ano": 1998,
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s6",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete School of Salamanca",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/school-salamanca/",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s7",
+   "titulo": "Internet Encyclopedia of Philosophy, verbete Latin American Philosophy",
+   "tipo": "secundaria",
+   "url": "https://iep.utm.edu/latin-am/",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s8",
+   "titulo": "Internet Encyclopedia of Philosophy, verbete Aztec Philosophy, de James Maffie",
+   "tipo": "secundaria",
+   "url": "https://iep.utm.edu/aztec-philosophy/",
+   "autor": "James Maffie",
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s9",
+   "titulo": "Bartolomé de las Casas, A Brief Account of the Destruction of the Indies, edição inglesa de Londres, 1689 (Projeto Gutenberg)",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/20321",
+   "autor": "Bartolomé de las Casas",
+   "ano": 1689,
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s10",
+   "titulo": "Francis Augustus MacNutt, Bartholomew de Las Casas: his life, his apostolate, and his writings (1909)",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/23466",
+   "autor": "Francis Augustus MacNutt",
+   "ano": 1909,
+   "visto_em": "2026-12-07"
+  },
+  {
+   "id": "s11",
+   "titulo": "Voltaire, Cândido, edição inglesa com notas (Projeto Gutenberg), nota 3",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/19942",
+   "visto_em": "2026-12-07"
+  }
+ ]
+}

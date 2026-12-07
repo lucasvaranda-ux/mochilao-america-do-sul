@@ -1,0 +1,78 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U16, Roma e os estoicos (frente G3 da volta 2, 06/12/2026).",
+ "conexoes": [
+  {
+   "id": "c-u16-epicteto-marco",
+   "de": "epicteto",
+   "para": "marco-aurelio",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Do escravo liberto ao imperador",
+   "texto": "No primeiro livro das Meditações, Marco Aurélio agradece ao professor Rústico por lhe ter dado a conhecer os discursos de Epicteto, emprestados da própria coleção. Os dois nunca se viram: um caderno de aulas fez a ponte.",
+   "aposta": "Como as aulas de um homem que tinha sido escravizado chegaram às mãos de um imperador?",
+   "fonte": {
+    "titulo": "Marco Aurélio, Meditações 1.7, tradução inglesa de George Long (Projeto Gutenberg)",
+    "url": "https://www.gutenberg.org/ebooks/15877"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u16-cicero-latim",
+   "de": "cicero",
+   "para": "latim-romances",
+   "tipo": "traducao",
+   "tipos2": [
+    "palavra"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Cícero aumenta o latim",
+   "texto": "No diálogo Academica, Cícero faz o personagem Varrão contar que criou qualitates para traduzir o grego poiotetes; no De Fato, Cícero propõe moralis para o que os gregos chamavam de ethos. A filosofia aprende latim inventando palavras.",
+   "fonte": {
+    "titulo": "Cícero, Academica 1.25 e De Fato 1 (Perseus)",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Cic.+Ac.+1.25"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u16-seneca-boecio",
+   "de": "seneca",
+   "para": "boecio",
+   "tipo": "releitura",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um preso lembra outro",
+   "texto": "Na Consolação da filosofia, escrita na prisão, a Filosofia lembra a Boécio que Sêneca foi perseguido por não se dobrar aos maus e que tentou devolver a fortuna a Nero para se retirar.",
+   "fonte": {
+    "titulo": "Boécio, A consolação da filosofia, livro 1, prosa 3, e livro 3, prosa 5, tradução de H. R. James (Projeto Gutenberg)",
+    "url": "https://www.gutenberg.org/ebooks/14328"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u16-marco-capitolio",
+   "de": "marco-aurelio",
+   "para": "renascimento",
+   "tipo": "releitura",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O imperador no centro da praça",
+   "texto": "Por volta de 1561, uma gravura mostra o Capitólio de Roma em obras, na reforma de Michelangelo, com a estátua de bronze de Marco Aurélio a cavalo no centro da praça. Na Roma do Renascimento, o imperador filósofo estava no meio da cidade.",
+   "fonte": {
+    "titulo": "The Metropolitan Museum of Art, View of the Capitoline Hill during Michelangelo's restoration, the equestrian monument of Marcus Aurelius in the center (41.72(1.13))",
+    "url": "https://www.metmuseum.org/art/collection/search/403272"
+   },
+   "certeza": "media",
+   "ressalva": "A ficha do Met foi lida pela API do museu (título e data); a página do museu não abriu daqui.",
+   "de_quem": ""
+  }
+ ]
+}

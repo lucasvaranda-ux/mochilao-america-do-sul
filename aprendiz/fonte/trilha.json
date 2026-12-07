@@ -8,10 +8,20 @@
       "unidades": ["u01-mao-na-parede", "u02-barro", "u03-deuses-na-cidade", "u04-cinco-vozes", "u05-caverna", "u06-ouro-janela", "u07-lingua", "u08-atlantico", "u09-umbanda", "u10-vida-boa"]
     },
     {
-      "id": "v2", "n": 2, "titulo": "As viagens", "aberta": false,
+      "id": "v2", "n": 2, "titulo": "As viagens", "aberta": true,
       "pergunta": "Como as ideias viajam e mudam de roupa?",
-      "unidades": [],
-      "previstas": ["O segredo", "A regra", "Bagdá e Córdoba", "O Buda viaja", "A China de Confúcio e do Tao", "Roma e os estoicos", "De seita a império", "Catedrais e Mali", "Renascimento e Reforma", "As Américas antes e depois de 1492", "Barroco e Minas", "As Luzes", "Romantismo e nação", "Modernismo e a Semana de 22", "Kardec no Brasil", "O século das guerras", "A filosofia brasileira de hoje"]
+      "nota": "De 13 a 17 a ordem é por tema, não por data: primeiro três mundos que traduzem (Bagdá, a Ásia do Buda, a China), depois o Mediterrâneo que sobe ao poder (Roma e o cristianismo). Da 18 em diante, o tempo segue reto até hoje. O ano de cada âncora vai ao lado de cada unidade.",
+      "jeitos": [
+        { "id": "guardar", "nome": "Guardar", "texto": "A ideia só passa de mão em mão, por iniciação.", "unidades": ["u11-segredo"] },
+        { "id": "apertar", "nome": "Apertar", "texto": "A ideia vira regra de vida e viaja no corpo de quem a cumpre.", "unidades": ["u12-regra", "u16-roma-estoicos"] },
+        { "id": "traduzir", "nome": "Traduzir", "texto": "Muda de língua e de alfabeto.", "unidades": ["u13-bagda-cordoba", "u14-buda-viaja", "u15-china", "u19-renascimento-reforma"] },
+        { "id": "caravana", "nome": "Ir com a caravana", "texto": "Vai de carona no comércio e na peregrinação.", "unidades": ["u13-bagda-cordoba", "u14-buda-viaja", "u18-catedrais-mali"] },
+        { "id": "poder", "nome": "Subir ao poder", "texto": "Sai da casa e entra no palácio.", "unidades": ["u15-china", "u17-seita-a-imperio"] },
+        { "id": "forca", "nome": "Atravessar à força", "texto": "Conquista, missão, cativeiro, exílio.", "unidades": ["u20-americas-1492", "u21-barroco-minas", "u26-seculo-guerras"] },
+        { "id": "devorar", "nome": "Devorar", "texto": "Quem recebe mastiga e devolve outra coisa.", "unidades": ["u21-barroco-minas", "u24-modernismo-22", "u25-kardec-brasil", "u27-filosofia-brasil"] },
+        { "id": "passado", "nome": "Inventar um passado", "texto": "A ideia viaja no tempo, para trás.", "unidades": ["u19-renascimento-reforma", "u22-luzes", "u23-romantismo-nacao"] }
+      ],
+      "unidades": ["u11-segredo", "u12-regra", "u13-bagda-cordoba", "u14-buda-viaja", "u15-china", "u16-roma-estoicos", "u17-seita-a-imperio", "u18-catedrais-mali", "u19-renascimento-reforma", "u20-americas-1492", "u21-barroco-minas", "u22-luzes", "u23-romantismo-nacao", "u24-modernismo-22", "u25-kardec-brasil", "u26-seculo-guerras", "u27-filosofia-brasil"]
     },
     {
       "id": "v3", "n": 3, "titulo": "Os porquês", "aberta": false,
@@ -30,6 +40,23 @@
     {"id": "u07-lingua", "n": 7, "volta": 1, "titulo": "A língua que ninguém decidiu", "curto": "A língua", "pergunta": "Em que dia o latim virou português?", "dominio": "letras", "dominios2": ["historia", "terra"], "ancora": "indo-europeu"},
     {"id": "u08-atlantico", "n": 8, "volta": 1, "titulo": "O Atlântico negro", "curto": "O Atlântico negro", "pergunta": "O que atravessa o mar quando tudo foi tirado de alguém?", "dominio": "fe", "dominios2": ["historia", "letras"], "ancora": "orixas-ioruba"},
     {"id": "u09-umbanda", "n": 9, "volta": 1, "titulo": "Umbanda: uma fé brasileira e as suas muitas explicações", "curto": "Umbanda", "pergunta": "Por que a Umbanda é como é? E quem tem o direito de responder?", "dominio": "fe", "dominios2": ["historia", "lente"], "ancora": "umbanda"},
-    {"id": "u10-vida-boa", "n": 10, "volta": 1, "titulo": "A vida que vale a pena", "curto": "A vida boa", "pergunta": "Depois de tudo isso, como eu vivo amanhã de manhã?", "dominio": "filosofia", "dominios2": ["letras"], "ancora": "clovis-de-barros"}
+    {"id": "u10-vida-boa", "n": 10, "volta": 1, "titulo": "A vida que vale a pena", "curto": "A vida boa", "pergunta": "Depois de tudo isso, como eu vivo amanhã de manhã?", "dominio": "filosofia", "dominios2": ["letras"], "ancora": "clovis-de-barros"},
+    {"id": "u11-segredo", "n": 11, "volta": 2, "titulo": "O segredo", "curto": "O segredo", "pergunta": "Por que algumas fés fecham a porta, e o que dá para ver da soleira?", "dominio": "fe", "dominios2": ["historia", "lente"], "ancora": "eleusis"},
+    {"id": "u12-regra", "n": 12, "volta": 2, "titulo": "A regra", "curto": "A regra", "pergunta": "Por que alguém escolhe uma vida mais apertada do que precisava?", "dominio": "fe", "dominios2": ["historia", "lente"], "ancora": "monaquismo"},
+    {"id": "u13-bagda-cordoba", "n": 13, "volta": 2, "titulo": "Bagdá e Córdoba: a casa das traduções", "curto": "Bagdá e Córdoba", "pergunta": "Por quantas mãos um livro passa antes de chegar a você?", "dominio": "filosofia", "dominios2": ["letras", "fe"], "ancora": "geo-bagda-cordoba"},
+    {"id": "u14-buda-viaja", "n": 14, "volta": 2, "titulo": "O Buda viaja", "curto": "O Buda viaja", "pergunta": "O que sobra de um ensinamento depois de três mil quilômetros e mil anos?", "dominio": "fe", "dominios2": ["arte", "terra"], "ancora": "budismo-mahayana-zen"},
+    {"id": "u15-china", "n": 15, "volta": 2, "titulo": "A China de Confúcio e do Tao", "curto": "Confúcio e o Tao", "pergunta": "Consertar o mundo pelo exemplo, pela lei, ou soltar a mão?", "dominio": "filosofia", "dominios2": ["fe", "letras"], "ancora": "confucionismo-rito"},
+    {"id": "u16-roma-estoicos", "n": 16, "volta": 2, "titulo": "Roma e os estoicos", "curto": "Roma e os estoicos", "pergunta": "Como uma escola de Atenas virou o manual de um escravo e de um imperador?", "dominio": "filosofia", "dominios2": ["historia", "letras"], "ancora": "estoicos"},
+    {"id": "u17-seita-a-imperio", "n": 17, "volta": 2, "titulo": "De seita a império", "curto": "De seita a império", "pergunta": "O que muda numa fé quando ela sai da casa e entra no palácio?", "dominio": "fe", "dominios2": ["historia", "filosofia"], "ancora": "cristianismo-imperial"},
+    {"id": "u18-catedrais-mali", "n": 18, "volta": 2, "titulo": "Catedrais e Mali", "curto": "Catedrais e Mali", "pergunta": "O que ligava Chartres a Tombuctu nos mesmos séculos?", "dominio": "historia", "dominios2": ["arte", "fe"], "ancora": "imperios-africanos"},
+    {"id": "u19-renascimento-reforma", "n": 19, "volta": 2, "titulo": "Renascimento e Reforma", "curto": "Renascer e reformar", "pergunta": "Por que voltar aos textos antigos acabou rachando a Europa?", "dominio": "historia", "dominios2": ["arte", "fe"], "ancora": "reforma"},
+    {"id": "u20-americas-1492", "n": 20, "volta": 2, "titulo": "As Américas antes e depois de 1492", "curto": "As Américas e 1492", "pergunta": "O que já existia aqui, e o que atravessou o mar nos dois sentidos?", "dominio": "historia", "dominios2": ["fe", "terra"], "ancora": "america-antes"},
+    {"id": "u21-barroco-minas", "n": 21, "volta": 2, "titulo": "Barroco e Minas", "curto": "Barroco e Minas", "pergunta": "Como uma arte feita para Roma foi parar numa igreja de pedra-sabão?", "dominio": "arte", "dominios2": ["fe", "historia"], "ancora": "barroco-mineiro"},
+    {"id": "u22-luzes", "n": 22, "volta": 2, "titulo": "As Luzes", "curto": "As Luzes", "pergunta": "Quem coube na palavra todos?", "dominio": "filosofia", "dominios2": ["historia", "letras"], "ancora": "iluminismo"},
+    {"id": "u23-romantismo-nacao", "n": 23, "volta": 2, "titulo": "Romantismo e nação", "curto": "Romantismo e nação", "pergunta": "De que é feita uma nação, e quem a inventou?", "dominio": "letras", "dominios2": ["arte", "historia"], "ancora": "romantismo-literario"},
+    {"id": "u24-modernismo-22", "n": 24, "volta": 2, "titulo": "Modernismo e a Semana de 22", "curto": "A Semana de 22", "pergunta": "Copiar, recusar ou devorar o que vem de fora?", "dominio": "arte", "dominios2": ["letras", "historia"], "ancora": "modernismo-brasileiro"},
+    {"id": "u25-kardec-brasil", "n": 25, "volta": 2, "titulo": "Kardec no Brasil", "curto": "Kardec no Brasil", "pergunta": "Por que uma doutrina de Paris virou religião no Brasil?", "dominio": "fe", "dominios2": ["historia", "lente"], "ancora": "espiritismo"},
+    {"id": "u26-seculo-guerras", "n": 26, "volta": 2, "titulo": "O século das guerras", "curto": "O século das guerras", "pergunta": "O que as ideias fazem quando precisam fugir?", "dominio": "filosofia", "dominios2": ["historia", "letras"], "ancora": "arendt"},
+    {"id": "u27-filosofia-brasil", "n": 27, "volta": 2, "titulo": "A filosofia brasileira de hoje", "curto": "Filosofia no Brasil", "pergunta": "De quantos lugares vem o pensamento que se faz aqui?", "dominio": "filosofia", "dominios2": ["fe", "letras"], "ancora": "filosofia-no-brasil"}
   ]
 }

@@ -163,6 +163,8 @@ button { cursor: pointer; }
 .selo.baixa { border-style: dotted; }
 .selo.leitura { border-style: dashed; color: var(--tinta); }
 .selo.pendente { border-color: var(--acento); color: var(--tinta); }
+/* o selo de leitura externa traz uma frase inteira (volta 2): quebra linha em vez de empurrar a página para o lado */
+.selo.pendente { white-space: normal; overflow-wrap: anywhere; max-width: 100%; height: auto; line-height: 1.35; padding-top: 2px; padding-bottom: 2px; border-radius: 10px; }
 .ressalva { color: var(--tinta2); font-size: 13px; }
 
 /* peças: o contêiner que APRENDIZ.montaPeca preenche */

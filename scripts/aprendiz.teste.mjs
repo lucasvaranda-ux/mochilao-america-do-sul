@@ -6,10 +6,13 @@
 // Frente A escreveu a primeira parte; a frente F1 (encaixe e dados) escreveu a seção "resto" (dados gerados, fortes, fios, mídias,
 // filmes-onde, cores das frentes, revisão e guarda). A frente F2 (entrega) escreveu a hospedagem: middleware.js, vercel.json,
 // o service worker, o manifesto, os ícones e a imagem da prévia.
+// A frente F1 da volta 2 (encaixe) acrescentou a seção "volta 2": as 15 fortes e os 6 fios do desenho da volta 2, as 17 cenas
+// (arquivo, base.json, service worker, banco de prova e args no formato documentado), o jv, os selos e o mínimo de cada unidade.
 import { readFile, readdir, access } from 'node:fs/promises';
 import vm from 'node:vm';
 import { leFonte, valida, gera, xTempo as xTempoRobo, LICENCA_OK } from './aprendiz-atlas.mjs';
 import { projeta as projetaMapa, PROJ as PROJ_MAPA } from './aprendiz-mapa.mjs';
+import { confereCena, CENAS_V2 } from './aprendiz-cenas.mjs';
 
 const estrito = process.argv.includes('--estrito');
 let falhas = 0;
@@ -208,7 +211,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   // --- afirmações (de novo, sobre os dados gerados) ---
   const probA = [], contagem = [];
   for (const id of ordem) {
-    const u = UM.get(id); if (!u) { probA.push(id + ': sem dados'); continue; }
+    const u = UM.get(id); if (!u) { if (estrito) probA.push(id + ': sem dados'); continue; } // unidade planejada (sem arquivo) só falha na entrega
     const fontes = new Set(u.fontes.map(f => f.id)); const g = { alta: 0, media: 0, baixa: 0 };
     for (const f of u.fontes) if (!httpsOk(f.url) || !DATA.test(f.visto_em || '')) probA.push(u.id + ' fonte ' + f.id + ': url https e visto_em');
     for (const a of u.afirmacoes) {
@@ -255,7 +258,12 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   const ilhas = US.map(u => { const s = new Set(u.nos); const t = C.filter(c => s.has(c.de) || s.has(c.para)); const dom = t.some(c => NO.get(c.de).dominio !== NO.get(c.para).dominio), era = t.some(c => eraDe(NO.get(c.de).inicio) !== eraDe(NO.get(c.para).inicio)); return { id: u.id, n: t.length, dom, era }; });
   ok(ilhas.every(x => x.n >= 3 && x.dom && x.era), 'toda unidade com 3 conexões ou mais, uma para outro domínio e uma para outra era' + (ilhas.some(x => !(x.n >= 3 && x.dom && x.era)) ? ': ' + ilhas.filter(x => !(x.n >= 3 && x.dom && x.era)).map(x => x.id).join(', ') : ''));
   info('conexões: ' + C.length + ' no total (' + C.filter(c => c.base === 'documentada').length + ' documentadas, ' + C.filter(c => c.base === 'leitura').length + ' leituras); por unidade: ' + ilhas.map(x => x.id.slice(0, 3).toUpperCase() + ' ' + x.n).join(' · '));
-  ok(C.length >= 60 && C.length <= 120, 'o atlas tem de 60 a 90 conexões, como o plano pede (folga até 120): ' + C.length);
+  // volta 1: de 60 a 90 (folga até 120), como o plano pede; o atlas inteiro: de 6 a 12 por unidade com arquivo
+  const V1 = new Set(F.trilha.voltas[0].unidades);
+  const FORTES_V1_IDS = ['c-forte-buda-de-toga', 'c-forte-aristoteles-deserto', 'c-forte-cinco-vozes', 'c-forte-paraiso', 'c-forte-prensa-teses', 'c-forte-onda-arles', 'c-forte-vulcao-frankenstein', 'c-forte-dezesseis', 'c-forte-schopenhauer-upanixades', 'c-forte-kandinsky-teosofia'];
+  const nV1 = C.filter(c => V1.has(c.grupo) || FORTES_V1_IDS.includes(c.id)).length;
+  ok(nV1 >= 60 && nV1 <= 120, 'a volta 1 tem de 60 a 90 conexões, como o plano pede (folga até 120): ' + nV1);
+  ok(C.length >= 6 * US.length && C.length <= 12 * US.length, 'o atlas inteiro tem de 6 a 12 conexões por unidade com arquivo (' + US.length + ' unidades): ' + C.length);
   // as 15 fortes da trilha (desenho da trilha, seção 3): a 10 caiu na conferência e as reservas entraram
   const FORTES = { 1: 'c-u02-cabeca-de-boi', 2: 'c-forte-buda-de-toga', 3: 'c-forte-aristoteles-deserto', 4: 'c-forte-cinco-vozes', 5: 'c-u02-diluvio', 6: 'c-u07-jones-familia', 7: 'c-forte-paraiso', 8: 'c-forte-prensa-teses', 9: 'c-forte-onda-arles', 10: 'c-forte-schopenhauer-upanixades', 11: 'c-u09-kardec-umbanda', 12: 'c-u09-umbanda-quimbundo', 13: 'c-u01-gobekli-agricultura', 14: 'c-forte-vulcao-frankenstein', 15: 'c-forte-dezesseis', reserva: 'c-forte-kandinsky-teosofia' };
   const faltaF = Object.entries(FORTES).filter(([, id]) => !CID.has(id));
@@ -272,7 +280,90 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     if (usF.join() !== us.join()) probF.push(tit + ': passa por ' + usF.join(',') + ' (o plano pede ' + us.join(',') + ')');
     f.passos.forEach((p, i) => { if (!NO.has(p.no)) probF.push(tit + ': nó ' + p.no); if (p.unidade && !UM.get(p.unidade)?.nos.includes(p.no)) probF.push(tit + ': ' + p.no + ' não está na lista de ' + p.unidade); if (i < f.passos.length - 1 && !(p.ponte || '').trim()) probF.push(tit + ': passo ' + (i + 1) + ' sem ponte'); });
   }
-  ok(probF.length === 0 && fios.length === 5, 'os 5 fios prontos do plano, cada um pelas unidades pedidas, com ponte entre os passos' + (probF.length ? ': ' + probF.slice(0, 4).join('; ') : ''));
+  ok(probF.length === 0, 'os 5 fios prontos do plano, cada um pelas unidades pedidas, com ponte entre os passos' + (probF.length ? ': ' + probF.slice(0, 4).join('; ') : ''));
+
+  // --- volta 2 (desenho da volta 2): as 15 fortes, os 6 fios, as 17 cenas, o jv, os selos e o mínimo de cada unidade ---
+  const V2 = F.trilha.voltas[1].unidades;
+  // as 15 fortes da seção 5; sete já estavam como conexão de unidade (a 3 com outro destino, porque era-digital segue esqueleto)
+  const FORTES_V2 = { 1: 'c-forte-ashoka-grego', 2: 'c-forte-buda-josafa', 3: 'c-u13-khwarizmi-algarismo', 4: 'c-forte-estoicos-areopago', 5: 'c-forte-exercicios-monge', 6: 'c-forte-papel-bagda', 7: 'c-forte-mansa-musa-atlas', 8: 'c-u20-aristoteles-valladolid', 9: 'c-forte-trento-minas', 10: 'c-u22-confucio-paris', 11: 'c-u22-luzes-haiti', 12: 'c-u23-grimm-lei', 13: 'c-forte-canibal-montaigne-oswald', 14: 'c-u26-agostinho-arendt', 15: 'c-u27-levi-strauss-usp' };
+  const faltaF2 = Object.entries(FORTES_V2).filter(([, id]) => !CID.has(id));
+  const semAposta2 = Object.values(FORTES_V2).filter(id => CID.has(id) && !(CID.get(id).aposta || '').trim());
+  ok(faltaF2.length === 0 && semAposta2.length === 0, 'volta 2: as 15 conexões fortes estão no atlas, cada uma com aposta' + (faltaF2.length ? ': faltam ' + faltaF2.map(([k, id]) => k + ' ' + id).join(', ') : '') + (semAposta2.length ? '; sem aposta: ' + semAposta2.join(', ') : ''));
+  // os seis fios prontos, na ordem dos nós do desenho, cada passo numa unidade que lista o nó, com ponte
+  const FIOS_V2 = {
+    'fio-o-livro-da-a-volta': ['aristoteles', 'geo-alexandria', 'geo-bagda-cordoba', 'averrois-maimonides', 'escola-toledo', 'tomas-aquino', 'valladolid-1550'],
+    'fio-a-porta-fechada': ['chauvet', 'eleusis', 'gnosticismo', 'sufismo', 'cabala', 'maconaria-rosacruz', 'candomble'],
+    'fio-apertar-a-vida': ['jainismo', 'cinicos', 'epicteto', 'monaquismo', 'regra-sao-bento', 'puritanos-amish', 'lente-weber'],
+    'fio-o-rosto-do-sagrado': ['arte-gandara', 'dunhuang', 'arte-bizantina', 'arte-islamica', 'contrarreforma-trento', 'aleijadinho'],
+    'fio-o-que-o-brasil-fez-com-paris': ['iluminismo', 'inconfidencia', 'kardec', 'feb', 'semana-de-22', 'antropofagia', 'missao-francesa-usp', 'filosofia-no-brasil'],
+    'fio-a-africa-no-centro': ['etiopia-crista', 'expansao-isla', 'mansa-musa', 'tombuctu', 'navegacoes', 'trafico-atlantico', 'revolucao-haitiana', 'lelia-gonzalez']
+  };
+  const probF2 = [];
+  for (const [id, nos] of Object.entries(FIOS_V2)) {
+    const f = fios.find(x => x.id === id);
+    if (!f) { probF2.push('falta ' + id); continue; }
+    if (f.passos.map(p => p.no).join() !== nos.join()) probF2.push(id + ': passos fora da ordem do desenho');
+    if (!f.passos.some(p => V2.includes(p.unidade))) probF2.push(id + ': nenhum passo numa unidade da volta 2');
+    f.passos.forEach((p, i) => { if (!p.unidade || !UM.get(p.unidade)?.nos.includes(p.no)) probF2.push(id + ': ' + p.no + ' sem unidade que o liste'); if (i < f.passos.length - 1 && !(p.ponte || '').trim()) probF2.push(id + ': passo ' + (i + 1) + ' sem ponte'); });
+  }
+  ok(probF2.length === 0 && fios.length === 11, 'volta 2: os 6 fios prontos do desenho (11 no atlas), na ordem dos nós, cada passo numa unidade que o lista, com ponte' + (probF2.length ? ': ' + probF2.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
+  // as 17 cenas: arquivo, base.json, service worker, exemplo no banco de prova, e os args de verdade no formato documentado
+  const CENA_DE = { 'u11-segredo': 'porta-fechada', 'u12-regra': 'regra-do-dia', 'u13-bagda-cordoba': 'livro-viaja', 'u14-buda-viaja': 'buda-muda', 'u15-china': 'tres-respostas', 'u16-roma-estoicos': 'o-que-depende', 'u17-seita-a-imperio': 'seita-a-imperio', 'u18-catedrais-mali': 'pedra-e-barro', 'u19-renascimento-reforma': 'prensa', 'u20-americas-1492': 'troca-1492', 'u21-barroco-minas': 'claro-escuro', 'u22-luzes': 'lampioes', 'u23-romantismo-nacao': 'fazer-nacao', 'u24-modernismo-22': 'devorar', 'u25-kardec-brasil': 'tres-roupas', 'u26-seculo-guerras': 'exilios', 'u27-filosofia-brasil': 'roda' };
+  const swTxt = await le('aprendiz/sw.js');
+  const swPecas = ((swTxt.match(/var PECAS = \[([^\]]*)\]/) || [])[1] || '').match(/'[a-z0-9-]+'/g) || [];
+  let banco2 = null;
+  try { const jan = { APRENDIZ: {} }; vm.runInNewContext(await le('aprendiz/pecas/teste/banco2.js'), { window: jan }); banco2 = jan.APRENDIZ_BANCO2; } catch (e) { banco2 = null; }
+  const bancoTxt = await le('aprendiz/pecas/teste.html').catch(() => '');
+  const probCena = [];
+  if (JSON.stringify(Object.values(CENA_DE).sort()) !== JSON.stringify([...CENAS_V2].sort())) probCena.push('a tabela de cenas não bate com scripts/aprendiz-cenas.mjs');
+  for (const nome of CENAS_V2) {
+    if (!(await existe('aprendiz/pecas/' + nome + '.js'))) probCena.push(nome + ': sem arquivo');
+    if (!(B.cenas || []).includes(nome)) probCena.push(nome + ': fora de base.json > cenas');
+    if (!swPecas.includes("'" + nome + "'")) probCena.push(nome + ': fora de PECAS no sw.js');
+    if (!(banco2 && banco2.ex && banco2.ex[nome] && banco2.ordem.includes(nome) && /Exemplo/.test(JSON.stringify(banco2.ex[nome].args)))) probCena.push(nome + ': sem exemplo marcado no banco de prova');
+  }
+  if (!/banco2\.js[\s\S]*banco\.js/.test(bancoTxt)) probCena.push('teste.html não carrega banco2.js antes de banco.js');
+  for (const [uid, nome] of Object.entries(CENA_DE)) {
+    const u = UM.get(uid); if (!u) { probCena.push(uid + ': sem dados'); continue; }
+    const blocos = u.sessoes.flatMap(s => s.blocos).filter(b => b.t === 'peca' && b.peca === nome);
+    if (!blocos.length) { probCena.push(uid + ': sem a cena ' + nome); continue; }
+    const ctx = { fontes: new Set(u.fontes.map(f => f.id)), nos: new Set(NO.keys()), imagens: new Set(u.midias.imagens.map(i => i.id)) };
+    for (const b of blocos) probCena.push(...confereCena(nome, b.args, ctx).map(m => uid + ' > ' + m));
+  }
+  ok(probCena.length === 0, 'volta 2: as 17 cenas com arquivo, base.json, service worker e exemplo no banco de prova; os args de cada unidade no formato documentado na cena' + (probCena.length ? '\n        ' + probCena.slice(0, 8).join('\n        ') : ''));
+  // o jv (as três perguntas da viagem), os jogos, os selos e as lentes
+  const JV = 'O que viajou? Por onde? O que virou?';
+  const SELOS = { 'u11-segredo': 'Ainda não lida por praticantes das tradições que aparecem aqui.', 'u12-regra': 'Ainda não lida por quem vive estas regras: um monge, um jaina, um amish, um haredi, um muçulmano salafi.', 'u13-bagda-cordoba': 'Ainda não lida por um estudioso muçulmano.', 'u14-buda-viaja': 'Ainda não lida por um praticante budista.', 'u17-seita-a-imperio': 'Ainda não lida por um teólogo cristão nem por um estudioso judeu.', 'u19-renascimento-reforma': 'Ainda não lida por um teólogo luterano e por um católico.', 'u20-americas-1492': 'Ainda não lida por um pensador indígena.', 'u25-kardec-brasil': 'Ainda não lida por um estudioso espírita.', 'u27-filosofia-brasil': 'Ainda não lida por um pensador indígena, um de terreiro e um quilombola.' };
+  const probV2 = [];
+  for (const uid of V2) {
+    const u = UM.get(uid); if (!u) { probV2.push(uid + ': sem dados'); continue; }
+    const ult = u.sessoes[u.sessoes.length - 1], todos = u.sessoes.flatMap(s => s.blocos);
+    const jv = todos.filter(b => b.id === 'jv');
+    if (jv.length !== 1 || !ult.blocos.includes(jv[0]) || jv[0].t !== 'jogo' || jv[0].jogo !== 'escreva' || jv[0].texto !== JV) probV2.push(uid + ': o jv na última sessão, escreva, com "' + JV + '"');
+    const nJogos = todos.filter(b => (b.t === 'jogo' && b.id !== 'jv') || b.t === 'aposta').length;
+    if (nJogos < 4) probV2.push(uid + ': ' + nJogos + ' jogos e apostas sem contar o jv (pede 4)');
+    if (SELOS[uid] && !(u.revisao_externa && u.revisao_externa.pendente === true && u.revisao_externa.texto === SELOS[uid])) probV2.push(uid + ': selo "' + SELOS[uid] + '"');
+    const L = u.lentes || [];
+    if (L.length && (L[0].id !== 'tradicao' || !L.every(l => (l.objecao || '').trim()))) probV2.push(uid + ': lentes com a da tradição primeiro e objeção em todas');
+    if (u.dominio === 'fe' && L.length < 3) probV2.push(uid + ': fé com 3 lentes ou mais');
+  }
+  ok(probV2.length === 0, 'volta 2: cada unidade com o jv na última sessão, 4 jogos ou mais além dele, o selo que o desenho pede, e lentes com a da tradição primeiro' + (probV2.length ? '\n        ' + probV2.slice(0, 8).join('\n        ') : ''));
+  // a casca da volta 2: os oito jeitos de viajar cobrem as 17, a Trilha desenha as voltas abertas, o jv vai ao Caderno e a U27 junta
+  const V2T = F.trilha.voltas[1], jeitosU = new Set((V2T.jeitos || []).flatMap(j => j.unidades));
+  const tTrilha = await le('aprendiz/modos/trilha.js'), tCad = await le('aprendiz/modos/caderno.js'), tUn = await le('aprendiz/modos/unidade.js'), tRegua = await le('aprendiz/pecas/regua.js');
+  const casca2 = [];
+  if ((V2T.jeitos || []).length !== 8 || V2.some(id => !jeitosU.has(id))) casca2.push('os oito jeitos não cobrem as 17 (' + V2.filter(id => !jeitosU.has(id)).join(', ') + ')');
+  if (!(V2T.nota || '').includes('13 a 17')) casca2.push('a nota da ordem de 13 a 17');
+  if (!/voltas\.filter\(function \(v\) \{ return v\.aberta; \}\)/.test(tTrilha) || !/tr-vseg/.test(tTrilha) || !/proxima\(lista\)/.test(tTrilha)) casca2.push('trilha.js: as voltas abertas e a da próxima sessão');
+  if (!/id: 'viagens'/.test(tCad) || !/'\.jv'/.test(tCad)) casca2.push('caderno.js: a seção As viagens');
+  if (!/b\.id === 'jv'/.test(tUn) || !/jv-todas/.test(tUn)) casca2.push('unidade.js: o jv e a lista da última unidade');
+  if (!/aprendiz:acende/.test(tTrilha) || !/aprendiz:acende/.test(tRegua) || !/rg-un/.test(tRegua)) casca2.push('a régua acende o trecho da unidade');
+  ok(casca2.length === 0, 'volta 2 na casca: os oito jeitos de viajar cobrem as 17, a Trilha mostra as voltas abertas e escolhe a próxima sessão entre elas, As viagens no Caderno e no fim da U27, a régua acende o trecho de cada unidade' + (casca2.length ? ': ' + casca2.join('; ') : ''));
+  // os CSS das cenas novas: na casca, no banco de prova e na casca do service worker
+  const cssNovos = ['d2', 'd3', 'd4'];
+  const htmlCasca = await le('aprendiz.html');
+  const faltaCss = cssNovos.filter(c => !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(htmlCasca) || !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(bancoTxt) || !swTxt.includes("R + 'css/" + c + ".css'"));
+  ok(faltaCss.length === 0 && /css\/d\.css[\s\S]*css\/d2\.css[\s\S]*css\/d3\.css[\s\S]*css\/d4\.css/.test(htmlCasca), 'css/d2.css, d3.css e d4.css ligados na casca (depois de d.css), no banco de prova e na casca do service worker' + (faltaCss.length ? ': faltam ' + faltaCss.join(', ') : ''));
 
   // --- fé ---
   const probFe = [];
@@ -350,7 +441,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   // --- cores dos CSS das frentes (b, c, d): nenhuma cor nova; tinta legível sobre toda mistura opaca ---
   const cssF = {}; for (const p of codigo.filter(p => /^aprendiz\/css\/.+\.css$/.test(p))) cssF[p] = textos[p];
   const literais = Object.entries(cssF).flatMap(([p, t]) => [...t.matchAll(/#[0-9a-fA-F]{3,8}\b|rgba?\(([^)]*)\)|hsla?\(/g)].filter(m => !(m[1] && /^\s*(0,\s*0,\s*0|255,\s*255,\s*255),\s*[.\d]+\s*$/.test(m[1]))).map(m => p + ': ' + m[0]));
-  ok(literais.length === 0, 'css/b.css, c.css e d.css não criam cor nova (só tokens, misturas de tokens e sombras pretas ou brancas)' + (literais.length ? ': ' + literais.slice(0, 4).join('; ') : ''));
+  ok(literais.length === 0, 'os CSS das frentes (b, c, d, d2, d3 e d4) não criam cor nova (só tokens, misturas de tokens e sombras pretas ou brancas)' + (literais.length ? ': ' + literais.slice(0, 4).join('; ') : ''));
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   const lumR = c => { const v = c.map(x => x / 255).map(x => x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
   const conR = (a, b) => { const x = lumR(a), y = lumR(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };

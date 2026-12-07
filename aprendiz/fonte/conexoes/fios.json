@@ -1,6 +1,6 @@
 {
  "v": 1,
- "sobre": "Os cinco fios prontos do plano (seção 2), escritos pela frente F1 em 06/12/2026. Cada ponte só repete o que as unidades e os nós já dizem com fonte.",
+ "sobre": "Os cinco fios prontos do plano (seção 2), escritos pela frente F1 em 06/12/2026. Cada ponte só repete o que as unidades e os nós já dizem com fonte. Os seis da volta 2 (desenho da volta 2, seção 5) foram costurados pela frente F1 da volta 2 em 07/12/2026, com as pontes que os grupos G1, G4 e G6 escreveram e as outras tiradas das unidades U11 a U27, com a mesma regra.",
  "conexoes": [],
  "fios": [
   {
@@ -58,6 +58,91 @@
     {"no": "trafico-atlantico", "unidade": "u08-atlantico", "ponte": "Cerca de 12,5 milhões de africanos foram embarcados para as Américas. Na Bahia, a religião dos orixás se refez em terreiros."},
     {"no": "candomble", "unidade": "u08-atlantico", "ponte": "No Rio, a palavra umbanda, que em quimbundo quer dizer arte de curar, deu nome a uma fé nascida no Brasil."},
     {"no": "umbanda", "unidade": "u09-umbanda"}
+   ]
+  },
+  {
+   "id": "fio-o-livro-da-a-volta",
+   "titulo": "O livro que deu a volta",
+   "pergunta": "Por quantas mãos passou o que você leu na escola?",
+   "passos": [
+    {"no": "aristoteles", "unidade": "u13-bagda-cordoba", "ponte": "Aristóteles estudou na Academia de Platão, em Atenas. Séculos depois, em Alexandria, a filósofa Hipátia ainda ensinava Platão e Plotino, até ser morta em 415."},
+    {"no": "geo-alexandria", "unidade": "u17-seita-a-imperio", "ponte": "A filosofia grega ganha outra casa: Bagdá, fundada em 762, vira sob os abássidas a capital das traduções do grego para o árabe."},
+    {"no": "geo-bagda-cordoba", "unidade": "u13-bagda-cordoba", "ponte": "No outro extremo do mundo islâmico, em Córdoba, nascem Averróis, em 1126, e Maimônides, em 1138."},
+    {"no": "averrois-maimonides", "unidade": "u13-bagda-cordoba", "ponte": "Averróis comenta Aristóteles e, na Europa cristã, vira o Comentador. Em Toledo, cidade tomada pelos cristãos, as traduções do árabe ao latim ganham ritmo no século 12."},
+    {"no": "escola-toledo", "unidade": "u13-bagda-cordoba", "ponte": "Em Paris, Tomás de Aquino lê Aristóteles com os comentários de Averróis, que ele chama de o Comentador, e discorda dele onde a Igreja discorda."},
+    {"no": "tomas-aquino", "unidade": "u13-bagda-cordoba", "ponte": "Quase três séculos depois, em Valladolid, Sepúlveda usa a ideia de Aristóteles de que há quem seja escravo por natureza para defender a conquista da América, e Las Casas responde que ela não se aplica aos índios."},
+    {"no": "valladolid-1550", "unidade": "u20-americas-1492"}
+   ]
+  },
+  {
+   "id": "fio-a-porta-fechada",
+   "titulo": "A porta fechada",
+   "pergunta": "O que se guarda, e de quem?",
+   "passos": [
+    {"no": "chauvet", "unidade": "u01-mao-na-parede", "ponte": "Em Chauvet, os animais estão pintados no fundo escuro da gruta, onde só se chega com luz na mão. Se aquele escuro era segredo, ninguém sabe. Em Elêusis, perto de Atenas, era: Pausânias, que esteve lá, não descreveu o que havia atrás do muro."},
+    {"no": "eleusis", "unidade": "u11-segredo", "ponte": "Em Elêusis, o que se via não podia ser dito. Séculos depois, no Egito, textos cristãos falavam de um saber que salva quem o recebe, a gnose."},
+    {"no": "gnosticismo", "unidade": "u11-segredo", "ponte": "Do livro guardado ao mestre que guia: no Islã, os sufis passam o saber de xeque a discípulo, depois de anos de disciplina."},
+    {"no": "sufismo", "unidade": "u11-segredo", "ponte": "A mesma pergunta dentro do judaísmo: como chegar perto de Deus por um saber que não se aprende sozinho? Sem contato provado nesta pesquisa."},
+    {"no": "cabala", "unidade": "u11-segredo", "ponte": "De um livro que se dizia antigo a uma fraternidade que imprime as suas obrigações e pede discrição diante do estranho."},
+    {"no": "maconaria-rosacruz", "unidade": "u11-segredo", "ponte": "No Brasil, a loja recebeu um príncipe em 1822; no terreiro, segundo Bastide, o saber cresce grau a grau, pela vida inteira."},
+    {"no": "candomble", "unidade": "u11-segredo"}
+   ]
+  },
+  {
+   "id": "fio-apertar-a-vida",
+   "titulo": "Apertar a vida",
+   "pergunta": "Por que alguém escolhe a regra?",
+   "passos": [
+    {"no": "jainismo", "unidade": "u12-regra", "ponte": "Na Índia, monges que não ferem nenhum ser vivo; na Grécia, Diógenes andava descalço na neve e vivia num jarro. Dois jeitos de viver com quase nada, sem contato provado."},
+    {"no": "cinicos", "unidade": "u12-regra", "ponte": "Os estoicos seguiram a pista dos cínicos: viver segundo a natureza, desprezando o que os outros chamam de necessário."},
+    {"no": "epicteto", "unidade": "u16-roma-estoicos", "ponte": "Epicteto ensinava a separar o que depende de nós do que não depende. Para o historiador Pierre Hadot, os monges cristãos herdaram das escolas antigas exercícios como a atenção a si e viver cada dia como se fosse o último."},
+    {"no": "monaquismo", "unidade": "u12-regra", "ponte": "No último capítulo, a Regra de São Bento manda ler as Conferências, as Instituições e as Vidas dos Padres: Bento escreve com os monges do Egito na mesa."},
+    {"no": "regra-sao-bento", "unidade": "u12-regra", "ponte": "A disciplina do mosteiro sai pela porta: para Weber, os puritanos levaram a ascese para o trabalho de todo dia."},
+    {"no": "puritanos-amish", "unidade": "u12-regra", "ponte": "Weber chamou isso de ascese dentro do mundo, e viu nela uma das raízes do mundo econômico moderno."},
+    {"no": "lente-weber", "unidade": "u12-regra"}
+   ]
+  },
+  {
+   "id": "fio-o-rosto-do-sagrado",
+   "titulo": "O rosto do sagrado",
+   "pergunta": "Pode-se pintar o que não se vê?",
+   "passos": [
+    {"no": "arte-gandara", "unidade": "u14-buda-viaja", "ponte": "Em Gandara, o Buda ganha corpo, com manto de toga e cabelo de Mathura. Pela Rota da Seda, monges e mercadores levam a fé até a China e deixam mosteiros, arte e textos em lugares como Dunhuang."},
+    {"no": "dunhuang", "unidade": "u14-buda-viaja", "ponte": "Do outro lado do mundo, em Bizâncio, a imagem sagrada é o ícone, diante do qual se reza. Houve um tempo, o Iconoclasmo, em que se combateu o uso dessas imagens."},
+    {"no": "arte-bizantina", "unidade": "u19-renascimento-reforma", "ponte": "No lugar de reza do Islã, a regra é outra: letra do Corão, planta e geometria, sem figura. Nos palácios e nos livros, figuras à vontade."},
+    {"no": "arte-islamica", "unidade": "u13-bagda-cordoba", "ponte": "Na Europa cristã do século 16, o Concílio de Trento, resposta católica à Reforma, se apoia no segundo Concílio de Niceia, que já tinha defendido as imagens contra quem as combatia."},
+    {"no": "contrarreforma-trento", "unidade": "u21-barroco-minas", "ponte": "Em 1563, o Concílio de Trento manda manter as imagens nas igrejas, porque as histórias pintadas instruem o povo e movem a amar a Deus. Dois séculos depois, em Congonhas, Antônio Francisco Lisboa esculpe os Profetas e os Passos."},
+    {"no": "aleijadinho", "unidade": "u21-barroco-minas"}
+   ]
+  },
+  {
+   "id": "fio-o-que-o-brasil-fez-com-paris",
+   "titulo": "O que o Brasil fez com Paris",
+   "pergunta": "Copiar, recusar ou devorar?",
+   "passos": [
+    {"no": "iluminismo", "unidade": "u22-luzes", "ponte": "Proibida pelo rei, a Enciclopédia continua por acordo secreto, com o nome falso de Neuchâtel na página de rosto: as Luzes aprendem a viajar escondidas. Em 1789, a devassa da Inconfidência sequestra em Mariana a biblioteca de um cônego, com 270 obras."},
+    {"no": "inconfidencia", "unidade": "u21-barroco-minas", "ponte": "Meio século depois, outro livro de Paris faz o caminho: em 1857, o professor Rivail, educado na escola de Pestalozzi, publica O Livro dos Espíritos e assina Allan Kardec."},
+    {"no": "kardec", "unidade": "u25-kardec-brasil", "ponte": "Em 1865, um jornal de Salvador publica em português uma crítica ao livro, e espíritas da Bahia respondem. Em 1884, no Rio, o Reformador já é órgão de uma federação."},
+    {"no": "feb", "unidade": "u25-kardec-brasil", "ponte": "A doutrina de Paris ganhou casa, estatuto e jornal. Em 1922, em São Paulo, outros jovens trazem de Paris a vanguarda e a mostram em três noites no Theatro Municipal."},
+    {"no": "semana-de-22", "unidade": "u24-modernismo-22", "ponte": "Em poucos anos a pergunta muda: em vez de copiar o que vem de fora, ou de recusá-lo, por que não comê-lo? Em 1928, o Manifesto Antropófago diz que só lhe interessa o que não é seu."},
+    {"no": "antropofagia", "unidade": "u24-modernismo-22", "ponte": "Em 1934, a nova faculdade de filosofia de São Paulo contrata jovens professores franceses: Lévi-Strauss, Braudel e Monbeig."},
+    {"no": "missao-francesa-usp", "unidade": "u27-filosofia-brasil", "ponte": "Os jovens professores franceses chamados para a faculdade de 1934 marcaram a formação da filosofia da USP. Em 1994, Paulo Arantes reuniu estudos sobre essa formação num livro chamado Um departamento francês de ultramar."},
+    {"no": "filosofia-no-brasil", "unidade": "u27-filosofia-brasil"}
+   ]
+  },
+  {
+   "id": "fio-a-africa-no-centro",
+   "titulo": "A África no centro",
+   "pergunta": "E se o mapa fosse visto daqui?",
+   "passos": [
+    {"no": "etiopia-crista", "unidade": "u17-seita-a-imperio", "ponte": "No século 4, o reino de Axum já tem um bispo, consagrado em Alexandria. Do século 7 ao 13, o mundo islâmico tem califas em Damasco e depois em Bagdá, onde florescem as traduções do grego para o árabe."},
+    {"no": "expansao-isla", "unidade": "u18-catedrais-mali", "ponte": "O Saara não era um muro: caravanas levavam ouro do Sahel para o norte, e quem descia ao Mali levava sal. Em 1324, o rei do Mali, Mansa Musa, passa pelo Cairo a caminho de Meca."},
+    {"no": "mansa-musa", "unidade": "u18-catedrais-mali", "ponte": "Na volta, Musa traz de Meca o poeta es-Sahili, de al-Andalus. Ibn Battuta, quase trinta anos depois, vê o túmulo dele em Tombuctu."},
+    {"no": "tombuctu", "unidade": "u18-catedrais-mali", "ponte": "Em 1375, um atlas de cartas marinhas feito em Maiorca desenha o rei do Mali sentado num trono, e o mapa vai até o rio do ouro, na África."},
+    {"no": "navegacoes", "unidade": "u20-americas-1492", "ponte": "Em 1500, a frota de Cabral, a caminho da Índia, chega ao Brasil. O mesmo mar vira caminho de cativeiro: pelas estimativas da base SlaveVoyages, cerca de 12,5 milhões de africanos foram embarcados para as Américas."},
+    {"no": "trafico-atlantico", "unidade": "u21-barroco-minas", "ponte": "Em Saint-Domingue, no Caribe, havia cerca de 400 mil escravizados para uns 30 mil brancos. Em agosto de 1791, eles se levantam."},
+    {"no": "revolucao-haitiana", "unidade": "u22-luzes", "ponte": "Em 1º de janeiro de 1804, os que tinham sido escravizados em Saint-Domingue proclamam o Haiti: a palavra liberdade cobrada por quem ninguém tinha convidado. No Brasil do século 20, Lélia Gonzalez propõe a palavra amefricanidade, as Américas vistas por quem veio da África."},
+    {"no": "lelia-gonzalez", "unidade": "u27-filosofia-brasil"}
    ]
   }
  ]

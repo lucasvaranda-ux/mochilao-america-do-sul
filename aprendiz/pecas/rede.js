@@ -207,7 +207,7 @@
             var x0 = tela([fe(Math.max(ea, e.inicio)), 0])[0], x1 = tela([fe(Math.min(eb, e.fim)), 0])[0];
             if (x1 < 0 || x0 > W) return;
             if (i > 0 && e.inicio > ea) fundo.appendChild(s('line', { class: 'rd-era-l', x1: x0, x2: x0, y1: 0, y2: H }));
-            var vx0 = Math.max(4, x0 + 4), larg = Math.min(x1, W) - vx0;
+            var vx0 = Math.max(4, x0 + 4), larg = Math.min(x1, zoomOk ? W - 60 : W) - vx0 - 4;
             var nome = e.nome;
             if (largTexto(nome, 11) > larg) nome = String(nome).split(' ')[0];
             if (largTexto(nome, 11) <= larg) fundo.appendChild(s('text', { class: 'rd-era-t', x: vx0, y: 14 }, nome));

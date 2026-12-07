@@ -201,7 +201,29 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 .tr-li .glifo { fill: var(--acento); }
 .tr-li-m { color: var(--tinta2); text-align: center; }
 .tr-li-n { color: var(--tinta2); font-size: 13px; }
-.tr-li-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tr-li-t { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
+.tr-li-tt, .tr-li-a { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tr-li-a { font-size: 12px; font-weight: 400; }
+.tr-v.sel .tr-v-t strong { text-decoration: underline; text-decoration-color: var(--linha); text-underline-offset: 3px; }
+/* duas voltas abertas: o segmentado, os jeitos de viajar e a nota da ordem */
+.tr-vseg { margin: 0 0 14px; }
+.tr-vseg button { white-space: normal; text-align: left; line-height: 1.2; padding-top: 6px; padding-bottom: 6px; }
+.tr-volta h1:focus { outline: none; }
+.tr-jeitos-d { margin: 0 0 14px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--s1); }
+.tr-jeitos-d > summary { min-height: var(--toque); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; align-items: center; padding: 10px 14px; cursor: pointer; list-style: none; }
+.tr-jeitos-d > summary::-webkit-details-marker { display: none; }
+.tr-jeitos-t { font-weight: 700; }
+.tr-jeitos-n { grid-column: 1; color: var(--tinta2); line-height: 1.4; }
+.tr-jeitos-ab { grid-column: 2; grid-row: 1 / span 2; white-space: nowrap; }
+.tr-jeitos-ab::after { content: ' ▾'; }
+.tr-jeitos-d[open] .tr-jeitos-ab::after { content: ' ▴'; }
+.tr-jeitos { list-style: none; margin: 0; padding: 0 12px 12px; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+.tr-jeito { display: grid; gap: 3px; align-content: start; padding: 8px 10px; border-radius: 10px; background: var(--fundo); border: 1px solid var(--linha); min-width: 0; }
+.tr-jeito strong { font-family: var(--serifa); font-size: 16px; }
+.tr-jeito-us { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+.tr-jeito-u.chip { min-width: 34px; justify-content: center; padding: 0 8px; font-size: 13px; text-decoration: none; border-color: var(--acento); }
+.tr-volta-nota { color: var(--tinta2); max-width: 72ch; margin: 0 0 18px; padding-left: 12px; border-left: 3px solid var(--linha); overflow-wrap: anywhere; }
+.tr-outra { margin: 18px 0 0; font-weight: 600; }
 .tr-previstas { font-size: 14px; color: var(--tinta2); padding-left: 18px; margin: 4px 0 0; }
 .tr-nota { margin-top: 12px; }
 .tr-depois { margin-top: 28px; display: grid; gap: 12px; }
@@ -484,6 +506,10 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 .casa-estante h1 { margin-bottom: 4px; }
 .casa-filtros { margin: 12px 0; }
 .casa-lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.casa-grupo { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; padding: 0 8px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tinta2); }
+.casa-grupo:first-child { margin-top: 0; }
+.casa-grupo .glifo { fill: var(--acento); }
+.casa-voltas { margin-bottom: 0; }
 .casa-item { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 12px; align-items: center; padding: 8px; border: 1px solid transparent; border-radius: 12px; text-decoration: none; color: inherit; }
 .casa-item:hover { background: var(--s2); }
 .casa-item.sel { background: var(--s1); border-color: var(--linha); box-shadow: inset 3px 0 0 var(--tinta); }
@@ -588,6 +614,21 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
   .cd-lado { grid-column: 3; position: sticky; top: calc(var(--topo) + 16px); align-self: start; padding: 18px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--s1); }
 }
 
+/* com a unidade aberta ao lado (computador), a tela de baixo fica estreita: Caderno, Lição de casa e Revisar viram uma coluna */
+@media (min-width: 1100px) {
+  html.com-painel .cd-grade { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  html.com-painel .cd-nav { position: static; }
+  html.com-painel .cd-secoes { flex-direction: row; flex-wrap: wrap; }
+  html.com-painel .cd-lado { display: none; }
+  html.com-painel .cd-viagens { grid-template-columns: minmax(0, 1fr); }
+  html.com-painel .casa-grade, html.com-painel .casa-grade.com-item { grid-template-columns: minmax(0, 1fr); }
+  html.com-painel .casa-grade .casa-estante, html.com-painel .casa-grade.com-item .casa-estante { position: static; max-height: none; overflow: visible; }
+  html.com-painel .casa-grade .casa-detalhe, html.com-painel .casa-grade .casa-debate { display: none; }
+  html.com-painel .rv-grade { grid-template-columns: minmax(0, 1fr); grid-template-areas: "centro" "contexto" "fila"; }
+  html.com-painel .rv-fila, html.com-painel .rv-contexto { position: static; }
+  html.com-painel .rv-cartao { margin-top: 12px; padding: 20px; min-height: 0; }
+}
+
 /* ---------- Sobre ---------- */
 .sb-grade { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); }
 .sb-indice { display: none; }
@@ -618,3 +659,15 @@ ul.sb-tracos { list-style: none; padding: 0; }
   .sb-indice a:hover { background: var(--s2); color: var(--tinta); }
   .sb-texto { justify-self: center; width: 100%; }
 }
+
+/* ---------- As três perguntas da viagem (jogo "jv") e As viagens no Caderno ---------- */
+.jv-todas { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--linha); }
+.jv-todas h3 { margin: 0 0 4px; }
+.jv-lista { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; grid-template-columns: minmax(0, 1fr); }
+.jv-it { padding: 10px 12px; border: 1px solid var(--linha); border-left: 4px solid var(--acento); border-radius: 10px; background: var(--s1); min-width: 0; }
+.jv-it.vazio { border-style: dashed; border-left-style: solid; }
+.jv-u { margin: 0 0 4px; font-weight: 700; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 6px; }
+.jv-u .glifo { margin-top: 3px; }
+.jv-u .glifo { fill: var(--acento); }
+.jv-r { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+@media (min-width: 1100px) { .cd-viagens { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

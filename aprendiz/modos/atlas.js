@@ -309,6 +309,8 @@
       var viz = (ST.ix.adj[d.foco.no] || []).map(function (c) { return c.de === d.foco.no ? c.para : c.de; });
       ST.ctrls.fios.enquadra([d.foco.no].concat(viz));
     }
+    // o mapa vai até o nó escolhido quando ele está fora do quadro (no celular, o mundo não cabe inteiro)
+    if (d && d.foco && d.foco.no && (!d.antes || d.antes.no !== d.foco.no) && ST.ctrls.mapa && ST.ctrls.mapa.mostra) { try { ST.ctrls.mapa.mostra(d.foco.no); } catch (e) { /* segue */ } }
     agenda();
   }
   var quadro = 0;
@@ -322,6 +324,8 @@
     ST.ativo = true;
     window.addEventListener('aprendiz:foco', aoFoco);
     animacoes('play');
+    // o foco pode ter mudado com o atlas fora da tela (o "Ver no atlas" de uma cena): o mapa vai até o nó
+    requestAnimationFrame(function () { try { if (ST && ST.ctrls.mapa && ST.ctrls.mapa.mostra && A.foco.no) ST.ctrls.mapa.mostra(A.foco.no); } catch (e) { /* segue */ } });
   }
   function pausa() {
     if (!ST) return;

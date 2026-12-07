@@ -1,0 +1,112 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U13, Bagdá e Córdoba (frente G2 da volta 2, 06/12/2026).",
+ "conexoes": [
+  {
+   "id": "c-u13-toledo-paris",
+   "de": "escola-toledo",
+   "para": "tomas-aquino",
+   "tipo": "traducao",
+   "tipos2": [
+    "rota"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O livro com o autor errado",
+   "texto": "O Livro das Causas, feito em árabe a partir de Proclo e traduzido ao latim em Toledo, entrou em 1255 no currículo obrigatório de Paris, tido como obra de Aristóteles. Em 1268, quando Guilherme de Moerbeke traduziu Proclo ao latim, Tomás de Aquino reconheceu a fonte.",
+   "aposta": "Um livro passou décadas com o nome de autor errado nas escolas de Paris. Quem percebeu, e como?",
+   "rota": [
+    [
+     39.86,
+     -4.02
+    ],
+    [
+     48.85,
+     2.35
+    ]
+   ],
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Influence of Arabic and Islamic Philosophy on the Latin West",
+    "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u13-ghazali-averrois",
+   "de": "al-ghazali",
+   "para": "averrois-maimonides",
+   "tipo": "reacao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A incoerência da incoerência",
+   "texto": "Al-Ghazali criticou vinte posições dos filósofos em A incoerência dos filósofos. Em Córdoba, Averróis respondeu direto com A incoerência da incoerência, porque o livro de al-Ghazali pesava na Andaluzia.",
+   "aposta": "Que título Averróis deu à resposta ao livro de al-Ghazali?",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Ibn Rushd",
+    "url": "https://plato.stanford.edu/entries/ibn-rushd/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u13-avicena-canone",
+   "de": "avicena",
+   "para": "idade-media-europa",
+   "tipo": "traducao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um médico persa nas universidades da Europa",
+   "texto": "Traduzido ao latim e revisto muitas vezes, o Cânone da Medicina de Avicena foi a base do ensino de medicina nas universidades da Europa até o século 17.",
+   "aposta": "Até que século os estudantes de medicina da Europa aprenderam com o livro de Avicena?",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Ibn Sina",
+    "url": "https://plato.stanford.edu/entries/ibn-sina/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u13-farabi-aristoteles",
+   "de": "aristoteles",
+   "para": "falsafa",
+   "tipo": "influencia",
+   "tipos2": [
+    "traducao"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O primeiro mestre e o segundo",
+   "texto": "Em árabe, al-Farabi ficou conhecido como o segundo mestre. O primeiro era Aristóteles, que chegou a Bagdá traduzido do grego e do siríaco.",
+   "aposta": "Se al-Farabi era o segundo mestre, quem era o primeiro?",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbetes al-Farabi e Greek Sources in Arabic and Islamic Philosophy",
+    "url": "https://plato.stanford.edu/entries/al-farabi/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u13-khwarizmi-algarismo",
+   "de": "al-khwarizmi",
+   "para": "arabe-traducoes",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um nome que virou palavra",
+   "texto": "Algarismo vem do apelido de al-Khwarizmi, e álgebra, de al-jabr, palavra do título do livro dele. O português antigo tinha algorimo por algarismo; para o dicionário de Adolpho Coelho, parece que uma falsa ligação com o grego arithmos é que fez dela algoritmo.",
+   "aposta": "Que palavra do português vem do nome de um matemático de Bagdá?",
+   "fonte": {
+    "titulo": "F. Adolpho Coelho, Diccionario manual etymologico da lingua portugueza (1890), parte I",
+    "url": "https://archive.org/details/I.ADOLFOCOELHODICCIONARIOMANUALETYMOLOGICODALINGUAPORTUGUEZALETRASAE"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  }
+ ]
+}

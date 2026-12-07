@@ -1,0 +1,123 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade u25-kardec-brasil (grupo G5).",
+ "conexoes": [
+  {
+   "id": "c-u25-hydesville-paris",
+   "de": "mesas-girantes",
+   "para": "kardec",
+   "tipo": "rota",
+   "tipos2": [
+    "influencia"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Das batidas ao livro",
+   "texto": "Kardec escreve que as mesas girantes parecem ter sido vistas primeiro na América e logo se espalharam pela Europa. Ele mesmo as viu num salão de Paris, em 1855, antes de organizar as perguntas do seu livro.",
+   "aposta": "Onde Kardec diz que as mesas girantes foram vistas primeiro?",
+   "rota": [
+    [
+     43.06,
+     -77.23
+    ],
+    [
+     48.86,
+     2.35
+    ]
+   ],
+   "fonte": {
+    "titulo": "Allan Kardec, Le Livre des Esprits (1860), introdução; Oeuvres posthumes (1890)",
+    "url": "https://archive.org/details/172996381-le-livre-des-esprits"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u25-paris-bahia",
+   "de": "kardec",
+   "para": "feb",
+   "tipo": "traducao",
+   "tipos2": [
+    "rota"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Paris, Salvador, Rio",
+   "texto": "Em 1865 um jornal da Bahia traduziu uma crítica ao livro de Kardec, e espíritas de lá responderam; em 1869 a Revue Spirite anunciava ali um jornal espírita em português; em 1884 o Reformador, no Rio, já era órgão de uma federação espírita.",
+   "aposta": "Em que província do Brasil saía o jornal espírita em português que a Revue Spirite anunciou em 1869?",
+   "rota": [
+    [
+     48.86,
+     2.35
+    ],
+    [
+     -12.97,
+     -38.51
+    ],
+    [
+     -22.91,
+     -43.18
+    ]
+   ],
+   "fonte": {
+    "titulo": "Revue Spirite (1865 e 1869); Reformador (1884)",
+    "url": "https://archive.org/details/allan-kardec-la-revue-spirite-1858-1869"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u25-republica-lei",
+   "de": "brasil-republica",
+   "para": "feb",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A República contra as mesas",
+   "texto": "O código penal da República, de 1890, punia quem praticasse o espiritismo. Em 1898, um juiz do Rio decidiu que a simples prática era liberdade de consciência, e não crime.",
+   "fonte": {
+    "titulo": "João Vieira de Araújo, O código penal interpretado (1901)",
+    "url": "https://archive.org/details/ocodigopenalint00araugoog"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u25-feb-chico",
+   "de": "feb",
+   "para": "chico-xavier",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A federação publica o médium",
+   "texto": "O primeiro livro de Chico Xavier, o Parnaso de Além-Túmulo, saiu pela livraria da Federação Espírita Brasileira, a quem foram concedidos os direitos.",
+   "fonte": {
+    "titulo": "Francisco Cândido Xavier, Parnaso de Além-Túmulo, primeira edição",
+    "url": "https://archive.org/details/parnaso-de-alem-tumulo"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u25-pestalozzi",
+   "de": "iluminismo",
+   "para": "kardec",
+   "tipo": "influencia",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "Um professor de Pestalozzi",
+   "texto": "Rivail estudou na escola de Pestalozzi, em Yverdon, e foi um dos discípulos e propagadores do seu sistema de educação. O professor que perguntava em ordem levou o mesmo costume às mesas: leitura do Aprendiz, que liga esse jeito de ensinar ao século das Luzes.",
+   "fonte": {
+    "titulo": "Allan Kardec, Oeuvres posthumes (1890), biografia",
+    "url": "https://archive.org/details/allan-kardec-oeuvres-posthumes"
+   },
+   "certeza": "media",
+   "ressalva": "A escola de Pestalozzi está na biografia; ligar o método de Kardec às Luzes é leitura do Aprendiz.",
+   "de_quem": "o Aprendiz"
+  }
+ ]
+}

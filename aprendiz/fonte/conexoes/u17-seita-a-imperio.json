@@ -1,0 +1,148 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U17, De seita a império (frente G3 da volta 2, 06/12/2026).",
+ "conexoes": [
+  {
+   "id": "c-u17-judaismo-dois-filhos",
+   "de": "judaismo-antigo",
+   "para": "judaismo-rabinico",
+   "tipo": "choque",
+   "base": "leitura",
+   "dirigida": true,
+   "passa_por": [
+    "cristianismo-primitivo"
+   ],
+   "titulo": "Dois filhos da mesma casa",
+   "texto": "Depois que o Templo queimou, em 70, o judaísmo se refez em torno do estudo, e a tradição liga isso a Yohanan ben Zakkai e à academia de Jâmnia. Os seguidores de Jesus, outro ramo da mesma casa, seguiram pelo mundo grego. Os dois cresceram ao mesmo tempo e se separaram.",
+   "fonte": {
+    "titulo": "W. O. E. Oesterley, The Sayings of the Jewish Fathers (1919), introdução, no Internet Archive",
+    "url": "https://archive.org/details/thesayingsofthej00unknuoft"
+   },
+   "certeza": "media",
+   "ressalva": "A imagem dos dois filhos é leitura do Aprendiz; a fonte aberta, de 1919, só fala de Jâmnia e de Yohanan ben Zakkai.",
+   "de_quem": "Leitura do Aprendiz"
+  },
+  {
+   "id": "c-u17-paulo-cartas",
+   "de": "paulo-de-tarso",
+   "para": "cristianismo-primitivo",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "rota": [
+    [
+     36.92,
+     34.9
+    ],
+    [
+     36.2,
+     36.16
+    ],
+    [
+     37.98,
+     23.73
+    ],
+    [
+     37.94,
+     22.93
+    ],
+    [
+     41.9,
+     12.5
+    ]
+   ],
+   "titulo": "Uma fé pelo correio",
+   "texto": "Paulo, judeu de Tarso, leva a mensagem pelas cidades do Mediterrâneo e escreve às comunidades: aos gálatas, aos coríntios, aos romanos. Na Carta aos Gálatas conta a briga com Pedro em Antioquia sobre comer com os não judeus.",
+   "fonte": {
+    "titulo": "Bíblia, versão inglesa King James: Gálatas 2:11 a 14 e Atos 22:3 (Projeto Gutenberg)",
+    "url": "https://www.gutenberg.org/ebooks/10"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u17-niceia-lei",
+   "de": "niceia",
+   "para": "cristianismo-imperial",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um credo que vira lei",
+   "texto": "O credo de Niceia, de 325, diz que o Filho é consubstancial ao Pai. Por volta de 380, uma lei de Teodósio manda que só se chamem católicos os que seguem essa fé, e as igrejas de Constantinopla passam aos que a seguem.",
+   "fonte": {
+    "titulo": "Sócrates Escolástico, História eclesiástica 1.8 e 5.7, e Sozômeno, História eclesiástica 7.4 e 7.5, em Nicene and Post-Nicene Fathers, série 2, volume 2 (Internet Archive)",
+    "url": "https://archive.org/details/in.ernet.dli.2015.98162"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u17-agostinho-maniqueus",
+   "de": "maniqueismo",
+   "para": "agostinho",
+   "tipo": "reacao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Nove anos entre os maniqueus",
+   "texto": "Agostinho foi ouvinte do maniqueísmo, uma religião dualista de origem persa, por nove anos; depois passou a escrever e a debater contra os maniqueus.",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Augustine of Hippo",
+    "url": "https://plato.stanford.edu/entries/augustine/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u17-antao-agostinho",
+   "de": "monaquismo",
+   "para": "agostinho",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O monge do deserto num jardim de Milão",
+   "texto": "Nas Confissões, Agostinho conta que, antes de se converter, ouviu a história de Antão, o monge do Egito que largou tudo ao ouvir um trecho do Evangelho, e que fez o mesmo gesto: abriu o livro e leu o primeiro trecho que encontrou.",
+   "fonte": {
+    "titulo": "Agostinho, Confissões, livro 8, tradução de E. B. Pusey (Projeto Gutenberg)",
+    "url": "https://www.gutenberg.org/ebooks/3296"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u17-alexandria-axum",
+   "de": "geo-alexandria",
+   "para": "etiopia-crista",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "rota": [
+    [
+     31.2,
+     29.92
+    ],
+    [
+     24.09,
+     32.9
+    ],
+    [
+     14.13,
+     38.72
+    ]
+   ],
+   "titulo": "Um bispo de Alexandria para Axum",
+   "texto": "Atanásio, bispo de Alexandria, consagrou Frumêncio bispo de Axum, na Etiópia. Em meados do século 4, o imperador Constâncio escreveu aos reis de Axum, Aizanas e Sazanas, pedindo que mandassem Frumêncio ao Egito para ser examinado de novo, e Atanásio guardou a carta.",
+   "aposta": "Quem consagrou Frumêncio, bispo de Axum, e por que o imperador queria examiná-lo de novo?",
+   "fonte": {
+    "titulo": "Atanásio, Apologia a Constâncio 31, em Nicene and Post-Nicene Fathers, série 2, volume 4 (Internet Archive)",
+    "url": "https://archive.org/details/selectlibraryofn0000unse"
+   },
+   "certeza": "media",
+   "ressalva": "O ano da carta não foi visto; o caminho desenhado entre Alexandria e Axum, pelo Nilo, é só para situar.",
+   "de_quem": ""
+  }
+ ]
+}

@@ -152,6 +152,17 @@ export function valida(F, opcoes = {}) {
   T.voltas?.forEach(v => {
     if (!ID.test(v.id || '') || !str(v.titulo) || !str(v.pergunta) || typeof v.aberta !== 'boolean') E('trilha', 'volta ' + v.id + ' mal formada');
     for (const id of v.unidades || []) { if (!trilhaU.has(id)) E('trilha', 'volta ' + v.id + ' cita unidade sem ficha: ' + id); if (naTrilha.has(id)) E('trilha', id + ' em duas voltas'); naTrilha.add(id); }
+    // opcionais (volta 2): "nota" (texto curto da abertura) e "jeitos" (os jeitos de viajar, cada um com as unidades da volta onde aparece)
+    if (v.nota != null && !str(v.nota)) E('trilha', 'volta ' + v.id + ': nota vazia');
+    if (v.jeitos != null) {
+      if (!Array.isArray(v.jeitos) || !v.jeitos.length) E('trilha', 'volta ' + v.id + ': jeitos é uma lista');
+      const vistos = new Set();
+      for (const j of Array.isArray(v.jeitos) ? v.jeitos : []) {
+        if (!ID.test(j.id || '') || vistos.has(j.id) || !str(j.nome) || !str(j.texto) || !Array.isArray(j.unidades) || !j.unidades.length) E('trilha', 'volta ' + v.id + ': jeito mal formado (' + j.id + ')');
+        vistos.add(j.id);
+        for (const id of j.unidades || []) if (!(v.unidades || []).includes(id)) E('trilha', 'volta ' + v.id + ': o jeito ' + j.id + ' cita unidade de fora da volta: ' + id);
+      }
+    }
   });
   for (const n of porNo.values()) if (n.unidade != null && !trilhaU.has(n.unidade) && !F.unidades.some(x => x.u.id === n.unidade)) E('nos', 'nó ' + n.id + ': unidade desconhecida ' + n.unidade);
 

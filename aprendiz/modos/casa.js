@@ -1,7 +1,8 @@
 // Aprendiz: Lição de casa (#/casa[?item=<id>]). A estante de filmes e livros pedidos pelas unidades,
 // com estado (para ver, vendo, visto), a cena e o trecho, onde assistir (do Whatch, quando houver)
-// e o debate, que abre depois de marcar "visto" ou "lido". No computador: estante, detalhe e debate
-// lado a lado. No celular: a lista; tocar abre o detalhe (o Voltar volta à lista).
+// e o debate, que abre depois de marcar "visto" ou "lido". A estante se agrupa pela unidade que pede
+// (na ordem da trilha) e filtra por volta (as duas, a 1, a 2) e por tipo. No computador: estante,
+// detalhe e debate lado a lado. No celular: a lista; tocar abre o detalhe (o Voltar volta à lista).
 (function () {
   'use strict';
   if (!window.APRENDIZ) return;
@@ -34,11 +35,36 @@
     if (G().casa(it.d.id) !== 'visto') return false;
     return (it.d.pedido_por || []).some(function (u) { return true; });
   }
+  function voltasAbertas() {
+    var vs = (VIVO.ctx && VIVO.ctx.atlas && VIVO.ctx.atlas.trilha && VIVO.ctx.atlas.trilha.voltas) || [];
+    return vs.filter(function (v) { return v.aberta && (v.unidades || []).length; });
+  }
+  function filtroVolta() {
+    var vs = voltasAbertas(), f = G().ui('casa_volta');
+    return vs.length > 1 && vs.some(function (v) { return v.id === f; }) ? f : 'todas';
+  }
+  function ordemU() {
+    var o = {};
+    ((VIVO.ctx && VIVO.ctx.atlas && VIVO.ctx.atlas.unidades) || []).forEach(function (u) { o[u.id] = u.n; });
+    return o;
+  }
+  /** a unidade que agrupa o item: a primeira (na ordem da trilha) entre as que pedem, dentro da volta escolhida */
+  function grupoDe(it, us) {
+    var o = ordemU();
+    var l = (it.d.pedido_por || []).filter(function (id) { return id in o && (!us || us.indexOf(id) >= 0); }).sort(function (a, b) { return o[a] - o[b]; });
+    return l[0] || null;
+  }
   function filtra(l, f) {
-    if (f === 'filmes') return l.filter(function (x) { return x.k === 'filme'; });
-    if (f === 'livros') return l.filter(function (x) { return x.k === 'livro'; });
-    if (f === 'debater') return l.filter(paraDebater);
-    return l;
+    var vf = filtroVolta(), v = voltasAbertas().filter(function (x) { return x.id === vf; })[0];
+    var us = v ? v.unidades : null;
+    if (us) l = l.filter(function (x) { return grupoDe(x, us); });
+    if (f === 'filmes') l = l.filter(function (x) { return x.k === 'filme'; });
+    else if (f === 'livros') l = l.filter(function (x) { return x.k === 'livro'; });
+    else if (f === 'debater') l = l.filter(paraDebater);
+    // na ordem da trilha (pela unidade que pede); dentro da unidade, filmes antes de livros
+    var o = ordemU();
+    return l.map(function (x, i) { var g = grupoDe(x, us); return { x: x, g: g, k: (g ? o[g] : 999) * 10000 + (x.k === 'filme' ? 0 : 5000) + i }; })
+      .sort(function (a, b) { return a.k - b.k; }).map(function (y) { y.x._g = y.g; return y.x; });
   }
 
   function miniCapa(it) {
@@ -51,6 +77,12 @@
     var col = h('div', { class: 'casa-estante' });
     col.appendChild(h('h1', null, 'Lição de casa'));
     col.appendChild(h('p', { class: 'pequeno fraco' }, 'Filmes e livros pedidos pelas unidades. A pergunta do debate vem antes; o debate abre depois de ver.'));
+    var vs = voltasAbertas();
+    if (vs.length > 1) {
+      var segV = U.botoes([{ id: 'todas', rotulo: 'As ' + (vs.length === 2 ? 'duas' : vs.length) + ' voltas' }].concat(vs.map(function (v) { return { id: v.id, rotulo: 'Volta ' + v.n }; })), filtroVolta(), function (f) { try { G().ui('casa_volta', f); } catch (e) { /* nada */ } desenha(); }, 'Volta');
+      segV.classList.add('casa-filtros', 'casa-voltas');
+      col.appendChild(segV);
+    }
     var seg = U.botoes(FILTROS, filtro, function (f) { try { G().ui('casa_filtro', f); } catch (e) { /* nada */ } desenha(); }, 'Mostrar');
     seg.classList.add('casa-filtros');
     col.appendChild(seg);
@@ -60,7 +92,15 @@
       return col;
     }
     var ul = h('ul', { class: 'casa-lista' });
+    var porU = {};
+    ((VIVO.ctx && VIVO.ctx.atlas && VIVO.ctx.atlas.unidades) || []).forEach(function (u) { porU[u.id] = u; });
+    var grupoAtual;
     cada(vis, function (it) {
+      if (it._g !== grupoAtual) {
+        grupoAtual = it._g;
+        var gu = porU[grupoAtual];
+        if (gu) ul.appendChild(h('li', { class: 'casa-grupo', 'data-dominio': gu.dominio, role: 'presentation' }, U.glifo(gu.dominio), h('span', null, gu.n + ' · ' + txt(gu.curto || gu.titulo))));
+      }
       var e = G().casa(it.d.id);
       var linha = it.k === 'filme' ? [it.d.ano, it.d.direcao].filter(Boolean).join(' · ') : [it.d.autor, it.d.trecho].filter(Boolean).join(' · ');
       ul.appendChild(h('li', null, h('a', {
@@ -143,6 +183,7 @@
     if (!el) return;
     var lista = itens();
     var filtro = G().ui('casa_filtro');
+    VIVO.ctx = VIVO.ctx || {};
     if (!FILTROS.some(function (f) { return f.id === filtro; })) filtro = 'todos';
     var id = atual();
     var sel = lista.filter(function (x) { return x.d.id === id; })[0] || null;

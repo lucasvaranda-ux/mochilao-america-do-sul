@@ -1,0 +1,154 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade u21-barroco-minas (grupo G5).",
+ "conexoes": [
+  {
+   "id": "c-u21-roma-minas",
+   "de": "barroco",
+   "para": "barroco-mineiro",
+   "tipo": "rota",
+   "tipos2": [
+    "releitura"
+   ],
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "De Roma às serras",
+   "texto": "O gosto de convencer pelos olhos, que Trento liberou e vigiou, atravessou o mar e chegou a Minas, onde foi feito com ouro da terra, pedra-sabão e cedro, por mestres que nunca viram Roma.",
+   "rota": [
+    [
+     41.9,
+     12.5
+    ],
+    [
+     38.72,
+     -9.14
+    ],
+    [
+     -12.97,
+     -38.51
+    ],
+    [
+     -20.39,
+     -43.5
+    ]
+   ],
+   "fonte": {
+    "titulo": "Concílio de Trento, sessão XXV; Bretas (1858)",
+    "url": "https://archive.org/details/cu31924029369760"
+   },
+   "certeza": "media",
+   "ressalva": "O decreto e a biografia foram vistos; o caminho de Roma a Minas é leitura do Aprendiz, que não abriu um estudo sobre essa rota.",
+   "de_quem": "o Aprendiz"
+  },
+  {
+   "id": "c-u21-ouro-igrejas",
+   "de": "ciclo-do-ouro",
+   "para": "barroco-mineiro",
+   "tipo": "tecnica",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O ouro que virou altar",
+   "texto": "Antonil escreveu, em 1711, que o ouro era digno de servir aos ornamentos dos templos; Bretas conta que o escultor das igrejas de Minas trabalhava por meia oitava de ouro por dia.",
+   "aposta": "Por quanto, segundo Bretas, o escultor das igrejas de Minas trabalhava por dia?",
+   "fonte": {
+    "titulo": "Antonil (1711); Bretas (1858)",
+    "url": "https://archive.org/details/b29329358"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u21-vieira-sor-juana",
+   "de": "vieira",
+   "para": "sor-juana",
+   "tipo": "reacao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Uma freira contesta um jesuíta",
+   "texto": "O livro de 1700 que reuniu os papéis de Juana Inés de la Cruz conta que ela contestou, com rigor de escola, um sermão de Antônio Vieira. O barroco do México respondia ao de Lisboa.",
+   "aposta": "De quem era o sermão que Sor Juana contestou?",
+   "rota": [
+    [
+     38.72,
+     -9.14
+    ],
+    [
+     19.43,
+     -99.13
+    ]
+   ],
+   "fonte": {
+    "titulo": "Juana Inés de la Cruz, Fama y obras póstumas (Madri, 1700)",
+    "url": "https://archive.org/details/famayobrasposthu00juan"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u21-luzes-inconfidencia",
+   "de": "iluminismo",
+   "para": "inconfidencia",
+   "tipo": "rota",
+   "tipos2": [
+    "influencia"
+   ],
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "As Luzes numa estante de Mariana",
+   "texto": "Na devassa de 1789 foi sequestrada a biblioteca do cônego Luís Vieira da Silva, com 270 obras. Entre os papéis do processo estava ainda um livro impresso na Suíça com as leis das colônias inglesas confederadas como Estados Unidos, que tinha estado com o alferes Joaquim José da Silva Xavier.",
+   "rota": [
+    [
+     48.85,
+     2.35
+    ],
+    [
+     -20.38,
+     -43.42
+    ]
+   ],
+   "fonte": {
+    "titulo": "Autos de Devassa da Inconfidência Mineira, volume 1",
+    "url": "https://archive.org/details/autos-de-devassa-volume-1"
+   },
+   "certeza": "media",
+   "ressalva": "Os livros estão nos autos da devassa; ligar esses livros às Luzes é leitura do Aprendiz.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u21-aleijadinho-boa-morte",
+   "de": "aleijadinho",
+   "para": "catolicismo-popular",
+   "tipo": "mesmo-lugar",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O escultor juiz de festa",
+   "texto": "Bretas conta que Antônio Francisco Lisboa foi enterrado junto ao altar de Nossa Senhora da Boa Morte, na matriz de Antônio Dias, e que pouco antes tinha sido juiz da festa dela: o escultor das igrejas também era um irmão que festejava o seu santo.",
+   "fonte": {
+    "titulo": "Bretas (1858), na Revista do Arquivo Público Mineiro (1896)",
+    "url": "https://archive.org/details/revistadoarchivo00arquuoft"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u21-marx-ouro",
+   "de": "lente-marx",
+   "para": "ciclo-do-ouro",
+   "tipo": "lente",
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "Quem bateia e quem fica com o ouro",
+   "texto": "Marx ensinou a perguntar quem trabalha e quem fica com o produto. Aplicada às minas, a pergunta leva de volta a Antonil: quase todo o ouro ia para reinos estrangeiros, e quem o tirava do cascalho não aparece nos altares.",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, Karl Marx; Antonil (1711)",
+    "url": "https://plato.stanford.edu/entries/marx/"
+   },
+   "certeza": "media",
+   "ressalva": "O que Antonil diz do ouro foi visto; aplicar a pergunta de Marx às minas é leitura do Aprendiz.",
+   "de_quem": "o Aprendiz"
+  }
+ ]
+}

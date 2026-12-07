@@ -1,6 +1,6 @@
 {
  "v": 1,
- "sobre": "As conexões fortes da trilha (desenho da trilha, seção 3) que não estão nos arquivos das unidades, conferidas pela frente F1 em 06/12/2026. Já estão nas unidades: 1 (c-u02-cabeca-de-boi), 5 (c-u02-diluvio), 6 (c-u07-jones-familia e c-u07-mae-mater), 11 (c-u09-kardec-umbanda), 12 (c-u09-umbanda-quimbundo) e 13 (c-u01-gobekli-agricultura). A 10 (Epicteto e Marco Aurélio) caiu: os dois estão no mesmo nó e nenhuma fonte aberta liga Epicteto à terapia cognitiva; entraram as reservas Schopenhauer e as Upanixades, e Kandinsky e a teosofia. A 14 virou leitura e a 15 é leitura desde o desenho.",
+ "sobre": "As conexões fortes da trilha (desenho da trilha, seção 3) que não estão nos arquivos das unidades, conferidas pela frente F1 em 06/12/2026. Já estão nas unidades: 1 (c-u02-cabeca-de-boi), 5 (c-u02-diluvio), 6 (c-u07-jones-familia e c-u07-mae-mater), 11 (c-u09-kardec-umbanda), 12 (c-u09-umbanda-quimbundo) e 13 (c-u01-gobekli-agricultura). A 10 (Epicteto e Marco Aurélio) caiu: os dois estão no mesmo nó e nenhuma fonte aberta liga Epicteto à terapia cognitiva; entraram as reservas Schopenhauer e as Upanixades, e Kandinsky e a teosofia. A 14 virou leitura e a 15 é leitura desde o desenho. Volta 2 (desenho da volta 2, seção 5), conferidas pela frente F1 da volta 2 em 07/12/2026: estão nas unidades 3 (c-u13-khwarizmi-algarismo, com destino em arabe-traducoes, porque era-digital segue esqueleto), 8 (c-u20-aristoteles-valladolid), 10 (c-u22-confucio-paris), 11 (c-u22-luzes-haiti), 12 (c-u23-grimm-lei), 14 (c-u26-agostinho-arendt) e 15 (c-u27-levi-strauss-usp); as outras oito estão aqui. Viraram leitura: 5 (Hadot), 7 (o elo com as navegações) e 9 (Trento e Minas).",
  "conexoes": [
   {
    "id": "c-forte-buda-de-toga",
@@ -104,6 +104,88 @@
    "aposta": "O que um livro de esoterismo tem a ver com a pintura sem figura?",
    "fonte": {"titulo": "Wassily Kandinsky, Concerning the Spiritual in Art, tradução de Michael Sadleir (Project Gutenberg)", "url": "https://www.gutenberg.org/ebooks/5321"},
    "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-ashoka-grego",
+   "de": "alexandre-helenismo", "para": "maurya-ashoka",
+   "tipo": "traducao", "tipos2": ["rota"], "base": "documentada", "dirigida": true,
+   "titulo": "O rei budista que escreveu em grego",
+   "texto": "Perto de Kandahar, no atual Afeganistão, um édito de Ashoka foi gravado em grego e em aramaico. O historiador D. D. Kosambi lembra que o aramaico não traduz o grego: os dois saem de um mesmo texto da chancelaria do rei, feito para aquela fronteira. Onde o rei dizia dhamma, o grego escreveu eusebeia.",
+   "aposta": "Em que língua um rei da Índia escreveria numa pedra do Afeganistão?",
+   "fonte": {"titulo": "D. D. Kosambi, Notes on the Kandahar Edict of Asoka, sobre a edição de G. Pugliese Carratelli e G. Levi Della Vida (Internet Archive)", "url": "https://archive.org/details/notes-on-the-kandahar-edict-of-asoka-d.-d.-kosambi"},
+   "certeza": "media", "ressalva": "A fonte vista é a nota de Kosambi sobre a edição do édito. Por que se escrevia grego em Kandahar, a herança de Alexandre, não está nela: é o que o nó de partida resume, e ele ainda não tem fonte aberta.", "de_quem": ""
+  },
+  {
+   "id": "c-forte-buda-josafa",
+   "de": "budismo", "para": "catolicismo-medieval",
+   "tipo": "traducao", "tipos2": ["rota"], "base": "documentada", "dirigida": true,
+   "titulo": "O santo que era o Buda",
+   "texto": "A história de Barlaão e Josafá, um príncipe da Índia convertido por um eremita, correu a cristandade. Os tradutores da edição Loeb de 1914 escrevem que a trama sai da mesma fonte oriental da lenda do Buda e que o nome Josafá é uma forma corrompida do título bodisatva. O martirológio do papa Sisto V, no fim do século 16, põe os santos Barlaão e Josafá, da Índia, em 27 de novembro.",
+   "aposta": "Um santo do calendário católico pode ter sido o Buda?",
+   "fonte": {"titulo": "G. R. Woodward e H. Mattingly, St. John Damascene: Barlaam and Ioasaph (Loeb, 1914), prefácio (Internet Archive)", "url": "https://archive.org/details/stjohndamasceneb00wood"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-estoicos-areopago",
+   "de": "estoicos", "para": "paulo-de-tarso",
+   "tipo": "releitura", "base": "documentada", "dirigida": true,
+   "titulo": "Paulo cita um poeta aos filósofos",
+   "texto": "Em Atenas, contam os Atos dos Apóstolos, filósofos epicuristas e estoicos foram falar com Paulo, e ele foi levado ao Areópago. Ali disse que, como afirmaram alguns dos vossos poetas, somos também da sua raça. A nota da edição Loeb de Arato liga esse verso ao começo dos Fenômenos, um poema grego sobre as estrelas que abre com Zeus. Para falar do seu Deus a gregos, Paulo usa um verso grego.",
+   "aposta": "O que um poema grego sobre as estrelas faz num discurso de Paulo?",
+   "fonte": {"titulo": "Atos 17:18 a 28, na Bíblia King James (Projeto Gutenberg), e Arato, Fenômenos, na tradução de A. W. Mair (Loeb, 1921), com a nota que remete a Atos 17:28 (Internet Archive)", "url": "https://www.gutenberg.org/ebooks/10"},
+   "certeza": "alta", "ressalva": "", "de_quem": ""
+  },
+  {
+   "id": "c-forte-exercicios-monge",
+   "de": "estoicos", "para": "monaquismo",
+   "tipo": "releitura", "base": "leitura", "dirigida": true,
+   "titulo": "O exame da noite mudou de hábito",
+   "texto": "Para o historiador Pierre Hadot, as escolas de filosofia antigas ensinavam exercícios: a atenção a si e aos próprios pensamentos, o treino contra as paixões, viver cada dia como se fosse o último. O monaquismo cristão, a partir do século 4, tomou esses exercícios para si e os refez como lembrança constante de Deus, com apoio em versículos da Bíblia.",
+   "aposta": "O que um monge do deserto e um estoico de Roma podem ter treinado do mesmo jeito?",
+   "fonte": {"titulo": "Internet Encyclopedia of Philosophy, verbete Pierre Hadot, seção 6a, sobre a adoção dos exercícios espirituais no monaquismo", "url": "https://iep.utm.edu/hadot/"},
+   "certeza": "media", "ressalva": "É a tese de Hadot, lida no resumo da Internet Encyclopedia of Philosophy; o livro dele não foi aberto nesta pesquisa. A fonte fala das escolas antigas em geral, não só dos estoicos.", "de_quem": "Pierre Hadot"
+  },
+  {
+   "id": "c-forte-papel-bagda",
+   "de": "papel-imprensa", "para": "geo-bagda-cordoba",
+   "tipo": "tecnica", "tipos2": ["rota"], "base": "documentada", "dirigida": true,
+   "titulo": "O papel chega a Bagdá",
+   "texto": "O historiador da imprensa Thomas Carter conta, pelas crônicas árabes, que o fabrico de papel entrou no mundo árabe em Samarcanda, em 751, com prisioneiros chineses que sabiam fazê-lo. E que em 793 ou 794 o califa Harun al-Rashid levou trabalhadores chineses para abrir a primeira fábrica de papel da capital, Bagdá. É a cidade das traduções do século 9 que a U13 conta.",
+   "aposta": "O que precisa chegar a uma cidade antes de ela traduzir uma biblioteca?",
+   "rota": [[34.62,  112.45], [39.65,  66.96], [33.34,  44.4]],
+   "fonte": {"titulo": "Thomas Francis Carter, The Invention of Printing in China and its Spread Westward (1925), capítulo 13, sobre a viagem do papel para o oeste (Internet Archive)", "url": "https://archive.org/details/inventionofprint00cart_0"},
+   "certeza": "media", "ressalva": "Livro de 1925. Carter tira a história dos prisioneiros de 751 das crônicas árabes, e ela é contada como tradição; nenhum estudo mais novo sobre o papel foi aberto nesta pesquisa.", "de_quem": ""
+  },
+  {
+   "id": "c-forte-mansa-musa-atlas",
+   "de": "mansa-musa", "para": "navegacoes",
+   "tipo": "rota", "base": "leitura", "dirigida": true,
+   "titulo": "O rei do Mali no mapa",
+   "texto": "Meio século depois da peregrinação de Mansa Musa, um atlas de cartas marinhas feito em Maiorca, em que a data de 1375 aparece várias vezes, desenha na África o rei negro Mussa Melly sentado num trono, como descreve a ficha da Biblioteca Nacional da França. O atlas vai das ilhas do Atlântico à China e desce até o rio do ouro, na África. Ligar esse ouro desenhado às viagens portuguesas pela costa africana é leitura do Aprendiz.",
+   "aposta": "Por que um cartógrafo de Maiorca poria um rei africano no meio do mapa?",
+   "fonte": {"titulo": "Biblioteca Nacional da França, ficha do Atlas catalan (Gallica, btv1b55002481n), na cópia do Internet Archive", "url": "https://archive.org/details/abraham-cresques-atlas-de-...-cresques-abraham-btv-1b-55002481n"},
+   "certeza": "media", "ressalva": "A ficha da Biblioteca Nacional da França foi lida na cópia do Internet Archive; o site da biblioteca não abriu nesta pesquisa. A ficha não fala do ouro na mão do rei, e o elo com as navegações portuguesas não foi visto em fonte.", "de_quem": "leitura do Aprendiz"
+  },
+  {
+   "id": "c-forte-trento-minas",
+   "de": "contrarreforma-trento", "para": "barroco-mineiro",
+   "tipo": "influencia", "tipos2": ["rota"], "base": "leitura", "dirigida": true,
+   "titulo": "Um decreto de 1563 numa serra de Minas",
+   "texto": "Em dezembro de 1563, na última sessão, o Concílio de Trento mandou manter nas igrejas as imagens de Cristo, da Virgem e dos santos, porque as histórias pintadas ensinam o povo e o movem a amar a Deus. Duzentos anos depois, nas igrejas de Minas pagas com o ouro das serras, mestres da terra como Antônio Francisco Lisboa faziam imagens em talha e pedra-sabão. Ler a segunda coisa como herdeira da primeira é leitura do Aprendiz.",
+   "aposta": "O que uma reunião de bispos na Itália tem a ver com uma igreja de Ouro Preto?",
+   "passa_por": ["barroco"],
+   "fonte": {"titulo": "Cânones e decretos do Concílio de Trento, sessão 25, tradução de J. Waterworth (1848), no Internet Archive", "url": "https://archive.org/details/cu31924029369760"},
+   "certeza": "media", "ressalva": "O decreto foi lido na tradução inglesa de 1848, e o lado de Minas está nas fontes da U21 (Antonil e Bretas). Nenhum documento mineiro aberto nesta pesquisa cita o decreto: a ponte entre os dois é leitura.", "de_quem": "leitura do Aprendiz"
+  },
+  {
+   "id": "c-forte-canibal-montaigne-oswald",
+   "de": "fe-tupi-guarani", "para": "antropofagia",
+   "tipo": "releitura", "base": "documentada", "dirigida": true,
+   "titulo": "O canibal deu a volta",
+   "texto": "Em Dos canibais, Montaigne conta que três homens do Brasil estiveram em Rouen quando o rei Carlos IX estava lá, e que estranharam ver homens fortes obedecerem a uma criança. Escreve que nada há de bárbaro naquele povo, a não ser que cada um chama de barbárie o que não é do seu costume. Em 1928, em São Paulo, o Manifesto Antropófago põe Montaigne na sua árvore de família e faz do canibal um programa.",
+   "aposta": "Como um francês do século 16 e um paulista de 1928 usaram o mesmo canibal?",
+   "fonte": {"titulo": "Montaigne, Of cannibals, na tradução de Charles Cotton (Projeto Gutenberg), e o Manifesto Antropófago na tradução de Héctor Olea, em Oswald de Andrade, Obra escogida (1981, Internet Archive)", "url": "https://www.gutenberg.org/ebooks/3600"},
+   "certeza": "media", "ressalva": "O manifesto foi lido na tradução espanhola de 1981, não na revista de 1928.", "de_quem": ""
   }
  ]
 }

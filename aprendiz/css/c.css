@@ -72,6 +72,9 @@
 .rg-pega:focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; opacity: 1; }
 .rg-no { position: absolute; top: -6px; bottom: -6px; width: 3px; margin-left: -1.5px; border-radius: 2px; background: var(--acento); pointer-events: none; z-index: 1; }
 .rg-no-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.rg-un { position: absolute; top: 2px; bottom: 2px; border-radius: 6px; border: 2px solid var(--acento); background: color-mix(in srgb, var(--acento) 22%, transparent); pointer-events: none; z-index: 1; min-width: 6px; }
+.rg-un-anc { position: absolute; top: -6px; bottom: -6px; width: 3px; margin-left: -1.5px; border-radius: 2px; background: var(--acento); }
+.rg-un-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .rg-marcas { position: relative; height: 15px; margin-top: 3px; }
 .rg-marca { position: absolute; top: 0; transform: translateX(-50%); font-size: 10.5px; color: var(--tinta2); white-space: nowrap; }
 .rg-limpa { flex: none; }
@@ -306,7 +309,7 @@
 .at-no-b.esq .glifo { fill: none; stroke: var(--acento); stroke-width: 1.5; }
 .at-no-b:hover { background: var(--s2); }
 .at-no-t { font-weight: 600; min-width: 0; }
-.at-no-q { font-size: 12.5px; text-align: right; white-space: nowrap; }
+.at-no-q { font-size: 12.5px; text-align: right; max-width: 13em; overflow-wrap: break-word; }   /* lugar e data longos (volta 2) quebram linha em vez de espremer o título */
 .at-lig { padding: 10px 0; border-top: 1px solid var(--linha); }
 .at-lig p { margin: 0 0 4px; }
 .at-lig-tipo { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--tinta2); font-weight: 600; }
@@ -530,6 +533,13 @@
   .br-ano-mapa { position: sticky; top: calc(var(--topo) + 12px); }
   .br-sur { grid-template-columns: minmax(340px, 1fr) minmax(0, 1.5fr); align-items: start; }
   .br-linha { grid-template-columns: minmax(340px, 1fr) minmax(0, 1.2fr); align-items: start; }
+}
+/* com a unidade aberta ao lado (computador), o Brincar fica numa coluna estreita: tudo empilhado */
+@media (min-width: 1100px) {
+  html.com-painel .br-postal-corpo, html.com-painel .br-dois-miolo, html.com-painel .br-dois-baixo, html.com-painel .br-ano-corpo, html.com-painel .br-sur, html.com-painel .br-linha { grid-template-columns: minmax(0, 1fr); }
+  html.com-painel .br-ano-ctl { grid-template-columns: minmax(0, 1fr); }
+  html.com-painel .br-pontes, html.com-painel .br-ano-mapa { position: static; max-height: none; }
+  html.com-painel .br-postal { padding: 16px; }
 }
 @media (max-width: 899px) {
   .br-tit { font-size: 26px; }

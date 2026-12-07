@@ -71,7 +71,7 @@
     if (def.tipo === 'pergunta' || def.tipo === 'onde') el.appendChild(h('p', { class: 'rv-q' }, txt(def.frente)));
     else if (def.tipo === 'conexao') {
       var c = por(u.conexoes, def.conexao);
-      el.appendChild(h('p', { class: 'rv-q' }, c ? 'O que liga ' + UI().nomeNo(c.de) + ' a ' + UI().nomeNo(c.para) + '?' : 'Uma conexão desta unidade.'));
+      el.appendChild(h('p', { class: 'rv-q' }, c ? (UI().oQueLiga ? UI().oQueLiga(c.de, c.para) : 'O que liga ' + UI().nomeNo(c.de) + ' a ' + UI().nomeNo(c.para) + '?') : 'Uma conexão desta unidade.'));
     } else if (def.tipo === 'principio') {
       var p = por(u.principios, def.principio);
       el.appendChild(h('p', { class: 'rv-pr' }, p ? '"' + txt(p.texto) + '"' : ''));

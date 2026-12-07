@@ -1,0 +1,96 @@
+{
+ "v": 1,
+ "sobre": "Conexões da unidade U22, As Luzes (frente G4 da volta 2, 06/12/2026). A c-u22-luzes-haiti e a c-u22-confucio-paris fazem o papel das fortes c-forte-luzes-haiti e c-forte-confucio-luzes do desenho.",
+ "conexoes": [
+  {
+   "id": "c-u22-lisboa-iluminismo",
+   "de": "lisboa-1755",
+   "para": "iluminismo",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um terremoto vira problema de filósofo",
+   "texto": "O terremoto de Lisboa, num dia santo de 1755, leva Voltaire a escrever um poema contra quem dizia que tudo está bem, e Rousseau a responder a ele.",
+   "fonte": {
+    "titulo": "Voltaire, Toleration and other essays, introdução de Joseph McCabe (Projeto Gutenberg)",
+    "url": "https://www.gutenberg.org/ebooks/64858"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u22-gouges-declaracao",
+   "de": "revolucoes",
+   "para": "direitos-da-mulher",
+   "tipo": "reacao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A Declaração reescrita no feminino",
+   "texto": "Em 1791, Olympe de Gouges responde à Declaração dos Direitos do Homem e do Cidadão de 1789 retomando um por um os seus dezessete artigos.",
+   "fonte": {
+    "titulo": "Internet Encyclopedia of Philosophy, verbete Olympe de Gouges",
+    "url": "https://iep.utm.edu/gouges/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u22-rousseau-wollstonecraft",
+   "de": "rousseau",
+   "para": "direitos-da-mulher",
+   "tipo": "reacao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Wollstonecraft contra o Emílio",
+   "texto": "A Reivindicação dos direitos da mulher, de 1792, critica as teorias de educação do seu tempo, sobretudo a do Emílio de Rousseau.",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Mary Wollstonecraft",
+    "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-u22-luzes-haiti",
+   "de": "iluminismo",
+   "para": "revolucao-haitiana",
+   "tipo": "releitura",
+   "tipos2": [
+    "reacao"
+   ],
+   "base": "leitura",
+   "dirigida": true,
+   "titulo": "Quem levou a palavra ao pé da letra",
+   "texto": "Anna Julia Cooper, na sua tese de 1925, pôs a escravidão e a raça no centro das revoluções da Era da Razão, e não na margem: os escravizados de Saint-Domingue cobraram dos direitos o que eles prometiam.",
+   "aposta": "Quem levou ao pé da letra a palavra todos, no fim do século 18?",
+   "fonte": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Anna Julia Cooper",
+    "url": "https://plato.stanford.edu/entries/anna-julia-cooper/"
+   },
+   "certeza": "media",
+   "ressalva": "A tese de Cooper é lida aqui pelo resumo da Stanford; a frase final é síntese do Aprendiz.",
+   "de_quem": "Anna Julia Cooper, segundo a Stanford Encyclopedia of Philosophy"
+  },
+  {
+   "id": "c-u22-confucio-paris",
+   "de": "confucio",
+   "para": "iluminismo",
+   "tipo": "traducao",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Confúcio em latim, em Paris",
+   "texto": "Em 1687, jesuítas publicam em Paris, com as armas de Luís 14, a tradução latina de três dos quatro livros clássicos do confucionismo, Confucius Sinarum philosophus.",
+   "aposta": "Em que língua os livros de Confúcio chegaram a Paris no século 17?",
+   "fonte": {
+    "titulo": "Confucius Sinarum philosophus (Paris, 1687), Internet Archive",
+    "url": "https://archive.org/details/confuciussinarum00conf"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  }
+ ]
+}

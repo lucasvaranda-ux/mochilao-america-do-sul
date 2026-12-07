@@ -1,0 +1,956 @@
+{
+ "v": 1,
+ "id": "u13-bagda-cordoba",
+ "n": 13,
+ "volta": 2,
+ "estado": "pronta",
+ "titulo": "Bagdá e Córdoba: a casa das traduções",
+ "curto": "Bagdá e Córdoba",
+ "pergunta": "Por quantas mãos um livro passa antes de chegar a você?",
+ "resumo": "Livros gregos passam ao árabe em Bagdá, são pensados de novo com o Corão e voltam ao latim por Toledo. Do mesmo mundo vieram as palavras álgebra e algarismo.",
+ "dominio": "filosofia",
+ "dominios2": [
+  "letras",
+  "fe"
+ ],
+ "ancora": {
+  "no": "geo-bagda-cordoba",
+  "lugar": "Bagdá",
+  "ano": 830,
+  "quando_txt": "por volta de 830"
+ },
+ "nos": [
+  "geo-bagda-cordoba",
+  "expansao-isla",
+  "falsafa",
+  "al-khwarizmi",
+  "avicena",
+  "al-ghazali",
+  "averrois-maimonides",
+  "escola-toledo",
+  "aristoteles",
+  "tomas-aquino",
+  "arabe-traducoes",
+  "arte-islamica"
+ ],
+ "enquanto_isso": [
+  {
+   "no": "arte-bizantina",
+   "texto": "Em Constantinopla, logo depois do fim da luta contra os ícones, Leão, o Matemático (c. 790 a depois de 869), ensinava a lógica de Aristóteles em grego. O grego estava vivo do outro lado da fronteira."
+  },
+  {
+   "no": "escrita-maia-quipu",
+   "texto": "Do outro lado do oceano, os maias seguiam escrevendo com a sua escrita própria, que a Mesoamérica inventou do zero e que só seria deixada depois da conquista."
+  }
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso muçulmano."
+ },
+ "sessoes": [
+  {
+   "id": "s1",
+   "tipo": "porta",
+   "titulo": "A porta",
+   "minutos": 20,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u13-astrolabio"
+    },
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Um livro com muitas mãos",
+     "texto": [
+      "Você está em Bagdá, por volta de 830: uns 525 anos depois da unidade passada, que estava no deserto do Egito.",
+      "A cidade é nova. Foi fundada em 762 pelo califa al-Mansur. E nela se faz uma coisa espantosa: livros gregos, persas e indianos estão sendo passados para o árabe.",
+      "Esta unidade segue alguns desses livros. De Atenas a Bagdá, de Bagdá a Córdoba e a Toledo, de Toledo a Paris. Em cada parada muda a língua, muda a letra, muda quem lê. A pergunta é simples e não tem resposta curta: por quantas mãos um livro passa antes de chegar a você?"
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "aposta",
+     "id": "ap1",
+     "pergunta": "Quantas línguas você acha que Aristóteles atravessou até chegar a um professor de Paris?",
+     "dica": "Um número e uma linha de porquê. A sua aposta volta no fim da volta."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tipo": "chao",
+   "titulo": "Um califado e uma cidade nova",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "geo-alexandria",
+       "geo-bagda-cordoba",
+       "avicena",
+       "al-khwarizmi",
+       "averrois-maimonides",
+       "escola-toledo",
+       "tomas-aquino"
+      ],
+      "recorte": "auto"
+     },
+     "descricao": "Um mapa do Mediterrâneo à Ásia Central com sete pontos: Alexandria, Bagdá, a terra de Avicena perto de Bucara, Córdoba, Toledo e Paris. Os livros desta unidade andam entre esses pontos."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Antes e depois de Bagdá",
+     "texto": [
+      "Em Damasco, sob os omíadas (661 a 750), já se traduzia alguma coisa do grego para o árabe, como cartas atribuídas a Aristóteles sobre o governo.",
+      "Com os abássidas, que governam de 750 a 1258, as traduções florescem: muitas das que chegaram até nós são do reinado de al-Ma'mun (813 a 833) e dos seus sucessores. Bagdá vira a capital, e cristãos de língua siríaca, que já liam os gregos havia séculos, trabalham ao lado de muçulmanos."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u13-corao-qayrawan"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Primeiro, quem crê",
+     "texto": [
+      "No centro dessa civilização está um livro que não é grego: o Corão. Antes de falar de filosofia, vale ouvir o que ele é para quem crê, com as palavras de dentro. O vídeo abaixo é de um centro islâmico do Paraná.",
+      "Esta unidade não mostra nenhuma imagem do Profeta Muhammad (Maomé, na forma tradicional do português). A arte desta página é letra: o Corão copiado em pergaminho, com tinta e ouro."
+     ],
+     "afirma": []
+    },
+    {
+     "t": "video",
+     "video": "v-u13-alcorao-cibp"
+    },
+    {
+     "t": "enquanto"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tipo": "ideia",
+   "titulo": "A casa das traduções",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Quem traduzia, e para quem",
+     "texto": [
+      "Muita gente conta que havia em Bagdá uma academia de tradutores chamada Casa da Sabedoria. A historiadora Cristina D'Ancona lembra que a Bayt al-hikma era a biblioteca da corte, e que não dá para vê-la como um centro oficial de tradução, embora os tradutores fossem próximos dos califas.",
+      "O primeiro grupo tinha como chefe al-Kindi, o primeiro filósofo de língua árabe. Um pouco depois veio o grupo de Hunayn ibn Ishaq, médico cristão nestoriano, com o filho Ishaq: eles puseram em siríaco ou em árabe Galeno, Platão, Aristóteles e outros.",
+      "Repare: um muçulmano e um cristão, numa corte muçulmana, passando livros pagãos de uma língua para outra. A viagem não é de um povo para outro. É de mão em mão."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f5"
+     ],
+     "margem": {
+      "ao_mesmo_tempo": [
+       "arte-bizantina"
+      ],
+      "fios": [
+       "c-u13-farabi-aristoteles"
+      ]
+     }
+    },
+    {
+     "t": "peca",
+     "peca": "livro-viaja",
+     "args": {
+      "titulo": "Três livros, muitas mãos",
+      "obras": [
+       {
+        "obra": "O Livro das Causas",
+        "autor": "um autor anônimo, a partir de Proclo",
+        "no": "falsafa",
+        "paradas": [
+         {
+          "lingua": "grego",
+          "escrita": "grega",
+          "quem": "Proclo, nos Elementos de Teologia",
+          "lugar": "Atenas",
+          "lat": 37.97,
+          "lon": 23.73
+         },
+         {
+          "lingua": "árabe",
+          "escrita": "arabe",
+          "titulo_na_lingua": "Kalām fī maḥḍ al-khayr",
+          "quem": "um autor anônimo, que rearruma passagens de Proclo",
+          "lugar": "Bagdá",
+          "lat": 33.34,
+          "lon": 44.4,
+          "quando_txt": "no círculo de al-Kindi, século 9"
+         },
+         {
+          "lingua": "latim",
+          "escrita": "latina",
+          "titulo_na_lingua": "Liber de causis",
+          "quem": "os tradutores de Toledo",
+          "lugar": "Toledo",
+          "lat": 39.86,
+          "lon": -4.02,
+          "quando_txt": "segunda metade do século 12"
+         },
+         {
+          "lingua": "latim",
+          "escrita": "latina",
+          "titulo_na_lingua": "Liber de causis",
+          "quem": "a Faculdade de Artes",
+          "lugar": "Paris",
+          "lat": 48.85,
+          "lon": 2.35,
+          "ano": 1255,
+          "quando_txt": "1255: vira leitura obrigatória, junto com Aristóteles"
+         },
+         {
+          "lingua": "latim",
+          "escrita": "latina",
+          "quem": "Guilherme de Moerbeke traduz Proclo, e Tomás de Aquino reconhece a fonte",
+          "lugar": "a mesa de Tomás de Aquino",
+          "ano": 1268,
+          "quando_txt": "1268"
+         }
+        ],
+        "nota": "Durante muito tempo o livro foi tido como obra de Aristóteles. Em 1268, com Proclo em latim na mão, Tomás de Aquino viu de onde ele vinha.",
+        "fonte": "s10"
+       },
+       {
+        "obra": "Aristóteles comentado por Averróis",
+        "autor": "Aristóteles e Averróis",
+        "no": "averrois-maimonides",
+        "paradas": [
+         {
+          "lingua": "grego",
+          "escrita": "grega",
+          "quem": "Aristóteles",
+          "lugar": "Atenas",
+          "lat": 37.97,
+          "lon": 23.73,
+          "ano": -330,
+          "quando_txt": "século 4 a.C."
+         },
+         {
+          "lingua": "árabe",
+          "escrita": "arabe",
+          "quem": "Hunayn ibn Ishaq, o filho Ishaq e o grupo deles",
+          "lugar": "Bagdá",
+          "lat": 33.34,
+          "lon": 44.4,
+          "quando_txt": "século 9"
+         },
+         {
+          "lingua": "árabe",
+          "escrita": "arabe",
+          "quem": "Averróis comenta",
+          "lugar": "Córdoba",
+          "lat": 37.88,
+          "lon": -4.78,
+          "quando_txt": "século 12 (Averróis morre em 1198)"
+         },
+         {
+          "lingua": "latim",
+          "escrita": "latina",
+          "quem": "Miguel Escoto e outros tradutores",
+          "lugar": "Sicília e sul da Itália",
+          "lat": 38.12,
+          "lon": 13.36,
+          "quando_txt": "uns trinta anos depois da morte de Averróis"
+         },
+         {
+          "lingua": "latim",
+          "escrita": "latina",
+          "quem": "a Faculdade de Artes",
+          "lugar": "Paris",
+          "lat": 48.85,
+          "lon": 2.35,
+          "ano": 1255,
+          "quando_txt": "1255: todas as obras conhecidas de Aristóteles viram leitura obrigatória"
+         }
+        ],
+        "nota": "Uns trinta anos depois da morte de Averróis, em 1198, as traduções latinas dele chegam às universidades novas da Europa.",
+        "fonte": "s10"
+       },
+       {
+        "obra": "O Livro da Alma, de Avicena",
+        "autor": "Avicena",
+        "no": "avicena",
+        "paradas": [
+         {
+          "lingua": "árabe",
+          "escrita": "arabe",
+          "quem": "Avicena",
+          "lugar": "Pérsia",
+          "quando_txt": "século 11"
+         },
+         {
+          "lingua": "latim",
+          "escrita": "latina",
+          "quem": "Domingo Gundisalvo, com o sábio judeu Avendauth",
+          "lugar": "Toledo",
+          "lat": 39.86,
+          "lon": -4.02,
+          "quando_txt": "século 12"
+         }
+        ],
+        "nota": "Um cristão e um judeu, juntos, passando um livro de um muçulmano para o latim.",
+        "fonte": "s10"
+       }
+      ]
+     },
+     "descricao": "Uma estante com três livros. Puxe um e ele viaja num mapa: o Livro das Causas sai de Proclo, em grego, passa ao árabe em Bagdá e ao latim em Toledo, entra no currículo de Paris em 1255 e, em 1268, Tomás de Aquino descobre que ele vinha de Proclo. Aristóteles comentado por Averróis vai de Atenas a Bagdá, Córdoba, o sul da Itália e Paris. O Livro da Alma de Avicena vai do árabe ao latim em Toledo, pelas mãos de um cristão e de um judeu."
+    },
+    {
+     "t": "foto",
+     "img": "i-u13-jarro-samarra"
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Um jarro do tempo das traduções",
+     "texto": [
+      "Este jarro foi feito em Samarra, a segunda capital dos abássidas, no começo do século 9. Para o museu que o guarda, foi nessa época que se traduziram para o árabe tratados como os escritos de Ptolomeu sobre as estrelas. Foi também quando os ceramistas inventaram a pintura de lustro: um brilho de metal sobre o esmalte, que pedia um forno muito bem controlado.",
+      "A viagem não era só de livros: técnicas também atravessavam o califado, e mais tarde chegariam ao sul da Europa."
+     ],
+     "afirma": []
+    },
+    {
+     "t": "jogo",
+     "jogo": "imagine",
+     "id": "j2",
+     "texto": "Você é copista em Bagdá. Na sua frente, um livro grego. Numa frase difícil aparece uma palavra que o árabe não tem. O mestre está fora, o califa espera o livro para a semana que vem.",
+     "decisao": "Você inventa uma palavra nova, pega a palavra grega emprestada ou pula a frase?"
+    },
+    {
+     "t": "video",
+     "video": "v-u13-adamson"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tipo": "ideia",
+   "titulo": "Pensar com Aristóteles e com o Corão",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O segundo mestre e o homem suspenso",
+     "texto": [
+      "Al-Farabi ficou conhecido como o segundo mestre. O primeiro era Aristóteles.",
+      "Avicena, nascido perto de Bucara, foi médico e filósofo. Ele propôs um experimento de pensamento: imagine uma pessoa suspensa no ar, sem tocar em nada, sem ver nem ouvir nada, sem sentir nem o próprio corpo. Ela saberia que existe? Para Avicena, sim, e isso mostra que a alma não depende do corpo.",
+      "O Cânone da Medicina, dele, foi traduzido ao latim e ensinou medicina nas universidades da Europa até o século 17."
+     ],
+     "afirma": [
+      "f6",
+      "f9",
+      "f10"
+     ],
+     "margem": {
+      "fios": [
+       "c-u13-avicena-canone"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A incoerência e a resposta",
+     "texto": [
+      "Al-Ghazali escreveu A incoerência dos filósofos, uma crítica a vinte posições da falsafa. Às vezes se diz que ele matou a filosofia no Islã. O historiador Frank Griffel lê de outro jeito: al-Ghazali rejeitou uma parte e aceitou outra, e com ele a lógica de Aristóteles, lida por Avicena, entra na própria teologia muçulmana.",
+      "Em Córdoba, Averróis respondeu com A incoerência da incoerência. Na Europa cristã, ele virou o Comentador, com C maiúsculo."
+     ],
+     "afirma": [
+      "f11",
+      "f12",
+      "f13"
+     ],
+     "margem": {
+      "fios": [
+       "c-u13-ghazali-averrois"
+      ]
+     }
+    },
+    {
+     "t": "peca",
+     "peca": "dois-lados",
+     "args": {
+      "titulo": "Al-Ghazali e Averróis",
+      "esquerda": {
+       "titulo": "Al-Ghazali",
+       "itens": [
+        {
+         "rotulo": "o livro",
+         "texto": "A incoerência dos filósofos."
+        },
+        {
+         "rotulo": "o que faz",
+         "texto": "Critica vinte posições dos filósofos, e aceita a demonstração."
+        },
+        {
+         "rotulo": "o que fica",
+         "texto": "Com ele, a lógica de Aristóteles lida por Avicena entra na teologia."
+        }
+       ]
+      },
+      "direita": {
+       "titulo": "Averróis",
+       "itens": [
+        {
+         "rotulo": "o livro",
+         "texto": "A incoerência da incoerência."
+        },
+        {
+         "rotulo": "o que faz",
+         "texto": "Responde direto a al-Ghazali. Em outro livro, o Discurso decisivo, defende o valor da filosofia para o Islã."
+        },
+        {
+         "rotulo": "o que fica",
+         "texto": "Na Europa cristã, vira o Comentador de Aristóteles."
+        }
+       ]
+      },
+      "pontes": [
+       "Os dois discutem dentro do Islã e com Aristóteles na mesa.",
+       "A resposta de um ao outro virou livro, e os dois livros viajaram."
+      ],
+      "fonte": "s8"
+     },
+     "descricao": "Duas colunas. À esquerda, al-Ghazali: o livro A incoerência dos filósofos, a crítica a vinte posições, a lógica que entra na teologia. À direita, Averróis: A incoerência da incoerência, a defesa da filosofia, e o nome de Comentador na Europa."
+    },
+    {
+     "t": "video",
+     "video": "v-u13-averrois-ltr"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tipo": "ideia",
+   "titulo": "Córdoba, Toledo e a volta",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u07-corao-andaluz"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Córdoba tem dois lados",
+     "texto": [
+      "Córdoba foi um dos grandes centros de estudo do mundo. Ali nasceram Averróis, em 1126, e Maimônides, filósofo judeu, em 1138.",
+      "Mas em 1148 os almôadas tomaram a cidade e deram aos não muçulmanos uma escolha: conversão, exílio ou morte. A família de Maimônides saiu e chegou a Fez em 1160. O Guia dos Perplexos, o grande livro dele, foi terminado em 1190, no Egito.",
+      "A palavra convivência, que se usa para a Espanha muçulmana, tem estes dois lados. Os dois são verdade."
+     ],
+     "afirma": [
+      "f14"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Toledo e as palavras que ficaram",
+     "texto": [
+      "Na segunda metade do século 12, em Toledo, cidade que os cristãos tinham tomado, as traduções do árabe ao latim ganham ritmo. Ali trabalham Gerardo de Cremona e Domingo Gundisalvo, e passam ao latim al-Kindi, al-Farabi, al-Ghazali, Avicena e muitos gregos que tinham passado pelo árabe.",
+      "Algumas palavras também vieram do árabe. Al-Khwarizmi, matemático morto em 850, escreveu o Kitāb al-jabr wa al-muqābala. Do al-jabr, redução, veio álgebra. Do nome dele veio algarismo e, por um desvio de grafia, algoritmo: um dicionário de 1890 acha que a culpa foi de uma falsa ligação com o grego arithmos. É a palavra que hoje mora no seu celular."
+     ],
+     "afirma": [
+      "f15",
+      "f7",
+      "f8"
+     ],
+     "margem": {
+      "fios": [
+       "c-u13-toledo-paris",
+       "c-u13-khwarizmi-algarismo"
+      ]
+     }
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j1",
+     "conexao": "c-forte-aristoteles-deserto"
+    },
+    {
+     "t": "video",
+     "video": "v-u13-astrolabio-bm"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tipo": "casa",
+   "titulo": "Lição de casa",
+   "blocos": [
+    {
+     "t": "filme",
+     "filme": "f-u13-destino"
+    },
+    {
+     "t": "filme",
+     "filme": "f-u13-fisico"
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "j5",
+     "texto": "Depois de ver O Físico, escreva três coisas que o filme inventou sobre Avicena ou sobre Isfahan e diga como você faria para checar cada uma."
+    },
+    {
+     "t": "livro",
+     "livro": "l-u13-discurso-decisivo"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u13-livro-alma"
+    },
+    {
+     "t": "debate",
+     "debate": "d1"
+    },
+    {
+     "t": "debate",
+     "debate": "d2"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tipo": "mao",
+   "titulo": "Mão na massa e fios",
+   "blocos": [
+    {
+     "t": "exercicio",
+     "id": "x1",
+     "titulo": "Duas traduções",
+     "texto": "Escolha um parágrafo de que você gosta, em qualquer língua que não seja o português. Traduza duas vezes: uma ao pé da letra, outra pelo sentido. Onde as duas brigam? Qual delas o autor reconheceria?"
+    },
+    {
+     "t": "jogo",
+     "jogo": "cartas",
+     "id": "j3",
+     "de": "averrois-maimonides",
+     "para": "tomas-aquino",
+     "texto": "Escreva a carta que Averróis mandaria a Tomás de Aquino, sabendo que o frade o chama de Comentador e discorda dele."
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "j4",
+     "texto": "Explique a al-Khwarizmi, em três linhas, o que hoje se chama algoritmo. Ele entenderia?"
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "jv",
+     "texto": "O que viajou? Por onde? O que virou?"
+    },
+    {
+     "t": "fios"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Bagdá foi fundada em 762 pelo califa al-Mansur, da dinastia abássida.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Algumas obras gregas já tinham sido traduzidas ao árabe sob os omíadas, em Damasco. Com os abássidas as traduções florescem: as primeiras da era abássida são do tempo de al-Mansur, e muitas das que chegaram até nós são do reinado de al-Ma'mun (813 a 833) e dos seus sucessores.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f3",
+   "tipo": "leitura",
+   "texto": "A Casa da Sabedoria (Bayt al-hikma) era a biblioteca da corte. Para Cristina D'Ancona, ela não pode ser vista como um centro oficial de tradução, embora o primeiro grupo de tradutores fosse muito próximo da corte.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Cristina D'Ancona, na Stanford Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O primeiro grupo de tradutores ligados à corte, no tempo de al-Ma'mun e dos seus sucessores, tinha como chefe al-Kindi, o primeiro faylasuf, isto é, o primeiro filósofo de língua árabe.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Hunayn ibn Ishaq (morto em 873), médico cristão nestoriano, trabalhou com o filho Ishaq e outros estudiosos. O grupo pôs em siríaco ou em árabe a medicina de Galeno e obras de Platão, Aristóteles e outros filósofos gregos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Al-Farabi foi chamado de segundo mestre. O primeiro, claro, era Aristóteles.",
+   "fonte": "s11",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Al-Khwarizmi (morto em 850) apresentou a sua teoria da álgebra no Kitāb al-jabr wa al-muqābala.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "No dicionário etimológico de Adolpho Coelho (1890), álgebra vem do árabe al-jabr, redução; algarismo vem do apelido de al-Khwarizmi; e o português antigo tinha a forma algorimo por algarismo. Para Coelho, parece que uma falsa ligação com o grego arithmos é que mudou a palavra para algorithmo.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Avicena (Ibn Sina) nasceu em Afshana, perto de Bucara. Traduzido ao latim e revisto muitas vezes, o seu Cânone da Medicina foi a base do ensino de medicina nas universidades da Europa até o século 17.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Avicena propôs um experimento de pensamento: uma pessoa suspensa no ar, isolada de todo contato com o corpo e com os sentidos. Para ele, ela ainda saberia que existe, e isso mostraria que a alma é uma substância que não depende do corpo.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Em A incoerência dos filósofos, al-Ghazali (c. 1056 a 1111) critica vinte posições da falsafa, a filosofia de herança grega em árabe.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f12",
+   "tipo": "leitura",
+   "texto": "Para Frank Griffel, al-Ghazali rejeitou parte da falsafa e aceitou outra parte. Ao aceitar a demonstração, ele levou para o discurso sobre o conhecimento mais precisão, e com ele a lógica e a metafísica de Aristóteles, lidas por Avicena, entram na teologia muçulmana.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Frank Griffel, na Stanford Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f13",
+   "tipo": "fato",
+   "texto": "Averróis (Ibn Rushd) respondeu a al-Ghazali com A incoerência da incoerência. Na Europa cristã, ficou conhecido simplesmente como o Comentador.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f14",
+   "tipo": "fato",
+   "texto": "Maimônides nasceu em Córdoba em 1138. Em 1148 os almôadas tomaram a cidade e deram aos não muçulmanos a escolha entre conversão, exílio ou morte; a família dele saiu e chegou a Fez em 1160. Ele terminou o Guia dos Perplexos em 1190, já no Egito.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  },
+  {
+   "id": "f15",
+   "tipo": "fato",
+   "texto": "Na segunda metade do século 12, as traduções do árabe ao latim de obras de al-Kindi, al-Farabi, al-Ghazali e Avicena, do Livro das Causas e de obras gregas que tinham passado pelo árabe ganharam ritmo em Toledo, onde trabalhavam dois tradutores muito produtivos: Gerardo de Cremona e Domingo Gundisalvo.",
+   "fonte": "s10",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-07"
+  }
+ ],
+ "lentes": [],
+ "principios": [
+  {
+   "id": "p1",
+   "texto": "Traduzir é escolher, comentar e acrescentar.",
+   "origem": "Os tradutores de Bagdá e de Toledo, e Averróis, que comentou Aristóteles quase inteiro.",
+   "objecao": "Se toda tradução acrescenta, alguém lê o autor de verdade?"
+  },
+  {
+   "id": "p2",
+   "texto": "Nenhuma civilização pensa sozinha.",
+   "origem": "Cristãos siríacos, muçulmanos e judeus trabalhando nos mesmos livros, de Bagdá a Toledo.",
+   "objecao": "Dizer isso pode apagar o que cada uma inventou de próprio, como a álgebra de al-Khwarizmi."
+  }
+ ],
+ "debates": [
+  {
+   "id": "d1",
+   "livro": "l-u13-discurso-decisivo",
+   "antes": "A razão e a fé podem discordar de verdade?",
+   "depois": [
+    "Que livro Averróis escreveu para defender o valor da filosofia para o Islã?",
+    "Quando um texto sagrado e um argumento parecem brigar, quem deve ceder?",
+    "Em que assunto da sua vida a razão e a sua fé, ou a sua tradição, já se estranharam?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "A verdade não briga com a verdade",
+     "argumento": "Se a fé é verdadeira e o argumento é bom, os dois não podem se contradizer. Quando parecem brigar, é a leitura de um deles que precisa ser refeita."
+    },
+    {
+     "titulo": "A razão tem limite",
+     "argumento": "Há coisas que o argumento não alcança. Querer explicar tudo com a lógica dos gregos é tomar uma ferramenta pela realidade inteira."
+    }
+   ],
+   "principio": "p1"
+  },
+  {
+   "id": "d2",
+   "filme": "f-u13-destino",
+   "antes": "Queimar um livro apaga uma ideia?",
+   "depois": [
+    "Por que, no filme, os livros de Averróis viram perigo?",
+    "O que o diretor quer dizer ao contar essa história em 1997?",
+    "Que livro, filme ou ideia você já quis que sumisse? E se sumisse mesmo?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Apaga, sim",
+     "argumento": "Sem cópia, a ideia morre. Muitos livros antigos só existem hoje porque alguém os copiou ou traduziu a tempo."
+    },
+    {
+     "titulo": "Não apaga",
+     "argumento": "A ideia mora nas pessoas que leram. Queimar costuma dar fama ao livro e espalhar cópias escondidas."
+    }
+   ],
+   "principio": "p2"
+  }
+ ],
+ "eixos": {
+  "divino": "Um Deus único, e a pergunta se a razão dos gregos ajuda ou atrapalha a falar dele.",
+  "morte": "Para Avicena, a alma não depende do corpo; o homem suspenso no ar sabe que existe.",
+  "poder": "Califas e arcebispos pagam tradutores; os almôadas expulsam quem não se converte.",
+  "beleza": "A letra do Corão em ouro e o latão gravado de um astrolábio.",
+  "palavra": "Grego, siríaco, árabe, hebraico e latim; e álgebra e algarismo, que ficaram no português."
+ },
+ "cartoes": [
+  {
+   "id": "k1",
+   "tipo": "pergunta",
+   "frente": "Quem fundou Bagdá, e em que ano?",
+   "verso": "O califa abássida al-Mansur, em 762."
+  },
+  {
+   "id": "k2",
+   "tipo": "pergunta",
+   "frente": "De onde vêm as palavras álgebra e algarismo?",
+   "verso": "Álgebra vem do árabe al-jabr, redução, palavra do título do livro de al-Khwarizmi. Algarismo vem do nome dele."
+  },
+  {
+   "id": "k3",
+   "tipo": "onde",
+   "frente": "Onde ficava a biblioteca da corte que se chama Casa da Sabedoria?",
+   "no": "geo-bagda-cordoba"
+  },
+  {
+   "id": "k4",
+   "tipo": "onde",
+   "frente": "Em que cidade Gerardo de Cremona passava livros do árabe para o latim?",
+   "no": "escola-toledo"
+  },
+  {
+   "id": "k5",
+   "tipo": "pergunta",
+   "frente": "Quem os leitores latinos chamavam de o Comentador?",
+   "verso": "Averróis (Ibn Rushd), de Córdoba, que comentou Aristóteles."
+  },
+  {
+   "id": "k6",
+   "tipo": "pergunta",
+   "frente": "O que o homem suspenso no ar de Avicena quer mostrar?",
+   "verso": "Que a pessoa saberia que existe mesmo sem corpo e sem sentidos: a alma não depende do corpo."
+  },
+  {
+   "id": "k7",
+   "tipo": "conexao",
+   "conexao": "c-u13-toledo-paris"
+  },
+  {
+   "id": "k8",
+   "tipo": "principio",
+   "principio": "p1"
+  },
+  {
+   "id": "k9",
+   "tipo": "sua-resposta",
+   "aposta": "ap1",
+   "dias": [
+    21,
+    365
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Greek Sources in Arabic and Islamic Philosophy (Cristina D'Ancona)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/arabic-islamic-greek/",
+   "autor": "Cristina D'Ancona",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s2",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete al-Kindi (Peter Adamson)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/al-kindi/",
+   "autor": "Peter Adamson",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s3",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Arabic and Islamic Philosophy of Mathematics (Mohammad Saleh Zarepour)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/arabic-islamic-phil-math/",
+   "autor": "Mohammad Saleh Zarepour",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s4",
+   "titulo": "F. Adolpho Coelho, Diccionario manual etymologico da lingua portugueza (1890), parte I, verbetes Álgebra, Algarismo e Algorithmo",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/I.ADOLFOCOELHODICCIONARIOMANUALETYMOLOGICODALINGUAPORTUGUEZALETRASAE",
+   "autor": "F. Adolpho Coelho",
+   "ano": 1890,
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s5",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Ibn Sina (Dimitri Gutas)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/ibn-sina/",
+   "autor": "Dimitri Gutas",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s6",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Arabic and Islamic Psychology and Philosophy of Mind (Alfred Ivry)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/",
+   "autor": "Alfred Ivry",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s7",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete al-Ghazali (Frank Griffel)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/al-ghazali/",
+   "autor": "Frank Griffel",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s8",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Ibn Rushd (Fouad Ben Ahmed e Robert Pasnau)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/ibn-rushd/",
+   "autor": "Fouad Ben Ahmed e Robert Pasnau",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s9",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Maimonides (Kenneth Seeskin)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/maimonides/",
+   "autor": "Kenneth Seeskin",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s10",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Influence of Arabic and Islamic Philosophy on the Latin West (Dag Nikolaus Hasse)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/arabic-islamic-influence/",
+   "autor": "Dag Nikolaus Hasse",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s11",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete al-Farabi",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/al-farabi/",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s12",
+   "titulo": "Art Institute of Chicago, ficha do astrolábio do Irã, período qajar (1929.132)",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/90589",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s13",
+   "titulo": "Art Institute of Chicago, ficha da página de um Corão do século 10, norte da África, provavelmente Cairuão (1926.372)",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/28410",
+   "visto_em": "2026-12-06"
+  },
+  {
+   "id": "s14",
+   "titulo": "Art Institute of Chicago, ficha do jarro de Samarra, califado abássida, século 9 (1916.381)",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/72040",
+   "visto_em": "2026-12-06"
+  }
+ ]
+}

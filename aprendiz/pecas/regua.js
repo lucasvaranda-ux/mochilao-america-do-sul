@@ -2,7 +2,9 @@
 // args: {} (nenhum). Lê e muda APRENDIZ.foco.anos (a janela de anos) com APRENDIZ.focar({ anos }, 'regua').
 // dados: { atlas } (usa atlas.eras, atlas.escala e atlas.nos; sem atlas, carrega APRENDIZ.dados('atlas')).
 // Desenho: as eras em faixas na escala logarítmica de "anos atrás" (a mesma do robô), a janela escolhida
-// com duas alças, a janela que se arrasta inteira e a marca do nó em foco. Arrastar no trilho cria uma janela;
+// com duas alças, a janela que se arrasta inteira, a marca do nó em foco e o trecho aceso da unidade (a que
+// está em foco ou a que a Trilha acende com o evento "aprendiz:acende" { unidade }: do nó mais antigo ao mais
+// novo que a unidade abre, com um traço no ano da âncora). Arrastar no trilho cria uma janela;
 // tocar numa era escolhe a era (tocar de novo limpa).
 // Abaixo de 700 px de largura fica recolhida num botão "Anos"; aberta, mostra o trilho e um botão por era.
 // Teclado: as alças são sliders (setas, Shift+setas, Home, End, Esc limpa); cada era é um botão.
@@ -37,6 +39,25 @@
     var X0 = U.xTempo(INI, esc);
     var porId = {};
     try { (atlas.nos || []).forEach(function (n) { if (n && n.id) porId[n.id] = n; }); } catch (e) { /* sem nós, sem marca */ }
+    var porU = {}, trecho = {}, acesa = null;
+    try { (atlas.unidades || []).forEach(function (u) { if (u && u.id) porU[u.id] = u; }); } catch (e) { /* sem unidades, sem trecho */ }
+    /** o trecho de uma unidade: do início mais antigo ao mais novo dos nós que ela abre (senão, dos que toca), com a âncora dentro */
+    function trechoDe(id) {
+      if (id in trecho) return trecho[id];
+      var u = porU[id], r = null;
+      try {
+        if (u) {
+          var anc = u.ancora && isFinite(u.ancora.ano) ? u.ancora.ano : null;
+          var meus = (atlas.nos || []).filter(function (n) { return n.unidade === id && isFinite(n.inicio); });
+          if (!meus.length) meus = (u.nos || []).map(function (x) { return porId[x]; }).filter(function (n) { return n && isFinite(n.inicio); });
+          var anos = meus.map(function (n) { return n.inicio; });
+          if (anc != null) anos.push(anc);
+          if (anos.length) r = { a: Math.min.apply(null, anos), b: Math.min(FIM, Math.max.apply(null, anos)), anc: anc, u: u };
+        }
+      } catch (e) { r = null; }
+      trecho[id] = r;
+      return r;
+    }
 
     function t(ano) { return Math.max(0, Math.min(1, (U.xTempo(ano, esc) - X0) / (1 - X0))); }
     function anoDe(tt) {
@@ -57,6 +78,7 @@
     var foraE = U.h('div', { class: 'rg-fora rg-fora-e' }), foraD = U.h('div', { class: 'rg-fora rg-fora-d' });
     var janela = U.h('div', { class: 'rg-janela', title: 'Arraste para mover a janela' });
     var marcaNo = U.h('div', { class: 'rg-no', hidden: true }, U.h('span', { class: 'rg-no-t' }));
+    var marcaU = U.h('div', { class: 'rg-un', hidden: true }, U.h('span', { class: 'rg-un-anc' }), U.h('span', { class: 'rg-un-t' }));
     var pegaA = U.h('div', { class: 'rg-pega rg-pa', role: 'slider', tabindex: '0', 'aria-label': 'Começo da janela de anos', 'aria-orientation': 'horizontal' });
     var pegaB = U.h('div', { class: 'rg-pega rg-pb', role: 'slider', tabindex: '0', 'aria-label': 'Fim da janela de anos', 'aria-orientation': 'horizontal' });
     var marcas = U.h('div', { class: 'rg-marcas', 'aria-hidden': 'true' });
@@ -80,6 +102,7 @@
     trilho.appendChild(faixas);
     trilho.appendChild(foraE); trilho.appendChild(foraD);
     trilho.appendChild(janela);
+    trilho.appendChild(marcaU);
     trilho.appendChild(marcaNo);
     trilho.appendChild(pegaA); trilho.appendChild(pegaB);
     var corpo = U.h('div', { class: 'rg-corpo' }, U.h('div', { class: 'rg-faixa' }, trilho, marcas), limpar);
@@ -137,6 +160,18 @@
           marcaNo.querySelector('.rg-no-t').textContent = n.curto || n.titulo;
           marcaNo.classList.toggle('rg-no-d', t(n.inicio) > 0.8);
         } else marcaNo.hidden = true;
+        var tr = trechoDe(acesa || A.foco.unidade || '');
+        if (tr) {
+          var xa = t(tr.a), xb = Math.max(t(tr.b), xa + 0.006);
+          marcaU.hidden = false;
+          marcaU.style.setProperty('left', pct(xa)); marcaU.style.setProperty('width', pct(Math.min(1, xb) - xa));
+          marcaU.setAttribute('data-dominio', tr.u.dominio || '');
+          var rot = 'Unidade ' + tr.u.n + ', ' + (tr.u.curto || tr.u.titulo) + ': ' + U.ano(tr.a) + (tr.b > tr.a ? ' a ' + (tr.b >= FIM ? 'hoje' : U.ano(tr.b)) : '');
+          marcaU.title = rot;
+          marcaU.querySelector('.rg-un-t').textContent = rot;
+          var ancEl = marcaU.querySelector('.rg-un-anc');
+          if (tr.anc != null) { ancEl.hidden = false; ancEl.style.setProperty('left', pct((t(tr.anc) - xa) / Math.max(0.0001, Math.min(1, xb) - xa))); } else ancEl.hidden = true;
+        } else marcaU.hidden = true;
       } catch (e) { /* a régua não derruba a página */ }
     }
 
@@ -244,8 +279,12 @@
     pegaA.addEventListener('keydown', tecla('a'));
     pegaB.addEventListener('keydown', tecla('b'));
 
+    var aoAcender = function (ev) { acesa = ev && ev.detail && ev.detail.unidade && porU[ev.detail.unidade] ? ev.detail.unidade : null; pinta(); };
+    var aoModo = function () { if (acesa) { acesa = null; pinta(); } };
     window.addEventListener('aprendiz:foco', pinta);
+    window.addEventListener('aprendiz:acende', aoAcender);
+    window.addEventListener('aprendiz:modo', aoModo);
     pinta();
-    return { parar: function () { window.removeEventListener('aprendiz:foco', pinta); } };
+    return { parar: function () { window.removeEventListener('aprendiz:foco', pinta); window.removeEventListener('aprendiz:acende', aoAcender); window.removeEventListener('aprendiz:modo', aoModo); } };
   }
 })();

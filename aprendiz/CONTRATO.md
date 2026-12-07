@@ -8,6 +8,7 @@ Escrito pela frente A em 06/12/2026. Vale para B (casca, trilha, unidade, guarda
 |---|---|
 | `aprendiz/aprendiz.css` (tokens, base, utilidades) | A (só F mexe depois) |
 | `aprendiz/css/b.css`, `aprendiz/css/c.css`, `aprendiz/css/d.css` | B, C, D (uma por frente; a casca carrega as três depois de `aprendiz.css`) |
+| `aprendiz/css/d2.css`, `d3.css`, `d4.css` (volta 2) | D2, D3, D4 (as cenas da volta 2; a casca, o banco de prova e o service worker carregam os três depois de `d.css`) |
 | `aprendiz/base.js` | A (só F mexe depois) |
 | `aprendiz.html`, `aprendiz/app.js`, `guarda.js`, `revisao.js`, `modos/trilha.js`, `unidade.js`, `casa.js`, `revisar.js`, `caderno.js`, `sobre.js` | B |
 | `modos/atlas.js`, `modos/brincar.js`, `pecas/mapa-mundo.js`, `pecas/linha-local.js`, `pecas/rede.js`, **`pecas/regua.js`** | C |
@@ -74,7 +75,7 @@ Forma: `#/<modo>[/<parte>...][?chave=valor&...]`. O `#` vence o que está guarda
 | `#/atlas` | `atlas` (C) | `v=tres|tempo|mapa|fios` (sem `v`: no computador `tres`, no celular o último usado), `fio=<id de fio pronto>` |
 | `#/u/<unidade>[/<sessão>]` | `unidade` (B) | |
 | `#/brincar` | `brincar` (C) | `j=acaso|dois|ano|surpresa|linha`, `a=`, `b=` (nós), `ano=`, `s=` (semente) |
-| `#/casa`, `#/revisar`, `#/caderno`, `#/sobre` | `casa`, `revisar`, `caderno`, `sobre` (B) | |
+| `#/casa`, `#/revisar`, `#/caderno`, `#/sobre` | `casa`, `revisar`, `caderno`, `sobre` (B) | `casa`: `item=<id>`; `caderno`: `s=notas|respostas|viagens|fios|progresso|guardar` |
 
 O foco vai na mesma consulta, em qualquer modo: `no=<id>`, `u=<id>`, `anos=<a>..<b>` (anos com sinal), `dom=<id>,<id>`. `lerRota` devolve `{ modo, partes, q, foco }`; `montaRota({modo, partes, q}, foco)` escreve.
 
@@ -91,6 +92,7 @@ Quem cuida do `#` é o `app.js` (B): ouve `hashchange`, chama `APRENDIZ.focar(ro
 | `aprendiz:dados` | `app.js` (B), quando o `atlas.json` chega | `{ atlas }` |
 | `aprendiz:guarda` | `guarda.js` (B) | `{ o_que }` |
 | `aprendiz:modo-registrado` | `APRENDIZ.modo` | `{ modo }` |
+| `aprendiz:acende` | `modos/trilha.js` (volta 2, F2), ao passar o ponteiro ou o foco numa unidade da Trilha | `{ unidade }` (id, ou `null` ao sair). A régua acende o trecho dessa unidade sem mudar o foco nem o `#`; sem ele, acende a `foco.unidade` (a unidade aberta). |
 
 ## 6. Elementos da casca (B cria; C e D usam)
 
@@ -165,6 +167,24 @@ Convenção que o gerador confere dentro de qualquer `args`: chave `fonte` ou `f
 | `rede` | várias (C) | `{ "no": id, "passos": 1 }` |
 | `regua` | casca (C) | `{}` (lê e muda `APRENDIZ.foco.anos`) |
 
+### Cenas da volta 2 (07/12/2026)
+
+As 17 cenas da volta 2 seguem as mesmas regras. A forma final dos args está no comentário do começo de cada `aprendiz/pecas/<cena>.js` e é conferida, nos args de verdade de cada unidade, por `scripts/aprendiz-cenas.mjs` (chamado pelo teste). Os exemplos de forma do banco de prova estão em `aprendiz/pecas/teste/banco2.js` (carregado antes de `banco.js`); com `?u=<unidade>`, o banco usa os args de verdade.
+
+| Cena | Unidade | Frente | CSS | Cena | Unidade | Frente | CSS |
+|---|---|---|---|---|---|---|---|
+| `porta-fechada` | U11 | D2 | d2 | `troca-1492` | U20 | D3 | d3 |
+| `regra-do-dia` | U12 | D2 | d2 | `claro-escuro` | U21 | D4 | d4 |
+| `livro-viaja` | U13 | D2 | d2 | `lampioes` | U22 | D3 | d3 |
+| `buda-muda` | U14 | D2 | d2 | `fazer-nacao` | U23 | D4 | d4 |
+| `tres-respostas` | U15 | D2 | d2 | `devorar` | U24 | D4 | d4 |
+| `o-que-depende` | U16 | D2 | d2 | `tres-roupas` | U25 | D4 | d4 |
+| `seita-a-imperio` | U17 | D3 | d3 | `exilios` | U26 | D4 | d4 |
+| `pedra-e-barro` | U18 | D3 | d3 | `roda` | U27 | D4 | d4 |
+| `prensa` | U19 | D3 | d3 | | | | |
+
+Item sem `fonte` não entra em nenhuma cena; o `guardado` da `porta-fechada` sem fonte é frase do próprio Aprendiz. Ao acrescentar uma cena: o nome em `base.json > cenas`, em `PECAS` do `sw.js` (com `VERSAO` nova), um exemplo marcado em `banco2.js` e a regra dos args em `scripts/aprendiz-cenas.mjs`.
+
 ## 9. Os dados gerados (`aprendiz/dados/`, leitura)
 
 - **`atlas.json`**: `v, versao, hoje, escala, dominios, eras, continentes, regioes, perguntas, tracos, tipos_conexao, bases_conexao, lentes, graus, tipos_afirmacao, tipos_no, tipos_sessao, jogos, tipos_cartao, vozes, cenas, pecas_genericas`, `trilha: { voltas }`, `unidades: [resumo]` e `nos: [nó]`. Cada nó é o da fonte mais `era`, `continente`, `xy: [x, y]` (0 a 1; x = `U.xTempo(inicio)`, y = raia do domínio na ordem de `dominios`, com sub-raias), `unidades: [ids]` (as que tocam o nó) e `n_conexoes`. Cada resumo de unidade: `id, n, volta, titulo, curto, pergunta, resumo, dominio, dominios2, estado ("pronta" | "rascunho" | "planejada"), curta, exemplo, revisao_externa, ancora {no, lugar, ano, quando_txt, lat, lon}, era, nos, sessoes [{id, tipo, titulo, minutos}], minutos, tem {filmes, livros, videos, imagens, lentes, cenas, pecas, jogos, cartoes, afirmacoes, graus}, n_conexoes, versao`. Unidade sem arquivo aparece como `planejada`, com os dados de `trilha.json`. A de exemplo aparece com `exemplo: true` (a trilha não a lista; quem lista unidades esconde as de exemplo, a não ser com `?exemplo=1` no endereço).
@@ -185,7 +205,7 @@ Ids sempre em `[a-z0-9-]`. Graus: `alta` (a fonte confirma; sem marca), `media` 
 
 **Abrir um nó (E)**: hoje se edita direto em `fonte/nos.json` (os remendos de `fonte/nos-abertos/` foram juntados lá pela F e a pasta saiu). Forma antiga do remendo, que o gerador ainda aceita: `fonte/nos-abertos/<grupo>.json` = `{ "v": 1, "nos": [{ "id": "platao", "estado": "aberto", "resumo": "...", "fontes": [...], "certeza": "media", "ressalva": "..." }] }`. Os campos do remendo substituem os do nó (o gerador aplica na hora; F junta em `nos.json` no fim). Nó que não existe: o remendo inteiro, com `"novo": true`. Um nó só pode ser remendado por um grupo.
 
-**`trilha.json`**: `voltas [{id, n, titulo, pergunta, aberta, unidades [ids], previstas [títulos]}]` e `unidades [{id, n, volta, titulo, curto, pergunta, dominio, dominios2, ancora (id de nó), curta?}]`. A U1 está como `arte` (com `fe` em `dominios2`) porque a lente da tradição "não se aplica" a ela; U3, U8 e U9 são `fe` e seguem a regra das lentes.
+**`trilha.json`**: `voltas [{id, n, titulo, pergunta, aberta, unidades [ids], previstas [títulos], nota?, jeitos? [{id, nome, texto, unidades [ids da própria volta]}]}]` (a volta 2 tem `nota`, a frase sobre a ordem de U13 a U17, e os oito `jeitos` de viajar, que a Trilha mostra na abertura da volta; o gerador confere) e `unidades [{id, n, volta, titulo, curto, pergunta, dominio, dominios2, ancora (id de nó), curta?}]`. A U1 está como `arte` (com `fe` em `dominios2`) porque a lente da tradição "não se aplica" a ela; U3, U8 e U9 são `fe` e seguem a regra das lentes.
 
 **Unidade (`fonte/u/<id>.json`)**:
 

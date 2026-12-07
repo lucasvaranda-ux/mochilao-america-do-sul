@@ -171,6 +171,19 @@
       if (My < my) vista.y = (MUNDO[1] + MUNDO[3]) / 2 - vh / 2; else vista.y = Math.max(my, Math.min(My, vista.y));
     }
     function tela(b) { return [(b[0] - vista.x) * vista.k, (b[1] - vista.y) * vista.k]; }
+    // o nó em foco fora do quadro (no celular o "mundo" é um recorte do Atlântico à Ásia ocidental): leva o quadro até ele,
+    // no mesmo zoom. Não mexe quando o nó já aparece.
+    function mostraNo(id) {
+      try {
+        var n = id && porId[id], b = n && base(n);
+        if (!b || !vista || !W) return false;
+        var t = tela(b), m = 28;
+        if (t[0] >= m && t[0] <= W - m && t[1] >= m && t[1] <= H - m) return false;
+        vista.x = b[0] - W / (2 * vista.k); vista.y = b[1] - H / (2 * vista.k);
+        limita();
+        return true;
+      } catch (e) { return false; }
+    }
     function deTela(x, y) { return [vista.x + x / vista.k, vista.y + y / vista.k]; }
 
     function criaSvg() {
@@ -354,9 +367,9 @@
           cand.forEach(function (c) {
             if (foco && c.off) return;
             var tam = c.forte ? 13 : 11.5, lw = largTexto(c.txt, tam), lh = tam + 2;
-            var ops = [[c.x + c.raio + 2, c.y - lh / 2, 'start'], [c.x - c.raio - 2 - lw, c.y - lh / 2, 'end'], [c.x - lw / 2, c.y - c.raio - lh, 'middle'], [c.x - lw / 2, c.y + c.raio, 'middle']];
+            var ops = [[c.x + c.raio + 3, c.y - lh / 2, 'start'], [c.x - c.raio - 3 - lw, c.y - lh / 2, 'end'], [c.x - lw / 2, c.y - c.raio - lh - 1, 'middle'], [c.x - lw / 2, c.y + c.raio + 1, 'middle']];
             for (var i = 0; i < ops.length; i++) {
-              var o = ops[i], bx = [o[0] - 2, o[1], o[0] + lw + 2, o[1] + lh];
+              var o = ops[i], bx = [o[0] - 4, o[1], o[0] + lw + 4, o[1] + lh];
               if (bx[0] < 2 || bx[2] > W - 2 || bx[1] < 2 || bx[3] > H - 2) continue;
               var bate = false;
               for (var k = 0; k < caixas.length && !bate; k++) { var q = caixas[k]; if (bx[0] < q[2] && bx[2] > q[0] && bx[1] < q[3] && bx[3] > q[1]) bate = true; }
@@ -590,12 +603,13 @@
       var bw = caixaInicial[2] - caixaInicial[0], bh = caixaInicial[3] - caixaInicial[1];
       H = typeof ctx.altura === 'function' ? Math.max(180, ctx.altura()) : Math.round(Math.max(200, Math.min(560, W * bh / bw)));
       criaSvg();
-      if (primeira || !vista || !mexeu) enquadraCaixa(caixaInicial); else limita();
+      if (primeira || !vista || !mexeu) { enquadraCaixa(caixaInicial); mostraNo(sel()); } else limita();
       desenha();
     });
     return {
       redesenha: agenda,
       realca: realca,
+      mostra: function (id) { if (mostraNo(id)) agenda(); },
       recorte: function (nome) { recorteAtual = nome; mexeu = false; caixaInicial = caixaRecorte(nome); if (W) { enquadraCaixa(caixaInicial); agenda(); } },
       enquadra: function (ids) {
         var c = caixaDosNos((ids || []).map(function (id) { return porId[id]; }).filter(Boolean));
@@ -607,7 +621,7 @@
         if (!W) return;
         H = typeof ctx.altura === 'function' ? Math.max(180, ctx.altura()) : H;
         criaSvg();
-        if (!mexeu) { caixaInicial = caixaRecorte(recorteAtual); enquadraCaixa(caixaInicial); } else limita();
+        if (!mexeu) { caixaInicial = caixaRecorte(recorteAtual); enquadraCaixa(caixaInicial); mostraNo(sel()); } else limita();
         desenha();
       },
       parar: function () { medidor.parar(); if (quadro) cancelAnimationFrame(quadro); }

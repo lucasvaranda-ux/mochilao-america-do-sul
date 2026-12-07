@@ -1,5 +1,6 @@
-// Aprendiz: Caderno (#/caderno[?s=notas|respostas|fios|progresso|guardar][&u=<unidade>]).
-// Tudo o que é da pessoa: notas por unidade, apostas e respostas, fios que ela ligou, o progresso,
+// Aprendiz: Caderno (#/caderno[?s=notas|respostas|viagens|fios|progresso|guardar][&u=<unidade>]).
+// Tudo o que é da pessoa: notas por unidade, apostas e respostas, as viagens (as respostas ao jogo "jv",
+// "O que viajou? Por onde? O que virou?", de cada unidade da volta 2, numa lista só), fios que ela ligou, o progresso,
 // e Guardar e levar (exportar em arquivo ou em texto, importar juntando ou substituindo, Desfazer).
 // Nada sai do aparelho. No computador: seções à esquerda, o texto no meio, guardar e levar à direita.
 (function () {
@@ -14,7 +15,7 @@
   function cada(l, fn) { (l || []).forEach(function (x, i) { try { fn(x, i); } catch (e) { if (window.console) console.warn('caderno: item', e); } }); }
   function dataBR(d) { return UI().dataBR ? UI().dataBR(d) : txt(d).slice(0, 10); }
 
-  var SECOES = [{ id: 'notas', rotulo: 'Notas' }, { id: 'respostas', rotulo: 'Apostas e respostas' }, { id: 'fios', rotulo: 'Seus fios' }, { id: 'progresso', rotulo: 'Progresso' }, { id: 'guardar', rotulo: 'Guardar e levar' }];
+  var SECOES = [{ id: 'notas', rotulo: 'Notas' }, { id: 'respostas', rotulo: 'Apostas e respostas' }, { id: 'viagens', rotulo: 'As viagens' }, { id: 'fios', rotulo: 'Seus fios' }, { id: 'progresso', rotulo: 'Progresso' }, { id: 'guardar', rotulo: 'Guardar e levar' }];
   var VIVO = { el: null, ctx: null, ouvinte: null, unidades: {} };
 
   function resumoU(id) { return ((VIVO.ctx && VIVO.ctx.atlas && VIVO.ctx.atlas.unidades) || []).filter(function (u) { return u.id === id; })[0] || null; }
@@ -41,6 +42,7 @@
       var d = (u.debates || []).filter(function (x) { return x.id === id; })[0];
       if (d) nome = resto.length ? 'Debate: ' + txt((d.depois || [])[+resto[0] - 1] || 'pergunta ' + resto[0]) : 'Debate: a sua posição';
     }
+    if (id === 'jv') nome = 'O que viajou? Por onde? O que virou?';
     if (id === 'lentes-ordem') nome = 'Ordem em que você virou as lentes';
     if (id === 'lentes-fala') nome = 'Lentes: qual explica mais?';
     if (resto[0] === 'depois') nome += ' (no fim da unidade)';
@@ -123,6 +125,35 @@
     }
     desenhaLista();
     carregaUnidades(us).then(desenhaLista);
+  }
+  // as voltas que têm o jogo "jv" (hoje, a 2): as unidades delas, na ordem da trilha
+  function unidadesViagem() {
+    var vs = (VIVO.ctx && VIVO.ctx.atlas && VIVO.ctx.atlas.trilha && VIVO.ctx.atlas.trilha.voltas) || [];
+    var v = vs.filter(function (x) { return x.id === 'v2'; })[0];
+    return v ? { v: v, us: v.unidades || [] } : { v: null, us: [] };
+  }
+  function contaViagens() {
+    var g = G(), uv = unidadesViagem();
+    return uv.us.filter(function (id) { return (g.resposta(id + '.jv') || '').trim(); }).length;
+  }
+  function secViagens(corpo) {
+    var g = G(), uv = unidadesViagem();
+    corpo.appendChild(h('h2', null, 'As viagens'));
+    corpo.appendChild(h('p', { class: 'pequeno fraco' }, 'A volta ' + (uv.v ? uv.v.n + ', ' + txt(uv.v.titulo) + ',' : '') + ' pergunta como as ideias viajam e mudam de roupa. A última tela de cada unidade pergunta: o que viajou? Por onde? O que virou? Aqui ficam as suas respostas, na ordem da trilha.'));
+    if (!uv.us.length) { corpo.appendChild(h('p', { class: 'fraco' }, 'Nenhuma volta com estas perguntas ainda.')); return; }
+    var n = contaViagens();
+    corpo.appendChild(h('p', { class: 'num' }, n + ' de ' + uv.us.length + ' respondidas.'));
+    var ol = h('ol', { class: 'jv-lista cd-viagens' });
+    cada(uv.us, function (id) {
+      var u = resumoU(id), r = (g.resposta(id + '.jv') || '').trim();
+      var ult = u && (u.sessoes || []).length ? u.sessoes[u.sessoes.length - 1].id : null;
+      var rr = g.cadernoTudo().respostas[id + '.jv'];
+      ol.appendChild(h('li', { class: 'jv-it' + (r ? '' : ' vazio'), 'data-dominio': u ? u.dominio : null },
+        h('p', { class: 'jv-u' }, u ? U.glifo(u.dominio) : null, ' ', h('a', { href: '#/u/' + id, 'data-ir': '#/u/' + id }, (u ? u.n + ' · ' + tituloU(id) : id))),
+        r ? h('p', { class: 'jv-r' }, r) : h('p', { class: 'pequeno fraco' }, 'Ainda em branco. ', ult ? h('a', { href: '#/u/' + id + '/' + ult, 'data-ir': '#/u/' + id + '/' + ult }, 'Responder na última sessão →') : null),
+        r && rr && rr.em ? h('p', { class: 'pequeno fraco' }, dataBR(rr.em)) : null));
+    });
+    corpo.appendChild(ol);
   }
   function secFios(corpo) {
     var g = G(), l = g.fiosMeus();
@@ -269,7 +300,7 @@
     var s = secaoAtual();
     var nav = h('nav', { class: 'cd-nav', 'aria-label': 'Partes do caderno' }, h('h1', null, 'Caderno'));
     var cad = g.cadernoTudo();
-    var conta = { notas: cad.notas.length, respostas: Object.keys(cad.apostas).length + Object.keys(cad.respostas).filter(function (k) { return !/\.lentes-ordem$/.test(k); }).length, fios: cad.fios_meus.length };
+    var conta = { notas: cad.notas.length, respostas: Object.keys(cad.apostas).length + Object.keys(cad.respostas).filter(function (k) { return !/\.lentes-ordem$/.test(k); }).length, viagens: contaViagens(), fios: cad.fios_meus.length };
     var ul = h('ul', { class: 'cd-secoes' });
     SECOES.forEach(function (x) {
       ul.appendChild(h('li', null, h('a', { href: '#/caderno?s=' + x.id, class: 'cd-s' + (x.id === s ? ' atual' : ''), 'aria-current': x.id === s ? 'page' : null, onclick: function (ev) { ev.preventDefault(); vai(x.id); } },
@@ -281,6 +312,7 @@
     try {
       if (s === 'notas') secNotas(corpo);
       else if (s === 'respostas') secRespostas(corpo);
+      else if (s === 'viagens') secViagens(corpo);
       else if (s === 'fios') secFios(corpo);
       else if (s === 'progresso') secProgresso(corpo);
       else painelGuardar(corpo);
