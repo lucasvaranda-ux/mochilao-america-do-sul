@@ -1,0 +1,171 @@
+{
+ "v": 1,
+ "lote": "g01eb",
+ "sobre": "Lote g01eb do G1: Delfos (lugar, molde povo), Dioniso, Hermes e Afrodite (deuses, molde deus, fé refeita).",
+ "pedidos": [
+  {
+   "tipo": "outro",
+   "texto": "O nome do lote, g01eb, veio da orquestração, mas scripts/aprendiz-verbete.mjs e scripts/aprendiz-v4-junta.mjs só aceitam uma letra depois do número (LOTE = /^g(\\d{2})[a-z]?(-[a-z0-9]+)*$/). Com o nome assim, o conferidor dá 42 erros, todos de nome de lote, e a junta pularia o lote. Com [a-z]{0,2} no lugar de [a-z]?, nas duas regras, o lote passa com zero erros e zero avisos no modo estrito. O mesmo vale para os outros lotes de duas letras (g03eb já está no rascunho)."
+  },
+  {
+   "tipo": "host",
+   "texto": "Hosts que fizeram falta e não abriram (proxy ou bloqueio do próprio site): www.cambridge.org (o livro de Stephanie Budin sobre a prostituição sagrada), odysseus.culture.gr e whc.unesco.org (Delfos hoje, na voz do Estado grego e da UNESCO), pubs.geoscienceworld.org e pubmed.ncbi.nlm.nih.gov, que pede verificação de robô (os artigos de De Boer, Hale e Spiller), www.britannica.com (403 do site), www.metmuseum.org (as páginas dos objetos; a API abriu), revistas.usp.br e repositorio.ufu.br (as Bacantes do Teatro Oficina), sites.utexas.edu, revistas.usal.es e riuma.uma.es (Dioniso nas tabuinhas micênicas: Palaima e Melena). Com eles, cinco afirmações media poderiam subir para alta."
+  }
+ ],
+ "nos": [
+  {
+   "novo": true,
+   "id": "delfos",
+   "titulo": "Delfos e o oráculo",
+   "curto": "Delfos",
+   "dominio": "arte",
+   "tipo": "lugar",
+   "inicio": -800,
+   "fim": 390,
+   "quando_txt": "santuário de c. 800 a.C. ao fim do século 4 d.C. (c. 390); ruínas e museu hoje",
+   "lugar": "Delfos, na encosta do monte Parnaso, na Fócida, Grécia",
+   "regiao": "europa-sul",
+   "lat": 38.4824,
+   "lon": 22.501,
+   "resumo": "Santuário de Apolo no monte Parnaso. Ali a Pítia respondia a cidades e reis, e na entrada do templo estava escrito: conhece-te a ti mesmo.",
+   "perguntas": [
+    "como-sei-que-sei",
+    "quem-sou-eu"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Estrabão, Geografia, livro 9, capítulo 3, seção 5, no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=9:chapter=3:section=5",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Pausânias, Descrição da Grécia, livro 10, capítulo 24, seção 1, tradução de W. H. S. Jones (1918), no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=10:chapter=24:section=1",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Delphi",
+     "url": "https://en.wikipedia.org/wiki/Delphi",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O começo, por volta de 800 a.C., e o fim do oráculo, no fim do século 4 d.C., são as datas dos manuais e da Wikipedia em inglês; as fontes dela não foram abertas. O ano 390 é aproximado."
+  },
+  {
+   "novo": true,
+   "id": "dioniso",
+   "titulo": "Dioniso (Baco)",
+   "curto": "Dioniso",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": -1200,
+   "fim": null,
+   "quando_txt": "do nome nas tabuinhas de Pilos (c. 1200 a.C.) ao fim do culto antigo; cultuado de novo nos séculos 20 e 21",
+   "lugar": "Grécia: Tebas, onde nasce pela tradição, e o teatro de Dioniso, em Atenas",
+   "regiao": "europa-sul",
+   "lat": 37.9703,
+   "lon": 23.7278,
+   "resumo": "Deus grego do vinho, do teatro e do transe. Filho de Zeus e da mortal Sêmele, chega a Tebas em As Bacantes como o deus que vem de fora. Em Roma, é Baco.",
+   "perguntas": [
+    "quem-sou-eu",
+    "o-que-e-belo"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Hesíodo, Teogonia, versos 938 a 962, tradução de H. G. Evelyn-White (1914), no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=938",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Eurípides, As Bacantes, tradução de T. A. Buckley (1850), no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0092:card=1",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Dionysus",
+     "url": "https://en.wikipedia.org/wiki/Dionysus",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data das tabuinhas de Pilos, séculos 13 ou 12 a.C., vem da Wikipedia em inglês; as publicações que ela cita não foram abertas. O ponto fica no teatro de Dioniso, em Atenas, junto do santuário mais antigo dele na cidade, segundo Pausânias."
+  },
+  {
+   "novo": true,
+   "id": "hermes",
+   "titulo": "Hermes (Mercúrio)",
+   "curto": "Hermes",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": -1200,
+   "fim": null,
+   "quando_txt": "do nome nas tabuinhas micênicas (c. 1200 a.C.) ao fim do culto antigo; cultuado de novo nos séculos 20 e 21",
+   "lugar": "Monte Cilene, na Arcádia, Grécia, onde nasce pela tradição",
+   "regiao": "europa-sul",
+   "lat": 37.9372,
+   "lon": 22.3953,
+   "resumo": "Deus grego das trocas e dos ladrões, arauto dos deuses e guia dos mortos. No dia em que nasce, inventa a lira e rouba o gado de Apolo. Em Roma, é Mercúrio.",
+   "perguntas": [
+    "o-que-acontece-quando-morro",
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Hino homérico 4, a Hermes, tradução de H. G. Evelyn-White (1914), no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=4",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Hermes",
+     "url": "https://en.wikipedia.org/wiki/Hermes",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O nome nas tabuinhas micênicas de Pilos, Tebas e Cnossos, por volta de 1200 a.C., vem da Wikipedia em inglês; as publicações que ela cita não foram abertas."
+  },
+  {
+   "novo": true,
+   "id": "afrodite",
+   "titulo": "Afrodite (Vênus)",
+   "curto": "Afrodite",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": -700,
+   "fim": null,
+   "quando_txt": "da Teogonia (c. 700 a.C.) ao fim do culto antigo; cultuada de novo nos séculos 20 e 21",
+   "lugar": "Pafos, na ilha de Chipre, onde ficava o santuário e o altar dela",
+   "regiao": "europa-sul",
+   "lat": 34.7065,
+   "lon": 32.5745,
+   "resumo": "Deusa grega do amor e do desejo. Na Teogonia, nasce da espuma do mar e vai a Chipre. Heródoto diz que o culto dela veio do Oriente. Em Roma, é Vênus, mãe de Eneias.",
+   "perguntas": [
+    "o-que-e-belo",
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Hesíodo, Teogonia, versos 173 a 206, tradução de H. G. Evelyn-White (1914), no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=173",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Homero, Odisseia, canto 8, versos 343 a 366, tradução de A. T. Murray, no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8:card=343",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data da Teogonia, por volta de 700 a.C., é a dos manuais; o Perseus não traz data. O ponto fica em Pafos, em Chipre, que a Odisseia e o Hino homérico a Afrodite dão como o lugar do santuário dela; a região é a da cultura do ponto, a Grécia."
+  }
+ ]
+}

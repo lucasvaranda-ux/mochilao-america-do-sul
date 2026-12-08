@@ -1,0 +1,606 @@
+{
+ "v": 1,
+ "no": "hammurabi",
+ "lote": "g05ea",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Código de Hamurabi",
+  "Codex Hammurabi",
+  "Code of Hammurabi",
+  "Leis de Hammurabi",
+  "Estela de Hammurabi",
+  "Hammurapi"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Código de Hammurabi é uma pedra negra mais alta que uma pessoa, coberta de leis em escrita cuneiforme. Foi gravada por volta de 1753 a.C., perto do fim do reinado de Hammurabi, rei de Babilônia. No alto, o rei aparece diante do deus Sol. Na escrita, diz que os deuses o chamaram para que o forte não oprimisse o fraco."
+     ],
+     "afirma": [
+      "f1",
+      "f6",
+      "f9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O rei chamado pelos deuses",
+     "texto": [
+      "A estela começa no tempo dos deuses. Anu e Bel deram a Marduk o domínio sobre os homens e tornaram famoso o nome de Babilônia. Então chamaram Hammurabi: para fazer a justiça reinar na terra, destruir o mau, impedir que o forte oprima o fraco e sair como o Sol sobre o povo de cabeça preta.",
+      "O rei se apresenta e lista as cidades de que cuidou, de Nippur a Eridu, e os templos que encheu de oferendas. Só depois vêm as leis."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Diante do juiz",
+     "texto": [
+      "As primeiras leis cuidam de quem acusa. Quem acusa alguém de crime de morte e não prova é morto. Quem acusa de feitiçaria e não prova manda o acusado ao rio: se o rio o levar, o acusador fica com a casa dele; se ele sair ileso, o acusador é morto e perde a casa para o acusado.",
+      "Nem o juiz escapa. Quem muda uma sentença já selada paga doze vezes a pena do caso e nunca mais senta entre os juízes."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O dique, a casa e o boi",
+     "texto": [
+      "Depois a lei entra no campo e na casa. Quem não reforça o seu dique e deixa a água levar a lavoura repõe o grão. Casamento sem contrato não faz da mulher uma esposa. A mulher casada pega com outro homem é jogada na água com ele, a não ser que o marido a poupe.",
+      "E há o boi. Se ele chifra e mata alguém na rua, não há pena. Mas se o dono foi avisado de que o boi chifrava e não o prendeu, paga meia mina de prata."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Olho por olho, mas não para todos",
+     "texto": [
+      "Quem destrói o olho de um homem tem o olho destruído; quem quebra o osso, tem o osso quebrado. Mas a pena muda com a vítima. Se o ferido é um muskenum, um homem livre e pobre, paga-se uma mina de prata. Se é escravo, paga-se ao dono metade do preço dele.",
+      "O construtor responde com o corpo. Se a casa que ele fez cai e mata o dono, ele é morto. Se mata o filho do dono, matam um filho dele."
+     ],
+     "afirma": [
+      "f4",
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O oprimido diante da estela",
+     "texto": [
+      "No fim, o rei fala de novo. Escreveu as suas palavras na estela e a pôs diante da sua imagem de rei da justiça, em Babilônia, para que o forte não oprima o fraco e se faça justiça ao órfão e à viúva.",
+      "E chama quem sofre: que o homem oprimido venha diante da imagem, leia a inscrição e ouça as palavras, e que a estela lhe mostre a sua causa. Aos reis do futuro, pede que não mudem as sentenças. A quem apagar o nome dele, deseja a ruína."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O rei chamado pelos deuses"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Diante do juiz"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O dique, a casa e o boi"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Olho por olho, mas não para todos"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O oprimido diante da estela"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros que descem pela estela, na ordem do texto: o prólogo, em que os deuses chamam o rei; as leis do julgamento; as do campo, da casa e do boi; as do olho por olho, que mudam com a classe da vítima; e o epílogo, em que o oprimido é chamado a ler a pedra."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Hammurabi",
+        "outros_nomes": [
+         "Hammurapi"
+        ],
+        "linha": "O rei de Babilônia que manda gravar a pedra e fala no começo e no fim dela.",
+        "no": "babilonia",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Shamash",
+        "outros_nomes": [
+         "o deus Sol"
+        ],
+        "linha": "O deus Sol, juiz do céu e da terra, que no relevo dá as leis ao rei.",
+        "afirma": "f6"
+       },
+       {
+        "nome": "Marduk",
+        "linha": "O deus de Babilônia, a quem Anu e Bel deram o domínio sobre os homens.",
+        "no": "enuma-elish",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Anu e Bel",
+        "linha": "Os grandes deuses que chamam Hammurabi para fazer a justiça reinar.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "O awilum",
+        "linha": "O homem de cima: dono de casa e de terras.",
+        "afirma": "f7"
+       },
+       {
+        "nome": "O muskenum",
+        "linha": "Livre e pobre, mas podia ter bens e escravos. Quem o fere paga em prata.",
+        "afirma": "f7"
+       },
+       {
+        "nome": "O wardum e a amtum",
+        "linha": "O escravo e a escrava. Quem os fere paga ao dono metade do preço.",
+        "afirma": "f7"
+       },
+       {
+        "nome": "O oprimido",
+        "linha": "Quem tem uma causa e é chamado a vir diante da imagem do rei e ler a pedra.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Shutruk-Nahhunte",
+        "outros_nomes": [
+         "Sutruk-Nahunte"
+        ],
+        "linha": "O rei de Elam que, para Scheil e Winckler, levou a pedra para Susa como despojo.",
+        "afirma": "f6"
+       },
+       {
+        "nome": "Jacques de Morgan",
+        "linha": "O chefe da missão francesa que achou a pedra em Susa, em 1901 e 1902.",
+        "afirma": "f6"
+       },
+       {
+        "nome": "Vincent Scheil",
+        "linha": "O padre e estudioso que publicou o texto em outubro de 1902.",
+        "afirma": "f8"
+       }
+      ]
+     },
+     "descricao": "Quem aparece na pedra e na história dela, um por linha: Hammurabi; Shamash; Marduk; Anu e Bel; O awilum, o homem de cima; O muskenum, livre e pobre; O wardum e a amtum, o escravo e a escrava; O oprimido, chamado a ler a pedra; Shutruk-Nahhunte; Jacques de Morgan; e Vincent Scheil."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Uma pedra para ler em voz alta",
+     "texto": [
+      "A pedra foi feita para ser lida diante da imagem do rei. Na frente, sob o relevo, ficaram 16 colunas de escrita; atrás, mais 28. Umas 700 linhas são do rei, que fala de si, dos deuses e das cidades e deixa bênçãos para quem respeitar a pedra e maldições para quem a estragar. O epílogo chama o oprimido a ler a inscrição.",
+      "Depois, os escribas a copiaram. Johns conta que ela virou livro de escola na Babilônia, dividida em uns doze capítulos, e que na Assíria era estudada como os julgamentos da justiça de Hammurabi."
+     ],
+     "afirma": [
+      "f12",
+      "f5",
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Cópias de barro e traduções",
+     "texto": [
+      "As leis existiam em muitas cópias: são conhecidos mais de 50 manuscritos, copiados por mais de mil anos. A pedra do Louvre é a mais famosa, mas perdeu cinco colunas, cortadas em Elam; Harper usou pedaços de cópias em tábuas para restaurar o texto em um ou dois lugares.",
+      "Na era moderna, o padre Vincent Scheil publicou o texto em francês em 1902. Em 1903 saiu a tradução inglesa de C. H. W. Johns, e em 1904 a de Robert Francis Harper, com o texto, a transcrição e a tradução."
+     ],
+     "afirma": [
+      "f9",
+      "f6",
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "De Sipar a Susa, de Susa a Paris",
+     "texto": [
+      "A pedra viajou mais que as leis. Johns acha provável que ela ficasse num templo de Sipar, perto de Babilônia. Séculos depois, um conquistador de Elam a levou como despojo para Susa, no atual Irã, e apagou cinco colunas, porque queria gravar ali o próprio nome. Para Scheil e Winckler, foi o rei Shutruk-Nahhunte.",
+      "Em 1901 e 1902, a missão francesa de Jacques de Morgan a achou em três pedaços na acrópole de Susa. Ela foi para Paris e hoje está no Louvre."
+     ],
+     "afirma": [
+      "f8",
+      "f6",
+      "f9"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "hammurabi",
+       "babilonia"
+      ],
+      "recorte": "crescente"
+     },
+     "descricao": "Um mapa do Crescente Fértil com Babilônia e Sipar, onde a pedra teria ficado. Dali ela foi levada para Susa, no atual Irã, e de Susa, depois de 1902, para Paris."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Escolas, reis e o Êxodo",
+     "texto": [
+      "Os escribas da Babilônia tiraram dela uma escola: copiavam as leis nas aulas. Os da Assíria tiraram um modelo de justiça de rei.",
+      "E Israel? O Êxodo também diz olho por olho, dente por dente, e tem uma lei do boi que chifra muito parecida. Se isso veio da pedra ou de uma tradição comum, se discute."
+     ],
+     "afirma": [
+      "f8",
+      "f11"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g05ea-hammurabi-exodo",
+      "c-v4-g05ea-hammurabi-assiria",
+      "c-v4-g05ea-hammurabi-decifracoes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "No Louvre",
+     "texto": [
+      "A pedra está no Louvre, em Paris, na sala 227 da ala Richelieu. Tem 2,25 metros: é mais alta que uma pessoa."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Lei ou monumento?",
+     "texto": [
+      "Era lei de verdade? Harper, em 1904, via na pedra as leis que já existiam, reunidas pelo rei. Muitos estudiosos de hoje notam que os juízes parecem não ter seguido o texto e que nenhum documento de tribunal o cita. Para eles, a pedra reúne sentenças exemplares e mostra o rei justo, mais do que manda nos juízes."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Moisés leu Hammurabi?",
+     "texto": [
+      "O Êxodo tem o olho por olho e o boi que chifra. David P. Wright defende que as leis do Êxodo dependem diretamente das de Hammurabi. O consenso dos estudiosos é que os dois textos bebem de tradições de direito em comum."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "No prólogo, Hammurabi diz que, quando Anu e Bel deram a Marduk o domínio sobre os homens e tornaram famoso o nome de Babilônia, chamaram a ele, Hammurabi, para fazer a justiça reinar na terra, destruir o mau e o perverso, impedir que o forte oprima o fraco, sair como o Sol sobre o povo de cabeça preta e iluminar a terra. Depois ele lista as cidades e os templos de que cuidou, de Nippur a Eridu.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "As primeiras leis tratam do julgamento. Quem acusa alguém de crime de morte e não prova é morto (lei 1). Quem acusa alguém de feitiçaria e não prova manda o acusado ao rio: se o rio o levar, o acusador fica com a casa dele; se ele sair ileso, o acusador é morto, e o acusado fica com a casa do acusador (lei 2). O juiz que muda uma sentença já assinada e selada paga doze vezes a pena do caso e perde para sempre o lugar entre os juízes (lei 5).",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Outras leis tratam do campo e da casa. Quem não reforça o seu dique e deixa a água levar a lavoura tem de repor o grão que estragou (lei 53). Casamento sem contrato não faz da mulher uma esposa (lei 128). A mulher casada pega com outro homem é amarrada com ele e jogada na água, a não ser que o marido a poupe, e o rei, o homem (lei 129). Se um boi chifra e mata alguém na rua, não há pena (lei 250); mas se o dono foi avisado de que o boi chifrava e não lhe protegeu os chifres nem o prendeu, paga meia mina de prata (lei 251).",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Quem destrói o olho de um homem tem o olho destruído; quem quebra o osso de um homem tem o osso quebrado (leis 196 e 197). Se o ferido é um homem livre de classe baixa, paga-se uma mina de prata; se é escravo de alguém, metade do preço dele (leis 198 e 199). Se uma casa mal construída cai e mata o dono, o construtor é morto; se mata o filho do dono, matam um filho do construtor (leis 229 e 230).",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "No epílogo, Hammurabi diz que escreveu as suas palavras na estela e a pôs diante da sua imagem de rei da justiça, em Babilônia, no Esagila, para que o forte não oprima o fraco e para fazer justiça ao órfão e à viúva. E chama: que o homem oprimido, que tem uma causa, venha diante da minha imagem, leia a inscrição, ouça as minhas palavras, e que a estela lhe mostre a sua causa. Pede aos reis do futuro que não mudem as suas sentenças e amaldiçoa quem apagar o seu nome.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Harper conta que a estela foi achada em dezembro de 1901 e janeiro de 1902, na acrópole de Susa, pela missão francesa dirigida por Jacques de Morgan: um bloco de diorito preto de quase oito pés de altura, quebrado em três pedaços fáceis de juntar. No alto, um relevo mostra o rei recebendo as leis do deus Sol. Cinco colunas da frente foram cortadas pelo conquistador elamita. Ele aceita a opinião de Scheil e Winckler de que a pedra foi levada como despojo para Susa pelo rei Shutruk-Nahhunte, por volta de 1100 a.C. pela data dele, e diz ter usado pedaços de cópias posteriores, em tábuas, para restaurar o texto em um ou dois lugares. A edição dele, de 1904, traz o texto copiado à mão, a transcrição e a tradução.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Harper explica as três classes da lei: o awilum, dono de casa e de terras, o homem de cima; o muskenum, homem livre e pobre, que ainda assim podia ter bens e escravos; e o wardum e a amtum, o escravo e a escrava.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Johns conta que, séculos depois, o código virou livro de estudo nas escolas da Babilônia, dividido em uns doze capítulos e chamado pelas primeiras palavras, e que na Assíria do século 7 a.C. era estudado como os julgamentos da justiça que Hammurabi, o grande rei, estabeleceu. Acha provável que um conquistador elamita tenha levado a pedra de um templo de Sipar e diz que foi esse conquistador quem apagou cinco colunas e repoliu a pedra, porque queria gravar ali o nome e os títulos dele. A estela, desenterrada em janeiro de 1902, já estava copiada, transcrita, traduzida e publicada pelo padre Vincent Scheil em outubro do mesmo ano, quando a assiriologia acabava de completar cem anos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "O código foi composto por volta de 1753 a.C., perto do fim do reinado de Hammurabi (c. 1792 a 1750 a.C.). A estela é de basalto e tem 2,25 metros. São conhecidos mais de 50 manuscritos com as leis: elas entraram no ensino dos escribas e foram copiadas por mais de mil anos, e o catálogo da biblioteca de Assurbanipal lista uma cópia. Hoje a estela está no Louvre, em Paris, na sala 227 da ala Richelieu.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos que ela cita não foram abertos. Harper e Johns, em 1903 e 1904, chamam a pedra de diorito; a Wikipedia diz basalto. As datas seguem a cronologia média.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "disputa",
+   "texto": "Se o código era lei de verdade, aplicada nos tribunais, se discute.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O lado de Harper foi lido na edição dele. O outro vem da Wikipedia em inglês; os estudos de Kraus, Roth e Bottéro não foram abertos.",
+   "de_quem": "Robert Francis Harper e estudiosos resumidos pela Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Para Harper, em 1904, Hammurabi codificou as leis que já existiam, para que o forte não oprimisse o fraco e se fizesse justiça ao órfão e à viúva.",
+     "de_quem": "Robert Francis Harper, The Code of Hammurabi (1904)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Muitos estudiosos de hoje notam que os juízes parecem não ter dado atenção ao texto e que nenhum documento legal da Mesopotâmia o cita. Leem nele um conjunto de sentenças exemplares, um saber sobre o direito, mais que uma lei a ser cumprida.",
+     "de_quem": "F. R. Kraus, Martha Roth, Jean Bottéro e outros, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "disputa",
+   "texto": "O Êxodo também diz olho por olho, dente por dente, e manda apedrejar o boi que chifra e mata; se o dono sabia que o boi chifrava e não o guardou, o dono também morre. Se essas leis vêm das de Hammurabi, se discute.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "O texto do Êxodo foi lido na tradução de Almeida. Os dois lados vêm da Wikipedia em inglês; o livro de David P. Wright e os estudos do consenso não foram abertos.",
+   "de_quem": "David P. Wright e o consenso dos estudiosos, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "David P. Wright defende que o Código da Aliança, as leis de Êxodo 20 a 23, depende direta e inteiramente das leis de Hammurabi.",
+     "de_quem": "David P. Wright, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "O consenso dos estudiosos é que as semelhanças vêm de tradições de direito em comum.",
+     "de_quem": "o consenso dos estudiosos, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Johns descreve a pedra: na frente, abaixo do relevo, 16 colunas com 1.114 linhas; atrás, 28 colunas com mais de 2.500 linhas. Umas 700 linhas são do próprio rei: os títulos, a glória, o cuidado com os súditos, a devoção aos deuses, as bênçãos a quem respeitar a estela e as maldições a quem a estragar ou tirar do lugar.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-hammurabi-c1",
+   "tipo": "pergunta",
+   "frente": "Para que, segundo o prólogo, os deuses chamaram Hammurabi?",
+   "verso": "Para fazer a justiça reinar na terra, destruir o mau e impedir que o forte oprima o fraco."
+  },
+  {
+   "id": "v-hammurabi-c2",
+   "tipo": "pergunta",
+   "frente": "Na lei 2, o que acontece com quem é acusado de feitiçaria?",
+   "verso": "Vai ao rio. Se o rio o levar, o acusador fica com a casa dele. Se sair ileso, o acusador é morto."
+  },
+  {
+   "id": "v-hammurabi-c3",
+   "tipo": "pergunta",
+   "frente": "Na pedra, olho por olho vale para todos?",
+   "verso": "Não. Se o ferido é um muskenum, paga-se uma mina de prata; se é escravo, paga-se ao dono metade do preço dele."
+  },
+  {
+   "id": "v-hammurabi-c4",
+   "tipo": "pergunta",
+   "frente": "O que o epílogo manda o homem oprimido fazer?",
+   "verso": "Vir diante da imagem do rei, ler a inscrição e ouvir as palavras dela, para entender a sua causa."
+  },
+  {
+   "id": "v-hammurabi-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g05ea-hammurabi-exodo"
+  },
+  {
+   "id": "v-hammurabi-c6",
+   "tipo": "onde",
+   "frente": "Em que cidade Johns acha que a pedra ficava, antes de ser levada para Susa?",
+   "no": "hammurabi"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Robert Francis Harper, The Code of Hammurabi (1904), no Internet Archive",
+    "url": "https://archive.org/details/codeofhammurabi00harp",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O texto inteiro, com o prólogo e o epílogo, a transcrição e a tradução inglesa lado a lado."
+  },
+  {
+   "site": {
+    "titulo": "C. H. W. Johns, The Oldest Code of Laws in the World (1903), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/17150",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A primeira tradução inglesa, feita meses depois da descoberta, com a introdução sobre a pedra."
+  },
+  {
+   "site": {
+    "titulo": "A Bíblia Sagrada, tradução de Almeida, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/62383",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Êxodo 21, para ler ao lado das leis do olho por olho e do boi que chifra."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Robert Francis Harper, The Code of Hammurabi, King of Babylon, about 2250 B.C., 2ª edição (Chicago, University of Chicago Press, 1904), introdução e tradução, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/codeofhammurabi00harp",
+   "autor": "Robert Francis Harper",
+   "ano": 1904,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "C. H. W. Johns, The Oldest Code of Laws in the World (Edimburgo, T. & T. Clark, 1903), introdução, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/17150",
+   "autor": "C. H. W. Johns",
+   "ano": 1903,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Code of Hammurabi",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida, edição revista e corrigida, Êxodo 21, 23 a 29, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sem_imagem": "A foto livre da pedra no Commons não pôde ser baixada nesta rodada: o servidor de arquivos respondeu 429 a cada tentativa, ao longo de mais de uma hora; fica o mapa.",
+ "sobre": "Para a costura: a foto escolhida é File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG, no Commons (autor Mbzt, CC BY 3.0, 1215 por 2000 px, face da frente da estela Sb 8 no Louvre). Ao baixar, salvar como img/i-v4-hammurabi-estela-640.webp e -1280.webp, criar a ficha i-v4-hammurabi-estela, tirar sem_imagem e pôr um bloco foto no fim de onde-ver e a img na primeira cena da peça cinco-cenas."
+}

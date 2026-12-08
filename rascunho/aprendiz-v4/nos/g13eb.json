@@ -1,0 +1,161 @@
+{
+ "v": 1,
+ "lote": "g13eb",
+ "sobre": "Lote g13eb do G13: Tupã, Curupira, Iara e o boto (deuses e seres, molde deus, fé viva) e Xamanismo da Amazônia (cosmovisão, fé viva).",
+ "pedidos": [
+  {
+   "tipo": "outro",
+   "texto": "O nome do lote, g13eb, veio da orquestração, mas scripts/aprendiz-verbete.mjs só aceita uma letra depois do número (LOTE = /^g(\\d{2})[a-z]?(-[a-z0-9]+)*$/). Com o nome assim, o conferidor só dá erros de nome de lote. Numa cópia do conferidor com [a-z]{0,2} (fora do repositório), o lote passa com zero erros e zero avisos no modo estrito. O mesmo pedido já está no lote g01eb."
+  },
+  {
+   "tipo": "host",
+   "texto": "Hosts que fizeram falta e não abriram daqui: pib.socioambiental.org e acervo.socioambiental.org (os povos guarani, yanomami e do rio Negro na voz do ISA), revistas.usp.br e bore.usp.br (Revista de Antropologia; a entrevista com João Paulo Lima Barreto, antropólogo tukano), revistapesquisa.fapesp.br (os kumuã do alto rio Negro), ea.fflch.usp.br (Enciclopédia de Antropologia), cop30.br e agenciabrasil.ebc.com.br (o Curupira mascote da COP30), www.iucnredlist.org (o boto-vermelho), www.imdb.com. O www.scielo.br passou a pedir verificação de robô no meio da pesquisa. O upload.wikimedia.org respondeu 429 às imagens do Commons (só a do boto baixou). Com eles, as afirmações media de Kopenawa, da COP30 e do boto subiriam para alta, e três verbetes ganhariam imagem."
+  },
+  {
+   "tipo": "outro",
+   "texto": "xamanismo-amazonico estava em america-sul em nos.json; a lista diz brasil, e o verbete se apoia em povos do lado brasileiro do alto rio Negro (desana, baniwa, yanomami). O remendo muda para brasil e o pino para São Gabriel da Cachoeira. O começo também muda, de -2000 (sem fonte) para 1542, o primeiro registro europeu.",
+   "ids": [
+    "xamanismo-amazonico"
+   ]
+  }
+ ],
+ "nos": [
+  {
+   "novo": true,
+   "id": "tupa",
+   "titulo": "Tupã",
+   "curto": "Tupã",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": 1549,
+   "fim": null,
+   "quando_txt": "nas cartas jesuítas desde 1549; nos textos dos mbyás guaranis recolhidos por León Cadogan (1959) e nas aldeias guaranis de hoje",
+   "lugar": "costa do Brasil, onde os jesuítas escreveram Tupane em 1549, e as terras guaranis do Sul e do Paraguai",
+   "regiao": "brasil",
+   "lat": -12.97,
+   "lon": -38.51,
+   "resumo": "Nome tupi e guarani do trovão, ou de quem troveja. Desde 1549, os jesuítas o usaram para dizer Deus. Para os mbyás guaranis, Tupã é um dos pais verdadeiros, dono do mar e do poente.",
+   "perguntas": [
+    "de-onde-veio-o-mundo",
+    "como-falar-do-indizivel"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Manuel da Nóbrega, Informação das terras do Brasil (1549), em Cartas do Brasil (1886), página 70",
+     "url": "https://archive.org/details/cartaaaapdrmnelnobrg",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "León Cadogan, Ayvu Rapyta: textos míticos de los Mbyá-Guaraní del Guairá (1959)",
+     "url": "https://archive.org/details/dyvu-rapyti-textos-miticos-de-los-mbya-guarani-dei-guaira-leon-cadogan-sao-paulo-brasil-1959",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O ano de 1549 e o texto de Nóbrega foram vistos; o lugar em que ele escreveu a carta, a Bahia, onde está o pino, não foi visto na edição aberta."
+  },
+  {
+   "novo": true,
+   "id": "curupira",
+   "titulo": "Curupira",
+   "curto": "Curupira",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": 1560,
+   "fim": null,
+   "quando_txt": "numa carta de Anchieta de 1560; contado até hoje",
+   "lugar": "São Vicente, no litoral de São Paulo, de onde Anchieta escreveu; e as matas do Brasil inteiro",
+   "regiao": "brasil",
+   "lat": -23.96,
+   "lon": -46.39,
+   "resumo": "Ser da mata, com os pés virados para trás, que protege as árvores e desencaminha quem as estraga. Anchieta já fala dos corupiras numa carta de 1560.",
+   "perguntas": [
+    "como-viver-junto",
+    "o-que-e-real"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "José de Anchieta, carta de São Vicente do último dia de maio de 1560, em Cartas, informações, fragmentos históricos e sermões (1933)",
+     "url": "https://archive.org/details/r-19794-v_0000_grav-569_t24-C-R0150",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "José Vieira Couto de Magalhães, O selvagem (1876), parte 2",
+     "url": "https://archive.org/details/DELTA54047FA",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "novo": true,
+   "id": "iara-boto",
+   "titulo": "Iara, a mãe d'água, e o boto",
+   "curto": "Iara e o boto",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": 1560,
+   "fim": null,
+   "quando_txt": "o igpupiára de Anchieta (1560) e o hipupiára de Gândavo (1576); o boto e a Iara, contados até hoje",
+   "lugar": "rios e lagos da Amazônia (o pino está em Ega, à beira do rio Tefé); no século 16, o litoral de São Vicente",
+   "regiao": "brasil",
+   "lat": -3.35,
+   "lon": -64.71,
+   "resumo": "Seres das águas que puxam gente para o fundo. Anchieta fala do igpupiára em 1560; na Amazônia, o boto vira moço nas festas e seduz as moças, e a Iara chama com a sua beleza.",
+   "perguntas": [
+    "o-que-e-real",
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "José de Anchieta, carta de São Vicente de 1560, em Cartas, informações, fragmentos históricos e sermões (1933), página 128",
+     "url": "https://archive.org/details/r-19794-v_0000_grav-569_t24-C-R0150",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Henry Walter Bates, The naturalist on the River Amazons (1863; reimpressão de 1892), página 309",
+     "url": "https://archive.org/details/naturalistonrive00bate_1",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "xamanismo-amazonico",
+   "estado": "aberto",
+   "regiao": "brasil",
+   "inicio": 1542,
+   "quando_txt": "os primeiros registros europeus são da viagem de Orellana (1542) e de Acuña (1641); vivo hoje",
+   "lugar": "alto rio Negro (São Gabriel da Cachoeira, Amazonas) e outros rios da Amazônia",
+   "lat": -0.13,
+   "lon": -67.09,
+   "resumo": "O pajé, ou xamã, cura, protege e conversa com os seres que os outros não veem. No alto rio Negro há o xamã-onça, que usa o paricá, e o rezador, que sabe os mitos.",
+   "perguntas": [
+    "o-que-e-real",
+    "como-viver-junto"
+   ],
+   "fontes": [
+    {
+     "titulo": "Luiza Garnelo e Dominique Buchillet, Taxonomias das doenças entre os índios Baniwa e Desana do alto rio Negro, Horizontes Antropológicos (2006)",
+     "url": "https://www.scielo.br/j/ha/a/hGjgbPtJ6F8Ypk9ktKDvm5Q/?lang=pt",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Cristóbal de Acuña (1641), em Expeditions into the valley of the Amazons (Hakluyt Society, 1859)",
+     "url": "https://archive.org/details/expeditionsintov00markrich",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O começo em 1542 é o do primeiro registro europeu (a viagem de Orellana, contada por Herrera e traduzida por Markham); a tradição é mais antiga, mas nenhuma data dela foi vista em fonte. O texto de Acuña foi lido na tradução inglesa."
+  }
+ ]
+}

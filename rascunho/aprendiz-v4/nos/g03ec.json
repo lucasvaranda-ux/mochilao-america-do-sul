@@ -1,0 +1,102 @@
+{
+  "v": 1,
+  "lote": "g03ec",
+  "sobre": "Lote g03ec do G3 (O Norte): os nós de Loki e de Cirilo e Metódio, os dois novos, com verbete completo.",
+  "nos": [
+    {
+      "novo": true,
+      "id": "loki",
+      "titulo": "Loki",
+      "curto": "Loki",
+      "dominio": "fe",
+      "tipo": "divindade",
+      "inicio": 900,
+      "fim": null,
+      "quando_txt": "do poema Haustlöng (c. 900) às Eddas (século 13); honrado de novo por alguns no paganismo germânico de hoje",
+      "lugar": "Islândia e Escandinávia; o pino em Reykholt, na Islândia, onde morou Snorri Sturluson, que reuniu a Edda em prosa",
+      "regiao": "europa-norte",
+      "lat": 64.665,
+      "lon": -21.291,
+      "resumo": "O trapaceiro dos deuses do Norte: filho de gigante, irmão de sangue de Odin. Ajuda e atrapalha os deuses, causa a morte de Balder e fica amarrado numa caverna até o fim do mundo.",
+      "perguntas": [
+        "por-que-existe-o-mal",
+        "como-viver-junto"
+      ],
+      "unidade": null,
+      "estado": "aberto",
+      "fontes": [
+        {
+          "titulo": "Snorri Sturluson, Edda em prosa, tradução inglesa de Rasmus B. Anderson (1880), no Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/18947",
+          "visto_em": "2026-12-08"
+        },
+        {
+          "titulo": "A Edda poética, tradução inglesa de Henry Adams Bellows (1923), no Project Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/73533",
+          "visto_em": "2026-12-08"
+        },
+        {
+          "titulo": "Anna Birgitta Rooth, Loki in Scandinavian Mythology (Lund, 1961), no Internet Archive",
+          "url": "https://archive.org/details/LokiInScandinavianMythology",
+          "visto_em": "2026-12-08"
+        }
+      ],
+      "certeza": "media",
+      "ressalva": "A data do Haustlöng, por volta de 900, é a dos manuais: Anderson diz que o autor, Thjodolf de Hvin, foi poeta da corte do rei Haroldo Cabelo Belo, e Rooth diz que o poema costuma ser datado dos séculos 9 ou 10. Loki não tem santuário conhecido; o pino fica no lugar de Snorri."
+    },
+    {
+      "novo": true,
+      "id": "cirilo-e-metodio",
+      "titulo": "Cirilo e Metódio e o alfabeto dos eslavos",
+      "curto": "Cirilo e Metódio",
+      "dominio": "letras",
+      "tipo": "evento",
+      "inicio": 863,
+      "fim": 885,
+      "quando_txt": "de 863, quando Rastislav pede mestres a Constantinopla, a 885, quando Metódio morre; as letras seguem na Bulgária",
+      "lugar": "Grande Morávia, hoje na República Tcheca e na Eslováquia; o pino em Velehrad, onde Metódio morreu segundo a tradição",
+      "regiao": "europa-norte",
+      "lat": 49.105,
+      "lon": 17.394,
+      "resumo": "Em 863, os irmãos Constantino (Cirilo) e Metódio levam à Morávia um alfabeto novo e o Evangelho em eslavo. Expulsos, os discípulos levam as letras à Bulgária, onde nasce o cirílico.",
+      "perguntas": [
+        "como-viver-junto"
+      ],
+      "unidade": null,
+      "estado": "aberto",
+      "fontes": [
+        {
+          "titulo": "George Ostrogorsky, The Byzantine Background of the Moravian Mission, Dumbarton Oaks Papers 19 (1965), no Internet Archive",
+          "url": "https://archive.org/details/DOP19_01_Ostrogorsky",
+          "visto_em": "2026-12-08"
+        },
+        {
+          "titulo": "George C. Soulis, The Legacy of Cyril and Methodius to the Southern Slavs, Dumbarton Oaks Papers 19 (1965), no Internet Archive",
+          "url": "https://archive.org/details/DOP19_02_Soulis",
+          "visto_em": "2026-12-08"
+        },
+        {
+          "titulo": "The Russian Primary Chronicle, tradução de Samuel H. Cross, Harvard Studies and Notes in Philology and Literature 12 (1930), no Internet Archive",
+          "url": "https://archive.org/details/doncarlosthemeha0000fred",
+          "visto_em": "2026-12-08"
+        }
+      ],
+      "certeza": "media",
+      "ressalva": "O ano de 863 é o que Ostrogorsky dá para o pedido de Rastislav; o monge Hrabar dá um ano que pode ser lido como 855 ou 863. Soulis põe a morte de Metódio em Velehrad, que é a tradição; o lugar exato da sede dele não foi conferido em fonte arqueológica."
+    }
+  ],
+  "pedidos": [
+    {
+      "tipo": "outro",
+      "texto": "O conferidor (LOTE em scripts/aprendiz-verbete.mjs) só aceita uma letra depois do número do grupo e recusa o nome deste lote, g03ec, que foi o nome dado pela tarefa. Os arquivos foram conferidos numa cópia do conferidor com a regra trocada para aceitar duas letras ([a-z]{0,2}), lendo a mesma pasta do rascunho. Pedimos que o conferidor aceite duas letras ou que a costura renomeie o lote.",
+      "ids": [
+        "loki",
+        "cirilo-e-metodio"
+      ]
+    },
+    {
+      "tipo": "host",
+      "texto": "Fizeram falta neste lote, todos barrados no proxy: names.ku.dk (o estudo da Universidade de Copenhague sobre nomes de lugar com Loki), thetroth.org (a voz de dentro do paganismo germânico sobre Loki), www.worldhistory.org, www.britannica.com (desafio do Cloudflare), www.vatican.va (Slavorum Apostoli e Egregiae virtutis), www.oca.org, natmus.dk e www.moesgaardmuseum.dk (a pedra de Snaptun), historicengland.org.uk (a cruz de Gosforth), repositorio.ufpb.br e periodicos.ufpb.br (os estudos brasileiros sobre Loki do NEVE), www.marvel.com e www.imdb.com. O upload.wikimedia.org respondeu 429 várias vezes; ver o campo sobre dos verbetes."
+    }
+  ]
+}

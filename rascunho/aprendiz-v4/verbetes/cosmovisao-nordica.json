@@ -1,0 +1,604 @@
+{
+ "v": 1,
+ "no": "cosmovisao-nordica",
+ "lote": "g03ea",
+ "molde": "cosmovisao",
+ "tamanho": "completo",
+ "fe_hoje": "refeita",
+ "nomes": [
+  "Mitologia nórdica",
+  "Religião nórdica antiga",
+  "Paganismo nórdico",
+  "Norse mythology",
+  "Norse religion",
+  "Yggdrasil",
+  "Nove mundos",
+  "Ásatrú",
+  "Forn siðr",
+  "Heathenry",
+  "Germanic paganism"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Nos poemas e nos livros do Norte, o mundo é uma árvore: o freixo Yggdrasil. Em volta dele há nove mundos, com os deuses no meio e os gigantes do lado de fora do muro. Era a fé do Norte antes de o cristianismo chegar, e a Islândia só a deixou por acordo, no ano 1000. Hoje é cultuada de novo, no Ásatrú."
+     ],
+     "afirma": [
+      "k1",
+      "k2",
+      "k4",
+      "k10",
+      "k12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-ve",
+   "titulo": "Como vê o mundo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A árvore do mundo",
+     "texto": [
+      "No centro de tudo há um freixo, Yggdrasil. É a maior e a melhor das árvores. Os galhos cobrem o mundo e passam do céu.",
+      "Três raízes o seguram. Uma fica no céu, entre os deuses, sobre o poço de Urd, onde eles se reúnem todo dia para julgar. Outra fica entre os gigantes de gelo, sobre o poço de Mímir, onde mora a sabedoria. A terceira desce até Niflheim, onde o dragão Nidhug rói a raiz por baixo. Um esquilo, Ratatosk, sobe e desce levando intrigas entre o dragão e a águia que mora no alto."
+     ],
+     "afirma": [
+      "k1"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "arvore",
+     "args": {
+      "titulo": "As três raízes de Yggdrasil, pela Edda em prosa",
+      "raiz": {
+       "nome": "Yggdrasil, o freixo do mundo",
+       "nota": "Os galhos cobrem o mundo e passam do céu.",
+       "filhos": [
+        {
+         "nome": "Raiz entre os ases, no céu",
+         "filhos": [
+          {
+           "nome": "o poço de Urd, onde os deuses julgam"
+          },
+          {
+           "nome": "as nornas Urd, Verdande e Skuld"
+          }
+         ]
+        },
+        {
+         "nome": "Raiz entre os gigantes de gelo",
+         "filhos": [
+          {
+           "nome": "o poço de Mímir, do saber"
+          }
+         ]
+        },
+        {
+         "nome": "Raiz sobre Niflheim",
+         "filhos": [
+          {
+           "nome": "Hvergelmir, onde o dragão Nidhug rói"
+          }
+         ]
+        }
+       ]
+      },
+      "fonte": "s1"
+     },
+     "descricao": "Uma árvore desenhada da raiz para os ramos: Yggdrasil e as suas três raízes. A primeira fica entre os ases, no céu, sobre o poço de Urd, onde os deuses julgam e moram as nornas Urd, Verdande e Skuld. A segunda fica entre os gigantes de gelo, sobre o poço de Mímir, do saber. A terceira desce a Niflheim, sobre Hvergelmir, onde o dragão Nidhug rói."
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Nove mundos",
+     "texto": [
+      "A vidente da Völuspá diz que conheceu nove mundos, os nove na árvore. O poema não diz quais são."
+     ],
+     "afirma": [
+      "k2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Um mundo cercado de gigantes",
+     "texto": [
+      "O mundo dos homens foi feito de um corpo. Os deuses mataram o gigante Ymir e fizeram o mundo com ele. A carne virou a terra, o sangue virou o mar, os ossos viraram rochas, e o crânio virou o céu, seguro por quatro anões nos quatro cantos.",
+      "A terra é redonda e cercada pelo mar. Na margem de fora vivem os gigantes. Contra eles os deuses ergueram um muro, Midgard, a morada do meio. Do céu à terra vai a ponte Bifrost, o arco-íris. Ela é forte, mas vai quebrar no último dia."
+     ],
+     "afirma": [
+      "k4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O que não morre",
+     "texto": [
+      "Nesse mundo, tudo morre: o gado, os parentes, a própria pessoa. O que fica é a fama. É o que dizem as palavras do Altíssimo, o Hávamál.",
+      "O destino de cada um é marcado pelas nornas, que vêm a cada criança que nasce."
+     ],
+     "afirma": [
+      "k5",
+      "k1"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "O gado morre, os parentes morrem, e a gente mesmo morre; uma coisa eu sei que nunca morre: a fama dos feitos de um morto.",
+     "obra": "Hávamál",
+     "onde": "estrofe 78 na numeração de Bellows",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa de Henry Adams Bellows",
+     "fonte": "s2"
+    }
+   ]
+  },
+  {
+   "id": "deuses-e-seres",
+   "titulo": "Deuses e seres",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Os ases e os vanes",
+     "texto": [
+      "Os deuses são doze, os ases. Odin é o mais alto e o mais velho, e os outros o servem como filhos a um pai. Frigg, a mulher dele, sabe o destino dos homens e não conta. Thor é o mais forte.",
+      "Há outro povo de deuses, os vanes. Njord, criado entre eles, veio aos ases como refém e fez a paz. Os filhos dele são Frey, que dá chuva, sol e colheita, e Freyja, a mais famosa das deusas, que divide com Odin os mortos em batalha."
+     ],
+     "afirma": [
+      "k6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Gigantes, dragões e nornas",
+     "texto": [
+      "Fora do muro estão os gigantes, os inimigos dos deuses. Debaixo da árvore há um dragão e mais serpentes do que se pode contar; no alto, uma águia. Entre os seres que marcam o destino estão as nornas."
+     ],
+     "afirma": [
+      "k4",
+      "k1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "historias",
+   "titulo": "Histórias",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "As grandes histórias deste mundo estão nas Eddas. Boa parte vem do livro de Snorri Sturluson, um islandês que viveu de 1178 a 1241. Ele conta tudo em perguntas e respostas. Conta como os deuses fizeram o mundo do corpo do gigante Ymir, quem são os doze ases e como a ponte do arco-íris vai quebrar no último combate."
+     ],
+     "afirma": [
+      "k4",
+      "k6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g03ea-eddas-cosmovisao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritos-e-festas",
+   "titulo": "Ritos e festas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Bosques, não paredes",
+     "texto": [
+      "O historiador romano Tácito escreveu sobre os povos germânicos. Diz que eles não fecham os deuses entre paredes nem lhes dão rosto humano. Consagram bosques e matas. O deus mais cultuado, que ele chama de Mercúrio, recebe em certos dias até vítimas humanas."
+     ],
+     "afirma": [
+      "k7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A festa de nove em nove anos",
+     "texto": [
+      "Muito depois, por volta de 1075, o cronista cristão Adam de Bremen descreve um templo em Uppsala, na Suécia. Era todo de ouro, com três estátuas: Thor no meio, Wotan e Frikko dos lados. A cada nove anos, a Suécia inteira se reunia ali. De cada espécie de animal macho se ofereciam nove, e os corpos ficavam pendurados no bosque junto ao templo. Ali havia também uma árvore enorme, sempre verde, e uma fonte."
+     ],
+     "afirma": [
+      "k8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "texto": [
+      "Hoje os deuses do Norte têm culto de novo. Na Islândia, a Ásatrúarfélagið foi fundada em 1972 e reconhecida como religião em 1973. Ela não tem dogma fixo, e os seus sacerdotes tendem a ver os deuses como forças da natureza. Um templo está sendo construído em Reykjavík.",
+      "Em 2014, a sociedade rejeitou o uso da fé para justificar ideias de supremacia. Fora da Islândia, o movimento se divide: de um lado, os que dizem que os deuses podem chamar qualquer pessoa; do outro, grupos que ligam a fé a uma raça."
+     ],
+     "afirma": [
+      "k12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontros",
+   "titulo": "Encontros com outras visões",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Uma ilha que vira cristã por acordo",
+     "texto": [
+      "No ano 1000, na assembleia da Islândia, cristãos e fiéis dos deuses antigos estavam a ponto de dividir a ilha em duas leis. O orador da lei, Thorgeir, ainda fiel aos deuses antigos, ficou um dia e uma noite deitado debaixo da coberta, calado. Depois disse que, se rompessem a lei, rompiam a paz.",
+      "Ficou decidido que todos seriam batizados. Mas quem quisesse podia sacrificar aos deuses antigos escondido, e só seria punido se houvesse testemunhas. Poucos invernos depois, nem isso se permitia."
+     ],
+     "afirma": [
+      "k10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Um enviado de Bagdá no Volga",
+     "texto": [
+      "Em 922, à beira do rio Volga, um enviado do califa de Bagdá, Ibn Fadlan, encontrou os rus, comerciantes que, em geral, se pensa que eram nórdicos. Ele descreveu o funeral de um chefe deles num barco, com sacrifício humano."
+     ],
+     "afirma": [
+      "k11"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g03ea-cosmovisao-ibn-fadlan",
+      "c-v4-g03ea-cosmovisao-catolicismo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Dá para confiar em Adam de Bremen?",
+     "texto": [
+      "Os ritos que se leram aqui foram descritos por gente de fora: um romano e um cronista cristão. O templo de Uppsala é o caso mais famoso. O próprio tradutor de Adam de Bremen chama a descrição de sem dúvida exagerada. Um historiador, Henrik Janson, chegou a ler o relato como sátira, e não como descrição; outro, Timothy Reuter, achou que isso vai longe demais."
+     ],
+     "afirma": [
+      "k9",
+      "k7",
+      "k8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Quais são os nove mundos?",
+     "texto": [
+      "Os nove mundos aparecem nos poemas, mas a Völuspá não diz quais são. As listas que se veem nos livros são propostas de estudiosos modernos. A de Henry Adams Bellows, por exemplo, avisa que o nono é incerto."
+     ],
+     "afirma": [
+      "k2",
+      "k3"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "k1",
+   "tipo": "tradicao",
+   "texto": "Na Edda em prosa, Yggdrasil é o maior e melhor de todos os freixos: os galhos se espalham sobre o mundo e passam do céu. Três raízes o sustentam. Uma fica entre os ases, no céu, sobre o poço sagrado de Urd, onde os deuses se reúnem todo dia para julgar. Outra fica entre os gigantes de gelo, onde antes era o abismo, e ali está o poço de Mímir, onde se escondem o saber e a sabedoria. A terceira desce a Niflheim, sobre Hvergelmir, onde o dragão Nidhug rói a raiz por baixo, e ali há mais serpentes do que se pode contar. No alto mora uma águia; o esquilo Ratatosk sobe e desce levando palavras de inveja entre a águia e Nidhug; quatro cervos comem as folhas. Junto ao poço moram três moças, Urd, Verdande e Skuld, as nornas, que dão forma à vida dos homens; outras nornas vêm a cada criança que nasce.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Snorri Sturluson, Edda em prosa, Gylfaginning, seções 15 e 16, na tradução inglesa de Rasmus B. Anderson (1880)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k2",
+   "tipo": "tradicao",
+   "texto": "No começo da Völuspá, a vidente diz que conheceu nove mundos, os nove na árvore, com raízes fortes debaixo da terra.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Völuspá, estrofe 2, na tradução inglesa de Henry Adams Bellows (1923)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k3",
+   "tipo": "leitura",
+   "texto": "Bellows, ao comentar a estrofe 2 da Völuspá, propõe quais seriam os nove mundos: o dos deuses (Asgard), o dos vanes (Vanaheim), o dos elfos (Alfheim), o dos homens (Midgard), o dos gigantes (Jotunheim), o do fogo (Muspellsheim), o dos elfos escuros (Svartalfaheim), o dos mortos (Niflheim) e, talvez, o dos anões; e avisa que o nono é incerto.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Henry Adams Bellows, nota à estrofe 2 da Völuspá (1923)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k4",
+   "tipo": "tradicao",
+   "texto": "Na Edda em prosa de Snorri Sturluson (1178 a 1241), os filhos de Bor levam o corpo do gigante Ymir para o meio do abismo e fazem dele o mundo: da carne, a terra; do sangue, o mar e os lagos; dos ossos, as rochas; do crânio, o céu, sustentado por quatro anões nos quatro cantos. A terra é redonda e cercada pelo mar fundo; na margem de fora vivem os gigantes, e contra eles os deuses ergueram um muro, feito das sobrancelhas de Ymir, chamado Midgard, a morada do meio. Do céu à terra vai a ponte Bifrost, que os homens chamam de arco-íris; ela é muito forte, mas vai quebrar quando os filhos de Muspel passarem para a batalha.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Snorri Sturluson, Edda em prosa, Gylfaginning, seções 8 e 13, na tradução inglesa de Rasmus B. Anderson (1880)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k5",
+   "tipo": "tradicao",
+   "texto": "No Hávamál, as palavras do Altíssimo, se diz: o gado morre, os parentes morrem, e a gente mesmo morre; mas um nome nobre nunca morre, se a pessoa ganhou boa fama. E logo depois: uma coisa eu sei que nunca morre, a fama dos feitos de um morto.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hávamál, estrofes 77 e 78, na tradução inglesa de Henry Adams Bellows (1923)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k6",
+   "tipo": "tradicao",
+   "texto": "Na Edda em prosa, escrita como um diálogo de perguntas e respostas, doze são os ases, os deuses. Odin é o mais alto e mais velho e governa tudo; os outros o servem como filhos a um pai. Frigg, a mulher dele, sabe o destino dos homens e não conta. Thor é o mais forte. Njord, criado entre os vanes, veio aos ases como refém e firmou a paz entre os dois povos de deuses; os filhos dele são Frey, que governa a chuva, o sol e as colheitas, e Freyja, a mais famosa das deusas, que fica com metade dos mortos em batalha; a outra metade é de Odin.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Snorri Sturluson, Edda em prosa, Gylfaginning, seções 20 a 24, na tradução inglesa de Rasmus B. Anderson (1880)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k7",
+   "tipo": "fato",
+   "texto": "Tácito escreve que o deus mais cultuado pelos germânicos é Mercúrio, a quem em certos dias oferecem até vítimas humanas; Hércules e Marte recebem oferendas mais lícitas. E diz que os germânicos não acham digno da grandeza dos deuses fechá-los entre paredes nem dar a eles rosto humano: consagram bosques e matas e dão nomes de deuses a esse mistério que só veem em espírito.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k8",
+   "tipo": "fato",
+   "texto": "Adam de Bremen, por volta de 1075, escreve que os suecos têm um templo famosíssimo chamado Uppsala, todo enfeitado de ouro, com as estátuas de três deuses: Thor, o mais poderoso, num trono no meio, e Wotan e Frikko dos lados. Há sacerdotes para cada deus. A cada nove anos, todas as províncias da Suécia se reúnem numa festa de que ninguém está dispensado: de todo ser vivo macho se oferecem nove cabeças, e os corpos ficam pendurados no bosque sagrado junto ao templo, onde cada árvore é tida por divina. Um cristão de 72 anos contou a ele que viu os corpos. Uma nota ao texto acrescenta que perto do templo há uma árvore enorme, sempre verde, e uma fonte onde se fazem sacrifícios.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k9",
+   "tipo": "disputa",
+   "texto": "Discute-se quanto se pode confiar no relato de Adam de Bremen sobre o templo de Uppsala.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Adam de Bremen, o tradutor Francis J. Tschan e o historiador Timothy Reuter",
+   "lados": [
+    {
+     "texto": "Adam escreve que soube dos sacrifícios por um cristão de 72 anos que viu os corpos pendurados, e diz que os cantos desses ritos são tantos e tão indecentes que é melhor calar.",
+     "de_quem": "Adam de Bremen, livro 4, capítulo 27",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Na nota da tradução, Francis J. Tschan chama a descrição do templo de sem dúvida exagerada e lembra que ela se parece com a de outro templo, o de Rethra, que Adam descreve antes.",
+     "de_quem": "Francis J. Tschan, nota 84 ao livro 4 (1959)",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Na introdução de 2002, Timothy Reuter conta que o historiador Henrik Janson leu o relato como uma sátira contra os adversários do arcebispo de Adam, e não como descrição; Reuter acha que isso provavelmente vai longe demais.",
+     "de_quem": "Timothy Reuter, introdução à edição de 2002",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k10",
+   "tipo": "fato",
+   "texto": "O Íslendingabók, de Ari, conta como a Islândia virou cristã no ano 1000. Na assembleia, cristãos e fiéis dos deuses antigos estavam a ponto de se separar. O orador da lei, Thorgeir, ainda fiel aos deuses antigos, ficou deitado um dia e uma noite debaixo da coberta, sem dizer palavra. No dia seguinte disse que, se rompessem a lei, rompiam também a paz. Ficou decidido: todos seriam cristãos e batizados; mas a exposição de crianças e o comer carne de cavalo continuavam como antes, e quem quisesse podia sacrificar escondido; se houvesse testemunhas, pegava a pena menor de exílio. Poucos invernos depois, também isso foi tirado.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k11",
+   "tipo": "fato",
+   "texto": "Em 921, uma embaixada do califa de Bagdá partiu para o rei dos búlgaros do Volga, com Ibn Fadlan como secretário; chegou em maio de 922. Ibn Fadlan descreveu os rus, comerciantes acampados à beira do rio, e, em detalhe, o funeral de um chefe deles: um enterro num barco, com sacrifício humano. Quem eram os rus não é certo, mas em geral se pensa em nórdicos.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa. O relato de Ibn Fadlan não foi aberto em tradução.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "k12",
+   "tipo": "fato",
+   "texto": "Na Islândia, a Ásatrúarfélagið, a sociedade dos que creem nos ases, foi fundada no primeiro dia do verão de 1972, numa reunião no Hótel Borg, em Reykjavík, e reconhecida pelo governo como religião em maio de 1973. Não tem dogma fixo; os sacerdotes principais tendem a ver os deuses como forças da natureza. Em 2014, a sociedade rejeitou o uso do Ásatrú para justificar ideias de supremacia, militarismo e sacrifício de animais. Tem um templo em construção em Öskjuhlíð, em Reykjavík. Fora da Islândia, o movimento, chamado em inglês de Heathenry, se divide entre os universalistas, para quem os deuses podem chamar qualquer pessoa, e os grupos que ligam a fé a uma raça.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa. A divisão entre universalistas e os grupos que ligam a fé a uma raça vem do verbete Heathenry (new religious movement), também da Wikipedia em inglês.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-cosmovisao-nordica-c1",
+   "tipo": "pergunta",
+   "frente": "Onde ficam as três raízes de Yggdrasil, segundo a Edda em prosa?",
+   "verso": "Uma no céu, entre os deuses, sobre o poço de Urd; uma entre os gigantes de gelo, sobre o poço de Mímir; e uma sobre Niflheim, onde o dragão Nidhug rói."
+  },
+  {
+   "id": "v-cosmovisao-nordica-c2",
+   "tipo": "pergunta",
+   "frente": "De que os deuses fizeram o céu, segundo Snorri?",
+   "verso": "Do crânio do gigante Ymir, seguro por quatro anões nos quatro cantos."
+  },
+  {
+   "id": "v-cosmovisao-nordica-c3",
+   "tipo": "pergunta",
+   "frente": "O que o Hávamál diz que nunca morre?",
+   "verso": "A fama dos feitos de um morto."
+  },
+  {
+   "id": "v-cosmovisao-nordica-c4",
+   "tipo": "pergunta",
+   "frente": "No acordo que tornou a Islândia cristã, no ano 1000, o que ainda se permitia aos fiéis dos deuses antigos?",
+   "verso": "Sacrificar escondido. Se houvesse testemunhas, a pena era um exílio menor. Poucos invernos depois, nem isso."
+  },
+  {
+   "id": "v-cosmovisao-nordica-c5",
+   "tipo": "onde",
+   "frente": "Onde Adam de Bremen põe o templo de ouro com Thor, Wotan e Frikko?",
+   "no": "cosmovisao-nordica"
+  },
+  {
+   "id": "v-cosmovisao-nordica-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g03ea-cosmovisao-ibn-fadlan"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Snorri Sturluson, Gylfaginning, na tradução inglesa de Rasmus B. Anderson (1880), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/18947",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O mundo inteiro em perguntas e respostas: a árvore, os deuses, o começo e o fim."
+  },
+  {
+   "site": {
+    "titulo": "Adam de Bremen, livro 4, capítulos 26 a 28, na tradução inglesa de Francis J. Tschan, no Internet Archive",
+    "url": "https://archive.org/details/historyofarchbis00adam_0",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O templo de Uppsala visto por um cronista cristão, com as notas que discutem o relato."
+  },
+  {
+   "site": {
+    "titulo": "Íslendingabók, capítulo 7, em Origines Islandicae (1905), no Internet Archive",
+    "url": "https://archive.org/details/originesislandic01gudb",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Como a Islândia decidiu virar cristã numa assembleia, no ano 1000."
+  },
+  {
+   "site": {
+    "titulo": "Tácito, Germânia, capítulo 9, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0083:chapter=9",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O que um historiador romano escreveu sobre os deuses e os bosques sagrados dos germânicos."
+  },
+  {
+   "livro": "l-v4-eddas-gaiman",
+   "por_que": "Os mitos recontados por um romancista, em português, do começo ao fim do mundo."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "o-que-acontece-quando-morro",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por quem pratica o Ásatrú hoje nem por um estudioso da religião nórdica antiga."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Snorri Sturluson, A Edda mais nova, ou Edda em prosa, tradução inglesa de Rasmus B. Anderson (1880), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/18947",
+   "autor": "Snorri Sturluson",
+   "ano": 1880,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "A Edda poética, tradução inglesa de Henry Adams Bellows (Nova York, American-Scandinavian Foundation, 1923), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/73533",
+   "autor": "poetas anônimos; tradução de Henry Adams Bellows",
+   "ano": 1923,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Adam de Bremen, História dos arcebispos de Hamburgo-Bremen, livro 4, capítulos 26 a 28, tradução inglesa de Francis J. Tschan (1959), na edição de 2002 com introdução de Timothy Reuter, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historyofarchbis00adam_0",
+   "autor": "Adam de Bremen",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Tácito, Germânia, capítulo 9, tradução inglesa de A. J. Church e W. J. Brodribb, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0083:chapter=9",
+   "autor": "Tácito",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Gudbrand Vigfusson e F. York Powell, Origines Islandicae, volume 1 (Oxford, 1905), com o Íslendingabók de Ari e o começo da saga de Eyrbyggja, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/originesislandic01gudb",
+   "autor": "Ari Thorgilsson e o autor da saga de Eyrbyggja; tradução de Vigfusson e York Powell",
+   "ano": 1905,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Ásatrúarfélagið",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/%C3%81satr%C3%BAarf%C3%A9lagi%C3%B0",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Ahmad ibn Fadlan",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Heathenry (new religious movement)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Heathenry_(new_religious_movement)",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sem_imagem": "O Commons respondeu 429 a três tentativas espaçadas de baixar a Yggdrasil do manuscrito islandês AM 738 4to (domínio público); a árvore desenhada pela peça fica no lugar.",
+ "sobre": "Imagem pronta para entrar quando o Commons deixar: File:AM_738_4to_Yggdrasill.png (manuscrito islandês do século 17, Instituto Árni Magnússon, domínio público). Sem voz conferida: o site da Ásatrúarfélagið (asatru.is) está fora da rede desta sessão. O ponto religiao-nordica-celta, que já existe como esqueleto em nos.json, cobre o mesmo chão: ver o pedido no nos/g03ea.json."
+}

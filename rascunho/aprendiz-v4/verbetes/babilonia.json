@@ -1,0 +1,576 @@
+{
+ "v": 1,
+ "no": "babilonia",
+ "lote": "g05ea",
+ "molde": "episodio",
+ "tamanho": "completo",
+ "nomes": [
+  "Babylon",
+  "Babel",
+  "Bab-ilim",
+  "Babil",
+  "Império Neobabilônico",
+  "Caldeus"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Babilônia é a cidade do Eufrates que Hammurabi fez capital de um reino, por volta de 1790 a.C., e que Nabucodonosor II reconstruiu em tijolos vidrados mais de mil anos depois. Os exércitos dela levaram o povo de Judá para o exílio. Em 539 a.C., abriu as portas a Ciro, o persa."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f8",
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os reis e os exilados",
+     "texto": [
+      "Hammurabi, o rei que diz ter sido chamado pelos deuses para fazer justiça. Nabopolassar, que livrou a cidade da Assíria, e o filho, Nabucodonosor II, que a reconstruiu.",
+      "Nabonido, o último rei, que viveu anos em Tema, longe da capital, enquanto o filho, Belsazar, governava. Ciro, o persa, que entrou na cidade. E o povo de Judá levado preso, que chorou junto aos rios de Babilônia."
+     ],
+     "afirma": [
+      "f2",
+      "f4",
+      "f10",
+      "f9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Por que subiu",
+     "texto": [
+      "Babilônia subiu com as conquistas de Hammurabi, que juntou as cidades do sul num reino só, governado dali. O prólogo do código explica isso pelos deuses: Anu e Bel deram a Marduk, o deus da cidade, o domínio sobre os homens e tornaram famoso o nome de Babilônia."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Por que caiu",
+     "texto": [
+      "No fim, Babilônia tinha um rei longe. Nabonido passou anos em Tema, e o filho, Belsazar, cuidava do governo e do exército. Quando Ciro venceu Belsazar perto de Ópis, Sipar caiu sem luta e, dois dias depois, a vanguarda persa entrou em Babilônia sem resistência."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Começo",
+     "texto": [
+      "Hammurabi faz de Babilônia a capital de um reino. Depois dele, o reino encolhe. Em 1595 a.C., pelo que se pensa, os hititas saqueiam a cidade, e os cassitas reinam ali por mais de quatro séculos. Depois vêm séculos sob a pressão da Assíria e de Elam."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Meio",
+     "texto": [
+      "A partir de 626 a.C., Nabopolassar livra Babilônia da Assíria e, com os medos, derruba o império assírio. O filho, Nabucodonosor II, reconstrói a cidade: a Porta de Ishtar, com touros e dragões, e a Via das Procissões, com cerca de 120 leões de tijolo vidrado.",
+      "Em 597 a.C., os exércitos dele tomam Jerusalém e prendem o rei. Anos depois, queimam o Templo e levam o povo para Babilônia."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Fim",
+     "texto": [
+      "Em 539 a.C., Ciro, o persa, vence o exército de Belsazar e entra em Babilônia. A cidade não some ali: segue viva sob os persas, os selêucidas e os partas. Mas o império que ela comandava acaba."
+     ],
+     "afirma": [
+      "f10",
+      "f11",
+      "f12"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": -1894,
+      "ate": -539,
+      "marcos": [
+       {
+        "ano": -1792,
+        "titulo": "Hammurabi sobe ao trono",
+        "afirma": "f1"
+       },
+       {
+        "ano": -1595,
+        "titulo": "Os hititas saqueiam Babilônia",
+        "afirma": "f3"
+       },
+       {
+        "ano": -1160,
+        "titulo": "Acaba o reinado dos cassitas",
+        "afirma": "f3"
+       },
+       {
+        "ano": -626,
+        "titulo": "Nabopolassar começa o novo império",
+        "afirma": "f4"
+       },
+       {
+        "ano": -604,
+        "titulo": "Nabucodonosor II sobe ao trono",
+        "afirma": "f4"
+       },
+       {
+        "ano": -597,
+        "data": "2 de Adar (16 de março)",
+        "titulo": "Jerusalém é tomada",
+        "afirma": "f7"
+       },
+       {
+        "ano": -539,
+        "titulo": "Ciro entra em Babilônia",
+        "afirma": "f10"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Os reis de Babilônia",
+        "afirma": [
+         "f2",
+         "f7",
+         "f10"
+        ]
+       },
+       {
+        "titulo": "Os exilados de Judá",
+        "afirma": [
+         "f8",
+         "f9"
+        ]
+       },
+       {
+        "titulo": "Os persas, um grego e o livro de Daniel",
+        "afirma": [
+         "f11"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1894 a 539 a.C., com sete marcos: Hammurabi sobe ao trono (c. 1792 a.C.); os hititas saqueiam a cidade (1595 a.C.); acaba o reinado dos cassitas (1160 a.C.); Nabopolassar começa o novo império (626 a.C.); Nabucodonosor II sobe ao trono (604 a.C.); Jerusalém é tomada (597 a.C.); Ciro entra em Babilônia (539 a.C.). Embaixo, os lados que contam: os reis de Babilônia, os exilados de Judá, e os persas, um grego e o livro de Daniel."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "A cidade contada e os tijolos",
+     "texto": [
+      "Ficou a Babilônia contada pelos outros. Heródoto a descreveu para os gregos: um quadrado com cem portas de bronze, o Eufrates no meio e uma torre de oito andares. Os exilados de Judá deixaram o Salmo 137: junto aos rios de Babilônia nos sentamos e choramos.",
+      "E ficaram os tijolos. Partes da Porta de Ishtar foram remontadas em Berlim, e as ruínas, no Iraque, são Patrimônio Mundial desde 2019."
+     ],
+     "afirma": [
+      "f6",
+      "f9",
+      "f12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g05ea-babilonia-herodoto",
+      "c-v4-g05ea-babilonia-judaismo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Jerusalém, dos dois lados",
+     "texto": [
+      "Os vencedores contam pouco. A crônica babilônica diz só que, no segundo dia do mês de Adar, o rei tomou a cidade de Judá e prendeu o rei dela.",
+      "Os vencidos contam muito. O livro dos Reis conta o Templo queimado e o povo levado. O Salmo 137 conta a saudade: como cantar a canção do Senhor em terra estranha?"
+     ],
+     "afirma": [
+      "f7",
+      "f8",
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A queda de Babilônia, em três vozes",
+     "texto": [
+      "Ciro conta a própria entrada como vontade de Marduk: o deus escolheu um rei justo, e ele entrou sem batalha. A crônica babilônica também fala de uma entrada sem resistência.",
+      "Heródoto, um grego, conta um truque: o rio desviado e a cidade surpreendida numa festa. O livro de Daniel conta um banquete, uma mão que escreve na parede e um rei morto naquela mesma noite."
+     ],
+     "afirma": [
+      "f11",
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "No Iraque, em Berlim e em outros museus",
+     "texto": [
+      "As ruínas ficam no Iraque e recebem visitas, quase todas de iraquianos. A reconstrução da Porta de Ishtar está no Museu de Pérgamo, em Berlim. Leões da Via das Procissões, como o da foto, estão em museus de vários países."
+     ],
+     "afirma": [
+      "f12",
+      "f5"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-babilonia-leao"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Hammurabi (reinou c. 1792 a 1750 a.C.) conquistou as cidades do sul da Mesopotâmia, de Ur a Sipar, e juntou todas num reino governado de Babilônia. Depois dele, o sul inteiro passou a se chamar Babilônia, e a cidade tomou o lugar de Nippur e de Eridu como centro religioso.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as datas seguem a cronologia média, e os estudos que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "No prólogo do código, Hammurabi conta que Anu e Bel deram a Marduk o domínio sobre os homens, pronunciaram o nome de Babilônia e a tornaram famosa entre as regiões do mundo; e então chamaram a ele, Hammurabi, para fazer a justiça reinar na terra e impedir que o forte oprima o fraco.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Em 1595 a.C., pelo que se pensa, o rei hitita Mursili I saqueou Babilônia. Vieram os cassitas, que reinaram por cerca de 435 anos, até 1160 a.C. Depois, a cidade passou séculos sob a pressão da Assíria e de Elam.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as datas seguem a cronologia média, e os estudos que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Nabopolassar livrou Babilônia da Assíria e, com os medos, destruiu o império assírio entre 626 e 609 a.C. O filho dele, Nabucodonosor II (604 a 561 a.C.), mandou reconstruir a cidade, o zigurate Etemenanki e a Porta de Ishtar, a mais importante das oito portas.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as datas seguem a cronologia média, e os estudos que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Robert Koldewey começou a escavar Babilônia em 26 de março de 1899. Achou a Via das Procissões de Marduk, entre muros de 7 metros de espessura enfeitados com leões de tijolo vidrado, uns 60 de cada lado, cerca de 120 ao todo, e a Porta de Ishtar, coberta de fileiras de touros e de sirrush, o dragão de Babilônia, animal de Marduk. Segundo ele, Nabucodonosor dedicou a rua e a porta a Marduk.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Heródoto descreve Babilônia como um quadrado numa grande planície, cercado por um fosso cheio de água e por muros de tijolo cozido assentado com betume, com cem portas de bronze; o Eufrates corre pelo meio. Numa metade fica o palácio do rei; na outra, o recinto sagrado de Zeus Belo, com uma torre maciça de oito andares, uma subida em espiral por fora e um santuário no alto. Do que conta sobre a estátua de ouro, ele avisa que não viu: repete o que disseram os caldeus.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "A crônica babilônica conta, sobre o sétimo ano de Nabucodonosor, que no segundo dia do mês de Adar ele conquistou a cidade de Judá e prendeu o rei. Esse dia cai em 16 de março de 597 a.C.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "A frase da crônica e a data vêm da Wikipedia em inglês, que não diz quem traduziu; a tábua está no Museu Britânico e não foi aberta.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "O segundo livro dos Reis conta que, no 19º ano de Nabucodonosor, Nebuzaradã, chefe da guarda, queimou a casa do Senhor, a casa do rei e todas as casas de Jerusalém; o exército derrubou os muros, e o resto do povo foi levado preso para Babilônia. Ficaram só alguns dos mais pobres, para cuidar das vinhas e dos campos.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "O Salmo 137 diz: junto aos rios de Babilônia nos sentamos e choramos, lembrando de Sião; nos salgueiros penduramos as harpas; os que nos levaram presos pediam uma canção de Sião; como cantaremos a canção do Senhor em terra estranha?",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Rogers resume a crônica de Nabonido: o último rei de Babilônia viveu anos em Tema, longe da capital, e deixou o governo e o exército com o filho, Belsazar. Em 539 a.C., Ciro venceu Belsazar perto de Ópis; Sipar foi tomada sem luta e, dois dias depois, a vanguarda de Ciro, com Ugbaru à frente, entrou em Babilônia sem resistência. Nabonido foi preso na cidade.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "disputa",
+   "texto": "A entrada de Ciro em Babilônia, em 539 a.C., é contada de jeitos diferentes pelo vencedor, por um grego e pelos judeus.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o Cilindro de Ciro, Heródoto e o livro de Daniel",
+   "lados": [
+    {
+     "texto": "No Cilindro de Ciro, Marduk, irritado com o rei de Babilônia, que tinha feito parar as oferendas e oprimido o povo, procura um príncipe justo, chama Ciro pelo nome e o leva a Babilônia como amigo. Ciro entra sem batalha, e o povo beija os pés dele.",
+     "de_quem": "Cilindro de Ciro, escrito em nome de Ciro, na tradução inglesa de R. W. Rogers (1912)",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Para Heródoto, Ciro desviou o rio para um lago, e os persas entraram pelo leito do Eufrates, com a água no meio da coxa. A cidade era tão grande que, no centro, o povo dançava numa festa e só soube tarde demais.",
+     "de_quem": "Heródoto, Histórias, livro 1, capítulo 191, na tradução inglesa de A. D. Godley",
+     "fonte": "s9"
+    },
+    {
+     "texto": "No livro de Daniel, o rei Belsazar dá um banquete e bebe nos vasos levados do Templo de Jerusalém; uma mão escreve na parede MENE, MENE, TEKEL, UFARSIM, e Daniel lê: o reino foi contado, pesado e achado em falta, e dado aos medos e aos persas. Naquela mesma noite, Belsazar é morto.",
+     "de_quem": "Daniel, capítulo 5, na tradução de João Ferreira de Almeida",
+     "fonte": "s5"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Depois de 539 a.C., Babilônia seguiu como cidade sob os persas, os selêucidas, os partas e outros; a última notícia de gente morando ali é do século 11 d.C. Partes da Porta de Ishtar foram levadas para Berlim e remontadas por Walter Andrae, e uma reconstrução da porta está no Museu de Pérgamo. Na guerra de 2003, uma base militar sobre as ruínas danificou o sítio. Em 2019, a UNESCO pôs Babilônia, no Iraque, na lista do Patrimônio Mundial; os visitantes são quase todos iraquianos.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as datas seguem a cronologia média, e os estudos que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-babilonia-c1",
+   "tipo": "pergunta",
+   "frente": "Quantos leões enfeitavam a Via das Procissões, pela conta de Koldewey?",
+   "verso": "Cerca de 120, uns 60 de cada lado, em tijolo vidrado.",
+   "img": "i-v4-babilonia-leao"
+  },
+  {
+   "id": "v-babilonia-c2",
+   "tipo": "pergunta",
+   "frente": "Que animais cobriam a Porta de Ishtar?",
+   "verso": "Fileiras de touros e de sirrush, o dragão de Babilônia, animal de Marduk."
+  },
+  {
+   "id": "v-babilonia-c3",
+   "tipo": "pergunta",
+   "frente": "O que dizem os exilados no Salmo 137?",
+   "verso": "Junto aos rios de Babilônia nos sentamos e choramos, lembrando de Sião. Como cantar a canção do Senhor em terra estranha?"
+  },
+  {
+   "id": "v-babilonia-c4",
+   "tipo": "pergunta",
+   "frente": "Como Heródoto diz que os persas entraram em Babilônia?",
+   "verso": "Pelo leito do Eufrates, que Ciro tinha desviado, enquanto o centro da cidade festejava."
+  },
+  {
+   "id": "v-babilonia-c5",
+   "tipo": "pergunta",
+   "frente": "E como o Cilindro de Ciro conta a mesma entrada?",
+   "verso": "Marduk escolheu Ciro e o levou à cidade como amigo, e ele entrou sem batalha."
+  },
+  {
+   "id": "v-babilonia-c6",
+   "tipo": "onde",
+   "frente": "Onde ficava Babilônia?",
+   "no": "babilonia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Heródoto, Histórias, livro 1, capítulos 178 a 191, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=178",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A Babilônia vista por um grego: os muros, a torre de oito andares e a entrada de Ciro pelo rio."
+  },
+  {
+   "site": {
+    "titulo": "Robert Koldewey, The Excavations at Babylon (1914), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/71398",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O relato de quem escavou a cidade, com os leões, os dragões e a Porta de Ishtar."
+  },
+  {
+   "site": {
+    "titulo": "R. W. Rogers, Cuneiform Parallels to the Old Testament (1912), no Internet Archive",
+    "url": "https://archive.org/details/cuneiformparalle00rogeuoft",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O Cilindro de Ciro e a crônica de Nabonido traduzidos, ao lado das passagens da Bíblia."
+  },
+  {
+   "site": {
+    "titulo": "A Bíblia Sagrada, tradução de Almeida, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/62383",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O Salmo 137, o capítulo 25 do segundo livro dos Reis e o capítulo 5 de Daniel, o banquete de Belsazar."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Wikipedia em inglês, verbete Babylon",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Babylon",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Robert Francis Harper, The Code of Hammurabi, King of Babylon (Chicago, 1904), prólogo, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/codeofhammurabi00harp",
+   "autor": "Robert Francis Harper",
+   "ano": 1904,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Robert Koldewey, The Excavations at Babylon, tradução de Agnes S. Johns (1914), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/71398",
+   "autor": "Robert Koldewey",
+   "ano": 1914,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Heródoto, Histórias, livro 1, capítulos 178 a 183, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=178",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida, edição revista e corrigida: 2 Reis 25, Salmo 137 e Daniel 5, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "R. W. Rogers, Cuneiform Parallels to the Old Testament (Nova York, 1912), páginas 380 a 384: o Cilindro de Ciro, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cuneiformparalle00rogeuoft",
+   "autor": "Robert William Rogers",
+   "ano": 1912,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "R. W. Rogers, Cuneiform Parallels to the Old Testament (Nova York, 1912), páginas 371 a 378: Nabonido e Ciro, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/cuneiformparalle00rogeuoft",
+   "autor": "Robert William Rogers",
+   "ano": 1912,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Siege of Jerusalem (597 BC)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(597_BC)",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Heródoto, Histórias, livro 1, capítulo 191, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=191",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-08"
+  }
+ ]
+}

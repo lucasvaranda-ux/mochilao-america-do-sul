@@ -1,0 +1,702 @@
+{
+ "v": 1,
+ "no": "prometeu",
+ "lote": "g01ec",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Prometheus",
+  "Προμηθεύς",
+  "Prometeo",
+  "Prométhée",
+  "Pandora",
+  "Prometeu Acorrentado",
+  "Prometheus Bound",
+  "o roubo do fogo"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Prometeu é o titã que engana Zeus, rouba o fogo num talo de funcho e o dá aos homens. Como preço, Zeus manda Pandora com o seu jarro de males e prende Prometeu num rochedo, onde uma águia lhe come o fígado, até Héracles matá-la."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O banquete de Mecona",
+     "texto": [
+      "Deuses e homens estão em disputa num lugar chamado Mecona. Prometeu, filho do titã Jápeto, corta um boi grande e faz duas porções para enganar Zeus. Numa, a carne e as vísceras gordas, escondidas debaixo do couro e do estômago do boi. Na outra, só os ossos brancos, cobertos de gordura brilhante.",
+      "Zeus vê o truque, mas pega a gordura branca e se enfurece ao achar os ossos. Por isso, diz o poema, os homens queimam ossos brancos para os deuses nos altares."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O fogo no talo de funcho",
+     "texto": [
+      "Zeus não esquece o truque e passa a negar aos homens o fogo. Prometeu o engana de novo: rouba o brilho do fogo e o leva escondido num talo oco de funcho.",
+      "Zeus, que troveja no alto, sente a mordida da raiva quando vê, de longe, a luz do fogo entre os homens."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Pandora e o jarro",
+     "texto": [
+      "Como preço do fogo, Zeus manda Hefesto misturar terra e água e moldar uma moça bela como as deusas. Atena a veste e lhe ensina a tecer, Afrodite lhe dá graça, e Hermes põe nela mentiras e palavras astutas. Ela se chama Pandora, porque todos os deuses lhe deram um presente.",
+      "Prometeu tinha avisado o irmão, Epimeteu, para nunca aceitar presente de Zeus. Epimeteu aceita. Pandora tira a tampa do grande jarro e espalha males e doenças entre os homens. Só a Esperança fica lá dentro, presa debaixo da borda."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A rocha e a águia",
+     "texto": [
+      "Zeus castiga Prometeu. Na Teogonia, prende-o com correntes que ninguém solta e manda uma águia de asas longas comer o fígado imortal dele. De noite, o fígado cresce de novo tudo o que a ave comeu de dia.",
+      "No Prometeu Acorrentado, o Poder e a Força levam o titã até a terra dos citas, no fim do mundo, e Hefesto, contra a vontade, o prega num rochedo alto."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Héracles mata a águia",
+     "texto": [
+      "Preso, Prometeu não se dobra. Na peça, diz que sabe de um casamento que um dia vai derrubar Zeus do trono.",
+      "Por fim, conta a Teogonia, Héracles, filho de Alcmena, mata a águia e livra o filho de Jápeto. Zeus deixa, porque quer que a glória do filho cresça, e põe de lado a raiva que tinha por Prometeu querer ser tão esperto quanto ele."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O banquete de Mecona"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O fogo no talo de funcho"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "Pandora e o jarro"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A rocha e a águia"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Héracles mata a águia",
+        "img": "i-v4-prometeu-espelho-etrusco"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem da história: o banquete de Mecona, em que Prometeu engana Zeus com os ossos; o fogo roubado no talo de funcho; Pandora e o jarro; Prometeu preso no rochedo, com a águia; e Héracles, que mata a águia e o liberta."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Prometeu",
+        "outros_nomes": [
+         "Prometheus"
+        ],
+        "linha": "Filho do titã Jápeto, muito esperto. Quer dar aos homens o que Zeus lhes nega.",
+        "no": "prometeu",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Epimeteu",
+        "linha": "Irmão de Prometeu, distraído. Esquece o aviso de nunca aceitar presente de Zeus.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Zeus",
+        "linha": "Rei dos deuses. Percebe os truques, esconde o fogo e quer castigar quem o roubou.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Pandora",
+        "linha": "Moça moldada de terra e água como preço do fogo, com um presente de cada deus.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Hefesto",
+        "linha": "Deus ferreiro. Molda Pandora e, contra a vontade, obedece às ordens de Zeus.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Atena",
+        "linha": "Veste Pandora. No Protágoras, guarda com Hefesto a sabedoria das artes.",
+        "afirma": "f7"
+       },
+       {
+        "nome": "Hermes",
+        "linha": "Mensageiro de Zeus. Põe mentiras em Pandora e a leva até Epimeteu.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Poder e Força",
+        "outros_nomes": [
+         "Kratos",
+         "Bia"
+        ],
+        "linha": "Servos de Zeus que levam Prometeu até o fim do mundo.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "A águia",
+        "linha": "Ave de asas longas que Zeus manda até o rochedo.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Héracles",
+        "linha": "Filho de Zeus e de Alcmena. Zeus quer que a glória dele cresça.",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Dez personagens, um por linha. Prometeu, filho de Jápeto, engana Zeus. Epimeteu, o irmão, aceita o presente proibido. Zeus esconde o fogo. Pandora vem como preço do fogo. Hefesto a molda. Atena a veste. Hermes a leva. Poder e Força conduzem o preso. A águia é mandada ao rochedo. Héracles é o filho que Zeus quer glorioso."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Dois poemas e uma peça",
+     "texto": [
+      "A história mais antiga de Prometeu está em dois poemas de Hesíodo. A Teogonia conta o banquete, o roubo e o castigo. Os Trabalhos e Dias contam Pandora e o jarro.",
+      "Depois a história subiu ao palco. O Prometeu Acorrentado, peça atribuída a Ésquilo, mostra o titã pregado num rochedo, dizendo o que deu aos homens."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "A corrida das tochas",
+     "texto": [
+      "Prometeu também tinha altar em Atenas. Pausânias conta que, na Academia, havia um altar dele, e que dali se corria até a cidade levando tochas acesas.",
+      "Ganhava quem chegasse com a tocha ainda acesa. Se a do primeiro apagasse, a vitória passava ao segundo; se todas apagassem, ninguém vencia."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Ésquilo: todas as artes",
+     "texto": [
+      "No Prometeu Acorrentado, o fogo é só parte do presente. Prometeu diz que fez os homens pararem de prever a hora da morte, pondo neles esperanças cegas.",
+      "E que lhes ensinou a ler o nascer das estrelas, os números, as letras, a domar os animais, a navegar, os remédios e a adivinhação. Toda arte humana, diz ele, vem de Prometeu."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Platão: o fogo não basta",
+     "texto": [
+      "No Protágoras, de Platão, a história muda de sentido. Epimeteu reparte as qualidades entre os seres vivos e gasta tudo com os animais. O homem fica nu, descalço e sem armas. Prometeu, sem saída, rouba de Hefesto e de Atena a sabedoria das artes, junto com o fogo.",
+      "Mas viver junto na cidade os homens ainda não sabem, e se fazem mal uns aos outros. Então Zeus manda Hermes dar a todos, e não só a alguns, o respeito e a justiça."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Shelley: sem reconciliação",
+     "texto": [
+      "O poeta inglês Percy Bysshe Shelley escreveu um Prometeu Desacorrentado. No prefácio, conta que a peça perdida de Ésquilo com esse nome terminava com Júpiter e Prometeu reconciliados.",
+      "Shelley não quis esse fim, que achou fraco: reconciliar o campeão com o opressor da humanidade. Para ele, Prometeu lembra Satanás, mas é mais poético, porque está livre de ambição, de inveja e de vingança."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Do Cáucaso até a Índia",
+     "texto": [
+      "A tradição punha Prometeu acorrentado no Cáucaso, as montanhas acima da Cólquida e do mar Negro, as mais distantes a leste que os escritores daquele tempo conheciam.",
+      "Estrabão conta que, depois, quem queria agradar a Alexandre levou o nome Cáucaso para as montanhas da Índia, e com o nome levou a história de Prometeu preso. Estrabão desconfiava: dizia que esses escritores gostavam mais de bajular que da verdade."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "prometeu",
+       "amirani-prometeu",
+       "maui"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa-múndi com três pontos: Prometeu, na Grécia de Hesíodo; Amirani, o herói acorrentado das histórias do Cáucaso; e Maui, que também consegue o fogo com astúcia, no outro lado do mundo, na Polinésia."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Etruscos, romanos e românticos",
+     "texto": [
+      "Os etruscos também conheciam a história: num espelho etrusco de bronze, o Metropolitan Museum marca uma cena com Prometeu, Héracles e Minerva.",
+      "Em Roma, Ovídio contou que Prometeu misturou terra nova com água e fez o homem à imagem dos deuses, de rosto erguido para o céu. E os românticos ingleses fizeram dele o campeão da humanidade contra o opressor."
+     ],
+     "afirma": [
+      "f12",
+      "f8",
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-prometeu-espelho-etrusco"
+    },
+    {
+     "t": "texto",
+     "id": "b14",
+     "texto": [
+      "O espelho etrusco está no Metropolitan Museum of Art, em Nova York. É de bronze, do começo do século 3 a.C., e a ficha do museu marca na cena Prometeu, Héracles e Minerva."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-prometeu-fogo-olimpo"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Quem escreveu o Prometeu Acorrentado?",
+     "texto": [
+      "A peça que mais fez Prometeu famoso pode não ser de Ésquilo. Na Antiguidade, ninguém duvidava. Desde o século 19 surgiram dúvidas, e em 1977 Oliver Taplin e Mark Griffith as reforçaram, olhando a língua, a métrica e o jeito de pôr a peça em cena. M. L. West chegou a pensar num filho de Ésquilo, Eufórion. Até hoje não há acordo."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "Criador ou benfeitor?",
+     "texto": [
+      "Prometeu fez os homens, ou só os ajudou? Nas versões mais antigas, de Hesíodo e do Prometeu Acorrentado, ele só os ajuda, observa James Frazer.",
+      "Na Biblioteca atribuída a Apolodoro, Prometeu molda os homens com água e terra. E Ovídio, nas Metamorfoses, deixa a pergunta no ar: o homem veio de uma semente divina, ou foi Prometeu quem o moldou?"
+     ],
+     "afirma": [
+      "f8"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na Teogonia, quando deuses e homens estavam em disputa em Mecona, Prometeu, filho de Jápeto, corta um grande boi e reparte as porções para enganar Zeus: para os homens, a carne e as vísceras gordas escondidas no couro e cobertas pelo estômago do boi; para Zeus, os ossos brancos enfeitados com gordura brilhante. Zeus percebe o truque, pega a gordura branca e se enfurece ao ver os ossos; por isso, diz o poema, os homens queimam ossos brancos para os deuses nos altares.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 507 a 557, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Desde então Zeus, lembrando o truque, não dá mais aos homens o poder do fogo incansável. Mas o filho de Jápeto o engana e rouba o brilho do fogo num talo oco de funcho, e Zeus, que troveja no alto, sente a raiva quando vê a luz do fogo entre os homens.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 561 a 569, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Nos Trabalhos e Dias, como preço do fogo, Zeus manda Hefesto misturar terra e água e moldar uma moça bela como as deusas; Atena a veste e lhe ensina a tecer, Afrodite lhe dá graça, e Hermes põe nela mentiras e palavras astutas. Ela se chama Pandora, porque todos os deuses do Olimpo lhe deram um presente. Hermes a leva a Epimeteu, que esquece o aviso de Prometeu de nunca aceitar presente de Zeus. A mulher tira a tampa do grande jarro e espalha males e doenças entre os homens, que antes viviam sem eles; só a Esperança fica lá dentro, debaixo da borda.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Trabalhos e Dias, versos 42 a 105, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na Teogonia, Zeus prende Prometeu com correntes que não se soltam, atravessa-o com uma estaca e manda uma águia de asas longas, que come o fígado imortal dele; de noite o fígado cresce de novo tudo o que a ave comeu de dia. Héracles, filho de Alcmena, mata a ave e livra o filho de Jápeto, não sem a vontade de Zeus, que quer aumentar a glória do filho; e Zeus deixa de lado a raiva que tinha porque Prometeu quis igualar-se a ele em esperteza.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 521 a 534, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No Prometeu Acorrentado, o Poder e a Força levam Prometeu à terra dos citas, no limite do mundo, e Hefesto, contra a vontade, o prega num rochedo alto. O titã diz que deu o fogo aos mortais e, antes, fez com que deixassem de prever a hora da morte, pondo neles esperanças cegas; que lhes ensinou a ler o nascer e o pôr das estrelas, os números, as letras, a domar os animais, os navios, os remédios e a adivinhação, e que toda arte humana vem de Prometeu. Diz também que sabe de um casamento que um dia vai derrubar Zeus do trono.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Prometeu Acorrentado, peça atribuída a Ésquilo, versos 1 a 35, 248 a 256, 442 a 506 e 907 a 927, na tradução inglesa de H. W. Smyth",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Pausânias conta que na Academia, em Atenas, há um altar de Prometeu, e que dali se corre até a cidade levando tochas acesas: ganha quem chega com a tocha ainda acesa; se a tocha do primeiro se apaga, a vitória passa ao segundo, e se todas se apagam, ninguém vence.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "tradicao",
+   "texto": "No Protágoras, de Platão, o sofista conta que, quando os deuses moldaram os seres vivos dentro da terra, Epimeteu pediu para repartir as qualidades e gastou tudo com os animais, deixando o homem nu, descalço, sem cama e sem armas. Prometeu, sem saída, roubou de Hefesto e de Atena a sabedoria das artes junto com o fogo e a deu ao homem. Mas a arte de viver na cidade estava com Zeus; como os homens se faziam mal uns aos outros e se espalhavam de novo, Zeus mandou Hermes levar a todos, e não só a alguns, o respeito e a justiça.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Platão, Protágoras, 320c a 322d, o mito contado por Protágoras, na tradução inglesa de W. R. M. Lamb",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "disputa",
+   "texto": "Prometeu fez os homens ou só os ajudou? As versões não batem.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo e o Prometeu Acorrentado, a Biblioteca atribuída a Apolodoro e as Metamorfoses de Ovídio, com a nota de James Frazer",
+   "lados": [
+    {
+     "texto": "Nas versões mais antigas, de Hesíodo e do Prometeu Acorrentado, Prometeu aparece só como benfeitor dos homens, e não como quem os fez, observa James Frazer.",
+     "de_quem": "James G. Frazer, nota à tradução da Biblioteca de Apolodoro (1921)",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Na Biblioteca atribuída a Apolodoro, Prometeu molda os homens com água e terra e lhes dá o fogo escondido num talo de funcho; Zeus manda Hefesto pregá-lo no monte Cáucaso, onde uma águia lhe come o fígado até Héracles o libertar.",
+     "de_quem": "Apolodoro, Biblioteca, livro 1, capítulo 7, seção 1",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Nas Metamorfoses, Ovídio pergunta se o homem veio de uma semente divina ou se Prometeu misturou terra nova com água e o fez à imagem dos deuses, de rosto erguido para o céu.",
+     "de_quem": "Ovídio, Metamorfoses, livro 1, na tradução inglesa de Brookes More",
+     "fonte": "s7"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Estrabão conta que os escritores que queriam agradar a Alexandre levaram o nome Cáucaso, que os gregos davam às montanhas acima da Cólquida e do mar Negro, para as montanhas da Índia, e com ele a história de Prometeu acorrentado, porque a tradição o punha preso no Cáucaso, no fim da terra, e essas eram as montanhas mais a leste que os escritores daquele tempo conheciam. Estrabão os chama de gente que gostava mais de bajular que da verdade.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "No prefácio do Prometeu Desacorrentado, Percy Bysshe Shelley diz que o Prometeu Desacorrentado de Ésquilo, peça perdida, supunha a reconciliação de Júpiter com a vítima e que ele não quis um fim tão fraco: reconciliar o campeão com o opressor da humanidade. Diz ainda que o único ser imaginado parecido com Prometeu é Satanás, e que Prometeu é mais poético, porque é livre de ambição, de inveja, de vingança e do desejo de se engrandecer.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "disputa",
+   "texto": "Quem escreveu o Prometeu Acorrentado é uma pergunta sem resposta certa.",
+   "fonte": "s10",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos de Griffith, Taplin e West que ela resume não foram abertos.",
+   "de_quem": "estudiosos antigos e modernos, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Os estudiosos da Biblioteca de Alexandria tinham a peça como de Ésquilo, a atribuição não foi contestada na Antiguidade, e ainda nos anos 1970 a maioria dos estudiosos a aceitava.",
+     "de_quem": "a tradição antiga e a maioria dos estudiosos até os anos 1970, segundo a Wikipedia em inglês",
+     "fonte": "s10"
+    },
+    {
+     "texto": "Desde o século 19 surgiram dúvidas; em 1977 Oliver Taplin e Mark Griffith questionaram a autoria pela língua, pela métrica e pela encenação, e M. L. West pensou num filho de Ésquilo, Eufórion. Não há consenso.",
+     "de_quem": "Oliver Taplin, Mark Griffith e M. L. West, segundo a Wikipedia em inglês",
+     "fonte": "s10"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "O Metropolitan Museum of Art, em Nova York, guarda um espelho etrusco de bronze do começo do século 3 a.C. com uma cena gravada; a ficha do museu marca nela Prometeu, Héracles e Minerva.",
+   "fonte": "s11",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-prometeu-c1",
+   "tipo": "pergunta",
+   "frente": "Em que Prometeu escondeu o fogo roubado, segundo Hesíodo?",
+   "verso": "Num talo oco de funcho."
+  },
+  {
+   "id": "v-prometeu-c2",
+   "tipo": "pergunta",
+   "frente": "O que ficou dentro do jarro de Pandora?",
+   "verso": "Só a Esperança, presa debaixo da borda."
+  },
+  {
+   "id": "v-prometeu-c3",
+   "tipo": "pergunta",
+   "frente": "No Protágoras, de Platão, o que Zeus manda dar a todos os homens, e não só a alguns?",
+   "verso": "O respeito e a justiça, sem os quais os homens não conseguem viver juntos na cidade."
+  },
+  {
+   "id": "v-prometeu-c4",
+   "tipo": "onde",
+   "frente": "Onde morava Hesíodo, o primeiro a contar a história de Prometeu?",
+   "no": "prometeu"
+  },
+  {
+   "id": "v-prometeu-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ec-prometeu-maui"
+  },
+  {
+   "id": "v-prometeu-c6",
+   "tipo": "pergunta",
+   "frente": "Por que Shelley não quis que o seu Prometeu fizesse as pazes com Júpiter?",
+   "verso": "Achou fraco demais reconciliar o campeão da humanidade com o opressor.",
+   "img": "i-v4-prometeu-fogo-olimpo"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-prometeu-acorrentado",
+   "por_que": "A peça em que Prometeu, pregado no rochedo, conta tudo o que deu aos homens."
+  },
+  {
+   "livro": "l-v4-prometeu-frankenstein",
+   "por_que": "O romance que chamou o seu cientista de Prometeu moderno: quem dá vida também paga o preço."
+  },
+  {
+   "site": {
+    "titulo": "Hesíodo, Teogonia, versos 507 a 616, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=507",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A versão mais antiga: o banquete, o fogo, a mulher, as correntes e a águia, em cem versos."
+  },
+  {
+   "site": {
+    "titulo": "Hesíodo, Trabalhos e Dias, versos 42 a 105, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0132:card=42",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Pandora e o jarro, contados por inteiro."
+  },
+  {
+   "site": {
+    "titulo": "Platão, Protágoras, 320c a 322d, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0178:text=Prot.:page=320",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O mito em que o fogo não basta: falta aprender a viver junto."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Hesíodo, Teogonia, versos 507 a 616, tradução de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=507",
+   "autor": "Hesíodo",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Hesíodo, Trabalhos e Dias, versos 42 a 105, tradução de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0132:card=42",
+   "autor": "Hesíodo",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Prometeu Acorrentado, atribuído a Ésquilo, tradução de Herbert Weir Smyth (1926), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0010:card=1",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Pausânias, Descrição da Grécia, livro 1, capítulo 30, seção 2, tradução de W. H. S. Jones (1918), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=30:section=2",
+   "autor": "Pausânias",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Platão, Protágoras, 320c a 322d, tradução de W. R. M. Lamb, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0178:text=Prot.:page=320",
+   "autor": "Platão",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Apolodoro, Biblioteca, livro 1, capítulo 7, seção 1, tradução e notas de James G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=1:chapter=7:section=1",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Ovídio, Metamorfoses, livro 1, versos 76 a 88, tradução de Brookes More (1922), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028:book=1:card=76",
+   "autor": "Ovídio",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Estrabão, Geografia, livro 11, capítulo 5, seção 5, tradução de H. L. Jones (1924), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=11:chapter=5:section=5",
+   "autor": "Estrabão",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Percy Bysshe Shelley, Prometheus Unbound, prefácio, em The Complete Poetical Works of Percy Bysshe Shelley, volume 1, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/4797",
+   "autor": "Percy Bysshe Shelley",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s10",
+   "titulo": "Wikipedia em inglês, verbete Prometheus Bound (seção Questions regarding authorship)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Prometheus_Bound",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s11",
+   "titulo": "The Met, ficha do objeto 03.24.3 (espelho etrusco de bronze), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/247074",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Verbete completo do lote g01ec, escrito em 08/12/2026 com o Perseus, o Project Gutenberg, a API do Met e a do Art Institute of Chicago e a Wikipedia. Sem vozes conferidas. Amirani, do G3, aparece no mapa, mas a conexão entre os dois fica para quem escrever Amirani: nenhuma fonte sobre ele foi aberta aqui."
+}

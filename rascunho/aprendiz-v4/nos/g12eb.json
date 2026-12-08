@@ -1,0 +1,183 @@
+{
+ "v": 1,
+ "lote": "g12eb",
+ "sobre": "Lote g12eb (G12, faixa E): apus-huacas, ayni-ayllu, titicaca-origens-incas e cusco-coricancha, os quatro novos. titicaca-origens-incas passou do domínio terra para fe, porque o ponto é uma história de origem (molde historia, tipo historia). Os outros mantêm o domínio e a região da lista.",
+ "pedidos": [
+  {
+   "tipo": "outro",
+   "texto": "O nome do lote, g12eb, tem duas letras depois do número, e o conferidor (LOTE em scripts/aprendiz-verbete.mjs) só aceita uma; por isso, com o conferidor do repositório, todos os arquivos do lote dão erro de nome. Numa cópia do conferidor que aceita duas letras, o lote passa com 0 erros e 0 avisos no modo estrito. Pedido: aceitar duas letras na regra do lote, ou dizer o nome que devo usar.",
+   "ids": [
+    "apus-huacas",
+    "ayni-ayllu",
+    "titicaca-origens-incas",
+    "cusco-coricancha"
+   ]
+  }
+ ],
+ "nos": [
+  {
+   "novo": true,
+   "id": "apus-huacas",
+   "titulo": "Apus e huacas: o sagrado que tem endereço",
+   "curto": "Apus e huacas",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": 1551,
+   "fim": null,
+   "quando_txt": "nas crônicas desde 1551 (Betanzos); antes dos incas, segundo as próprias histórias; reverenciados ainda hoje",
+   "lugar": "Andes do Peru e da Bolívia; o pino fica em Cusco, o centro das linhas de huacas",
+   "regiao": "america-sul",
+   "lat": -13.52,
+   "lon": -71.97,
+   "resumo": "Nos Andes, o sagrado tem lugar: apu, o senhor, é a montanha que protege a região; huaca é o que é sagrado ou fora do comum, como a caverna de origem, a fonte, a pedra que foi gente.",
+   "perguntas": [
+    "o-que-e-real",
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Inca Garcilaso de la Vega, Comentários Reais (1609), volume 1 da tradução inglesa de C. R. Markham (1869), no Internet Archive",
+     "url": "https://archive.org/details/firstpartofroyal01vega",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Juan de Betanzos, Suma y narración de los Incas (1551), no Projeto Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/25705",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Bernabé Cobo, Historia del Nuevo Mundo, tomo 4 (1893), no Internet Archive",
+     "url": "https://archive.org/details/historiadelnuev01cobogoog",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "1551 é o ano da Suma de Betanzos, a fonte mais antiga aberta aqui que explica a palavra guaca; o culto é mais antigo, mas a data dele não tem fonte. O pino em Cusco é só um lugar de referência: apus e huacas existem em todos os Andes."
+  },
+  {
+   "novo": true,
+   "id": "ayni-ayllu",
+   "titulo": "Ayni e ayllu: o mundo como troca",
+   "curto": "Ayni e ayllu",
+   "dominio": "fe",
+   "tipo": "tradicao",
+   "inicio": 1572,
+   "fim": null,
+   "quando_txt": "nas crônicas desde 1572 (os dez ayllus de Sarmiento) e no dicionário de 1608; vivos hoje nas comunidades andinas",
+   "lugar": "Andes do Peru e da Bolívia; o pino fica em Cusco",
+   "regiao": "america-sul",
+   "lat": -13.52,
+   "lon": -71.97,
+   "resumo": "O ayllu é a linhagem, o grupo de famílias com origem e lugar comuns; o ayni é a troca, trabalhar para o outro como ele trabalhou para mim. Vale entre vizinhos e com o sagrado.",
+   "perguntas": [
+    "como-viver-junto",
+    "como-viver-bem"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Inca Garcilaso de la Vega, Comentários Reais (1609), volume 2 da tradução inglesa de C. R. Markham (1871), no Internet Archive",
+     "url": "https://archive.org/details/firstpartofroyal02vega",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Diego González Holguín, Vocabulario de la lengua Qquichua (1608), fac-símile no Internet Archive",
+     "url": "https://archive.org/details/vocabulariodelal01gonz",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Pedro Sarmiento de Gamboa, História dos incas (1572), no Projeto Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/20218",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "1572 é o ano da obra de Sarmiento, a fonte mais antiga aberta aqui que nomeia os ayllus; as instituições são mais antigas, sem data com fonte. O pino em Cusco é só um lugar de referência: ayni e ayllu existem em todos os Andes."
+  },
+  {
+   "novo": true,
+   "id": "titicaca-origens-incas",
+   "titulo": "O Titicaca e as origens dos incas",
+   "curto": "Titicaca e os incas",
+   "dominio": "fe",
+   "tipo": "historia",
+   "inicio": 1551,
+   "fim": 1609,
+   "quando_txt": "registrada de 1551 (Betanzos) a 1609 (Garcilaso); a ilha já recebia oferendas entre 794 e 964 d.C.",
+   "lugar": "Lago Titicaca e Ilha do Sol, na fronteira do Peru com a Bolívia",
+   "regiao": "america-sul",
+   "lat": -16.02,
+   "lon": -69.17,
+   "resumo": "O Sol pôs os dois primeiros incas no lago Titicaca com um bastão de ouro, e eles fundaram Cusco onde o bastão afundou. É a versão que Garcilaso ouviu de um tio; há outras.",
+   "perguntas": [
+    "de-onde-veio-o-mundo",
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Inca Garcilaso de la Vega, Comentários Reais (1609), volume 1 da tradução inglesa de C. R. Markham (1869), no Internet Archive",
+     "url": "https://archive.org/details/firstpartofroyal01vega",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Juan de Betanzos, Suma y narración de los Incas (terminada em 1551), no Projeto Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/25705",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Delaere, Capriles e Stanish, PNAS 116 (17), 2019, no PubMed Central",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486741/",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "1551 vem do editor de Betanzos (1880) e 1609, da nota de Markham sobre a primeira edição de Lisboa. O pino fica na Ilha do Sol, com a coordenada aproximada, sem conferência num mapa oficial."
+  },
+  {
+   "novo": true,
+   "id": "cusco-coricancha",
+   "titulo": "Cusco e o Coricancha",
+   "curto": "Cusco e o Coricancha",
+   "dominio": "terra",
+   "tipo": "lugar",
+   "inicio": 1438,
+   "fim": null,
+   "quando_txt": "capital inca de c. 1438 a 1533 (datas tradicionais); cidade viva hoje",
+   "lugar": "Cusco, Peru (o Coricancha está sob o convento de Santo Domingo)",
+   "regiao": "america-sul",
+   "lat": -13.5198,
+   "lon": -71.9753,
+   "resumo": "Capital dos incas, Cusco era chamada de umbigo e tida como sagrada. No centro, o Coricancha, templo do Sol forrado de ouro; sobre os muros dele os espanhóis ergueram Santo Domingo.",
+   "perguntas": [
+    "como-viver-junto",
+    "o-que-e-belo"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Inca Garcilaso de la Vega, Comentários Reais (1609), volume 1 da tradução inglesa de C. R. Markham (1869), no Internet Archive",
+     "url": "https://archive.org/details/firstpartofroyal01vega",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Pedro Sancho, An account of the conquest of Peru (1534), tradução de P. A. Means (1917), no Internet Archive",
+     "url": "https://archive.org/details/accountofconques00sancuoft",
+     "visto_em": "2026-12-08"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Cusco",
+     "url": "https://en.wikipedia.org/wiki/Cusco",
+     "visto_em": "2026-12-08"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "1438 é a data tradicional do começo do reinado de Pachacuti, que não foi vista numa fonte aberta aqui; a entrada dos espanhóis, em 15 de novembro de 1533, vem de Pedro Sancho. A coordenada do Coricancha é aproximada."
+  }
+ ]
+}

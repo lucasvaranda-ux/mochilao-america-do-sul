@@ -1,0 +1,688 @@
+{
+ "v": 1,
+ "no": "titicaca-origens-incas",
+ "lote": "g12eb",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Lago Titicaca",
+  "Lake Titicaca",
+  "Titiqaqa",
+  "Ilha do Sol",
+  "Isla del Sol",
+  "Manco Capac",
+  "Mama Ocllo",
+  "Pacaritambo",
+  "Paccari-tampu",
+  "Tambo Toco",
+  "Huanacauri"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os incas contavam que vieram do lago Titicaca. Na versão que Garcilaso ouviu de um tio, o Sol pôs no lago um filho e uma filha, com um bastão de ouro, e eles fundaram Cusco onde o bastão afundou.",
+      "Outros contavam que os irmãos saíram de uma caverna perto de Cusco, ou que o Criador fez o sol subir da ilha do Titicaca. As versões mudam, mas todas põem o começo dos incas em lugares que ainda estão lá."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f6",
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O mundo antes",
+     "texto": [
+      "Um velho inca conta a história ao sobrinho, em Cusco. Antigamente, diz ele, a terra era só mato. As pessoas viviam em cavernas e fendas de pedra, duas ou três juntas, sem casa, sem roupa e sem plantação. Comiam ervas e raízes, como os bichos do campo.",
+      "Nosso Pai o Sol viu os homens assim e teve pena deles."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Dois filhos no lago",
+     "texto": [
+      "O Sol mandou do céu um filho e uma filha. Pôs os dois no lago Titicaca e deu a eles um bastão de ouro, de meia vara, da grossura de dois dedos. Onde o bastão afundasse com um golpe só, ali deviam ficar.",
+      "E disse: governem como um pai bondoso, à minha imagem. Eu dou luz e calor a todos, faço crescer os pastos e as plantações e dou a volta na terra todo dia para ver do que o mundo precisa."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O bastão que não afunda",
+     "texto": [
+      "Os dois saíram do lago para o norte. Em cada lugar em que paravam para comer ou dormir, tentavam enfiar o bastão no chão. Ele não entrava.",
+      "Chegaram a uma pousada perto de Cusco, que o inca chamou de Paccari-tampu, a pousada da aurora, porque saiu dali de manhã cedo. Dali desceram ao vale de Cusco, que ainda era mato."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Huanacauri",
+     "texto": [
+      "No morro de Huanacauri, ao sul de onde hoje está Cusco, o bastão afundou com facilidade e nunca mais foi visto. Ali os incas ergueram depois um templo ao Sol.",
+      "O casal se separou: ele foi para o norte e ela para o sul, chamando quem encontravam. O povo viu as roupas deles e as orelhas furadas, ouviu as promessas e foi atrás deles como filhos do Sol."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Uma cidade, duas metades",
+     "texto": [
+      "Assim nasceu Cusco, em duas metades. Hanan Cuzco, a de cima, ficou com a gente que o rei reuniu; Hurin Cuzco, a de baixo, com a gente que a rainha reuniu. Eram como irmãos mais velhos e mais novos.",
+      "Manco Capac ensinou os homens a lavrar a terra e a levar água em canais. Mama Ocllo ensinou as mulheres a fiar e a tecer. O tio termina dizendo que isso foi há mais de quatrocentos anos, com tristeza pelo império perdido."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O mundo antes"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Dois filhos no lago"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O bastão que não afunda"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Huanacauri"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Uma cidade, duas metades"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros da história que um tio contou a Garcilaso: o mundo sem casas, os dois filhos do Sol no lago Titicaca, a caminhada para o norte, o bastão que afunda no morro de Huanacauri e Cusco nascendo em duas metades."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Nosso Pai o Sol",
+        "outros_nomes": [
+         "Inti"
+        ],
+        "linha": "O pai dos incas na versão de Garcilaso. Tem pena dos homens e manda do céu um filho e uma filha.",
+        "no": "inti",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Manco Capac",
+        "linha": "O filho do Sol e o primeiro inca. Sai do lago com o bastão de ouro e quer fundar uma cidade.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Mama Ocllo",
+        "outros_nomes": [
+         "Mama Ocllo Huaco"
+        ],
+        "linha": "Irmã e mulher de Manco Capac. Reúne a gente do sul e ensina as mulheres a fiar e tecer.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "O tio de Garcilaso",
+        "linha": "Um velho inca de Cusco, parente da mãe de Garcilaso, que conta a origem ao sobrinho adolescente.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Viracocha",
+        "outros_nomes": [
+         "Con Tici Viracocha",
+         "Ticci Viracocha"
+        ],
+        "linha": "O Criador. Na versão de Sarmiento, manda sair o sol, a lua e as estrelas na ilha do Titicaca.",
+        "no": "viracocha",
+        "afirma": "f8"
+       },
+       {
+        "nome": "Ayar Cachi",
+        "linha": "Irmão de Manco Capac na versão de Sarmiento, forte e briguento.",
+        "afirma": "f8"
+       },
+       {
+        "nome": "Ayar Uchu",
+        "linha": "Outro irmão de Manco Capac na versão de Sarmiento, ligado para sempre ao morro de Huanacauri.",
+        "afirma": "f8"
+       },
+       {
+        "nome": "Ayar Auca",
+        "linha": "O irmão que tem asas na versão de Sarmiento e é mandado na frente para tomar posse da terra.",
+        "afirma": "f8"
+       },
+       {
+        "nome": "Mama Huaco",
+        "linha": "Irmã de Manco Capac na versão de Sarmiento, forte e decidida, que lidera junto com ele.",
+        "afirma": "f8"
+       },
+       {
+        "nome": "Os huallas",
+        "linha": "O povo que já vivia no vale de Cusco quando os irmãos chegaram, na versão de Sarmiento.",
+        "afirma": "f8"
+       }
+      ]
+     },
+     "descricao": "Quem aparece nas versões da origem dos incas: Nosso Pai o Sol; Manco Capac; Mama Ocllo; O tio de Garcilaso, que conta a história; Viracocha, o Criador; os irmãos Ayar Cachi, Ayar Uchu e Ayar Auca; Mama Huaco; e Os huallas, o povo que vivia no vale."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Ouvida em casa, em Cusco",
+     "texto": [
+      "Garcilaso cresceu em Cusco, filho de mãe inca. Menino, ouvia quase toda semana os parentes da mãe falarem da origem dos incas. As conversas terminavam em choro: de reis, tinham virado vassalos.",
+      "Com dezesseis ou dezessete anos, ele perguntou ao mais velho que memória os incas guardavam, se não tinham livros. A resposta é a história das cinco cenas, que ele traduziu da língua da mãe."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Pintada em tábuas",
+     "texto": [
+      "Os incas não escreviam com letras. Segundo o padre Cristóbal de Molina, numa casa do Sol perto de Cusco, chamada Poquen Cancha, a vida de cada inca e a origem deles estavam pintadas com figuras em tábuas.",
+      "Molina juntou anciãos que tinham visto os ritos antes dos espanhóis para escrever o que eles contavam."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Lida em voz alta para os ayllus",
+     "texto": [
+      "Em 29 de fevereiro de 1572, em Cusco, a história escrita por Sarmiento foi lida e traduzida para o quéchua, capítulo por capítulo, diante dos principais indígenas das doze linhagens dos incas. Eles discutiram entre si e disseram que ela concordava com o que tinham ouvido dos pais.",
+      "Mas o livro tinha um dono: o vice-rei Francisco de Toledo, que queria mostrar que os incas tinham tomado o poder à força."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Três versões, segundo Garcilaso",
+     "texto": [
+      "O próprio Garcilaso conta mais duas versões. Ao sul e a oeste de Cusco, dizia-se que, depois de um dilúvio, um homem poderoso apareceu em Tiahuanaco e dividiu o mundo em quatro, e Manco Capac ficou com o norte.",
+      "Ao norte e a leste, dizia-se que quatro irmãos e quatro irmãs saíram de aberturas na pedra perto de Cusco, pela janela real. Em todas, Manco Capac é o primeiro inca."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "O sol que sobe da ilha",
+     "texto": [
+      "Na versão de Molina, o Criador faz os povos de barro em Tiahuanaco e manda o sol, a lua e as estrelas subirem ao céu a partir da ilha do Titicaca. O sol, subindo como um homem brilhante, chama Manco Capac e diz que os descendentes dele serão senhores.",
+      "Depois os irmãos descem por baixo da terra e saem numa caverna perto de Cusco. Assim, o lago e a caverna entram na mesma história."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-titicaca-origens-incas-figura"
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Os irmãos Ayar",
+     "texto": [
+      "Na história de Sarmiento, a lua nasce mais clara que o sol, e o sol joga cinza no rosto dela. E os incas saem de um morro em Pacaritambo. No caminho, um irmão é preso numa caverna, outro vira pedra em Huanacauri, outro voa até Cusco e vira a pedra da posse.",
+      "No fim, Manco Capac e Mama Huaco tomam a terra dos huallas à força. É uma origem bem menos bondosa que a de Garcilaso."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Do lago a Cusco, e de Cusco ao império",
+     "texto": [
+      "Na própria história, o caminho é a viagem: do lago Titicaca para o norte, parada a parada, até o morro de Huanacauri, no vale de Cusco.",
+      "Depois a história viajou com o império. Segundo Garcilaso, o milho colhido nos terraços da ilha era tido como sagrado e era mandado para o templo do Sol de Cusco e para templos de todo o reino."
+     ],
+     "afirma": [
+      "f2",
+      "f10"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "titicaca-origens-incas",
+       "tiwanaku-wari",
+       "cusco-coricancha"
+      ],
+      "conexoes": [
+       "c-v4-g12eb-titicaca-cusco"
+      ],
+      "recorte": "auto"
+     },
+     "descricao": "Um mapa do sul do Peru e do norte da Bolívia com três pontos: o lago Titicaca, Tiwanaku, perto da margem sul, e Cusco, ao norte, ligados pela linha do caminho que os filhos do Sol fazem na história."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Os incas: filhos do Sol",
+     "texto": [
+      "Para Garcilaso, a ilha já era sagrada antes dos incas: diziam que ali o sol tinha brilhado pela primeira vez depois do dilúvio. Manco Capac teria usado essa história para dizer que ele e a mulher eram filhos do Sol postos naquela ilha.",
+      "Os incas fizeram ali um templo forrado de ouro e transformaram a ilha em terraços."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Os espanhóis: usurpadores",
+     "texto": [
+      "O vice-rei Toledo tirou da origem outra lição. Na versão que ele mandou escrever, os incas chegam ao vale de Cusco tomando a terra dos huallas à força.",
+      "Se os incas eram usurpadores, dizia o argumento, o rei da Espanha tinha direito ao Peru. O tradutor Markham chama isso de uma resposta fraca às denúncias de Las Casas contra a conquista."
+     ],
+     "afirma": [
+      "f8",
+      "f9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "Debaixo d'água, na Ilha do Sol",
+     "texto": [
+      "A Ilha do Sol fica no lago Titicaca. Perto da ponta noroeste dela, num recife, arqueólogos mergulhadores acharam queimadores de incenso em forma de felino, ossos de lhamas e enfeites de ouro e concha, deixados entre 794 e 964 d.C., no tempo de Tiwanaku.",
+      "Os incas vieram séculos depois. Fizeram da ilha um lugar de peregrinação, entre Copacabana e a Ilha do Sol, e deixaram no mesmo recife outras oferendas: caixas de pedra com figurinhas."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b17",
+     "titulo": "Vieram de fora ou eram do vale?",
+     "texto": [
+      "A história diz que os incas vieram do lago, mandados pelo Sol. Mas Polo de Ondegardo, corregedor de Cusco em 1560, concluiu outra coisa: os incas eram do próprio vale de Cusco e, até uns 350 ou 400 anos antes, mandavam só ali.",
+      "Garcilaso dá o que a família inca contava de si. Polo tira a conclusão dele da memória guardada nos quipus."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na versão que Garcilaso ouviu de um tio da mãe, em Cusco, a terra era antes só mato, e as pessoas viviam como bichos, em cavernas, duas ou três juntas, sem casa, sem roupa e sem plantação. Nosso Pai o Sol teve pena e mandou do céu um filho e uma filha. Pôs os dois no lago Titicaca e deu a eles um bastão de ouro de meia vara, da grossura de dois dedos: onde o bastão afundasse com um golpe só, ali deviam ficar e fazer a corte. Mandou que governassem como um pai bondoso, à imagem dele, que dá luz e calor a todos, faz crescer os pastos e as plantações e dá a volta na terra todo dia para ver do que o mundo precisa.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Inca Garcilaso de la Vega, Comentários Reais (1609), livro 1, capítulo 15, o relato de um tio da mãe dele, na tradução inglesa de C. R. Markham (1869)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Os dois filhos do Sol saíram do Titicaca para o norte e, em cada lugar em que paravam para comer ou dormir, tentavam enfiar o bastão no chão, sem conseguir. Chegaram a uma pousada a sete ou oito léguas de Cusco, que o inca chamou de Paccari-tampu, a pousada da aurora, porque saiu dali de manhã cedo. No vale de Cusco, então coberto de mato, o bastão afundou com facilidade no morro de Huanacauri, ao sul da cidade, e nunca mais foi visto; ali os incas fizeram depois um templo ao Sol. O casal se separou: ele foi para o norte e ela para o sul, chamando quem encontravam. O povo viu as roupas deles e as orelhas furadas, ouviu as promessas e os seguiu como filhos do Sol.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Inca Garcilaso de la Vega, Comentários Reais (1609), livro 1, capítulos 15 e 16, na tradução inglesa de C. R. Markham (1869)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "A cidade nasceu em duas metades: Hanan Cuzco, a de cima, com a gente que o rei reuniu, e Hurin Cuzco, a de baixo, com a gente que a rainha reuniu. Uma não valia mais que a outra: eram como irmãos mais velhos e mais novos, o braço direito e o esquerdo. O inca ensinou os homens a lavrar a terra, a semear e a levar água em canais; a rainha ensinou as mulheres a fiar e a tecer algodão e lã. Chamavam-se Manco Capac e Mama Ocllo Huaco, irmãos e filhos do Sol e da Lua. O tio diz que isso foi há mais de quatrocentos anos e termina com tristeza pelo império perdido.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Inca Garcilaso de la Vega, Comentários Reais (1609), livro 1, capítulo 16, na tradução inglesa de C. R. Markham (1869)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Garcilaso conta que, menino em Cusco, ouvia quase toda semana os parentes incas da mãe, que tinham escapado da violência de Atahualpa, falarem da origem dos incas e do império, e que as conversas terminavam em choro: de reis, tinham virado vassalos. Aos dezesseis ou dezessete anos, perguntou ao mais velho deles que memória os incas guardavam, se não tinham livros. Diz que traduziu a resposta da língua da mãe para o castelhano, encurtando um pouco.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Cristóbal de Molina, padre do hospital dos indígenas de Cusco, escreve que os incas não tinham escrita, mas guardavam numa casa do Sol perto de Cusco, chamada Poquen Cancha, a vida de cada inca e as terras que conquistou, pintadas com figuras em tábuas, e também a origem deles. Para escrever, ele reuniu anciãos que tinham visto os ritos no tempo de Huayna Capac, de Huáscar e de Manco Inca, e alguns sacerdotes daquele tempo.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Garcilaso registra mais duas versões. Os povos ao sul e a oeste de Cusco contavam que, depois de um dilúvio, apareceu em Tiahuanaco um homem tão poderoso que dividiu o mundo em quatro partes e deu cada uma a um rei; Manco Capac ficou com o norte, chegou ao vale de Cusco e fundou a cidade. Os povos ao norte e a leste contavam que quatro irmãos e quatro irmãs saíram de umas aberturas na pedra, num lugar chamado Paucar-tampu, perto de Cusco, pelas três do meio, a que chamavam janela real. O primeiro irmão era Manco Capac; os outros eram Ayar Cachi, Ayar Uchu e Ayar Sauca. As três versões concordam num ponto: Manco Capac foi o primeiro inca.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Inca Garcilaso de la Vega, Comentários Reais (1609), livro 1, capítulo 18, na tradução inglesa de C. R. Markham (1869)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "tradicao",
+   "texto": "Na versão que Molina recolheu em Cusco, depois de um dilúvio o Criador estava em Tiahuanaco, onde fez cada povo de barro, pintou a roupa que cada um ia vestir e deu a cada um a língua, os cantos e as sementes. Estava escuro. Ele fez o sol, a lua e as estrelas e mandou que fossem à ilha do Titicaca e de lá subissem ao céu. Ao subir, o sol, em forma de homem muito brilhante, chamou Manco Capac: tu e teus descendentes sereis senhores e submetereis muitos povos; olha para mim como pai. E deu a ele as insígnias dos incas. Depois Manco Capac e os irmãos desceram por baixo da terra e saíram na caverna de Paccari-tambo.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Cristóbal de Molina, Relação das fábulas e ritos dos incas (entre 1570 e 1584), na tradução inglesa de C. R. Markham (1873)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "tradicao",
+   "texto": "Na história de Sarmiento, Viracocha vai à ilha do Titicaca e manda sair o sol, a lua e as estrelas; a lua nasce mais clara que o sol, e o sol, com ciúme, joga um punhado de cinza no rosto dela, que fica manchado. Na mesma obra, os incas saem do morro de Tambo Toco, em Pacaritambo. No caminho, os irmãos prendem Ayar Cachi, forte e briguento, dentro de uma caverna; Ayar Uchu vira pedra no morro de Huanacauri; Ayar Auca voa até um monte de pedras onde hoje está o convento de Santo Domingo, em Cusco, e vira a pedra da posse. Manco Capac e Mama Huaco tomam à força as terras dos huallas, que viviam no vale.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Pedro Sarmiento de Gamboa, História dos incas (1572), capítulos 7, 12 e 13, na tradução inglesa de C. R. Markham (1907)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Sarmiento escreveu a sua história por ordem do vice-rei Francisco de Toledo. Em 29 de fevereiro de 1572, em Cusco, diante do vice-rei, ela foi lida e traduzida para o quéchua, capítulo por capítulo, para os principais indígenas dos doze ayllus, as linhagens dos incas. Eles discutiram cada capítulo entre si e declararam que a história concordava com o que tinham ouvido dos pais e avós. Markham, que traduziu o livro, avisa que ele foi escrito com um objetivo: o vice-rei queria mostrar que os incas tinham tomado o poder à força, para defender o direito do rei da Espanha ao Peru, e usou o livro como uma resposta fraca ao bispo Las Casas, que denunciava as crueldades da conquista.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "Para Garcilaso, havia uma história mais antiga: depois do dilúvio, os primeiros raios do sol apareceram na ilha do Titicaca. Manco Capac teria se aproveitado dela para compor uma segunda, a de que ele e a mulher eram filhos do Sol postos naquela ilha, e os amautas, os sábios do Estado, ensinavam a primeira como promessa da segunda. Por isso os incas fizeram na ilha um templo do Sol forrado de ouro, transformaram a ilha em terraços com terra trazida de longe e mandavam o milho colhido ali, tido como sagrado, para o templo do Sol e para templos de todo o reino.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Inca Garcilaso de la Vega, Comentários Reais (1609), livro 3, capítulo 25",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "No recife de Khoa, parte de um grupo de ilhotas na ponta noroeste da Ilha do Sol, escavações debaixo d'água acharam queimadores de incenso de cerâmica em forma de felino, ossos de lhamas jovens sacrificadas e enfeites de ouro, concha e pedra. As oferendas foram deixadas entre 794 e 964 d.C., no tempo de Tiwanaku, séculos antes dos incas. Os autores lembram que os cronistas espanhóis descreveram o grande complexo de peregrinação inca entre Copacabana e a Ilha do Sol, e que as oferendas incas no mesmo recife eram outras: caixas de pedra fechadas com figurinhas.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "As fontes não concordam sobre de onde os incas vieram e há quanto tempo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Garcilaso e Polo de Ondegardo, cada um na sua obra",
+   "lados": [
+    {
+     "texto": "Na versão do tio de Garcilaso, os primeiros incas vieram do lago Titicaca, mandados pelo Sol, há mais de quatrocentos anos.",
+     "de_quem": "Inca Garcilaso de la Vega, Comentários Reais, livro 1, capítulos 15 e 16",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Polo de Ondegardo, corregedor de Cusco em 1560, concluiu que os incas eram naturais do próprio vale de Cusco e que não se devia dar crédito a quem dizia que vieram de outras partes. Pela memória dos quipus, não fazia mais de 350 a 400 anos que eles dominavam só o vale, até Urcos e Yucay.",
+     "de_quem": "Polo de Ondegardo, relatório sobre a linhagem dos incas",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-titicaca-origens-incas-c1",
+   "tipo": "pergunta",
+   "frente": "Na versão de Garcilaso, o que o Sol deu aos dois filhos no lago Titicaca?",
+   "verso": "Um bastão de ouro. Onde ele afundasse com um golpe só, ali deviam ficar e fundar a cidade."
+  },
+  {
+   "id": "v-titicaca-origens-incas-c2",
+   "tipo": "pergunta",
+   "frente": "Em que morro o bastão de ouro afundou?",
+   "verso": "No morro de Huanacauri, ao sul de Cusco. Os incas fizeram ali um templo ao Sol."
+  },
+  {
+   "id": "v-titicaca-origens-incas-c3",
+   "tipo": "onde",
+   "frente": "Onde fica a ilha em que, para os incas, o Sol pôs os primeiros filhos?",
+   "no": "titicaca-origens-incas"
+  },
+  {
+   "id": "v-titicaca-origens-incas-c4",
+   "tipo": "pergunta",
+   "frente": "Como os incas guardavam a história da origem, segundo o padre Molina?",
+   "verso": "Pintada com figuras em tábuas, numa casa do Sol perto de Cusco chamada Poquen Cancha."
+  },
+  {
+   "id": "v-titicaca-origens-incas-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12eb-titicaca-tiwanaku"
+  },
+  {
+   "id": "v-titicaca-origens-incas-c6",
+   "tipo": "pergunta",
+   "frente": "Quem concluiu que os incas eram do próprio vale de Cusco, e não de fora?",
+   "verso": "Polo de Ondegardo, corregedor de Cusco em 1560, pela memória dos quipus."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Garcilaso, Comentários Reais, volume 1, na tradução inglesa de Markham, no Internet Archive",
+    "url": "https://archive.org/details/firstpartofroyal01vega",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O livro 1, capítulos 15 a 18: o tio conta a origem, e Garcilaso junta as outras duas versões."
+  },
+  {
+   "site": {
+    "titulo": "Molina e outros, Narratives of the rites and laws of the Yncas, no Projeto Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/79927",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O começo do relato de Molina: o Criador em Tiahuanaco e o sol subindo da ilha do Titicaca."
+  },
+  {
+   "site": {
+    "titulo": "Sarmiento de Gamboa, History of the Incas, no Projeto Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/20218",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Os capítulos 11 a 13 contam os irmãos Ayar e a fundação de Cusco; o certificado do fim mostra como a história foi lida para os ayllus em 1572."
+  },
+  {
+   "site": {
+    "titulo": "Juan de Betanzos, Suma y narración de los Incas, em espanhol, no Projeto Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/25705",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O capítulo 1, de 1551: Con Tici Viracocha sai de uma lagoa e faz o sol, a lua e as estrelas."
+  },
+  {
+   "site": {
+    "titulo": "Delaere, Capriles e Stanish, as oferendas debaixo d'água na Ilha do Sol (PNAS, 2019), no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486741/",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O artigo, aberto, com as fotos das oferendas de Tiwanaku tiradas do fundo do lago."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém quéchua ou aimará das margens do lago Titicaca."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Inca Garcilaso de la Vega, Comentários Reais (1609), volume 1 da tradução inglesa de C. R. Markham (Hakluyt Society, 1869): livro 1, capítulos 15 a 18, e livro 3, capítulo 25, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/firstpartofroyal01vega",
+   "autor": "Inca Garcilaso de la Vega",
+   "ano": 1609,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Cristóbal de Molina, Relação das fábulas e ritos dos incas (escrita entre 1570 e 1584), em Narratives of the rites and laws of the Yncas, tradução de C. R. Markham (Hakluyt Society, 1873), no Projeto Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/79927",
+   "autor": "Cristóbal de Molina",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Pedro Sarmiento de Gamboa, História dos incas (1572), tradução de C. R. Markham (Hakluyt Society, 1907), capítulos 7, 11 a 13 e o certificado final, no Projeto Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/20218",
+   "autor": "Pedro Sarmiento de Gamboa",
+   "ano": 1572,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Polo de Ondegardo, relatório sobre a linhagem dos incas, em Narratives of the rites and laws of the Yncas, tradução de C. R. Markham (1873), no Projeto Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/79927",
+   "autor": "Polo de Ondegardo",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Christophe Delaere, José M. Capriles e Charles Stanish, Underwater ritual offerings in the Island of the Sun and the formation of the Tiwanaku state, PNAS 116 (17), 2019, no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486741/",
+   "autor": "Christophe Delaere, José M. Capriles e Charles Stanish",
+   "ano": 2019,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Juan de Betanzos, Suma y narración de los Incas (terminada em 1551), edição de Marcos Jiménez de la Espada (1880), capítulo 1, no Projeto Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/25705",
+   "autor": "Juan de Betanzos",
+   "ano": 1551,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "The Met, ficha do objeto 1979.206.833 (figura de pé, Tiwanaku), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/313010",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Lote g12eb, 08/12/2026. As cinco cenas seguem a versão que Garcilaso ouviu do tio; Molina, Sarmiento e as outras duas de Garcilaso ficam em Versões. Fontes abertas: Garcilaso e Cobo no Internet Archive (pela página de texto, porque os servidores ia*.us.archive.org recusam a conexão), Molina, Polo, Sarmiento e Betanzos no Projeto Gutenberg, o artigo da PNAS no PubMed Central. A UNESCO (whc), a Britannica, o NMAI e a constituteproject não abriram daqui. Sem vozes: nenhuma voz andina com vídeo conferido. Domínio mudado de terra para fe: o ponto é uma história de origem."
+}
