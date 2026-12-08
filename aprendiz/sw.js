@@ -6,7 +6,7 @@
 // No endereço do app (aprendiz.madeinbr.app) o escopo é "/"; em outro endereço, "/aprendiz".
 // Diferente do Estudos, aqui um 404 é só erro: a página mostra "Tentar de novo".
 // Ao mudar a lista de arquivos da casca ou a lógica deste arquivo, subir a VERSAO.
-var VERSAO = 'v2';
+var VERSAO = 'v3';
 var CASCA = 'aprendiz-casca-' + VERSAO;
 var DADOS = 'aprendiz-dados';
 var IMG = 'aprendiz-img';
@@ -17,8 +17,9 @@ var MODOS = ['trilha', 'unidade', 'casa', 'revisar', 'caderno', 'sobre', 'atlas'
 var PECAS = ['arvore', 'boi-vira-a', 'caverna', 'cinco-vozes', 'correntes', 'dois-lados', 'lentes', 'linha-local', 'mapa-mundo',
   'palavra-viaja', 'passo-a-passo', 'potencia', 'rede', 'regua', 'tocha', 'tres-janelas', 'tres-raizes',
   'porta-fechada', 'regra-do-dia', 'livro-viaja', 'buda-muda', 'tres-respostas', 'o-que-depende', 'seita-a-imperio', 'pedra-e-barro',
-  'prensa', 'troca-1492', 'claro-escuro', 'lampioes', 'fazer-nacao', 'devorar', 'tres-roupas', 'exilios', 'roda'];
-var CASCA_ARQS = [APP, R + 'aprendiz.css', R + 'css/b.css', R + 'css/c.css', R + 'css/d.css', R + 'css/d2.css', R + 'css/d3.css', R + 'css/d4.css',
+  'prensa', 'troca-1492', 'claro-escuro', 'lampioes', 'fazer-nacao', 'devorar', 'tres-roupas', 'exilios', 'roda',
+  'frase-inteira', 'elos', 'efervescencia', 'limiar', 'piscadela', 'conta-da-vaca', 'quase-comum', 'tabela-lentes'];
+var CASCA_ARQS = [APP, R + 'aprendiz.css', R + 'css/b.css', R + 'css/c.css', R + 'css/d.css', R + 'css/d2.css', R + 'css/d3.css', R + 'css/d4.css', R + 'css/d5.css', R + 'css/d6.css', R + 'css/b3.css',
   R + 'base.js', R + 'guarda.js', R + 'revisao.js', R + 'app.js', R + 'mapa/mundo.json',
   R + 'manifest.webmanifest', R + 'manifest-app.webmanifest', R + 'icone.svg', R + 'icone-180.png', R + 'icone-192.png', R + 'icone-512.png', R + 'icone-mask-512.png']
   .concat(MODOS.map(function (m) { return R + 'modos/' + m + '.js'; }))

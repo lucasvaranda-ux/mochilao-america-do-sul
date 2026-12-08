@@ -1,5 +1,7 @@
 // Os args das 17 cenas da volta 2 do Aprendiz, conferidos contra o formato documentado no começo de cada
 // aprendiz/pecas/<cena>.js (frente F1 da volta 2, 07/12/2026). Usado por scripts/aprendiz.teste.mjs.
+// A volta 3 (frente F1 da volta 3, 08/12/2026) juntou aqui as regras das 8 cenas novas, escritas pelas frentes D5
+// (frase-inteira, elos, efervescencia, limiar) e D6 (piscadela, conta-da-vaca, quase-comum, tabela-lentes).
 // confereCena(nome, args, ctx) devolve a lista de problemas (texto); ctx = { fontes: Set, nos: Set, imagens: Set }
 // com os ids de fonte e de imagem da unidade e os ids de nó do atlas. Não confere texto (isso é do gerador).
 const s = (v, min = 1) => typeof v === 'string' && v.trim().length >= min;
@@ -9,6 +11,8 @@ const lista = v => Array.isArray(v) ? v : [];
 const HHMM = /^([01]\d|2[0-3]):[0-5]\d$/;
 
 export function confereCena(nome, a, ctx) {
+  if (CENAS_D5.includes(nome)) return confereCenaD5(nome, a, ctx);
+  if (CENAS_D6.includes(nome)) return confereCenaD6(nome, a, ctx);
   const P = [];
   const p = m => P.push(nome + ': ' + m);
   const F = (x, onde) => { if (!ctx.fontes.has(x)) p(onde + ': fonte ' + JSON.stringify(x) + ' não é fonte da unidade'); };
@@ -216,3 +220,201 @@ export function confereCena(nome, a, ctx) {
   return P;
 }
 export const CENAS_V2 = ['porta-fechada', 'regra-do-dia', 'livro-viaja', 'buda-muda', 'tres-respostas', 'o-que-depende', 'seita-a-imperio', 'pedra-e-barro', 'prensa', 'troca-1492', 'claro-escuro', 'lampioes', 'fazer-nacao', 'devorar', 'tres-roupas', 'exilios', 'roda'];
+
+// ---------- volta 3 ----------
+const ID = /^[a-z0-9][a-z0-9-]*$/;
+const CENAS_D5 = ['frase-inteira', 'elos', 'efervescencia', 'limiar'];
+const CENAS_D6 = ['piscadela', 'conta-da-vaca', 'quase-comum', 'tabela-lentes'];
+export const CENAS_V3 = CENAS_D5.concat(CENAS_D6);
+
+// D5 (U28 a U31)
+function confereCenaD5(nome, a, ctx) {
+  const P = [];
+  const p = m => P.push(nome + ': ' + m);
+  const F = (x, onde) => { if (!ctx.fontes.has(x)) p(onde + ': fonte ' + JSON.stringify(x) + ' não é fonte da unidade'); };
+  const N = (x, onde) => { if (x != null && !ctx.nos.has(x)) p(onde + ': nó ' + x + ' não existe'); };
+  const conta = (arr, min, max, onde) => { const n = lista(arr).length; if (n < min || n > max) p(onde + ': ' + n + ' (pede ' + min + ' a ' + max + ')'); };
+  a = a || {};
+  if (a.titulo != null && !s(a.titulo)) p('titulo');
+  switch (nome) {
+    case 'frase-inteira': {
+      // U28: o parágrafo de 1844, frase a frase, na tradução citada; a famosa nunca anda sozinha
+      conta(a.frases, 3, 8, 'frases');
+      const n = lista(a.frases).length;
+      lista(a.frases).forEach((f, i) => {
+        const q = 'frases[' + i + ']';
+        if (!f || typeof f !== 'object' || !s(f.texto)) p(q + ': objeto com texto');
+        else if (f.nota != null && !s(f.nota)) p(q + '.nota');
+      });
+      if (!Number.isInteger(a.famosa) || a.famosa < 0 || a.famosa >= n) p('famosa: índice de uma frase de "frases"');
+      for (const k of ['obra', 'onde', 'tradutor']) if (!s(a[k])) p(k + ' obrigatório (obra, parte e ano, tradutor)');
+      F(a.fonte, 'fonte');
+      if (a.perguntas != null) { conta(a.perguntas, 1, 3, 'perguntas'); lista(a.perguntas).forEach((x, i) => { if (!s(x)) p('perguntas[' + i + ']'); }); }
+      if (a.ordem != null) {
+        const o = lista(a.ordem), esp = [...Array(n).keys()].filter(i => i !== a.famosa);
+        if (o.length !== esp.length || new Set(o).size !== o.length || !o.every(i => esp.includes(i))) p('ordem: todas as frases menos a famosa, uma vez cada (índices de "frases")');
+      }
+      // a frase do ópio nunca sem o suspiro (regra da U28): se alguma frase tem "ópio", alguma tem "suspiro"
+      const todas = lista(a.frases).map(f => (f && f.texto) || '').join(' ');
+      if (/ópio/i.test(todas) && !/suspiro/i.test(todas)) p('frases: tem "ópio" e não tem "suspiro"');
+      break;
+    }
+    case 'elos': {
+      // U29: a corrente da doutrina ao escritório; cada junta é a objeção a um passo
+      conta(a.elos, 4, 6, 'elos');
+      const ids = [];
+      lista(a.elos).forEach((e, i) => {
+        const q = 'elos[' + i + ']';
+        if (!s(e.id) || !ID.test(e.id) || ids.includes(e.id)) p(q + ': id único em [a-z0-9-]');
+        ids.push(e.id);
+        if (!s(e.titulo) || !s(e.texto)) p(q + ': titulo e texto');
+        F(e.fonte, q);
+      });
+      conta(a.juntas, 1, 10, 'juntas');
+      lista(a.juntas).forEach((j, i) => {
+        const q = 'juntas[' + i + ']', e = lista(j.entre);
+        const x = ids.indexOf(e[0]), y = ids.indexOf(e[1]);
+        if (e.length !== 2 || x < 0 || y < 0 || Math.abs(x - y) !== 1) p(q + ': entre = dois ids de elos vizinhos');
+        if (!s(j.objecao) || !s(j.de_quem)) p(q + ': objecao e de_quem');
+        F(j.fonte, q);
+      });
+      if (a.fim != null && !s(a.fim)) p('fim');
+      if (a.id != null && (!s(a.id) || !ID.test(a.id))) p('id em [a-z0-9-]');
+      break;
+    }
+    case 'efervescencia': {
+      // U30: os três momentos, cada um uma vez; "gente" só diz quantas figuras desenhar
+      conta(a.estados, 3, 3, 'estados');
+      const vistos = new Set();
+      lista(a.estados).forEach((e, i) => {
+        const q = 'estados[' + i + ']';
+        if (!['disperso', 'junto', 'depois'].includes(e.id) || vistos.has(e.id)) p(q + ': id disperso, junto ou depois, cada um uma vez');
+        vistos.add(e.id);
+        if (!s(e.titulo) || !s(e.texto)) p(q + ': titulo e texto');
+        F(e.fonte, q);
+      });
+      if (a.gente != null && (!Number.isInteger(a.gente) || a.gente < 20 || a.gente > 60)) p('gente: inteiro de 20 a 60');
+      if (a.pergunta != null && !s(a.pergunta)) p('pergunta');
+      break;
+    }
+    case 'limiar': {
+      // U31: os dois polos de Otto (que não se anulam), as partes do lugar de Eliade e exemplos que só trocam rótulos
+      const po = a.polos || {};
+      for (const k of ['tremendum', 'fascinans']) if (!po[k] || !s(po[k].titulo) || !s(po[k].texto)) p('polos.' + k + ': titulo e texto');
+      F(po.fonte, 'polos');
+      conta(a.partes, 2, 4, 'partes');
+      const ps = new Set();
+      lista(a.partes).forEach((x, i) => {
+        const q = 'partes[' + i + ']';
+        if (!['fora', 'limiar', 'dentro', 'centro'].includes(x.id) || ps.has(x.id)) p(q + ': id fora, limiar, dentro ou centro, cada um uma vez');
+        ps.add(x.id);
+        if (!s(x.titulo) || !s(x.texto)) p(q + ': titulo e texto');
+        F(x.fonte, q);
+      });
+      if (a.exemplos != null) {
+        conta(a.exemplos, 1, 4, 'exemplos');
+        const es = new Set();
+        lista(a.exemplos).forEach((x, i) => {
+          const q = 'exemplos[' + i + ']', r = x.rotulos || {};
+          if (!s(x.id) || !ID.test(x.id) || es.has(x.id)) p(q + ': id único em [a-z0-9-]');
+          es.add(x.id);
+          if (!s(x.nome)) p(q + ': nome');
+          if (!s(r.limiar) && !s(r.centro)) p(q + ': rotulos.limiar ou rotulos.centro');
+          if ((r.limiar != null && !s(r.limiar)) || (r.centro != null && !s(r.centro))) p(q + ': rótulo vazio');
+          N(x.no, q); F(x.fonte, q);
+        });
+      }
+      break;
+    }
+    default: p('cena desconhecida');
+  }
+  return P;
+}
+
+// D6 (U32 a U34)
+function confereCenaD6(nome, a, ctx) {
+  const P = [];
+  const p = m => P.push(nome + ': ' + m);
+  const F = (x, onde) => { if (!ctx.fontes.has(x)) p(onde + ': fonte ' + JSON.stringify(x) + ' não é fonte da unidade'); };
+  const N = (x, onde) => { if (x != null && !ctx.nos.has(x)) p(onde + ': nó ' + x + ' não existe'); };
+  const conta = (arr, min, max, onde) => { const n = lista(arr).length; if (n < min || n > max) p(onde + ': ' + n + ' (pede ' + min + ' a ' + max + ')'); };
+  a = a || {};
+  switch (nome) {
+    case 'piscadela': {
+      if (a.titulo != null && !s(a.titulo)) p('titulo');
+      if (a.fino != null && !s(a.fino)) p('fino');
+      if (a.camadas != null) { conta(a.camadas, 1, 4, 'camadas'); lista(a.camadas).forEach((c, i) => { if (!s(c)) p('camadas[' + i + ']'); }); }
+      F(a.fonte, 'fonte');
+      conta(a.leituras, 3, 5, 'leituras');
+      const ids = new Set();
+      lista(a.leituras).forEach((l, i) => {
+        const q = 'leituras[' + i + ']';
+        if (!s(l.id) || !ID.test(l.id) || ids.has(l.id)) p(q + ': id único em [a-z0-9-]'); ids.add(l.id);
+        if (!s(l.nome) || !s(l.texto)) p(q + ': nome e texto');
+        conta(l.contexto, 1, 4, q + '.contexto'); lista(l.contexto).forEach((c, j) => { if (!s(c)) p(q + '.contexto[' + j + ']'); });
+        if (a.camadas != null && lista(l.contexto).length > lista(a.camadas).length) p(q + ': mais contexto que camadas');
+        if (l.fonte != null) F(l.fonte, q);
+      });
+      if (a.depois != null) {
+        if (!s(a.depois.gesto)) p('depois.gesto');
+        conta(a.depois.leituras, 2, 6, 'depois.leituras');
+        lista(a.depois.leituras).forEach((x, i) => { const q = 'depois.leituras[' + i + ']'; if (!s(x.onde) || !s(x.quer_dizer)) p(q + ': onde e quer_dizer'); F(x.fonte, q); });
+      }
+      break;
+    }
+    case 'conta-da-vaca': {
+      if (a.titulo != null && !s(a.titulo)) p('titulo');
+      const anos = lista(a.anos);
+      conta(anos, 0, 2, 'anos');
+      const idsAno = new Set();
+      anos.forEach((y, i) => { const q = 'anos[' + i + ']'; if (!['chuva', 'seca'].includes(y.id) || idsAno.has(y.id)) p(q + ': id chuva ou seca, sem repetir'); idsAno.add(y.id); if (!s(y.titulo) || !s(y.texto)) p(q + ': titulo e texto'); F(y.fonte, q); });
+      const item = (x, q) => {
+        if (!s(x.rotulo) || !s(x.texto)) p(q + ': rotulo e texto'); F(x.fonte, q);
+        if (x.valor != null && (!num(x.valor) || !s(x.unidade))) p(q + ': valor é número e pede unidade');
+        if (x.unidade != null && x.valor == null) p(q + ': unidade sem valor');
+        if (x.por_ano != null) Object.keys(x.por_ano).forEach(k => { if (!idsAno.has(k) || !s(x.por_ano[k])) p(q + '.por_ano.' + k + ': ano que existe em anos, com texto'); });
+      };
+      conta(a.viva, 1, 6, 'viva'); lista(a.viva).forEach((x, i) => item(x, 'viva[' + i + ']'));
+      conta(a.morta, 1, 4, 'morta'); lista(a.morta).forEach((x, i) => item(x, 'morta[' + i + ']'));
+      for (const k of ['fora_da_conta', 'critica']) {
+        const x = a[k];
+        if (x == null) { if (k === 'fora_da_conta') p('fora_da_conta obrigatório'); continue; }
+        if (!s(x.texto) || !s(x.de_quem)) p(k + ': texto e de_quem'); F(x.fonte, k);
+      }
+      break;
+    }
+    case 'quase-comum': {
+      if (a.titulo != null && !s(a.titulo)) p('titulo');
+      F(a.fonte, 'fonte');
+      const fx = a.faixas || {};
+      for (const k of ['zero', 'uma', 'muitas']) if (!s(fx[k])) p('faixas.' + k);
+      if (fx.duas != null && !s(fx.duas)) p('faixas.duas');
+      conta(a.tipos, 1, 6, 'tipos');
+      const tipos = {};
+      lista(a.tipos).forEach((t, i) => {
+        const q = 'tipos[' + i + ']';
+        if (!s(t.id) || !ID.test(t.id) || tipos[t.id]) p(q + ': id único'); if (!s(t.nome)) p(q + ': nome');
+        conta(t.regras, 1, 6, q + '.regras');
+        const rs = new Set(); lista(t.regras).forEach((r, j) => { if (!s(r.id) || !ID.test(r.id) || rs.has(r.id) || !s(r.texto)) p(q + '.regras[' + j + ']: id único e texto'); rs.add(r.id); });
+        tipos[t.id] = rs;
+      });
+      if (a.exemplos != null) conta(a.exemplos, 0, 6, 'exemplos');
+      lista(a.exemplos).forEach((e, i) => {
+        const q = 'exemplos[' + i + ']';
+        if (!s(e.id) || !s(e.nome) || !s(e.texto)) p(q + ': id, nome e texto');
+        if (!tipos[e.tipo]) p(q + ': tipo ' + e.tipo + ' não existe');
+        else lista(e.quebra).forEach(r => { if (!tipos[e.tipo].has(r)) p(q + ': regra ' + r + ' não é do tipo ' + e.tipo); });
+        N(e.no, q); F(e.fonte, q);
+      });
+      break;
+    }
+    case 'tabela-lentes': {
+      if (a.titulo != null && !s(a.titulo)) p('titulo');
+      if (a.id !== 'tabela') p('id "tabela"');
+      if (a.abre != null && !['marx', 'weber', 'durkheim', 'otto-eliade', 'geertz', 'harris', 'boyer'].includes(a.abre)) p('abre: id de teoria');
+      break;
+    }
+    default: p('cena desconhecida');
+  }
+  return P;
+}

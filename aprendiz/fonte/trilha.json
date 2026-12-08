@@ -24,10 +24,26 @@
       "unidades": ["u11-segredo", "u12-regra", "u13-bagda-cordoba", "u14-buda-viaja", "u15-china", "u16-roma-estoicos", "u17-seita-a-imperio", "u18-catedrais-mali", "u19-renascimento-reforma", "u20-americas-1492", "u21-barroco-minas", "u22-luzes", "u23-romantismo-nacao", "u24-modernismo-22", "u25-kardec-brasil", "u26-seculo-guerras", "u27-filosofia-brasil"]
     },
     {
-      "id": "v3", "n": 3, "titulo": "Os porquês", "aberta": false,
+      "id": "v3", "n": 3, "titulo": "Os porquês", "aberta": true,
       "pergunta": "Por que cada uma é como é?",
-      "unidades": [],
-      "previstas": ["Com Durkheim", "Com Weber", "Com Marx", "Com Eliade", "Com Geertz", "Com Boyer", "Com Harris"]
+      "nota": "Aqui a ordem dos números e a das datas é a mesma, de 1844 a 2001, e ela é também uma conversa: cada teoria responde à anterior. Os mesmos quatro casos passam pelas sete lentes. Em cada caso, a voz de quem pratica vem primeiro, e nenhuma lente ganha: cada uma traz a objeção que recebe.",
+      "unidades": ["u28-marx", "u29-weber", "u30-durkheim", "u31-eliade-otto", "u32-geertz", "u33-harris", "u34-boyer"],
+      "teorias": [
+        {"id": "marx", "nome": "Marx", "unidade": "u28-marx", "lente": "ecologia", "no": "lente-marx", "pergunta": "A quem serve?", "esconde": ["Marx", "Engels", "Ortiz", "Worsley", "Löwy", "Feuerbach", "Müntzer", "Gutiérrez", "marxista", "classe dominante"]},
+        {"id": "weber", "nome": "Weber", "unidade": "u29-weber", "lente": "sociologia", "no": "lente-weber", "pergunta": "Que conduta ela cria?", "esconde": ["Weber", "Calvino", "calvinistas", "puritano", "puritanos", "ascese", "carisma", "vocação", "Baxter", "Franklin", "Tawney"]},
+        {"id": "durkheim", "nome": "Durkheim", "unidade": "u30-durkheim", "lente": "sociologia", "no": "lente-durkheim", "pergunta": "Que grupo ela une?", "esconde": ["Durkheim", "efervescência", "totem", "clã", "Evans-Pritchard", "Stanner", "O suicídio"]},
+        {"id": "otto-eliade", "nome": "Otto e Eliade", "unidade": "u31-eliade-otto", "lente": "historia", "no": "lente-eliade-otto", "pergunta": "O que se mostra ali?", "esconde": ["Otto", "Eliade", "numinoso", "hierofania", "tremendum", "fascinans", "mysterium"]},
+        {"id": "geertz", "nome": "Geertz", "unidade": "u32-geertz", "lente": "antropologia", "no": "lente-geertz", "pergunta": "O que isso quer dizer para eles?", "esconde": ["Geertz", "Ryle", "piscadela", "descrição densa", "sistema de símbolos", "Asad", "Lindstrom"]},
+        {"id": "harris", "nome": "Harris", "unidade": "u33-harris", "lente": "ecologia", "no": "lente-harris", "pergunta": "Que conta fecha?", "esconde": ["Harris", "materialismo cultural", "Douglas", "Heston", "Sahlins", "Prandi", "mercado religioso"]},
+        {"id": "boyer", "nome": "Boyer", "unidade": "u34-boyer", "lente": "cognitiva", "no": "lente-cognitiva", "pergunta": "Por que é fácil de pensar?", "esconde": ["Boyer", "Barrett", "Guthrie", "Whitehouse", "Nyhof", "quase comum", "contraintuitivo"]}
+      ],
+      "casos": [
+        {"id": "terreiro", "nome": "O terreiro de Umbanda", "no": "umbanda", "onde": "Niterói e Rio de Janeiro, desde 1908", "voz_de": "u34-boyer"},
+        {"id": "reforma", "nome": "A Reforma", "no": "reforma", "onde": "Wittenberg, 1517", "voz_de": "u34-boyer"},
+        {"id": "vaca", "nome": "A vaca sagrada", "no": "vaca-sagrada", "onde": "Índia, sobretudo o norte", "voz_de": "u34-boyer"},
+        {"id": "tanna", "nome": "John Frum, em Tanna", "no": "john-frum", "onde": "Ilha de Tanna, Vanuatu, desde cerca de 1940", "voz_de": "u34-boyer"}
+      ],
+      "fecho": {"unidade": "u34-boyer", "volta_a": "u01-mao-na-parede", "texto": "A trilha termina onde começou: na mão pintada no escuro de Chauvet, agora com sete jeitos de olhar para ela, e com a pergunta que sobra para você."}
     }
   ],
   "unidades": [
@@ -57,6 +73,13 @@
     {"id": "u24-modernismo-22", "n": 24, "volta": 2, "titulo": "Modernismo e a Semana de 22", "curto": "A Semana de 22", "pergunta": "Copiar, recusar ou devorar o que vem de fora?", "dominio": "arte", "dominios2": ["letras", "historia"], "ancora": "modernismo-brasileiro"},
     {"id": "u25-kardec-brasil", "n": 25, "volta": 2, "titulo": "Kardec no Brasil", "curto": "Kardec no Brasil", "pergunta": "Por que uma doutrina de Paris virou religião no Brasil?", "dominio": "fe", "dominios2": ["historia", "lente"], "ancora": "espiritismo"},
     {"id": "u26-seculo-guerras", "n": 26, "volta": 2, "titulo": "O século das guerras", "curto": "O século das guerras", "pergunta": "O que as ideias fazem quando precisam fugir?", "dominio": "filosofia", "dominios2": ["historia", "letras"], "ancora": "arendt"},
-    {"id": "u27-filosofia-brasil", "n": 27, "volta": 2, "titulo": "A filosofia brasileira de hoje", "curto": "Filosofia no Brasil", "pergunta": "De quantos lugares vem o pensamento que se faz aqui?", "dominio": "filosofia", "dominios2": ["fe", "letras"], "ancora": "filosofia-no-brasil"}
+    {"id": "u27-filosofia-brasil", "n": 27, "volta": 2, "titulo": "A filosofia brasileira de hoje", "curto": "Filosofia no Brasil", "pergunta": "De quantos lugares vem o pensamento que se faz aqui?", "dominio": "filosofia", "dominios2": ["fe", "letras"], "ancora": "filosofia-no-brasil"},
+    {"id": "u28-marx", "n": 28, "volta": 3, "titulo": "Com Marx: o suspiro e o ópio", "curto": "Com Marx", "pergunta": "A fé consola quem sofre ou segura quem poderia se levantar?", "dominio": "lente", "dominios2": ["fe", "historia"], "ancora": "lente-marx"},
+    {"id": "u29-weber", "n": 29, "volta": 3, "titulo": "Com Weber: a ideia que muda a conta", "curto": "Com Weber", "pergunta": "Uma crença pode mudar a economia de um povo?", "dominio": "lente", "dominios2": ["fe", "historia"], "ancora": "lente-weber"},
+    {"id": "u30-durkheim", "n": 30, "volta": 3, "titulo": "Com Durkheim: a sociedade no altar", "curto": "Com Durkheim", "pergunta": "Quando um grupo adora, o que ele adora?", "dominio": "lente", "dominios2": ["fe", "historia"], "ancora": "lente-durkheim"},
+    {"id": "u31-eliade-otto", "n": 31, "volta": 3, "titulo": "Com Otto e Eliade: o sagrado é coisa própria", "curto": "Com Otto e Eliade", "pergunta": "E se a fé não for sinal de outra coisa?", "dominio": "lente", "dominios2": ["fe", "historia"], "ancora": "lente-eliade-otto"},
+    {"id": "u32-geertz", "n": 32, "volta": 3, "titulo": "Com Geertz: ler por cima do ombro", "curto": "Com Geertz", "pergunta": "Dá para entender uma fé sem crer nela e sem desmontá-la?", "dominio": "lente", "dominios2": ["fe", "letras"], "ancora": "lente-geertz"},
+    {"id": "u33-harris", "n": 33, "volta": 3, "titulo": "Com Harris: a conta do sagrado", "curto": "Com Harris", "pergunta": "Por trás de todo tabu existe uma conta?", "dominio": "lente", "dominios2": ["fe", "terra"], "ancora": "lente-harris"},
+    {"id": "u34-boyer", "n": 34, "volta": 3, "titulo": "Com Boyer: a mente que crê", "curto": "Com Boyer", "pergunta": "Por que deuses e espíritos são tão fáceis de pensar?", "dominio": "lente", "dominios2": ["fe", "arte"], "ancora": "lente-cognitiva"}
   ]
 }

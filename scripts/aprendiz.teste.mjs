@@ -8,11 +8,15 @@
 // o service worker, o manifesto, os ícones e a imagem da prévia.
 // A frente F1 da volta 2 (encaixe) acrescentou a seção "volta 2": as 15 fortes e os 6 fios do desenho da volta 2, as 17 cenas
 // (arquivo, base.json, service worker, banco de prova e args no formato documentado), o jv, os selos e o mínimo de cada unidade.
+// A frente F1 da volta 3 (encaixe) acrescentou a seção "volta 3" (docs/aprendiz/desenho-volta3.md): a volta na trilha (teorias,
+// casos, fecho), o mínimo de cada unidade, os quatro casos com a voz antes e do mesmo tamanho, as lentes, os selos, o jl, as 8
+// cenas, as 14 fortes, os 3 fios, os nós novos, os CSS novos, os cuidados de conteúdo que dá para conferir por texto e as
+// chaves novas da guarda (o jl, o "E você?" da U34, o Advogado e o placar do Troque a lente).
 import { readFile, readdir, access } from 'node:fs/promises';
 import vm from 'node:vm';
 import { leFonte, valida, gera, xTempo as xTempoRobo, LICENCA_OK } from './aprendiz-atlas.mjs';
 import { projeta as projetaMapa, PROJ as PROJ_MAPA } from './aprendiz-mapa.mjs';
-import { confereCena, CENAS_V2 } from './aprendiz-cenas.mjs';
+import { confereCena, CENAS_V2, CENAS_V3 } from './aprendiz-cenas.mjs';
 
 const estrito = process.argv.includes('--estrito');
 let falhas = 0;
@@ -306,7 +310,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     if (!f.passos.some(p => V2.includes(p.unidade))) probF2.push(id + ': nenhum passo numa unidade da volta 2');
     f.passos.forEach((p, i) => { if (!p.unidade || !UM.get(p.unidade)?.nos.includes(p.no)) probF2.push(id + ': ' + p.no + ' sem unidade que o liste'); if (i < f.passos.length - 1 && !(p.ponte || '').trim()) probF2.push(id + ': passo ' + (i + 1) + ' sem ponte'); });
   }
-  ok(probF2.length === 0 && fios.length === 11, 'volta 2: os 6 fios prontos do desenho (11 no atlas), na ordem dos nós, cada passo numa unidade que o lista, com ponte' + (probF2.length ? ': ' + probF2.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
+  ok(probF2.length === 0 && fios.length >= 11, 'volta 2: os 6 fios prontos do desenho (11 no atlas com as voltas 1 e 2), na ordem dos nós, cada passo numa unidade que o lista, com ponte' + (probF2.length ? ': ' + probF2.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
   // as 17 cenas: arquivo, base.json, service worker, exemplo no banco de prova, e os args de verdade no formato documentado
   const CENA_DE = { 'u11-segredo': 'porta-fechada', 'u12-regra': 'regra-do-dia', 'u13-bagda-cordoba': 'livro-viaja', 'u14-buda-viaja': 'buda-muda', 'u15-china': 'tres-respostas', 'u16-roma-estoicos': 'o-que-depende', 'u17-seita-a-imperio': 'seita-a-imperio', 'u18-catedrais-mali': 'pedra-e-barro', 'u19-renascimento-reforma': 'prensa', 'u20-americas-1492': 'troca-1492', 'u21-barroco-minas': 'claro-escuro', 'u22-luzes': 'lampioes', 'u23-romantismo-nacao': 'fazer-nacao', 'u24-modernismo-22': 'devorar', 'u25-kardec-brasil': 'tres-roupas', 'u26-seculo-guerras': 'exilios', 'u27-filosofia-brasil': 'roda' };
   const swTxt = await le('aprendiz/sw.js');
@@ -364,6 +368,210 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   const htmlCasca = await le('aprendiz.html');
   const faltaCss = cssNovos.filter(c => !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(htmlCasca) || !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(bancoTxt) || !swTxt.includes("R + 'css/" + c + ".css'"));
   ok(faltaCss.length === 0 && /css\/d\.css[\s\S]*css\/d2\.css[\s\S]*css\/d3\.css[\s\S]*css\/d4\.css/.test(htmlCasca), 'css/d2.css, d3.css e d4.css ligados na casca (depois de d.css), no banco de prova e na casca do service worker' + (faltaCss.length ? ': faltam ' + faltaCss.join(', ') : ''));
+
+  // --- volta 3 (docs/aprendiz/desenho-volta3.md): a volta na trilha, o mínimo de cada unidade, os quatro casos, as lentes,
+  //     os selos, o jl, as 8 cenas, as 14 fortes, os 3 fios, os CSS novos e os cuidados de conteúdo ---
+  const V3T = F.trilha.voltas[2], V3 = V3T.unidades || [];
+  const IDS_V3 = ['u28-marx', 'u29-weber', 'u30-durkheim', 'u31-eliade-otto', 'u32-geertz', 'u33-harris', 'u34-boyer'];
+  const TEORIAS = { 'u28-marx': ['marx', 'ecologia', 'lente-marx'], 'u29-weber': ['weber', 'sociologia', 'lente-weber'], 'u30-durkheim': ['durkheim', 'sociologia', 'lente-durkheim'], 'u31-eliade-otto': ['otto-eliade', 'historia', 'lente-eliade-otto'], 'u32-geertz': ['geertz', 'antropologia', 'lente-geertz'], 'u33-harris': ['harris', 'ecologia', 'lente-harris'], 'u34-boyer': ['boyer', 'cognitiva', 'lente-cognitiva'] };
+  const CASOS = { terreiro: 'umbanda', reforma: 'reforma', vaca: 'vaca-sagrada', tanna: 'john-frum' };
+  const probT3 = [];
+  if (V3T.id !== 'v3' || V3T.aberta !== true || V3T.titulo !== 'Os porquês' || V3T.pergunta !== 'Por que cada uma é como é?' || 'previstas' in V3T) probT3.push('a volta 3 aberta, "Os porquês", com a pergunta do desenho e sem "previstas"');
+  if (V3.join() !== IDS_V3.join()) probT3.push('as 7 unidades na ordem do desenho (' + V3.join(', ') + ')');
+  const teo = V3T.teorias || [];
+  if (teo.map(t => t.unidade).join() !== IDS_V3.join()) probT3.push('teorias: as sete, na ordem das unidades');
+  for (const t of teo) {
+    const esp = TEORIAS[t.unidade] || [];
+    if (t.id !== esp[0] || t.lente !== esp[1] || t.no !== esp[2] || !NO.has(t.no) || !(t.nome || '').trim() || !(t.pergunta || '').trim() || !Array.isArray(t.esconde) || !t.esconde.length || !B.lentes.some(l => l.id === t.lente)) probT3.push('teoria ' + t.id + ': id, lente de base, nó, nome, pergunta e esconde');
+  }
+  const casosT = V3T.casos || [];
+  if (casosT.map(c => c.id).join() !== Object.keys(CASOS).join() || !casosT.every(c => c.no === CASOS[c.id] && NO.has(c.no) && (c.nome || '').trim() && (c.onde || '').trim() && c.voz_de === 'u34-boyer')) probT3.push('casos: terreiro, reforma, vaca e tanna, com o nó, o nome, onde e voz_de u34-boyer');
+  if ((casosT.find(c => c.id === 'tanna') || {}).nome !== 'John Frum, em Tanna') probT3.push('o caso de Tanna se chama "John Frum, em Tanna" (não "culto da carga")');
+  if (!(V3T.fecho && V3T.fecho.unidade === 'u34-boyer' && V3T.fecho.volta_a === 'u01-mao-na-parede' && (V3T.fecho.texto || '').trim())) probT3.push('fecho: a U34 volta à U1');
+  ok(probT3.length === 0, 'volta 3 na trilha: aberta, as 7 unidades na ordem, as sete teorias (lente de base, nó, pergunta, palavras a esconder), os quatro casos e o laço da U34 para a U1' + (probT3.length ? '\n        ' + probT3.slice(0, 8).join('\n        ') : ''));
+
+  // cada unidade: o mínimo do desenho (seção 3), os quatro casos, as lentes, o selo e o jl
+  const JL = 'O que esta lente vê, e o que ela não vê?';
+  const SELOS3 = {
+    'u28-marx': 'Ainda não lida por alguém de terreiro nem por um teólogo da libertação.',
+    'u29-weber': 'Ainda não lida por alguém de terreiro nem por um pastor reformado.',
+    'u30-durkheim': 'Ainda não lida por alguém de um povo aborígene da Austrália central nem por alguém de terreiro.',
+    'u31-eliade-otto': 'Ainda não lida por alguém de terreiro nem por um historiador das religiões.',
+    'u32-geertz': 'Ainda não lida por um hindu de Bali nem por alguém de terreiro.',
+    'u33-harris': 'Ainda não lida por um hindu, um judeu e um muçulmano praticantes.',
+    'u34-boyer': 'Ainda não lida por alguém de terreiro, por um luterano, por um hindu praticante nem por alguém de Tanna.'
+  };
+  const probU3 = [], graus3 = [];
+  for (const uid of IDS_V3) {
+    const u = UM.get(uid); if (!u) { probU3.push(uid + ': sem dados'); continue; }
+    const q = uid.slice(0, 3).toUpperCase() + ': ';
+    const A = new Map(u.afirmacoes.map(a => [a.id, a])), todos = u.sessoes.flatMap(s => s.blocos), ult = u.sessoes[u.sessoes.length - 1];
+    if (u.volta !== 3 || u.dominio !== 'lente' || !(u.dominios2 || []).includes('fe') || u.estado !== 'pronta') probU3.push(q + 'volta 3, domínio lente, fé entre os outros, pronta');
+    if (u.sessoes.length !== 7 || ult.tipo !== 'mao' || u.sessoes[0].tipo !== 'porta') probU3.push(q + '7 sessões, da porta à mão na massa');
+    if (u.afirmacoes.length < 13 || u.afirmacoes.length > 15) probU3.push(q + u.afirmacoes.length + ' afirmações (pede 13 a 15)');
+    const nk = t => u.cartoes.filter(k => k.tipo === t).length;
+    if (u.cartoes.length < 8 || u.cartoes.length > 10 || nk('onde') !== 2 || nk('conexao') !== 2 || nk('principio') < 1 || nk('sua-resposta') !== 1 || nk('pergunta') < 2 || nk('pergunta') > 4) probU3.push(q + 'cartões (8 a 10: dois onde, dois conexão, um princípio, a sua resposta, 2 a 4 perguntas)');
+    const m = u.midias;
+    if (m.filmes.length !== 2 || m.livros.length < 2 || m.livros.length > 4 || m.videos.length < 2 || m.videos.length > 4 || m.imagens.length < 4 || m.imagens.length > 6) probU3.push(q + 'mídias: 2 filmes, 2 a 4 livros, 2 a 4 vídeos, 4 a 6 imagens');
+    const vozes = [...m.videos, ...m.livros].map(x => x.voz);
+    if (!vozes.includes('de_dentro') || !vozes.includes('de_fora')) probU3.push(q + 'um vídeo ou livro de dentro e um de fora');
+    if (!m.livros.some(l => l.lingua_original === 'pt' || (l.edicao && (l.edicao.tradutor || '').trim()))) probU3.push(q + 'um livro com tradutor');
+    // os quatro casos: voz (tradição) antes do diz (leitura), do mesmo tamanho, origem e o que a lente não vê
+    const cs = u.casos || [];
+    if (cs.map(c => c.caso).sort().join() !== Object.keys(CASOS).sort().join()) probU3.push(q + 'os quatro casos, uma vez cada');
+    const seqs = u.sessoes.map(s => s.blocos.flatMap(b => b.afirma || []));
+    const antes = (a, b) => seqs.some(sq => sq.includes(a) && sq.includes(b) && sq.indexOf(a) < sq.indexOf(b));
+    for (const c of cs) {
+      const v = A.get(c.voz), d = A.get(c.diz), qc = q + c.caso + ': ';
+      if (!v || v.tipo !== 'tradicao' || !d || d.tipo !== 'leitura' || !(d.de_quem || '').trim()) { probU3.push(qc + 'voz é tradição e diz é leitura com de_quem'); continue; }
+      if (v.texto.length < 0.8 * d.texto.length) probU3.push(qc + 'a voz tem ' + v.texto.length + ' letras, menos de 80% do diz (' + d.texto.length + ')');
+      if (!antes(c.voz, c.diz)) probU3.push(qc + 'na sessão, a voz vem antes do diz');
+      if (!['autor', 'herdeiro', 'aprendiz'].includes(c.origem)) probU3.push(qc + 'origem autor, herdeiro ou aprendiz');
+      if (c.origem === 'aprendiz' && (d.certeza === 'alta' || !/Aprendiz/.test(d.de_quem))) probU3.push(qc + 'aplicação do Aprendiz nunca é alta e diz que é do Aprendiz');
+      if (!(c.nao_ve || '').trim() || c.nao_ve.length > 200) probU3.push(qc + 'nao_ve com até 200 letras');
+      if (c.nao_ve_de != null && !A.has(c.nao_ve_de) && !(u.lentes || []).some(l => l.id === c.nao_ve_de)) probU3.push(qc + 'nao_ve_de é afirmação ou lente da unidade');
+    }
+    // vozes_antes (o porco da U33): a voz antes da leitura, com 80% do tamanho
+    for (const x of u.vozes_antes || []) {
+      const v = A.get(x.voz), l = A.get(x.lente);
+      if (!v || v.tipo !== 'tradicao' || !l || !antes(x.voz, x.lente) || v.texto.length < 0.8 * l.texto.length) probU3.push(q + 'vozes_antes ' + x.voz + ' antes de ' + x.lente + ', do mesmo tamanho');
+    }
+    // lentes: três ou mais, a tradição primeiro e do mesmo tamanho, objeção em todas, a lente da teoria entre elas
+    const L = u.lentes || [], trad = L[0], outras = L.slice(1), med = outras.reduce((s, l) => s + l.diz.length, 0) / Math.max(1, outras.length);
+    if (L.length < 3 || !trad || trad.id !== 'tradicao' || trad.diz.length < 0.8 * med || !L.every(l => (l.objecao || '').trim()) || !L.some(l => l.id === TEORIAS[uid][1])) probU3.push(q + 'lentes: 3 ou mais, a da tradição primeiro e do mesmo tamanho, objeção em todas, a lente da teoria');
+    if (!(u.revisao_externa && u.revisao_externa.pendente === true && u.revisao_externa.texto === SELOS3[uid])) probU3.push(q + 'selo "' + SELOS3[uid] + '"');
+    const jl = todos.filter(b => b.id === 'jl'), jogosUlt = ult.blocos.filter(b => b.t === 'jogo');
+    if (jl.length !== 1 || jl[0].t !== 'jogo' || jl[0].jogo !== 'escreva' || jl[0].texto !== JL || jogosUlt[jogosUlt.length - 1] !== jl[0]) probU3.push(q + 'o jl, escreva, "' + JL + '", último jogo da última sessão');
+    const nJ = todos.filter(b => (b.t === 'jogo' && b.id !== 'jl') || b.t === 'aposta').length;
+    if (nJ < 4) probU3.push(q + nJ + ' jogos e apostas sem contar o jl (pede 4)');
+    if (!todos.some(b => b.t === 'aposta') || !u.cartoes.some(k => k.tipo === 'sua-resposta' && (k.dias || []).includes(21))) probU3.push(q + 'a aposta da porta e o cartão da sua resposta aos 21 dias');
+    if (!(u.principios || []).length || !(u.principios || []).every(p => (p.objecao || '').trim()) || !(u.debates || []).length) probU3.push(q + 'princípios com objeção e um debate');
+    if (!u.afirmacoes.some(a => a.tipo === 'disputa')) probU3.push(q + 'a objeção principal como disputa');
+    const g = { alta: 0, media: 0, baixa: 0 }; u.afirmacoes.forEach(a => g[a.certeza]++); graus3.push(q + g.alta + '/' + g.media + '/' + g.baixa);
+  }
+  ok(probU3.length === 0, 'volta 3: cada unidade com 7 sessões, 13 a 15 afirmações, cartões, mídias de dentro e de fora, os quatro casos (voz antes e do mesmo tamanho, origem, o que não vê), lentes com a tradição primeiro, o selo do desenho, o jl e 4 jogos além dele' + (probU3.length ? '\n        ' + probU3.slice(0, 10).join('\n        ') : ''));
+  info('volta 3, afirmações alta/media/baixa: ' + graus3.join(' · '));
+
+  // a U34 volta à U1: a mesma foto de Chauvet na porta, a tabela, o exercício x-volta no fim
+  {
+    const u = UM.get('u34-boyer'), ult = u ? u.sessoes[u.sessoes.length - 1] : null, s1 = u ? u.sessoes[0] : null;
+    const tem = (s, f) => s && s.blocos.some(f);
+    ok(u && tem(s1, b => b.t === 'foto' && b.img === 'i-u01-cavalos-chauvet') && tem(ult, b => b.t === 'peca' && b.peca === 'tabela-lentes') && tem(ult, b => b.t === 'exercicio' && b.id === 'x-volta' && /Chauvet/.test(b.texto)) && u.nos.includes('chauvet') && u.nos.includes('homem-leao'),
+      'a U34 fecha a trilha: abre com a foto de Chauvet da U1, termina na tabela das sete lentes, no jl e no exercício x-volta, de volta à parede');
+  }
+
+  // as 8 cenas: arquivo, base.json, service worker, exemplo no banco3.js, e os args de verdade no formato documentado
+  const CENA_V3 = { 'u28-marx': ['frase-inteira'], 'u29-weber': ['elos'], 'u30-durkheim': ['efervescencia'], 'u31-eliade-otto': ['limiar'], 'u32-geertz': ['piscadela'], 'u33-harris': ['conta-da-vaca'], 'u34-boyer': ['quase-comum', 'tabela-lentes'] };
+  let banco3 = null;
+  try { const jan = { APRENDIZ: { util: { idOk: x => /^[a-z0-9][a-z0-9-]*$/.test(x || '') }, dados: () => Promise.reject(new Error('x')), montaPeca: () => null }, APRENDIZ_BANCO2: { ex: {}, ordem: [] } }; vm.runInNewContext(await le('aprendiz/pecas/teste/banco3.js'), { window: jan, location: { search: '' }, URLSearchParams, Promise, JSON }); banco3 = jan.APRENDIZ_BANCO3; } catch (e) { banco3 = null; }
+  const probC3 = [];
+  if (JSON.stringify(Object.values(CENA_V3).flat().sort()) !== JSON.stringify([...CENAS_V3].sort())) probC3.push('a tabela de cenas não bate com scripts/aprendiz-cenas.mjs');
+  for (const nome of CENAS_V3) {
+    if (!(await existe('aprendiz/pecas/' + nome + '.js'))) probC3.push(nome + ': sem arquivo');
+    if (!(B.cenas || []).includes(nome)) probC3.push(nome + ': fora de base.json > cenas');
+    if (!swPecas.includes("'" + nome + "'")) probC3.push(nome + ': fora de PECAS no sw.js');
+    if (!(banco3 && banco3.ex && banco3.ex[nome] && banco3.ordem.includes(nome) && /Exemplo/.test(JSON.stringify(banco3.ex[nome].args)))) probC3.push(nome + ': sem exemplo marcado no banco de prova');
+    else if (nome !== 'tabela-lentes') probC3.push(...confereCena(nome, banco3.ex[nome].args, { fontes: new Set(Array.from({ length: 14 }, (_, i) => 's' + (i + 1))), nos: new Set(NO.keys()) }).map(m => 'banco3 > ' + m));
+  }
+  if (!/banco2\.js[\s\S]*banco3\.js[\s\S]*banco\.js/.test(bancoTxt)) probC3.push('teste.html não carrega banco3.js entre banco2.js e banco.js');
+  for (const [uid, nomes] of Object.entries(CENA_V3)) {
+    const u = UM.get(uid); if (!u) { probC3.push(uid + ': sem dados'); continue; }
+    for (const nome of nomes) {
+      const blocos = u.sessoes.flatMap(s => s.blocos).filter(b => b.t === 'peca' && b.peca === nome);
+      if (!blocos.length) { probC3.push(uid + ': sem a cena ' + nome); continue; }
+      const ctx = { fontes: new Set(u.fontes.map(f => f.id)), nos: new Set(NO.keys()), imagens: new Set(u.midias.imagens.map(i => i.id)) };
+      for (const b of blocos) probC3.push(...confereCena(nome, b.args, ctx).map(m => uid + ' > ' + m));
+    }
+  }
+  ok(probC3.length === 0, 'volta 3: as 8 cenas com arquivo, base.json, service worker e exemplo marcado no banco de prova (banco3.js); os args de cada unidade e dos exemplos no formato documentado na cena' + (probC3.length ? '\n        ' + probC3.slice(0, 8).join('\n        ') : ''));
+
+  // as 14 fortes da seção 7 (nos arquivos das unidades das lentes, como o desenho pede), cada uma com aposta
+  const FORTES_V3 = ['c-forte-weber-responde-marx', 'c-forte-engels-camponeses', 'c-forte-marx-libertacao', 'c-forte-taiping-marx', 'c-forte-franklin-weber', 'c-forte-weber-china', 'c-forte-australia-paris', 'c-forte-revolucao-efervescencia', 'c-forte-tylor-boyer', 'c-forte-lutero-otto', 'c-forte-eleusis-misterio', 'c-forte-teias-weber-geertz', 'c-forte-marx-harris', 'c-forte-homem-leao-boyer'];
+  const PAR_V3 = { 'c-forte-franklin-weber': ['iluminismo', 'lente-weber'], 'c-forte-homem-leao-boyer': ['homem-leao', 'lente-cognitiva'], 'c-forte-tylor-boyer': ['lente-tylor-frazer', 'lente-cognitiva'], 'c-forte-eleusis-misterio': ['eleusis', 'lente-eliade-otto'] };
+  const probF3 = FORTES_V3.filter(id => !CID.has(id) || !(CID.get(id).aposta || '').trim()).map(id => id + ': falta ou sem aposta');
+  for (const [id, par] of Object.entries(PAR_V3)) { const c = CID.get(id); if (c && (c.de !== par[0] || c.para !== par[1])) probF3.push(id + ': de ' + par[0] + ' para ' + par[1]); }
+  if (CID.get('c-forte-eleusis-misterio')?.base !== 'leitura') probF3.push('c-forte-eleusis-misterio é leitura do Aprendiz');
+  if (FORTES_V3.some(id => CID.has(id) && CID.get(id).grupo === 'fortes')) probF3.push('as fortes da volta 3 ficam nos arquivos das unidades, não em fortes.json');
+  ok(probF3.length === 0, 'volta 3: as 14 conexões fortes estão no atlas, cada uma com aposta, nos arquivos das unidades das lentes' + (probF3.length ? ': ' + probF3.slice(0, 6).join('; ') : ''));
+
+  // os três fios prontos da seção 7
+  const FIOS_V3 = {
+    'fio-sete-jeitos-de-olhar': ['chauvet', 'lente-marx', 'lente-weber', 'lente-durkheim', 'lente-eliade-otto', 'lente-geertz', 'lente-harris', 'lente-cognitiva', 'homem-leao'],
+    'fio-a-fe-segura-ou-levanta': ['guerra-camponeses', 'lente-marx', 'taiping', 'canudos', 'john-frum', 'teologia-libertacao', 'paulo-freire'],
+    'fio-o-terreiro-sete-vezes': ['umbanda', 'lente-marx', 'lente-weber', 'lente-durkheim', 'lente-eliade-otto', 'lente-geertz', 'lente-harris', 'lente-cognitiva', 'lente-brasil']
+  };
+  const probFi3 = [];
+  for (const [id, nos] of Object.entries(FIOS_V3)) {
+    const f = fios.find(x => x.id === id);
+    if (!f) { probFi3.push('falta ' + id); continue; }
+    if (f.passos.map(p => p.no).join() !== nos.join()) probFi3.push(id + ': passos fora da ordem do desenho');
+    if (!f.passos.some(p => V3.includes(p.unidade))) probFi3.push(id + ': nenhum passo numa unidade da volta 3');
+    f.passos.forEach((p, i) => { if (!p.unidade || !UM.get(p.unidade)?.nos.includes(p.no)) probFi3.push(id + ': ' + p.no + ' sem unidade que o liste'); if (i < f.passos.length - 1 && !(p.ponte || '').trim()) probFi3.push(id + ': passo ' + (i + 1) + ' sem ponte'); });
+  }
+  const fioT = fios.find(x => x.id === 'fio-o-terreiro-sete-vezes');
+  if (fioT && !fioT.passos.slice(1, 8).every(p => /^Com .+(herdeiro|aplicação do Aprendiz|o próprio autor)/.test(p.ponte || ''))) probFi3.push('fio-o-terreiro-sete-vezes: cada ponte de lente diz a marca de origem da célula');
+  if (fioT && fioT.pergunta !== 'Quem tem o direito de explicar?') probFi3.push('fio-o-terreiro-sete-vezes: a pergunta do desenho');
+  ok(probFi3.length === 0 && fios.length === 14, 'volta 3: os 3 fios prontos do desenho (14 no atlas), na ordem dos nós, cada passo numa unidade que o lista, com ponte; o do terreiro com a marca de origem de cada célula' + (probFi3.length ? ': ' + probFi3.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
+
+  // os nós novos (seção 4): abertos, com fonte; os que saem de esqueleto, abertos
+  const NOS_V3 = ['vaca-sagrada', 'john-frum', 'tabu-do-porco', 'hinduismo-bali', 'taiping', 'canudos', 'teologia-libertacao', 'guerra-camponeses', 'azande-oraculo', 'lente-geertz', 'lente-harris', 'lente-tylor-frazer', 'sonho-aborigine', 'hinduismo-bhakti', 'revolucao-industrial'];
+  const fechadosV3 = NOS_V3.filter(id => NO.get(id)?.estado !== 'aberto');
+  ok(fechadosV3.length === 0, 'volta 3: os 9 nós novos e os 6 que saíram de esqueleto estão abertos, com fonte' + (fechadosV3.length ? ': ' + fechadosV3.join(', ') : ''));
+
+  // os cuidados de conteúdo que dá para conferir por texto
+  const probK = [];
+  // (1) a frase do ópio nunca anda sozinha: todo texto com "ópio" traz "suspiro" (as frases da cena frase-inteira contam juntas)
+  const semSuspiro = [];
+  const anda = (o, onde) => {
+    if (typeof o === 'string') { if (/ópio/i.test(o) && !/suspiro/i.test(o)) semSuspiro.push(onde + ': ' + o.slice(0, 60)); return; }
+    if (Array.isArray(o)) return o.forEach((x, i) => anda(x, onde));
+    if (o && typeof o === 'object') {
+      if (Array.isArray(o.frases) && typeof o.famosa === 'number') { const j = o.frases.map(f => (f && f.texto) || '').join(' '); if (/ópio/i.test(j) && !/suspiro/i.test(j)) semSuspiro.push(onde + ': frases da frase-inteira'); for (const [k, v] of Object.entries(o)) if (k !== 'frases') anda(v, onde); return; }
+      for (const v of Object.values(o)) anda(v, onde);
+    }
+  };
+  US.forEach(u => anda(u, 'u/' + u.id)); anda(DADOS.atlas.nos, 'atlas.json (nós)'); anda(DADOS.atlas.unidades, 'atlas.json (unidades)'); anda(DADOS.conexoes, 'conexoes.json'); anda(DADOS.midias, 'midias.json');
+  anda(JSON.parse(await le('aprendiz/dados/busca.json')), 'busca.json'); anda(F.trilha, 'trilha.json');
+  if (semSuspiro.length) probK.push('"ópio" sem "suspiro": ' + semSuspiro.slice(0, 3).join('; '));
+  const u28 = UM.get('u28-marx');
+  if (u28) {
+    const cit = u28.sessoes.flatMap(s => s.blocos).filter(b => b.t === 'citacao' && /ópio/.test(b.texto || ''));
+    if (!cit.length || !cit.every(b => /suspiro da criatura oprimida/.test(b.texto) && /1844/.test(b.onde + b.obra))) probK.push('U28: a citação do parágrafo inteiro de 1844, com o suspiro');
+    const fi = u28.sessoes[0].blocos.find(b => b.t === 'peca' && b.peca === 'frase-inteira');
+    if (!fi || !(fi.args.tradutor || '').trim()) probK.push('U28: a cena frase-inteira na mesma sessão da porta, com tradutor');
+  }
+  // (2) nenhuma foto de Spencer e Gillen, de objeto secreto ou de povo aborígene; nenhuma figura do Profeta
+  for (const uid of IDS_V3) for (const i of (UM.get(uid)?.midias.imagens || [])) {
+    const s = [i.alt, i.legenda, i.autor, i.pagina, i.titulo].join(' ');
+    if (/Spencer|Gillen|tjurunga|churinga|abor[ií]gen|Aborigin/i.test(s)) probK.push(uid + ' ' + i.id + ': imagem de Spencer e Gillen, objeto secreto ou povo aborígene');
+    if (/Maom[ée]|Muhammad|Mu[hḥ]ammad|Profeta/i.test(s)) probK.push(uid + ' ' + i.id + ': imagem ligada ao Profeta');
+  }
+  // (3) Eliade e a Legião, com fonte, como fato e como disputa
+  const u31 = UM.get('u31-eliade-otto');
+  if (u31 && !(u31.afirmacoes.some(a => a.tipo === 'fato' && /Legião/.test(a.texto) && a.certeza !== 'baixa') && u31.afirmacoes.some(a => a.tipo === 'disputa' && /Legião/.test(a.texto + JSON.stringify(a.lados))))) probK.push('U31: os laços de Eliade com a Legião, num fato com fonte e numa disputa');
+  // (4) U33: as vozes hindu, judaica e muçulmana antes de Harris (vozes_antes, conferido acima), e a vaca com a voz antes
+  const u33 = UM.get('u33-harris');
+  if (u33 && (u33.vozes_antes || []).length < 3) probK.push('U33: vozes_antes com a voz hindu, a judaica e a muçulmana');
+  // (5) U30: aviso sobre o vocabulário dos livros de época e os objetos que não se mostram
+  const u30t = UM.get('u30-durkheim') ? JSON.stringify(UM.get('u30-durkheim').sessoes) : '';
+  if (!/não (se )?mostr/i.test(u30t)) probK.push('U30: os objetos que não se mostram a quem não é iniciado, ditos como tais');
+  // (6) a objeção à volta inteira, na última tela da U34
+  const u34u = UM.get('u34-boyer');
+  if (u34u && !/homens da Europa e da América do Norte/.test(JSON.stringify(u34u.sessoes[u34u.sessoes.length - 1]))) probK.push('U34: a objeção à volta inteira (as sete lentes são de homens da Europa e da América do Norte)');
+  ok(probK.length === 0, 'volta 3, cuidados: o ópio sempre com o suspiro (em todo texto, cartão, busca e nó), sem foto de Spencer e Gillen, de objeto secreto, de povo aborígene ou ligada ao Profeta, Eliade e a Legião com fonte, as vozes antes de Harris, a objeção à volta inteira' + (probK.length ? '\n        ' + probK.slice(0, 8).join('\n        ') : ''));
+
+  // os CSS da volta 3 ligados na casca, no banco de prova e no service worker; a VERSAO do service worker
+  const cssV3 = ['d5', 'd6', 'b3'];
+  const faltaCss3 = cssV3.filter(c => !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(htmlCasca) || !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(bancoTxt) || !swTxt.includes("R + 'css/" + c + ".css'"));
+  ok(faltaCss3.length === 0 && /css\/d4\.css[\s\S]*css\/d5\.css[\s\S]*css\/d6\.css[\s\S]*css\/b3\.css/.test(htmlCasca) && /var VERSAO = 'v3'/.test(swTxt), 'css/d5.css, d6.css e b3.css ligados na casca (depois de d4.css), no banco de prova e na casca do service worker, com a VERSAO v3' + (faltaCss3.length ? ': faltam ' + faltaCss3.join(', ') : ''));
+
+  // a casca da volta 3: o jl e a lista das sete na U34, Caderno › As lentes, os dois brinquedos
+  const tBr = await le('aprendiz/modos/brincar.js');
+  const casca3 = [];
+  if (!/b\.id === 'jl'/.test(tUn) || !/jl-todas/.test(tUn)) casca3.push('unidade.js: o jl e a lista das sete na U34');
+  if (!/'lentes'/.test(tCad) || !/\.jl'/.test(tCad) || !/x-'/.test(tCad)) casca3.push('caderno.js: As lentes (o jl e o "E você?")');
+  if (!/id: 'lente', nome: 'Troque a lente'/.test(tBr) || !/id: 'advogado', nome: 'Advogado do outro lado'/.test(tBr)) casca3.push('brincar.js: Troque a lente e Advogado do outro lado');
+  ok(casca3.length === 0, 'volta 3 na casca: o jl e as sete respostas na U34, Caderno › As lentes, os brinquedos Troque a lente e Advogado do outro lado' + (casca3.length ? ': ' + casca3.join('; ') : ''));
 
   // --- fé ---
   const probFe = [];
@@ -441,7 +649,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   // --- cores dos CSS das frentes (b, c, d): nenhuma cor nova; tinta legível sobre toda mistura opaca ---
   const cssF = {}; for (const p of codigo.filter(p => /^aprendiz\/css\/.+\.css$/.test(p))) cssF[p] = textos[p];
   const literais = Object.entries(cssF).flatMap(([p, t]) => [...t.matchAll(/#[0-9a-fA-F]{3,8}\b|rgba?\(([^)]*)\)|hsla?\(/g)].filter(m => !(m[1] && /^\s*(0,\s*0,\s*0|255,\s*255,\s*255),\s*[.\d]+\s*$/.test(m[1]))).map(m => p + ': ' + m[0]));
-  ok(literais.length === 0, 'os CSS das frentes (b, c, d, d2, d3 e d4) não criam cor nova (só tokens, misturas de tokens e sombras pretas ou brancas)' + (literais.length ? ': ' + literais.slice(0, 4).join('; ') : ''));
+  ok(literais.length === 0, 'os CSS das frentes (b, c, d, d2, d3, d4 e, da volta 3, b3, d5 e d6) não criam cor nova (só tokens, misturas de tokens e sombras pretas ou brancas)' + (literais.length ? ': ' + literais.slice(0, 4).join('; ') : ''));
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
   const lumR = c => { const v = c.map(x => x / 255).map(x => x <= 0.04045 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
   const conR = (a, b) => { const x = lumR(a), y = lumR(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
@@ -488,6 +696,18 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     g.apagaTudo(); const apagou = Object.keys(g.estado().cartoes).length === 0; const voltou = g.desfaz() && Object.keys(g.estado().cartoes).length === 2;
     g.nota({ u: 'u05-caverna', bloco: 's3-1', texto: 'outra' }); const r = g.importa(exp, 'juntar');
     ok(g.ok() && entram === 2 && exp.app === 'aprendiz' && apagou && voltou && r.ok && g.notas().length === 2 && g.aposta('u05-caverna.ap1').texto === 'sombras' && !G.analisa({ app: 'outro' }).ok, 'guarda: JSON estragado não derruba; cartões entram; exportar, apagar com Desfazer e importar juntando');
+    // volta 3: o jl de cada unidade, o "E você?" e o x-volta da U34, o Advogado (texto e escolha) e o placar do Troque a lente
+    const mem3 = {}, loja = m => ({ getItem: k => (k in m ? m[k] : null), setItem: (k, v) => { m[k] = String(v); }, removeItem: k => { delete m[k]; } });
+    const g3 = G.cria(loja(mem3));
+    const chaves3 = ['u28-marx.jl', 'u34-boyer.jl', 'u34-boyer.x-terreiro', 'u34-boyer.x-tanna', 'u34-boyer.x-volta', 'brincar.advogado.u28-marx.d1', 'brincar.advogado.terreiro.marx'];
+    const gravou3 = chaves3.every(k => g3.resposta(k, 'texto de ' + k) === true && g3.resposta(k) === 'texto de ' + k);
+    const esc3 = g3.escolha('brincar.advogado.u28-marx.d1', { lado: 'a', marcas: [true, false, true] }) === true && g3.escolha('brincar.advogado.u28-marx.d1').lado === 'a' && g3.escolha('brincar.advogado.u28-marx.d1').marcas.join() === 'true,false,true';
+    const placar3 = g3.ui('troque', [7, 5]) === true && JSON.stringify(g3.ui('troque')) === '[7,5]' && g3.ui('troque', [1, 2, 3]) === false;
+    const perigo3 = g3.resposta('constructor.jl', 'x') === false && g3.resposta('__proto__.jl', 'x') === false && g3.resposta('u34-boyer.x-terreiro.a.b.c', 'x') === false;
+    const exp3 = JSON.parse(JSON.stringify(g3.exporta()));
+    const g4 = G.cria(loja({})); const r4 = g4.importa(exp3, 'substituir');
+    const levou3 = r4 && r4.ok && chaves3.every(k => g4.resposta(k) === 'texto de ' + k) && g4.escolha('brincar.advogado.u28-marx.d1')?.lado === 'a' && JSON.stringify(g4.ui('troque')) === '[7,5]';
+    ok(gravou3 && esc3 && placar3 && perigo3 && levou3, 'guarda (volta 3): o jl, o "E você?" e o x-volta da U34, o Advogado (texto e lado) e o placar do Troque a lente gravam, recusam chave perigosa e vão no exportar e importar');
   }
 }
 
