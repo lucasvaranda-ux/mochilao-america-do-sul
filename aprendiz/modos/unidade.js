@@ -98,43 +98,68 @@
       h('div', { class: 'campo-pe' }, h('button', { type: 'button', class: 'bt' + (o.pri ? ' pri' : ''), onclick: grava }, o.botao || 'Guardar'), st));
   }
 
-  // ---------- as três perguntas da viagem (jogo de id fixo "jv", a última tela de cada unidade da volta 2) ----------
-  // A resposta vai para o Caderno (As viagens). Na última unidade da volta, abaixo do campo, a lista das respostas
-  // de todas as unidades da volta, na ordem da trilha, refeita quando a pessoa escreve.
+  // ---------- a pergunta do fim da volta: "jv" na volta 2, "jl" na volta 3 (ids fixos, a última tela de cada unidade) ----------
+  // jv: "O que viajou? Por onde? O que virou?" (vai para Caderno › As viagens).
+  // jl: "O que esta lente vê, e o que ela não vê?" (vai para Caderno › As lentes).
+  // Na última unidade da volta, abaixo do campo, a lista das respostas de todas as unidades da volta, na ordem da
+  // trilha (no jl, cada uma com o nome da teoria), refeita enquanto a pessoa escreve.
   function voltaDaUnidade(atlas, id) {
     var vs = (atlas && atlas.trilha && atlas.trilha.voltas) || [];
-    return vs.filter(function (v) { return (v.unidades || []).indexOf(id) >= 0; })[0] || null;
+    return vs.filter(function (v) { return (v.unidades || []).indexOf(id) >= 0 || (v.teorias || []).some(function (t) { return t && t.unidade === id; }); })[0] || null;
   }
-  function jv(el, b, C, k) {
-    el.classList.add('bl-jv');
-    el.appendChild(campo({ chave: k, linhas: 4, dica: 'O que viajou?\nPor onde?\nO que virou?' }));
+  function unidadesDaVolta(v) {
+    if (!v) return [];
+    if (Array.isArray(v.unidades) && v.unidades.length) return v.unidades.slice();
+    return (v.teorias || []).map(function (t) { return t && t.unidade; }).filter(function (id) { return typeof id === 'string'; });
+  }
+  var FIM_VOLTA = {
+    jv: { dica: 'O que viajou?\nPor onde?\nO que virou?', secao: 'viagens', nomeSecao: 'As viagens', titulo: 'As suas viagens', unidades: 'unidades respondidas',
+      frase: 'É assim que a volta responde à própria pergunta: com as suas palavras.' },
+    jl: { dica: 'O que esta lente vê?\nO que ela não vê?', secao: 'lentes', nomeSecao: 'As lentes', titulo: 'As sete lentes, nas suas palavras', unidades: 'lentes respondidas',
+      frase: 'O mesmo mundo, sete vezes: o que cada lente acende e o que deixa no escuro.' }
+  };
+  function fimDaVolta(el, b, C, k) {
+    var cfg = FIM_VOLTA[b.id];
+    el.classList.add('bl-' + b.id);
+    var cx = campo({ chave: k, linhas: 4, dica: cfg.dica });
+    el.appendChild(cx);
     var v = voltaDaUnidade(C.atlas, C.u.id);
-    var us = v ? (v.unidades || []) : [];
+    var us = unidadesDaVolta(v);
     var ultima = us.length > 1 && us[us.length - 1] === C.u.id;
+    var irCaderno = 'caderno?s=' + cfg.secao;
     if (!ultima) {
-      el.appendChild(h('p', { class: 'pequeno fraco' }, 'Esta resposta vai para o Caderno, em ', h('a', { href: '#/caderno?s=viagens', 'data-ir': 'caderno?s=viagens' }, 'As viagens'), ', junto com as das outras unidades da volta.'));
+      el.appendChild(h('p', { class: 'pequeno fraco' }, 'Esta resposta vai para o Caderno, em ', h('a', { href: '#/' + irCaderno, 'data-ir': irCaderno }, cfg.nomeSecao), ', junto com as das outras unidades da volta.'));
       return el;
     }
-    var porId = {};
+    var porId = {}, teoria = {};
     ((C.atlas && C.atlas.unidades) || []).forEach(function (u) { porId[u.id] = u; });
-    var caixa = h('div', { class: 'jv-todas' });
+    ((v && v.teorias) || []).forEach(function (t) { if (t && t.unidade) teoria[t.unidade] = t; });
+    var ta = cx.querySelector('textarea');
+    var caixa = h('div', { class: 'jv-todas' + (b.id === 'jl' ? ' jl-todas' : '') });
+    function resp(id) { return (id === C.u.id && ta ? ta.value : (G().resposta(id + '.' + b.id) || '')).trim(); }
     function lista() {
       U.limpa(caixa);
-      var feitas = us.filter(function (id) { return (G().resposta(id + '.jv') || '').trim(); }).length;
-      caixa.appendChild(h('h3', null, 'As suas viagens'));
-      caixa.appendChild(h('p', { class: 'pequeno fraco' }, feitas + ' de ' + us.length + ' unidades respondidas. É assim que a volta responde à própria pergunta: com as suas palavras.'));
-      var ol = h('ol', { class: 'jv-lista' });
+      var feitas = us.filter(function (id) { return resp(id); }).length;
+      caixa.appendChild(h('h3', null, cfg.titulo));
+      caixa.appendChild(h('p', { class: 'pequeno fraco' }, feitas + ' de ' + us.length + ' ' + cfg.unidades + '. ' + cfg.frase));
+      var ol = h('ol', { class: 'jv-lista' + (b.id === 'jl' ? ' jl-lista' : '') });
       cada(us, function (id) {
-        var u = porId[id], r = (G().resposta(id + '.jv') || '').trim();
+        var u = porId[id], r = resp(id), t = teoria[id];
+        var rot = u ? u.n + ' · ' + txt(u.curto || u.titulo) : id;
         ol.appendChild(h('li', { class: 'jv-it' + (r ? '' : ' vazio'), 'data-dominio': u ? u.dominio : null },
-          h('p', { class: 'jv-u' }, u ? U.glifo(u.dominio) : null, ' ', h('a', { href: '#/u/' + id, 'data-ir': '#/u/' + id }, (u ? u.n + ' · ' + txt(u.curto || u.titulo) : id))),
-          r ? h('p', { class: 'jv-r' }, r) : h('p', { class: 'pequeno fraco' }, 'Ainda em branco.')));
+          h('p', { class: 'jv-u' }, u ? U.glifo(u.dominio) : null, ' ', h('span', null,
+            t && t.nome ? h('strong', { class: 'jl-teoria' }, txt(t.nome)) : null, t && t.nome ? ' · ' : null,
+            h('a', { href: '#/u/' + id, 'data-ir': '#/u/' + id }, rot))),
+          t && t.pergunta ? h('p', { class: 'jl-perg pequeno fraco' }, txt(t.pergunta)) : null,
+          r ? h('p', { class: 'jv-r' }, r) : h('p', { class: 'pequeno fraco' }, u && u.estado === 'planejada' ? 'Unidade ainda não aberta.' : 'Ainda em branco.')));
       });
       caixa.appendChild(ol);
-      caixa.appendChild(h('p', { class: 'pequeno' }, h('a', { href: '#/caderno?s=viagens', 'data-ir': 'caderno?s=viagens' }, 'Ver no Caderno →')));
+      caixa.appendChild(h('p', { class: 'pequeno' }, h('a', { href: '#/' + irCaderno, 'data-ir': irCaderno }, 'Ver no Caderno →')));
     }
     lista();
     el.appendChild(caixa);
+    var espera = null;
+    if (ta) ta.addEventListener('input', function () { clearTimeout(espera); espera = setTimeout(function () { try { lista(); } catch (e) { /* nada */ } }, 250); });
     var ouve = function (ev) {
       if (!document.body.contains(el)) { window.removeEventListener('aprendiz:guarda', ouve); return; }
       var o = ev.detail && ev.detail.o_que;
@@ -143,6 +168,8 @@
     window.addEventListener('aprendiz:guarda', ouve);
     return el;
   }
+  function jv(el, b, C, k) { return fimDaVolta(el, b, C, k); }
+  function jl(el, b, C, k) { return fimDaVolta(el, b, C, k); }
 
   // ---------- mídia: cartaz, capa, onde assistir ----------
   var FO = null;
@@ -502,7 +529,7 @@
     },
     jogo: function (b, C) {
       var k = C.u.id + '.' + b.id;
-      var nome = b.id === 'jv' ? 'As três perguntas da viagem' : (C.atlas.jogos && C.atlas.jogos[b.jogo]) || 'Jogo';
+      var nome = b.id === 'jv' ? 'As três perguntas da viagem' : b.id === 'jl' ? 'As duas perguntas da lente' : (C.atlas.jogos && C.atlas.jogos[b.jogo]) || 'Jogo';
       var el = h('div', { class: 'bl-jogo jogo-' + txt(b.jogo) }, h('p', { class: 'k' }, nome));
       if (b.jogo === 'aposta') {
         var c = por(C.u.conexoes, b.conexao);
@@ -538,6 +565,7 @@
       }
       el.appendChild(h('p', null, txt(b.texto)));
       if (b.id === 'jv') return jv(el, b, C, k);
+      if (b.id === 'jl') return jl(el, b, C, k);
       el.appendChild(campo({ chave: k, linhas: 6 }));
       return el;
     },

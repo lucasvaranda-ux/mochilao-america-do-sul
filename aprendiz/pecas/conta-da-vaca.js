@@ -124,6 +124,9 @@
       bal.pm.style.setProperty('transform', 'translate(' + (PINO[0] + dx) + 'px, ' + (PINO[1] + dy) + 'px)');
     }
 
+    // no computador o prato de fora fica desenhado ao lado da balança, e o texto dele na mesma linha dos dois pratos,
+    // com a mesma largura (dois desenhos: um para cada arranjo; os dois são só desenho, escondidos do leitor de tela)
+    grade.appendChild(h('div', { class: 'pc-vaca-desenho pc-vaca-dfora' }, pratoForaSvg()));
     var colFora = h('section', { class: 'pc-vaca-col pc-vaca-fora', 'aria-label': 'Fora da conta' });
     colFora.appendChild(h('div', { class: 'pc-vaca-desenho' }, pratoForaSvg()));
     colFora.appendChild(h('p', { class: 'pc-vaca-cab' }, U.glifo('fe'), ' O que ela é para quem a protege'));

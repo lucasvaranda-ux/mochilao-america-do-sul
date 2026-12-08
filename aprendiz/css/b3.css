@@ -1,0 +1,121 @@
+/* Aprendiz, volta 3, frente B: o jogo de fim de unidade "jl" (e a lista das sete na U34), Caderno › As lentes e os
+   brinquedos Troque a lente (.tl-) e Advogado do outro lado (.adv-).
+   Vem depois de aprendiz.css, css/b.css e css/c.css (usa .jv-*, .br-*, .cd-* de lá).
+   Cores só dos tokens de aprendiz.css (--fundo --s1 --s2 --tinta --tinta2 --linha --acento --sobre-acento e --d-<domínio>,
+   que chegam por data-dominio) e misturas deles; nenhuma cor nova. Cor nunca sozinha: glifo, rótulo ou borda junto.
+   A voz de quem pratica e o trecho da lente têm sempre o mesmo tamanho de letra (.tl-texto).
+   Celular: toda grade com minmax(0, 1fr). Computador: lado a lado (a voz e o trecho, os dois lados, a defesa e a unidade). */
+
+/* ---------- jl: as duas perguntas da lente; na U34, as sete respostas ---------- */
+.jl-teoria { font-family: var(--serifa); font-weight: 600; }
+.jl-perg { margin: 0 0 4px; }
+.jl-lista .jv-it { border-left-color: var(--d-lente); }
+@media (min-width: 1100px) { .jl-todas .jl-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { html.com-painel .jl-todas .jl-lista { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Caderno › As lentes ---------- */
+.cd-lentes { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
+.cd-sub > h3 { font-size: 20px; margin: 0 0 6px; }
+.cd-sub > p { margin: 0 0 8px; }
+.cd-evoce { display: grid; gap: 4px 18px; grid-template-columns: minmax(0, 1fr); }
+.cd-evoce .campo { margin: 6px 0; }
+.cd-evoce .campo-rot { font-weight: 700; }
+.cd-adv .k { text-transform: none; letter-spacing: 0; font-size: 15px; color: var(--tinta); }
+@media (min-width: 1100px) {
+  .cd-evoce { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html.com-painel .cd-evoce { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- moldura comum dos dois brinquedos ---------- */
+.tl-cab { margin-bottom: 14px; }
+.tl-cab > p { margin: 0 0 10px; max-width: 72ch; }
+.tl-modos { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; }
+.tl-modo { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 1px; min-height: 48px; padding: 6px 14px;
+  border: 1px solid var(--linha); border-radius: 12px; background: var(--s1); color: var(--tinta); text-align: left; }
+.tl-modo:hover { border-color: var(--tinta2); }
+.tl-modo[aria-pressed="true"] { border-color: var(--tinta); box-shadow: inset 0 0 0 1px var(--tinta); background: var(--s2); }
+.tl-modo-n { font-weight: 700; font-size: 15px; }
+.tl-facil { align-self: center; }
+.tl-placar { margin: 8px 0 0; }
+.tl-vazio { padding: 18px; border: 1px dashed var(--linha); border-radius: var(--raio); background: var(--s1); max-width: 72ch; }
+.tl-vazio p { margin: 0 0 10px; }
+
+/* ---------- Troque a lente ---------- */
+.tl { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.tl > p { margin: 0; }
+.tl-cena { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.tl-caso { grid-column: 1 / -1; }
+.tl-caso p, .tl-caso h3 { margin: 0; }
+.tl-caso-t { font-size: 22px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tl-caso-t .glifo { fill: var(--acento); }
+.tl-voz, .tl-trecho { padding: 14px 16px; border-radius: var(--raio); background: var(--s1); border: 1px solid var(--linha); border-top: 4px solid var(--acento); min-width: 0; }
+.tl-voz .k .glifo, .tl-trecho .k .glifo { fill: var(--acento); }
+.tl-trecho { border-top-style: dashed; }
+.tl-voz p, .tl-trecho p { margin: 0 0 6px; }
+/* a voz e o trecho com o mesmo tamanho: nenhum dos dois é nota de rodapé do outro */
+.tl-texto { font: 400 18px/1.55 var(--serifa); color: var(--tinta); overflow-wrap: anywhere; }
+.tl-ops { display: grid; gap: 8px; grid-template-columns: minmax(0, 1fr); }
+.tl-op { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; min-height: 52px; padding: 8px 14px;
+  border: 1px solid var(--linha); border-radius: 12px; background: var(--fundo); color: var(--tinta); text-align: left; }
+.tl-op:hover { border-color: var(--tinta2); }
+.tl-op-n { font-weight: 700; font-size: 16px; }
+.tl-resp { display: grid; gap: 8px; padding: 14px 16px; border-radius: var(--raio); background: var(--s2); }
+.tl-resp > p { margin: 0; }
+.tl-res:focus { outline: none; }
+.tl-res:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+.tl-naove { padding: 10px 12px; border-left: 3px solid var(--tinta2); background: var(--s1); border-radius: 0 10px 10px 0; }
+.tl-naove p { margin: 0 0 4px; }
+.tl-naove p:last-child { margin: 0; }
+.tl-fim { list-style: none; padding: 0; margin: 4px 0; display: grid; gap: 6px; }
+.tl-fim li { padding: 8px 12px; border: 1px solid var(--linha); border-radius: 10px; background: var(--s1); }
+.tl-fim li.errado { border-style: dashed; }
+.tl-confunde { padding: 12px 14px; border-radius: 10px; background: var(--s2); }
+.tl-confunde p { margin: 0 0 4px; }
+.tl-confunde p:last-child { margin: 0; }
+
+/* ---------- Advogado do outro lado ---------- */
+.adv-escolhe { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.adv-sel { min-height: 42px; max-width: 100%; padding: 0 10px; font-size: 14px; flex: 1 1 260px; min-width: 0; }
+.adv { padding: 18px; border-radius: calc(var(--raio) + 4px); background: var(--s1); border: 1px solid var(--linha); box-shadow: var(--sombra); min-width: 0; }
+.adv > p, .adv > h3 { margin: 0 0 6px; }
+.adv .dom { flex-wrap: wrap; }
+.adv-perg { margin: 6px 0 14px; overflow-wrap: anywhere; }
+.adv-lados { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); margin: 12px 0; }
+.adv-pos { padding: 12px 14px; border-radius: 12px; border: 1px solid var(--linha); background: var(--fundo); min-width: 0; }
+.adv-pos p { margin: 0 0 4px; }
+.adv-pos .k .glifo { fill: var(--acento); }
+.adv-pos.meu { border-color: var(--tinta); box-shadow: inset 4px 0 0 var(--tinta); }
+.adv-pos.outro { border-style: dashed; }
+.adv-pos-t { font: 600 18px/1.3 var(--serifa); margin: 0 0 6px; }
+.adv-corpo > p { margin: 0 0 8px; }
+.adv-ajuda { margin: 4px 0 10px; padding-left: 18px; }
+.adv-ta { background: var(--fundo); }
+.adv-saida { display: grid; gap: 12px; }
+.adv-lado-a-lado { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
+.adv-col { padding: 14px 16px; border-radius: 12px; border: 1px solid var(--linha); background: var(--fundo); min-width: 0; }
+.adv-col p { margin: 0 0 6px; }
+.adv-sua { border-style: dashed; }
+.adv-txt { white-space: pre-line; overflow-wrap: anywhere; line-height: 1.55; }
+.adv-marcas { margin: 0; padding: 12px 14px; border: 1px solid var(--linha); border-radius: 12px; display: grid; gap: 6px; }
+.adv-marcas legend { padding: 0 4px; }
+.adv-marca { display: flex; align-items: center; gap: 10px; min-height: 40px; }
+.adv-marca input { width: 22px; height: 22px; accent-color: var(--acento); flex: none; }
+.adv-marcas p { margin: 0; }
+
+/* ---------- computador: web é web ---------- */
+@media (min-width: 900px) {
+  .tl-cena { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+  .tl-cena.sem-voz > .tl-trecho { grid-column: 1 / -1; }
+  .tl-ops { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .adv-lados, .adv-lado-a-lado { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .adv-ops { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .adv { padding: 24px 28px; }
+}
+@media (min-width: 1280px) {
+  .tl { grid-template-columns: minmax(0, 1fr); max-width: 1320px; }
+  .tl-texto { font-size: 19px; }
+}
+/* com a unidade aberta ao lado, a tela de baixo fica estreita: uma coluna */
+@media (min-width: 1100px) {
+  html.com-painel .tl-cena, html.com-painel .adv-lados, html.com-painel .adv-lado-a-lado, html.com-painel .adv-ops { grid-template-columns: minmax(0, 1fr); }
+}

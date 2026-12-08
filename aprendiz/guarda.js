@@ -1,6 +1,7 @@
 // Aprendiz: o que fica no aparelho. Único arquivo que mexe no localStorage.
 //   aprendiz_v1        estado: preferências, sessões feitas, cartões, lição de casa, último lugar, minutos por dia
-//   aprendiz_notas_v1  textos: notas por bloco, apostas, respostas, fios da pessoa
+//   aprendiz_notas_v1  textos: notas por bloco, apostas, respostas, fios da pessoa, escolhas nos brinquedos
+//                      (o lado e as três caixas do Advogado do outro lado)
 // Tudo o que entra (da carga ou de uma importação) passa por limpaEstado / limpaNotas: datas válidas,
 // degraus de 0 a 6, estados conhecidos, textos com tamanho máximo, chaves próprias (nada de constructor).
 // Estado estragado é descartado sem derrubar a página. Nada sai do aparelho.
@@ -12,7 +13,8 @@
   var PERIGO = { __proto__: 1, constructor: 1, prototype: 1, hasOwnProperty: 1, toString: 1, valueOf: 1 };
   var ESTADOS_CASA = ['para-ver', 'vendo', 'visto'];
   var TEMAS = ['sistema', 'claro', 'escuro'];
-  var MAX_TEXTO = 4000, MAX_NOTAS = 3000, MAX_FIOS = 500, MAX_CARTOES = 6000, MAX_CHAVES = 6000;
+  var MAX_TEXTO = 4000, MAX_NOTAS = 3000, MAX_FIOS = 500, MAX_CARTOES = 6000, MAX_CHAVES = 6000, MAX_ESCOLHAS = 1000;
+  var MAX_PLACAR = 1000000;
 
   function tem(o, k) { return o != null && Object.prototype.hasOwnProperty.call(o, k); }
   function obj(x) { return x && typeof x === 'object' && !Array.isArray(x) ? x : null; }
@@ -59,6 +61,8 @@
       if (k === 'tema') { if (TEMAS.indexOf(v) >= 0) { o.tema = v; n++; } return; }
       if (k === 'teto') { var t = inteiro(v, 5, 100); if (t != null) { o.teto = t; n++; } return; }
       if (k === 'cronometro') { if (typeof v === 'boolean') { o.cronometro = v; n++; } return; }
+      // placar do Troque a lente: [trechos vistos, acertos]; não é nota, só conta
+      if (k === 'troque') { var pl = limpaPlacar(v); if (pl) { o.troque = pl; n++; } return; }
       if (k === 'dominios') {
         if (Array.isArray(v)) { o.dominios = v.filter(idOk).filter(function (d, i, l) { return l.indexOf(d) === i; }).slice(0, 12); n++; }
         return;
@@ -69,6 +73,22 @@
       else if (Array.isArray(v) && v.length <= 60 && v.every(function (e) { return (typeof e === 'string' && e.length <= 80) || (typeof e === 'number' && isFinite(e)); })) { o[k] = v.slice(); n++; }
     });
     return o;
+  }
+  function limpaPlacar(v) {
+    if (!Array.isArray(v) || v.length !== 2) return null;
+    var vis = inteiro(v[0], 0, MAX_PLACAR), ac = inteiro(v[1], 0, MAX_PLACAR);
+    if (vis == null || ac == null) return null;
+    return [vis, Math.min(ac, vis)];
+  }
+  /** escolha num brinquedo: { lado (id curto), marcas: [3 sim/não], em } */
+  function limpaEscolha(e) {
+    e = obj(e);
+    if (!e) return null;
+    var lado = idOk(e.lado) ? e.lado : null;
+    var m = Array.isArray(e.marcas) && e.marcas.length <= 3 ? e.marcas.map(function (x) { return x === true || x === 1; }) : [];
+    while (m.length < 3) m.push(false);
+    if (!lado && !m.some(Boolean)) return null;
+    return { lado: lado, marcas: m, em: momentoOk(e.em) ? e.em : hoje() };
   }
   function limpaCartao(c) {
     c = obj(c);
@@ -133,7 +153,7 @@
   }
   function limpaNotas(x) {
     x = obj(x) || {};
-    var o = { v: 1, notas: [], apostas: {}, respostas: {}, fios_meus: [] };
+    var o = { v: 1, notas: [], apostas: {}, respostas: {}, fios_meus: [], escolhas: {} };
     var vistos = {};
     if (Array.isArray(x.notas)) x.notas.forEach(function (n) {
       if (o.notas.length >= MAX_NOTAS) return;
@@ -166,6 +186,12 @@
       vf[f.id] = 1;
       o.fios_meus.push({ id: f.id, de: f.de, para: f.para, texto: t, em: momentoOk(f.em) ? f.em : hoje() });
     });
+    var es = obj(x.escolhas), ne = 0;
+    if (es) Object.keys(es).forEach(function (k) {
+      if (ne >= MAX_ESCOLHAS || !chaveOk(k)) return;
+      var l = limpaEscolha(es[k]);
+      if (l) { o.escolhas[k] = l; ne++; }
+    });
     return o;
   }
 
@@ -177,6 +203,8 @@
     a = limpaEstado(a); b = limpaEstado(b);
     var o = limpaEstado(a);
     o.inicio = a.inicio <= b.inicio ? a.inicio : b.inicio;
+    // o placar do Troque a lente não é preferência: fica o que viu mais trechos
+    if (b.ui.troque && (!o.ui.troque || b.ui.troque[0] > o.ui.troque[0])) o.ui.troque = b.ui.troque.slice();
     Object.keys(b.feitas).forEach(function (u) {
       var x = o.feitas[u], y = b.feitas[u];
       if (!x) { o.feitas[u] = y; return; }
@@ -206,7 +234,7 @@
       if (tem(ix, n.id)) { if (n.em > o.notas[ix[n.id]].em) o.notas[ix[n.id]] = n; }
       else { ix[n.id] = o.notas.length; o.notas.push(n); }
     });
-    ['apostas', 'respostas'].forEach(function (campo) {
+    ['apostas', 'respostas', 'escolhas'].forEach(function (campo) {
       Object.keys(b[campo]).forEach(function (k) { o[campo][k] = tem(o[campo], k) ? maisNovo(o[campo][k], b[campo][k]) : b[campo][k]; });
     });
     var fx = {};
@@ -222,7 +250,7 @@
     if (arq.app != null && arq.app !== 'aprendiz') return { ok: false, erro: 'O arquivo é de outro aplicativo.' };
     var est = obj(arq.estado) || (tem(arq, 'cartoes') || tem(arq, 'feitas') ? arq : null);
     var nts = obj(arq.notas) ? arq.notas : (Array.isArray(arq.notas) || tem(arq, 'respostas') || tem(arq, 'apostas') || tem(arq, 'fios_meus')
-      ? { notas: Array.isArray(arq.notas) ? arq.notas : [], apostas: arq.apostas, respostas: arq.respostas, fios_meus: arq.fios_meus } : null);
+      ? { notas: Array.isArray(arq.notas) ? arq.notas : [], apostas: arq.apostas, respostas: arq.respostas, fios_meus: arq.fios_meus, escolhas: arq.escolhas } : null);
     if (!est && !nts) return { ok: false, erro: 'Não achei nada do Aprendiz neste arquivo.' };
     var e = limpaEstado(est || {}), n = limpaNotas(nts || {});
     var sessoes = 0;
@@ -232,7 +260,7 @@
       resumo: {
         unidades: Object.keys(e.feitas).length, sessoes: sessoes, cartoes: Object.keys(e.cartoes).length,
         notas: n.notas.length, apostas: Object.keys(n.apostas).length, respostas: Object.keys(n.respostas).length,
-        fios: n.fios_meus.length, casa: Object.keys(e.casa).length,
+        fios: n.fios_meus.length, casa: Object.keys(e.casa).length, escolhas: Object.keys(n.escolhas).length,
         exportado_em: momentoOk(arq.exportado_em) ? arq.exportado_em : null
       }
     };
@@ -297,6 +325,23 @@
         return true;
       },
       respostaEm: function (k) { return chaveOk(k) && tem(N.respostas, k) ? N.respostas[k].em : null; },
+      /** escolha num brinquedo (Advogado do outro lado): escolha('brincar.advogado.u09-umbanda.d1') lê
+          { lado, marcas: [3 sim/não], em }; escolha(chave, { lado?, marcas? }) grava juntando ao que havia; null apaga */
+      escolha: function (k, v) {
+        if (!chaveOk(k)) return arguments.length < 2 ? null : false;
+        if (arguments.length < 2) return tem(N.escolhas, k) ? copia(N.escolhas[k]) : null;
+        if (v === null) { if (!tem(N.escolhas, k)) return true; delete N.escolhas[k]; salvaN('escolha'); return true; }
+        v = obj(v);
+        if (!v) return false;
+        var antes = tem(N.escolhas, k) ? N.escolhas[k] : { lado: null, marcas: [false, false, false] };
+        var l = limpaEscolha({ lado: tem(v, 'lado') ? v.lado : antes.lado, marcas: tem(v, 'marcas') ? v.marcas : antes.marcas, em: agora() });
+        if (!l) { delete N.escolhas[k]; salvaN('escolha'); return true; }
+        if (!tem(N.escolhas, k) && Object.keys(N.escolhas).length >= MAX_ESCOLHAS) return false;
+        N.escolhas[k] = l;
+        salvaN('escolha');
+        return true;
+      },
+      escolhas: function () { return copia(N.escolhas); },
       /** aposta da porta: aposta('u05-caverna.ap1') / aposta(chave, texto) */
       aposta: function (k, t) {
         if (!chaveOk(k)) return arguments.length < 2 ? null : false;
@@ -445,7 +490,8 @@
       /** apaga tudo do aparelho (guarda uma cópia para Desfazer) */
       apagaTudo: function () {
         grava(ANTES, E); grava(ANTES_NOTAS, N);
-        var ui = E.ui;
+        var ui = copia(E.ui);
+        delete ui.troque;   // o placar do Troque a lente vai junto com as respostas (há Desfazer)
         E = limpaEstado({ ui: ui }); N = limpaNotas({});
         salva('apaga'); salvaN('apaga');
         return true;

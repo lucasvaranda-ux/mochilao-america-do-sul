@@ -7,8 +7,9 @@
    Celular: toda grade com minmax(0, 1fr); rótulo longo quebra linha. */
 
 .pc-pisc, .pc-vaca, .pc-qc, .pc-tl { overflow-wrap: anywhere; }
-/* o gêmeo em texto: só quebra palavra que não cabe (com "anywhere" a tabela encolhia as colunas até partir "Prato") */
-.pc-pisc .pc-tabela, .pc-vaca .pc-tabela, .pc-qc .pc-tabela, .pc-tl .pc-tabela { overflow-wrap: break-word; }
+/* o gêmeo em texto: d.css deixa as células quebrarem em qualquer ponto (a tabela nunca passa da tela), e a tabela
+   encolhia as colunas curtas até partir "Prato" em "Prat o". Uma largura mínima por coluna resolve sem rolagem lateral. */
+.pc-pisc .pc-tabela :is(td, th), .pc-vaca .pc-tabela :is(td, th), .pc-qc .pc-tabela :is(td, th) { min-width: 4.5em; }
 .pc-pisc .pc-c-bt, .pc-vaca .pc-c-bt, .pc-qc .pc-c-bt, .pc-tl .pc-c-bt { white-space: normal; text-align: center; line-height: 1.25; padding-top: 6px; padding-bottom: 6px; }
 .pc-pisc .pc-botoes button, .pc-vaca .pc-botoes button, .pc-qc .pc-botoes button, .pc-tl .pc-botoes button { white-space: normal; line-height: 1.25; padding-top: 6px; padding-bottom: 6px; text-align: center; color: var(--tinta); }
 .pc-pisc .pc-botoes button[aria-pressed="true"], .pc-vaca .pc-botoes button[aria-pressed="true"], .pc-qc .pc-botoes button[aria-pressed="true"], .pc-tl .pc-botoes button[aria-pressed="true"] { color: var(--sobre-acento); }
@@ -76,7 +77,12 @@
 .pc-vaca-ano-cx { border-left: 3px solid var(--acento); padding: 2px 0 2px 12px; }
 .pc-vaca-ano-t { margin: 0; font-size: 15px; line-height: 1.5; }
 .pc-vaca-g { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "fora fora" "bal bal" "viva morta" "leg leg"; align-items: start; }
-.pc-vaca.pc-largo .pc-vaca-g { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: "fora bal bal" "fora viva morta" "fora leg leg"; column-gap: 16px; }
+.pc-vaca.pc-largo .pc-vaca-g { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: "dfora bal bal" "fora viva morta" ". leg leg"; column-gap: 16px; }
+/* o desenho do prato de fora: no celular dentro do cartão da voz; no computador em cima dele, ao lado da balança */
+.pc-vaca-dfora { grid-area: dfora; display: none; }
+.pc-vaca.pc-largo .pc-vaca-dfora { display: block; align-self: end; justify-self: center; width: 100%; max-width: 280px; }
+.pc-vaca.pc-largo .pc-vaca-fora .pc-vaca-desenho { display: none; }
+.pc-vaca.pc-largo .pc-vaca-svg-bal { max-width: 720px; margin: 0 auto; }
 .pc-vaca-fora { grid-area: fora; }
 .pc-vaca-bal { grid-area: bal; }
 .pc-vaca-viva { grid-area: viva; }
@@ -86,7 +92,6 @@
 .pc-vaca-fora { border: 1.5px dashed var(--d-fe); background: color-mix(in srgb, var(--d-fe) 6%, var(--s1)); }
 .pc-vaca-fora .pc-vaca-desenho { margin: -2px -4px 6px; }
 .pc-vaca:not(.pc-largo) .pc-vaca-fora .pc-vaca-desenho { float: right; width: 92px; margin: 0 0 4px 8px; }
-.pc-vaca.pc-largo .pc-vaca-fora .pc-vaca-desenho { max-width: 240px; margin: 0 auto 8px; }
 .pc-vaca-desenho { min-width: 0; }
 .pc-c svg.pc-vaca-svg { display: block; width: 100%; height: auto; overflow: visible; }
 .pc-vaca-cab { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 6px; font-family: var(--serifa); font-weight: 600; font-size: 18px; line-height: 1.25; }

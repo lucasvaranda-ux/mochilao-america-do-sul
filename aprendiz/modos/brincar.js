@@ -1,9 +1,16 @@
-// Modo "brincar": cinco brinquedos feitos só com os dados do atlas (sem IA, funcionam sem internet).
+// Modo "brincar": sete brinquedos feitos só com os dados do atlas e das unidades (sem IA, funcionam sem internet).
 //   Era ao acaso (j=acaso): um postal de uma era e um lugar, com três nós de domínios diferentes e uma pergunta.
 //   Dois mundos (j=dois&a=&b=): dois nós lado a lado; no meio, as pontes que existem e o vazio para anotar.
 //   Naquele ano (j=ano&ano=): o que estava vivo num ano, continente por continente, no mapa e em frases.
 //   Me surpreenda (j=surpresa&a=&b=): o caminho mais curto pela teia entre dois nós distantes, com aposta em cada passo.
 //   Linha cega (j=linha): cinco cartões sem data para pôr em ordem; depois, a régua mostra a distância real.
+//   Troque a lente (j=lente&m=sete|seis&f=1): um trecho sem o nome de quem fala; a pessoa diz qual teoria (volta 3) ou
+//     qual lente (voltas 1 e 2) está explicando. Rodada de 7; o placar fica em guarda.ui('troque') e não é nota.
+//   Advogado do outro lado (j=advogado&p=<unidade>.<debate>, ou v=lentes&p=<caso>.<teoria>.<teoria>): a pessoa escolhe
+//     um lado e defende o outro; só depois de escrever aparece o argumento que a unidade dá para aquele lado.
+//   Os dois leem dados/lentes.json (teorias, casos, tabela, cartas, posições), que vem das unidades; enquanto ele não
+//   existe, montam o mesmo a partir das unidades publicadas e da volta 3 de trilha.json. Nenhum texto solto: as únicas
+//   frases próprias são as instruções da tela.
 // Semente reproduzível: s=<texto> no # (a mesma semente dá o mesmo postal, o mesmo par, os mesmos cartões).
 // A teia do "Me surpreenda" usa as conexões escritas nos dados; quando elas não bastam, usa também o fato de dois nós
 // estarem na mesma unidade e, por último, o de estarem no mesmo lugar e na mesma época pelas datas do atlas; e diz
@@ -19,7 +26,9 @@
     { id: 'dois', nome: 'Dois mundos', sobre: 'Dois nós lado a lado. O que os liga? Onde não há ponte, o vazio é seu para anotar.' },
     { id: 'ano', nome: 'Naquele ano', sobre: 'Escolha um ano e veja quem estava vivo, o que se pintava e o que se escrevia, em cada continente.' },
     { id: 'surpresa', nome: 'Me surpreenda', sobre: 'Dois nós distantes e o caminho mais curto entre eles pela teia, um passo de cada vez, com aposta.' },
-    { id: 'linha', nome: 'Linha cega', sobre: 'Cinco cartões sem data. Ponha em ordem e veja, na régua, a distância de verdade.' }
+    { id: 'linha', nome: 'Linha cega', sobre: 'Cinco cartões sem data. Ponha em ordem e veja, na régua, a distância de verdade.' },
+    { id: 'lente', nome: 'Troque a lente', sobre: 'Um trecho sem o nome de quem fala. Qual teoria, ou qual lente, está explicando?' },
+    { id: 'advogado', nome: 'Advogado do outro lado', sobre: 'Escolha o seu lado num debate e escreva a melhor defesa do outro. Depois, compare com a unidade.' }
   ];
   var CURTO = { fe: 'Fé', filosofia: 'Filosofia', arte: 'Arte', historia: 'História', letras: 'Letras', terra: 'Terra', lente: 'Lentes' };
   var EIXOS = [['divino', 'O divino'], ['morte', 'A morte'], ['poder', 'O poder'], ['beleza', 'A beleza'], ['palavra', 'A palavra']];
@@ -153,7 +162,7 @@
     var raiz = h('div', { class: 'br' + (j ? '' : ' br-inicio'), 'data-j': j || '' });
     raiz.appendChild(h('div', { class: 'br-cab' },
       h('h1', { class: 'br-tit', text: j ? 'Brincar' : 'Brincar com o atlas' }),
-      j ? null : h('p', { class: 'br-sobre fraco', text: 'Cinco jeitos de mexer no mesmo mapa. Tudo sai dos dados do atlas: cada ligação mostrada tem tipo e grau de conferência, e o que é só aproximação vem dito como tal.' })));
+      j ? null : h('p', { class: 'br-sobre fraco', text: 'Sete jeitos de mexer no mesmo mapa. Tudo sai dos dados do atlas e das unidades: cada ligação mostrada tem tipo e grau de conferência, e o que é só aproximação vem dito como tal.' })));
     var nav = h('nav', { class: 'br-jogos', 'aria-label': 'Brinquedos' });
     JOGOS.forEach(function (x) {
       nav.appendChild(h('button', { type: 'button', class: 'br-jogo-b', 'data-j': x.id, 'aria-pressed': x.id === j ? 'true' : 'false', onclick: function () { vai({ j: x.id }); } },
@@ -165,7 +174,7 @@
     el.appendChild(raiz);
     if (!j) return;
     try {
-      ({ acaso: jogoAcaso, dois: jogoDois, ano: jogoAno, surpresa: jogoSurpresa, linha: jogoLinha })[j](palco, q);
+      ({ acaso: jogoAcaso, dois: jogoDois, ano: jogoAno, surpresa: jogoSurpresa, linha: jogoLinha, lente: jogoLente, advogado: jogoAdvogado })[j](palco, q);
     } catch (e) {
       if (window.console) console.warn('brincar ' + j + ':', e);
       palco.appendChild(h('div', { class: 'erro-carga', role: 'alert' }, h('p', { text: 'Este brinquedo teve um problema.' }), h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: j, s: novaSemente() }); } }, 'Sortear de novo')));
@@ -824,5 +833,572 @@
     }
     desenha();
     palco.appendChild(barraJogo('linha', {}, s, [h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'linha', s: novaSemente() }); } }, 'Outros cinco')]));
+  }
+
+  // =====================================================================================================================
+  // As lentes (volta 3): os dados dos dois brinquedos novos
+  // =====================================================================================================================
+  // dados/lentes.json = { teorias, casos, tabela, cartas, posicoes } (desenho da volta 3, seção 5.1). Enquanto ele não
+  // existe (ou não carrega), o mesmo é montado aqui das unidades publicadas e da volta 3 de trilha.json, do jeito que o
+  // gerador faz. Tudo passa por limpaLentes: só texto, ids no formato certo, listas com teto.
+  var LENTES = null;
+  function txtL(v, max) { return typeof v === 'string' ? v.trim().slice(0, max || 2000) : ''; }
+  function certezaL(c) { return c === 'media' || c === 'baixa' ? c : 'alta'; }
+  function voltaTres(atlas) {
+    var vs = (atlas && atlas.trilha && Array.isArray(atlas.trilha.voltas)) ? atlas.trilha.voltas : [];
+    return vs.filter(function (v) { return v && (v.id === 'v3' || v.n === 3); })[0] || null;
+  }
+  function ladoL(x) {
+    if (!x || typeof x !== 'object' || !txtL(x.texto)) return null;
+    return { texto: txtL(x.texto), de_quem: txtL(x.de_quem, 300), certeza: certezaL(x.certeza), ressalva: txtL(x.ressalva, 600) };
+  }
+  function limpaLentes(d) {
+    d = d && typeof d === 'object' ? d : {};
+    var L = { teorias: [], casos: [], tabela: {}, cartas: [], posicoes: [] }, vistos = {};
+    (Array.isArray(d.teorias) ? d.teorias : []).slice(0, 12).forEach(function (t) {
+      if (!t || !U.idOk(t.id) || !U.idOk(t.unidade) || vistos['t:' + t.id] || !txtL(t.nome)) return;
+      vistos['t:' + t.id] = 1;
+      L.teorias.push({ id: t.id, nome: txtL(t.nome, 60), unidade: t.unidade, lente: U.idOk(t.lente) ? t.lente : null, pergunta: txtL(t.pergunta, 120),
+        esconde: (Array.isArray(t.esconde) ? t.esconde : []).filter(function (w) { return typeof w === 'string' && w.trim().length >= 2 && w.length <= 40; }).slice(0, 30) });
+    });
+    (Array.isArray(d.casos) ? d.casos : []).slice(0, 8).forEach(function (c) {
+      if (!c || !U.idOk(c.id) || vistos['c:' + c.id] || !txtL(c.nome)) return;
+      vistos['c:' + c.id] = 1;
+      L.casos.push({ id: c.id, nome: txtL(c.nome, 80), onde: txtL(c.onde, 160), voz_de: U.idOk(c.voz_de) ? c.voz_de : null });
+    });
+    var tb = d.tabela && typeof d.tabela === 'object' ? d.tabela : {};
+    L.casos.forEach(function (c) {
+      var col = Object.prototype.hasOwnProperty.call(tb, c.id) && tb[c.id] && typeof tb[c.id] === 'object' ? tb[c.id] : null;
+      if (!col) return;
+      L.tabela[c.id] = {};
+      Object.keys(col).slice(0, 20).forEach(function (u) {
+        var x = col[u];
+        if (!U.idOk(u) || !x || typeof x !== 'object') return;
+        var diz = ladoL(x.diz);
+        if (!diz) return;
+        var o = x.origem || (x.diz && x.diz.origem);
+        var nv = typeof x.nao_ve === 'string' ? x.nao_ve : x.nao_ve && typeof x.nao_ve === 'object' ? x.nao_ve.texto : '';
+        L.tabela[c.id][u] = { voz: ladoL(x.voz), diz: diz, origem: o === 'autor' || o === 'herdeiro' || o === 'aprendiz' ? o : '', nao_ve: txtL(nv, 400) };
+      });
+    });
+    (Array.isArray(d.cartas) ? d.cartas : []).slice(0, 400).forEach(function (k) {
+      if (!k || !U.idOk(k.unidade) || !U.idOk(k.lente) || !txtL(k.diz)) return;
+      L.cartas.push({ unidade: k.unidade, lente: k.lente, teoria: U.idOk(k.teoria) ? k.teoria : null, diz: txtL(k.diz), quem: txtL(k.quem, 300), objecao: txtL(k.objecao, 800), certeza: certezaL(k.certeza), ressalva: txtL(k.ressalva, 600) });
+    });
+    (Array.isArray(d.posicoes) ? d.posicoes : []).slice(0, 400).forEach(function (x) {
+      if (!x || !U.idOk(x.unidade) || !U.idOk(x.debate) || !txtL(x.antes) || !Array.isArray(x.posicoes)) return;
+      var ps = x.posicoes.filter(function (p) { return p && txtL(p.titulo) && txtL(p.argumento); }).slice(0, 2).map(function (p) { return { titulo: txtL(p.titulo, 160), argumento: txtL(p.argumento) }; });
+      if (ps.length !== 2) return;
+      L.posicoes.push({ unidade: x.unidade, debate: x.debate, antes: txtL(x.antes, 400), midia: txtL(x.midia, 200), posicoes: ps });
+    });
+    return L;
+  }
+  /** o mesmo que o gerador põe em dados/lentes.json, a partir das unidades publicadas (enquanto o arquivo não existe) */
+  function montaLentes() {
+    var atlas = BR.atlas, v = voltaTres(atlas) || {};
+    var us = (atlas.unidades || []).filter(function (u) { return u && U.idOk(u.id) && u.estado !== 'planejada' && (EX || !u.exemplo); });
+    return Promise.all(us.map(function (u) { return A.dados('u/' + u.id).then(function (d) { return d; }, function () { return null; }); })).then(function (ds) {
+      var bruto = { teorias: v.teorias || [], casos: v.casos || [], tabela: {}, cartas: [], posicoes: [] };
+      ds.forEach(function (d) {
+        if (!d || !U.idOk(d.id)) return;
+        try {
+          var t = (bruto.teorias || []).filter(function (x) { return x && x.unidade === d.id; })[0], deu = false;
+          (d.lentes || []).forEach(function (l) {
+            var eh = !!(t && !deu && l.id === t.lente);
+            if (eh) deu = true;
+            bruto.cartas.push({ unidade: d.id, lente: l.id, teoria: eh ? t.id : null, diz: l.diz, quem: l.quem, objecao: l.objecao, certeza: l.certeza, ressalva: l.ressalva });
+          });
+          var md = d.midias || {}, titulo = function (id) { var m = (md.filmes || []).concat(md.livros || []).filter(function (x) { return x && x.id === id; })[0]; return m ? m.titulo : ''; };
+          (d.debates || []).forEach(function (db) { bruto.posicoes.push({ unidade: d.id, debate: db.id, antes: db.antes, midia: titulo(db.filme || db.livro), posicoes: db.posicoes }); });
+          var af = function (id) { return (d.afirmacoes || []).filter(function (a) { return a && a.id === id; })[0] || null; };
+          (d.casos || []).forEach(function (c) {
+            if (!c || !U.idOk(c.caso)) return;
+            (bruto.tabela[c.caso] = bruto.tabela[c.caso] || {})[d.id] = { voz: af(c.voz), diz: af(c.diz), origem: c.origem, nao_ve: c.nao_ve };
+          });
+        } catch (e) { if (window.console) console.warn('brincar: lentes de ' + d.id, e); }
+      });
+      return limpaLentes(bruto);
+    });
+  }
+  function lentesDados() {
+    if (LENTES) return LENTES;
+    var p;
+    try { p = A.dados('lentes'); } catch (e) { p = Promise.reject(e); }
+    LENTES = p.then(function (d) {
+      if (!d || typeof d !== 'object') throw new Error('lentes vazio');
+      return limpaLentes(d);
+    }).catch(function () { return montaLentes(); }).catch(function (e) { LENTES = null; throw e; });
+    return LENTES;
+  }
+  /** monta um brinquedo das lentes quando os dados chegam (e só se a tela ainda é a mesma) */
+  function comLentes(palco, fn) {
+    var tk = BR.tk = (BR.tk || 0) + 1;
+    var espera = h('p', { class: 'fraco', text: 'Abrindo as lentes…' });
+    palco.appendChild(espera);
+    lentesDados().then(function (L) {
+      if (BR.tk !== tk || !palco.isConnected) return;
+      espera.remove();
+      try { fn(L); } catch (e) {
+        if (window.console) console.warn('brincar lentes:', e);
+        palco.appendChild(h('div', { class: 'erro-carga', role: 'alert' }, h('p', { text: 'Este brinquedo teve um problema.' })));
+      }
+    }, function (e) {
+      if (BR.tk !== tk || !palco.isConnected) return;
+      espera.remove();
+      palco.appendChild(h('div', { class: 'erro-carga', role: 'alert' }, h('p', { text: 'As unidades não carregaram' + (e && e.status ? ' (erro ' + e.status + ')' : '') + '. Confira a internet e tente de novo.' }),
+        h('button', { type: 'button', class: 'bt', onclick: function () { LENTES = null; pinta(); } }, 'Tentar de novo')));
+    });
+  }
+  /** unidades em que a pessoa já fez ao menos uma sessão */
+  function abertas() {
+    var o = {};
+    try { var f = G() && typeof G().feitas === 'function' ? G().feitas() : {}; Object.keys(f || {}).forEach(function (u) { if (f[u] && ((f[u].sessoes || []).length || f[u].fim)) o[u] = true; }); } catch (e) { /* nada */ }
+    return o;
+  }
+  function resumoU(id) { return BR.ix.uni[id] || null; }
+  function rotuloU(id) { var u = resumoU(id); return u ? 'U' + u.n + ' · ' + (u.curto || u.titulo) : id; }
+  function irUnidade(id) { A.ir('#/u/' + id); }
+  var ORIGEM = { autor: 'O próprio autor escreveu sobre este caso.', herdeiro: 'Outro estudioso usou esta lente neste caso.', aprendiz: 'Ninguém achado escreveu isto com esta lente: é aplicação do Aprendiz.' };
+  /** "volta 3 ainda não aberta": as teorias existem e alguma unidade delas está publicada */
+  function voltaTresAberta(L) { return L.teorias.some(function (t) { var u = resumoU(t.unidade); return u && u.estado !== 'planejada'; }); }
+
+  // ---------- esconder os nomes dentro do trecho ----------
+  var FUNCAO = { para: 1, pela: 1, pelo: 1, como: 1, entre: 1, sobre: 1, segundo: 1, depois: 1, antes: 1, desde: 1, uma: 1, umas: 1, nos: 1, nas: 1, dos: 1, das: 1, com: 1, sem: 1, sua: 1, seu: 1 };
+  function nomesDe(quem, contexto) {
+    var ctx = U.norm(contexto || ''), out = [];
+    ((quem || '').match(/[A-ZÀ-ÖØ-Þ][\p{L}\p{M}'-]{3,}/gu) || []).forEach(function (w) {
+      var n = U.norm(w);
+      if (FUNCAO[n] || ctx.indexOf(n) >= 0 || out.indexOf(n) >= 0) return;
+      out.push(n);
+    });
+    return out;
+  }
+  function radicaisLentes() {
+    var out = [];
+    (BR.atlas.lentes || []).forEach(function (l) {
+      if (!l || l.id === 'tradicao') return;
+      String(l.nome || '').split(/[^\p{L}\p{M}]+/u).forEach(function (w) {
+        var n = U.norm(w);
+        if (n.length < 6 || n === 'historia' || n === 'ciencia') return;
+        out.push(n.slice(0, 7));
+      });
+    });
+    return out;
+  }
+  /** troca por "[…]" toda palavra que começa por uma das escondidas (nome do autor, da teoria, da lente) */
+  function esconde(texto, palavras) {
+    var ps = palavras.map(U.norm).filter(function (w, i, l) { return w.length >= 3 && l.indexOf(w) === i; });
+    var achou = false;
+    var t = String(texto || '').replace(/[\p{L}\p{M}]+/gu, function (w) {
+      var n = U.norm(w);
+      var bate = ps.some(function (p) { return p.length >= 4 ? n.indexOf(p) === 0 : n === p; });
+      if (bate) achou = true;
+      return bate ? '[…]' : w;
+    });
+    return { texto: t, achou: achou };
+  }
+  function temOpio(t) { return /(^|[^a-z])opio([^a-z]|$)/.test(U.norm(t || '')); }
+
+  // =====================================================================================================================
+  // Troque a lente
+  // =====================================================================================================================
+  var TL_RODADA = 7;
+  function poolSete(L, ab) {
+    var itens = [];
+    L.teorias.forEach(function (t) {
+      if (!ab[t.unidade]) return;
+      L.casos.forEach(function (c) {
+        var cel = L.tabela[c.id] && L.tabela[c.id][t.unidade];
+        if (!cel || !cel.diz) return;
+        itens.push({ tipo: 'celula', certa: t.id, unidade: t.unidade, caso: c, texto: cel.diz.texto, quem: cel.diz.de_quem, certeza: cel.diz.certeza, ressalva: cel.diz.ressalva, voz: cel.voz, nao_ve: cel.nao_ve, origem: cel.origem });
+      });
+      var k = L.cartas.filter(function (x) { return x.unidade === t.unidade && x.lente !== 'tradicao' && (x.teoria === t.id || (!x.teoria && x.lente === t.lente)); })[0];
+      // a carta da lente da unidade: sem a unidade na tela (o título dela entregaria a teoria) e sem voz (não há caso)
+      if (k) itens.push({ tipo: 'carta', certa: t.id, unidade: t.unidade, semUnidade: true, texto: k.diz, quem: k.quem, certeza: k.certeza, ressalva: k.ressalva, nao_ve: k.objecao });
+    });
+    return itens.filter(function (x) { return !temOpio(x.texto); });
+  }
+  function poolSeis(L) {
+    var daVolta3 = {}, base = {};
+    L.teorias.forEach(function (t) { daVolta3[t.unidade] = true; });
+    (BR.atlas.lentes || []).forEach(function (l) { if (l && l.id !== 'tradicao') base[l.id] = true; });
+    return L.cartas.filter(function (k) {
+      var u = resumoU(k.unidade);
+      return base[k.lente] && !daVolta3[k.unidade] && (!u || !u.volta || u.volta <= 2);
+    }).map(function (k) {
+      return { tipo: 'carta', certa: k.lente, unidade: k.unidade, texto: k.diz, quem: k.quem, certeza: k.certeza, ressalva: k.ressalva, nao_ve: k.objecao, voz: vozDaUnidade(L, k.unidade) };
+    }).filter(function (x) { return !temOpio(x.texto); });
+  }
+  /** a voz de quem pratica numa unidade: a carta "tradicao" dela (nunca é trecho a adivinhar) */
+  function vozDaUnidade(L, u) {
+    var k = L.cartas.filter(function (x) { return x.unidade === u && x.lente === 'tradicao'; })[0];
+    return k ? { texto: k.diz, de_quem: k.quem, certeza: k.certeza, ressalva: k.ressalva } : null;
+  }
+  /** uma rodada: embaralha e pega uma de cada resposta, em rodízio, para a rodada variar */
+  function rodada(pool, rnd) {
+    var grupos = {}, ordem = [];
+    embaralha(pool, rnd).forEach(function (x) { if (!grupos[x.certa]) { grupos[x.certa] = []; ordem.push(x.certa); } grupos[x.certa].push(x); });
+    var out = [];
+    while (out.length < TL_RODADA && ordem.some(function (k) { return grupos[k].length; })) {
+      ordem.forEach(function (k) { if (out.length < TL_RODADA && grupos[k].length) out.push(grupos[k].shift()); });
+    }
+    return out;
+  }
+  function placar() {
+    var p = null;
+    try { p = G() ? G().ui('troque') : null; } catch (e) { p = null; }
+    return Array.isArray(p) && p.length === 2 ? p : [0, 0];
+  }
+  function somaPlacar(certo) {
+    var p = placar();
+    try { if (G()) G().ui('troque', [p[0] + 1, p[1] + (certo ? 1 : 0)]); } catch (e) { /* segue */ }
+  }
+  function jogoLente(palco, q) {
+    comLentes(palco, function (L) { jogoLenteCom(palco, q, L); });
+  }
+  function jogoLenteCom(palco, q, L) {
+    var ab = abertas();
+    var temSete = voltaTresAberta(L);
+    var teoAbertas = L.teorias.filter(function (t) { return ab[t.unidade]; });
+    var podeSete = temSete && teoAbertas.length >= 3;
+    var m = q.m === 'sete' || q.m === 'seis' ? q.m : (podeSete ? 'sete' : 'seis');
+    var facil = q.f === '1';
+    var s = sementeDe('lente', q);
+    // cabeçalho: os dois modos e o modo fácil
+    var modos = h('div', { class: 'tl-modos', role: 'group', 'aria-label': 'Modo do jogo' });
+    [['sete', 'Sete teorias', 'volta 3'], ['seis', 'Seis lentes', 'voltas 1 e 2']].forEach(function (x) {
+      modos.appendChild(h('button', { type: 'button', class: 'tl-modo', 'aria-pressed': m === x[0] ? 'true' : 'false', onclick: function () { vai({ j: 'lente', m: x[0], f: facil ? '1' : null }); } },
+        h('span', { class: 'tl-modo-n', text: x[1] }), h('span', { class: 'fraco pequeno', text: x[2] })));
+    });
+    modos.appendChild(h('button', { type: 'button', class: 'chip tl-facil', 'aria-pressed': facil ? 'true' : 'false', onclick: function () { vai({ j: 'lente', m: m, f: facil ? null : '1', s: sementeOk(q.s) ? q.s : null }); } }, facil ? '✓ Modo fácil: três opções' : 'Modo fácil: três opções'));
+    var pl = placar();
+    palco.appendChild(h('div', { class: 'tl-cab' },
+      h('h2', { class: 'br-h2', text: 'Troque a lente' }),
+      h('p', { class: 'fraco', text: m === 'sete' ? 'Um trecho de uma das sete teorias da volta 3, sem o nome de quem fala. Qual teoria está explicando?' : 'Um trecho de uma das lentes das voltas 1 e 2, sem o nome de quem fala. Qual lente está explicando?' }),
+      modos,
+      pl[0] ? h('p', { class: 'pequeno fraco num tl-placar', text: 'Até aqui: ' + pl[0] + (pl[0] === 1 ? ' trecho visto, ' : ' trechos vistos, ') + pl[1] + ' reconhecidos. Não é nota.' }) : null));
+    // as respostas possíveis
+    var opcoes;
+    if (m === 'sete') {
+      if (!temSete) { semJogo('A volta 3 ainda não está aberta. Enquanto isso, as seis lentes das voltas 1 e 2 já dão jogo.', 'seis'); return; }
+      if (!podeSete) {
+        var terceira = L.teorias[Math.min(2, L.teorias.length - 1)];
+        var ru = terceira && resumoU(terceira.unidade);
+        semJogo('Este modo usa as unidades da volta 3 que você já abriu: ' + teoAbertas.length + ' de ' + L.teorias.length + ' até agora. Volte depois da ' + (ru ? 'U' + ru.n : 'terceira unidade') + '.', 'seis');
+        return;
+      }
+      opcoes = L.teorias.map(function (t) { return { id: t.id, nome: t.nome, pergunta: t.pergunta, lente: t.lente }; });
+    } else {
+      opcoes = (BR.atlas.lentes || []).filter(function (l) { return l && l.id !== 'tradicao'; }).map(function (l) { return { id: l.id, nome: l.nome }; });
+    }
+    var pool = m === 'sete' ? poolSete(L, ab) : poolSeis(L);
+    if (pool.length < 3) { semJogo('Ainda há poucos trechos para este modo.', m === 'sete' ? 'seis' : null); return; }
+    var rnd = U.sorteio('lente:' + m + ':' + s);
+    var chave = m + '|' + (facil ? 'f' : '') + '|' + s;
+    var st = BR.estado.lente && BR.estado.lente.chave === chave ? BR.estado.lente : (BR.estado.lente = { chave: chave, itens: rodada(pool, rnd), i: 0, resp: [] });
+    var porId = {};
+    opcoes.forEach(function (o) { porId[o.id] = o; });
+    var palavrasBase = radicaisLentes();
+    if (m === 'sete') L.teorias.forEach(function (t) { palavrasBase = palavrasBase.concat(t.esconde, t.nome.split(/[^\p{L}\p{M}]+/u).filter(function (w) { return w.length >= 3; })); });
+
+    var caixa = h('div', { class: 'tl', 'aria-live': 'polite' });
+    palco.appendChild(caixa);
+    function desenha() {
+      U.limpa(caixa);
+      if (st.i >= st.itens.length) { fim(); return; }
+      var it = st.itens[st.i], resp = st.resp[st.i];
+      var u = it.semUnidade ? null : resumoU(it.unidade);
+      var contexto = (it.caso ? it.caso.nome + ' ' + it.caso.onde : '') + ' ' + (u ? u.titulo + ' ' + (u.curto || '') : '');
+      var oculto = esconde(it.texto, palavrasBase.concat(nomesDe(it.quem, contexto)));
+      caixa.appendChild(h('p', { class: 'fraco pequeno num', text: 'Trecho ' + (st.i + 1) + ' de ' + st.itens.length }));
+      var cena = h('div', { class: 'tl-cena' + (it.voz && it.voz.texto ? '' : ' sem-voz') });
+      // o caso (ou a unidade) e a voz de quem pratica, primeiro e do mesmo tamanho
+      if (it.caso) cena.appendChild(h('div', { class: 'tl-caso' }, h('p', { class: 'k', text: 'O caso' }), h('h3', { class: 'tl-caso-t', text: it.caso.nome }), it.caso.onde ? h('p', { class: 'fraco pequeno', text: it.caso.onde }) : null));
+      else if (u) cena.appendChild(h('div', { class: 'tl-caso', 'data-dominio': u.dominio }, h('p', { class: 'k', text: 'Na unidade' }), h('h3', { class: 'tl-caso-t' }, U.glifo(u.dominio), ' ', 'U' + u.n + ' · ' + (u.titulo || u.curto))));
+      else if (it.semUnidade) cena.appendChild(h('div', { class: 'tl-caso' }, h('p', { class: 'k', text: 'Uma carta de lente' }), h('p', { class: 'fraco pequeno', text: 'O que uma das sete teorias diz, em geral, na unidade dela.' })));
+      if (it.voz && it.voz.texto) {
+        cena.appendChild(h('div', { class: 'tl-voz', 'data-dominio': 'fe' },
+          h('p', { class: 'k' }, U.glifo('fe'), ' Quem pratica diz'),
+          h('p', { class: 'tl-texto', text: it.voz.texto }),
+          it.voz.de_quem ? h('p', { class: 'fraco pequeno', text: it.voz.de_quem }) : null));
+      }
+      cena.appendChild(h('div', { class: 'tl-trecho', 'data-dominio': 'lente' },
+        h('p', { class: 'k' }, U.glifo('lente'), resp ? ' A lente: ' + (porId[it.certa] ? porId[it.certa].nome : it.certa) : ' Uma lente explica'),
+        h('p', { class: 'tl-texto', text: resp ? it.texto : oculto.texto }),
+        !resp && oculto.achou ? h('p', { class: 'fraco pequeno', text: 'Os nomes que entregariam a resposta viraram […].' }) : null));
+      caixa.appendChild(cena);
+      if (!resp) {
+        var ops = opcoes;
+        if (facil) {
+          var r2 = U.sorteio('lente:' + chave + ':' + st.i);
+          var outras = embaralha(opcoes.filter(function (o) { return o.id !== it.certa; }), r2).slice(0, 2).map(function (o) { return o.id; });
+          ops = opcoes.filter(function (o) { return o.id === it.certa || outras.indexOf(o.id) >= 0; });
+        }
+        caixa.appendChild(h('p', { class: 'br-aposta-p', text: m === 'sete' ? 'Qual teoria está falando?' : 'Qual lente está falando?' }));
+        var grupo = h('div', { class: 'tl-ops', role: 'group', 'aria-label': m === 'sete' ? 'As teorias' : 'As lentes' });
+        ops.forEach(function (o) {
+          grupo.appendChild(h('button', { type: 'button', class: 'tl-op', onclick: function () {
+            st.resp[st.i] = o.id;
+            somaPlacar(o.id === it.certa);
+            desenha();
+            var t = caixa.querySelector('.tl-res'); if (t) { t.setAttribute('tabindex', '-1'); try { t.focus({ preventScroll: true }); } catch (e) { /* segue */ } }
+          } }, h('span', { class: 'tl-op-n', text: o.nome }), o.pergunta ? h('span', { class: 'fraco pequeno', text: o.pergunta }) : null));
+        });
+        caixa.appendChild(grupo);
+        return;
+      }
+      // a resposta: a certa, de quem é a leitura, o que a lente não vê, o grau e a unidade
+      var certo = resp === it.certa, ct = porId[it.certa] || { nome: it.certa };
+      var res = h('div', { class: 'tl-resp' });
+      res.appendChild(h('p', { class: 'br-res tl-res ' + (certo ? 'certo' : 'errado'), text: certo ? 'Acertou: ' + ct.nome + '.' : 'Era ' + ct.nome + '. Você disse ' + (porId[resp] ? porId[resp].nome : resp) + '.' }));
+      if (ct.pergunta) res.appendChild(h('p', { class: 'fraco', text: ct.nome + ' pergunta: ' + ct.pergunta }));
+      if (it.quem) res.appendChild(h('p', null, h('strong', { text: 'De quem é a leitura: ' }), it.quem));
+      if (it.origem && ORIGEM[it.origem]) res.appendChild(h('p', { class: 'pequeno' }, h('span', { class: 'selo' + (it.origem === 'aprendiz' ? ' leitura' : ''), text: it.origem === 'autor' ? 'o autor' : it.origem === 'herdeiro' ? 'um herdeiro' : 'leitura do Aprendiz' }), ' ', ORIGEM[it.origem]));
+      if (it.nao_ve) res.appendChild(h('div', { class: 'tl-naove' }, h('p', { class: 'k', text: it.tipo === 'celula' ? 'O que esta lente não vê aqui' : 'A objeção que esta lente recebe' }), h('p', { text: it.nao_ve })));
+      res.appendChild(selos(it.certeza, it.ressalva, null));   // a marca "leitura do Aprendiz" já vem na linha da origem
+      res.appendChild(h('div', { class: 'br-acoes' },
+        h('button', { type: 'button', class: 'bt pri', onclick: function () { st.i++; desenha(); var b = caixa.querySelector('.tl-op, .bt.pri'); if (b) try { b.focus({ preventScroll: true }); } catch (e) { /* segue */ } } }, st.i + 1 >= st.itens.length ? 'Ver como foi a rodada' : 'Próximo trecho ›'),
+        h('button', { type: 'button', class: 'br-link', onclick: function () { irUnidade(it.unidade); } }, 'Abrir na unidade (' + rotuloU(it.unidade) + ') ›')));
+      caixa.appendChild(res);
+    }
+    function fim() {
+      var n = st.itens.length, certos = st.itens.filter(function (it, i) { return st.resp[i] === it.certa; }).length;
+      caixa.appendChild(h('h3', { class: 'br-h3 tl-res', text: certos + ' de ' + n + ' reconhecidos' }));
+      var ol = h('ol', { class: 'tl-fim' });
+      st.itens.forEach(function (it, i) {
+        var ok = st.resp[i] === it.certa, nome = porId[it.certa] ? porId[it.certa].nome : it.certa;
+        ol.appendChild(h('li', { class: ok ? 'certo' : 'errado' }, h('span', { class: 'br-marca', text: ok ? '✓ ' : '✗ ' }), h('strong', { text: nome }),
+          it.caso ? h('span', { class: 'fraco', text: ' · ' + it.caso.nome }) : h('span', { class: 'fraco', text: ' · ' + rotuloU(it.unidade) }),
+          !ok && porId[st.resp[i]] ? h('span', { class: 'fraco pequeno', text: ' (você disse ' + porId[st.resp[i]].nome + ')' }) : null));
+      });
+      caixa.appendChild(ol);
+      // as que mais se confundem nesta rodada
+      var pares = {};
+      st.itens.forEach(function (it, i) {
+        var r = st.resp[i];
+        if (!r || r === it.certa) return;
+        var k = [it.certa, r].sort().join('|');
+        pares[k] = (pares[k] || 0) + 1;
+      });
+      var top = Object.keys(pares).sort(function (a, b) { return pares[b] - pares[a] || (a < b ? -1 : 1); })[0];
+      if (top) {
+        var ab2 = top.split('|').map(function (id) { return porId[id] || { nome: id }; });
+        var linha = h('div', { class: 'tl-confunde' }, h('p', null, 'As que você mais confundiu nesta rodada: ', h('strong', { text: ab2[0].nome }), ' e ', h('strong', { text: ab2[1].nome }), '.'));
+        if (m === 'sete') {
+          var nomeL = function (id) { var l = (BR.atlas.lentes || []).filter(function (x) { return x.id === id; })[0]; return l ? l.nome : id; };
+          if (ab2[0].lente && ab2[0].lente === ab2[1].lente) linha.appendChild(h('p', { class: 'fraco', text: 'As duas leem com a mesma lente de base, ' + nomeL(ab2[0].lente) + '. Uma lente de base não é uma resposta só.' }));
+          else if (ab2[0].lente && ab2[1].lente) linha.appendChild(h('p', { class: 'fraco', text: ab2[0].nome + ' lê com ' + nomeL(ab2[0].lente) + '; ' + ab2[1].nome + ', com ' + nomeL(ab2[1].lente) + '.' }));
+          if (ab2[0].pergunta && ab2[1].pergunta) linha.appendChild(h('p', { class: 'fraco', text: ab2[0].nome + ' pergunta: ' + ab2[0].pergunta + ' ' + ab2[1].nome + ' pergunta: ' + ab2[1].pergunta }));
+        }
+        caixa.appendChild(linha);
+      } else if (certos === n) caixa.appendChild(h('p', { class: 'fraco', text: 'Nenhuma confusão nesta rodada.' }));
+      caixa.appendChild(h('p', { class: 'pequeno' }, 'O placar fica no Caderno, em ', h('a', { href: '#/caderno?s=lentes', 'data-ir': 'caderno?s=lentes' }, 'As lentes'), '. Não é nota nem ranking.'));
+      caixa.appendChild(h('div', { class: 'br-acoes' }, h('button', { type: 'button', class: 'bt pri', onclick: function () { vai({ j: 'lente', m: m, f: facil ? '1' : null, s: novaSemente() }); } }, 'Outra rodada')));
+    }
+    function semJogo(texto, outro) {
+      palco.appendChild(h('div', { class: 'tl-vazio' }, h('p', { text: texto }),
+        outro ? h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'lente', m: outro, f: facil ? '1' : null }); } }, outro === 'seis' ? 'Jogar com as seis lentes' : 'Jogar com as sete teorias') : null));
+    }
+    desenha();
+    palco.appendChild(barraJogo('lente', { m: m, f: facil ? '1' : null }, s, [
+      h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'lente', m: m, f: facil ? '1' : null, s: novaSemente() }); } }, 'Outra rodada')
+    ]));
+  }
+
+  // =====================================================================================================================
+  // Advogado do outro lado
+  // =====================================================================================================================
+  var ADV_MIN = 20;
+  var ADV_MARCAS = ['citei um fato', 'respondi à objeção mais forte', 'alguém desse lado se reconheceria'];
+  function escolhaDe(k) { try { var g = G(); return g && typeof g.escolha === 'function' ? g.escolha(k) : null; } catch (e) { return null; } }
+  function gravaEscolha(k, v) { try { var g = G(); return g && typeof g.escolha === 'function' ? g.escolha(k, v) : false; } catch (e) { return false; } }
+  function jogoAdvogado(palco, q) {
+    comLentes(palco, function (L) { jogoAdvogadoCom(palco, q, L); });
+  }
+  function jogoAdvogadoCom(palco, q, L) {
+    var lentes = q.v === 'lentes' || (q.p && q.p.split('.').length === 3) || (q.p && L.casos.some(function (c) { return c.id === q.p; }));
+    var s = sementeDe('advogado', q);
+    var modos = h('div', { class: 'tl-modos', role: 'group', 'aria-label': 'O que defender' });
+    [[false, 'Debates', 'das unidades'], [true, 'Com as lentes', 'duas teorias, um caso']].forEach(function (x) {
+      modos.appendChild(h('button', { type: 'button', class: 'tl-modo', 'aria-pressed': lentes === x[0] ? 'true' : 'false', onclick: function () { vai({ j: 'advogado', v: x[0] ? 'lentes' : null }); } },
+        h('span', { class: 'tl-modo-n', text: x[1] }), h('span', { class: 'fraco pequeno', text: x[2] })));
+    });
+    palco.appendChild(h('div', { class: 'tl-cab' },
+      h('h2', { class: 'br-h2', text: 'Advogado do outro lado' }),
+      h('p', { class: 'fraco', text: 'Escolha o seu lado. Depois escreva a melhor defesa do lado de que você discorda. Só então aparece o que a unidade diz por ele.' }),
+      modos));
+    if (lentes) advLentes(palco, q, L, s); else advDebate(palco, q, L, s);
+  }
+  /** a defesa: campo, ajudas, e (com 20 letras ou mais guardadas) o argumento da unidade ao lado e as três caixas */
+  function advDefesa(box, k, alvo, revela) {
+    var g = G();
+    var ta = h('textarea', { class: 'br-ta adv-ta', rows: '5', maxlength: '4000', id: 'adv-ta', 'aria-describedby': 'adv-ajuda' });
+    ta.value = guardaResp(k) || '';
+    var info = h('span', { class: 'fraco pequeno', 'aria-live': 'polite' });
+    var saida = h('div', { class: 'adv-saida' });
+    function mostra() {
+      U.limpa(saida);
+      var t = (guardaResp(k) || '').trim();
+      if (t.length < ADV_MIN) return;
+      var grade = h('div', { class: 'adv-lado-a-lado' },
+        h('div', { class: 'adv-col adv-sua' }, h('p', { class: 'k', text: 'A sua defesa' }), h('p', { class: 'adv-txt', text: t })),
+        h('div', { class: 'adv-col adv-unidade' }, revela()));
+      saida.appendChild(grade);
+      var esc = escolhaDe(k) || { marcas: [false, false, false] };
+      var fs = h('fieldset', { class: 'adv-marcas' }, h('legend', { class: 'k', text: 'Olhe a sua defesa de novo' }));
+      ADV_MARCAS.forEach(function (rot, i) {
+        var id = 'adv-m' + i;
+        var cb = h('input', { type: 'checkbox', id: id });
+        cb.checked = !!(esc.marcas && esc.marcas[i]);
+        cb.addEventListener('change', function () {
+          var at = escolhaDe(k) || { marcas: [false, false, false] };
+          var mm = (at.marcas || [false, false, false]).slice(); mm[i] = cb.checked;
+          gravaEscolha(k, { marcas: mm });
+        });
+        fs.appendChild(h('div', { class: 'adv-marca' }, cb, h('label', { for: id, text: rot })));
+      });
+      fs.appendChild(h('p', { class: 'fraco pequeno', text: 'Só você vê estas caixas. Não há nota.' }));
+      saida.appendChild(fs);
+      saida.appendChild(h('p', { class: 'pequeno' }, 'Fica no Caderno, em ', h('a', { href: '#/caderno?s=lentes', 'data-ir': 'caderno?s=lentes' }, 'As lentes › Do outro lado'), '.'));
+    }
+    box.appendChild(h('h3', { class: 'br-h3', text: 'Agora defenda o outro lado: ' + alvo + '.' }));
+    box.appendChild(h('p', { text: 'Três frases. A melhor defesa que você conseguir.' }));
+    box.appendChild(h('ul', { class: 'adv-ajuda fraco pequeno', id: 'adv-ajuda' }, h('li', { text: 'Comece por um fato.' }), h('li', { text: 'Diga o que o seu lado não explica.' })));
+    box.appendChild(h('label', { for: 'adv-ta', class: 'so-leitor', text: 'A sua defesa de ' + alvo }));
+    box.appendChild(ta);
+    box.appendChild(h('div', { class: 'br-acoes' },
+      h('button', { type: 'button', class: 'bt pri', onclick: function () {
+        var t = ta.value.trim();
+        if (t.length < ADV_MIN) { info.textContent = 'Escreva pelo menos ' + ADV_MIN + ' letras antes. Faltam ' + (ADV_MIN - t.length) + '.'; ta.focus(); return; }
+        if (guardaResp(k, ta.value) === false) { info.textContent = 'Não deu para guardar.'; return; }
+        info.textContent = 'Guardado neste aparelho.';
+        mostra();
+        var p1 = saida.querySelector('.adv-unidade .k'); if (p1) { p1.setAttribute('tabindex', '-1'); try { p1.focus({ preventScroll: false }); } catch (e) { /* segue */ } }
+      } }, 'Guardar e ver o outro lado na unidade'), info));
+    box.appendChild(saida);
+    if (g) mostra();
+  }
+  function advDebate(palco, q, L, s) {
+    var lista = L.posicoes.filter(function (x) { var u = resumoU(x.unidade); return !u || EX || !u.exemplo; });
+    if (!lista.length) { palco.appendChild(h('p', { class: 'fraco', text: 'Ainda não há debates nas unidades.' })); return; }
+    var pp = (q.p || '').split('.');
+    var d = lista.filter(function (x) { return x.unidade === pp[0] && x.debate === pp[1]; })[0];
+    if (!d) { var rnd = U.sorteio('advogado:' + s); d = lista[Math.floor(rnd() * lista.length)]; }
+    var u = resumoU(d.unidade);
+    var k = 'brincar.advogado.' + d.unidade + '.' + d.debate;
+    // escolher outro debate
+    var sel = h('select', { class: 'adv-sel', id: 'adv-sel', 'aria-label': 'Escolher um debate' });
+    var grupos = {};
+    lista.forEach(function (x) {
+      var g = grupos[x.unidade];
+      if (!g) { g = grupos[x.unidade] = h('optgroup', { label: rotuloU(x.unidade) }); sel.appendChild(g); }
+      var o = h('option', { value: x.unidade + '.' + x.debate }, x.antes.length > 90 ? x.antes.slice(0, 88) + '…' : x.antes);
+      if (x === d) o.selected = true;
+      g.appendChild(o);
+    });
+    sel.addEventListener('change', function () { vai({ j: 'advogado', p: sel.value }); });
+    palco.appendChild(h('div', { class: 'adv-escolhe' }, h('label', { for: 'adv-sel', class: 'pequeno', text: 'Debate' }), sel,
+      h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'advogado', s: novaSemente() }); } }, 'Sortear outro')));
+    var cena = h('article', { class: 'adv', 'data-dominio': u ? u.dominio : null });
+    cena.appendChild(h('p', { class: 'dom' }, u ? U.glifo(u.dominio) : null, u ? ' ' + rotuloU(d.unidade) : '', d.midia ? h('span', { class: 'fraco', text: ' · a partir de ' + d.midia }) : null));
+    cena.appendChild(h('p', { class: 'br-perg adv-perg', text: d.antes }));
+    var esc = escolhaDe(k), lado = esc && /^p[12]$/.test(esc.lado || '') ? +esc.lado.slice(1) : 0;
+    var lados = h('div', { class: 'adv-lados' });
+    d.posicoes.forEach(function (p, i) {
+      lados.appendChild(h('div', { class: 'adv-pos' + (lado === i + 1 ? ' meu' : lado ? ' outro' : '') },
+        h('p', { class: 'k', text: lado === i + 1 ? 'O seu lado' : lado ? 'O outro lado' : 'Posição ' + (i + 1) }),
+        h('p', { class: 'adv-pos-t', text: p.titulo })));
+    });
+    cena.appendChild(lados);
+    var corpo = h('div', { class: 'adv-corpo' });
+    cena.appendChild(corpo);
+    palco.appendChild(cena);
+    if (!lado) {
+      corpo.appendChild(h('h3', { class: 'br-h3', text: 'De que lado você está?' }));
+      corpo.appendChild(h('div', { class: 'tl-ops adv-ops', role: 'group', 'aria-label': 'O seu lado' }, d.posicoes.map(function (p, i) {
+        return h('button', { type: 'button', class: 'tl-op', onclick: function () { gravaEscolha(k, { lado: 'p' + (i + 1) }); pinta(); } }, h('span', { class: 'tl-op-n', text: p.titulo }));
+      })));
+    } else {
+      var outro = d.posicoes[2 - lado];
+      var armado = false;
+      var troca = h('button', { type: 'button', class: 'link-bt', onclick: function () {
+        // a defesa escrita era do outro lado: trocar apaga (com um segundo toque)
+        if ((guardaResp(k) || '').trim() && !armado) { armado = true; troca.textContent = 'Toque de novo: a defesa escrita será apagada'; setTimeout(function () { armado = false; troca.textContent = 'Trocar de lado'; }, 4000); return; }
+        guardaResp(k, '');
+        gravaEscolha(k, { lado: lado === 1 ? 'p2' : 'p1', marcas: [false, false, false] });
+        pinta();
+      } }, 'Trocar de lado');
+      corpo.appendChild(h('p', { class: 'pequeno' }, 'Você está com "' + d.posicoes[lado - 1].titulo + '". ', troca));
+      advDefesa(corpo, k, '"' + outro.titulo + '"', function () {
+        return h('div', null, h('p', { class: 'k', text: 'O que a unidade diz por este lado' }), h('h4', { class: 'adv-pos-t', text: outro.titulo }), h('p', { class: 'adv-txt', text: outro.argumento }),
+          h('button', { type: 'button', class: 'br-link', onclick: function () { irUnidade(d.unidade); } }, 'Abrir a unidade (' + rotuloU(d.unidade) + ') ›'));
+      });
+    }
+    palco.appendChild(barraJogo('advogado', { p: d.unidade + '.' + d.debate }, null, []));
+  }
+  function advLentes(palco, q, L, s) {
+    var ab = abertas();
+    if (!voltaTresAberta(L)) { palco.appendChild(h('div', { class: 'tl-vazio' }, h('p', { text: 'A volta 3 ainda não está aberta. Os debates das unidades já dão jogo.' }), h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'advogado' }); } }, 'Ir aos debates'))); return; }
+    var teo = L.teorias.filter(function (t) { return ab[t.unidade]; });
+    var casos = L.casos.filter(function (c) { return teo.filter(function (t) { return L.tabela[c.id] && L.tabela[c.id][t.unidade]; }).length >= 2; });
+    if (teo.length < 2 || !casos.length) {
+      palco.appendChild(h('div', { class: 'tl-vazio' }, h('p', { text: 'Com as lentes, o brinquedo usa as unidades da volta 3 que você já abriu (' + teo.length + ' até agora). Volte depois de abrir duas.' }),
+        h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'advogado' }); } }, 'Ir aos debates')));
+      return;
+    }
+    var pp = (q.p || '').split('.'), rnd = U.sorteio('advogado-l:' + s);
+    var caso = casos.filter(function (c) { return c.id === pp[0]; })[0] || casos[Math.floor(rnd() * casos.length)];
+    var comCel = teo.filter(function (t) { return L.tabela[caso.id] && L.tabela[caso.id][t.unidade]; });
+    var ta1 = comCel.filter(function (t) { return t.id === pp[1]; })[0], tb1 = comCel.filter(function (t) { return t.id === pp[2] && t !== ta1; })[0];
+    if (!ta1 || !tb1) { var dois = embaralha(comCel, rnd).slice(0, 2); ta1 = dois[0]; tb1 = dois[1]; }
+    var par = [ta1, tb1];
+    var cel = function (t) { return L.tabela[caso.id][t.unidade]; };
+    // a escolha já feita? (a chave é a da teoria defendida; o lado guardado é a preferida)
+    var pref = null;
+    par.forEach(function (t, i) { var e = escolhaDe('brincar.advogado.' + caso.id + '.' + par[1 - i].id); if (e && e.lado === t.id) pref = t; });
+    var vozCel = (caso.voz_de && L.tabela[caso.id][caso.voz_de]) || cel(ta1);
+    var cena = h('article', { class: 'adv' });
+    cena.appendChild(h('p', { class: 'k', text: 'O caso' }));
+    cena.appendChild(h('h3', { class: 'tl-caso-t', text: caso.nome }));
+    if (caso.onde) cena.appendChild(h('p', { class: 'fraco pequeno', text: caso.onde }));
+    if (vozCel && vozCel.voz) cena.appendChild(h('div', { class: 'tl-voz', 'data-dominio': 'fe' }, h('p', { class: 'k' }, U.glifo('fe'), ' Quem pratica diz'), h('p', { class: 'tl-texto', text: vozCel.voz.texto }), vozCel.voz.de_quem ? h('p', { class: 'fraco pequeno', text: vozCel.voz.de_quem }) : null,
+      h('p', { class: 'fraco pequeno', text: 'A voz de quem pratica fica aqui, acima. Ela não é um dos lados.' })));
+    var lados = h('div', { class: 'adv-lados' });
+    par.forEach(function (t) {
+      var c = cel(t);
+      lados.appendChild(h('div', { class: 'adv-pos' + (pref ? (pref === t ? ' meu' : ' outro') : ''), 'data-dominio': 'lente' },
+        h('p', { class: 'k' }, U.glifo('lente'), ' ' + (pref ? (pref === t ? 'Te convence mais' : 'O outro lado') : t.nome)),
+        h('p', { class: 'adv-pos-t', text: t.nome + (t.pergunta ? ': ' + t.pergunta : '') }),
+        h('p', { class: 'tl-texto', text: c.diz.texto }),
+        c.diz.de_quem ? h('p', { class: 'fraco pequeno', text: c.diz.de_quem }) : null,
+        selos(c.diz.certeza, c.diz.ressalva, c.origem === 'aprendiz' ? 'leitura' : null)));
+    });
+    cena.appendChild(lados);
+    var corpo = h('div', { class: 'adv-corpo' });
+    cena.appendChild(corpo);
+    palco.appendChild(cena);
+    if (!pref) {
+      corpo.appendChild(h('h3', { class: 'br-h3', text: 'Qual das duas te convence mais?' }));
+      corpo.appendChild(h('div', { class: 'tl-ops adv-ops', role: 'group', 'aria-label': 'A que te convence mais' }, par.map(function (t, i) {
+        return h('button', { type: 'button', class: 'tl-op', onclick: function () { gravaEscolha('brincar.advogado.' + caso.id + '.' + par[1 - i].id, { lado: t.id }); pinta(); } }, h('span', { class: 'tl-op-n', text: t.nome }), t.pergunta ? h('span', { class: 'fraco pequeno', text: t.pergunta }) : null);
+      })));
+    } else {
+      var defende = par[0] === pref ? par[1] : par[0];
+      var k = 'brincar.advogado.' + caso.id + '.' + defende.id;
+      corpo.appendChild(h('p', { class: 'pequeno' }, 'Te convence mais: ' + pref.nome + '. ',
+        h('button', { type: 'button', class: 'link-bt', onclick: function () { gravaEscolha(k, null); pinta(); } }, 'Mudar a escolha')));
+      var objecao = cel(pref).nao_ve || (L.cartas.filter(function (x) { return x.unidade === pref.unidade && x.lente !== 'tradicao' && (x.teoria === pref.id || (!x.teoria && x.lente === pref.lente)); })[0] || {}).objecao;
+      if (objecao) corpo.appendChild(h('div', { class: 'tl-naove' }, h('p', { class: 'k', text: 'Ponto de partida: o que ' + pref.nome + ' não vê aqui' }), h('p', { text: objecao })));
+      advDefesa(corpo, k, defende.nome, function () {
+        var carta = L.cartas.filter(function (x) { return x.unidade === defende.unidade && x.lente !== 'tradicao' && (x.teoria === defende.id || (!x.teoria && x.lente === defende.lente)); })[0];
+        return h('div', null, h('p', { class: 'k', text: 'O que a unidade de ' + defende.nome + ' diz' }),
+          carta ? h('p', { class: 'adv-txt', text: carta.diz }) : h('p', { class: 'adv-txt', text: cel(defende).diz.texto }),
+          carta && carta.quem ? h('p', { class: 'fraco pequeno', text: carta.quem }) : null,
+          h('button', { type: 'button', class: 'br-link', onclick: function () { irUnidade(defende.unidade); } }, 'Abrir a unidade (' + rotuloU(defende.unidade) + ') ›'));
+      });
+    }
+    palco.appendChild(barraJogo('advogado', { v: 'lentes', p: caso.id + '.' + ta1.id + '.' + tb1.id }, null, [
+      h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'advogado', v: 'lentes', s: novaSemente() }); } }, 'Sortear outro par')
+    ]));
   }
 })();
