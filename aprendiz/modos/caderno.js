@@ -1,5 +1,6 @@
-// Aprendiz: Caderno (#/caderno[?s=notas|respostas|viagens|lentes|fios|progresso|guardar][&u=<unidade>]).
-// Tudo o que é da pessoa: notas por unidade, apostas e respostas, as viagens (as respostas ao jogo "jv",
+// Aprendiz: Caderno (#/caderno[?s=notas|pontos|respostas|viagens|lentes|fios|progresso|guardar][&u=<unidade>]).
+// Tudo o que é da pessoa: notas por unidade, os pontos do atlas (os que leu, com a data, os que abriu, a lista
+// "quero ver depois" e as notas em cada verbete), apostas e respostas, as viagens (as respostas ao jogo "jv",
 // "O que viajou? Por onde? O que virou?", de cada unidade da volta 2, numa lista só), as lentes (volta 3: as respostas
 // ao jogo "jl", "O que esta lente vê, e o que ela não vê?", a linha "E você?" da tabela caso × lente da U34, o que a
 // pessoa escreveu no Advogado do outro lado e o placar do Troque a lente), fios que ela ligou, o progresso,
@@ -17,12 +18,13 @@
   function cada(l, fn) { (l || []).forEach(function (x, i) { try { fn(x, i); } catch (e) { if (window.console) console.warn('caderno: item', e); } }); }
   function dataBR(d) { return UI().dataBR ? UI().dataBR(d) : txt(d).slice(0, 10); }
 
-  var SECOES = [{ id: 'notas', rotulo: 'Notas' }, { id: 'respostas', rotulo: 'Apostas e respostas' }, { id: 'viagens', rotulo: 'As viagens' }, { id: 'lentes', rotulo: 'As lentes' }, { id: 'fios', rotulo: 'Seus fios' }, { id: 'progresso', rotulo: 'Progresso' }, { id: 'guardar', rotulo: 'Guardar e levar' }];
+  var SECOES = [{ id: 'notas', rotulo: 'Notas' }, { id: 'pontos', rotulo: 'Pontos' }, { id: 'respostas', rotulo: 'Apostas e respostas' }, { id: 'viagens', rotulo: 'As viagens' }, { id: 'lentes', rotulo: 'As lentes' }, { id: 'fios', rotulo: 'Seus fios' }, { id: 'progresso', rotulo: 'Progresso' }, { id: 'guardar', rotulo: 'Guardar e levar' }];
   var VIVO = { el: null, ctx: null, ouvinte: null, unidades: {}, lentes: undefined };
 
   function resumoU(id) { return ((VIVO.ctx && VIVO.ctx.atlas && VIVO.ctx.atlas.unidades) || []).filter(function (u) { return u.id === id; })[0] || null; }
   function tituloU(id) { var u = resumoU(id); return u ? u.titulo : id; }
   function nomeNo(id) { var n = app().no ? app().no(id) : null; return n ? n.titulo : id; }
+  function noDe(id) { return app().no ? app().no(id) : null; }
   function secaoAtual() {
     var r = VIVO.ctx && VIVO.ctx.rota, s = r && r.q && r.q.s;
     return SECOES.some(function (x) { return x.id === s; }) ? s : 'notas';
@@ -61,44 +63,131 @@
   }
 
   // ---------- seções ----------
+  /** uma lista de notas (de uma unidade ou de um ponto), cada uma com editar e apagar */
+  function listaNotas(ns) {
+    var g = G();
+    var ul = h('ul', { class: 'cd-notas' });
+    cada(ns.slice().reverse(), function (n) {
+      var ta = null;
+      var li = h('li', { class: 'cd-nota' });
+      function ver() {
+        U.limpa(li);
+        li.appendChild(h('p', { class: 'cd-txt' }, n.texto));
+        li.appendChild(h('p', { class: 'pequeno fraco' }, dataBR(n.em) + ' · trecho ' + n.bloco + ' · ',
+          h('button', { type: 'button', class: 'link-bt', onclick: editar }, 'editar'), ' · ',
+          h('button', { type: 'button', class: 'link-bt', onclick: function () { g.apagaNota(n.id); desenha(); } }, 'apagar')));
+      }
+      function editar() {
+        U.limpa(li);
+        ta = h('textarea', { rows: '4', maxlength: '4000', 'aria-label': 'Editar a nota' });
+        ta.value = n.texto;
+        li.appendChild(ta);
+        li.appendChild(h('div', { class: 'campo-pe' },
+          h('button', { type: 'button', class: 'bt', onclick: function () { var x = { id: n.id, bloco: n.bloco, texto: ta.value }; if (n.p) x.p = n.p; else x.u = n.u; g.nota(x); desenha(); } }, 'Guardar'),
+          h('button', { type: 'button', class: 'link-bt', onclick: ver }, 'Cancelar')));
+        ta.focus();
+      }
+      ver();
+      ul.appendChild(li);
+    });
+    return ul;
+  }
   function secNotas(corpo) {
     var g = G(), f = filtroU();
-    var ns = g.notas(f ? { u: f } : null);
+    var ns = g.notas(f ? { u: f } : { u: true });
     corpo.appendChild(h('h2', null, 'Notas' + (f ? ' · ' + tituloU(f) : '')));
     if (f) corpo.appendChild(h('button', { type: 'button', class: 'link-bt', onclick: function () { A.focar({ unidade: null }, 'caderno'); desenha(); } }, 'Ver as notas de todas as unidades'));
-    if (!ns.length) { corpo.appendChild(h('p', { class: 'fraco' }, 'Nenhuma nota ainda. Em cada trecho de uma unidade há um "Anotar".')); return; }
+    if (!ns.length) { corpo.appendChild(h('p', { class: 'fraco' }, 'Nenhuma nota ainda. Em cada trecho de uma unidade há um "Anotar". As notas nos pontos do atlas ficam em Pontos.')); return; }
     var porU = {};
     ns.forEach(function (n) { (porU[n.u] = porU[n.u] || []).push(n); });
     Object.keys(porU).forEach(function (u) {
       var r = resumoU(u);
       var sec = h('section', { class: 'cd-u', 'data-dominio': r ? r.dominio : null }, h('h3', null, r ? U.glifo(r.dominio) : null, ' ', h('a', { href: '#/u/' + u, 'data-ir': '#/u/' + u }, tituloU(u))));
-      var ul = h('ul', { class: 'cd-notas' });
-      cada(porU[u].slice().reverse(), function (n) {
-        var ta = null;
-        var li = h('li', { class: 'cd-nota' });
-        function ver() {
-          U.limpa(li);
-          li.appendChild(h('p', { class: 'cd-txt' }, n.texto));
-          li.appendChild(h('p', { class: 'pequeno fraco' }, dataBR(n.em) + ' · trecho ' + n.bloco + ' · ',
-            h('button', { type: 'button', class: 'link-bt', onclick: editar }, 'editar'), ' · ',
-            h('button', { type: 'button', class: 'link-bt', onclick: function () { g.apagaNota(n.id); desenha(); } }, 'apagar')));
-        }
-        function editar() {
-          U.limpa(li);
-          ta = h('textarea', { rows: '4', maxlength: '4000', 'aria-label': 'Editar a nota' });
-          ta.value = n.texto;
-          li.appendChild(ta);
-          li.appendChild(h('div', { class: 'campo-pe' },
-            h('button', { type: 'button', class: 'bt', onclick: function () { g.nota({ id: n.id, u: n.u, bloco: n.bloco, texto: ta.value }); desenha(); } }, 'Guardar'),
-            h('button', { type: 'button', class: 'link-bt', onclick: ver }, 'Cancelar')));
-          ta.focus();
-        }
-        ver();
-        ul.appendChild(li);
-      });
+      var ul = listaNotas(porU[u]);
       sec.appendChild(ul);
       corpo.appendChild(sec);
     });
+  }
+  // ---------- Pontos do atlas: lidos (com a data), abertos, para ver depois, notas ----------
+  function linhaPonto(id, extra) {
+    var n = noDe(id), tp = n && app().tipoPonto ? app().tipoPonto(n) : null;
+    var href = n && n.verbete ? '#/p/' + id : null;
+    return h('p', { class: 'cd-pt-t', 'data-dominio': n ? n.dominio : null },
+      n ? U.glifo(n.dominio) : null, ' ',
+      href ? h('a', { href: href, 'data-ir': href }, n ? txt(n.titulo) : id) : h('button', { type: 'button', class: 'link-bt', onclick: function () { if (app().estudar) app().estudar(id); } }, n ? txt(n.titulo) : id),
+      tp && tp.rotulo ? h('span', { class: 'pequeno fraco' }, ' · ' + tp.rotulo.toLowerCase() + (tp.tamanho ? ', verbete ' + tp.tamanho : '')) : null,
+      extra || null);
+  }
+  function contaPontos() {
+    var ps = G().pontos ? G().pontos() : {};
+    return Object.keys(ps).filter(function (k) { return ps[k].lido_em; }).length;
+  }
+  function secPontos(corpo) {
+    var g = G();
+    var ps = g.pontos ? g.pontos() : {}, dp = g.depoisTudo ? g.depoisTudo() : [];
+    corpo.appendChild(h('h2', null, 'Pontos'));
+    corpo.appendChild(h('p', { class: 'pequeno fraco' }, 'Os pontos do atlas que você estudou pela página deles: o que leu (com a data), o que abriu e ainda não terminou, a lista para ver depois e as suas notas em cada um. Os cartões de um ponto entram na revisão quando você o marca como lido.'));
+    var grade = h('div', { class: 'cd-pts' });
+    corpo.appendChild(grade);
+    // para ver depois
+    var s1 = h('section', { class: 'cd-sub' }, h('h3', null, 'Quero ver depois', h('span', { class: 'num pequeno fraco' }, ' ' + dp.length)));
+    if (!dp.length) s1.appendChild(h('p', { class: 'fraco' }, 'Nada ainda. Na página de um ponto há "Quero ver depois".'));
+    else {
+      var ul1 = h('ul', { class: 'cd-notas cd-pt-l' });
+      cada(dp, function (id) {
+        ul1.appendChild(h('li', { class: 'cd-nota' }, linhaPonto(id),
+          h('p', { class: 'pequeno fraco' }, h('button', { type: 'button', class: 'link-bt', onclick: function () { g.depois(id, false); desenha(); } }, 'tirar da lista'))));
+      });
+      s1.appendChild(ul1);
+    }
+    grade.appendChild(s1);
+    // lidos e abertos
+    var ids = Object.keys(ps);
+    var lidos = ids.filter(function (k) { return ps[k].lido_em; }).sort(function (a, b) { return ps[a].lido_em < ps[b].lido_em ? 1 : -1; });
+    var abertos = ids.filter(function (k) { return !ps[k].lido_em; });
+    var s2 = h('section', { class: 'cd-sub' }, h('h3', null, 'Lidos', h('span', { class: 'num pequeno fraco' }, ' ' + lidos.length)));
+    if (!lidos.length) s2.appendChild(h('p', { class: 'fraco' }, 'Nenhum ainda. No fim da página de um ponto há "Marcar como lido".'));
+    else {
+      var ul2 = h('ul', { class: 'cd-notas cd-pt-l' });
+      cada(lidos, function (id) {
+        var bt = h('button', { type: 'button', class: 'link-bt' }, 'desmarcar');
+        var armado = false;
+        bt.addEventListener('click', function () {
+          if (!armado) { armado = true; bt.textContent = 'toque de novo: os cartões dele saem da revisão'; setTimeout(function () { armado = false; bt.textContent = 'desmarcar'; }, 4000); return; }
+          var feito = app().marcaLido ? app().marcaLido(id, false) : Promise.resolve(g.marcaLido(id, false));
+          feito.then(function () { desenha(); }, function () { desenha(); });
+        });
+        var nSec = (ps[id].secoes || []).length;
+        ul2.appendChild(h('li', { class: 'cd-nota' }, linhaPonto(id),
+          h('p', { class: 'pequeno fraco' }, 'Lido em ' + dataBR(ps[id].lido_em) + (nSec ? ' · ' + nSec + (nSec === 1 ? ' seção aberta' : ' seções abertas') : '') + ' · ', bt)));
+      });
+      s2.appendChild(ul2);
+    }
+    grade.appendChild(s2);
+    if (abertos.length) {
+      var s3 = h('section', { class: 'cd-sub' }, h('h3', null, 'Abertos, ainda não lidos', h('span', { class: 'num pequeno fraco' }, ' ' + abertos.length)));
+      var ul3 = h('ul', { class: 'cd-notas cd-pt-l' });
+      cada(abertos, function (id) {
+        var nSec = (ps[id].secoes || []).length;
+        ul3.appendChild(h('li', { class: 'cd-nota' }, linhaPonto(id), h('p', { class: 'pequeno fraco' }, nSec + (nSec === 1 ? ' seção aberta' : ' seções abertas'))));
+      });
+      s3.appendChild(ul3);
+      grade.appendChild(s3);
+    }
+    // notas nos pontos
+    var ns = g.notas({ p: true });
+    var s4 = h('section', { class: 'cd-sub cd-pt-notas' }, h('h3', null, 'Notas nos pontos', h('span', { class: 'num pequeno fraco' }, ' ' + ns.length)));
+    if (!ns.length) s4.appendChild(h('p', { class: 'fraco' }, 'Nenhuma ainda. Em cada trecho de um verbete há um "Anotar"; a nota aparece lá também.'));
+    else {
+      var porP = {}, ordem = [];
+      ns.forEach(function (n) { if (!porP[n.p]) { porP[n.p] = []; ordem.push(n.p); } porP[n.p].push(n); });
+      cada(ordem, function (id) {
+        var sec = h('section', { class: 'cd-u', 'data-dominio': noDe(id) ? noDe(id).dominio : null }, h('div', { class: 'cd-pt-cab' }, linhaPonto(id)));
+        sec.appendChild(listaNotas(porP[id]));
+        s4.appendChild(sec);
+      });
+    }
+    corpo.appendChild(s4);
   }
   function secRespostas(corpo) {
     var g = G(), cad = g.cadernoTudo(), f = filtroU();
@@ -341,6 +430,7 @@
       h('p', null, h('strong', { class: 'num' }, String(ks.length)), ' cartões na revisão'),
       h('p', null, h('strong', { class: 'num' }, String(minutos)), ' minutos com cronômetro'),
       h('p', null, h('strong', { class: 'num' }, String(g.notas().length)), ' notas'),
+      h('p', null, h('strong', { class: 'num' }, String(contaPontos())), ' pontos do atlas lidos'),
       h('p', { class: 'pequeno fraco' }, 'Desde ' + dataBR(est.inicio) + '.')));
     if (ks.length && R) corpo.appendChild(U.tabela('Cartões por degrau', ['Volta em', 'Cartões'], R.INTERVALOS.map(function (d, i) { return [d + (d === 1 ? ' dia' : ' dias'), String(degraus[i])]; })));
   }
@@ -359,10 +449,18 @@
     var g = G(), cad = g.cadernoTudo(), linhas = ['# Caderno do Aprendiz', '', 'Exportado em ' + dataBR(U.hoje()) + '.', ''];
     var porU = {};
     function poe(u, l) { (porU[u] = porU[u] || []).push(l); }
-    cad.notas.forEach(function (n) { poe(n.u, '- Nota (' + dataBR(n.em) + '): ' + n.texto.replace(/\n+/g, ' ')); });
+    cad.notas.forEach(function (n) { poe(n.u || ('p:' + n.p), '- Nota (' + dataBR(n.em) + '): ' + n.texto.replace(/\n+/g, ' ')); });
     Object.keys(cad.apostas).forEach(function (k) { poe(k.split('.')[0], '- Aposta (' + dataBR(cad.apostas[k].em) + '): ' + cad.apostas[k].texto.replace(/\n+/g, ' ')); });
     Object.keys(cad.respostas).forEach(function (k) { if (!/\.lentes-ordem$/.test(k)) poe(k.split('.')[0], '- ' + rotuloChave(k) + ' (' + dataBR(cad.respostas[k].em) + '): ' + cad.respostas[k].texto.replace(/\n+/g, ' ')); });
-    Object.keys(porU).forEach(function (u) { linhas.push('## ' + (u === 'brincar' ? 'Brincar' : tituloU(u)), ''); linhas.push.apply(linhas, porU[u]); linhas.push(''); });
+    Object.keys(porU).forEach(function (u) { linhas.push('## ' + (u === 'brincar' ? 'Brincar' : u.indexOf('p:') === 0 ? nomeNo(u.slice(2)) + ' (ponto do atlas)' : tituloU(u)), ''); linhas.push.apply(linhas, porU[u]); linhas.push(''); });
+    var ps = g.pontos ? g.pontos() : {}, lidos = Object.keys(ps).filter(function (k) { return ps[k].lido_em; });
+    if (lidos.length) {
+      linhas.push('## Pontos lidos', '');
+      lidos.sort(function (a, b) { return ps[a].lido_em < ps[b].lido_em ? -1 : 1; }).forEach(function (k) { linhas.push('- ' + nomeNo(k) + ' (' + dataBR(ps[k].lido_em) + ')'); });
+      linhas.push('');
+    }
+    var dp = g.depoisTudo ? g.depoisTudo() : [];
+    if (dp.length) { linhas.push('## Para ver depois', ''); dp.forEach(function (k) { linhas.push('- ' + nomeNo(k)); }); linhas.push(''); }
     if (cad.fios_meus.length) {
       linhas.push('## Seus fios', '');
       cad.fios_meus.forEach(function (f) { linhas.push('- ' + nomeNo(f.de) + ' e ' + nomeNo(f.para) + (f.texto ? ': ' + f.texto.replace(/\n+/g, ' ') : '')); });
@@ -402,7 +500,7 @@
         U.limpa(imp);
         if (!a.ok) { imp.appendChild(h('p', { class: 'aviso' }, a.erro)); return; }
         var r = a.resumo;
-        imp.appendChild(h('p', null, 'O arquivo tem: ' + [r.unidades + ' unidades com sessões feitas', r.cartoes + ' cartões', r.notas + ' notas', r.apostas + ' apostas', r.respostas + ' respostas', r.fios + ' fios'].join(', ') + '.' + (r.exportado_em ? ' Exportado em ' + dataBR(r.exportado_em) + '.' : '')));
+        imp.appendChild(h('p', null, 'O arquivo tem: ' + [r.unidades + ' unidades com sessões feitas', (r.pontos || 0) + ' pontos lidos', r.cartoes + ' cartões', r.notas + ' notas', r.apostas + ' apostas', r.respostas + ' respostas', r.fios + ' fios'].join(', ') + '.' + (r.exportado_em ? ' Exportado em ' + dataBR(r.exportado_em) + '.' : '')));
         var trocar = h('button', { type: 'button', class: 'bt' }, 'Substituir tudo');
         var confirma = false;
         trocar.addEventListener('click', function () {
@@ -438,7 +536,7 @@
       if (!armado) { armado = true; apaga.textContent = 'Toque de novo para apagar'; setTimeout(function () { armado = false; apaga.textContent = 'Apagar tudo deste aparelho'; }, 4000); return; }
       g.apagaTudo(); desenha(true); U.anuncia('Apagado. Há um Desfazer no Caderno.');
     });
-    caixa.appendChild(h('div', { class: 'cd-sec' }, h('p', { class: 'k' }, 'Começar do zero'), apaga, h('p', { class: 'pequeno fraco' }, 'Apaga sessões, cartões, notas e respostas. Fica uma cópia para Desfazer.')));
+    caixa.appendChild(h('div', { class: 'cd-sec' }, h('p', { class: 'k' }, 'Começar do zero'), apaga, h('p', { class: 'pequeno fraco' }, 'Apaga sessões, pontos lidos, cartões, notas e respostas. Fica uma cópia para Desfazer.')));
   }
 
   function desenha() {
@@ -450,7 +548,7 @@
     var s = secaoAtual();
     var nav = h('nav', { class: 'cd-nav', 'aria-label': 'Partes do caderno' }, h('h1', null, 'Caderno'));
     var cad = g.cadernoTudo();
-    var conta = { notas: cad.notas.length, respostas: Object.keys(cad.apostas).length + Object.keys(cad.respostas).filter(function (k) { return !/\.lentes-ordem$/.test(k); }).length, viagens: contaViagens(), lentes: contaLentes(), fios: cad.fios_meus.length };
+    var conta = { notas: cad.notas.filter(function (n) { return n.u; }).length, pontos: contaPontos(), respostas: Object.keys(cad.apostas).length + Object.keys(cad.respostas).filter(function (k) { return !/\.lentes-ordem$/.test(k); }).length, viagens: contaViagens(), lentes: contaLentes(), fios: cad.fios_meus.length };
     var ul = h('ul', { class: 'cd-secoes' });
     SECOES.forEach(function (x) {
       ul.appendChild(h('li', null, h('a', { href: '#/caderno?s=' + x.id, class: 'cd-s' + (x.id === s ? ' atual' : ''), 'aria-current': x.id === s ? 'page' : null, onclick: function (ev) { ev.preventDefault(); vai(x.id); } },
@@ -461,6 +559,7 @@
     var corpo = h('section', { class: 'cd-corpo leitura-col', 'aria-live': 'off' });
     try {
       if (s === 'notas') secNotas(corpo);
+      else if (s === 'pontos') secPontos(corpo);
       else if (s === 'respostas') secRespostas(corpo);
       else if (s === 'viagens') secViagens(corpo);
       else if (s === 'lentes') secLentes(corpo);
@@ -479,7 +578,7 @@
       VIVO.el = el; VIVO.ctx = ctx;
       desenha();
       if (!VIVO.ouvinte) {
-        VIVO.ouvinte = function (ev) { var o = ev.detail && ev.detail.o_que; if ((o === 'importa' || o === 'apaga') && VIVO.el && !VIVO.el.hidden) desenha(); };
+        VIVO.ouvinte = function (ev) { var o = ev.detail && ev.detail.o_que; if ((o === 'importa' || o === 'apaga' || ((o === 'pontos' || o === 'depois') && secaoAtual() === 'pontos')) && VIVO.el && !VIVO.el.hidden) desenha(); };
         window.addEventListener('aprendiz:guarda', VIVO.ouvinte);
       }
     },

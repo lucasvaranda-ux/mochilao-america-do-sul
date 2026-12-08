@@ -6,12 +6,14 @@
 // No computador, três colunas (o caminho com o ano de cada âncora, a volta, Hoje); com uma unidade aberta
 // ao lado, fica só a lista (o caminho). Passar ou focar numa unidade acende o trecho dela na régua do tempo
 // (evento "aprendiz:acende", { unidade }).
+// A trilha é um caminho sugerido, não obrigatório: "Hoje" também oferece "ou entre por onde quiser" (a busca e três
+// pontos do atlas com verbete), e um ponto lido fora de ordem conta no progresso da unidade que o usa.
 (function () {
   'use strict';
   if (!window.APRENDIZ) return;
   var A = window.APRENDIZ, U = A.util, h = U.h;
 
-  var NADA = { feitas: function () { return {}; }, cartoes: function () { return {}; }, ultimo: function () { return null; }, casaTudo: function () { return {}; }, sessoes: function () { return []; }, ui: function () { return undefined; } };
+  var NADA = { feitas: function () { return {}; }, cartoes: function () { return {}; }, ultimo: function () { return null; }, casaTudo: function () { return {}; }, sessoes: function () { return []; }, ui: function () { return undefined; }, pontos: function () { return {}; } };
   function G() { return A.guarda || NADA; }
   function app() { return A.app || {}; }
   function txt(t) { return t == null ? '' : String(t); }
@@ -19,11 +21,21 @@
 
   var VIVO = { el: null, ouvintes: [], volta: null };
 
+  /** os pontos com verbete que a unidade usa, e quantos a pessoa já leu (por fora da trilha também) */
+  function pontosDa(u) {
+    var ids = (u.nos || []).filter(function (id) { var n = app().no ? app().no(id) : null; return n && n.verbete; });
+    var ps = {};
+    try { ps = G().pontos ? G().pontos() : {}; } catch (e) { ps = {}; }
+    return { total: ids.length, lidos: ids.filter(function (id) { return ps[id] && ps[id].lido_em; }).length };
+  }
   function progresso(u) {
     var f = G().feitas()[u.id];
     var feitas = f && Array.isArray(f.sessoes) ? f.sessoes.filter(function (s) { return (u.sessoes || []).some(function (x) { return x.id === s; }); }).length : 0;
     var total = (u.sessoes || []).length;
-    return { feitas: feitas, total: total, fim: total > 0 && feitas >= total };
+    var pt = pontosDa(u);
+    // a barra conta sessões e pontos lidos juntos: ler o verbete de um ponto da unidade adianta a unidade
+    var parte = total + pt.total ? (feitas + pt.lidos) / (total + pt.total) : 0;
+    return { feitas: feitas, total: total, fim: total > 0 && feitas >= total, pontos: pt, parte: parte };
   }
   function pronta(u) { return !!u.versao && u.estado !== 'planejada'; }
   function proxima(lista) {
@@ -58,7 +70,7 @@
     var rot = estadoRotulo(u);
     var anc = u.ancora || {};
     var barra = h('span', { class: 'tr-barra', 'aria-hidden': 'true' }, h('span', { class: 'tr-barra-f' }));
-    barra.firstChild.style.setProperty('width', p.total ? Math.round(100 * p.feitas / p.total) + '%' : '0%');
+    barra.firstChild.style.setProperty('width', Math.round(100 * p.parte) + '%');
     var a = h('a', {
       class: 'tr-cartao' + (pronta(u) ? '' : ' preparo') + (atual ? ' atual' : '') + (p.fim ? ' feita' : ''),
       href: '#/u/' + u.id, 'data-ir': '#/u/' + u.id, 'data-era': u.era || null, 'data-dominio': u.dominio,
@@ -74,14 +86,15 @@
         u.curta ? h('span', { class: 'selo' }, 'curta') : null,
         u.revisao_externa && u.revisao_externa.pendente ? h('span', { class: 'selo pendente' }, 'leitura externa pendente') : null,
         p.total ? h('span', { class: 'pequeno fraco num' }, p.feitas + '/' + p.total + ' sessões') : null,
+        p.pontos.lidos ? h('span', { class: 'pequeno fraco num' }, p.pontos.lidos + '/' + p.pontos.total + (p.pontos.total === 1 ? ' ponto lido' : ' pontos lidos')) : null,
         u.minutos ? h('span', { class: 'pequeno fraco num' }, u.minutos + ' min') : null),
-      p.total ? barra : null);
+      p.total || p.pontos.total ? barra : null);
     return acende(a, u);
   }
 
   function itemLista(u, atual) {
     var p = progresso(u);
-    var marca = p.fim ? '✓' : (p.feitas ? '◐' : (pronta(u) ? '○' : '·'));
+    var marca = p.fim ? '✓' : (p.feitas || p.pontos.lidos ? '◐' : (pronta(u) ? '○' : '·'));
     var ano = anoAncora(u);
     var a = h('a', { href: '#/u/' + u.id, 'data-ir': '#/u/' + u.id, class: 'tr-li' + (atual ? ' atual' : '') + (pronta(u) ? '' : ' preparo'), 'aria-current': atual ? 'true' : null, title: txt(u.titulo) + (ano ? ' · ' + ano : '') + (pronta(u) ? '' : ' (em preparo)') },
       h('span', { class: 'tr-li-m', 'aria-hidden': 'true' }, marca),
@@ -118,11 +131,15 @@
         h('p', null, algumaPronta ? (voltasFechadas(atlas) ? 'Você fez todas as sessões das unidades prontas. A próxima volta está sendo escrita; enquanto isso, os cartões e o atlas seguem abertos.' : 'Você fez todas as sessões das três voltas. A trilha termina onde começou, na mão na parede; os cartões, o atlas e os brinquedos seguem abertos.') : 'As unidades estão sendo escritas e conferidas. Enquanto isso, o atlas já está aberto para brincar.'),
         h('div', { class: 'tr-acoes' }, h('a', { class: 'bt', href: '#/atlas', 'data-ir': 'atlas' }, 'Abrir o atlas'), h('a', { class: 'bt', href: '#/brincar', 'data-ir': 'brincar' }, 'Brincar'))));
     }
+    // ou entre por onde quiser: a busca e três pontos com verbete
+    var livre = entrePorOndeQuiser(atlas);
+    if (livre) col.appendChild(livre);
     // continuar
     var ult = G().ultimo();
-    if (ult && ult.rota && /^#\/(u|atlas|brincar|casa|caderno)/.test(ult.rota) && ult.rota.indexOf('#/u/u00') < 0) {
+    if (ult && ult.rota && /^#\/(u|p|atlas|brincar|casa|caderno)/.test(ult.rota) && ult.rota.indexOf('#/u/u00') < 0) {
       var r = A.lerRota(ult.rota), rot = 'onde você parou';
       if (r.modo === 'u') { var uu = lista.filter(function (x) { return x.id === r.partes[0]; })[0]; if (uu) rot = uu.titulo; }
+      else if (r.modo === 'p') { var np = app().no ? app().no(r.partes[0]) : null; if (np) rot = np.titulo; }
       else rot = { atlas: 'o atlas', brincar: 'os brinquedos', casa: 'a lição de casa', caderno: 'o caderno' }[r.modo] || rot;
       col.appendChild(h('p', { class: 'tr-linha' }, h('a', { href: ult.rota, 'data-ir': ult.rota }, 'Continuar: ' + rot + ' →')));
     }
@@ -132,7 +149,7 @@
       var f = R.fila(G().cartoes(), U.hoje(), { teto: G().ui('teto') || R.TETO });
       col.appendChild(h('p', { class: 'tr-linha' }, f.fila.length
         ? h('a', { href: '#/revisar', 'data-ir': 'revisar' }, f.fila.length + (f.fila.length === 1 ? ' cartão para rever →' : ' cartões para rever →'))
-        : h('span', { class: 'fraco' }, Object.keys(G().cartoes()).length ? 'Nenhum cartão para hoje.' : 'Os cartões entram quando você termina uma unidade.')));
+        : h('span', { class: 'fraco' }, Object.keys(G().cartoes()).length ? 'Nenhum cartão para hoje.' : 'Os cartões entram quando você termina uma unidade ou marca um ponto como lido.')));
     }
     // lição de casa
     var casa = h('div', { class: 'tr-casa' });
@@ -140,8 +157,10 @@
     var daVez = px ? px.u.id : null;
     A.dados('midias').then(function (m) {
       var est = G().casaTudo();
-      var itens = [].concat((m.filmes || []).map(function (x) { return { id: x.id, titulo: x.titulo, _k: 'filme', por: x.pedido_por || [] }; }), (m.livros || []).map(function (x) { return { id: x.id, titulo: x.titulo, _k: 'livro', por: x.pedido_por || [] }; }))
-        .filter(function (x) { return (app().exemplo || !/^[fl]-u00-/.test(x.id)) && est[x.id] !== 'visto'; });
+      var ps = G().pontos ? G().pontos() : {};
+      var lidoV = function (x) { return (x.pedido_por_verbete || []).some(function (id) { return ps[id] && ps[id].lido_em; }); };
+      var itens = [].concat((m.filmes || []).map(function (x) { return { id: x.id, titulo: x.titulo, _k: 'filme', por: x.pedido_por || [], v: lidoV(x) }; }), (m.livros || []).map(function (x) { return { id: x.id, titulo: x.titulo, _k: 'livro', por: x.pedido_por || [], v: lidoV(x) }; }))
+        .filter(function (x) { return (app().exemplo || !/^[fl]-u00-/.test(x.id)) && est[x.id] !== 'visto' && (x.por.length || x.v); });
       // primeiro o que está aberto, depois o que a unidade da próxima sessão pede, depois o resto na ordem da trilha
       var ordemU = {};
       lista.forEach(function (u, i) { ordemU[u.id] = i; });
@@ -187,6 +206,41 @@
       col.appendChild(h('div', { class: 'tr-sem' }, h('p', { class: 'k' }, 'Últimos 7 dias'), bars, h('p', { class: 'pequeno fraco num' }, tot + ' min estudados')));
     }
     return col;
+  }
+
+  /** "ou entre por onde quiser": a busca e três pontos do atlas com verbete (de moldes diferentes, os completos e os
+      ainda não lidos primeiro, sorteados pelo dia). Sem nenhum verbete, só a busca. */
+  function pontosSugeridos(atlas, n) {
+    var ps = {};
+    try { ps = G().pontos ? G().pontos() : {}; } catch (e) { ps = {}; }
+    var nos = (atlas.nos || []).filter(function (x) { return x && x.verbete && !(ps[x.id] && ps[x.id].lido_em); });
+    if (!nos.length) nos = (atlas.nos || []).filter(function (x) { return x && x.verbete; });
+    var rnd = U.sorteio('entre-' + U.hoje());
+    var l = nos.map(function (x) { return { x: x, k: (x.verbete === 'completo' ? 0 : 1) + rnd() }; }).sort(function (a, b) { return a.k - b.k; }).map(function (o) { return o.x; });
+    var out = [], moldes = {};
+    l.forEach(function (x) { if (out.length < n && !moldes[x.molde]) { out.push(x); moldes[x.molde] = 1; } });
+    l.forEach(function (x) { if (out.length < n && out.indexOf(x) < 0) out.push(x); });
+    return out;
+  }
+  function entrePorOndeQuiser(atlas) {
+    var box = h('div', { class: 'tr-livre' },
+      h('p', { class: 'k' }, 'Ou entre por onde quiser'),
+      h('button', { type: 'button', class: 'tr-livre-busca', onclick: function () { if (app().abreBusca) app().abreBusca(); } },
+        U.s('svg', { class: 'tr-livre-ic', viewBox: '0 0 24 24', 'aria-hidden': 'true', focusable: 'false' }, U.s('circle', { cx: 11, cy: 11, r: 6.5, fill: 'none', stroke: 'currentColor', 'stroke-width': 2 }), U.s('path', { d: 'm16 16 4.5 4.5', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round' })),
+        h('span', null, 'Um nome, um lugar ou um ano: Hécate, Atena, Gilgamesh')));
+    var sug = pontosSugeridos(atlas, 3);
+    if (sug.length) {
+      var ul = h('ul', { class: 'tr-livre-l' });
+      cada(sug, function (n) {
+        var tp = app().tipoPonto ? app().tipoPonto(n) : { rotulo: '', tempo: '' };
+        ul.appendChild(h('li', { 'data-dominio': n.dominio }, h('a', { class: 'tr-livre-p', href: '#/p/' + n.id, 'data-ir': '#/p/' + n.id },
+          U.glifo(n.dominio),
+          h('span', { class: 'tr-livre-t' }, h('strong', null, txt(n.titulo)), h('span', { class: 'pequeno fraco' }, [tp.rotulo, tp.tempo].filter(Boolean).join(' · '))))));
+      });
+      box.appendChild(ul);
+      box.appendChild(h('p', { class: 'pequeno' }, h('a', { href: '#/atlas?v=estante', 'data-ir': 'atlas?v=estante' }, 'A estante inteira →')));
+    }
+    return box;
   }
 
   // a volta que aparece no meio: a escolhida nesta visita; senão a da unidade aberta ou em foco; senão a da próxima sessão
@@ -364,7 +418,7 @@
       solta();
       var refaz = function () { try { if (VIVO.el && !VIVO.el.hidden) desenha(VIVO.el, { atlas: VIVO.ctx.atlas }); } catch (e) { /* nada */ } };
       var espera = null;
-      ouve('aprendiz:guarda', function (ev) { var o = ev.detail && ev.detail.o_que; if (/feitas|cartoes|casa|importa|apaga|sessoes/.test(o || '')) { clearTimeout(espera); espera = setTimeout(refaz, 80); } });
+      ouve('aprendiz:guarda', function (ev) { var o = ev.detail && ev.detail.o_que; if (/feitas|cartoes|casa|importa|apaga|sessoes|pontos/.test(o || '')) { clearTimeout(espera); espera = setTimeout(refaz, 80); } });
       ouve('aprendiz:modo', function () { clearTimeout(espera); espera = setTimeout(refaz, 60); });
       ouve('aprendiz:cronometro', function () { clearTimeout(espera); espera = setTimeout(refaz, 60); });
     },

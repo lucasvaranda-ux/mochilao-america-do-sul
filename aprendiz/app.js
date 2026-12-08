@@ -1,7 +1,11 @@
 // Aprendiz: a casca viva. Rotas no # (o # vence o guardado), foco compartilhado, navegação
 // (barra de baixo no celular, destinos no topo no computador), tema Sistema · Claro · Escuro,
 // busca local, sobretelas presas ao botão, cronômetro de 30 minutos (5 / 15 / 10) e o service worker.
-// Contrato em aprendiz/CONTRATO.md (seções 4 a 7). Texto na página só por textContent (U.h).
+// O painel ao lado (no computador) ou por cima (no celular) mostra a unidade (#/u/<id>[/<sessão>], modo "unidade")
+// ou o ponto do atlas com o verbete (#/p/<id>[/<seção>], modo "ponto"); os dois entram no histórico e o Voltar fecha.
+// A busca acha por título, outros nomes (busca.json > o), lugar e ano, sem acento e com uma letra errada; quando
+// o nome não basta, procura no texto (busca-texto.json, sob demanda). Vazia, sugere um deus, uma história, um povo.
+// Contrato em aprendiz/CONTRATO.md (seções 4 a 7 e 13). Texto na página só por textContent (U.h).
 (function (g) {
   'use strict';
   var A = g.APRENDIZ;
@@ -11,7 +15,9 @@
   var MQ_COMP = g.matchMedia('(min-width: 900px)');
   var MQ_LADO = g.matchMedia('(min-width: 1100px)');
   var MQ_ESCURO = g.matchMedia('(prefers-color-scheme: dark)');
-  var ROTULO = { trilha: 'Trilha', atlas: 'Atlas', brincar: 'Brincar', casa: 'Lição de casa', revisar: 'Revisar', caderno: 'Caderno', sobre: 'Sobre', u: 'Unidade' };
+  var ROTULO = { trilha: 'Trilha', atlas: 'Atlas', brincar: 'Brincar', casa: 'Lição de casa', revisar: 'Revisar', caderno: 'Caderno', sobre: 'Sobre', u: 'Unidade', p: 'Ponto' };
+  // modos que abrem no painel: a rota -> o nome do modo (arquivo modos/<nome>.js)
+  var NO_PAINEL = { u: 'unidade', p: 'ponto' };
   var EXEMPLO = /[?&]exemplo=1(&|$)/.test(g.location.search);
 
   var ATLAS = null;
@@ -19,7 +25,8 @@
   var conteudo, painel;
 
   // guarda pode faltar (arquivo não carregou): tudo segue, só não guarda
-  var NADA = { ok: function () { return false; }, ui: function () { return undefined; }, ultimo: function () { return null; }, cartoes: function () { return {}; }, sessao: function () {}, feitas: function () { return {}; } };
+  var NADA = { ok: function () { return false; }, ui: function () { return undefined; }, ultimo: function () { return null; }, cartoes: function () { return {}; }, sessao: function () {}, feitas: function () { return {}; },
+    pontos: function () { return {}; }, lido: function () { return null; }, depois: function () { return false; }, depoisTudo: function () { return []; }, marcaLido: function () { return { ok: false, entraram: 0, sairam: 0 }; } };
   function G() { return A.guarda || NADA; }
 
   // ---------- utilidades da casca ----------
@@ -123,6 +130,8 @@
   function montaHash(r, foco) {
     var f = foco || A.foco;
     if (r.modo === 'u' && f.unidade && f.unidade === r.partes[0]) f = { no: f.no, unidade: null, anos: f.anos, dominios: f.dominios };
+    // no ponto, o foco no=<id> é o próprio ponto: não vai no #
+    if (r.modo === 'p' && f.no) f = { no: null, unidade: f.unidade, anos: f.anos, dominios: f.dominios };
     return A.montaRota({ modo: r.modo, partes: r.partes, q: r.q }, f);
   }
   // A.ir passa por aqui: trocar de tela mantém o foco (se o destino não diz outro)
@@ -151,13 +160,15 @@
     var r = A.lerRota();
     var f = r.foco;
     if (r.modo === 'u' && r.partes[0]) f = { no: f.no, unidade: r.partes[0], anos: f.anos, dominios: f.dominios };
+    // abrir um ponto acende o mesmo ponto no atlas ao lado (o # não repete o no=)
+    if (r.modo === 'p' && r.partes[0]) f = { no: r.partes[0], unidade: f.unidade, anos: f.anos, dominios: f.dominios };
     A.focar(f, 'rota');
     mostra(r);
   }
 
   function secao(nome, onde) {
     var s = doc.getElementById('modo-' + nome);
-    if (!s) { s = h('section', { id: 'modo-' + nome, class: 'modo', 'data-modo': nome, 'aria-label': ROTULO[nome === 'unidade' ? 'u' : nome] || nome }); onde.appendChild(s); }
+    if (!s) { s = h('section', { id: 'modo-' + nome, class: 'modo', 'data-modo': nome, 'aria-label': ROTULO[nome === 'unidade' ? 'u' : nome === 'ponto' ? 'p' : nome] || nome }); onde.appendChild(s); }
     else if (s.parentNode !== onde) onde.appendChild(s);
     return s;
   }
@@ -195,34 +206,67 @@
         erroCarga(s, 'Esta tela teve um problema ao abrir.', function () { est.montados[nome] = false; abreModo(nome, onde, r); });
       }
     }, function () {
+      if (nome === 'ponto' && pontoReserva(s, r)) return;
       erroCarga(s, 'Esta parte do Aprendiz ainda não está pronta ou não carregou.', function () { abreModo(nome, onde, r); });
     });
   }
+  /** quando o modo "ponto" não carrega (sem internet antes de guardar, ou arquivo ausente): o ponto pelo atlas,
+      que está sempre carregado (título, data, lugar, resumo), e o caminho para o atlas */
+  function pontoReserva(s, r) {
+    try {
+      var n = A.app.no(r.partes[0]);
+      U.limpa(s);
+      if (!n) { s.appendChild(h('div', { class: 'erro-carga', role: 'alert' }, h('p', null, 'Este ponto não está no atlas.'), h('a', { class: 'bt', href: '#/atlas', 'data-ir': 'atlas' }, 'Abrir o atlas'))); return true; }
+      var dom = A.app.dominio(n.dominio), tp = tipoPonto(n);
+      s.appendChild(h('article', { class: 'pr-reserva leitura-col', 'data-dominio': n.dominio, 'data-era': n.era || null },
+        h('p', { class: 'k' }, U.glifo(n.dominio), ' ', (dom ? dom.nome : '') + (tp.rotulo ? ' · ' + tp.rotulo : '')),
+        h('h1', { tabindex: '-1' }, n.titulo || n.id),
+        (n.nomes || []).length ? h('p', { class: 'pequeno fraco' }, 'Outros nomes: ' + n.nomes.join(', ')) : null,
+        h('p', { class: 'pequeno' }, [n.quando_txt, n.lugar].filter(Boolean).join(' · ')),
+        n.resumo ? h('p', null, n.resumo) : null,
+        h('p', { class: 'pequeno fraco' }, n.verbete ? 'O resto deste ponto abre com internet.' : 'Este ponto ainda tem só o resumo.'),
+        h('div', { class: 'pr-reserva-acoes' },
+          h('button', { type: 'button', class: 'bt', onclick: function () { est.montados.ponto = false; abreModo('ponto', painel, r); } }, 'Tentar de novo'),
+          h('button', { type: 'button', class: 'bt', onclick: function () { A.focar({ no: n.id }, 'ponto'); A.ir({ modo: 'atlas', q: {} }); } }, 'Ver no atlas'))));
+      A.app.titulo(n.titulo);
+      return true;
+    } catch (e) { return false; }
+  }
 
+  function noPainel(r) { return !!(r && NO_PAINEL[r.modo]); }
   function mostra(r) {
     var antes = est.rota;
-    var ehU = r.modo === 'u';
-    if (ehU && !r.partes[0]) { g.location.replace('#/trilha'); return; }
+    var ehU = noPainel(r);
+    if (ehU && !r.partes[0]) { g.location.replace(r.modo === 'p' ? '#/atlas' : '#/trilha'); return; }
     est.rota = r;
     html.setAttribute('data-modo', r.modo);
     fechaSobretela(true);
     fechaBusca();
     if (ehU) {
-      if (antes && antes.modo !== 'u') est.podeVoltar = true;
-      else if (!antes) est.podeVoltar = false;
+      // de uma tela de base para o painel: o Voltar do navegador fecha. Trocar de unidade para ponto (ou de um ponto
+      // para outro) dentro do painel mantém o que havia: o Voltar volta ao anterior e, no fim, à base.
+      if (antes && !noPainel(antes)) est.podeVoltar = true;
+      else if (!antes) {
+        est.podeVoltar = false;
+        // link mandado direto para um ponto: a base ao lado é o atlas
+        if (r.modo === 'p') { est.base = 'atlas'; est.baseRota = { modo: 'atlas', partes: [], q: {} }; }
+      }
       painel.hidden = false;
+      painel.setAttribute('aria-label', r.modo === 'p' ? 'Ponto aberto' : 'Unidade aberta');
       html.classList.add('com-painel');
-      abreModo('unidade', painel, r);
+      html.setAttribute('data-painel', NO_PAINEL[r.modo]);
+      abreModo(NO_PAINEL[r.modo], painel, r);
       if (ladoALado()) abreBase();
       marcaDestinos(est.base);
-      if (!antes || antes.modo !== 'u') {
+      if (!antes || antes.modo !== r.modo || antes.partes[0] !== r.partes[0]) {
         if (!ladoALado()) g.scrollTo(0, 0);
-        painel.scrollTop = 0;
+        if (!antes || antes.modo !== r.modo || r.modo === 'p') painel.scrollTop = 0;
       }
     } else {
       est.base = r.modo; est.baseRota = r; est.podeVoltar = false;
-      if (!painel.hidden) { desmonta('unidade'); painel.hidden = true; }
+      if (!painel.hidden) { desmonta('unidade'); desmonta('ponto'); painel.hidden = true; }
       html.classList.remove('com-painel', 'painel-cheio');
+      html.removeAttribute('data-painel');
       abreModo(r.modo, conteudo, r);
       marcaDestinos(r.modo);
       if (antes && antes.modo !== r.modo) g.scrollTo(0, 0);
@@ -250,7 +294,7 @@
       if (a.getAttribute('data-destino') === modo) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
   }
-  /** fecha a unidade aberta: Voltar do navegador se ela foi aberta de dentro do app */
+  /** fecha a unidade (ou o ponto) aberta no painel: Voltar do navegador se ela foi aberta de dentro do app */
   function fechaUnidade() {
     if (est.podeVoltar && g.history.length > 1) { g.history.back(); return; }
     g.location.replace(montaHash(est.baseRota, A.foco));
@@ -259,7 +303,7 @@
     if (liga == null) liga = !html.classList.contains('painel-cheio');
     html.classList.toggle('painel-cheio', !!liga);
     try { G().ui('tela_cheia', !!liga); } catch (e) { /* nada */ }
-    if (!liga && ladoALado() && est.rota && est.rota.modo === 'u') abreBase();
+    if (!liga && ladoALado() && noPainel(est.rota)) abreBase();
     return !!liga;
   }
   /** troca a rota sem recarregar o modo (ex.: a sessão dentro da unidade) */
@@ -272,7 +316,7 @@
     } catch (e) { /* nada */ }
   }
   MQ_LADO.addEventListener('change', function () {
-    try { if (est.rota && est.rota.modo === 'u' && ladoALado()) abreBase(); } catch (e) { /* nada */ }
+    try { if (noPainel(est.rota) && ladoALado()) abreBase(); } catch (e) { /* nada */ }
   });
 
   // ---------- contagem da revisão (selo no destino) ----------
@@ -296,9 +340,77 @@
   });
 
   // ---------- busca ----------
-  var BUSCA = { itens: null, sel: -1, res: [] };
+  // Itens de dados/busca.json (k: no, unidade, fio, filme, livro, video). Cada item ganha, na carga, as palavras
+  // do seu n (texto normalizado), o título e os outros nomes normalizados: a busca de cada tecla só compara palavras.
+  // Uma palavra da busca casa com uma palavra do item pelo começo, por dentro (como antes) ou, com 4 letras ou mais,
+  // com uma letra errada, a mais, a menos ou trocada de lugar. O texto dos pontos (busca-texto.json) vem sob demanda.
+  var BUSCA = { itens: null, sel: -1, res: [], porId: {}, texto: null, pedindoTexto: false, q: '' };
   var ORDEM_K = { unidade: 0, no: 1, fio: 2, filme: 3, livro: 3, video: 3 };
   var ROT_K = { unidade: 'Unidade', no: 'Atlas', fio: 'Fio', filme: 'Filme', livro: 'Livro', video: 'Vídeo' };
+  // o rótulo curto do molde (o que a pessoa lê no resultado: deus, história, povo, pessoa, episódio, tema)
+  var ROT_MOLDE = { cosmovisao: 'Cosmovisão', deus: 'Deus ou ser', historia: 'História', episodio: 'Episódio', pessoa: 'Pessoa', povo: 'Povo', convergencia: 'Tema' };
+  function limpaQ(t) { return U.norm(t).replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+  /** o tipo de um ponto, para mostrar: { molde, rotulo, tamanho ("completo" | "curto" | null), tempo ("15 a 20 min") } */
+  function tipoPonto(n) {
+    var o = { molde: null, rotulo: '', tamanho: null, tempo: '' };
+    if (!n) return o;
+    var m = n.molde || n.m || null, tp = n.tipo || n.tp || null, vb = n.verbete || n.vb || null;
+    var ATL = ATLAS || {};
+    if (!m && tp && ATL.molde_do_tipo) m = ATL.molde_do_tipo[tp] || null;
+    o.molde = m;
+    // com verbete, o nome do molde; sem verbete, o nome do tipo do nó (uma obra não é "história")
+    if (vb && m && ROT_MOLDE[m]) o.rotulo = ROT_MOLDE[m];
+    else if (tp && ATL.tipos_no && ATL.tipos_no[tp]) { var t = String(ATL.tipos_no[tp]); o.rotulo = t.charAt(0).toUpperCase() + t.slice(1); }
+    else if (m && ROT_MOLDE[m]) o.rotulo = ROT_MOLDE[m];
+    if (vb === 'completo' || vb === 'curto') {
+      o.tamanho = vb;
+      var tv = ATL.tamanhos_verbete && ATL.tamanhos_verbete[vb];
+      o.tempo = tv && tv.minutos ? tv.minutos + ' min' : '';
+    }
+    return o;
+  }
+  /** a e b diferem em no máximo uma letra (trocada, a mais, a menos, ou duas vizinhas de lugar trocado) */
+  function umErro(a, b) {
+    var la = a.length, lb = b.length;
+    if (Math.abs(la - lb) > 1) return false;
+    if (a === b) return true;
+    var i = 0;
+    while (i < la && i < lb && a.charCodeAt(i) === b.charCodeAt(i)) i++;
+    if (la === lb) {
+      if (a.slice(i + 1) === b.slice(i + 1)) return true;
+      return i + 1 < la && a.charAt(i) === b.charAt(i + 1) && a.charAt(i + 1) === b.charAt(i) && a.slice(i + 2) === b.slice(i + 2);
+    }
+    return la > lb ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+  }
+  /** uma palavra da busca contra as palavras do item: 0 começo de palavra, 1 por dentro, 2 com um erro; -1 nada */
+  function casaPalavra(p, ws, n) {
+    var i, w;
+    for (i = 0; i < ws.length; i++) if (ws[i].lastIndexOf(p, 0) === 0) return 0;
+    if (n.indexOf(p) >= 0) return 1;
+    if (p.length < 4) return -1;
+    for (i = 0; i < ws.length; i++) {
+      w = ws[i];
+      if (Math.abs(w.length - p.length) <= 1 && umErro(p, w)) return 2;
+      // ainda digitando: o começo da palavra com um erro ("atne" acha "atenas")
+      if (w.length > p.length + 1 && (umErro(p, w.slice(0, p.length)) || umErro(p, w.slice(0, p.length + 1)))) return 2;
+    }
+    return -1;
+  }
+  function preparaItens(l) {
+    var out = [];
+    (l || []).forEach(function (it) {
+      try {
+        if (!it || typeof it.id !== 'string') return;
+        if (it.k === 'unidade' || it.k === 'filme' || it.k === 'livro' || it.k === 'video') { if (!EXEMPLO && /^(u00-|[flv]-u00-)/.test(it.id)) return; }
+        if (it.k === 'fio' && !EXEMPLO && /u00/.test(it.id)) return;
+        var n = typeof it.n === 'string' ? it.n : limpaQ(it.t);
+        var x = { it: it, n: n, ws: n.split(' ').filter(function (w, i, l) { return w && l.indexOf(w) === i; }), t: limpaQ(it.t), o: Array.isArray(it.o) ? it.o.map(function (o) { return { cru: String(o), n: limpaQ(o) }; }).filter(function (o) { return o.n; }) : [] };
+        out.push(x);
+        if (it.k === 'no') BUSCA.porId[it.id] = x;
+      } catch (e) { /* item estragado fica de fora */ }
+    });
+    return out;
+  }
   function anoDaBusca(q) {
     var m = /^(-?\d{1,6})\s*(a\.?\s*c\.?)?$/i.exec(q.trim());
     if (!m) return null;
@@ -307,26 +419,43 @@
     if (n === 0 || n > U.HOJE || n < -250000) return null;
     return n;
   }
+  /** nota de quanto o texto (título ou um nome) bate com a busca inteira: 0 igual, 1 começa, 2 contém, 3 não */
+  function notaTexto(t, q) { return t === q ? 0 : t.lastIndexOf(q, 0) === 0 ? 1 : t.indexOf(q) >= 0 ? 2 : 3; }
   function procura(q) {
-    var t = U.norm(q).replace(/[^a-z0-9 ]+/g, ' ').trim();
+    var t = limpaQ(q);
     if (!t || !BUSCA.itens) return [];
     var pal = t.split(' ').filter(Boolean);
-    var out = [];
-    BUSCA.itens.forEach(function (it) {
+    var out = [], vistos = {};
+    BUSCA.itens.forEach(function (x) {
       try {
-        if (it.k === 'unidade' || it.k === 'filme' || it.k === 'livro' || it.k === 'video') {
-          if (!EXEMPLO && /^(u00-|[flv]-u00-)/.test(it.id)) return;
+        var erros = 0, dentro = 0;
+        for (var i = 0; i < pal.length; i++) {
+          var c = casaPalavra(pal[i], x.ws, x.n);
+          if (c < 0) return;
+          if (c === 2) erros++; else if (c === 1) dentro++;
         }
-        if (it.k === 'fio' && !EXEMPLO && /u00/.test(it.id)) return;
-        var n = it.n || '';
-        if (!pal.every(function (p) { return n.indexOf(p) >= 0; })) return;
-        var ti = U.norm(it.t), nota = 3;
-        if (ti === t) nota = 0; else if (ti.indexOf(t) === 0) nota = 1; else if (ti.indexOf(t) >= 0) nota = 2;
-        out.push({ it: it, nota: nota * 10 + (ORDEM_K[it.k] || 0) });
+        var nota = notaTexto(x.t, t), viaNome = null;
+        x.o.forEach(function (o) { var k = notaTexto(o.n, t); if (k < nota) { nota = k; viaNome = o.cru; } });
+        if (nota === 3 && !erros && !dentro) nota = 2.5;   // todas as palavras começam palavras do item
+        var it = x.it, vb = it.vb === 'completo' ? 0 : it.vb === 'curto' ? 1 : 2;
+        var pontos = nota * 100 + erros * 60 + dentro * 10 + (ORDEM_K[it.k] || 0) * 3 + (it.k === 'no' ? vb : 0);
+        vistos[it.k + ':' + it.id] = 1;
+        out.push({ it: it, nota: pontos, via: viaNome, erro: erros > 0 });
       } catch (e) { /* item estragado fica de fora */ }
     });
-    out.sort(function (a, b) { return a.nota - b.nota || (a.it.t < b.it.t ? -1 : 1); });
-    return out.slice(0, 12).map(function (x) { return x.it; });
+    // o texto dos pontos (resumo e começo do verbete), quando já veio: só o que ainda não apareceu, depois do resto
+    if (BUSCA.texto && t.length >= 3) {
+      BUSCA.texto.forEach(function (y) {
+        try {
+          if (vistos['no:' + y.id] || !BUSCA.porId[y.id]) return;
+          if (!pal.every(function (p) { return y.n.indexOf(p) >= 0; })) return;
+          var it = BUSCA.porId[y.id].it;
+          out.push({ it: it, nota: 900 + (it.vb === 'completo' ? 0 : it.vb === 'curto' ? 1 : 2), via: null, erro: false, texto: true });
+        } catch (e) { /* segue */ }
+      });
+    }
+    out.sort(function (a, b) { return a.nota - b.nota || (a.it.t < b.it.t ? -1 : a.it.t > b.it.t ? 1 : 0); });
+    return out.slice(0, 14).map(function (x) { return { k: x.it.k, it: x.it, via: x.via, erro: x.erro, texto: !!x.texto }; });
   }
   function caixaBusca() { return doc.getElementById('busca-res'); }
   function fechaBusca() {
@@ -336,6 +465,61 @@
     html.classList.remove('busca-aberta');
     var b = doc.getElementById('bt-busca'); if (b) b.setAttribute('aria-expanded', 'false');
   }
+  // ---------- sugestões com a busca vazia ----------
+  var SUGESTOES = [
+    { id: 'deus', rotulo: 'Um deus', molde: 'deus', tipos: ['divindade'] },
+    { id: 'historia', rotulo: 'Uma história', molde: 'historia', tipos: ['historia'] },
+    { id: 'povo', rotulo: 'Um povo', molde: 'povo', tipos: ['povo'] },
+    { id: 'acaso', rotulo: 'Ao acaso', molde: null, tipos: null }
+  ];
+  /** os pontos de uma sugestão: os que têm verbete daquele molde; sem nenhum, os nós abertos dos tipos que combinam */
+  function poolSugestao(sg) {
+    var nos = (ATLAS && ATLAS.nos) || [];
+    var comV = nos.filter(function (n) { return n.verbete && (!sg.molde || n.molde === sg.molde); });
+    if (comV.length) return comV;
+    if (!sg.tipos) return [];
+    return nos.filter(function (n) { return n.estado === 'aberto' && sg.tipos.indexOf(n.tipo) >= 0; });
+  }
+  /** um ponto ao acaso da sugestão, de preferência ainda não lido */
+  function sorteiaSugestao(sg) {
+    var l = poolSugestao(sg);
+    if (!l.length) return null;
+    var nao = l.filter(function (n) { try { return !G().lido(n.id); } catch (e) { return true; } });
+    var p = nao.length ? nao : l;
+    return p[Math.floor(Math.random() * p.length)];
+  }
+  /** vai ao ponto: com verbete, à página dele; sem verbete, ao atlas com o ponto em foco */
+  function estudar(id) {
+    var n = A.app.no(id);
+    if (n && n.verbete) { A.ir('#/p/' + id); return; }
+    A.focar({ no: id }, 'busca');
+    A.ir({ modo: 'atlas', q: {} });
+  }
+  function opcaoBusca(it, j) {
+    var tp = it.k === 'no' ? tipoPonto(it.it) : null;
+    var dado = it.it || it;
+    var sub = it.k === 'sug' ? it.s : (it.via ? 'Também: ' + it.via + ' · ' : '') + (it.texto ? 'achado no texto · ' : '') + (dado.s || '');
+    var rotK = it.k === 'ano' ? 'Ano' : it.k === 'sug' ? (it.rotK || '') : it.k === 'no' ? (tp.rotulo || ROT_K.no) : ROT_K[it.k] || '';
+    return h('div', {
+      class: 'busca-op' + (it.k === 'sug' ? ' busca-sug' : ''), role: 'option', id: 'busca-op-' + j, 'aria-selected': 'false', 'data-dominio': dado.d || null,
+      onmousedown: function (ev) { ev.preventDefault(); },
+      onclick: function () { escolhe(it); }
+    },
+      dado.d ? U.glifo(dado.d) : h('span', { class: 'busca-k-ic', 'aria-hidden': 'true' }, it.k === 'sug' ? '✦' : ''),
+      h('span', { class: 'busca-op-t' }, h('span', { class: 'busca-op-tit' }, it.k === 'sug' ? it.t : dado.t), sub ? h('span', { class: 'busca-op-s' }, sub) : null),
+      h('span', { class: 'busca-k' }, h('span', null, rotK),
+        tp && tp.tamanho ? h('span', { class: 'busca-tam ' + tp.tamanho }, (tp.tamanho === 'completo' ? 'completo' : 'curto') + (tp.tempo ? ' · ' + tp.tempo : '')) : null));
+  }
+  function desenhaSugestoes(c) {
+    var lista = [];
+    SUGESTOES.forEach(function (sg) {
+      try { if (poolSugestao(sg).length) lista.push({ k: 'sug', id: sg.id, t: sg.rotulo, s: sg.id === 'acaso' ? 'Um ponto qualquer do atlas, para começar por ele' : 'Sorteia um e abre a página dele', rotK: 'Sortear' }); } catch (e) { /* segue */ }
+    });
+    lista.push({ k: 'sug', id: 'estante', t: 'A estante inteira', s: 'Tudo o que existe, por tipo, continente e era', rotK: 'Atlas' });
+    c.appendChild(h('p', { class: 'busca-dica', role: 'presentation' }, 'Digite um nome (Hécate, Atena, Gilgamesh), um lugar ou um ano. Ou:'));
+    BUSCA.res = lista;
+    lista.forEach(function (it, j) { c.appendChild(opcaoBusca(it, j)); });
+  }
   function desenhaBusca() {
     var i = doc.getElementById('busca'), c = caixaBusca();
     if (!i || !c) return;
@@ -344,25 +528,27 @@
     U.limpa(c);
     BUSCA.res = [];
     BUSCA.sel = -1;
-    if (!q.trim()) { c.hidden = true; i.setAttribute('aria-expanded', 'false'); return; }
+    if (!q.trim()) {
+      // vazia: as sugestões, só com a caixa em foco
+      if (doc.activeElement !== i || !ATLAS) { c.hidden = true; i.setAttribute('aria-expanded', 'false'); return; }
+      desenhaSugestoes(c);
+      c.hidden = false; i.setAttribute('aria-expanded', 'true');
+      return;
+    }
     if (!BUSCA.itens) { c.appendChild(h('p', { class: 'busca-vazio' }, 'Carregando a busca…')); c.hidden = false; return; }
     var ano = anoDaBusca(q);
     if (ano != null) BUSCA.res.push({ k: 'ano', id: String(ano), t: 'Naquele ano: ' + U.ano(ano), s: 'Ver quem estava vivo e o que se fazia em ' + U.ano(ano) });
-    BUSCA.res = BUSCA.res.concat(procura(q));
-    if (!BUSCA.res.length) c.appendChild(h('p', { class: 'busca-vazio' }, 'Nada com "' + q.trim().slice(0, 40) + '". Tente outro nome, um lugar ou um ano.'));
+    var achados = procura(q);
+    BUSCA.res = BUSCA.res.concat(achados);
+    // pouca coisa pelo nome: pede o texto dos pontos (uma vez) e refaz quando chegar
+    if (achados.length < 6 && limpaQ(q).length >= 3) carregaTexto();
+    if (!BUSCA.res.length) c.appendChild(h('p', { class: 'busca-vazio' }, BUSCA.pedindoTexto ? 'Procurando também no texto dos pontos…' : 'Nada com "' + q.trim().slice(0, 40) + '". Tente outro nome, um lugar ou um ano.'));
     BUSCA.res.forEach(function (it, j) {
-      var op = h('div', {
-        class: 'busca-op', role: 'option', id: 'busca-op-' + j, 'aria-selected': 'false', 'data-dominio': it.d || null,
-        onmousedown: function (ev) { ev.preventDefault(); },
-        onclick: function () { escolhe(it); }
-      },
-        it.d ? U.glifo(it.d) : h('span', { class: 'busca-k-ic', 'aria-hidden': 'true' }),
-        h('span', { class: 'busca-op-t' }, h('span', { class: 'busca-op-tit' }, it.t), h('span', { class: 'busca-op-s' }, it.s || '')),
-        h('span', { class: 'busca-k' }, it.k === 'ano' ? 'Ano' : ROT_K[it.k] || ''));
-      c.appendChild(op);
+      try { c.appendChild(opcaoBusca(it.k === 'ano' ? { k: 'ano', id: it.id, t: it.t, it: it } : it, j)); } catch (e) { /* segue */ }
     });
     c.hidden = false;
     i.setAttribute('aria-expanded', 'true');
+    U.anuncia(BUSCA.res.length ? BUSCA.res.length + (BUSCA.res.length === 1 ? ' resultado' : ' resultados') : 'Nenhum resultado');
   }
   function marcaSel(j) {
     var c = caixaBusca(), i = doc.getElementById('busca');
@@ -378,16 +564,24 @@
     if (i) { i.value = ''; i.blur(); }
     fechaBusca();
     try {
+      if (it.k === 'sug') {
+        if (it.id === 'estante') { A.ir({ modo: 'atlas', q: { v: 'estante' } }); return; }
+        var sg = SUGESTOES.filter(function (x) { return x.id === it.id; })[0], n = sg ? sorteiaSugestao(sg) : null;
+        if (n) estudar(n.id);
+        return;
+      }
       if (it.k === 'ano') { A.ir('#/brincar?j=ano&ano=' + encodeURIComponent(it.id)); return; }
-      if (it.k === 'unidade') { A.ir('#/u/' + it.id); return; }
-      if (it.k === 'no') { A.focar({ no: it.id }, 'busca'); A.ir({ modo: 'atlas', q: {} }); return; }
-      if (it.k === 'fio') { A.ir({ modo: 'atlas', q: { v: 'fios', fio: it.id } }); return; }
-      if (it.k === 'filme' || it.k === 'livro') { A.ir({ modo: 'casa', q: { item: it.id } }); return; }
+      var d = it.it || it;
+      if (it.k === 'unidade') { A.ir('#/u/' + d.id); return; }
+      if (it.k === 'no') { estudar(d.id); return; }
+      if (it.k === 'fio') { A.ir({ modo: 'atlas', q: { v: 'fios', fio: d.id } }); return; }
+      if (it.k === 'filme' || it.k === 'livro') { A.ir({ modo: 'casa', q: { item: d.id } }); return; }
       if (it.k === 'video') {
         A.dados('midias').then(function (m) {
-          var v = (m.videos || []).filter(function (x) { return x.id === it.id; })[0];
+          var v = (m.videos || []).filter(function (x) { return x.id === d.id; })[0];
           var u = v && v.pedido_por && v.pedido_por[0];
-          if (u) A.ir('#/u/' + u); else A.ir('trilha');
+          var p = v && v.pedido_por_verbete && v.pedido_por_verbete[0];
+          if (u) A.ir('#/u/' + u); else if (p) A.ir('#/p/' + p); else A.ir('trilha');
         }, function () { A.ir('trilha'); });
       }
     } catch (e) { /* nada */ }
@@ -395,15 +589,36 @@
   function carregaBusca() {
     if (BUSCA.itens || BUSCA.pedindo) return;
     BUSCA.pedindo = true;
-    A.dados('busca').then(function (b) { BUSCA.itens = (b && b.itens) || []; BUSCA.pedindo = false; desenhaBusca(); },
+    A.dados('busca').then(function (b) { BUSCA.itens = preparaItens(b && b.itens); BUSCA.pedindo = false; desenhaBusca(); },
       function () { BUSCA.pedindo = false; var c = caixaBusca(); if (c && !c.hidden) { U.limpa(c); c.appendChild(h('p', { class: 'busca-vazio' }, 'A busca não carregou. Tente de novo daqui a pouco.')); } });
+  }
+  function carregaTexto() {
+    if (BUSCA.texto || BUSCA.pedindoTexto || BUSCA.semTexto) return;
+    BUSCA.pedindoTexto = true;
+    A.dados('busca-texto').then(function (b) {
+      BUSCA.texto = ((b && b.itens) || []).filter(function (y) { return y && typeof y.id === 'string' && typeof y.n === 'string'; });
+      BUSCA.pedindoTexto = false;
+      var i = doc.getElementById('busca');
+      if (i && i.value.trim() && doc.activeElement === i) desenhaBusca();
+    }, function () { BUSCA.pedindoTexto = false; BUSCA.semTexto = true; });
+  }
+  /** abre a busca (no celular, a caixa por cima), com um texto já escrito, se vier */
+  function abreBusca(texto) {
+    var i = doc.getElementById('busca');
+    if (!i) return;
+    if (!ehComputador()) { html.classList.add('busca-aberta'); var b = doc.getElementById('bt-busca'); if (b) b.setAttribute('aria-expanded', 'true'); }
+    carregaBusca();
+    if (texto != null) i.value = String(texto);
+    try { i.focus(); } catch (e) { /* nada */ }
+    desenhaBusca();
   }
   function ligaBusca() {
     var i = doc.getElementById('busca'), bt = doc.getElementById('bt-busca');
     if (!i) return;
     var espera = null;
-    i.addEventListener('focus', function () { carregaBusca(); if (i.value.trim()) desenhaBusca(); });
-    i.addEventListener('input', function () { clearTimeout(espera); espera = setTimeout(desenhaBusca, 120); });
+    i.setAttribute('placeholder', 'Buscar nome, lugar ou ano');
+    i.addEventListener('focus', function () { carregaBusca(); desenhaBusca(); });
+    i.addEventListener('input', function () { clearTimeout(espera); espera = setTimeout(desenhaBusca, i.value.trim() ? 90 : 0); });
     i.addEventListener('keydown', function (ev) {
       if (ev.key === 'ArrowDown') { ev.preventDefault(); marcaSel(BUSCA.sel + 1); }
       else if (ev.key === 'ArrowUp') { ev.preventDefault(); marcaSel(BUSCA.sel - 1); }
@@ -420,7 +635,7 @@
       var abre = !html.classList.contains('busca-aberta');
       html.classList.toggle('busca-aberta', abre);
       bt.setAttribute('aria-expanded', abre ? 'true' : 'false');
-      if (abre) { carregaBusca(); i.focus(); } else fechaBusca();
+      if (abre) { carregaBusca(); i.focus(); desenhaBusca(); } else fechaBusca();
     });
   }
 
@@ -507,9 +722,19 @@
       navigator.serviceWorker.register('/aprendiz/sw.js', { scope: ehApp() ? '/' : '/aprendiz' }).catch(function () { /* sem cópia no aparelho: o site segue */ });
     } catch (e) { /* nada */ }
   }
+  /** os verbetes que a pessoa já abriu, leu ou quer ver depois (guardar os 1.030 de uma vez pesa demais) */
+  function pontosParaGuardar() {
+    var ids = [];
+    try {
+      var ps = G().pontos() || {};
+      Object.keys(ps).concat(G().depoisTudo() || []).forEach(function (id) { var n = A.app.no(id); if (n && n.verbete && ids.indexOf(id) < 0) ids.push(id); });
+    } catch (e) { /* sem guarda, nada */ }
+    return ids;
+  }
   function listaParaGuardar() {
-    var r = A.raiz, l = [r + 'dados/atlas.json', r + 'dados/conexoes.json', r + 'dados/midias.json', r + 'dados/busca.json', r + 'dados/lentes.json', r + 'mapa/mundo.json'];
+    var r = A.raiz, l = [r + 'dados/atlas.json', r + 'dados/conexoes.json', r + 'dados/midias.json', r + 'dados/busca.json', r + 'dados/busca-texto.json', r + 'dados/estante.json', r + 'dados/lentes.json', r + 'mapa/mundo.json'];
     (ATLAS && ATLAS.unidades || []).forEach(function (u) { if (u.versao && (!u.exemplo || EXEMPLO)) l.push(r + 'dados/u/' + u.id + '.json'); });
+    pontosParaGuardar().forEach(function (id) { l.push(r + 'dados/v/' + id + '.json'); });
     return l;
   }
   function menuGuardar(bt) {
@@ -517,7 +742,7 @@
       el.appendChild(h('p', { class: 'sob-tit' }, 'Ler sem internet'));
       var sw = 'serviceWorker' in navigator ? navigator.serviceWorker.controller : null;
       el.appendChild(h('p', { class: 'pequeno' }, sw
-        ? 'Este aparelho já guarda o app e o que você abre. Para levar todas as unidades prontas, guarde a trilha inteira.'
+        ? 'Este aparelho já guarda o app e o que você abre. Para levar todas as unidades prontas e os pontos que você abriu, guarde a trilha inteira.'
         : 'Este navegador ainda não guardou o app. Abra de novo com internet, ou instale na tela de início.'));
       var est2 = h('p', { class: 'pequeno fraco', role: 'status' });
       el.appendChild(h('button', {
@@ -534,7 +759,7 @@
             est2.textContent = 'Guardando ' + lista.length + ' arquivos…';
           } catch (e) { est2.textContent = 'Não deu para guardar agora.'; }
         }
-      }, 'Guardar a trilha inteira'));
+      }, 'Guardar a trilha inteira' + (pontosParaGuardar().length ? ' e os pontos que abri' : '')));
       el.appendChild(est2);
       el.appendChild(h('p', { class: 'pequeno fraco' }, 'Vídeos nunca ficam guardados: precisam de internet. As letras do Google também não: sem rede, entram as do aparelho.'));
     }, { rotulo: 'Ler sem internet', largura: '340px' });
@@ -565,21 +790,18 @@
       if (ev.key === 'Escape') {
         if (SOB) { fechaSobretela(); return; }
         if (html.classList.contains('busca-aberta')) { fechaBusca(); return; }
-        if (!noCampo() && est.rota && est.rota.modo === 'u') { fechaUnidade(); }
+        if (!noCampo() && noPainel(est.rota)) { fechaUnidade(); }
         return;
       }
       if (noCampo()) return;
       if (ev.key === '/') {
         ev.preventDefault();
-        var i = doc.getElementById('busca');
-        if (!ehComputador()) { html.classList.add('busca-aberta'); }
-        carregaBusca();
-        if (i) i.focus();
+        abreBusca();
         return;
       }
       if (ev.key === 'g') { gAgora = Date.now(); return; }
       if (Date.now() - gAgora < 1200) {
-        var mapa = { t: 'trilha', a: 'atlas', b: 'brincar', l: 'casa', r: 'revisar', c: 'caderno', s: 'sobre' };
+        var mapa = { t: 'trilha', a: 'atlas', b: 'brincar', l: 'casa', r: 'revisar', c: 'caderno', s: 'sobre', e: 'atlas?v=estante' };
         if (mapa[ev.key]) { ev.preventDefault(); gAgora = 0; A.ir(mapa[ev.key]); }
       }
     } catch (e) { /* nada */ }
@@ -673,7 +895,27 @@
     })(),
     dominio: function (id) { return ((ATLAS && ATLAS.dominios) || []).filter(function (d) { return d.id === id; })[0] || null; },
     titulo: function (t) { doc.title = (t ? t + ' · ' : '') + 'Aprendiz'; },
-    contas: atualizaContas
+    contas: atualizaContas,
+    /** fecha o painel (unidade ou ponto); o mesmo que fechaUnidade */
+    fechaPainel: fechaUnidade,
+    /** abre a busca do topo (no celular, por cima), com um texto já escrito se vier */
+    abreBusca: abreBusca,
+    /** vai ao ponto: com verbete, a página dele (#/p/<id>); sem verbete, o atlas com o ponto em foco */
+    estudar: estudar,
+    /** o tipo de um ponto para mostrar (nó do atlas ou item da busca): { molde, rotulo, tamanho, tempo } */
+    tipoPonto: tipoPonto,
+    /** marca (lido !== false) ou desmarca o ponto como lido. Marcar busca o verbete e põe os cartões dele na revisão.
+        Devolve Promise de { ok, entraram, sairam }. */
+    marcaLido: function (id, lido) {
+      if (lido === false) return Promise.resolve(G().marcaLido(id, false));
+      var n = A.app.no(id);
+      var pega = n && n.verbete ? A.dados('v/' + id).catch(function () { return null; }) : Promise.resolve(null);
+      return pega.then(function (v) {
+        var r = G().marcaLido(id, true, { cartoes: v && Array.isArray(v.cartoes) ? v.cartoes.map(function (c) { return c && c.id; }) : [], R: A.revisao, dia: U.hoje() });
+        atualizaContas();
+        return r;
+      });
+    }
   };
   A.sobretela = sobretela;
   A.fechaSobretela = fechaSobretela;

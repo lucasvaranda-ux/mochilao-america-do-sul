@@ -2,6 +2,8 @@
 // Esqueci · Quase · Lembrei (1, 2, 3). Degraus de 1, 3, 7, 21, 60, 180 e 365 dias (revisao.js);
 // teto de 20 por dia (ajustável), o resto fica para amanhã. No computador: a fila e os próximos
 // 30 dias à esquerda, o cartão no meio, o contexto (unidade, lugar, fio) à direita depois de virar.
+// Os cartões de um verbete (chave "p.v-<ponto>-c<n>") entram na mesma fila quando a pessoa marca o ponto como lido;
+// o cartão vem de dados/v/<ponto>.json e o contexto é o ponto (com o link para a página dele).
 (function () {
   'use strict';
   if (!window.APRENDIZ) return;
@@ -14,12 +16,27 @@
   function txt(t) { return t == null ? '' : String(t); }
   function por(l, id) { return (l || []).filter(function (x) { return x && x.id === id; })[0] || null; }
 
-  var S = { el: null, ctx: null, fila: [], i: 0, virado: false, feitos: 0, unidades: {}, tecla: null, resto: 0, respostas: { lembrei: 0, quase: 0, esqueci: 0 } };
+  var S = { el: null, ctx: null, fila: [], i: 0, virado: false, feitos: 0, unidades: {}, pontos: {}, tecla: null, resto: 0, respostas: { lembrei: 0, quase: 0, esqueci: 0 } };
 
+  /** de onde vem a chave: { p: true, id: <ponto>, kid: <id do cartão> } ou { p: false, id: <unidade>, kid } */
+  function origem(k) {
+    var no = G().pontoDoCartao ? G().pontoDoCartao(k) : null;
+    if (k.indexOf('p.') === 0) return { p: true, id: no, kid: k.slice(2) };
+    var u = k.split('.')[0];
+    return { p: false, id: u, kid: k.slice(u.length + 1) };
+  }
   function dominioDe(chave) {
-    var u = chave.split('.')[0];
-    var r = ((S.ctx && S.ctx.atlas && S.ctx.atlas.unidades) || []).filter(function (x) { return x.id === u; })[0];
+    var o = origem(chave);
+    if (o.p) { var n = o.id && app().no ? app().no(o.id) : null; return n ? n.dominio : ''; }
+    var r = ((S.ctx && S.ctx.atlas && S.ctx.atlas.unidades) || []).filter(function (x) { return x.id === o.id; })[0];
     return r ? r.dominio : '';
+  }
+  /** a fonte do cartão: o JSON da unidade ou do verbete (undefined = ainda carregando, null = não veio) */
+  function fonteDe(k) { var o = origem(k); return o.p ? (o.id ? S.pontos[o.id] : null) : S.unidades[o.id]; }
+  function nomeDe(id, c) {
+    var n = app().no ? app().no(id) : null;
+    if (n) return n.titulo || id;
+    return c && c.outro === id && c.outro_titulo ? c.outro_titulo : id;
   }
   function resumoUnidade(id) { return ((S.ctx && S.ctx.atlas && S.ctx.atlas.unidades) || []).filter(function (x) { return x.id === id; })[0] || null; }
 
@@ -32,9 +49,14 @@
     S.respostas = { lembrei: 0, quase: 0, esqueci: 0 };
   }
   function carregaUnidades() {
-    var ids = [];
-    S.fila.forEach(function (k) { var u = k.split('.')[0]; if (ids.indexOf(u) < 0 && !S.unidades[u]) ids.push(u); });
-    return Promise.all(ids.map(function (u) { return A.dados('u/' + u).then(function (d) { S.unidades[u] = d; }, function () { S.unidades[u] = null; }); }));
+    var ids = [], ps = [];
+    S.fila.forEach(function (k) {
+      var o = origem(k);
+      if (o.p) { if (o.id && ps.indexOf(o.id) < 0 && !S.pontos[o.id]) ps.push(o.id); else if (!o.id) S.pontos[''] = null; }
+      else if (ids.indexOf(o.id) < 0 && !S.unidades[o.id]) ids.push(o.id);
+    });
+    return Promise.all(ids.map(function (u) { return A.dados('u/' + u).then(function (d) { S.unidades[u] = d; }, function () { S.unidades[u] = null; }); })
+      .concat(ps.map(function (p) { return A.dados('v/' + p).then(function (d) { S.pontos[p] = d; }, function () { S.pontos[p] = null; }); })));
   }
 
   function colFila() {
@@ -71,7 +93,8 @@
     if (def.tipo === 'pergunta' || def.tipo === 'onde') el.appendChild(h('p', { class: 'rv-q' }, txt(def.frente)));
     else if (def.tipo === 'conexao') {
       var c = por(u.conexoes, def.conexao);
-      el.appendChild(h('p', { class: 'rv-q' }, c ? (UI().oQueLiga ? UI().oQueLiga(c.de, c.para) : 'O que liga ' + UI().nomeNo(c.de) + ' a ' + UI().nomeNo(c.para) + '?') : 'Uma conexão desta unidade.'));
+      var liga = c && u.no && UI().comPrep ? 'O que liga ' + UI().comPrep('', nomeDe(c.de, c)) + ' ' + UI().comPrep('a', nomeDe(c.para, c)) + '?' : null;
+      el.appendChild(h('p', { class: 'rv-q' }, c ? (liga || (UI().oQueLiga ? UI().oQueLiga(c.de, c.para) : 'O que liga ' + nomeDe(c.de, c) + ' a ' + nomeDe(c.para, c) + '?')) : (u.no ? 'Uma ligação deste ponto.' : 'Uma conexão desta unidade.')));
     } else if (def.tipo === 'principio') {
       var p = por(u.principios, def.principio);
       el.appendChild(h('p', { class: 'rv-pr' }, p ? '"' + txt(p.texto) + '"' : ''));
@@ -89,14 +112,45 @@
       if (n) el.appendChild(h('div', { class: 'rv-r' }, h('p', null, h('strong', null, txt(n.lugar))), h('p', { class: 'pequeno' }, txt(n.titulo) + ' · ' + txt(n.quando_txt)), n.resumo ? h('p', { class: 'pequeno fraco' }, txt(n.resumo)) : null));
     } else if (def.tipo === 'conexao') {
       var c = por(u.conexoes, def.conexao);
-      if (c && UI().conexaoCartao) el.appendChild(h('ul', { class: 'cxs' }, UI().conexaoCartao(c, C, { semPuxar: true })));
+      if (c && u.no) el.appendChild(conexaoDoPonto(c));
+      else if (c && UI().conexaoCartao) el.appendChild(h('ul', { class: 'cxs' }, UI().conexaoCartao(c, C, { semPuxar: true })));
     } else if (def.tipo === 'principio') {
       var p = por(u.principios, def.principio);
       if (p) el.appendChild(h('div', { class: 'rv-r' }, h('p', null, txt(p.objecao)), p.origem ? h('p', { class: 'pequeno fraco' }, 'O princípio vem de: ' + txt(p.origem)) : null));
     }
     return el;
   }
+  /** a ligação de um verbete no verso: o título, o texto, a leitura do Aprendiz e, se o outro ponto ainda não chegou, isso */
+  function conexaoDoPonto(c) {
+    var t = S.ctx.atlas && S.ctx.atlas.tipos_conexao && S.ctx.atlas.tipos_conexao[c.tipo];
+    return h('ul', { class: 'cxs' }, h('li', { class: 'cx' + (c.base === 'leitura' ? ' leitura' : '') },
+      h('p', { class: 'cx-tipo' }, UI().traco ? UI().traco(c.tipo, S.ctx.atlas) : null, h('span', null, t ? t.nome : txt(c.tipo)),
+        c.base === 'leitura' ? h('span', { class: 'selo leitura' }, 'leitura do Aprendiz') : null),
+      h('h4', { class: 'cx-t' }, txt(c.titulo)),
+      h('p', { class: 'cx-nos' }, nomeDe(c.de, c), c.dirigida ? ' → ' : ' ↔ ', nomeDe(c.para, c)),
+      c.texto ? h('p', null, txt(c.texto)) : null,
+      c.pendente ? h('p', { class: 'pequeno fraco' }, 'O outro ponto ainda está por abrir no atlas.') : null));
+  }
+  function contextoPonto(k, def, v) {
+    var col = h('aside', { class: 'rv-contexto', 'aria-label': 'De onde vem este cartão' });
+    if (!S.virado || !v) { col.appendChild(h('p', { class: 'pequeno fraco' }, 'O contexto aparece depois de virar.')); return col; }
+    var n = app().no ? app().no(v.no) : null;
+    col.appendChild(h('p', { class: 'k' }, 'De onde vem'));
+    col.appendChild(h('p', { 'data-dominio': n ? n.dominio : null }, n ? U.glifo(n.dominio) : null, ' ', h('a', { href: '#/p/' + v.no, 'data-ir': '#/p/' + v.no }, n ? txt(n.titulo) : v.no)));
+    if (n) col.appendChild(h('p', { class: 'pequeno fraco' }, [n.lugar, n.quando_txt].filter(Boolean).join(' · ')));
+    var no = def.tipo === 'onde' && def.no ? def.no : v.no;
+    var acoes = h('p', { class: 'rv-ctx-acoes' }, h('a', { class: 'link-bt', href: '#/p/' + v.no, 'data-ir': '#/p/' + v.no }, 'Reler o ponto →'));
+    if (no) {
+      var mapa = h('div', { class: 'rv-mapa' });
+      A.vigiaPeca(mapa, 'mapa-mundo', { nos: [no], recorte: 'mundo' }, { atlas: S.ctx.atlas, verbete: v });
+      col.appendChild(mapa);
+      acoes.appendChild(h('button', { type: 'button', class: 'link-bt', onclick: function () { A.focar({ no: no }, 'revisar'); A.ir({ modo: 'atlas', q: { v: 'mapa' } }); } }, 'Ver no atlas →'));
+    }
+    col.appendChild(acoes);
+    return col;
+  }
   function contexto(k, def, u) {
+    if (u && u.no) return contextoPonto(k, def, u);
     var col = h('aside', { class: 'rv-contexto', 'aria-label': 'De onde vem este cartão' });
     if (!S.virado || !u) { col.appendChild(h('p', { class: 'pequeno fraco' }, 'O contexto aparece depois de virar.')); return col; }
     var r = resumoUnidade(u.id);
@@ -135,7 +189,7 @@
       var tem = Object.keys(G().cartoes()).length;
       col.appendChild(h('div', { class: 'rv-vazio cartao' },
         h('h2', null, tem ? 'Nada para rever hoje' : 'Ainda não há cartões'),
-        h('p', null, tem ? 'Os próximos aparecem nos dias marcados ao lado.' : 'Os cartões entram quando você termina uma unidade (ou pede no fim dela). Eles voltam em 1, 3, 7, 21, 60, 180 e 365 dias.'),
+        h('p', null, tem ? 'Os próximos aparecem nos dias marcados ao lado.' : 'Os cartões entram quando você termina uma unidade (ou pede no fim dela) e quando marca um ponto do atlas como lido. Eles voltam em 1, 3, 7, 21, 60, 180 e 365 dias.'),
         h('a', { class: 'bt', href: '#/trilha', 'data-ir': 'trilha' }, 'Ir para a trilha')));
       return col;
     }
@@ -148,21 +202,23 @@
         h('a', { class: 'bt', href: '#/trilha', 'data-ir': 'trilha' }, 'Voltar à trilha')));
       return col;
     }
-    var uid = k.split('.')[0], kid = k.slice(uid.length + 1);
-    var u = S.unidades[uid];
+    var og = origem(k), uid = og.id, kid = og.kid;
+    var u = fonteDe(k);
     if (u === undefined) { col.appendChild(h('p', { class: 'carregando-app' }, 'Carregando o cartão…')); return col; }
     var def = u ? por(u.cartoes, kid) : null;
     var tipos = (S.ctx.atlas && S.ctx.atlas.tipos_cartao) || {};
-    var card = h('article', { class: 'rv-cartao cartao', tabindex: '-1', 'data-dominio': u ? u.dominio : null });
+    var noP = og.p && app().no ? app().no(uid) : null;
+    var dom = og.p ? (noP ? noP.dominio : null) : (u ? u.dominio : null);
+    var card = h('article', { class: 'rv-cartao cartao', tabindex: '-1', 'data-dominio': dom });
     if (!def) {
-      card.appendChild(h('p', null, 'Este cartão saiu da unidade (ou ela não carregou).'));
+      card.appendChild(h('p', null, og.p ? 'Este cartão saiu do ponto (ou o ponto não carregou).' : 'Este cartão saiu da unidade (ou ela não carregou).'));
       card.appendChild(h('div', { class: 'rv-bts' },
         h('button', { type: 'button', class: 'bt', onclick: function () { G().cartao(k, null); S.fila.splice(S.i, 1); desenha(true); } }, 'Tirar da revisão'),
         h('button', { type: 'button', class: 'bt', onclick: function () { S.i++; desenha(true); } }, 'Pular')));
       col.appendChild(card);
       return col;
     }
-    card.appendChild(h('p', { class: 'k' }, U.glifo(u.dominio), ' ', (tipos[def.tipo] || def.tipo) + ' · ' + txt(u.curto || u.titulo)));
+    card.appendChild(h('p', { class: 'k' }, U.glifo(dom), ' ', (tipos[def.tipo] || def.tipo) + ' · ' + (og.p ? (noP ? txt(noP.curto || noP.titulo) : uid) : txt(u.curto || u.titulo))));
     if (def.tipo === 'sua-resposta') {
       var ap = G().aposta(uid + '.' + def.aposta);
       var bloco = null;
@@ -196,8 +252,8 @@
     var el = S.el;
     if (!el) return;
     U.limpa(el);
-    var k = S.fila[S.i], uid = k ? k.split('.')[0] : null, u = uid ? S.unidades[uid] : null;
-    var def = u && k ? por(u.cartoes, k.slice(uid.length + 1)) : null;
+    var k = S.fila[S.i], u = k ? fonteDe(k) : null;
+    var def = u && k ? por(u.cartoes, origem(k).kid) : null;
     el.appendChild(h('div', { class: 'rv-grade' }, colFila(), colCartao(), def ? contexto(k, def, u) : h('aside', { class: 'rv-contexto' })));
     if (focar) {
       var b = el.querySelector('.rv-cartao') || el.querySelector('.rv-centro .bt');

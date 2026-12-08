@@ -3,12 +3,14 @@
 // e o debate, que abre depois de marcar "visto" ou "lido". A estante se agrupa pela unidade que pede
 // (na ordem da trilha) e filtra por volta (todas, a 1, a 2, a 3) e por tipo. No computador: estante,
 // detalhe e debate lado a lado. No celular: a lista; tocar abre o detalhe (o Voltar volta à lista).
+// Os filmes e livros que um verbete pede (midias.json > pedido_por_verbete) entram quando a pessoa lê o ponto:
+// ficam no fim, agrupados pelo ponto, e no filtro de volta aparecem como "Pontos lidos".
 (function () {
   'use strict';
   if (!window.APRENDIZ) return;
   var A = window.APRENDIZ, U = A.util, h = U.h;
 
-  var NADA = { casa: function () { return null; }, casaTudo: function () { return {}; }, resposta: function () { return null; }, ui: function () { return undefined; } };
+  var NADA = { casa: function () { return null; }, casaTudo: function () { return {}; }, resposta: function () { return null; }, ui: function () { return undefined; }, pontos: function () { return {}; } };
   function G() { return A.guarda || NADA; }
   function app() { return A.app || {}; }
   function UI() { return A.unidadeUI || null; }
@@ -19,18 +21,37 @@
   var FILTROS = [{ id: 'todos', rotulo: 'Todos' }, { id: 'filmes', rotulo: 'Filmes' }, { id: 'livros', rotulo: 'Livros' }, { id: 'debater', rotulo: 'Para debater' }];
   var ROT = { filme: { 'para-ver': 'para ver', vendo: 'vendo', visto: 'visto' }, livro: { 'para-ver': 'para ler', vendo: 'lendo', visto: 'lido' } };
 
+  /** os pontos lidos (id -> data), lidos uma vez por desenho */
+  function lidos() {
+    var ps = {};
+    try { ps = G().pontos ? G().pontos() : {}; } catch (e) { ps = {}; }
+    var o = {};
+    Object.keys(ps).forEach(function (k) { if (ps[k] && ps[k].lido_em) o[k] = ps[k].lido_em; });
+    return o;
+  }
+  /** os pontos lidos que pedem o item, do mais antigo lido ao mais novo */
+  function pontosDe(it, L) {
+    L = L || VIVO.lidos || {};
+    return (it.d.pedido_por_verbete || []).filter(function (id) { return L[id]; }).sort(function (a, b) { return L[a] < L[b] ? -1 : 1; });
+  }
   function itens() {
     var m = VIVO.m || {};
-    var l = [];
+    var l = [], L = VIVO.lidos = lidos();
     cada(m.filmes, function (f) { l.push({ k: 'filme', d: f }); });
     cada(m.livros, function (x) { l.push({ k: 'livro', d: x }); });
-    return l.filter(function (x) { return app().exemplo || !/^[fl]-u00-/.test(x.d.id); });
+    // entra o que uma unidade pede, ou o que um verbete já lido pede
+    return l.filter(function (x) { return (app().exemplo || !/^[fl]-u00-/.test(x.d.id)) && ((x.d.pedido_por || []).length || pontosDe(x, L).length); });
   }
   function unidadesDe(it) {
     var us = (VIVO.ctx && VIVO.ctx.atlas && VIVO.ctx.atlas.unidades) || [];
     return (it.d.pedido_por || []).map(function (id) { return us.filter(function (u) { return u.id === id; })[0]; }).filter(function (u) { return u && (!u.exemplo || app().exemplo); });
   }
-  function dominioDe(it) { var u = unidadesDe(it)[0]; return u ? u.dominio : null; }
+  function dominioDe(it) {
+    var u = unidadesDe(it)[0];
+    if (u) return u.dominio;
+    var p = pontosDe(it)[0], n = p && app().no ? app().no(p) : null;
+    return n ? n.dominio : null;
+  }
   function paraDebater(it) {
     if (G().casa(it.d.id) !== 'visto') return false;
     return (it.d.pedido_por || []).some(function (u) { return true; });
@@ -41,6 +62,7 @@
   }
   function filtroVolta() {
     var vs = voltasAbertas(), f = G().ui('casa_volta');
+    if (f === 'pontos' && Object.keys(VIVO.lidos || {}).length) return 'pontos';
     return vs.length > 1 && vs.some(function (v) { return v.id === f; }) ? f : 'todas';
   }
   function ordemU() {
@@ -58,13 +80,20 @@
     var vf = filtroVolta(), v = voltasAbertas().filter(function (x) { return x.id === vf; })[0];
     var us = v ? v.unidades : null;
     if (us) l = l.filter(function (x) { return grupoDe(x, us); });
+    if (vf === 'pontos') l = l.filter(function (x) { return pontosDe(x).length; });
     if (f === 'filmes') l = l.filter(function (x) { return x.k === 'filme'; });
     else if (f === 'livros') l = l.filter(function (x) { return x.k === 'livro'; });
     else if (f === 'debater') l = l.filter(paraDebater);
     // na ordem da trilha (pela unidade que pede); dentro da unidade, filmes antes de livros
     var o = ordemU();
-    return l.map(function (x, i) { var g = grupoDe(x, us); return { x: x, g: g, k: (g ? o[g] : 999) * 10000 + (x.k === 'filme' ? 0 : 5000) + i }; })
-      .sort(function (a, b) { return a.k - b.k; }).map(function (y) { y.x._g = y.g; return y.x; });
+    // o que só um ponto lido pede fica no fim, agrupado pelo ponto (na ordem em que foram lidos)
+    var L = VIVO.lidos || {}, ordemP = Object.keys(L).sort(function (a, b) { return L[a] < L[b] ? -1 : 1; });
+    return l.map(function (x, i) {
+      var g = vf === 'pontos' ? null : grupoDe(x, us), gp = null, k;
+      if (!g) { gp = pontosDe(x)[0] || null; }
+      k = g ? o[g] * 10000 : gp ? (1000 + ordemP.indexOf(gp)) * 10000 : 9999 * 10000;
+      return { x: x, g: g || (gp ? 'p:' + gp : null), k: k + (x.k === 'filme' ? 0 : 5000) + i };
+    }).sort(function (a, b) { return a.k - b.k; }).map(function (y) { y.x._g = y.g; return y.x; });
   }
 
   function miniCapa(it) {
@@ -76,10 +105,13 @@
   function estante(lista, sel, filtro) {
     var col = h('div', { class: 'casa-estante' });
     col.appendChild(h('h1', null, 'Lição de casa'));
-    col.appendChild(h('p', { class: 'pequeno fraco' }, 'Filmes e livros pedidos pelas unidades. A pergunta do debate vem antes; o debate abre depois de ver.'));
+    col.appendChild(h('p', { class: 'pequeno fraco' }, 'Filmes e livros pedidos pelas unidades e pelos pontos do atlas que você leu. A pergunta do debate vem antes; o debate abre depois de ver.'));
     var vs = voltasAbertas();
-    if (vs.length > 1) {
-      var segV = U.botoes([{ id: 'todas', rotulo: 'Todas' }].concat(vs.map(function (v) { return { id: v.id, rotulo: 'Volta ' + v.n }; })), filtroVolta(), function (f) { try { G().ui('casa_volta', f); } catch (e) { /* nada */ } desenha(); }, 'Volta');
+    var temP = Object.keys(VIVO.lidos || {}).length && lista.some(function (x) { return pontosDe(x).length; });
+    if (vs.length > 1 || temP) {
+      var opV = [{ id: 'todas', rotulo: 'Todas' }].concat(vs.length > 1 ? vs.map(function (v) { return { id: v.id, rotulo: 'Volta ' + v.n }; }) : []);
+      if (temP) opV.push({ id: 'pontos', rotulo: 'Pontos lidos' });
+      var segV = U.botoes(opV, filtroVolta(), function (f) { try { G().ui('casa_volta', f); } catch (e) { /* nada */ } desenha(); }, 'De onde vem');
       segV.classList.add('casa-filtros', 'casa-voltas');
       col.appendChild(segV);
     }
@@ -99,7 +131,9 @@
       if (it._g !== grupoAtual) {
         grupoAtual = it._g;
         var gu = porU[grupoAtual];
+        var gp = !gu && grupoAtual && grupoAtual.indexOf('p:') === 0 && app().no ? app().no(grupoAtual.slice(2)) : null;
         if (gu) ul.appendChild(h('li', { class: 'casa-grupo', 'data-dominio': gu.dominio, role: 'presentation' }, U.glifo(gu.dominio), h('span', null, gu.n + ' · ' + txt(gu.curto || gu.titulo))));
+        else if (gp) ul.appendChild(h('li', { class: 'casa-grupo', 'data-dominio': gp.dominio, role: 'presentation' }, U.glifo(gp.dominio), h('span', null, 'Ponto lido · ' + txt(gp.curto || gp.titulo))));
       }
       var e = G().casa(it.d.id);
       var linha = it.k === 'filme' ? [it.d.ano, it.d.direcao].filter(Boolean).join(' · ') : [it.d.autor, it.d.trecho].filter(Boolean).join(' · ');
@@ -127,6 +161,12 @@
       cada(us, function (u) { ul.appendChild(h('li', { 'data-dominio': u.dominio }, U.glifo(u.dominio), ' ', h('a', { href: '#/u/' + u.id, 'data-ir': '#/u/' + u.id }, txt(u.titulo)))); });
       col.appendChild(h('div', { class: 'casa-sec' }, h('p', { class: 'k' }, 'Pedido por'), ul));
     }
+    var ps = pontosDe(it);
+    if (ps.length) {
+      var ulp = h('ul', { class: 'casa-pedido' });
+      cada(ps, function (id) { var n = app().no ? app().no(id) : null; ulp.appendChild(h('li', { 'data-dominio': n ? n.dominio : null }, n ? U.glifo(n.dominio) : null, ' ', h('a', { href: '#/p/' + id, 'data-ir': '#/p/' + id }, n ? txt(n.titulo) : id))); });
+      col.appendChild(h('div', { class: 'casa-sec' }, h('p', { class: 'k' }, 'Pedido pelos pontos que você leu'), ulp));
+    }
     if (it.d.ressalva && it.d.certeza === 'alta') col.appendChild(h('p', { class: 'ressalva' }, txt(it.d.ressalva)));
     return col;
   }
@@ -134,11 +174,18 @@
   function colDebate(it) {
     var col = h('aside', { class: 'casa-debate', 'aria-label': 'Debate' }, h('h2', null, 'Debate'));
     if (!it) return col;
-    var us = unidadesDe(it);
-    if (!us.length) { col.appendChild(h('p', { class: 'fraco' }, 'Sem debate para este título.')); return col; }
+    var us = unidadesDe(it), pts = pontosDe(it);
+    if (!us.length && !pts.length) { col.appendChild(h('p', { class: 'fraco' }, 'Sem debate para este título.')); return col; }
     var corpo = h('div', null, h('p', { class: 'pequeno fraco' }, 'Carregando…'));
     col.appendChild(corpo);
-    Promise.all(us.map(function (u) { return u.versao ? A.dados('u/' + u.id).then(function (d) { return d; }, function () { return null; }) : Promise.resolve(null); })).then(function (dados) {
+    // o verbete tem o mesmo formato de debate da unidade; o título dele vem do atlas
+    var deVerbete = function (id) {
+      return A.dados('v/' + id).then(function (v) {
+        var n = app().no ? app().no(id) : null;
+        return v ? { id: id, dominio: n ? n.dominio : null, titulo: n ? n.titulo : id, curto: n ? (n.curto || n.titulo) : id, debates: v.debates || [], principios: v.principios || [], midias: v.midias, fontes: v.fontes, conexoes: v.conexoes, afirmacoes: v.afirmacoes, no: id } : null;
+      }, function () { return null; });
+    };
+    Promise.all(us.map(function (u) { return u.versao ? A.dados('u/' + u.id).then(function (d) { return d; }, function () { return null; }) : Promise.resolve(null); }).concat(pts.map(deVerbete))).then(function (dados) {
       U.limpa(corpo);
       var visto = G().casa(it.d.id) === 'visto';
       var algum = false;

@@ -229,15 +229,16 @@
   }
 
   var cacheDados = {};
-  var NOMES_DADOS = { atlas: 'dados/atlas.json', conexoes: 'dados/conexoes.json', midias: 'dados/midias.json', busca: 'dados/busca.json', 'filmes-onde': 'dados/filmes-onde.json', mundo: 'mapa/mundo.json', lentes: 'dados/lentes.json' };
-  /** dados('atlas' | 'conexoes' | 'midias' | 'busca' | 'filmes-onde' | 'mundo' | 'lentes' | 'u/<id da unidade>') -> Promise do JSON.
-      Fica na memória; se falhar, sai da memória (o próximo pedido tenta de novo). */
+  var NOMES_DADOS = { atlas: 'dados/atlas.json', conexoes: 'dados/conexoes.json', midias: 'dados/midias.json', busca: 'dados/busca.json', 'busca-texto': 'dados/busca-texto.json', estante: 'dados/estante.json', 'filmes-onde': 'dados/filmes-onde.json', mundo: 'mapa/mundo.json', lentes: 'dados/lentes.json' };
+  /** dados('atlas' | 'conexoes' | 'midias' | 'busca' | 'busca-texto' | 'estante' | 'filmes-onde' | 'mundo' | 'lentes'
+      | 'u/<id da unidade>' | 'v/<id do ponto>') -> Promise do JSON. 'v/<id>' é o verbete do ponto (só existe quando o nó
+      tem `verbete`). Fica na memória; se falhar, sai da memória (o próximo pedido tenta de novo). */
   function dados(nome) {
     var caminho = NOMES_DADOS[nome];
     if (!caminho) {
-      var m = /^u\/([a-z0-9][a-z0-9-]*)$/.exec(String(nome));
+      var m = /^([uv])\/([a-z0-9][a-z0-9-]*)$/.exec(String(nome));
       if (!m) return Promise.reject(new Error('dado desconhecido: ' + nome));
-      caminho = 'dados/u/' + m[1] + '.json';
+      caminho = 'dados/' + m[1] + '/' + m[2] + '.json';
     }
     if (cacheDados[nome]) return cacheDados[nome];
     cacheDados[nome] = fetch(api.raiz + caminho, { credentials: 'same-origin' }).then(function (r) {
@@ -334,10 +335,10 @@
 
   // ---------- rotas no # ----------
   // Forma: #/<modo>[/<parte>...][?chave=valor&...]
-  //   #/trilha  #/atlas?v=tempo|mapa|fios  #/u/<id>[/<sessão>]  #/brincar?j=acaso|dois|ano|surpresa|linha
-  //   #/casa  #/revisar  #/caderno  #/sobre
+  //   #/trilha  #/atlas?v=tempo|mapa|fios|estante  #/u/<id>[/<sessão>]  #/p/<id do ponto>[/<seção>]
+  //   #/brincar?j=acaso|dois|ano|surpresa|linha  #/casa  #/revisar  #/caderno  #/sobre
   // O foco vai na mesma consulta: no=<id>  u=<id>  anos=<a>..<b>  dom=<id>,<id>
-  var MODOS = ['trilha', 'atlas', 'u', 'brincar', 'casa', 'revisar', 'caderno', 'sobre'];
+  var MODOS = ['trilha', 'atlas', 'u', 'p', 'brincar', 'casa', 'revisar', 'caderno', 'sobre'];
   function lerRota(hash) {
     var t = String(hash == null ? g.location.hash : hash).replace(/^#\/?/, '');
     var i = t.indexOf('?'), cam = i >= 0 ? t.slice(0, i) : t, qs = i >= 0 ? t.slice(i + 1) : '';

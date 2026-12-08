@@ -12,6 +12,9 @@
 //   existe, montam o mesmo a partir das unidades publicadas e da volta 3 de trilha.json. Nenhum texto solto: as únicas
 //   frases próprias são as instruções da tela.
 // Semente reproduzível: s=<texto> no # (a mesma semente dá o mesmo postal, o mesmo par, os mesmos cartões).
+// Com os verbetes (volta 4): o postal e o destino do Me surpreenda preferem pontos que têm página de estudo, e todo
+// cartão de ponto com verbete tem "Estudar"; o Dois mundos sorteia, metade das vezes, dois pontos que uma
+// convergência (molde "convergencia", nó do tipo "tema") liga, e mostra a convergência como ponte.
 // A teia do "Me surpreenda" usa as conexões escritas nos dados; quando elas não bastam, usa também o fato de dois nós
 // estarem na mesma unidade e, por último, o de estarem no mesmo lugar e na mesma época pelas datas do atlas; e diz
 // isso com essas palavras. Nada é inventado como ligação.
@@ -226,8 +229,29 @@
     if (n.lugar && !opcoes.semLugar) c.appendChild(h('p', { class: 'br-no-l fraco pequeno', text: n.lugar }));
     if (n.resumo && !opcoes.semResumo) c.appendChild(h('p', { class: 'br-no-r', text: n.resumo }));
     if (n.estado !== 'aberto' && !opcoes.semSelo) c.appendChild(h('p', { class: 'br-no-e' }, h('span', { class: 'selo baixa', text: 'ainda por abrir' })));
-    if (!opcoes.semAtlas) c.appendChild(h('button', { type: 'button', class: 'br-link', onclick: function () { noAtlas(n.id); } }, 'Ver no atlas ›'));
+    var acoes = h('p', { class: 'br-no-acoes' });
+    if (n.verbete) acoes.appendChild(h('a', { class: 'br-link br-estudar', href: '#/p/' + n.id, 'data-ir': '#/p/' + n.id }, 'Estudar ' + (n.curto || n.titulo) + ' ›'));
+    if (!opcoes.semAtlas) acoes.appendChild(h('button', { type: 'button', class: 'br-link', onclick: function () { noAtlas(n.id); } }, 'Ver no atlas ›'));
+    if (acoes.firstChild) c.appendChild(acoes);
     return c;
+  }
+  // ---------- convergências (o molde que junta povos em torno da mesma pergunta) ----------
+  function ehConvergencia(n) { return !!n && (n.molde === 'convergencia' || n.tipo === 'tema'); }
+  /** os pontos ligados a uma convergência, de fora do continente "mundo" */
+  function vizinhosConv(cv) {
+    var ix = BR.ix, l = [];
+    (ix.adj[cv.id] || []).forEach(function (c) { var o = ix.porId[c.de === cv.id ? c.para : c.de]; if (o && o !== cv && o.continente !== 'mundo' && !ehConvergencia(o) && l.indexOf(o) < 0) l.push(o); });
+    return l;
+  }
+  /** as convergências que ligam a e b (as duas pontas ligadas ao mesmo tema) */
+  function convergenciasDe(a, b) {
+    var ix = BR.ix, out = [];
+    (ix.adj[a.id] || []).forEach(function (c) {
+      var o = ix.porId[c.de === a.id ? c.para : c.de];
+      if (!ehConvergencia(o) || out.indexOf(o) >= 0) return;
+      if ((ix.adj[b.id] || []).some(function (d) { return d.de === o.id || d.para === o.id; })) out.push(o);
+    });
+    return out;
   }
   function peca(el, nome, args, semNavegar) {
     var ctx = { atlas: BR.atlas, conexoes: BR.cx };
@@ -281,15 +305,16 @@
     if (!opcoes.length) opcoes = Object.keys(conts).sort();
     var cont = opcoes.length ? opcoes[Math.floor(rnd() * opcoes.length)] : null;
     // prefere o que começou naquela era (mais "da época") e varia os domínios
+    // e, entre esses, o que tem página de estudo (verbete)
     var cand = embaralha(naEra.filter(function (n) { return n.continente === cont; }), rnd).sort(function (a, b) {
-      var aa = a.inicio >= era.inicio ? 0 : 1, bb = b.inicio >= era.inicio ? 0 : 1;
+      var aa = (a.inicio >= era.inicio ? 0 : 2) + (a.verbete ? 0 : 1), bb = (b.inicio >= era.inicio ? 0 : 2) + (b.verbete ? 0 : 1);
       return aa - bb;
     });
     var escolhidos = [], doms = {};
     cand.forEach(function (n) { if (escolhidos.length < 3 && !doms[n.dominio]) { escolhidos.push(n); doms[n.dominio] = true; } });
     var fora = [];
     if (escolhidos.length < 3) {
-      embaralha(naEra.filter(function (n) { return n.continente !== cont; }), rnd).forEach(function (n) { if (escolhidos.length + fora.length < 3 && !doms[n.dominio]) { fora.push(n); doms[n.dominio] = true; } });
+      embaralha(naEra.filter(function (n) { return n.continente !== cont; }), rnd).sort(function (x, y) { return (x.verbete ? 0 : 1) - (y.verbete ? 0 : 1); }).forEach(function (n) { if (escolhidos.length + fora.length < 3 && !doms[n.dominio]) { fora.push(n); doms[n.dominio] = true; } });
     }
     var todos = escolhidos.concat(fora);
     // a pergunta: uma que os nós tragam, ou uma das dez
@@ -345,6 +370,19 @@
     var ix = BR.ix, s = sementeDe('dois', q), rnd = U.sorteio('dois:' + s);
     var a = ix.porId[q.a], b = ix.porId[q.b];
     var pool = ix.nos.filter(function (n) { return n.continente !== 'mundo'; });
+    // metade das vezes, sem par pedido: dois pontos de continentes diferentes que a mesma convergência liga
+    if (!a && !b) {
+      var convs = ix.nos.filter(function (n) {
+        if (!ehConvergencia(n)) return false;
+        var vz = vizinhosConv(n);
+        return vz.some(function (x) { return vz.some(function (y) { return y.continente !== x.continente; }); });
+      });
+      if (convs.length && rnd() < 0.5) {
+        var cv = convs[Math.floor(rnd() * convs.length)], vz = embaralha(vizinhosConv(cv), rnd);
+        a = vz[0];
+        b = vz.filter(function (y) { return y.continente !== a.continente; })[0] || null;
+      }
+    }
     if (!a) {
       var bons = pool.filter(function (n) { return (n.unidades || []).length || (ix.adj[n.id] || []).length; });
       a = (bons.length ? bons : pool)[Math.floor(rnd() * (bons.length ? bons : pool).length)];
@@ -388,6 +426,14 @@
     // pontes
     var pontes = h('section', { class: 'br-pontes', 'aria-label': 'Pontes' }, h('h2', { class: 'br-h2', text: 'Pontes' }));
     var diretas = (ix.adj[a.id] || []).filter(function (c) { return c.de === b.id || c.para === b.id; });
+    // a convergência que liga os dois: a mesma pergunta respondida por povos diferentes (não quer dizer contato)
+    convergenciasDe(a, b).forEach(function (cv) {
+      pontes.appendChild(h('div', { class: 'br-ponte br-ponte-conv', 'data-dominio': cv.dominio },
+        h('p', { class: 'br-passo-tipo fraco pequeno', text: 'a mesma pergunta, em ' + (cv.curto || cv.titulo) }),
+        cv.resumo ? h('p', { class: 'br-passo-tx', text: cv.resumo }) : null,
+        h('p', { class: 'fraco pequeno', text: 'Uma convergência junta respostas parecidas de povos diferentes. Contato só onde a ligação diz que houve.' }),
+        cv.verbete ? h('a', { class: 'br-link br-estudar', href: '#/p/' + cv.id, 'data-ir': '#/p/' + cv.id }, 'Estudar a convergência ›') : h('button', { type: 'button', class: 'br-link', onclick: function () { noAtlas(cv.id); } }, 'Ver no atlas ›')));
+    });
     diretas.forEach(function (c) {
       var tipo = ix.tipos[c.tipo] || {};
       pontes.appendChild(h('div', { class: 'br-ponte' }, h('p', { class: 'br-passo-tipo fraco pequeno', text: (tipo.nome || c.tipo) }), h('p', { class: 'br-passo-tit', text: c.titulo || '' }), c.texto ? h('p', { class: 'br-passo-tx', text: c.texto }) : null, selos(c.certeza, c.ressalva, c.base), c.fonte && c.fonte.titulo ? U.fonte(c.fonte.titulo, c.fonte.url) : null));
@@ -631,7 +677,7 @@
         alcance.forEach(function (n) { maxS = Math.max(maxS, saltos[n.id]); });
         var alvoS = Math.min(3, maxS);
         alcance = alcance.filter(function (n) { return saltos[n.id] >= alvoS && saltos[n.id] <= Math.max(alvoS, 5); });
-        var nota = function (n) { return Math.abs(U.xTempo(n.inicio) - U.xTempo(aa.inicio)) * 6 + (n.continente !== aa.continente ? 2 : 0) + (n.dominio !== aa.dominio ? 1 : 0); };
+        var nota = function (n) { return Math.abs(U.xTempo(n.inicio) - U.xTempo(aa.inicio)) * 6 + (n.continente !== aa.continente ? 2 : 0) + (n.dominio !== aa.dominio ? 1 : 0) + (n.verbete ? 3 : 0); };
         alcance.sort(function (x, y) { return nota(y) - nota(x) || (x.id < y.id ? -1 : 1); });
         var topo = alcance.slice(0, 8);
         if (maxS < 2 && !a && tentativas < 11) { cam = null; continue; }
@@ -687,7 +733,8 @@
             var id = g && typeof g.fioMeu === 'function' ? g.fioMeu({ de: a.id, para: b.id, texto: 'Pela teia: ' + cam.map(function (x) { return ix.porId[x].titulo; }).join(', ') + '.' }) : null;
             info.textContent = id ? 'Guardado nos seus fios, no Caderno.' : 'Não deu para guardar.';
           } }, 'Guardar este caminho'),
-          h('button', { type: 'button', class: 'bt', onclick: function () { st.i = 0; st.escolha = null; st.acertos = 0; desenhaPasso(); } }, 'Recomeçar'), info));
+          h('button', { type: 'button', class: 'bt', onclick: function () { st.i = 0; st.escolha = null; st.acertos = 0; desenhaPasso(); } }, 'Recomeçar'),
+          b.verbete ? h('a', { class: 'bt', href: '#/p/' + b.id, 'data-ir': '#/p/' + b.id }, 'Estudar ' + (b.curto || b.titulo)) : null, info));
         return;
       }
       var prox = ix.porId[cam[st.i + 1]];

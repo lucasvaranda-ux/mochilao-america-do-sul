@@ -1,7 +1,10 @@
 // Aprendiz: o que fica no aparelho. Único arquivo que mexe no localStorage.
-//   aprendiz_v1        estado: preferências, sessões feitas, cartões, lição de casa, último lugar, minutos por dia
-//   aprendiz_notas_v1  textos: notas por bloco, apostas, respostas, fios da pessoa, escolhas nos brinquedos
-//                      (o lado e as três caixas do Advogado do outro lado)
+//   aprendiz_v1        estado: preferências, sessões feitas, cartões, lição de casa, último lugar, minutos por dia,
+//                      pontos do atlas (pontos: { <id>: { lido_em, secoes } }) e a lista "quero ver depois" (depois: [ids])
+//   aprendiz_notas_v1  textos: notas por bloco (de uma unidade, com u, ou de um ponto, com p), apostas, respostas,
+//                      fios da pessoa, escolhas nos brinquedos (o lado e as três caixas do Advogado do outro lado)
+// Cartões de um verbete ficam em cartoes com a chave "p.<id do cartão>" ("p.v-hecate-c3"); só entram quando a pessoa
+// marca o ponto como lido (marcaLido), na mesma fila e nos mesmos degraus dos cartões das unidades.
 // Tudo o que entra (da carga ou de uma importação) passa por limpaEstado / limpaNotas: datas válidas,
 // degraus de 0 a 6, estados conhecidos, textos com tamanho máximo, chaves próprias (nada de constructor).
 // Estado estragado é descartado sem derrubar a página. Nada sai do aparelho.
@@ -14,7 +17,8 @@
   var ESTADOS_CASA = ['para-ver', 'vendo', 'visto'];
   var TEMAS = ['sistema', 'claro', 'escuro'];
   var MAX_TEXTO = 4000, MAX_NOTAS = 3000, MAX_FIOS = 500, MAX_CARTOES = 6000, MAX_CHAVES = 6000, MAX_ESCOLHAS = 1000;
-  var MAX_PLACAR = 1000000;
+  var MAX_PLACAR = 1000000, MAX_PONTOS = 4000, MAX_DEPOIS = 600, MAX_SECOES = 40;
+  var RE_CARTAO_V = /^v-([a-z0-9][a-z0-9-]*)-c(\d{1,3})$/;
 
   function tem(o, k) { return o != null && Object.prototype.hasOwnProperty.call(o, k); }
   function obj(x) { return x && typeof x === 'object' && !Array.isArray(x) ? x : null; }
@@ -48,6 +52,13 @@
     return t;
   }
   function inteiro(n, a, b) { return typeof n === 'number' && isFinite(n) && Math.round(n) >= a && Math.round(n) <= b ? Math.round(n) : null; }
+  /** o ponto de um cartão de verbete: "p.v-hecate-c3" (ou "v-hecate-c3") -> "hecate"; outra chave -> null */
+  function pontoDoCartao(k) {
+    if (typeof k !== 'string') return null;
+    var id = k.indexOf('p.') === 0 ? k.slice(2) : k;
+    var m = RE_CARTAO_V.exec(id);
+    return m && idOk(m[1]) ? m[1] : null;
+  }
   function rotaOk(t) { return typeof t === 'string' && t.length <= 300 && /^#\/[a-z0-9/?=&.,_%-]*$/i.test(t); }
 
   // ---------- limpeza ----------
@@ -103,9 +114,18 @@
     } else if (o.d > 6) o.d = 6;
     return o;
   }
+  /** um ponto do atlas: { lido_em: momento | null, secoes: [ids das seções abertas] }; sem nada, some */
+  function limpaPonto(p) {
+    p = obj(p);
+    if (!p) return null;
+    var ss = Array.isArray(p.secoes) ? p.secoes.filter(idOk).filter(function (s, i, l) { return l.indexOf(s) === i; }).slice(0, MAX_SECOES) : [];
+    var lido = momentoOk(p.lido_em) ? p.lido_em : null;
+    if (!lido && !ss.length) return null;
+    return { lido_em: lido, secoes: ss };
+  }
   function limpaEstado(x) {
     x = obj(x) || {};
-    var o = { v: 1, inicio: dataOk(x.inicio) ? x.inicio : hoje(), ui: limpaUi(x.ui), feitas: {}, cartoes: {}, casa: {}, ultimo: null, sessoes: [] };
+    var o = { v: 1, inicio: dataOk(x.inicio) ? x.inicio : hoje(), ui: limpaUi(x.ui), feitas: {}, cartoes: {}, casa: {}, ultimo: null, sessoes: [], pontos: {}, depois: [] };
     var f = obj(x.feitas);
     if (f) Object.keys(f).slice(0, 1000).forEach(function (u) {
       if (!idOk(u)) return;
@@ -119,7 +139,9 @@
     if (c) Object.keys(c).forEach(function (k) {
       if (nc >= MAX_CARTOES || !chaveOk(k)) return;
       var l = limpaCartao(c[k]);
-      if (l) { o.cartoes[k] = l; nc++; }
+      if (!l) return;
+      if (k.indexOf('p.') === 0 && !pontoDoCartao(k)) return;   // "p." só para cartão de verbete (v-<ponto>-c<n>)
+      o.cartoes[k] = l; nc++;
     });
     var cs = obj(x.casa);
     if (cs) Object.keys(cs).slice(0, 2000).forEach(function (k) {
@@ -142,6 +164,13 @@
       });
       o.sessoes = Object.keys(porDia).sort().slice(-1500).map(function (d) { return [d, porDia[d]]; });
     }
+    var ps = obj(x.pontos), np = 0;
+    if (ps) Object.keys(ps).forEach(function (k) {
+      if (np >= MAX_PONTOS || !idOk(k)) return;
+      var l = limpaPonto(ps[k]);
+      if (l) { o.pontos[k] = l; np++; }
+    });
+    if (Array.isArray(x.depois)) o.depois = x.depois.filter(idOk).filter(function (d, i, l) { return l.indexOf(d) === i; }).slice(0, MAX_DEPOIS);
     return o;
   }
   function limpaRegistro(r, max) {
@@ -159,11 +188,13 @@
       if (o.notas.length >= MAX_NOTAS) return;
       n = obj(n);
       if (!n || typeof n.id !== 'string' || !/^[a-z0-9][a-z0-9-]{0,48}$/.test(n.id) || !seguro(n.id) || tem(vistos, n.id)) return;
-      if (!idOk(n.u) || typeof n.bloco !== 'string' || !/^[a-z0-9][a-z0-9.-]{0,63}$/.test(n.bloco)) return;
+      // a nota é de uma unidade (u) ou de um ponto do atlas (p, o verbete); nunca dos dois
+      var deU = idOk(n.u), deP = !deU && idOk(n.p);
+      if ((!deU && !deP) || typeof n.bloco !== 'string' || !/^[a-z0-9][a-z0-9.-]{0,63}$/.test(n.bloco)) return;
       var t = texto(n.texto);
       if (t == null || !t.trim()) return;
       vistos[n.id] = 1;
-      var l = { id: n.id, u: n.u, bloco: n.bloco, texto: t, em: momentoOk(n.em) ? n.em : hoje() };
+      var l = deU ? { id: n.id, u: n.u, bloco: n.bloco, texto: t, em: momentoOk(n.em) ? n.em : hoje() } : { id: n.id, p: n.p, bloco: n.bloco, texto: t, em: momentoOk(n.em) ? n.em : hoje() };
       if (typeof n.trecho === 'string' && n.trecho.length <= 300) l.trecho = texto(n.trecho, 300);
       o.notas.push(l);
     });
@@ -223,6 +254,14 @@
     var dias = {};
     a.sessoes.concat(b.sessoes).forEach(function (s) { dias[s[0]] = Math.max(dias[s[0]] || 0, s[1]); });
     o.sessoes = Object.keys(dias).sort().map(function (d) { return [d, dias[d]]; });
+    // pontos: as seções somam; a data de leitura que fica é a mais recente
+    Object.keys(b.pontos).forEach(function (k) {
+      var x = o.pontos[k], y = b.pontos[k];
+      if (!x) { o.pontos[k] = y; return; }
+      y.secoes.forEach(function (s) { if (x.secoes.indexOf(s) < 0) x.secoes.push(s); });
+      if ((y.lido_em || '') > (x.lido_em || '')) x.lido_em = y.lido_em;
+    });
+    b.depois.forEach(function (d) { if (o.depois.indexOf(d) < 0) o.depois.push(d); });
     return limpaEstado(o);
   }
   /** junta dois cadernos: nota não se apaga; em cada resposta fica a mais recente */
@@ -248,19 +287,21 @@
     arq = obj(arq);
     if (!arq) return { ok: false, erro: 'O arquivo não é um backup do Aprendiz.' };
     if (arq.app != null && arq.app !== 'aprendiz') return { ok: false, erro: 'O arquivo é de outro aplicativo.' };
-    var est = obj(arq.estado) || (tem(arq, 'cartoes') || tem(arq, 'feitas') ? arq : null);
+    var est = obj(arq.estado) || (tem(arq, 'cartoes') || tem(arq, 'feitas') || tem(arq, 'pontos') ? arq : null);
     var nts = obj(arq.notas) ? arq.notas : (Array.isArray(arq.notas) || tem(arq, 'respostas') || tem(arq, 'apostas') || tem(arq, 'fios_meus')
       ? { notas: Array.isArray(arq.notas) ? arq.notas : [], apostas: arq.apostas, respostas: arq.respostas, fios_meus: arq.fios_meus, escolhas: arq.escolhas } : null);
     if (!est && !nts) return { ok: false, erro: 'Não achei nada do Aprendiz neste arquivo.' };
     var e = limpaEstado(est || {}), n = limpaNotas(nts || {});
-    var sessoes = 0;
+    var sessoes = 0, lidos = 0;
     Object.keys(e.feitas).forEach(function (u) { sessoes += e.feitas[u].sessoes.length; });
+    Object.keys(e.pontos).forEach(function (p) { if (e.pontos[p].lido_em) lidos++; });
     return {
       ok: true, estado: e, notas: n,
       resumo: {
         unidades: Object.keys(e.feitas).length, sessoes: sessoes, cartoes: Object.keys(e.cartoes).length,
         notas: n.notas.length, apostas: Object.keys(n.apostas).length, respostas: Object.keys(n.respostas).length,
         fios: n.fios_meus.length, casa: Object.keys(e.casa).length, escolhas: Object.keys(n.escolhas).length,
+        pontos: lidos, depois: e.depois.length,
         exportado_em: momentoOk(arq.exportado_em) ? arq.exportado_em : null
       }
     };
@@ -352,20 +393,29 @@
         salvaN('aposta');
         return true;
       },
-      /** notas: notas() todas; notas({ u, bloco }) filtradas (mais novas por último) */
+      /** notas: notas() todas; notas({ u, bloco }) ou notas({ p, bloco }) filtradas (mais novas por último).
+          notas({ p: true }) = todas as de pontos; notas({ u: true }) = todas as de unidades. */
       notas: function (f) {
         f = f || {};
-        return N.notas.filter(function (n) { return (!f.u || n.u === f.u) && (!f.bloco || n.bloco === f.bloco); }).map(copia);
+        return N.notas.filter(function (n) {
+          return (!f.u || (f.u === true ? !!n.u : n.u === f.u)) && (!f.p || (f.p === true ? !!n.p : n.p === f.p)) && (!f.bloco || n.bloco === f.bloco);
+        }).map(copia);
       },
-      /** grava uma nota { id?, u, bloco, texto }; sem id cria. Texto vazio apaga. Devolve o id. */
+      /** grava uma nota { id?, u, bloco, texto } (unidade) ou { id?, p, bloco, texto } (ponto do atlas); sem id cria.
+          Texto vazio apaga. Devolve o id. */
       nota: function (n) {
         n = obj(n);
-        if (!n || !idOk(n.u) || typeof n.bloco !== 'string' || !/^[a-z0-9][a-z0-9.-]{0,63}$/.test(n.bloco)) return null;
+        var deU = !!(n && idOk(n.u)), deP = !!(n && !deU && idOk(n.p));
+        if (!n || (!deU && !deP) || typeof n.bloco !== 'string' || !/^[a-z0-9][a-z0-9.-]{0,63}$/.test(n.bloco)) return null;
         var t = texto(n.texto), i = -1;
         if (n.id) N.notas.forEach(function (x, j) { if (x.id === n.id) i = j; });
         if (t == null || !t.trim()) { if (i >= 0) N.notas.splice(i, 1); salvaN('nota'); return null; }
         if (i >= 0) { N.notas[i].texto = t; N.notas[i].em = agora(); }
-        else { if (N.notas.length >= MAX_NOTAS) return null; N.notas.push({ id: novoId('n'), u: n.u, bloco: n.bloco, texto: t, em: agora() }); i = N.notas.length - 1; }
+        else {
+          if (N.notas.length >= MAX_NOTAS) return null;
+          N.notas.push(deU ? { id: novoId('n'), u: n.u, bloco: n.bloco, texto: t, em: agora() } : { id: novoId('n'), p: n.p, bloco: n.bloco, texto: t, em: agora() });
+          i = N.notas.length - 1;
+        }
         salvaN('nota');
         return N.notas[i].id;
       },
@@ -434,6 +484,72 @@
         if (n) salva('cartoes');
         return n;
       },
+      // ---------- pontos do atlas (o verbete) ----------
+      /** { <id>: { lido_em, secoes } } (cópia) */
+      pontos: function () { return copia(E.pontos); },
+      /** um ponto: { lido_em, secoes } ou null */
+      ponto: function (id) { return idOk(id) && tem(E.pontos, id) ? copia(E.pontos[id]) : null; },
+      /** o ponto foi marcado como lido? devolve a data (momento) ou null */
+      lido: function (id) { return idOk(id) && tem(E.pontos, id) ? E.pontos[id].lido_em : null; },
+      /** a pessoa abriu uma seção do verbete (não marca como lido; só lembra por onde passou) */
+      vistaSecao: function (id, secao) {
+        if (!idOk(id) || !idOk(secao)) return false;
+        var p = E.pontos[id];
+        if (p && p.secoes.indexOf(secao) >= 0) return true;
+        if (!p) { if (Object.keys(E.pontos).length >= MAX_PONTOS) return false; p = E.pontos[id] = { lido_em: null, secoes: [] }; }
+        if (p.secoes.length >= MAX_SECOES) return false;
+        p.secoes.push(secao);
+        salva('pontos');
+        return true;
+      },
+      /** marca (lido !== false) ou desmarca o ponto como lido. Marcar põe os cartões do verbete na revisão:
+          opcoes = { cartoes: [ids "v-<id>-c<n>" ou { id }], R: APRENDIZ.revisao, dia }. Desmarcar tira os cartões dele.
+          Devolve { ok, entraram, sairam }. */
+      marcaLido: function (id, lido, opcoes) {
+        if (!idOk(id)) return { ok: false, entraram: 0, sairam: 0 };
+        opcoes = obj(opcoes) || {};
+        var res = { ok: true, entraram: 0, sairam: 0 };
+        if (lido === false) {
+          if (tem(E.pontos, id)) { E.pontos[id].lido_em = null; if (!E.pontos[id].secoes.length) delete E.pontos[id]; }
+          Object.keys(E.cartoes).forEach(function (k) { if (k.indexOf('p.') === 0 && pontoDoCartao(k) === id) { delete E.cartoes[k]; res.sairam++; } });
+          salva('pontos');
+          if (res.sairam) salva('cartoes');
+          return res;
+        }
+        if (!tem(E.pontos, id)) { if (Object.keys(E.pontos).length >= MAX_PONTOS) return { ok: false, entraram: 0, sairam: 0 }; E.pontos[id] = { lido_em: null, secoes: [] }; }
+        E.pontos[id].lido_em = agora();
+        var R = opcoes.R, dia = dataOk(opcoes.dia) ? opcoes.dia : hoje();
+        if (R && typeof R.novo === 'function' && Array.isArray(opcoes.cartoes)) opcoes.cartoes.forEach(function (c) {
+          try {
+            var cid = typeof c === 'string' ? c : (c && c.id);
+            if (pontoDoCartao(cid) !== id) return;
+            var k = 'p.' + cid;
+            if (!chaveOk(k) || tem(E.cartoes, k) || Object.keys(E.cartoes).length >= MAX_CARTOES) return;
+            var l = limpaCartao(R.novo(dia, null));
+            if (l) { E.cartoes[k] = l; res.entraram++; }
+          } catch (e) { /* um cartão estragado não segura os outros */ }
+        });
+        // quem marca como lido tira o ponto do "quero ver depois"
+        var i = E.depois.indexOf(id);
+        if (i >= 0) E.depois.splice(i, 1);
+        salva('pontos');
+        if (res.entraram) salva('cartoes');
+        return res;
+      },
+      /** "quero ver depois": depois(id) lê (true/false); depois(id, true/false) grava. A lista fica na ordem em que entrou. */
+      depois: function (id, v) {
+        if (!idOk(id)) return arguments.length < 2 ? false : false;
+        var i = E.depois.indexOf(id);
+        if (arguments.length < 2) return i >= 0;
+        if (v === false || v === null) { if (i < 0) return true; E.depois.splice(i, 1); }
+        else { if (i >= 0) return true; if (E.depois.length >= MAX_DEPOIS) return false; E.depois.push(id); }
+        salva('depois');
+        return true;
+      },
+      depoisTudo: function () { return E.depois.slice(); },
+      /** a chave de revisão de um cartão de verbete ("v-hecate-c3" -> "p.v-hecate-c3") e o ponto de uma chave */
+      chaveCartaoPonto: function (cid) { return pontoDoCartao(cid) ? 'p.' + cid : null; },
+      pontoDoCartao: pontoDoCartao,
       /** lição de casa: casa(id) lê ('para-ver' | 'vendo' | 'visto' | null); casa(id, estado) grava (null apaga) */
       casa: function (id, v) {
         if (!idOk(id)) return null;
@@ -506,7 +622,7 @@
     return G;
   }
 
-  var puro = { cria: cria, limpaEstado: limpaEstado, limpaNotas: limpaNotas, junta: junta, juntaNotas: juntaNotas, analisa: analisa, chaveOk: chaveOk, dataOk: dataOk, CHAVE: CHAVE, CHAVE_NOTAS: CHAVE_NOTAS };
+  var puro = { cria: cria, limpaEstado: limpaEstado, limpaNotas: limpaNotas, junta: junta, juntaNotas: juntaNotas, analisa: analisa, chaveOk: chaveOk, dataOk: dataOk, pontoDoCartao: pontoDoCartao, CHAVE: CHAVE, CHAVE_NOTAS: CHAVE_NOTAS };
   if (typeof module === 'object' && module && module.exports) module.exports = puro;
   if (g && g.APRENDIZ) {
     var arm = null;

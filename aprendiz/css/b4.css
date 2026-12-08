@@ -1,0 +1,74 @@
+/* Aprendiz, volta 4 (verbetes), frente B: a casca da entrada livre.
+   A busca (tipo e tamanho do verbete em cada resultado, as sugestões com a caixa vazia), a reserva do ponto quando
+   o modo "ponto" não carrega (.pr-), "Ou entre por onde quiser" no Hoje da Trilha (.tr-livre), Caderno › Pontos
+   (.cd-pt), e no Brincar o "Estudar" dos cartões e a ponte da convergência (.br-estudar, .br-ponte-conv).
+   Vem depois de aprendiz.css, css/b.css, c.css e b3.css. Cores só dos tokens (--fundo --s1 --s2 --tinta --tinta2
+   --linha --acento e --d-<domínio>, que chega por data-dominio) e misturas deles; nenhuma cor nova. O glifo vai
+   sempre junto da cor; o tamanho do verbete vai em palavra ("completo", "curto"), não só no traço do selo. */
+
+/* ---------- busca ---------- */
+.busca-k { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; text-align: right; }
+.busca-tam { display: inline-flex; align-items: center; padding: 0 7px; border-radius: 999px; border: 1px solid var(--linha); font-size: 11px; font-weight: 600; line-height: 1.6; white-space: nowrap; color: var(--tinta); }
+.busca-tam.completo { border-color: var(--acento); }
+.busca-tam.curto { border-style: dashed; }
+.busca-dica { margin: 0; padding: 8px 10px 6px; font-size: 13px; color: var(--tinta2); }
+.busca-sug .busca-k-ic { width: 18px; margin-top: 1px; text-align: center; color: var(--tinta2); font-size: 14px; }
+.busca-sug .busca-op-tit { font-family: var(--serifa); font-weight: 600; }
+.busca-res { overscroll-behavior: contain; }
+@media (max-width: 899px) {
+  .busca-op-s { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .busca-k { max-width: 40%; }
+}
+
+/* ---------- o ponto, quando a página de estudo não carrega ---------- */
+.pr-reserva { padding: 20px var(--gut) 32px; }
+.pr-reserva .k { display: flex; align-items: center; gap: 6px; }
+.pr-reserva .k .glifo { fill: var(--acento); }
+.pr-reserva h1 { margin: 4px 0 6px; }
+.pr-reserva-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+@media (min-width: 900px) { .pr-reserva { padding: 28px 32px 40px; } }
+
+/* ---------- Trilha › Hoje: ou entre por onde quiser ---------- */
+.tr-livre { display: grid; gap: 8px; }
+.tr-livre > .k { margin: 0; }
+.tr-livre-busca {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: var(--toque); padding: 0 14px; text-align: left;
+  border-radius: 999px; border: 1px solid var(--linha); background: var(--s1); color: var(--tinta2); font: inherit; font-size: 14px; cursor: text;
+}
+.tr-livre-busca:hover { border-color: var(--tinta2); }
+.tr-livre-ic { flex: none; width: 18px; height: 18px; color: var(--tinta2); }
+.tr-livre-l { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; grid-template-columns: minmax(0, 1fr); }
+.tr-livre-p {
+  display: flex; align-items: flex-start; gap: 10px; min-height: var(--toque); padding: 10px 12px; text-decoration: none; color: inherit;
+  border-radius: 12px; background: var(--s1); border: 1px solid var(--linha); border-left: 4px solid var(--acento);
+}
+.tr-livre-p:hover { background: var(--s2); }
+.tr-livre-p .glifo { flex: none; margin-top: 3px; fill: var(--acento); }
+.tr-livre-t { display: flex; flex-direction: column; min-width: 0; }
+.tr-livre-t strong { font-family: var(--serifa); font-size: 17px; font-weight: 600; line-height: 1.2; }
+.tr-livre > .pequeno { margin: 0; }
+/* no celular (Hoje em cima), os três pontos lado a lado quando cabem */
+@media (min-width: 560px) and (max-width: 899px) { .tr-livre-l { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- Revisar: o contexto do cartão de um verbete ---------- */
+.rv-ctx-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; margin: 8px 0 0; }
+
+/* ---------- Caderno › Pontos ---------- */
+.cd-pts { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); margin-bottom: 20px; }
+.cd-pt-t { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin: 0; font-weight: 600; }
+.cd-pt-t .glifo { align-self: center; fill: var(--acento); }
+.cd-pt-t a, .cd-pt-t .link-bt { font-family: var(--serifa); font-size: 17px; }
+.cd-pt-l .cd-nota { border-left: 3px solid var(--acento); }
+.cd-pt-l .cd-nota > p + p { margin-top: 4px; }
+.cd-pt-cab { margin: 18px 0 10px; }
+.cd-pt-notas > .cd-u:first-of-type .cd-pt-cab { margin-top: 8px; }
+@media (min-width: 1100px) {
+  .cd-pts { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  html.com-painel .cd-pts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 1600px) { .cd-pts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- Brincar: estudar o ponto, a ponte da convergência ---------- */
+.br-no-acoes { display: flex; flex-wrap: wrap; gap: 2px 16px; margin: 4px 0 0; }
+.br-estudar { text-decoration-thickness: 2px; text-decoration-color: var(--acento); }
+.br-ponte-conv { border-left: 3px solid var(--acento); padding-left: 12px; }

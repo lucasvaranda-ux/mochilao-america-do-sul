@@ -4,8 +4,12 @@
 //   Fios: a constelação (x = tempo, y = raia do domínio, calculados pelo robô); tocar num nó puxa o fio dele.
 // No computador os três aparecem juntos, com o detalhe ao lado; passar o mouse num nó acende o mesmo nó nos outros.
 // No celular, um segmentado Tempo · Mapa · Fios (o Tempo vira uma lista que desce no tempo).
-// Rota: #/atlas?v=tres|tempo|mapa|fios&fio=<id de fio pronto> e o foco (no, u, anos, dom). Este modo nunca escreve
-// no # direto: muda o foco com APRENDIZ.focar e a tela com APRENDIZ.ir.
+// Estante (#/atlas?v=estante): o índice de tudo o que está aberto, por tipo, continente ou era, em colunas no computador,
+// com filtros (só histórias, só deuses, só o que tem página completa, o que ainda não li); cada item abre a página do ponto.
+// Filtro por tipo (tp=deus,historia...) e "só os principais" (pr=1|0; ligado por padrão quando o atlas tem muitos pontos:
+// ficam os de página completa e os que a trilha usa, mais o ponto em foco, o fio e a unidade em destaque).
+// Rota: #/atlas?v=tres|tempo|mapa|fios|estante&fio=<id de fio pronto>&tp=&pr=&ef=&ep= e o foco (no, u, anos, dom).
+// Este modo nunca escreve no # direto: muda o foco com APRENDIZ.focar e a tela com APRENDIZ.ir.
 // Peças usadas (carregadas sob demanda): mapa-mundo, rede, linha-local. Cada vista tem um gêmeo em texto.
 (function () {
   'use strict';
@@ -13,7 +17,11 @@
   var A = window.APRENDIZ, U = A.util, h = U.h;
   var EX = (function () { try { return /[?&]exemplo=1(&|$)/.test(window.location.search); } catch (e) { return false; } })();
   var VISTAS = ['tempo', 'mapa', 'fios'];
-  var NOME_VISTA = { tres: 'Os três', tempo: 'Tempo', mapa: 'Mapa', fios: 'Fios' };
+  var NOME_VISTA = { tres: 'Os três', tempo: 'Tempo', mapa: 'Mapa', fios: 'Fios', estante: 'Estante' };
+  // as prateleiras (os moldes do verbete), com o nome curto do filtro
+  var TP_CURTO = { cosmovisao: 'Cosmovisões', deus: 'Deuses', historia: 'Histórias', episodio: 'Episódios', pessoa: 'Pessoas', povo: 'Povos', convergencia: 'Temas' };
+  var MUITOS = 600;     // a partir daqui, "só os principais" nasce ligado
+  var Q_FICA = ['tp', 'pr', 'ef', 'ep'];   // o que a troca de vista não apaga do #
   var RECORTES = [['mundo', 'Mundo'], ['mediterraneo', 'Mediterrâneo'], ['crescente', 'Crescente fértil'], ['ganges', 'Ganges'], ['china', 'China'], ['atlantico', 'Atlântico'], ['brasil', 'Brasil']];
   var CURTO = { fe: 'Fé', filosofia: 'Filosofia', arte: 'Arte', historia: 'História', letras: 'Letras', terra: 'Terra', lente: 'Lentes' };
   var ST = null;
@@ -32,11 +40,23 @@
   }
   function G() { return A.guarda || null; }
   function ui(k, v) { try { var g = G(); if (!g || typeof g.ui !== 'function') return undefined; return arguments.length > 1 ? g.ui(k, v) : g.ui(k); } catch (e) { return undefined; } }
-  function vaiPara(q) { A.ir(A.montaRota({ modo: 'atlas', partes: [], q: q }, A.foco)); }
+  function vaiPara(q) {
+    var r = (ST && ST.rota && ST.rota.q) || {}, o = {};
+    Q_FICA.forEach(function (k) { if (r[k] != null && r[k] !== '' && !Object.prototype.hasOwnProperty.call(q, k)) o[k] = r[k]; });
+    Object.keys(q).forEach(function (k) { if (q[k] != null && q[k] !== '') o[k] = q[k]; });
+    A.ir(A.montaRota({ modo: 'atlas', partes: [], q: o }, A.foco));
+  }
+  function vaiPonto(id) { if (U.idOk(id)) A.ir({ modo: 'p', partes: [id], q: {} }); }
   function vaiBrincar(q) { A.ir(A.montaRota({ modo: 'brincar', partes: [], q: q }, A.foco)); }
+
+  // o estilo da Estante e dos filtros novos (css/c4.css), se a casca ainda não o ligou
+  function garanteCss() {
+    try { if (!document.querySelector('link[href$="/css/c4.css"]')) document.head.appendChild(h('link', { rel: 'stylesheet', href: A.raiz + 'css/c4.css' })); } catch (e) { /* segue sem */ }
+  }
 
   APRENDIZ.modo('atlas', {
     montar: function (el, ctx) {
+      garanteCss();
       if (ST) pausa();
       ST = { el: el, rota: ctx && ctx.rota ? ctx.rota : { modo: 'atlas', partes: [], q: {} }, ctrls: {}, montando: {}, ativo: true };
       carrega(ctx && ctx.atlas);
@@ -105,10 +125,47 @@
     if (!n || !A.domLigado(n.dominio)) return 0;
     if (!A.noRecorte(n.inicio, n.fim)) return 0;
     var f = ST.fio;
-    if (f) return f.passos.some(function (p) { return p.no === n.id; }) ? 3 : 1;
+    if (f) return ST.noFio[n.id] ? 3 : (filtrado(n) ? 0 : 1);
     var u = A.foco.unidade;
-    if (u && ST.ix.uni[u]) return (n.unidades || []).indexOf(u) >= 0 ? 3 : 1;
-    return 2;
+    if (u && ST.ix.uni[u]) return (n.unidades || []).indexOf(u) >= 0 ? 3 : (filtrado(n) ? 0 : 1);
+    return filtrado(n) ? 0 : 2;
+  }
+  /** a prateleira de um ponto: o molde do verbete ou, sem verbete, o do tipo */
+  function prateleira(n) { return n.molde || (ST.atlas.molde_do_tipo && ST.atlas.molde_do_tipo[n.tipo]) || null; }
+  /** principal: tem página de estudo completa ou uma unidade da trilha passa por ele */
+  function principal(n) { return n.verbete === 'completo' || !!(n.unidades && n.unidades.length); }
+  /** escondido pelos filtros de tipo e de "só os principais"? (o ponto em foco nunca some) */
+  function filtrado(n) {
+    if (n.id === A.foco.no) return false;
+    if (ST.tps && !ST.tps[prateleira(n)]) return true;
+    if (ST.principais && !principal(n)) return true;
+    return false;
+  }
+  function leFiltros() {
+    var q = (ST.rota && ST.rota.q) || {}, ms = ST.atlas.moldes || {};
+    var tps = String(q.tp || '').split(',').filter(function (t) { return Object.prototype.hasOwnProperty.call(ms, t); });
+    ST.tps = null;
+    if (tps.length && tps.length < Object.keys(ms).length) { ST.tps = {}; tps.forEach(function (t) { ST.tps[t] = true; }); }
+    ST.principais = q.pr === '1' ? true : q.pr === '0' ? false : ST.atlas.nos.length > MUITOS;
+    ST.noFio = {};
+    if (ST.fio) ST.fio.passos.forEach(function (p) { if (p && p.no) ST.noFio[p.no] = true; });
+  }
+  function trocaTipo(t) {
+    var ms = Object.keys(ST.atlas.moldes || {});
+    var on = ST.tps ? Object.keys(ST.tps) : [];
+    if (t === null) on = [];
+    else { var i = on.indexOf(t); if (i >= 0) on.splice(i, 1); else on.push(t); }
+    on = ms.filter(function (m) { return on.indexOf(m) >= 0; });
+    var q = { v: ST.v, tp: on.length && on.length < ms.length ? on.join(',') : null };
+    if (ST.fio) q.fio = ST.fio.id;
+    vaiPara(q);
+    U.anuncia(on.length && on.length < ms.length ? 'Só: ' + on.map(function (m) { return TP_CURTO[m] || m; }).join(', ') : 'Todos os tipos');
+  }
+  function trocaPrincipais() {
+    var q = { v: ST.v, pr: ST.principais ? '0' : '1' };
+    if (ST.fio) q.fio = ST.fio.id;
+    vaiPara(q);
+    U.anuncia(ST.principais ? 'Mostrando todos os pontos' : 'Só os principais: os de página completa e os da trilha');
   }
 
   // ---------- esqueleto da tela ----------
@@ -125,7 +182,7 @@
 
     // barra de ferramentas
     var seg = h('div', { class: 'at-seg', role: 'group', 'aria-label': 'Vista' });
-    ['tres', 'tempo', 'mapa', 'fios'].forEach(function (v) {
+    ['tres', 'tempo', 'mapa', 'fios', 'estante'].forEach(function (v) {
       seg.appendChild(h('button', { type: 'button', class: 'at-seg-b', 'data-v': v, 'aria-pressed': 'false', onclick: function () { trocaVista(v); } }, NOME_VISTA[v]));
     });
     var doms = h('div', { class: 'at-doms', role: 'group', 'aria-label': 'Domínios' });
@@ -137,7 +194,16 @@
     var fiosBt = h('button', { type: 'button', class: 'bt at-fios-bt', 'aria-haspopup': 'true', 'aria-expanded': 'false', onclick: function () { abreFios(this); } }, 'Fios prontos');
     var conta = h('p', { class: 'at-conta fraco pequeno', 'aria-live': 'off' });
     var legenda = legendaEl();
-    var barra = h('div', { class: 'at-barra' }, h('div', { class: 'at-barra-l' }, doms), h('div', { class: 'at-barra-r' }, uniChip, fiosBt, legenda), conta);
+    var tps = h('div', { class: 'at-tps', role: 'group', 'aria-label': 'Tipos de ponto' });
+    var ms = atlas.moldes || {};
+    if (Object.keys(ms).length) {
+      tps.appendChild(h('button', { type: 'button', class: 'chip at-tp-todos', 'aria-pressed': 'true', onclick: function () { trocaTipo(null); } }, 'Todos os tipos'));
+      Object.keys(ms).forEach(function (m) {
+        tps.appendChild(h('button', { type: 'button', class: 'chip at-tp', 'data-tp': m, 'aria-pressed': 'false', title: ms[m].prateleira || ms[m].nome, onclick: function () { trocaTipo(m); } }, TP_CURTO[m] || ms[m].prateleira || m));
+      });
+      tps.appendChild(h('button', { type: 'button', class: 'chip at-tp-pri', 'aria-pressed': 'false', title: 'Os pontos de página completa e os que a trilha usa', onclick: function () { trocaPrincipais(); } }, 'Só os principais'));
+    }
+    var barra = h('div', { class: 'at-barra' }, h('div', { class: 'at-barra-l' }, doms), h('div', { class: 'at-barra-r' }, uniChip, fiosBt, legenda), tps.firstChild ? tps : null, conta);
     raiz.appendChild(seg);
     raiz.appendChild(barra);
 
@@ -160,10 +226,11 @@
     pTempo.corpo.appendChild(ST.tempoLista);
     pTempo.sec.appendChild(ST.tempoGemeo);
     var det = h('aside', { class: 'at-det', 'aria-label': 'Detalhe', tabindex: '-1' });
-    var grade = h('div', { class: 'at-grade' }, pMapa.sec, pFios.sec, pTempo.sec, det);
+    ST.est = h('section', { class: 'at-est', 'aria-label': 'Estante: tudo o que está aberto' });
+    var grade = h('div', { class: 'at-grade' }, pMapa.sec, pFios.sec, pTempo.sec, det, ST.est);
     raiz.appendChild(grade);
     el.appendChild(raiz);
-    ST.raiz = raiz; ST.seg = seg; ST.doms = doms; ST.uniChip = uniChip; ST.fiosBt = fiosBt; ST.conta = conta; ST.det = det;
+    ST.raiz = raiz; ST.seg = seg; ST.doms = doms; ST.tpsEl = tps; ST.uniChip = uniChip; ST.fiosBt = fiosBt; ST.conta = conta; ST.det = det;
     ST.p = { mapa: pMapa, fios: pFios, tempo: pTempo };
 
     // altura dos quadros: redesenha quando muda
@@ -225,11 +292,13 @@
     var q = (ST.rota && ST.rota.q) || {};
     var v = q.v;
     if (ST.lay === 'um') {
-      if (VISTAS.indexOf(v) < 0) { var u = ui('atlas'); v = VISTAS.indexOf(u) >= 0 ? u : 'mapa'; }
-    } else if (v !== 'tres' && VISTAS.indexOf(v) < 0) v = 'tres';
+      if (VISTAS.indexOf(v) < 0 && v !== 'estante') { var u = ui('atlas'); v = VISTAS.indexOf(u) >= 0 || u === 'estante' ? u : 'mapa'; }
+    } else if (v !== 'tres' && v !== 'estante' && VISTAS.indexOf(v) < 0) v = 'tres';
     ST.v = v;
     ST.fio = fioAtual();
+    leFiltros();
     ST.raiz.setAttribute('data-v', v);
+    if (v === 'estante') pintaEstante();
     Array.prototype.forEach.call(ST.seg.children, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-v') === v ? 'true' : 'false'); });
     garanteVistas();
     Object.keys(ST.ctrls).forEach(function (k) { var c = ST.ctrls[k]; if (c && c.fio) c.fio(ST.fio ? ST.fio.id : null); });
@@ -237,6 +306,7 @@
   }
   function trocaVista(v) {
     if (ST.lay === 'um' && v !== 'tres') ui('atlas', v);
+    if (v === 'estante') { vaiPara({ v: v }); return; }
     var q = { v: v };
     if (ST.fio) q.fio = ST.fio.id;
     vaiPara(q);
@@ -325,6 +395,10 @@
     if (d && d.foco && d.foco.no && (!d.antes || d.antes.no !== d.foco.no) && ST.ctrls.mapa && ST.ctrls.mapa.mostra) { try { ST.ctrls.mapa.mostra(d.foco.no); } catch (e) { /* segue */ } }
     agenda();
   }
+  function aoGuarda(ev) {
+    var o = ev && ev.detail && ev.detail.o_que;
+    if (ST && ST.pronto && ST.v === 'estante' && (!o || /pontos|depois|importa|apaga/.test(o))) try { pintaColunas(); } catch (e) { /* segue */ }
+  }
   var quadro = 0;
   function agenda() { if (quadro) return; quadro = requestAnimationFrame(function () { quadro = 0; pintaTudo(); }); }
   /** as rotas animadas do mapa param quando o atlas sai da tela e voltam quando ele volta */
@@ -335,6 +409,7 @@
     if (!ST) return;
     ST.ativo = true;
     window.addEventListener('aprendiz:foco', aoFoco);
+    window.addEventListener('aprendiz:guarda', aoGuarda);
     animacoes('play');
     // o foco pode ter mudado com o atlas fora da tela (o "Ver no atlas" de uma cena): o mapa vai até o nó
     requestAnimationFrame(function () { try { if (ST && ST.ctrls.mapa && ST.ctrls.mapa.mostra && A.foco.no) ST.ctrls.mapa.mostra(A.foco.no); } catch (e) { /* segue */ } });
@@ -343,6 +418,7 @@
     if (!ST) return;
     ST.ativo = false;
     window.removeEventListener('aprendiz:foco', aoFoco);
+    window.removeEventListener('aprendiz:guarda', aoGuarda);
     animacoes('pause');
   }
 
@@ -383,10 +459,13 @@
       if (u) { U.limpa(ST.uniChip); ST.uniChip.appendChild(document.createTextNode('Unidade: ' + (u.curto || u.titulo) + ' ')); ST.uniChip.appendChild(h('span', { 'aria-hidden': 'true', text: '×' })); ST.uniChip.setAttribute('aria-label', 'Tirar o destaque da unidade ' + u.titulo); }
       ST.fiosBt.textContent = 'Fios prontos' + (ST.ix.fios.length ? ' (' + ST.ix.fios.length + ')' : '');
       ST.fiosBt.disabled = !ST.ix.fios.length;
-      var vis = ST.atlas.nos.filter(function (n) { return estadoNo(n) > 0; });
+      var est = {}, vis = ST.atlas.nos.filter(function (n) { var e = estadoNo(n); est[n.id] = e; return e > 0; });
       var ab = vis.filter(function (n) { return n.estado === 'aberto'; }).length;
-      var ligs = ST.ix.conexoes.filter(function (c) { return estadoNo(ST.ix.porId[c.de]) > 0 && estadoNo(ST.ix.porId[c.para]) > 0; }).length;
-      ST.conta.textContent = vis.length + (vis.length === 1 ? ' nó' : ' nós') + (f.anos ? ' entre ' + U.ano(f.anos[0]) + ' e ' + (f.anos[1] >= U.HOJE ? 'hoje' : U.ano(f.anos[1])) : '') + ' · ' + (ab ? ab + (ab === 1 ? ' aberto' : ' abertos') : 'nenhum aberto ainda') + ' · ' + ligs + (ligs === 1 ? ' ligação' : ' ligações');
+      var ligs = ST.ix.conexoes.filter(function (c) { return est[c.de] > 0 && est[c.para] > 0; }).length;
+      Array.prototype.forEach.call(ST.tpsEl.querySelectorAll('.at-tp'), function (b) { b.setAttribute('aria-pressed', ST.tps && ST.tps[b.getAttribute('data-tp')] ? 'true' : 'false'); });
+      var tt = ST.tpsEl.querySelector('.at-tp-todos'); if (tt) tt.setAttribute('aria-pressed', ST.tps ? 'false' : 'true');
+      var pr = ST.tpsEl.querySelector('.at-tp-pri'); if (pr) pr.setAttribute('aria-pressed', ST.principais ? 'true' : 'false');
+      ST.conta.textContent = vis.length + (vis.length === 1 ? ' nó' : ' nós') + (ST.principais ? ' principais (de ' + ST.atlas.nos.length + ')' : '') + (f.anos ? ' entre ' + U.ano(f.anos[0]) + ' e ' + (f.anos[1] >= U.HOJE ? 'hoje' : U.ano(f.anos[1])) : '') + ' · ' + (ab ? ab + (ab === 1 ? ' aberto' : ' abertos') : 'nenhum aberto ainda') + ' · ' + ligs + (ligs === 1 ? ' ligação' : ' ligações');
       Object.keys(ST.ctrls).forEach(function (k) { if (visivel(k) && ST.ctrls[k] && ST.ctrls[k].redesenha) try { ST.ctrls[k].redesenha(); } catch (e) { /* segue */ } });
       if (ST.lay === 'um' && ST.v === 'tempo') pintaListaTempo(ST.tempoLista, true);
       if (ST.tempoGemeo.open) pintaListaTempo(ST.tempoGemeoCorpo, false);
@@ -467,11 +546,13 @@
       if (pl.firstChild) c.appendChild(pl);
     }
 
-    // ações
+    // ações: estudar o ponto (a página dele) vem primeiro
     var ac = h('div', { class: 'at-acoes' });
     var us = unidadesDe(n);
     var abrivel = us.filter(function (u) { return u.estado !== 'planejada'; })[0];
-    if (abrivel) ac.appendChild(h('button', { type: 'button', class: 'bt pri', onclick: function () { A.ir(A.montaRota({ modo: 'u', partes: [abrivel.id], q: {} }, A.foco)); } }, 'Abrir a unidade'));
+    var tam = n.verbete && ST.atlas.tamanhos_verbete ? ST.atlas.tamanhos_verbete[n.verbete] : null;
+    ac.appendChild(h('a', { href: '#/p/' + n.id, class: 'bt pri at-estudar', onclick: function (ev) { if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button) return; ev.preventDefault(); vaiPonto(n.id); } }, n.verbete ? 'Estudar este ponto' : 'Abrir o ponto'));
+    if (abrivel) ac.appendChild(h('button', { type: 'button', class: 'bt', onclick: function () { A.ir(A.montaRota({ modo: 'u', partes: [abrivel.id], q: {} }, A.foco)); } }, 'Abrir a unidade'));
     if (ST.lay === 'um' || ST.v !== 'tres') {
       VISTAS.forEach(function (v) { if (v !== ST.v) ac.appendChild(h('button', { type: 'button', class: 'bt', onclick: function () { trocaVista(v); } }, 'Ver no ' + (v === 'tempo' ? 'tempo' : v === 'mapa' ? 'mapa' : 'fio'))); });
     }
@@ -479,6 +560,7 @@
     ac.appendChild(h('button', { type: 'button', class: 'bt', onclick: function () { vaiBrincar({ j: 'ano', ano: String(n.inicio) }); } }, 'Naquele ano'));
     if ((ST.ix.adj[n.id] || []).length || us.length) ac.appendChild(h('button', { type: 'button', class: 'bt', onclick: function () { vaiBrincar({ j: 'surpresa', a: n.id }); } }, 'Me surpreenda daqui'));
     c.appendChild(ac);
+    c.appendChild(h('p', { class: 'at-vb' }, tam ? 'Tem página de estudo: ' + tam.nome + (tam.minutos ? ', ' + tam.minutos + ' minutos' : '') + '.' : 'Ainda sem página de estudo: o ponto abre com o resumo, a fonte e as ligações.'));
 
     // unidades
     if (us.length) {
@@ -618,6 +700,147 @@
     monta(pop, function () { pop.remove(); bt.setAttribute('aria-expanded', 'false'); });
     bt.parentNode.appendChild(pop);
     bt.setAttribute('aria-expanded', 'true');
+  }
+
+  // ---------- a Estante (#/atlas?v=estante) ----------
+  // dados/estante.json (aprendiz/CONTRATO.md, 13.6): um item por ponto aberto, já na ordem prateleira, continente, início.
+  // Se o arquivo faltar, a estante sai do próprio atlas. Os filtros vão no # (ef, ep); o texto de filtrar fica só na tela.
+  var FILTROS_EST = [['tudo', 'Tudo'], ['historia', 'Só histórias'], ['deus', 'Só deuses'], ['completo', 'Só o que tem página completa'], ['nao-li', 'O que ainda não li'], ['depois', 'Quero ver depois']];
+  var POR_EST = [['p', 'Tipo'], ['c', 'Continente'], ['e', 'Era']];
+  var LIM_EST = 8;
+  function estanteDoAtlas() {
+    var a = ST.atlas, ms = Object.keys(a.moldes || {}), cont = (a.continentes || []).map(function (c) { return c.id; });
+    var itens = a.nos.filter(function (n) { return n && n.estado === 'aberto'; }).map(function (n) {
+      return { id: n.id, t: n.titulo, p: prateleira(n), m: n.molde || null, vb: n.verbete || null, tp: n.tipo, d: n.dominio, c: n.continente, r: n.regiao, e: n.era, a: n.inicio, q: n.quando_txt, u: (n.unidades || []).length };
+    });
+    itens.sort(function (x, y) { return ms.indexOf(x.p) - ms.indexOf(y.p) || cont.indexOf(x.c) - cont.indexOf(y.c) || x.a - y.a || (x.id < y.id ? -1 : 1); });
+    function conta(lista, campo) { return (lista || []).map(function (o) { return { id: o.id, nome: o.prateleira || o.nome, n: itens.filter(function (i) { return i[campo] === o.id; }).length }; }); }
+    return {
+      v: 1, itens: itens,
+      prateleiras: conta(ms.map(function (m) { var o = a.moldes[m]; return { id: m, prateleira: o.prateleira, nome: o.nome }; }), 'p'),
+      continentes: conta(a.continentes, 'c'), eras: conta(a.eras, 'e')
+    };
+  }
+  function carregaEstante() {
+    if (ST.estDados) return Promise.resolve(ST.estDados);
+    if (ST.estPedindo) return ST.estPedindo;
+    var meu = ST;
+    ST.estPedindo = A.dados('estante').then(function (d) { return d && Array.isArray(d.itens) ? d : null; }, function () { return null; }).then(function (d) {
+      if (ST !== meu) return null;
+      if (!d) d = estanteDoAtlas();
+      else d = { v: d.v, itens: d.itens.filter(function (i) { return i && ST.ix.porId[i.id]; }), prateleiras: d.prateleiras || [], continentes: d.continentes || [], eras: d.eras || [] };
+      ST.estDados = d; ST.estPedindo = null;
+      return d;
+    });
+    return ST.estPedindo;
+  }
+  function lidosEDepois() {
+    var g = G(), lidos = {}, depois = {};
+    try { if (g && typeof g.pontos === 'function') { var p = g.pontos() || {}; Object.keys(p).forEach(function (k) { if (p[k] && p[k].lido_em) lidos[k] = p[k].lido_em; }); } } catch (e) { /* segue */ }
+    try { if (g && typeof g.depoisTudo === 'function') (g.depoisTudo() || []).forEach(function (k) { depois[k] = true; }); } catch (e) { /* segue */ }
+    return { lidos: lidos, depois: depois };
+  }
+  function pintaEstante() {
+    var el = ST.est;
+    if (!el) return;
+    if (!ST.estDados) {
+      if (!el.querySelector('.at-est-carregando')) { U.limpa(el); ST.estCtl = null; el.appendChild(h('p', { class: 'fraco at-est-carregando', text: 'Abrindo a estante…' })); }
+      carregaEstante().then(function () { if (ST && ST.v === 'estante') pintaEstante(); });
+      return;
+    }
+    var q = (ST.rota && ST.rota.q) || {};
+    var filtro = FILTROS_EST.some(function (f) { return f[0] === q.ef; }) ? q.ef : 'tudo';
+    var por = POR_EST.some(function (f) { return f[0] === q.ep; }) ? q.ep : 'p';
+    if (!ST.estCtl) {
+      U.limpa(el);
+      var fs = h('div', { class: 'at-est-filtros', role: 'group', 'aria-label': 'Mostrar' });
+      FILTROS_EST.forEach(function (f) {
+        fs.appendChild(h('button', { type: 'button', class: 'chip at-est-f', 'data-f': f[0], 'aria-pressed': 'false', onclick: function () { vaiPara({ v: 'estante', ef: f[0] === 'tudo' ? null : f[0] }); } }, f[1]));
+      });
+      var ps = h('div', { class: 'at-est-por', role: 'group', 'aria-label': 'Organizar por' });
+      POR_EST.forEach(function (f) {
+        ps.appendChild(h('button', { type: 'button', class: 'at-seg-b', 'data-p': f[0], 'aria-pressed': 'false', onclick: function () { vaiPara({ v: 'estante', ep: f[0] === 'p' ? null : f[0] }); } }, f[1]));
+      });
+      var busca = h('input', { type: 'search', class: 'at-est-busca', placeholder: 'Filtrar por nome', 'aria-label': 'Filtrar a estante por nome', maxlength: '60' });
+      busca.value = ST.estTermo || '';
+      var espera = null;
+      busca.addEventListener('input', function () { clearTimeout(espera); espera = setTimeout(function () { ST.estTermo = busca.value; pintaColunas(); }, 120); });
+      ST.estCtl = { fs: fs, ps: ps, busca: busca, conta: h('p', { class: 'at-est-conta fraco pequeno', 'aria-live': 'polite' }), cols: h('div', { class: 'at-est-cols' }) };
+      el.appendChild(h('h2', { class: 'so-leitor', text: 'Estante' }));
+      el.appendChild(h('div', { class: 'at-est-ctl' }, fs, h('span', { class: 'fraco pequeno' }, 'Organizar por'), ps, busca));
+      el.appendChild(ST.estCtl.conta);
+      el.appendChild(ST.estCtl.cols);
+    }
+    Array.prototype.forEach.call(ST.estCtl.fs.children, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-f') === filtro ? 'true' : 'false'); });
+    Array.prototype.forEach.call(ST.estCtl.ps.children, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-p') === por ? 'true' : 'false'); });
+    ST.estFiltro = filtro; ST.estPor = por;
+    pintaColunas();
+  }
+  function pintaColunas() {
+    var d = ST.estDados, c = ST.estCtl;
+    if (!d || !c) return;
+    var filtro = ST.estFiltro || 'tudo', por = ST.estPor || 'p';
+    var ld = lidosEDepois();
+    var termo = U.norm(ST.estTermo || '').replace(/[^a-z0-9 ]+/g, ' ').trim();
+    var itens = d.itens.filter(function (i) {
+      if (filtro === 'historia' && i.p !== 'historia') return false;
+      if (filtro === 'deus' && i.p !== 'deus') return false;
+      if (filtro === 'completo' && i.vb !== 'completo') return false;
+      if (filtro === 'nao-li' && ld.lidos[i.id]) return false;
+      if (filtro === 'depois' && !ld.depois[i.id]) return false;
+      if (termo) {
+        var n = ST.ix.porId[i.id], alvo = U.norm([i.t].concat(n && n.nomes ? n.nomes : []).join(' ')).replace(/[^a-z0-9 ]+/g, ' ');
+        if (alvo.indexOf(termo) < 0) return false;
+      }
+      return true;
+    });
+    var completos = itens.filter(function (i) { return i.vb === 'completo'; }).length, curtos = itens.filter(function (i) { return i.vb === 'curto'; }).length;
+    c.conta.textContent = itens.length + (itens.length === 1 ? ' ponto' : ' pontos') + ' · ' + completos + ' com página completa · ' + curtos + ' com página curta' + (Object.keys(ld.lidos).length ? ' · você leu ' + Object.keys(ld.lidos).length : '');
+    var cols = c.cols;
+    U.limpa(cols);
+    if (!itens.length) { cols.appendChild(h('p', { class: 'at-est-vazio fraco', text: filtro === 'depois' ? 'A lista "quero ver depois" está vazia. Na página de um ponto, toque em "Quero ver depois".' : 'Nada com este filtro.' })); return; }
+    var prim = por === 'p' ? d.prateleiras : por === 'c' ? d.continentes : d.eras;
+    var campo1 = por, campo2 = por === 'p' ? 'c' : 'p';
+    var nomes2 = {};
+    (campo2 === 'c' ? d.continentes : d.prateleiras).forEach(function (o) { nomes2[o.id] = o.nome; });
+    var ordem2 = (campo2 === 'c' ? d.continentes : d.prateleiras).map(function (o) { return o.id; });
+    var regioes = {}; (ST.atlas.regioes || []).forEach(function (r) { regioes[r.id] = r.nome; });
+    ST.estAbertos = ST.estAbertos || {};
+    (prim || []).forEach(function (g) {
+      try {
+        var lista = itens.filter(function (i) { return i[campo1] === g.id; });
+        if (!lista.length) return;
+        var col = h('section', { class: 'at-est-col', 'data-col': g.id, 'aria-label': g.nome });
+        var nc = lista.filter(function (i) { return i.vb; }).length;
+        col.appendChild(h('h3', null, h('span', { text: g.nome }), h('span', { class: 'num', text: String(lista.length) })));
+        col.appendChild(h('p', { class: 'at-est-sub fraco pequeno', text: nc ? nc + (nc === 1 ? ' com página de estudo' : ' com página de estudo') : 'ainda sem páginas de estudo' }));
+        var sub = {};
+        lista.forEach(function (i) { (sub[i[campo2]] = sub[i[campo2]] || []).push(i); });
+        Object.keys(sub).sort(function (a, b) { return ordem2.indexOf(a) - ordem2.indexOf(b); }).forEach(function (k) {
+          var lim = ST.lay === 'um' ? 3 : LIM_EST;
+          var l = sub[k], chave = por + ':' + g.id + ':' + k, aberto = !!termo || ST.estAbertos[chave];
+          if (por !== 'p') l.sort(function (x, y) { return x.a - y.a || (x.t < y.t ? -1 : 1); });
+          var gl = h('div', { class: 'at-est-g' }, h('p', { class: 'at-est-gt', text: (nomes2[k] || 'Outros') + ' · ' + l.length }));
+          var ul = h('ul', { class: 'at-est-l' });
+          (aberto ? l : l.slice(0, lim)).forEach(function (i) { try { ul.appendChild(h('li', null, itemEstante(i, ld, regioes))); } catch (e) { /* segue */ } });
+          gl.appendChild(ul);
+          if (!aberto && l.length > lim) gl.appendChild(h('button', { type: 'button', class: 'link-bt pequeno at-est-mais', onclick: function () { ST.estAbertos[chave] = true; pintaColunas(); } }, 'Mostrar mais ' + (l.length - lim)));
+          col.appendChild(gl);
+        });
+        cols.appendChild(col);
+      } catch (e) { if (window.console) console.warn('estante:', e); }
+    });
+  }
+  function itemEstante(i, ld, regioes) {
+    var m = h('span', { class: 'at-est-m' });
+    if (i.vb) m.appendChild(h('span', { class: 'selo', text: i.vb === 'completo' ? 'página' : 'página curta' }));
+    if (ld.lidos[i.id]) m.appendChild(h('span', { class: 'selo at-est-lido', text: 'lido ✓' }));
+    else if (ld.depois[i.id]) m.appendChild(h('span', { class: 'selo leitura', text: 'depois' }));
+    var onde = regioes[i.r] || '';
+    return h('a', { href: '#/p/' + i.id, class: 'at-est-i', 'data-dominio': i.d, title: i.q || null,
+      onclick: function (ev) { if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button) return; ev.preventDefault(); vaiPonto(i.id); } },
+      U.glifo(i.d), h('span', { class: 'at-est-t', text: i.t }), m.firstChild ? m : null,
+      h('span', { class: 'at-est-q num', text: [isFinite(i.a) ? U.ano(i.a) : '', onde].filter(Boolean).join(' · ') }));
   }
 
   // ---------- a lista do Tempo (celular e gêmeo em texto) ----------
