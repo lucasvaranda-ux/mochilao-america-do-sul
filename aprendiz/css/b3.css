@@ -110,6 +110,7 @@
   .adv-lados, .adv-lado-a-lado { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .adv-ops { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .adv { padding: 24px 28px; }
+  .tl-fim { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1280px) {
   .tl { grid-template-columns: minmax(0, 1fr); max-width: 1320px; }
@@ -117,7 +118,7 @@
 }
 /* com a unidade aberta ao lado, a tela de baixo fica estreita: uma coluna */
 @media (min-width: 1100px) {
-  html.com-painel .tl-cena, html.com-painel .adv-lados, html.com-painel .adv-lado-a-lado, html.com-painel .adv-ops { grid-template-columns: minmax(0, 1fr); }
+  html.com-painel .tl-cena, html.com-painel .adv-lados, html.com-painel .adv-lado-a-lado, html.com-painel .adv-ops, html.com-painel .tl-fim { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---------- Trilha: as sete lentes e os quatro casos (recolhidos) e o laço da U34 de volta à U1 ---------- */
@@ -152,9 +153,49 @@
 .casa-voltas { flex-wrap: nowrap; }
 .casa-voltas button { padding-left: 11px; padding-right: 11px; white-space: nowrap; }
 
-/* ---------- a tabela caso × lente (U34) usa a largura da coluna da sessão, não só a do texto ----------
-   Com a unidade larga (três colunas: índice, sessão, margem), o bloco da tabela sai da medida de leitura (68ch) e
-   ocupa a coluna inteira da sessão, até 1240 px; a peça mede a própria largura e, com 720 px ou mais, vira tabela. */
-@container painel (min-width: 1180px) {
-  .un-sessao .bl-p-tabela-lentes { --tl-w: min(1240px, calc(100cqw - 674px)); width: var(--tl-w); max-width: none; margin-left: calc((100% - var(--tl-w)) / 2); }
+/* ---------- a sessão da tabela caso × lente (U34) usa a largura do painel ----------
+   Com a margem ao lado, a coluna da sessão tinha de 525 a 670 px e a tabela virava lista (ela pede 720 px), mesmo a
+   1.920 px: no computador a tabela é tabela. A sessão com peça larga (unidade.js, PECA_LARGA) ganha a classe
+   .sessao-larga: a sessão ocupa a largura do painel, a margem desce para depois dela, o texto fica na medida de leitura
+   e só o bloco da tabela usa a largura toda. */
+@container painel (min-width: 760px) {
+  .un-grade.sessao-larga { grid-template-columns: minmax(0, 1fr); grid-template-areas: "indice" "sessao" "margem"; }
+  .un-grade.sessao-larga > .un-sessao { max-width: none; }
+  .un-grade.sessao-larga > .un-sessao > * { max-width: var(--leitura); }
+  .un-grade.sessao-larga > .un-sessao > .bl-p-tabela-lentes { max-width: none; }
+  .un-grade.sessao-larga > .un-margem { position: static; max-height: none; overflow: visible; max-width: var(--leitura); padding-top: 18px; border-top: 1px solid var(--linha); }
 }
+@container painel (min-width: 1180px) {
+  .un-grade.sessao-larga { grid-template-columns: 230px minmax(0, 1fr); grid-template-areas: "indice sessao" "indice margem"; }
+}
+
+/* ---------- Fios desta unidade: os que só passam por um nó da unidade ficam recolhidos (leitura fria, 08/12/2026) ---------- */
+.fios-mais { margin: 12px 0 0; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--s1); }
+.fios-mais > summary { min-height: var(--toque); display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; padding: 10px 14px; cursor: pointer; font-weight: 700; list-style: none; }
+.fios-mais > summary::-webkit-details-marker { display: none; }
+.fios-mais > summary::after { content: '▾'; margin-left: auto; color: var(--tinta2); font-weight: 400; }
+.fios-mais[open] > summary::after { content: '▴'; }
+.fios-mais > summary:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+.fios-mais > .cxs { padding: 0 12px 12px; }
+
+/* ---------- o que se abre precisa parecer que abre (leitura fria, 08/12/2026) ----------
+   Com display flex o navegador tira o triângulo do <summary>: "Em texto", "Ver como lista", "Fontes (15)" e "O que esta
+   lente não vê aqui" pareciam títulos soltos, sem nada embaixo. Volta um triângulo desenhado na cor do texto. */
+.pc-tabela > summary, .pc-texto > summary, .un-fontes summary, .pc-tl-naove-d > summary { list-style: none; gap: 8px; }
+.pc-tabela > summary::-webkit-details-marker, .pc-texto > summary::-webkit-details-marker, .un-fontes summary::-webkit-details-marker, .pc-tl-naove-d > summary::-webkit-details-marker { display: none; }
+.pc-tabela > summary::before, .pc-texto > summary::before, .un-fontes summary::before, .pc-tl-naove-d > summary::before {
+  content: ''; flex: none; width: 0; height: 0; border-left: 6px solid currentColor; border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; transition: transform 0.15s;
+}
+.pc-tabela[open] > summary::before, .pc-texto[open] > summary::before, .un-fontes details[open] > summary::before, .pc-tl-naove-d[open] > summary::before { transform: rotate(90deg); }
+@media (prefers-reduced-motion: reduce) {
+  .pc-tabela > summary::before, .pc-texto > summary::before, .un-fontes summary::before, .pc-tl-naove-d > summary::before { transition: none; }
+}
+
+/* ---------- margem "Ao mesmo tempo": nome longo em duas linhas fica alinhado à esquerda, com o glifo na primeira ---------- */
+.mg-l .link-bt { text-align: left; align-items: flex-start; }
+.mg-l .link-bt .glifo { flex: none; margin-top: 0.25em; }
+
+/* ---------- capa e cartaz desenhados: palavra longa diminui a letra em vez de partir no meio ("campones-es") ---------- */
+.capa-t.lw, .cartaz-t.lw { font-size: 12.5px; }
+.capa-t.lw2, .cartaz-t.lw2 { font-size: 11px; }
+.casa-mini .capa-t.lw, .casa-mini .cartaz-t.lw, .casa-mini .capa-t.lw2, .casa-mini .cartaz-t.lw2 { font-size: 9px; }

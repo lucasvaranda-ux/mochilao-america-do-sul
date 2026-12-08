@@ -7,7 +7,8 @@
 // lateral; no computador, painéis lado a lado na largura inteira); a Trilha com as três voltas (segmentado, "Hoje",
 // lista das 34 com o ano, lentes e casos da volta 3, o laço da U34 à U1, a régua acesa); uma unidade da volta 3 inteira
 // (aposta, sessões, jogo "jl" no Caderno › As lentes, cartões com relógio falso pelos sete degraus e a aposta no dia 21);
-// a U34 (a aposta da U1 na porta, a tabela caso × lente, as sete respostas, "E você?" e a volta à U1); os brinquedos
+// a U34 (a aposta da U1 na porta, a tabela caso × lente, também a 1.280 e 1.440 px com a Trilha ao lado, as sete
+// respostas, "E você?" e a volta à U1); os fios da última sessão recolhidos e os dois lados da U28; os brinquedos
 // Troque a lente e Advogado do outro lado (o outro lado só depois da resposta); Lição de casa, Caderno e busca com a
 // volta 3; as 8 cenas novas no banco de prova (exemplo e args de verdade, 390 e 1440, claro e escuro, com e sem
 // movimento reduzido); sem internet nos dois endereços (service worker v3, as 34 unidades, as lentes e as fotos
@@ -382,6 +383,49 @@ if (faz('u34')) await seguro('u34', async () => {
   await A.p.click('.fecho-bt');
   ok(await esperaTexto(A.p, '.un-cab h1', /^A mão na parede$/), '"Voltar à mão na parede" abre a U1');
   ok(!A.erros.length && !A.fora.length, 'U34: sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+  await A.fecha();
+  // no computador, com a Trilha ao lado (sem tela cheia), a tabela também é tabela: a sessão dela usa a largura do
+  // painel e a margem desce (leitura fria de 08/12/2026: antes, de 1.280 a 1.920 px ela virava uma lista de cartões)
+  for (const larg of [1280, 1440]) {
+    A = await abre('#/u/u34-boyer/s7', { largura: larg, estado: est, notas: nts });
+    await pronto(A.p, 'unidade');
+    await A.p.evaluate(() => document.querySelector('.bl-peca-alvo').scrollIntoView({ block: 'start' }));
+    let tab2 = false;
+    try { await A.p.waitForSelector('table.pc-tl-tab', { timeout: 10000 }); tab2 = true; } catch { /* segue */ }
+    const geo = await A.p.evaluate(() => {
+      const g = document.querySelector('.un-grade'), t = document.querySelector('.bl-p-tabela-lentes'), m = document.querySelector('.un-margem'), tx = document.querySelector('.un-sessao .bl-t-texto');
+      const r = e => e ? e.getBoundingClientRect() : null;
+      return { larga: !!(g && g.classList.contains('sessao-larga')), tab: r(t) && Math.round(r(t).width), margemDepois: !!(m && t && r(m).top > r(t).bottom), texto: r(tx) && Math.round(r(tx).width) };
+    });
+    ok(tab2 && geo.larga && geo.tab >= 720 && geo.margemDepois && geo.texto <= 800, larg + ' px, com a Trilha ao lado: a tabela caso × lente é tabela (' + geo.tab + ' px), a margem desce e o texto fica na medida de leitura (' + geo.texto + ' px)');
+    if (larg === 1440) {
+      await A.p.evaluate(() => { const pn = document.getElementById('painel'); if (pn) pn.scrollTop -= 70; });
+      await A.p.waitForTimeout(300);
+      await captura(A.p, 'u34-tabela-1440-claro');
+    }
+    await A.p.evaluate(s => { location.hash = s; }, '#/u/u34-boyer/s6');
+    await A.p.waitForTimeout(600);
+    ok(!(await A.p.evaluate(() => document.querySelector('.un-grade').classList.contains('sessao-larga'))), larg + ' px: nas outras sessões a margem volta para o lado');
+    await A.fecha();
+  }
+  // os fios da última sessão: os escritos para a unidade à vista, os que só passam por ela recolhidos, e o jl logo depois
+  A = await abre('#/u/u28-marx/s7', { largura: 390 });
+  await pronto(A.p, 'unidade');
+  const fios = await A.p.evaluate(() => ({
+    vis: document.querySelectorAll('.bl-fios > ul.cxs > li').length,
+    mais: (document.querySelector('.fios-mais > summary') || {}).textContent || '',
+    jlDepois: (() => { const f = document.querySelector('.bl-fios'), j = document.querySelector('.bl-jl'); return !!(f && j && (f.compareDocumentPosition(j) & 4)); })()
+  }));
+  ok(fios.vis >= 3 && fios.vis <= 8 && /^Mais \d+ fios/.test(fios.mais) && fios.jlDepois, 'U28, última sessão: ' + fios.vis + ' fios da unidade à vista, "' + fios.mais.split('escritos')[0].trim() + '" recolhidos e o jl logo depois');
+  await A.p.tap('.fios-mais > summary');
+  await A.p.waitForTimeout(300);
+  const aberto = await A.p.evaluate(() => ({ n: document.querySelectorAll('.fios-mais .cxs > li').length, t: document.querySelector('.bl-fios').textContent }));
+  ok(aberto.n > 20 && !/Leitura de (o|a|Aprendiz|leitura)\b/i.test(aberto.t), 'tocar abre os outros ' + aberto.n + ' fios; "Leitura do Aprendiz", nunca "Leitura de o Aprendiz"');
+  await vaiA(A.p, '#/u/u28-marx/s3');
+  await A.p.waitForTimeout(800);
+  await A.p.evaluate(() => { const d = document.querySelector('.bl-p-dois-lados'); if (d) d.scrollIntoView({ block: 'center' }); });
+  await A.p.waitForTimeout(800);
+  ok(await A.p.evaluate(() => { const d = document.querySelector('.bl-p-dois-lados'); return !!d && d.textContent.length > 100 && !/sem dado deste lado/.test(d.textContent); }), 'U28, "Em cima e embaixo": cada linha tem os dois lados');
   await A.fecha();
   A = await abre('#/caderno?s=lentes', { largura: 1440, estado: est, notas: notas({ respostas: { ...resp, 'u34-boyer.x-reforma': 'A Reforma, para mim, é uma briga sobre quem pode ler.' } }) });
   await pronto(A.p, 'caderno');

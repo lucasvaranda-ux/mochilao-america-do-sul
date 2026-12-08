@@ -18,6 +18,18 @@
   var CURTO = { fe: 'Fé', filosofia: 'Filosofia', arte: 'Arte', historia: 'História', letras: 'Letras', terra: 'Terra', lente: 'Lentes' };
   var ST = null;
 
+  // o de_quem de uma conexão vem com e sem artigo ("o Aprendiz", "Aprendiz, com a lente de Weber") e às vezes já começa
+  // por "leitura": a frase sai sempre certa ("Leitura do Aprendiz", "Leitura de Muniz Sodré", nunca "Leitura de o")
+  function leituraDe(t, na) {
+    var s = String(t == null ? '' : t).trim().replace(/\.$/, '');
+    if (!s) return '';
+    var m = /^leitura\b\s*(.*)$/i.exec(s), a = /^(o|a|os|as)\s+(.*)$/.exec(s), resto;
+    if (m) resto = m[1];
+    else if (a) resto = 'd' + a[1] + ' ' + a[2];
+    else if (/^Aprendiz\b/.test(s)) resto = 'do ' + s;
+    else resto = 'de ' + s;
+    return ((na ? 'Na leitura ' : 'Leitura ') + resto).trim() + (na ? '.' : '');
+  }
   function G() { return A.guarda || null; }
   function ui(k, v) { try { var g = G(); if (!g || typeof g.ui !== 'function') return undefined; return arguments.length > 1 ? g.ui(k, v) : g.ui(k); } catch (e) { return undefined; } }
   function vaiPara(q) { A.ir(A.montaRota({ modo: 'atlas', partes: [], q: q }, A.foco)); }
@@ -517,7 +529,7 @@
     li.appendChild(h('p', { class: 'at-lig-o' }, h('span', { class: 'at-seta', 'aria-hidden': 'true', text: seta }), botaoNo(outro, 'detalhe')));
     if (cx.titulo) li.appendChild(h('p', { class: 'at-lig-tit', text: cx.titulo }));
     if (cx.texto) li.appendChild(h('p', { class: 'at-lig-tx', text: cx.texto }));
-    if (cx.de_quem) li.appendChild(h('p', { class: 'fraco pequeno', text: 'Na leitura de ' + cx.de_quem + '.' }));
+    if (cx.de_quem) li.appendChild(h('p', { class: 'fraco pequeno', text: leituraDe(cx.de_quem, true) }));
     var sg = selosGrau(cx.certeza, cx.ressalva, cx.base);
     if (sg) li.appendChild(sg);
     if (cx.fonte && cx.fonte.titulo) li.appendChild(U.fonte(cx.fonte.titulo, cx.fonte.url));

@@ -34,6 +34,18 @@
   var EIXOS = [['divino', 'O divino'], ['morte', 'A morte'], ['poder', 'O poder'], ['beleza', 'A beleza'], ['palavra', 'A palavra']];
   var BR = null;
 
+  // o de_quem de uma conexão vem com e sem artigo ("o Aprendiz", "Aprendiz, com a lente de Weber") e às vezes já começa
+  // por "leitura": a frase sai sempre certa ("Leitura do Aprendiz", "Leitura de Muniz Sodré", nunca "Leitura de o")
+  function leituraDe(t, na) {
+    var s = String(t == null ? '' : t).trim().replace(/\.$/, '');
+    if (!s) return '';
+    var m = /^leitura\b\s*(.*)$/i.exec(s), a = /^(o|a|os|as)\s+(.*)$/.exec(s), resto;
+    if (m) resto = m[1];
+    else if (a) resto = 'd' + a[1] + ' ' + a[2];
+    else if (/^Aprendiz\b/.test(s)) resto = 'do ' + s;
+    else resto = 'de ' + s;
+    return ((na ? 'Na leitura ' : 'Leitura ') + resto).trim() + (na ? '.' : '');
+  }
   function G() { return A.guarda || null; }
   function guardaResp(k, t) { try { var g = G(); if (!g || typeof g.resposta !== 'function') return arguments.length > 1 ? false : ''; return arguments.length > 1 ? g.resposta(k, t) : (g.resposta(k) || ''); } catch (e) { return ''; } }
   function vai(q) { A.ir(A.montaRota({ modo: 'brincar', partes: [], q: q }, A.foco)); }
@@ -241,7 +253,7 @@
       box.appendChild(h('p', { class: 'br-passo-tipo fraco pequeno', text: (tipo.nome || c.tipo) + (c.dirigida ? (c.de === a ? ' (→)' : ' (←)') : '') }));
       if (c.titulo) box.appendChild(h('p', { class: 'br-passo-tit', text: c.titulo }));
       if (c.texto) box.appendChild(h('p', { class: 'br-passo-tx', text: c.texto }));
-      if (c.de_quem) box.appendChild(h('p', { class: 'fraco pequeno', text: 'Na leitura de ' + c.de_quem + '.' }));
+      if (c.de_quem) box.appendChild(h('p', { class: 'fraco pequeno', text: leituraDe(c.de_quem, true) }));
       box.appendChild(selos(c.certeza, c.ressalva, c.base));
       if (c.fonte && c.fonte.titulo) box.appendChild(U.fonte(c.fonte.titulo, c.fonte.url));
     } else if (via.lugar) {
@@ -1105,6 +1117,7 @@
     palco.appendChild(caixa);
     function desenha() {
       U.limpa(caixa);
+      outraBarra.hidden = st.i >= st.itens.length;
       if (st.i >= st.itens.length) { fim(); return; }
       var it = st.itens[st.i], resp = st.resp[st.i];
       var u = it.semUnidade ? null : resumoU(it.unidade);
@@ -1199,10 +1212,10 @@
       palco.appendChild(h('div', { class: 'tl-vazio' }, h('p', { text: texto }),
         outro ? h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'lente', m: outro, f: facil ? '1' : null }); } }, outro === 'seis' ? 'Jogar com as seis lentes' : 'Jogar com as sete teorias') : null));
     }
+    // "Outra rodada" da barra de baixo some no fim da rodada, onde o mesmo botão já aparece em destaque
+    var outraBarra = h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'lente', m: m, f: facil ? '1' : null, s: novaSemente() }); } }, 'Outra rodada');
     desenha();
-    palco.appendChild(barraJogo('lente', { m: m, f: facil ? '1' : null }, s, [
-      h('button', { type: 'button', class: 'bt', onclick: function () { vai({ j: 'lente', m: m, f: facil ? '1' : null, s: novaSemente() }); } }, 'Outra rodada')
-    ]));
+    palco.appendChild(barraJogo('lente', { m: m, f: facil ? '1' : null }, s, [outraBarra]));
   }
 
   // =====================================================================================================================

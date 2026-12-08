@@ -243,6 +243,21 @@
         partes.forEach(function (p) { svg.appendChild(p); });
         var velho = palco.querySelector('svg');
         if (velho) palco.replaceChild(svg, velho); else palco.insertBefore(svg, dica);
+        // nome longo na coluna da esquerda (no celular ela é estreita): a letra diminui e, se ainda não couber, o nome
+        // vai em duas linhas, em vez de sair cortado pela borda
+        if (!raias) Array.prototype.forEach.call(svg.querySelectorAll('.ll-nome'), function (t) {
+          try {
+            if (t.getComputedTextLength() <= G - 2) return;
+            t.classList.add('ll-nome-p');
+            if (t.getComputedTextLength() <= G - 2) return;
+            var pal = String(t.textContent).split(' ');
+            if (pal.length < 2) return;
+            var meio = Math.ceil(pal.length / 2), y0 = +t.getAttribute('y');
+            U.limpa(t);
+            t.appendChild(s('tspan', { x: G, y: y0 - 6 }, pal.slice(0, meio).join(' ')));
+            t.appendChild(s('tspan', { x: G, y: y0 + 7 }, pal.slice(meio).join(' ')));
+          } catch (e) { /* segue com o nome inteiro */ }
+        });
         palco.setAttribute('aria-label', (raias ? 'Linha do tempo por domínio' : 'Linha do tempo') + ', de ' + U.ano(sc.a) + ' a ' + (sc.b >= U.HOJE ? 'hoje' : U.ano(sc.b)) + ': ' + nosDesenhados.length + (nosDesenhados.length === 1 ? ' nó' : ' nós') + '. Setas andam entre eles, Enter escolhe.');
         if (linhaCorte) poeCorte(corteAno, true);
         if (cursor && porDesenho[cursor]) mostraCursor(); else cursor = null;

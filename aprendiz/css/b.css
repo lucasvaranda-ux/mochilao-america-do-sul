@@ -330,7 +330,7 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 .olhe-li[aria-pressed="true"] { background: var(--s2); border-color: var(--acento); }
 .bl-peca .peca { margin: 0; }
 .pc-texto { font-size: 14px; color: var(--tinta2); }
-.pc-texto summary { min-height: 36px; display: inline-flex; align-items: center; cursor: pointer; font-weight: 600; }
+.pc-texto summary { min-height: var(--toque); display: inline-flex; align-items: center; cursor: pointer; font-weight: 600; }
 .bl-cita { margin: 0; }
 .bl-cita blockquote { margin: 0; padding: 2px 0 2px 18px; border-left: 3px solid var(--acento); font-family: var(--serifa); font-size: 21px; line-height: 1.45; }
 .bl-cita blockquote p { margin: 0; }

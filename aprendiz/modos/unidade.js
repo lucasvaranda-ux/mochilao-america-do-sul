@@ -92,6 +92,11 @@
     var espera = null;
     if (o.auto !== false) ta.addEventListener('input', function () { clearTimeout(espera); st.textContent = ''; espera = setTimeout(function () { if (o.tipo !== 'aposta') grava(); }, 1200); });
     ta.addEventListener('blur', function () { if (o.auto !== false && o.tipo !== 'aposta' && ta.value !== (G().resposta(o.chave) || '')) grava(); });
+    // a aposta só vale com o botão (ela fica registrada com a data); quem escreve e segue adiante precisa saber que não guardou
+    if (o.auto === false) ta.addEventListener('input', function () {
+      var antes = (o.tipo === 'aposta' ? (G().aposta(o.chave) || {}).texto : G().resposta(o.chave)) || '';
+      st.textContent = ta.value.trim() && ta.value !== antes ? 'Ainda não guardada: toque em "' + (o.botao || 'Guardar') + '".' : '';
+    });
     return h('div', { class: 'campo' },
       o.rotulo ? h('label', { for: id, class: 'campo-rot' }, o.rotulo) : null,
       ta,
@@ -234,6 +239,13 @@
     return it && typeof it === 'object' ? it : null;
   }
   function cartazOk(c) { return typeof c === 'string' && /^\/[a-z0-9/_.-]+\.(webp|jpg|jpeg|png)$/i.test(c) && c.indexOf('..') < 0; }
+  // título com palavra longa ("camponeses", "Weltgeschichte") na capa ou no cartaz desenhado: a letra diminui, em vez de
+  // a palavra partir no meio
+  function palavraLonga(t) {
+    var maior = 0;
+    txt(t).split(/\s+/).forEach(function (w) { maior = Math.max(maior, w.length); });
+    return maior >= 13 ? ' lw2' : maior >= 9 ? ' lw' : '';
+  }
   /** cartaz do filme: o do Whatch (cópia local) se houver; senão, desenhado (título e ano) */
   function cartaz(f, fo, dominio) {
     var c = fo && (fo.cartaz || fo.local);
@@ -241,7 +253,7 @@
     function desenhado() {
       U.limpa(caixa);
       caixa.classList.add('desenhado');
-      caixa.appendChild(h('span', { class: 'cartaz-t' }, txt(f.titulo)));
+      caixa.appendChild(h('span', { class: 'cartaz-t' + palavraLonga(f.titulo) }, txt(f.titulo)));
       if (f.ano) caixa.appendChild(h('span', { class: 'cartaz-a num' }, String(f.ano)));
       caixa.setAttribute('role', 'img');
       caixa.setAttribute('aria-label', 'Cartaz desenhado: ' + txt(f.titulo) + (f.ano ? ', ' + f.ano : ''));
@@ -257,7 +269,7 @@
   function capa(l, dominio) {
     return h('div', { class: 'capa', 'data-dominio': dominio || null, role: 'img', 'aria-label': 'Capa desenhada: ' + txt(l.titulo) + ', de ' + txt(l.autor) },
       h('span', { class: 'capa-autor' }, txt(l.autor)),
-      h('span', { class: 'capa-t' }, txt(l.titulo)),
+      h('span', { class: 'capa-t' + palavraLonga(l.titulo) }, txt(l.titulo)),
       l.trecho ? h('span', { class: 'capa-trecho' }, txt(l.trecho)) : null);
   }
   var ROT_ONDE = [['assinatura', 'Assinatura'], ['gratis', 'Grátis'], ['anuncios', 'Com anúncios'], ['aluguel', 'Aluguel'], ['compra', 'Compra']];
@@ -428,6 +440,18 @@
     if (estilo === 'cheia-dupla') { svg.appendChild(U.s('path', { d: 'M8 1.5 3 5l5 3.5M28 1.5 33 5l-5 3.5' })); }
     return svg;
   }
+  // o de_quem de uma conexão vem com e sem artigo ("o Aprendiz", "Aprendiz, com a lente de Weber") e às vezes já começa
+  // por "leitura": a frase sai sempre certa ("Leitura do Aprendiz", "Leitura de Muniz Sodré", nunca "Leitura de o")
+  function leituraDe(t, na) {
+    var s = String(t == null ? '' : t).trim().replace(/\.$/, '');
+    if (!s) return '';
+    var m = /^leitura\b\s*(.*)$/i.exec(s), a = /^(o|a|os|as)\s+(.*)$/.exec(s), resto;
+    if (m) resto = m[1];
+    else if (a) resto = 'd' + a[1] + ' ' + a[2];
+    else if (/^Aprendiz\b/.test(s)) resto = 'do ' + s;
+    else resto = 'de ' + s;
+    return ((na ? 'Na leitura ' : 'Leitura ') + resto).trim() + (na ? '.' : '');
+  }
   function conexaoCartao(c, C, opcoes) {
     opcoes = opcoes || {};
     var atlas = C.atlas || {};
@@ -440,7 +464,7 @@
       h('h4', { class: 'cx-t' }, txt(c.titulo)),
       h('p', { class: 'cx-nos' }, nomeNo(c.de), c.dirigida ? ' → ' : ' ↔ ', nomeNo(c.para)),
       c.texto ? h('p', null, txt(c.texto)) : null,
-      c.de_quem ? h('p', { class: 'pequeno fraco' }, 'Leitura de ' + txt(c.de_quem)) : null,
+      c.de_quem ? h('p', { class: 'pequeno fraco' }, leituraDe(c.de_quem)) : null,
       h('p', { class: 'cx-pe pequeno' }, f ? h('span', null, 'Fonte: ', U.link(txt(f.titulo), f.url), ' ') : (base && c.base === 'leitura' ? h('span', { class: 'fraco' }, 'Aproximação nossa, sem fonte que a defenda. ') : null), grau(c, atlas)),
       opcoes.semPuxar ? null : h('button', {
         type: 'button', class: 'bt bt-p', onclick: function () { A.focar({ no: c.de }, 'unidade'); A.ir({ modo: 'atlas', q: { v: 'fios' } }); }
@@ -698,10 +722,29 @@
     fios: function (b, C) {
       var l = Array.isArray(b.conexoes) && b.conexoes.length ? b.conexoes.map(function (id) { return por(C.u.conexoes, id); }).filter(Boolean) : (C.u.conexoes || []);
       var el = h('div', { class: 'bl-fios' }, h('p', { class: 'k' }, 'Fios desta unidade'));
+      // Sem lista própria, entram todos os fios que tocam os nós da unidade: na volta 3 são 30 a 60 (os casos passam
+      // por todas). Os escritos para esta unidade vêm primeiro; os que só passam por um nó dela ficam recolhidos, para
+      // a última tela não virar um muro e o que vem depois (o jl) não sumir lá embaixo.
+      var resto = [];
+      if (!(Array.isArray(b.conexoes) && b.conexoes.length) && l.length > 8) {
+        var proprios = l.filter(function (c) { return c && c.grupo === C.u.id; });
+        if (proprios.length < 3) proprios = l.slice(0, 6);
+        resto = l.filter(function (c) { return proprios.indexOf(c) < 0; });
+        l = proprios;
+      }
       if (l.length) {
         var ul = h('ul', { class: 'cxs' });
         cada(l, function (c) { ul.appendChild(conexaoCartao(c, C)); });
         el.appendChild(ul);
+      }
+      if (resto.length) {
+        var ul2 = h('ul', { class: 'cxs' });
+        var mais = h('details', { class: 'fios-mais' },
+          h('summary', null, h('span', null, 'Mais ' + resto.length + ' fios que passam por esta unidade'), h('span', { class: 'pequeno fraco' }, 'escritos em outras unidades')),
+          ul2);
+        // os cartões só nascem ao abrir (são dezenas)
+        mais.addEventListener('toggle', function () { if (mais.open && !ul2.childNodes.length) cada(resto, function (c) { ul2.appendChild(conexaoCartao(c, C)); }); });
+        el.appendChild(mais);
       }
       el.appendChild(fioProprio(C));
       return el;
@@ -976,6 +1019,7 @@
     Array.prototype.forEach.call(blocos, function (b) { VIVO.obs.observe(b); });
   }
 
+  var PECA_LARGA = { 'tabela-lentes': 1 };
   function desenhaSessao(sid, rolar) {
     var C = VIVO.C, u = C.u;
     var s = por(u.sessoes, sid) || (u.sessoes || [])[0];
@@ -1001,6 +1045,10 @@
       art.appendChild(bl);
       if (fecho && i === 0 && j === 0) art.appendChild(h('div', { class: 'bl bl-t-fecho' }, fechoPorta(C, fecho)));
     });
+    // sessão com uma peça larga (a tabela caso × lente da U34): no computador, a sessão usa a largura do painel e a
+    // margem desce para depois dela; o texto continua na medida de leitura (css/b3.css, .sessao-larga)
+    var gradeS = VIVO.el && VIVO.el.querySelector('.un-grade');
+    if (gradeS) gradeS.classList.toggle('sessao-larga', (s.blocos || []).some(function (b) { return b && b.t === 'peca' && PECA_LARGA[b.peca]; }));
     var ultima = i === tot - 1;
     if (ultima) art.appendChild(fimDaUnidade(C));
     if (ultima && fecho) art.appendChild(h('div', { class: 'bl bl-t-fecho' }, fechoFim(C, fecho)));
