@@ -571,7 +571,24 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   if (!/b\.id === 'jl'/.test(tUn) || !/jl-todas/.test(tUn)) casca3.push('unidade.js: o jl e a lista das sete na U34');
   if (!/'lentes'/.test(tCad) || !/\.jl'/.test(tCad) || !/x-'/.test(tCad)) casca3.push('caderno.js: As lentes (o jl e o "E você?")');
   if (!/id: 'lente', nome: 'Troque a lente'/.test(tBr) || !/id: 'advogado', nome: 'Advogado do outro lado'/.test(tBr)) casca3.push('brincar.js: Troque a lente e Advogado do outro lado');
-  ok(casca3.length === 0, 'volta 3 na casca: o jl e as sete respostas na U34, Caderno › As lentes, os brinquedos Troque a lente e Advogado do outro lado' + (casca3.length ? ': ' + casca3.join('; ') : ''));
+  const tTr = await le('aprendiz/modos/trilha.js'), tBase = await le('aprendiz/base.js');
+  if (!/fechoPorta/.test(tUn) || !/fechoFim/.test(tUn)) casca3.push('unidade.js: a aposta da U1 na porta da U34 e o botão de volta à mão na parede (trilha.json > fecho)');
+  if (!/lentesDaVolta/.test(tTr) || !/function laco/.test(tTr)) casca3.push('trilha.js: as sete lentes e os quatro casos, e o laço da U34 para a U1');
+  if (!/lentes: 'dados\/lentes\.json'/.test(tBase)) casca3.push("base.js: 'lentes' em NOMES_DADOS");
+  if (!swTxt.includes("R + 'dados/lentes.json'")) casca3.push('sw.js: dados/lentes.json em DADOS_FIXOS');
+  ok(casca3.length === 0, 'volta 3 na casca: o jl e as sete respostas na U34, Caderno › As lentes, os brinquedos Troque a lente e Advogado do outro lado, a volta à U1 e as lentes na Trilha, e dados/lentes.json pedido e guardado' + (casca3.length ? ': ' + casca3.join('; ') : ''));
+  // dados/lentes.json: o que as unidades dizem, junto (a tabela caso × lente e os brinquedos leem daqui)
+  const LJ = JSON.parse(await le('aprendiz/dados/lentes.json'));
+  const probLJ = [];
+  if (LJ.teorias.map(t => t.unidade).join() !== V3.join() || LJ.teorias.some(t => !t.pergunta || !(t.esconde || []).length || typeof t.ano !== 'number')) probLJ.push('as sete teorias na ordem, com pergunta, palavras a esconder e o ano da âncora');
+  if (LJ.casos.map(c => c.id).join() !== 'terreiro,reforma,vaca,tanna') probLJ.push('os quatro casos');
+  for (const c of LJ.casos) for (const u of V3) { const x = (LJ.tabela[c.id] || {})[u]; if (!x || !x.voz || !x.diz || !x.voz.texto || !x.diz.texto || !x.nao_ve || !['autor', 'herdeiro', 'aprendiz'].includes(x.origem)) probLJ.push('célula ' + c.id + ' × ' + u); }
+  if (LJ.cartas.filter(k => k.teoria).length !== 7 || LJ.cartas.length !== US.reduce((t, u) => t + (u.lentes || []).length, 0)) probLJ.push('as cartas: as lentes de todas as unidades, sete delas marcadas com a teoria');
+  if (LJ.posicoes.length !== US.reduce((t, u) => t + (u.debates || []).length, 0) || LJ.posicoes.some(x => x.posicoes.length !== 2)) probLJ.push('as posições: os debates de todas as unidades, dois lados cada');
+  ok(probLJ.length === 0, 'dados/lentes.json: 7 teorias, 4 casos, ' + Object.values(LJ.tabela).reduce((t, x) => t + Object.keys(x).length, 0) + ' células (voz, leitura, origem, o que não vê), ' + LJ.cartas.length + ' cartas e ' + LJ.posicoes.length + ' debates' + (probLJ.length ? ': ' + probLJ.slice(0, 5).join('; ') : ''));
+  // o teste de navegador e o servidor que imita a Vercel ficam no repositório (as capturas em docs/aprendiz/capturas/v3/)
+  const pw = await le('scripts/aprendiz.pw.mjs').catch(() => ''), srvT = await le('scripts/aprendiz-srv.mjs').catch(() => '');
+  ok(/from '\.\/aprendiz-srv\.mjs'/.test(pw) && /middleware\.js/.test(srvT) && /vercel\.json/.test(srvT) && /cleanUrls/.test(srvT), 'scripts/aprendiz.pw.mjs (Playwright) e scripts/aprendiz-srv.mjs (o servidor com o vercel.json e o middleware de verdade) estão no repositório');
 
   // --- fé ---
   const probFe = [];
@@ -615,9 +632,10 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   ok(naoUsadas.length === 0, 'toda mídia publicada é pedida por alguma unidade' + (naoUsadas.length ? ': ' + naoUsadas.slice(0, 5).map(m => m.id).join(', ') : ''));
   info(M.filmes.length + ' filmes, ' + M.livros.length + ' livros, ' + M.videos.length + ' vídeos, ' + M.imagens.length + ' imagens');
   // onde assistir (scripts/aprendiz-filmes.mjs)
-  let fo = null;
+  let fo = null, SEM_CARTAZ = null;
   try {
-    const { geraFilmesOnde } = await import('./aprendiz-filmes.mjs');
+    const mf = await import('./aprendiz-filmes.mjs'), geraFilmesOnde = mf.geraFilmesOnde;
+    SEM_CARTAZ = mf.SEM_CARTAZ;
     const { texto } = await geraFilmesOnde(raiz);
     const disco = await le('aprendiz/dados/filmes-onde.json').catch(() => null);
     ok(disco === texto, 'aprendiz/dados/filmes-onde.json é igual ao que scripts/aprendiz-filmes.mjs gera');
@@ -629,6 +647,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     const semArq = [];
     for (const it of Object.values(fo.itens)) if (it.cartaz && !(await existe(it.cartaz.slice(1)))) semArq.push(it.filme);
     ok(ruins.length === 0 && semArq.length === 0 && Object.keys(fo.itens).length === usados.size, 'filmes-onde: só os filmes das unidades, cartaz que existe no site, link só do TMDB (' + Object.values(fo.itens).filter(i => i.cartaz).length + ' com cartaz)');
+    ok(!!SEM_CARTAZ && SEM_CARTAZ.has('f-u30-dez-canoas') && !Object.values(fo.itens).some(i => SEM_CARTAZ.has(i.filme) && i.cartaz), 'filmes-onde: Dez Canoas nunca ganha o cartaz do Whatch (foto de atores yolŋu; a volta 3 não mostra povos aborígenes)');
   }
 
   // --- texto, de novo sobre tudo o que vai para a página ---

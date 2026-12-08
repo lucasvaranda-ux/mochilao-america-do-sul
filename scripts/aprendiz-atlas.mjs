@@ -647,6 +647,36 @@ export function gera(F) {
   for (const f of fios) itens.push({ k: 'fio', id: f.id, t: f.titulo, s: 'Fio · ' + f.pergunta, n: norm([f.titulo, f.pergunta].join(' ')) });
   saida['busca.json'] = comVersao({ v: 1, itens });
 
+  // lentes.json (volta 3): o que as unidades já dizem, junto num lugar, para a tabela caso × lente da U34 e para os
+  // brinquedos "Troque a lente" e "Advogado do outro lado". Nada aqui é texto novo.
+  const v3 = T.voltas.find(v => Array.isArray(v.teorias) && v.teorias.length) || null;
+  const teorias = v3 ? v3.teorias.map(t => ({ id: t.id, nome: t.nome, unidade: t.unidade, lente: t.lente, no: t.no, pergunta: t.pergunta, esconde: t.esconde || [], ano: (() => { const r = resumoU.find(x => x.id === t.unidade); return r && r.ancora ? r.ancora.ano : null; })() })) : [];
+  const casosV = v3 && Array.isArray(v3.casos) ? v3.casos.map(c => ({ id: c.id, nome: c.nome, no: c.no, onde: c.onde, voz_de: c.voz_de })) : [];
+  const lado = a => a ? { texto: a.texto, de_quem: a.de_quem || '', certeza: a.certeza, ressalva: a.ressalva || '' } : null;
+  const tabela = {}, cartas = [], posicoesDeb = [];
+  for (const id of ordem) {
+    const u = arquivoDe.get(id);
+    if (!u || u.exemplo) continue;
+    const af = x => (u.afirmacoes || []).find(a => a.id === x) || null;
+    const t = teorias.find(x => x.unidade === u.id);
+    let deu = false;
+    for (const l of u.lentes || []) {
+      const eh = !!(t && !deu && l.id === t.lente);
+      if (eh) deu = true;
+      cartas.push({ unidade: u.id, lente: l.id, teoria: eh ? t.id : null, diz: l.diz, quem: l.quem || '', objecao: l.objecao || '', certeza: l.certeza, ressalva: l.ressalva || '' });
+    }
+    for (const d of u.debates || []) {
+      const m = midiaPorId.get(d.filme || d.livro);
+      posicoesDeb.push({ unidade: u.id, debate: d.id, antes: d.antes, midia: m ? m.titulo : '', posicoes: (d.posicoes || []).map(p => ({ titulo: p.titulo, argumento: p.argumento })) });
+    }
+    for (const c of u.casos || []) {
+      const cel = { voz: lado(af(c.voz)), diz: lado(af(c.diz)), origem: c.origem, nao_ve: c.nao_ve || '' };
+      if (c.nao_ve_de !== undefined) cel.nao_ve_de = c.nao_ve_de || null;
+      (tabela[c.caso] = tabela[c.caso] || {})[u.id] = cel;
+    }
+  }
+  saida['lentes.json'] = comVersao({ v: 1, teorias, casos: casosV, tabela, cartas, posicoes: posicoesDeb });
+
   for (const u of unidades) {
     const usa = new Set(pedido.size ? [...pedido.entries()].filter(([, us]) => us.includes(u.id)).map(([id]) => id) : []);
     const res = { filmes: [], livros: [], videos: [], imagens: [] };

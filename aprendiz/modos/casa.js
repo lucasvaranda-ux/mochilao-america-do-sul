@@ -1,7 +1,7 @@
 // Aprendiz: Lição de casa (#/casa[?item=<id>]). A estante de filmes e livros pedidos pelas unidades,
 // com estado (para ver, vendo, visto), a cena e o trecho, onde assistir (do Whatch, quando houver)
 // e o debate, que abre depois de marcar "visto" ou "lido". A estante se agrupa pela unidade que pede
-// (na ordem da trilha) e filtra por volta (as duas, a 1, a 2) e por tipo. No computador: estante,
+// (na ordem da trilha) e filtra por volta (todas, a 1, a 2, a 3) e por tipo. No computador: estante,
 // detalhe e debate lado a lado. No celular: a lista; tocar abre o detalhe (o Voltar volta à lista).
 (function () {
   'use strict';
@@ -79,7 +79,7 @@
     col.appendChild(h('p', { class: 'pequeno fraco' }, 'Filmes e livros pedidos pelas unidades. A pergunta do debate vem antes; o debate abre depois de ver.'));
     var vs = voltasAbertas();
     if (vs.length > 1) {
-      var segV = U.botoes([{ id: 'todas', rotulo: 'As ' + (vs.length === 2 ? 'duas' : vs.length) + ' voltas' }].concat(vs.map(function (v) { return { id: v.id, rotulo: 'Volta ' + v.n }; })), filtroVolta(), function (f) { try { G().ui('casa_volta', f); } catch (e) { /* nada */ } desenha(); }, 'Volta');
+      var segV = U.botoes([{ id: 'todas', rotulo: 'Todas' }].concat(vs.map(function (v) { return { id: v.id, rotulo: 'Volta ' + v.n }; })), filtroVolta(), function (f) { try { G().ui('casa_volta', f); } catch (e) { /* nada */ } desenha(); }, 'Volta');
       segV.classList.add('casa-filtros', 'casa-voltas');
       col.appendChild(segV);
     }

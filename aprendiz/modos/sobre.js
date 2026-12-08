@@ -40,15 +40,19 @@
     col.appendChild(h('h1', null, 'Um atlas com uma trilha por cima'));
     col.appendChild(sec('o-que-e', 'O que é', [
       h('p', null, 'O Aprendiz junta filosofia, fé, arte, história, línguas e lugares no mesmo mapa. O atlas mostra quando, onde e o quê. A trilha sugere uma ordem, em voltas. Os fios ligam uma coisa à outra.'),
-      h('p', null, 'A trilha anda em espiral. ' + (voltas[0] ? 'A volta 1, "' + txt(voltas[0].titulo) + '", entrega o mapa inteiro cedo, com dez unidades.' : '') + ' As voltas seguintes voltam aos mesmos lugares com outras perguntas. O preço: a volta 1 é rasa de propósito.'),
+      h('p', null, 'A trilha anda em espiral. ' + (voltas[0] ? 'A volta 1, "' + txt(voltas[0].titulo) + '", entrega o mapa inteiro cedo, com ' + (voltas[0].unidades || []).length + ' unidades.' : '') + ' As voltas seguintes voltam aos mesmos lugares com outras perguntas. O preço: a volta 1 é rasa de propósito.'),
+      voltas.length > 1 ? lista(voltas.map(function (v) {
+        return h('span', null, h('strong', null, 'Volta ' + v.n + ', "' + txt(v.titulo) + '"'), (v.pergunta ? ': ' + txt(v.pergunta) : '') + ' ' + (v.unidades || []).length + ' unidades.' +
+          (v.n === 3 ? ' Sete teorias do porquê, uma por unidade (Marx, Weber, Durkheim, Otto e Eliade, Geertz, Harris, Boyer), olham os mesmos quatro casos: o terreiro de Umbanda, a Reforma, a vaca sagrada e John Frum, em Tanna. A voz de quem pratica vem primeiro, e nenhuma teoria ganha. A última unidade volta à primeira.' : ''));
+      })) : null,
       h('p', null, 'Cada unidade tem de 5 a 7 sessões de até 30 minutos: a porta (com uma aposta), o chão (onde e quando), as ideias, a lição de casa (um filme, um trecho de livro), o debate, a mão na massa e os fios. Nada fica trancado.')
     ]));
     col.appendChild(sec('leituras', 'Leituras assumidas', [
       h('p', null, 'Algumas palavras do pedido podiam ser lidas de mais de um jeito. Estas foram as escolhas. Todas podem ser trocadas sem refazer o resto.'),
       lista([
         h('span', null, h('strong', null, '"Clóvis de Morais"'), ' foi lido como Clóvis de Barros Filho, professor e filósofo brasileiro. Só a última unidade da volta 1 e um ponto do atlas dependem disso.'),
-        h('span', null, h('strong', null, '"Formas mais constritas" de fé'), ' foram lidas nos dois sentidos: as fechadas (de iniciação, de segredo, de poucos) e as estritas (de regra dura sobre a vida). O atlas tem as duas. As unidades sobre elas ficam para a volta 2.'),
-        h('span', null, h('strong', null, '"Teorias do porquê"'), ' viraram seis lentes lado a lado, sempre na mesma ordem: a tradição sobre si, história, antropologia, sociologia, ecologia e economia, ciência cognitiva. A voz da tradição vem primeiro. Cada lente traz o que ela não explica. Nenhuma fecha a questão.')
+        h('span', null, h('strong', null, '"Formas mais constritas" de fé'), ' foram lidas nos dois sentidos: as fechadas (de iniciação, de segredo, de poucos) e as estritas (de regra dura sobre a vida). O atlas tem as duas, e a volta 2 abre com elas: O segredo e A regra.'),
+        h('span', null, h('strong', null, '"Teorias do porquê"'), ' viraram seis lentes lado a lado, sempre na mesma ordem: a tradição sobre si, história, antropologia, sociologia, ecologia e economia, ciência cognitiva. A voz da tradição vem primeiro. Cada lente traz o que ela não explica. Nenhuma fecha a questão. Na volta 3, cada uma das sete teorias se liga a uma dessas seis (sociologia e ecologia aparecem duas vezes, de propósito).')
       ])
     ]));
     var g = h('dl', { class: 'sb-graus' });
@@ -89,20 +93,20 @@
         'Usamos os nomes e termos que a própria tradição usa, com fonte.',
         'Vídeos e livros de fé vêm em par: uma voz de dentro e uma de fora.',
         'Nada de segredo de rito, foto de iniciação ou de pessoa em transe, mesmo com licença livre.',
-        'As unidades do Atlântico negro e da Umbanda vão ao ar com o aviso "ainda não lida por alguém de terreiro". Essa leitura está pedida.',
+        'As unidades do Atlântico negro e da Umbanda vão ao ar com o aviso "ainda não lida por alguém de terreiro". Outras unidades de fé, e todas as da volta 3, dizem quem ainda precisa lê-las. Essas leituras estão pedidas.',
+        'Nenhum objeto sagrado secreto, nenhuma foto de povos aborígenes e nenhuma imagem figurativa do Profeta.',
         'A página nunca supõe a fé de quem lê, nem diz qual posição preferir.'
       ])
     ]));
     col.appendChild(sec('falta', 'O que ainda não cobre', [
-      h('p', null, 'A volta 1 é um mapa. Ficam para depois:'),
+      h('p', null, 'As três voltas estão abertas. Ficam para depois:'),
       lista([
-        'As voltas 2 e 3, a começar pelas fés fechadas e pelas estritas.',
-        'Texto e fonte dos pontos do atlas que aparecem esmaecidos ("ainda por abrir"). Buracos conhecidos: Oceania, Sudeste Asiático, Coreia, Etiópia cristã, mulheres filósofas antes do século 20, novas religiões.',
-        'A leitura das unidades 8 e 9 por alguém de terreiro.',
+        'Texto e fonte dos pontos do atlas que aparecem esmaecidos ("ainda por abrir"). Buracos conhecidos: Sudeste Asiático, novas religiões, a psicanálise como lente.',
+        'A leitura das unidades marcadas "ainda não lida por…", a começar pelas 8 e 9, por alguém de terreiro.',
         'Fronteiras históricas no mapa, ano a ano.',
         'Perguntar ao vivo a uma IA ("ligue estes dois"). Sem isso, as conexões são as escritas e conferidas.',
         'Levar o progresso de um aparelho a outro sem arquivo.',
-        'Mais brinquedos: mapa mudo, adivinhe a era, troque a lente.'
+        'Mais brinquedos: mapa mudo, adivinhe a era, só um tema.'
       ])
     ]));
     col.appendChild(sec('aparelho', 'O que fica no aparelho', [

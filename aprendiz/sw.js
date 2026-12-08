@@ -1,7 +1,7 @@
 // Aprendiz sem internet. Filho do estudos/sw.js, com três caches:
 //   casca  (aprendiz-casca-<versão>): a página, os estilos, os scripts, os modos, as peças, os ícones e o mapa.
 //          Cópia na hora e atualiza por trás. Troca inteira quando a VERSAO sobe.
-//   dados  (aprendiz-dados): atlas, conexões, mídias, busca, filmes e cada unidade. Rede primeiro; sem rede, a cópia.
+//   dados  (aprendiz-dados): atlas, conexões, mídias, busca, filmes, lentes (volta 3) e cada unidade. Rede primeiro; sem rede, a cópia.
 //   imagens (aprendiz-img): fotos das unidades e cartazes do Whatch. Cópia primeiro (o nome não muda).
 // No endereço do app (aprendiz.madeinbr.app) o escopo é "/"; em outro endereço, "/aprendiz".
 // Diferente do Estudos, aqui um 404 é só erro: a página mostra "Tentar de novo".
@@ -25,7 +25,7 @@ var CASCA_ARQS = [APP, R + 'aprendiz.css', R + 'css/b.css', R + 'css/c.css', R +
   .concat(MODOS.map(function (m) { return R + 'modos/' + m + '.js'; }))
   .concat(PECAS.map(function (p) { return R + 'pecas/' + p + '.js'; }));
 // o que vem junto com a trilha inteira, além do que a página pede
-var DADOS_FIXOS = [R + 'dados/atlas.json', R + 'dados/conexoes.json', R + 'dados/midias.json', R + 'dados/busca.json', R + 'dados/filmes-onde.json'];
+var DADOS_FIXOS = [R + 'dados/atlas.json', R + 'dados/conexoes.json', R + 'dados/midias.json', R + 'dados/busca.json', R + 'dados/filmes-onde.json', R + 'dados/lentes.json'];
 
 function ehDado(p) { return p.indexOf(R + 'dados/') === 0; }
 function ehImg(p) { return p.indexOf(R + 'img/') === 0 || /^\/telas\/cartazes\/[0-9a-f]{16}\.(webp|jpg|jpeg|png)$/.test(p); }

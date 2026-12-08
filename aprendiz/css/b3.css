@@ -119,3 +119,35 @@
 @media (min-width: 1100px) {
   html.com-painel .tl-cena, html.com-painel .adv-lados, html.com-painel .adv-lado-a-lado, html.com-painel .adv-ops { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- Trilha: as sete lentes e os quatro casos (recolhidos) e o laço da U34 de volta à U1 ---------- */
+.tr-teorias .tr-jeito .num { font-size: 13px; }
+.tr-casos { padding: 0 14px 14px; }
+.tr-casos .k { margin: 4px 0 6px; }
+.tr-casos-l { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); }
+.tr-casos-l li { padding: 8px 10px; border-radius: 10px; background: var(--fundo); border: 1px solid var(--linha); border-left: 3px solid var(--d-fe); min-width: 0; overflow-wrap: anywhere; }
+.tr-casos > p:last-child { margin: 0; }
+.tr-laco { margin: 16px 0 0; padding: 14px 16px; border: 1px dashed var(--acento); border-radius: var(--raio); background: var(--s1); display: grid; gap: 6px; max-width: 72ch; }
+.tr-laco .k, .tr-laco-t { margin: 0; }
+.tr-laco-t { font-family: var(--serifa); font-size: 17px; line-height: 1.45; }
+.tr-laco-a { display: inline-flex; align-items: center; gap: 8px; min-height: var(--toque); font-weight: 700; justify-self: start; }
+.tr-laco-s { font-size: 20px; line-height: 1; color: var(--acento); }
+.tr-laco-li { margin: 2px 0 0; }
+.tr-laco-l { display: flex; align-items: center; gap: 8px; min-height: var(--toque); padding: 4px 8px 4px 44px; border-radius: 10px; color: var(--tinta2); text-decoration: none; font-size: 14px; }
+.tr-laco-l:hover { background: var(--s2); color: var(--tinta); }
+
+/* ---------- a U34 volta à U1: a aposta antiga na porta e o botão do fim ---------- */
+.bl-fecho { padding: 16px 18px; border-radius: var(--raio); background: var(--s1); border: 1px solid var(--linha); border-left: 4px solid var(--acento); }
+.bl-fecho > .k { margin: 0 0 6px; }
+.bl-fecho h3 { font-size: 20px; margin: 4px 0 6px; }
+.fecho-corpo > p { margin: 6px 0; }
+.fecho-dep { margin-top: 8px; }
+.fecho-dep > p { margin: 0; }
+.bl-fecho-fim { border-style: dashed; border-left-style: solid; display: grid; gap: 10px; justify-items: start; }
+.fecho-t { margin: 0; font: 400 19px/1.5 var(--serifa); max-width: 60ch; }
+.fecho-bt { display: inline-flex; align-items: center; gap: 8px; }
+.fecho-bt .glifo { fill: currentColor; }
+
+/* ---------- Lição de casa: o filtro das três voltas numa linha só ---------- */
+.casa-voltas { flex-wrap: nowrap; }
+.casa-voltas button { padding-left: 11px; padding-right: 11px; white-space: nowrap; }

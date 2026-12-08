@@ -1,9 +1,11 @@
-// Aprendiz: a Trilha (#/trilha). A direção sugerida, sem trancar nada: as três voltas à vista
-// (a 1 e a 2 abertas, a 3 prevista), as unidades da volta escolhida e "Hoje" (próxima sessão entre
-// todas as voltas abertas, cartões do dia, lição de casa da unidade que vem, fio do dia, cronômetro
-// 5 / 15 / 10). No computador, três colunas (o caminho com o ano de cada âncora, a volta, Hoje); com
-// uma unidade aberta ao lado, fica só a lista (o caminho). Passar ou focar numa unidade acende o trecho
-// dela na régua do tempo (evento "aprendiz:acende", { unidade }).
+// Aprendiz: a Trilha (#/trilha). A direção sugerida, sem trancar nada: as três voltas à vista e abertas
+// (um segmentado entre elas, que abre na volta da próxima sessão), as unidades da volta escolhida e "Hoje"
+// (próxima sessão entre todas as voltas abertas, cartões do dia, lição de casa da unidade que vem, fio do
+// dia, cronômetro 5 / 15 / 10). A volta 2 mostra os oito jeitos de viajar; a volta 3, as sete lentes e os
+// quatro casos (recolhidos) e o laço da última unidade de volta à primeira (trilha.json > fecho).
+// No computador, três colunas (o caminho com o ano de cada âncora, a volta, Hoje); com uma unidade aberta
+// ao lado, fica só a lista (o caminho). Passar ou focar numa unidade acende o trecho dela na régua do tempo
+// (evento "aprendiz:acende", { unidade }).
 (function () {
   'use strict';
   if (!window.APRENDIZ) return;
@@ -91,6 +93,8 @@
     return h('li', { 'data-dominio': u.dominio }, acende(a, u));
   }
 
+  function voltasFechadas(atlas) { return ((atlas.trilha && atlas.trilha.voltas) || []).some(function (v) { return !v.aberta; }); }
+
   function colHoje(atlas, lista) {
     var col = h('aside', { class: 'tr-hoje', 'aria-labelledby': 'tr-hoje-t' }, h('h2', { id: 'tr-hoje-t' }, 'Hoje'));
     // próxima sessão
@@ -111,7 +115,7 @@
       var algumaPronta = lista.some(pronta);
       col.appendChild(h('div', { class: 'cartao tr-prox' },
         h('p', { class: 'k' }, 'Próxima sessão'),
-        h('p', null, algumaPronta ? 'Você fez todas as sessões das unidades prontas. A próxima volta está sendo escrita; enquanto isso, os cartões e o atlas seguem abertos.' : 'As unidades estão sendo escritas e conferidas. Enquanto isso, o atlas já está aberto para brincar.'),
+        h('p', null, algumaPronta ? (voltasFechadas(atlas) ? 'Você fez todas as sessões das unidades prontas. A próxima volta está sendo escrita; enquanto isso, os cartões e o atlas seguem abertos.' : 'Você fez todas as sessões das três voltas. A trilha termina onde começou, na mão na parede; os cartões, o atlas e os brinquedos seguem abertos.') : 'As unidades estão sendo escritas e conferidas. Enquanto isso, o atlas já está aberto para brincar.'),
         h('div', { class: 'tr-acoes' }, h('a', { class: 'bt', href: '#/atlas', 'data-ir': 'atlas' }, 'Abrir o atlas'), h('a', { class: 'bt', href: '#/brincar', 'data-ir': 'brincar' }, 'Brincar'))));
     }
     // continuar
@@ -221,6 +225,57 @@
     return det;
   }
 
+  // volta 3: as sete teorias (cada uma com a pergunta curta e a unidade) e os quatro casos que passam por todas
+  var NUM = ['zero', 'uma', 'duas', 'três', 'quatro', 'cinco', 'seis', 'sete', 'oito', 'nove'];
+  function porExtenso(n, fem) { var t = NUM[n] || String(n); return fem ? t : t === 'uma' ? 'um' : t === 'duas' ? 'dois' : t; }
+  function lentesDaVolta(v, lista) {
+    var ts = (v.teorias || []).filter(function (t) { return t && t.id && t.nome; });
+    if (!ts.length) return null;
+    var porId = {};
+    lista.forEach(function (u) { porId[u.id] = u; });
+    var cs = (v.casos || []).filter(function (c) { return c && c.id && c.nome; });
+    var ul = h('ul', { class: 'tr-jeitos tr-teorias' });
+    cada(ts, function (t) {
+      var u = porId[t.unidade];
+      var us = h('span', { class: 'tr-jeito-us' });
+      if (u) us.appendChild(acende(h('a', { class: 'chip tr-jeito-u num', href: '#/u/' + u.id, 'data-ir': '#/u/' + u.id, 'data-dominio': u.dominio, title: txt(u.titulo), 'aria-label': 'Unidade ' + u.n + ': ' + txt(u.titulo) }, String(u.n)), u));
+      ul.appendChild(h('li', { class: 'tr-jeito' }, h('strong', null, txt(t.nome)), h('span', { class: 'pequeno' }, txt(t.pergunta)), u ? h('span', { class: 'pequeno fraco num' }, anoAncora(u)) : null, us));
+    });
+    var casos = null;
+    if (cs.length) {
+      casos = h('div', { class: 'tr-casos' }, h('p', { class: 'k' }, 'Os ' + porExtenso(cs.length) + ' casos que passam por todas'));
+      var cl = h('ul', { class: 'tr-casos-l' });
+      cada(cs, function (c) { cl.appendChild(h('li', null, h('strong', null, txt(c.nome)), c.onde ? h('span', { class: 'pequeno fraco' }, ' · ' + txt(c.onde)) : null)); });
+      casos.appendChild(cl);
+      casos.appendChild(h('p', { class: 'pequeno fraco' }, 'Em cada caso, a voz de quem pratica vem primeiro, com o mesmo tamanho. Na última unidade, os casos e as lentes aparecem lado a lado numa tabela.'));
+    }
+    var det = h('details', { class: 'tr-jeitos-d tr-lentes-d' },
+      h('summary', null,
+        h('span', { class: 'tr-jeitos-t' }, 'As ' + porExtenso(ts.length, true) + ' lentes e os ' + porExtenso(cs.length) + ' casos'),
+        h('span', { class: 'tr-jeitos-n pequeno' }, ts.map(function (t) { return txt(t.nome); }).join(' · ') + (cs.length ? ' · ' + cs.map(function (c) { return txt(c.nome); }).join(', ') : '')),
+        h('span', { class: 'tr-jeitos-ab pequeno fraco', 'aria-hidden': 'true' }, 'ver as perguntas')),
+      ul, casos);
+    try { if (G().ui('trilha_lentes') === 1) det.open = true; } catch (e) { /* nada */ }
+    det.addEventListener('toggle', function () { try { G().ui('trilha_lentes', det.open ? 1 : 0); } catch (e) { /* nada */ } });
+    return det;
+  }
+  /** o laço da última unidade da volta de volta à primeira (trilha.json > fecho), no fim da grade e na lista */
+  function laco(v, lista, curto) {
+    var f = v && v.fecho;
+    if (!f || !f.volta_a) return null;
+    var alvo = lista.filter(function (u) { return u.id === f.volta_a; })[0], de = lista.filter(function (u) { return u.id === f.unidade; })[0];
+    if (!alvo) return null;
+    var a = h('a', { href: '#/u/' + alvo.id, 'data-ir': '#/u/' + alvo.id, class: curto ? 'tr-laco-l' : 'tr-laco-a' },
+      h('span', { class: 'tr-laco-s', 'aria-hidden': 'true' }, '↺'),
+      h('span', null, (curto ? 'De volta à ' : 'Voltar à ') + 'U' + alvo.n + ', ' + txt(alvo.curto || alvo.titulo)));
+    acende(a, alvo);
+    if (curto) return h('li', { class: 'tr-laco-li', 'data-dominio': alvo.dominio }, a);
+    return h('div', { class: 'tr-laco', 'data-dominio': alvo.dominio },
+      h('p', { class: 'k' }, de ? 'Depois da U' + de.n : 'O fim da trilha'),
+      f.texto ? h('p', { class: 'tr-laco-t' }, txt(f.texto)) : null,
+      a);
+  }
+
   function colVolta(v, voltas, abertas, lista, atlas, aberta) {
     var vol = h('section', { class: 'tr-volta', 'aria-labelledby': 'tr-volta-t', 'data-volta': v.id });
     if (abertas.length > 1) {
@@ -237,10 +292,14 @@
     if (v.pergunta) vol.appendChild(h('p', { class: 'tr-volta-perg' }, txt(v.pergunta)));
     var jeitos = jeitosDaVolta(v, lista);
     if (jeitos) vol.appendChild(jeitos);
+    var lentes = lentesDaVolta(v, lista);
+    if (lentes) vol.appendChild(lentes);
     if (v.nota) vol.appendChild(h('p', { class: 'tr-volta-nota pequeno' }, txt(v.nota)));
     var grade = h('div', { class: 'tr-cartoes' });
     cada(lista.filter(function (u) { return (v.unidades || []).indexOf(u.id) >= 0 || (u.exemplo && v === abertas[0]); }), function (u) { grade.appendChild(cartaoUnidade(u, atlas, u.id === aberta)); });
     vol.appendChild(grade);
+    var lc = laco(v, lista, false);
+    if (lc) vol.appendChild(lc);
     // a outra volta aberta, num atalho no fim (no celular a lista da esquerda não aparece)
     var outras = abertas.filter(function (x) { return x !== v; });
     cada(outras, function (o) {
@@ -280,6 +339,8 @@
       if (v.aberta) {
         var ol = h('ol', { class: 'tr-lista' });
         cada(lista.filter(function (u) { return (v.unidades || []).indexOf(u.id) >= 0 || (u.exemplo && v === abertas[0]); }), function (u) { ol.appendChild(itemLista(u, u.id === aberta || (!aberta && u.id === foco.unidade))); });
+        var lcl = laco(v, lista, true);
+        if (lcl) ol.appendChild(lcl);
         bloco.appendChild(ol);
       } else if ((v.previstas || []).length) {
         var ul = h('ul', { class: 'tr-previstas' });

@@ -171,6 +171,56 @@
   function jv(el, b, C, k) { return fimDaVolta(el, b, C, k); }
   function jl(el, b, C, k) { return fimDaVolta(el, b, C, k); }
 
+  // ---------- o fecho da trilha (trilha.json > fecho): a última unidade volta à primeira ----------
+  // Na porta da U34, a aposta que a pessoa fez na U1 (e o que disse depois dela); no fim da última sessão, o texto
+  // do fecho e o botão "Voltar à mão na parede".
+  function fechoDe(atlas, id) {
+    var vs = (atlas && atlas.trilha && atlas.trilha.voltas) || [];
+    for (var i = 0; i < vs.length; i++) { var f = vs[i] && vs[i].fecho; if (f && f.unidade === id && U.idOk(f.volta_a)) return f; }
+    return null;
+  }
+  function resumoDe(atlas, id) { return por(atlas && atlas.unidades, id); }
+  function fechoPorta(C, f) {
+    var alvo = resumoDe(C.atlas, f.volta_a);
+    var nome = alvo ? txt(alvo.curto || alvo.titulo) : f.volta_a;
+    var ir = '#/u/' + f.volta_a;
+    var caixa = h('div', { class: 'bl-fecho' }, h('p', { class: 'k' }, alvo ? 'Lá na unidade ' + alvo.n + ', ' + nome : 'Lá no começo'));
+    var corpo = h('div', { class: 'fecho-corpo' }, h('p', { class: 'pequeno fraco' }, 'Procurando a sua resposta…'));
+    caixa.appendChild(corpo);
+    function nada() {
+      U.limpa(corpo);
+      corpo.appendChild(h('p', null, 'Você ainda não passou ' + comPrep('por', nome) + '. Dá para começar por aqui e voltar lá depois.'));
+      corpo.appendChild(h('p', null, h('a', { href: ir, 'data-ir': ir }, 'Abrir ' + comPrep('', nome) + ' →')));
+    }
+    A.dados('u/' + f.volta_a).then(function (u1) {
+      var achou = false;
+      U.limpa(corpo);
+      cada(u1 && u1.sessoes, function (s) {
+        cada(s.blocos, function (b) {
+          if (!b || b.t !== 'aposta' || !U.idOk(b.id)) return;
+          var ap = G().aposta(f.volta_a + '.' + b.id), dep = (G().resposta(f.volta_a + '.' + b.id + '.depois') || '').trim();
+          if (!(ap && ap.texto) && !dep) return;
+          achou = true;
+          corpo.appendChild(h('h3', null, txt(b.pergunta)));
+          if (ap && ap.texto) corpo.appendChild(h('blockquote', { class: 'minha' }, h('p', null, ap.texto), h('p', { class: 'pequeno fraco' }, 'Você escreveu em ' + dataBR(ap.em) + '.')));
+          if (dep) corpo.appendChild(h('div', { class: 'fecho-dep' }, h('p', { class: 'pequeno' }, 'No fim daquela unidade, você disse:'), h('blockquote', { class: 'minha' }, h('p', null, dep))));
+        });
+      });
+      if (!achou) { nada(); return; }
+      corpo.appendChild(h('p', { class: 'pequeno fraco' }, 'Guarde esta resposta por perto: no fim desta unidade, sete lentes olham de novo para a mesma parede.'));
+    }, nada);
+    return caixa;
+  }
+  function fechoFim(C, f) {
+    var alvo = resumoDe(C.atlas, f.volta_a);
+    var nome = alvo ? txt(alvo.curto || alvo.titulo) : f.volta_a;
+    var ir = '#/u/' + f.volta_a;
+    return h('div', { class: 'bl-fecho bl-fecho-fim', 'data-dominio': alvo ? alvo.dominio : null },
+      h('p', { class: 'k' }, 'O fim da trilha'),
+      f.texto ? h('p', { class: 'fecho-t' }, txt(f.texto)) : null,
+      h('a', { class: 'bt pri fecho-bt', href: ir, 'data-ir': ir }, U.glifo(alvo ? alvo.dominio : 'arte'), h('span', null, 'Voltar ' + comPrep('a', nome))));
+  }
+
   // ---------- mídia: cartaz, capa, onde assistir ----------
   var FO = null;
   function carregaFO() {
@@ -935,6 +985,7 @@
     U.limpa(art);
     var i = (u.sessoes || []).indexOf(s), tot = (u.sessoes || []).length;
     var tipos = C.atlas.tipos_sessao || {};
+    var fecho = fechoDe(C.atlas, u.id);
     art.appendChild(h('header', { class: 'un-s-cab' },
       h('p', { class: 'k' }, 'Sessão ' + (i + 1) + ' de ' + tot + ' · ' + (tipos[s.tipo] || s.tipo) + (s.minutos ? ' · ' + s.minutos + ' min' : '')),
       h('h2', { tabindex: '-1' }, txt(s.titulo))));
@@ -948,9 +999,11 @@
       bl._bloco = { chave: chave, dados: b };
       if (COM_NOTA[b.t]) bl.appendChild(notasDoBloco(C, chave, function () { if (bl.classList.contains('na-margem')) desenhaMargem(C, bl._bloco); }));
       art.appendChild(bl);
+      if (fecho && i === 0 && j === 0) art.appendChild(h('div', { class: 'bl bl-t-fecho' }, fechoPorta(C, fecho)));
     });
     var ultima = i === tot - 1;
     if (ultima) art.appendChild(fimDaUnidade(C));
+    if (ultima && fecho) art.appendChild(h('div', { class: 'bl bl-t-fecho' }, fechoFim(C, fecho)));
     // concluir
     var feitas = feitasDe(u), feita = feitas.indexOf(s.id) >= 0;
     var st = h('p', { class: 'pequeno', role: 'status' });

@@ -229,8 +229,8 @@
   }
 
   var cacheDados = {};
-  var NOMES_DADOS = { atlas: 'dados/atlas.json', conexoes: 'dados/conexoes.json', midias: 'dados/midias.json', busca: 'dados/busca.json', 'filmes-onde': 'dados/filmes-onde.json', mundo: 'mapa/mundo.json' };
-  /** dados('atlas' | 'conexoes' | 'midias' | 'busca' | 'filmes-onde' | 'mundo' | 'u/<id da unidade>') -> Promise do JSON.
+  var NOMES_DADOS = { atlas: 'dados/atlas.json', conexoes: 'dados/conexoes.json', midias: 'dados/midias.json', busca: 'dados/busca.json', 'filmes-onde': 'dados/filmes-onde.json', mundo: 'mapa/mundo.json', lentes: 'dados/lentes.json' };
+  /** dados('atlas' | 'conexoes' | 'midias' | 'busca' | 'filmes-onde' | 'mundo' | 'lentes' | 'u/<id da unidade>') -> Promise do JSON.
       Fica na memória; se falhar, sai da memória (o próximo pedido tenta de novo). */
   function dados(nome) {
     var caminho = NOMES_DADOS[nome];

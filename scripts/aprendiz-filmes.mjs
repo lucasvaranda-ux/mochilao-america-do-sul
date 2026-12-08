@@ -12,6 +12,9 @@ const RAIZ = new URL('../', import.meta.url);
 const existe = async (p, raiz) => access(new URL(p, raiz)).then(() => true, () => false);
 const lista = v => (Array.isArray(v) ? v.filter(x => typeof x === 'string' && x.trim()).slice(0, 12) : []);
 const LOCAL = /^\/telas\/cartazes\/[a-f0-9]{16}\.(webp|jpg|jpeg|png)$/;
+// filmes que nunca ganham o cartaz do Whatch, mesmo que o robô de pôsteres ache um: o de Dez Canoas (U30) é foto de
+// atores yolŋu, e a volta 3 não mostra foto de povos aborígenes. Sem cartaz, a página desenha um (título e ano).
+export const SEM_CARTAZ = new Set(['f-u30-dez-canoas']);
 const IMDB = /^tt\d{7,8}$/;
 
 /** os filmes que as unidades pedem: [{ id, imdb, telas_id, titulo, unidades }] */
@@ -52,7 +55,7 @@ export async function geraFilmesOnde(raiz = RAIZ) {
     const p = (f.telas_id && itensP[f.telas_id] && [f.telas_id, itensP[f.telas_id]]) || pI.get(f.imdb) || null;
     const s = (f.telas_id && titulos[f.telas_id] && [f.telas_id, titulos[f.telas_id]]) || sI.get(f.imdb) || null;
     const it = { filme: f.id, telas_id: (s && s[0]) || (p && !p[0].startsWith('saga-') && p[0]) || f.telas_id || null, unidades: f.unidades };
-    if (p && LOCAL.test(p[1].local || '') && await existe(p[1].local.slice(1), raiz)) {
+    if (p && !SEM_CARTAZ.has(f.id) && LOCAL.test(p[1].local || '') && await existe(p[1].local.slice(1), raiz)) {
       it.cartaz = p[1].local;
       if (Number.isInteger(p[1].w) && Number.isInteger(p[1].h)) { it.w = p[1].w; it.h = p[1].h; }
       it.cartaz_de = p[1].fonte === 'tmdb' ? 'TMDB' : 'Wikipedia';

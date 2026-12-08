@@ -508,7 +508,7 @@
     } catch (e) { /* nada */ }
   }
   function listaParaGuardar() {
-    var r = A.raiz, l = [r + 'dados/atlas.json', r + 'dados/conexoes.json', r + 'dados/midias.json', r + 'dados/busca.json', r + 'mapa/mundo.json'];
+    var r = A.raiz, l = [r + 'dados/atlas.json', r + 'dados/conexoes.json', r + 'dados/midias.json', r + 'dados/busca.json', r + 'dados/lentes.json', r + 'mapa/mundo.json'];
     (ATLAS && ATLAS.unidades || []).forEach(function (u) { if (u.versao && (!u.exemplo || EXEMPLO)) l.push(r + 'dados/u/' + u.id + '.json'); });
     return l;
   }
