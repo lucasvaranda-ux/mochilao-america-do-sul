@@ -67,7 +67,8 @@ function notas({ apostas = {}, respostas = {} } = {}) {
 
 // ---------- capturas ----------
 let nCap = 0;
-if (CAPTURAS) { mkdirSync(CAP, { recursive: true }); for (const f of readdirSync(CAP)) if (f.endsWith('.png')) unlinkSync(path.join(CAP, f)); }
+// a rodada inteira refaz as capturas (as antigas saem); com --so, só as das seções pedidas são trocadas
+if (CAPTURAS) { mkdirSync(CAP, { recursive: true }); if (!SO.length) for (const f of readdirSync(CAP)) if (f.endsWith('.png')) unlinkSync(path.join(CAP, f)); }
 const temConvert = spawnSync('convert', ['-version']).status === 0;
 async function captura(p, nome, opcoes = {}) {
   if (!CAPTURAS || nCap >= 30) return;

@@ -40,7 +40,7 @@ Toda frente roda o gerador depois de mexer em `fonte/` e o teste antes de dizer 
 |---|---|
 | `APRENDIZ.raiz` | `'/aprendiz/'` (os arquivos do app; vale em aprendiz.madeinbr.app e em mochilao.madeinbr.app/aprendiz) |
 | `APRENDIZ.util` (= `U`) | utilidades, abaixo |
-| `APRENDIZ.dados(nome)` | Promise do JSON. Nomes: `'atlas'`, `'conexoes'`, `'midias'`, `'busca'`, `'filmes-onde'`, `'mundo'`, `'u/<id>'`. Fica na memória; se falhar, sai da memória (o próximo pedido tenta de novo). O erro traz `e.status` (404, 500...). Quem chama mostra "Tentar de novo". |
+| `APRENDIZ.dados(nome)` | Promise do JSON. Nomes: `'atlas'`, `'conexoes'`, `'midias'`, `'busca'`, `'filmes-onde'`, `'mundo'`, `'lentes'` (volta 3), `'u/<id>'`. Fica na memória; se falhar, sai da memória (o próximo pedido tenta de novo). O erro traz `e.status` (404, 500...). Quem chama mostra "Tentar de novo". |
 | `APRENDIZ.peca(nome, fn)` | registra uma peça |
 | `APRENDIZ.carregaPeca(nome)` | Promise; carrega `aprendiz/pecas/<nome>.js` se ainda não registrada |
 | `APRENDIZ.montaPeca(el, nome, args, ctx)` | carrega e monta; nunca lança; se der erro ou a peça deixar `el` vazio, `el` ganha `.vazia` (some) |
@@ -74,8 +74,8 @@ Forma: `#/<modo>[/<parte>...][?chave=valor&...]`. O `#` vence o que está guarda
 | `#/trilha` (padrão) | `trilha` (B) | |
 | `#/atlas` | `atlas` (C) | `v=tres|tempo|mapa|fios` (sem `v`: no computador `tres`, no celular o último usado), `fio=<id de fio pronto>` |
 | `#/u/<unidade>[/<sessão>]` | `unidade` (B) | |
-| `#/brincar` | `brincar` (C) | `j=acaso|dois|ano|surpresa|linha`, `a=`, `b=` (nós), `ano=`, `s=` (semente) |
-| `#/casa`, `#/revisar`, `#/caderno`, `#/sobre` | `casa`, `revisar`, `caderno`, `sobre` (B) | `casa`: `item=<id>`; `caderno`: `s=notas|respostas|viagens|fios|progresso|guardar` |
+| `#/brincar` | `brincar` (C) | `j=acaso|dois|ano|surpresa|linha|lente|advogado`, `a=`, `b=` (nós), `ano=`, `s=` (semente); no `lente`, `m=sete|seis` e `f=1` (fácil); no `advogado`, `p=<unidade>.<debate>` ou `v=lentes&p=<caso>.<teoria>.<teoria>` |
+| `#/casa`, `#/revisar`, `#/caderno`, `#/sobre` | `casa`, `revisar`, `caderno`, `sobre` (B) | `casa`: `item=<id>`; `caderno`: `s=notas|respostas|viagens|lentes|fios|progresso|guardar` |
 
 O foco vai na mesma consulta, em qualquer modo: `no=<id>`, `u=<id>`, `anos=<a>..<b>` (anos com sinal), `dom=<id>,<id>`. `lerRota` devolve `{ modo, partes, q, foco }`; `montaRota({modo, partes, q}, foco)` escreve.
 
@@ -185,6 +185,17 @@ As 17 cenas da volta 2 seguem as mesmas regras. A forma final dos args está no 
 
 Item sem `fonte` não entra em nenhuma cena; o `guardado` da `porta-fechada` sem fonte é frase do próprio Aprendiz. Ao acrescentar uma cena: o nome em `base.json > cenas`, em `PECAS` do `sw.js` (com `VERSAO` nova), um exemplo marcado em `banco2.js` e a regra dos args em `scripts/aprendiz-cenas.mjs`.
 
+### Volta 3 (08/12/2026)
+
+O desenho inteiro está em `docs/aprendiz/desenho-volta3.md`; o que ele fixa e a casca usa:
+
+- **Trilha** (`trilha.json`, volta `v3`): `teorias [{ id, nome, unidade, lente (uma das seis), no, pergunta, esconde [palavras] }]` (as sete, na ordem), `casos [{ id (terreiro|reforma|vaca|tanna), nome, no, onde, voz_de }]` e `fecho { unidade: "u34-boyer", volta_a: "u01-mao-na-parede", texto }`. A Trilha mostra "As sete lentes e os quatro casos" (recolhido, `ui('trilha_lentes')`) e o laço da U34 para a U1, na lista e depois dos cartões; a unidade do `fecho` mostra, na porta, a aposta que a pessoa fez na U1 (e o que disse depois dela) e, no fim da última sessão, o texto do fecho e o botão "Voltar à mão na parede".
+- **Unidade**: campo `casos [{ caso, voz (afirmação "tradicao"), diz (afirmação "leitura"), origem (autor|herdeiro|aprendiz), nao_ve, nao_ve_de? }]` e, na U33, `vozes_antes`. Último jogo da última sessão: `{ "t": "jogo", "jogo": "escreva", "id": "jl", "texto": "O que esta lente vê, e o que ela não vê?" }`.
+- **`dados/lentes.json`** (gerado por `aprendiz-atlas.mjs`; nome `'lentes'` em `APRENDIZ.dados`; em `DADOS_FIXOS` do `sw.js`): `{ v, versao, teorias (com o ano da âncora), casos, tabela: { <caso>: { <unidade>: { voz, diz ({texto, de_quem, certeza, ressalva}), origem, nao_ve, nao_ve_de? } } }, cartas: [{ unidade, lente, teoria|null, diz, quem, objecao, certeza, ressalva }] (as lentes de todas as unidades), posicoes: [{ unidade, debate, antes, midia, posicoes [2] }] (os debates de todas) }`. Nada aqui é texto novo.
+- **Guarda** (chaves que já passam em `chaveOk`): `<unidade>.jl`; `u34-boyer.x-<caso>` (a oitava linha da tabela, "E você?") e `u34-boyer.x-volta`; `brincar.advogado.<unidade>.<debate>` e `brincar.advogado.<caso>.<teoria>` (o texto; a escolha do lado em `escolha`); `ui('troque')` = `[vistos, reconhecidos]`.
+- **Cenas** (args no começo de cada arquivo, conferidos por `scripts/aprendiz-cenas.mjs`, exemplos em `pecas/teste/banco3.js`): `frase-inteira` (U28), `elos` (U29), `efervescencia` (U30), `limiar` (U31) em `css/d5.css`; `piscadela` (U32), `conta-da-vaca` (U33), `quase-comum` e `tabela-lentes` (U34) em `css/d6.css`. A casca da volta 3 (jl, Caderno › As lentes, os brinquedos, a Trilha, o fecho) está em `css/b3.css`. Na unidade larga, o bloco da `tabela-lentes` (classe `bl-p-tabela-lentes`) ocupa a coluna inteira da sessão.
+- **Testes de navegador**: `scripts/aprendiz-srv.mjs` (servidor local que imita a Vercel: `cleanUrls`, cabeçalhos, redirecionamentos e reescritas do `vercel.json`, e o `middleware.js` de verdade em `aprendiz.localhost`) e `scripts/aprendiz.pw.mjs` (Playwright, rede interceptada; capturas em `docs/aprendiz/capturas/v3/`).
+
 ## 9. Os dados gerados (`aprendiz/dados/`, leitura)
 
 - **`atlas.json`**: `v, versao, hoje, escala, dominios, eras, continentes, regioes, perguntas, tracos, tipos_conexao, bases_conexao, lentes, graus, tipos_afirmacao, tipos_no, tipos_sessao, jogos, tipos_cartao, vozes, cenas, pecas_genericas`, `trilha: { voltas }`, `unidades: [resumo]` e `nos: [nó]`. Cada nó é o da fonte mais `era`, `continente`, `xy: [x, y]` (0 a 1; x = `U.xTempo(inicio)`, y = raia do domínio na ordem de `dominios`, com sub-raias), `unidades: [ids]` (as que tocam o nó) e `n_conexoes`. Cada resumo de unidade: `id, n, volta, titulo, curto, pergunta, resumo, dominio, dominios2, estado ("pronta" | "rascunho" | "planejada"), curta, exemplo, revisao_externa, ancora {no, lugar, ano, quando_txt, lat, lon}, era, nos, sessoes [{id, tipo, titulo, minutos}], minutos, tem {filmes, livros, videos, imagens, lentes, cenas, pecas, jogos, cartoes, afirmacoes, graus}, n_conexoes, versao`. Unidade sem arquivo aparece como `planejada`, com os dados de `trilha.json`. A de exemplo aparece com `exemplo: true` (a trilha não a lista; quem lista unidades esconde as de exemplo, a não ser com `?exemplo=1` no endereço).
@@ -192,7 +203,8 @@ Item sem `fonte` não entra em nenhuma cena; o `guardado` da `porta-fechada` sem
 - **`midias.json`**: `filmes, livros, videos, imagens`, cada item com `grupo` e `pedido_por: [unidades]`.
 - **`busca.json`**: `itens: [{ k: "no"|"unidade"|"filme"|"livro"|"video"|"fio", id, t (título), s (linha de baixo), d (domínio, quando há), n (texto normalizado: compare com U.norm) }]`.
 - **`u/<id>.json`**: a unidade inteira (seção 10) mais `versao`, `midias: {filmes, livros, videos, imagens}` (só as dela, resolvidas) e `conexoes` (as que tocam os nós dela).
-- **`filmes-onde.json`** (F, depois): cartaz e onde assistir por `imdb`.
+- **`filmes-onde.json`** (F, depois): cartaz e onde assistir por `imdb`. Filme em `SEM_CARTAZ` de `scripts/aprendiz-filmes.mjs` (hoje, Dez Canoas) nunca ganha o cartaz do Whatch.
+- **`lentes.json`** (volta 3): ver "Volta 3" na seção 8.
 - **`../mapa/mundo.json`**: `proj {nome, largura, altura, k, cx, cy}`, `viewBox` ("0 0 1000 486.72"), `recorte {y0, y1}` (faixa útil, da latitude 84 à -58), `terra` (um caminho SVG), `rios: [{id, nome, d}]` (nilo, eufrates, tigre, indo, ganges, amarelo, yangtze, mekong, amazonas, sao_francisco, parana, orinoco, mississippi, niger, congo, zambeze, danubio, reno, volga). Ponto no mapa: `U.projeta(lat, lon, mundo.proj)`. Sem fronteiras e sem a Antártida.
 
 ## 10. A fonte (`aprendiz/fonte/`, congelada)

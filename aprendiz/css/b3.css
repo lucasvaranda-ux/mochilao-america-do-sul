@@ -151,3 +151,10 @@
 /* ---------- Lição de casa: o filtro das três voltas numa linha só ---------- */
 .casa-voltas { flex-wrap: nowrap; }
 .casa-voltas button { padding-left: 11px; padding-right: 11px; white-space: nowrap; }
+
+/* ---------- a tabela caso × lente (U34) usa a largura da coluna da sessão, não só a do texto ----------
+   Com a unidade larga (três colunas: índice, sessão, margem), o bloco da tabela sai da medida de leitura (68ch) e
+   ocupa a coluna inteira da sessão, até 1240 px; a peça mede a própria largura e, com 720 px ou mais, vira tabela. */
+@container painel (min-width: 1180px) {
+  .un-sessao .bl-p-tabela-lentes { --tl-w: min(1240px, calc(100cqw - 674px)); width: var(--tl-w); max-width: none; margin-left: calc((100% - var(--tl-w)) / 2); }
+}

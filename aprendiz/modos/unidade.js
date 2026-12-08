@@ -995,7 +995,7 @@
       var corpo = fn(b, C);
       if (!corpo) return;
       var chave = chaveBloco(s, b, j);
-      var bl = h('div', { class: 'bl bl-t-' + b.t, 'data-bloco': chave }, corpo);
+      var bl = h('div', { class: 'bl bl-t-' + b.t + (b.t === 'peca' && U.idOk(b.peca) ? ' bl-p-' + b.peca : ''), 'data-bloco': chave }, corpo);
       bl._bloco = { chave: chave, dados: b };
       if (COM_NOTA[b.t]) bl.appendChild(notasDoBloco(C, chave, function () { if (bl.classList.contains('na-margem')) desenhaMargem(C, bl._bloco); }));
       art.appendChild(bl);
