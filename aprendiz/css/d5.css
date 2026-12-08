@@ -1,0 +1,186 @@
+/* Aprendiz, volta 3, frente D5: as cenas frase-inteira (U28), elos (U29), efervescencia (U30) e limiar (U31).
+   Vem depois de aprendiz.css e css/d.css (usa as classes comuns .pc-c-*).
+   Cada cena usa classes que começam pelo nome curto dela: .pc-fi-, .pc-elo-, .pc-ef-, .pc-lim-.
+   Cores só dos tokens de aprendiz.css (--fundo --s1 --s2 --tinta --tinta2 --linha --acento --acento2 --sobre-acento
+   --era e --d-<domínio>) e misturas deles; nenhuma cor nova. Fundo misturado sempre claro o bastante para a tinta.
+   Movimento: com prefers-reduced-motion (ou .pc-reduz, que a peça põe quando U.reduz) nada anima (regra de d.css).
+   Celular: toda grade com minmax(0, 1fr); rótulo longo quebra linha. */
+
+.pc-fi, .pc-elo, .pc-ef, .pc-lim { overflow-wrap: anywhere; }
+.pc-fi .pc-c-bt, .pc-elo .pc-c-bt, .pc-ef .pc-c-bt, .pc-lim .pc-c-bt { white-space: normal; text-align: center; line-height: 1.25; padding-top: 6px; padding-bottom: 6px; }
+.pc-fi-pri, .pc-ef-pri, .pc-lim-pri { background: var(--acento); border-color: var(--acento); color: var(--sobre-acento); }
+.pc-fi-pri:hover, .pc-ef-pri:hover, .pc-lim-pri:hover { border-color: var(--tinta); }
+
+/* ---------- frase-inteira (U28): a frase e o parágrafo ---------- */
+.pc-fi-g { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.pc-fi.pc-largo .pc-fi-g { grid-template-columns: minmax(0, 1.55fr) minmax(260px, 1fr); gap: 30px; }
+.pc-fi-folha { background: var(--s1); border: 1px solid var(--linha); border-radius: var(--raio); padding: 16px 18px 14px; }
+.pc-fi.pc-largo .pc-fi-folha { padding: 24px 30px 20px; }
+.pc-fi-par { font-family: var(--serifa); font-size: clamp(18px, 1.1vw + 13px, 23px); line-height: 1.7; margin: 4px 0 14px; color: var(--tinta); }
+.pc-fi-f { border-radius: 4px; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: color .7s ease, background-color .7s ease; }
+/* frase que ainda não entrou: o texto está ali, sem cor, e vira uma faixa do tamanho dele */
+.pc-fi-vaga { color: transparent; background-color: color-mix(in srgb, var(--tinta2) 20%, var(--s1)); -webkit-user-select: none; user-select: none; }
+.pc-fi-nova { background-color: color-mix(in srgb, var(--acento) 9%, var(--s1)); }
+.pc-fi-fam { background-color: color-mix(in srgb, var(--acento) 16%, var(--s1)); box-shadow: inset 0 -2px 0 var(--acento); padding: 0 .12em; font-weight: 600; }
+.pc-fi-cita { font-size: 13.5px; line-height: 1.45; color: var(--tinta2); margin: 0; }
+.pc-fi-obra { font-style: italic; color: var(--tinta); }
+.pc-fi-conta { font-weight: 700; font-size: 15px; margin: 0 0 6px; }
+.pc-fi-mapa { display: flex; gap: 3px; height: 10px; margin: 0 0 2px; }
+.pc-fi-mk { flex-basis: 0; min-width: 6px; border-radius: 3px; background: var(--s2); border: 1px solid var(--linha); transition: background-color .5s ease; }
+.pc-fi-mk-on { background: color-mix(in srgb, var(--tinta2) 45%, var(--s2)); border-color: var(--tinta2); }
+.pc-fi-mk-fam { background: var(--acento); border-color: var(--acento); }
+.pc-fi-ctl { margin-top: 12px; }
+.pc-fi-sozinha { font-size: 15px; line-height: 1.5; color: var(--tinta2); margin: 14px 0 0; padding: 10px 12px; border: 1px dashed var(--linha); border-radius: var(--raio-p); }
+.pc-fi-notas { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.pc-fi-nota { border-left: 3px solid var(--linha); padding: 2px 0 2px 12px; }
+.pc-fi-ult { border-left-color: var(--acento); }
+.pc-fi-nk { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tinta2); margin: 0 0 2px; }
+.pc-fi-nt { font-family: var(--serifa); font-style: italic; font-size: 15px; line-height: 1.45; margin: 0 0 4px; color: var(--tinta); }
+.pc-fi-nn { font-size: 15px; line-height: 1.5; margin: 0; }
+.pc-fi-nn-k { font-weight: 700; }
+.pc-fi-fim { margin-top: 14px; padding: 14px 16px; border: 1px solid var(--linha); border-radius: var(--raio); background: color-mix(in srgb, var(--acento) 7%, var(--s1)); }
+.pc-fi-fim-t { font-size: 15.5px; margin: 0 0 4px; }
+.pc-fi-pk { margin-top: 12px; }
+.pc-fi-perg { margin: 4px 0 0; padding-left: 1.2em; }
+.pc-fi-perg li { margin: 0 0 6px; font-size: 16px; line-height: 1.45; }
+
+/* ---------- elos (U29): a corrente, de cima para baixo ---------- */
+.pc-elo-g { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.pc-elo.pc-largo .pc-elo-g { grid-template-columns: minmax(240px, 360px) minmax(0, 1fr); gap: 32px; }
+.pc-elo.pc-largo .pc-elo-lado { position: sticky; top: 64px; }
+.pc-elo-col { min-width: 0; }
+.pc-elo-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.pc-elo-li { position: relative; }
+.pc-elo-li-e { z-index: 1; }
+.pc-elo-e { position: relative; width: 100%; min-height: 58px; display: flex; align-items: center; gap: 12px; padding: 8px 22px 8px 10px;
+  border: 6px solid color-mix(in srgb, var(--acento) 45%, var(--linha)); border-radius: 999px; background: var(--s1); color: var(--tinta);
+  text-align: left; font-weight: 600; font-size: 15.5px; line-height: 1.25; transition: border-color .2s ease, background-color .2s ease; }
+.pc-elo-e:hover { border-color: var(--acento); }
+.pc-elo-n { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--s2); font-size: 13px; font-weight: 700; }
+.pc-elo-t { min-width: 0; }
+.pc-elo-visto .pc-elo-n { background: color-mix(in srgb, var(--acento) 22%, var(--s1)); }
+.pc-elo-sel .pc-elo-e { border-color: var(--acento); background: color-mix(in srgb, var(--acento) 11%, var(--s1)); }
+/* a junta: um elo de pé, por cima dos dois vizinhos, e o botão da objeção ao lado */
+.pc-elo-li-j { z-index: 2; height: 52px; display: flex; align-items: center; justify-content: center; transition: height .35s ease; }
+.pc-elo-anel { position: absolute; left: 50%; top: -9px; bottom: -9px; width: 22px; transform: translateX(-50%);
+  border: 6px solid color-mix(in srgb, var(--tinta2) 70%, var(--linha)); border-radius: 999px; transition: transform .35s ease, border-color .2s ease; }
+.pc-elo-sem .pc-elo-anel { border-color: color-mix(in srgb, var(--tinta2) 45%, var(--linha)); }
+.pc-elo-jb { position: absolute; left: calc(50% + 22px); top: 50%; transform: translateY(-50%); max-width: calc(50% - 24px); min-height: var(--toque);
+  display: inline-flex; align-items: center; gap: 8px; padding: 0 12px 0 6px; border: 1px solid var(--linha); border-radius: 999px;
+  background: var(--s1); color: var(--tinta); font-size: 13.5px; font-weight: 600; }
+.pc-elo-jb:hover { border-color: var(--tinta2); }
+.pc-elo-q { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--acento); color: var(--sobre-acento); font-weight: 800; font-size: 15px; }
+.pc-elo-jt { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pc-elo-sel .pc-elo-jb { border-color: var(--acento); background: color-mix(in srgb, var(--acento) 11%, var(--s1)); }
+.pc-elo-resp .pc-elo-q { background: var(--s2); color: var(--tinta); border: 2px solid var(--acento); }
+.pc-elo-aguenta .pc-elo-anel { border-color: var(--acento); }
+.pc-elo-nao-sei .pc-elo-anel { border-style: dotted; border-color: var(--tinta2); }
+/* "não aguenta": a corrente se abre ali (os elos se afastam e o elo de pé fica pontilhado e torto) */
+.pc-elo-parte { height: 70px; }
+.pc-elo-parte .pc-elo-anel { border-style: dashed; border-color: var(--tinta2); transform: translateX(-50%) rotate(16deg); }
+/* o texto: ao lado (computador) ou logo abaixo do que foi tocado (celular) */
+.pc-elo-li-painel { z-index: 3; margin: 10px 0 12px; }
+.pc-elo-painel { background: var(--s1); border: 1px solid var(--linha); border-radius: var(--raio); padding: 14px 16px; }
+.pc-elo-painel:focus { outline: none; }
+.pc-elo.pc-largo .pc-elo-painel { padding: 20px 24px; }
+.pc-elo-pt { font-family: var(--serifa); font-size: 21px; font-weight: 600; line-height: 1.25; margin: 0 0 8px; }
+.pc-elo-px { font-size: 16px; line-height: 1.55; margin: 0 0 8px; }
+.pc-elo-de { font-size: 14px; color: var(--tinta2); margin: 0 0 12px; }
+.pc-elo-obj { border-left: 3px solid var(--acento); padding: 2px 0 2px 12px; margin: 0 0 14px; }
+.pc-elo-quem { font-size: 14px; color: var(--tinta2); margin: 0; }
+.pc-elo-sua { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--linha); }
+.pc-elo-esc { display: flex; flex-wrap: wrap; gap: 8px; }
+.pc-elo-nota { font-size: 12.5px; color: var(--tinta2); margin: 8px 0 0; }
+.pc-elo-nav { margin-top: 16px; }
+.pc-elo-vazio { color: var(--tinta2); margin: 0; }
+.pc-elo-pfim { margin: 12px 0 0; padding: 10px 12px; border-radius: var(--raio-p); background: var(--s2); display: grid; gap: 2px; }
+.pc-elo-pfim-t { font-family: var(--serifa); font-size: 16.5px; }
+.pc-elo-fim { margin-top: 18px; padding: 12px 14px; border: 1px dashed var(--linha); border-radius: var(--raio-p); }
+.pc-elo-fim-t { font-family: var(--serifa); font-size: 17px; line-height: 1.4; margin: 0; }
+.pc-elo-res { font-size: 14.5px; line-height: 1.5; margin: 12px 0 0; }
+.pc-elo-res:empty { display: none; }
+
+/* ---------- efervescencia (U30): a roda e o emblema ---------- */
+.pc-ef-q { background: var(--s1); }
+.pc-ef-svg { display: block; width: 100%; height: auto; }
+.pc-ef-chao { fill: color-mix(in srgb, var(--era) 55%, var(--s1)); }
+.pc-ef-casa { fill: none; stroke: var(--linha); stroke-width: 1.4; stroke-linejoin: round; }
+.pc-ef-corpo, .pc-ef-cabeca { fill: var(--tinta2); transition: fill .6s ease; }
+.pc-ef-juntos .pc-ef-corpo, .pc-ef-juntos .pc-ef-cabeca { fill: var(--acento); }
+.pc-ef-s { stop-color: var(--acento); }
+.pc-ef-onda { fill: none; stroke: var(--acento); stroke-width: 2; }
+.pc-ef-emb-f { fill: none; stroke: var(--acento); stroke-width: 3.5; stroke-linejoin: round; }
+.pc-ef-emb-d { fill: var(--acento); }
+.pc-ef-mini { fill: var(--acento); stroke: var(--s1); stroke-width: 1; }
+.pc-ef-passos { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; margin: 0 0 10px; }
+.pc-ef-passo { min-height: var(--toque); display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid var(--linha); border-radius: var(--raio-p);
+  background: var(--s1); color: var(--tinta); text-align: left; font-size: 13.5px; font-weight: 600; line-height: 1.2; }
+.pc-ef-passo:hover { border-color: var(--tinta2); }
+.pc-ef-passo[aria-pressed="true"] { border-color: var(--acento); background: color-mix(in srgb, var(--acento) 12%, var(--s1)); }
+.pc-ef-passo-n { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--s2); font-size: 12px; }
+.pc-ef-passo[aria-pressed="true"] .pc-ef-passo-n { background: var(--acento); color: var(--sobre-acento); }
+.pc-ef-passo-t { min-width: 0; }
+.pc-ef:not(.pc-largo) .pc-ef-passo { justify-content: center; text-align: center; padding: 6px 6px; }
+.pc-ef:not(.pc-largo) .pc-ef-passo-n { display: none; }
+.pc-ef-r { margin: 2px 0 0; }
+.pc-ef-rl { display: flex; justify-content: space-between; gap: 12px; font-size: 12.5px; font-weight: 600; color: var(--tinta2); }
+.pc-ef-txt { margin-top: 14px; }
+.pc-ef-card { padding: 12px 14px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--s1); }
+.pc-ef-tt { font-family: var(--serifa); font-size: 20px; font-weight: 600; line-height: 1.25; margin: 0 0 6px; }
+.pc-ef-tx { font-size: 16px; line-height: 1.55; margin: 0 0 4px; }
+.pc-ef-perg { margin: 12px 0 0; padding: 8px 12px; border-left: 3px solid var(--acento); display: grid; gap: 2px; }
+.pc-ef-perg-t { font-size: 15.5px; }
+
+/* ---------- limiar (U31): o plano, a linha, a porta e o eixo ---------- */
+.pc-lim-g { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.pc-lim:not(.pc-largo) .pc-lim-a, .pc-lim:not(.pc-largo) .pc-lim-b { display: contents; }
+.pc-lim:not(.pc-largo) .pc-c-instr { order: 1; margin: 0; }
+.pc-lim:not(.pc-largo) .pc-lim-q { order: 2; }
+.pc-lim:not(.pc-largo) .pc-lim-painel { order: 3; }
+.pc-lim:not(.pc-largo) .pc-lim-polos { order: 4; }
+.pc-lim:not(.pc-largo) .pc-lim-fim { order: 5; }
+.pc-lim.pc-largo .pc-lim-g { grid-template-columns: minmax(0, 1.75fr) minmax(280px, 1fr); column-gap: 28px; }
+.pc-lim.pc-largo .pc-lim-polos-g { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+.pc-lim-a, .pc-lim-b { min-width: 0; }
+.pc-lim-svg { display: block; width: 100%; height: auto; cursor: crosshair; }
+.pc-lim-ceu { fill: var(--s1); }
+.pc-lim-plano { fill: color-mix(in srgb, var(--era) 60%, var(--s1)); stroke: var(--linha); stroke-width: 1.5; stroke-linejoin: round; }
+.pc-lim-m { fill: none; stroke: var(--tinta2); stroke-width: 1.3; stroke-linecap: round; opacity: .72; transition: opacity .4s ease; }
+.pc-lim-in { opacity: 0; }
+.pc-lim-s { stop-color: var(--acento); }
+.pc-lim-dentro { fill: var(--acento); stroke: none; }
+.pc-lim-parede { fill: none; stroke: var(--tinta); stroke-linecap: round; stroke-linejoin: round; }
+.pc-lim-traca { stroke-dasharray: 1; animation: pc-lim-traca .9s ease-out both; }
+@keyframes pc-lim-traca { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.pc-lim-soleira { fill: none; stroke: var(--tinta2); stroke-width: 2; stroke-dasharray: 3 4; }
+.pc-lim-porta { fill: none; stroke: var(--tinta); stroke-linecap: round; stroke-linejoin: round; }
+.pc-lim-base { fill: var(--tinta2); opacity: .45; }
+.pc-lim-haste { fill: none; stroke: var(--tinta); stroke-width: 3; stroke-linecap: round; }
+.pc-lim-topo { fill: var(--acento); stroke: var(--tinta); stroke-width: 1.5; }
+.pc-lim-sobe { transform-box: fill-box; transform-origin: 50% 100%; animation: pc-lim-sobe .9s .35s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes pc-lim-sobe { from { transform: scaleY(0); } to { transform: none; } }
+.pc-lim-svg[data-sel="fora"] .pc-lim-m { stroke: var(--acento); opacity: 1; }
+.pc-lim-svg[data-sel="limiar"] .pc-lim-porta, .pc-lim-svg[data-sel="limiar"] .pc-lim-soleira { stroke: var(--acento); }
+.pc-lim-svg[data-sel="dentro"] .pc-lim-dentro { stroke: var(--acento); stroke-width: 2; stroke-dasharray: 2 5; }
+.pc-lim-svg[data-sel="centro"] .pc-lim-haste { stroke: var(--acento); }
+.pc-c svg text.pc-lim-rot { font-size: 13.5px; font-weight: 600; fill: var(--tinta); cursor: pointer; }
+.pc-c svg text.pc-lim-rot-sel { fill: var(--acento); font-weight: 800; }
+.pc-c svg text.pc-lim-dica { font-size: 14px; font-style: italic; fill: var(--tinta2); }
+.pc-lim-antes-t { font-size: 15.5px; color: var(--tinta2); margin: 0; }
+.pc-lim-partes { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.pc-lim-card { padding: 12px 14px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--s1); }
+.pc-lim-ct { font-family: var(--serifa); font-size: 19px; font-weight: 600; line-height: 1.25; margin: 0 0 2px; }
+.pc-lim-cn { font-size: 13px; color: var(--tinta2); margin: 0 0 6px; }
+.pc-lim-cx { font-size: 15.5px; line-height: 1.55; margin: 4px 0 4px; }
+.pc-lim-polos { padding-top: 12px; border-top: 1px solid var(--linha); }
+.pc-lim.pc-largo .pc-lim-polos { margin-top: 14px; border-top: 0; padding-top: 0; }
+.pc-lim-polos-i { font-size: 13.5px; color: var(--tinta2); margin: 0 0 8px; }
+.pc-lim-polo { margin: 0 0 10px; }
+.pc-lim-pl { display: block; font-weight: 700; font-size: 14.5px; }
+.pc-lim-pt { font-size: 14.5px; line-height: 1.5; margin: 0; }
+.pc-lim-leit { font-size: 14px; font-weight: 600; margin: 6px 0 0; }
+.pc-lim-ex { padding-top: 12px; border-top: 1px solid var(--linha); }
+.pc-lim-ex[hidden] + .pc-c-ctl { margin-top: 0; }
+.pc-lim.pc-largo .pc-lim-fim { margin-top: 16px; }
+.pc-lim-exs { display: flex; flex-wrap: wrap; gap: 6px; }
+.pc-lim-exn { font-size: 14.5px; line-height: 1.5; margin: 8px 0 0; }
