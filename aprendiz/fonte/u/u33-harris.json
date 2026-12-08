@@ -1,0 +1,1042 @@
+{
+ "v": 1,
+ "id": "u33-harris",
+ "n": 33,
+ "volta": 3,
+ "estado": "pronta",
+ "titulo": "Com Harris: a conta do sagrado",
+ "curto": "Com Harris",
+ "pergunta": "Por trás de todo tabu existe uma conta?",
+ "resumo": "Uma vaca magra que ninguém mata, um porco que ninguém come e um antropólogo que faz a conta, depois que hindus, judeus e muçulmanos dizem com a sua voz por que obedecem.",
+ "dominio": "lente",
+ "dominios2": [
+  "fe",
+  "terra"
+ ],
+ "ancora": {
+  "no": "lente-harris",
+  "lugar": "Nova York",
+  "ano": 1974,
+  "quando_txt": "1974, ano de Vacas, porcos, guerras e bruxas"
+ },
+ "nos": [
+  "lente-harris",
+  "vaca-sagrada",
+  "tabu-do-porco",
+  "john-frum",
+  "lente-marx",
+  "lente-geertz",
+  "umbanda",
+  "reforma",
+  "judaismo-rabinico"
+ ],
+ "enquanto_isso": [
+  {
+   "no": "john-frum",
+   "texto": "Na ilha de Tanna, no Pacífico, os seguidores de John Frum mantinham desde 1957 os seus desfiles, com bonés americanos e fuzis de bambu. No fim dos anos 1970, se opuseram à independência de Vanuatu, com medo de perder os costumes."
+  },
+  {
+   "no": "tabu-do-porco",
+   "texto": "No Oriente Médio, judeus e muçulmanos seguiam sem comer porco, como mandam o Levítico e o Alcorão. Décadas depois, o arqueólogo Israel Finkelstein não acharia ossos de porco nas aldeias das colinas de Israel a partir de cerca de 1200 a.C."
+  }
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um hindu, um judeu e um muçulmano praticantes."
+ },
+ "casos": [
+  {
+   "caso": "terreiro",
+   "voz": "f9",
+   "diz": "f10",
+   "origem": "aprendiz",
+   "nao_ve": "Vê o que cada um ganha e paga, mas não por que alguém fica no terreiro quando a vida melhora, nem o que um guia é para quem o recebe.",
+   "nao_ve_de": "antropologia"
+  },
+  {
+   "caso": "reforma",
+   "voz": "f11",
+   "diz": "f12",
+   "origem": "aprendiz",
+   "nao_ve": "Faz a conta da cidade e do pobre, mas não explica por que a mesma conta levou uns à Reforma e deixou outros com Roma.",
+   "nao_ve_de": "antropologia"
+  },
+  {
+   "caso": "vaca",
+   "voz": "f2",
+   "diz": "f1",
+   "origem": "autor",
+   "nao_ve": "Faz a conta do boi, do leite e do esterco, mas não diz por que a vaca, e não outro bicho, virou mãe, nem o que ela é para quem a protege.",
+   "nao_ve_de": "antropologia"
+  },
+  {
+   "caso": "tanna",
+   "voz": "f13",
+   "diz": "f14",
+   "origem": "aprendiz",
+   "nao_ve": "Vê a carga de verdade, mas não a kava e as danças que voltaram com John Frum, nem o que ele quer dizer para quem o segue.",
+   "nao_ve_de": "antropologia"
+  }
+ ],
+ "vozes_antes": [
+  {
+   "voz": "f2",
+   "lente": "f1"
+  },
+  {
+   "voz": "f3",
+   "lente": "f8"
+  },
+  {
+   "voz": "f4",
+   "lente": "f8"
+  }
+ ],
+ "sessoes": [
+  {
+   "id": "s1",
+   "tipo": "porta",
+   "titulo": "A vaca magra",
+   "minutos": 15,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-u33-vaca-bezerro"
+    },
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Uma vaca magra na seca",
+     "texto": [
+      "Imagine um ano de seca no norte da Índia. Numa aldeia, uma vaca magra anda pela estrada. A família passa fome, e ninguém a mata.",
+      "Para muita gente de fora, isso parece absurdo. Esta é a sexta das sete lentes da volta, e ela pergunta: e se houver uma conta por trás?"
+     ]
+    },
+    {
+     "t": "aposta",
+     "id": "ap1",
+     "pergunta": "Para o camponês, ela vale mais viva ou morta?",
+     "dica": "Pense no que ela dá a cada dia e no que daria uma vez só. Sua aposta volta daqui a 21 dias e daqui a um ano."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tipo": "chao",
+   "titulo": "Nova York, 1966 e 1974",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "enquanto"
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Um antropólogo do Brooklyn",
+     "texto": [
+      "Marvin Harris nasceu em 1927, no Brooklyn, numa família judia pobre vinda da Rússia. Estudou na Universidade Columbia, fez pesquisa no Brasil e, em 1957, em Moçambique, mudou o modo de ver: passou a olhar menos o que as pessoas pensam e mais o que fazem.",
+      "Em 1966 publicou o artigo sobre o gado sagrado da Índia. Em 1974 veio o livro das vacas, dos porcos, das guerras e das bruxas, e em 1979 o Materialismo cultural."
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "A natureza é indiferente a se Deus é um pai amoroso ou um canibal sanguinário. Mas a natureza não é indiferente a se o pousio de uma roça de queimada dura um ano ou dez.",
+     "obra": "Cultural Materialism: The Struggle for a Science of Culture",
+     "onde": "página 57 (1979)",
+     "autor": "Marvin Harris",
+     "tradutor": "tradução do Aprendiz, do trecho em inglês citado pela Wikipédia",
+     "fonte": "s17"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O que ele deve a Marx",
+     "texto": [
+      "Harris pegou de Marx a base e o que se ergue sobre ela, os meios de produção e a exploração. Recusou duas coisas: a dialética, que achava moda do tempo de Marx, e a união de teoria e prática, que achava ruim para quem faz ciência. E juntou Malthus: a população também manda.",
+      "Ele separava o êmico, o que faz sentido para quem vive, do ético, o que o observador usa para explicar. Dizia que os dois são necessários."
+     ],
+     "margem": {
+      "fios": [
+       "c-forte-marx-harris"
+      ]
+     }
+    },
+    {
+     "t": "jogo",
+     "jogo": "imagine",
+     "id": "j1",
+     "texto": "Você estuda uma aldeia e anota duas listas: o que as pessoas dizem que fazem e o que você as vê fazer. As duas listas não batem.",
+     "decisao": "Em qual lista você confia mais para explicar a aldeia? E o que a outra lista guarda que a primeira perde?"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tipo": "ideia",
+   "titulo": "A vaca",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O que diz quem protege a vaca",
+     "texto": [
+      "Em 1881, Dayananda Saraswati, fundador do Arya Samaj, um movimento de reforma hindu, escreveu um livro inteiro pela vaca. Nele faz a conta por dentro da fé: uma vaca, com as crias, o leite e o grão que os bois plantam, alimenta 410.440 pessoas uma vez; morta, a carne dela mata a fome de oito.",
+      "Ele começa por Deus: nada do que o Senhor do Universo criou é sem uso, e destruir o que é útil é mau. O prefácio da edição inglesa de 1969 junta versos do Veda, como este: não faça mal, na criação de Deus, à vaca que dá leite à humanidade."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A conta de Harris",
+     "texto": [
+      "Para Harris, a vaca sagrada faz sentido para o camponês pobre. A junta de bois é o trator, a debulhadora e o carro da família, e a vaca é a fábrica que faz os bois. O leite alimenta, e o esterco seco é o fogo da cozinha.",
+      "Na seca, comer a vaca mata a fome de hoje e tira o arado de amanhã. O tabu protege quem vive dela."
+     ],
+     "afirma": [
+      "f1"
+     ],
+     "margem": {
+      "fios": [
+       "c-u33-vaca-harris"
+      ]
+     }
+    },
+    {
+     "t": "peca",
+     "peca": "conta-da-vaca",
+     "args": {
+      "titulo": "Viva ou morta?",
+      "viva": [
+       {
+        "rotulo": "puxa o arado",
+        "texto": "A junta de bois é o trator, a debulhadora e o carro da família, diz Harris; e a vaca é a fábrica que faz os bois.",
+        "fonte": "s1",
+        "por_ano": {
+         "chuva": "Com chuva, os bois aram e a safra vem.",
+         "seca": "Na seca, ela emagrece mas resiste: as raças da Índia aguentam muito tempo com pouca comida e água."
+        }
+       },
+       {
+        "rotulo": "dá esterco",
+        "texto": "O esterco seco é um dos principais combustíveis da cozinha, e também adubo da roça.",
+        "fonte": "s1"
+       },
+       {
+        "rotulo": "dá leite",
+        "texto": "O leite alimenta a casa. Somando o leite, as crias e o grão que os bois plantam, Dayananda calcula, em 1881, refeições para muita gente.",
+        "valor": 410440,
+        "unidade": "pessoas alimentadas uma vez, na conta de Dayananda (1881)",
+        "fonte": "s2"
+       },
+       {
+        "rotulo": "dá bezerros",
+        "texto": "Cada bezerro macho é um boi de arado no futuro.",
+        "fonte": "s1",
+        "por_ano": {
+         "seca": "Se a vaca morre na seca, não haverá bezerro para virar boi quando a chuva voltar."
+        }
+       }
+      ],
+      "morta": [
+       {
+        "rotulo": "carne",
+        "texto": "Comida para uma vez. Na conta de Dayananda, a carne de uma vaca mata a fome de poucos numa refeição.",
+        "valor": 8,
+        "unidade": "pessoas numa refeição, na conta de Dayananda (1881)",
+        "fonte": "s2"
+       },
+       {
+        "rotulo": "couro",
+        "texto": "O couro vai para o comércio do couro, em que muitos dalits trabalham.",
+        "fonte": "s1"
+       }
+      ],
+      "anos": [
+       {
+        "id": "chuva",
+        "titulo": "Chuva boa",
+        "texto": "Com chuva, a vaca come, dá leite e bezerros, e os bois aram para a próxima safra.",
+        "fonte": "s19"
+       },
+       {
+        "id": "seca",
+        "titulo": "Seca",
+        "texto": "Na seca, comer o bicho de trabalho mata a fome de hoje, mas destrói o meio de produção: quando a chuva voltar, não haverá boi para arar.",
+        "fonte": "s19"
+       }
+      ],
+      "fora_da_conta": {
+       "texto": "Não faça mal, na criação de Deus, à vaca que dá leite à humanidade e é de natureza inocente.",
+       "de_quem": "verso do Yajurveda (13.49), na tradução de Devichand, citado por R. B. Ratanlal no prefácio da edição inglesa de 1969 do livro de Dayananda",
+       "fonte": "s2"
+      },
+      "critica": {
+       "texto": "O gado de sobra disputa terra e comida com as pessoas, estraga plantações e gasta o solo: a conta também pode dar o contrário.",
+       "de_quem": "Frederick Simoons e outros (1979)",
+       "fonte": "s8"
+      }
+     },
+     "descricao": "Uma balança de dois pratos. No prato da vaca viva: puxa o arado, dá esterco, dá leite e dá bezerros. No da vaca morta: carne e couro. A pessoa escolhe o ano, chuva boa ou seca, e vê o que cada escolha deixa para a safra seguinte. Antes, num prato que a conta não pesa, um verso do Veda citado no prefácio da edição de 1969 do livro de Dayananda; no fim, a crítica de Simoons e outros."
+    },
+    {
+     "t": "foto",
+     "img": "i-u33-festa-das-vacas"
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A conta tem críticos",
+     "texto": [
+      "Harris dizia que não matar a vaca traz ganho econômico e social. Frederick Simoons e outros responderam em 1979: o gado de sobra disputa terra e comida com as pessoas, estraga plantações e gasta o solo.",
+      "A briga ficou conhecida como a controvérsia da vaca sagrada. Uma conta pode fechar para os dois lados."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Uma vaca, muitas vozes",
+     "texto": [
+      "A voz hindu não é uma só. Para o historiador D. N. Jha, na Índia antiga a vaca não era intocável, e a carne de boi ficou para dalits e muçulmanos quando as castas altas e médias a deixaram. Outros lembram que o Rigveda já chamava a vaca leiteira de aghnya, a que não se mata.",
+      "A vaca também virou bandeira. Já em 1893 houve tumultos com mortos em torno dela, e desde 2015 cresceu a violência de grupos que dizem protegê-la, contra muçulmanos e dalits. Isso é parte da história, não o retrato do hinduísmo."
+     ],
+     "afirma": [
+      "f15",
+      "f7"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "cartas",
+     "id": "j2",
+     "de": "vaca-sagrada",
+     "para": "lente-harris",
+     "texto": "Escreva uma carta de uma camponesa de Bengala para Harris, em 1966: diga o que a conta dele acerta e o que ela esquece. Depois escreva a resposta dele, em três linhas."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tipo": "ideia",
+   "titulo": "O porco",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O Levítico e os rabinos",
+     "texto": [
+      "O Levítico diz que o porco tem o casco fendido, mas não rumina, e por isso é impuro. A Sifra, comentário dos rabinos, põe essa regra entre os estatutos, que o mau impulso e as nações vivem atacando.",
+      "E o rabi Eleazar ben Azarias ensina: não diga que não quer comer porco; diga que até queria, mas Deus decretou que não."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u33-biblia-hebraica"
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "O Alcorão",
+     "texto": [
+      "O Alcorão diz: Ele vos proibiu apenas a carniça, o sangue, a carne de porco e o que foi imolado em nome de outro que não Deus. Mas quem for forçado pela necessidade, sem desejo e sem passar do limite, não peca.",
+      "A regra é de Deus, e só a necessidade a suspende."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u33-alcorao-azul"
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "As explicações",
+     "texto": [
+      "Maimônides, no século 12, leu as leis de comida como regras de saúde e chamou o porco de bicho imundo. Harris fez a conta: o porco não pasta, disputa o grão com as pessoas e precisa de água numa terra seca. Mary Douglas leu a ordem: o porco não cabe em classe nenhuma."
+     ],
+     "afirma": [
+      "f8",
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "dois-lados",
+     "args": {
+      "titulo": "O porco, duas leituras",
+      "esquerda": {
+       "titulo": "Harris: a conta",
+       "itens": [
+        {
+         "rotulo": "o porco",
+         "texto": "Não pasta, disputa o grão com as pessoas e só dá carne."
+        },
+        {
+         "rotulo": "a terra",
+         "texto": "Seca, com pouca água para um bicho que precisa dela para se refrescar."
+        },
+        {
+         "rotulo": "a regra",
+         "texto": "O que custa caro demais vira proibido."
+        }
+       ]
+      },
+      "direita": {
+       "titulo": "Douglas: a ordem",
+       "itens": [
+        {
+         "rotulo": "o porco",
+         "texto": "Tem o casco fendido, mas não rumina: não cabe em classe nenhuma."
+        },
+        {
+         "rotulo": "a terra",
+         "texto": "A lista do Levítico põe cada bicho na sua classe e marca as fronteiras."
+        },
+        {
+         "rotulo": "a regra",
+         "texto": "O que não cabe na ordem vira impuro."
+        }
+       ]
+      },
+      "pontes": [
+       "Para os dois, a regra diz algo sobre o mundo de quem a segue, não só sobre o bicho.",
+       "Nenhum dos dois explica sozinho por que quem obedece obedece."
+      ],
+      "fonte": "s6"
+     },
+     "descricao": "Duas colunas lado a lado. À esquerda, a leitura de Harris: o porco não pasta e disputa o grão, a terra é seca, o que custa caro vira proibido. À direita, a de Mary Douglas: o porco não cabe em classe nenhuma, o Levítico marca fronteiras, o que não cabe na ordem vira impuro."
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "tabu-do-porco",
+       "judaismo-rabinico",
+       "expansao-isla",
+       "vaca-sagrada",
+       "john-frum",
+       "lente-harris"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Mapa-múndi com o porco proibido no Levante, o judaísmo dos rabinos, a expansão do Islã, a vaca sagrada na Índia, Tanna no Pacífico e Nova York, onde Harris fez a conta."
+    },
+    {
+     "t": "foto",
+     "img": "i-u33-porcos"
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "j3",
+     "texto": "Escreva em três linhas como você explicaria a um amigo de fora uma regra que você segue sem precisar de razão. Depois responda: a razão que você deu é a que faz você seguir a regra?"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tipo": "ideia",
+   "titulo": "Os casos",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "O terreiro de Umbanda",
+     "texto": [
+      "Nos trabalhos do congresso de 1941, a introdução lembra os bons serviços às classes menos favorecidas, e uma tese diz que a medicina dos indígenas e dos negros aliviava o sofrimento sem objetivos de lucros.",
+      "Com a lente de Harris, a pergunta é o que cada um ganha e paga. Reginaldo Prandi põe o terreiro num mercado religioso, de concorrência acirrada. É aplicação."
+     ],
+     "afirma": [
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "A Reforma",
+     "texto": [
+      "Lutero escreve à nobreza alemã, em 1520, que é preciso acabar com toda mendicância: cada cidade deve sustentar os seus pobres. E quem quiser ir em peregrinação deve gastar o dinheiro com a família ou com os vizinhos pobres.",
+      "Com a lente de Harris, a Reforma se lê também pela conta de cada um: a cidade que deixa de sustentar frades e peregrinos, o dinheiro que para de ir a Roma. Harris não escreveu sobre a Reforma nesse livro: é aplicação."
+     ],
+     "afirma": [
+      "f11",
+      "f12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "John Frum, em Tanna",
+     "texto": [
+      "Nouar, de Tanna, passou cerca de um ano trabalhando para os americanos em Efate, a partir de 1942, primeiro descarregando navios. Ele lembra: deram roupas para a gente; empilharam as roupas num monte enorme.",
+      "Com a lente de Harris, a carga é coisa de verdade. Na guerra, 50 mil soldados americanos ficaram em Vanuatu com uma quantidade enorme de suprimentos. Querer que aquilo viesse de novo era sensato. É aplicação."
+     ],
+     "afirma": [
+      "f13",
+      "f14"
+     ]
+    },
+    {
+     "t": "lentes",
+     "ordem": [
+      "tradicao",
+      "ecologia",
+      "antropologia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tipo": "casa",
+   "titulo": "Lição de casa",
+   "blocos": [
+    {
+     "t": "filme",
+     "filme": "f-u33-tanna"
+    },
+    {
+     "t": "filme",
+     "filme": "f-u33-cancao-estrada"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u33-harris"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u33-douglas"
+    },
+    {
+     "t": "livro",
+     "livro": "l-u33-dayananda"
+    },
+    {
+     "t": "video",
+     "video": "v-u33-gau-mata"
+    },
+    {
+     "t": "video",
+     "video": "v-u33-india-vacas"
+    },
+    {
+     "t": "video",
+     "video": "v-u33-materialismo"
+    },
+    {
+     "t": "debate",
+     "debate": "d1"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tipo": "mao",
+   "titulo": "Mão na massa",
+   "blocos": [
+    {
+     "t": "exercicio",
+     "id": "x1",
+     "titulo": "A conta de uma regra da sua casa",
+     "texto": "Escolha uma regra de comida da sua casa: o que não se come, o que só se come em dia certo, o que não se desperdiça. Faça a conta de Harris em cinco linhas: quanto custa, quanto poupa, a quem serve. Depois escreva três linhas sobre o que a conta não pega."
+    },
+    {
+     "t": "fios"
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "jl",
+     "texto": "O que esta lente vê, e o que ela não vê?"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "leitura",
+   "texto": "Para Harris, a vaca sagrada faz sentido para o camponês pobre. A junta de bois é o trator, a debulhadora e o carro da família, e a vaca é a fábrica que faz os bois. O leite alimenta, o esterco seco é o fogo da cozinha. Comer a vaca na seca mata a fome de hoje e tira o arado de amanhã.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O artigo de 1966 e os livros de 1974 e 1977 não foram abertos. A conta vem dos verbetes da Wikipédia sobre o abate de gado na Índia e sobre Canibais e reis, que citam Harris.",
+   "de_quem": "Marvin Harris, do artigo de 1966 aos livros de 1974 e 1977, como a Wikipédia o resume",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Em 1881, Dayananda Saraswati, fundador do Arya Samaj, faz a conta por dentro da fé e parte de Deus: nada do que o Senhor do Universo criou é sem uso. Uma vaca, com as crias, o leite e o grão que os bois plantam, alimenta 410.440 pessoas uma vez; morta, a carne dela mata a fome de oito numa refeição.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Lido numa tradução inglesa de 1969, sem o nome do tradutor, no Internet Archive. As contas são as do texto e não foram refeitas; o prefácio da mesma edição dá outros números, como 80 pessoas para a carne. Os versos do Veda dessa edição estão no prefácio de R. B. Ratanlal, não no texto de Dayananda.",
+   "de_quem": "Dayananda Saraswati, em Gokarunanidhi (1881)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "O Levítico diz que o porco tem o casco fendido mas não rumina, e por isso é impuro. A Sifra põe essa regra entre os estatutos que o mau impulso e as nações vivem atacando, e o rabi Eleazar ben Azarias ensina a não dizer que não se quer comer porco, mas: eu até queria, mas Deus decretou que não.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "A Sifra foi lida pelo resumo da Wikipédia; o site Sefaria, onde ela está, ficou fora da rede desta pesquisa.",
+   "de_quem": "o Levítico (11:7) e a Sifra, com o rabi Eleazar ben Azarias",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "O Alcorão diz: Ele vos proibiu apenas a carniça, o sangue, a carne de porco e o que foi imolado em nome de outro que não Deus. Mas quem for forçado pela necessidade, sem desejo e sem passar do limite, não peca. Deus é Perdoador, Misericordioso. A regra é de Deus, e só a necessidade a suspende.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o Alcorão (2:173), na tradução de Marmaduke Pickthall, inglês que se tornou muçulmano em 1917",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Por que o porco é proibido?",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Maimônides, Marvin Harris e Mary Douglas",
+   "conferido_em": "2026-12-08",
+   "lados": [
+    {
+     "texto": "Pela saúde e pela sujeira. Maimônides lê as leis de comida como regras para manter o corpo são e diz que o porco é bicho imundo: criá-lo deixaria casas e mercados mais sujos que latrinas.",
+     "de_quem": "Maimônides, Guia dos perplexos (século 12), como a Wikipédia o resume",
+     "fonte": "s5"
+    },
+    {
+     "texto": "Pela conta. Harris diz que o porco não serve à terra seca do Oriente Médio: precisa de água para se refrescar, não pasta e disputa o grão com as pessoas. Criar porco era desperdício.",
+     "de_quem": "Marvin Harris, como a Wikipédia o resume",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Pela ordem. Mary Douglas diz que as leis marcam fronteiras: o proibido é o que não cabe em classe nenhuma, e o porco tem o casco fendido dos ruminantes, mas não rumina.",
+     "de_quem": "Mary Douglas, Pureza e perigo (1966)",
+     "fonte": "s7"
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "A vaca protegida é boa conta para a Índia?",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marvin Harris (1966) e Frederick Simoons e outros (1979)",
+   "conferido_em": "2026-12-08",
+   "lados": [
+    {
+     "texto": "É. Para Harris, não matar a vaca traz ganho econômico e social; e, sem uma indústria de carne, a carne de boi fica mais ao alcance das minorias e dos mais pobres.",
+     "de_quem": "Marvin Harris (1966), no resumo de Kennedy, Sharma e Phillips (2018)",
+     "fonte": "s8"
+    },
+    {
+     "texto": "Não é. O gado de sobra disputa terra e comida com as pessoas, estraga plantações, atrasa a melhoria das raças, gasta o solo com o pasto e desperdiça carne e couro. A briga ficou conhecida como a controvérsia da vaca sagrada.",
+     "de_quem": "Frederick Simoons e outros (1979), no resumo de Kennedy, Sharma e Phillips (2018)",
+     "fonte": "s8"
+    }
+   ]
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Desde 2015, segundo a Human Rights Watch, cresceu na Índia a violência de grupos que dizem proteger a vaca. As vítimas são sobretudo muçulmanos e dalits, que muitas vezes recolhem os bichos mortos e trabalham o couro. Já em 1893, tumultos em torno da matança de vacas deixaram mortos em várias partes da Índia britânica.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "O relatório da Human Rights Watch não foi aberto, porque o site ficou fora da rede desta pesquisa; os fatos vêm do verbete da Wikipédia, que o cita.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Para Harris, o porco não combina com a terra seca do Oriente Médio. Precisa de mais água que os outros bichos para se refrescar, não pasta e disputa com as pessoas o grão. E só dá carne, enquanto boi, ovelha e cabra dão também leite, transporte e trabalho.",
+   "fonte": "s19",
+   "certeza": "media",
+   "ressalva": "Os livros de Harris não foram abertos. A leitura vem dos verbetes da Wikipédia sobre Canibais e reis e sobre os tabus de comida, que o citam.",
+   "de_quem": "Marvin Harris, em Canibais e reis (1977), como a Wikipédia o resume",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "tradicao",
+   "texto": "No congresso de 1941, a introdução lembra os bons serviços às classes menos favorecidas. Uma tese diz que a medicina dos indígenas e dos negros aliviava o sofrimento sem objetivos de lucros, e que a campanha da polícia contra o baixo espiritismo merece o aplauso de quem não faz da religião ganha-pão.",
+   "fonte": "s10",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a Federação Espírita de Umbanda, nos trabalhos do congresso de 1941",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "Com a lente de Harris, a pergunta é o que cada um ganha e paga. Reginaldo Prandi põe as religiões afro-brasileiras num mercado religioso, onde religiões velhas assumem novas formas para enfrentar uma concorrência mais acirrada. Harris não escreveu sobre a Umbanda: é aplicação.",
+   "fonte": "s11",
+   "certeza": "media",
+   "ressalva": "Harris não escreveu sobre a Umbanda; a leitura é do Aprendiz. Do artigo de Prandi só se leu o resumo, pelo OpenAlex: o texto, no SciELO e na revista da USP, não abriu nesta pesquisa.",
+   "de_quem": "Aprendiz, com a lente de Harris e o resumo do artigo de Reginaldo Prandi (2004)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "tradicao",
+   "texto": "Lutero escreve à nobreza alemã, em 1520, que uma das maiores necessidades é acabar com toda mendicância na cristandade: cada cidade deve sustentar os seus pobres. E quem quiser ir em peregrinação deve gastar o dinheiro e o trabalho da viagem com a própria família ou com os vizinhos pobres.",
+   "fonte": "s12",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Martinho Lutero, À nobreza cristã da nação alemã (1520)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "leitura",
+   "texto": "Com a lente de Harris, a Reforma se lê também pela conta de cada um: a cidade que deixa de sustentar frades mendicantes e peregrinos, o dinheiro que para de ir a Roma. No livro de 1974, Harris não tem um capítulo sobre a Reforma: o livro termina com três capítulos sobre bruxas, entre eles A grande loucura das bruxas. Esta leitura é do Aprendiz.",
+   "fonte": "s13",
+   "certeza": "media",
+   "ressalva": "Do livro de 1974 só o sumário foi visto, com os três capítulos sobre bruxas; o que Harris diz neles não foi conferido. A conta da Reforma é aplicação do Aprendiz.",
+   "de_quem": "Aprendiz, com a lente de Harris",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f13",
+   "tipo": "tradicao",
+   "texto": "Nouar, de Tanna, foi recrutado em agosto de 1942 e passou cerca de um ano em Efate trabalhando para os americanos, primeiro descarregando navios em Port Vila. Dormia em barracas em Tebakor e depois no acampamento de Riserville. Ele lembra: deram roupas para a gente; empilharam as roupas num monte enorme.",
+   "fonte": "s14",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Nouar, de Tanna, nas palavras registradas por Lamont Lindstrom",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f14",
+   "tipo": "leitura",
+   "texto": "Com a lente de Harris, a carga é coisa de verdade. Na guerra, 50 mil soldados americanos ficaram em Vanuatu com uma quantidade enorme de suprimentos, e cerca de 10 mil homens das ilhas serviram no corpo de trabalho deles. Perguntar de onde vinha aquilo, e querer que viesse de novo, era sensato.",
+   "fonte": "s15",
+   "certeza": "media",
+   "ressalva": "Os números vêm da Wikipédia; Lindstrom fala em várias centenas de milhares de soldados americanos que passaram pela colônia. Harris tem um capítulo sobre a carga no livro de 1974, mas dele só se viu o sumário; esta leitura é do Aprendiz, com a lente dele.",
+   "de_quem": "Aprendiz, com a lente de Harris",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f15",
+   "tipo": "disputa",
+   "texto": "A vaca sempre foi intocável na Índia? A voz hindu não é uma só.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Os dois lados vêm resumidos pela Wikipédia; nem o livro de D. N. Jha nem os textos védicos foram abertos.",
+   "de_quem": "D. N. Jha, Brigitte Sebastia e a tradição hindu, como a Wikipédia os resume",
+   "conferido_em": "2026-12-08",
+   "lados": [
+    {
+     "texto": "Não. Para o historiador D. N. Jha, na Índia antiga a vaca não era intocável: um texto de ritual manda os enlutados comerem carne de boi depois do funeral. E, para Brigitte Sebastia, a carne de boi ficou para dalits e muçulmanos quando as castas altas e médias a deixaram.",
+     "de_quem": "D. N. Jha (2009) e Brigitte Sebastia, como a Wikipédia os resume",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Desde cedo havia freio. O Rigveda já chama a vaca leiteira de aghnya, a que não se mata, e por volta do ano 1000 o tabu da carne de boi já era tradição hindu firmada, ligada à não violência.",
+     "de_quem": "a tradição hindu, como a Wikipédia a resume",
+     "fonte": "s16"
+    }
+   ]
+  }
+ ],
+ "lentes": [
+  {
+   "id": "tradicao",
+   "diz": "Quem pratica raramente fala em conta, e quando fala, fala de dentro. O Levítico chama o porco de impuro, e a Sifra ensina a dizer: eu até queria, mas Deus decretou que não. O Alcorão proíbe a carne de porco, e só a necessidade suspende a regra. Dayananda faz a conta da vaca, mas parte de Deus: nada do que Ele criou é sem uso. E a Umbanda de 1941 lembra a cura sem objetivos de lucros dos indígenas e dos negros.",
+   "quem": "o Levítico e a Sifra, o Alcorão, Dayananda Saraswati e a Umbanda de 1941",
+   "objecao": "As vozes dizem por que obedecem, não por que a regra nasceu ali e não em outro lugar, que é a pergunta de Harris.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "A carta junta vozes de fontes diferentes; a judaica vem pelo resumo da Wikipédia."
+  },
+  {
+   "id": "ecologia",
+   "diz": "Para Harris, por trás do tabu há uma conta. A vaca protegida guarda os bois do arado e o esterco do fogo; o porco proibido não servia à terra seca. O que os costumes dizem vem depois do que a produção, o meio e a população pedem.",
+   "quem": "Marvin Harris (1966 a 1979), como a Wikipédia e Kennedy e colegas (2018) o resumem",
+   "objecao": "Uma conta feita depois sempre fecha: isso explica ou só conta uma história que fecha? Os críticos o acusam de generalizar demais, e Simoons e outros mostram que a conta da vaca também pode dar o contrário. E quem crê não obedece por causa da conta.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Os textos de Harris não foram abertos; a lente vem de resumos."
+  },
+  {
+   "id": "antropologia",
+   "diz": "Para Mary Douglas, as leis do Levítico marcam fronteiras. O proibido é o que não cabe em classe nenhuma, como o porco, que tem o casco fendido mas não rumina. A regra ensina a separar, e separar é dizer quem é o povo.",
+   "quem": "Mary Douglas, Pureza e perigo (1966), como a Wikipédia a resume",
+   "objecao": "Douglas explica a forma da regra, mas não por que este povo a escolheu, nem por que ela pegou numa terra seca.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "O livro de Douglas não foi aberto; a lente vem do resumo da Wikipédia."
+  }
+ ],
+ "principios": [
+  {
+   "id": "p1",
+   "texto": "Antes de chamar um costume de absurdo, faça a conta de quem vive dele.",
+   "origem": "Marvin Harris, Vacas, porcos, guerras e bruxas (1974).",
+   "objecao": "Sempre se acha uma conta depois. Isso explica ou só conta uma história que fecha?"
+  },
+  {
+   "id": "p2",
+   "texto": "Quem pratica raramente dá a conta como razão.",
+   "origem": "A diferença entre o ponto de vista de quem vive, o êmico, e o de quem observa, o ético, que Harris usava.",
+   "objecao": "Dayananda fez a conta da vaca em 1881, por dentro da fé. E por que a razão de quem crê valeria menos que a do antropólogo?"
+  }
+ ],
+ "debates": [
+  {
+   "id": "d1",
+   "livro": "l-u33-douglas",
+   "antes": "Uma regra de comida existe porque poupa ou porque põe ordem no mundo?",
+   "depois": [
+    "Que sinal o Levítico usa para separar os bichos que se comem dos que não se comem?",
+    "Por que, para Douglas, o porco é o caso que mais incomoda?",
+    "Que regra de comida da sua casa ninguém sabe explicar, e todos seguem?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Proíbe-se o que custa caro",
+     "argumento": "Uma regra que dura séculos numa terra seca tem de fazer sentido para quem vive nela. O porco come o grão das pessoas e precisa de água. Proibi-lo poupa, e quem poupa atravessa a seca."
+    },
+    {
+     "titulo": "Proíbe-se o que não cabe na ordem",
+     "argumento": "A lista do Levítico arruma o mundo em classes. O porco tem o casco fendido mas não rumina: está fora do lugar. A regra ensina a separar, e separar é ser um povo."
+    }
+   ],
+   "principio": "p1"
+  }
+ ],
+ "eixos": {
+  "divino": "O decreto que se cumpre sem pedir razão, e a vaca que é mãe e é dom.",
+  "morte": "A seca, a fome e a tentação de comer o boi do arado; e os mortos da violência em nome da vaca.",
+  "poder": "Quem é atacado em nome da vaca, quem lucra com o couro, e o materialismo que Harris herdou de Marx.",
+  "beleza": "O pano da festa das vacas, a folha azul e dourada do Alcorão, a Bíblia hebraica de Castela.",
+  "palavra": "Estatuto, aghnya, kago: palavras que guardam regras sem precisar explicá-las."
+ },
+ "cartoes": [
+  {
+   "id": "k1",
+   "tipo": "onde",
+   "frente": "Em que cidade Harris ensinava quando publicou o artigo sobre o gado sagrado da Índia, em 1966?",
+   "no": "lente-harris"
+  },
+  {
+   "id": "k2",
+   "tipo": "onde",
+   "frente": "Onde os arqueólogos não acham ossos de porco nas aldeias das colinas a partir de cerca de 1200 a.C.?",
+   "no": "tabu-do-porco"
+  },
+  {
+   "id": "k3",
+   "tipo": "conexao",
+   "conexao": "c-forte-marx-harris"
+  },
+  {
+   "id": "k4",
+   "tipo": "conexao",
+   "conexao": "c-u33-vaca-harris"
+  },
+  {
+   "id": "k5",
+   "tipo": "principio",
+   "principio": "p1"
+  },
+  {
+   "id": "k6",
+   "tipo": "sua-resposta",
+   "aposta": "ap1",
+   "dias": [
+    21,
+    365
+   ]
+  },
+  {
+   "id": "k7",
+   "tipo": "pergunta",
+   "frente": "O que Harris chama de trator, debulhadora e carro da família do camponês indiano?",
+   "verso": "A junta de bois. E a vaca é a fábrica que faz os bois."
+  },
+  {
+   "id": "k8",
+   "tipo": "pergunta",
+   "frente": "Por que, para Mary Douglas, o porco é impuro no Levítico?",
+   "verso": "Porque não cabe em classe nenhuma: tem o casco fendido dos ruminantes, mas não rumina."
+  },
+  {
+   "id": "k9",
+   "tipo": "pergunta",
+   "frente": "O que a Sifra ensina a dizer sobre a carne de porco?",
+   "verso": "Não dizer que não se quer comer, mas: eu até queria, mas Deus decretou que não."
+  },
+  {
+   "id": "k10",
+   "tipo": "pergunta",
+   "frente": "O que os críticos de Harris disseram sobre o gado que ninguém mata?",
+   "verso": "Que o gado de sobra disputa terra e comida com as pessoas, estraga plantações, gasta o solo e desperdiça carne e couro."
+  }
+ ],
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Wikipédia em inglês, verbete Cattle slaughter in India (com a leitura de Marvin Harris e a de D. N. Jha)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Cattle_slaughter_in_India",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Dayananda Saraswati, Gokarunanidhi, o oceano de misericórdia para a vaca (1881), tradução inglesa de 1969 com prefácio de R. B. Ratanlal, no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/gokarunanidhi-english",
+   "autor": "Dayananda Saraswati",
+   "ano": 1881,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipédia em inglês, verbete Shemini (parashah): o Levítico 11, a Sifra e os achados de Israel Finkelstein",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Shemini_(parashah)",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Marmaduke Pickthall, The Meaning of the Glorious Koran (Londres, Knopf, 1930), cópia da Digital Library of India no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/in.ernet.dli.2015.283503",
+   "autor": "Marmaduke Pickthall",
+   "ano": 1930,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipédia em inglês, verbete Religious restrictions on the consumption of pork (com Rashi e Maimônides)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Religious_restrictions_on_the_consumption_of_pork",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipédia em inglês, verbete Taboo food and drink, seção sobre o porco",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Taboo_food_and_drink",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipédia em inglês, verbete Purity and Danger (Mary Douglas, 1966)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Purity_and_Danger",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "U. Kennedy, A. Sharma e C. J. C. Phillips, The Sheltering of Unwanted Cattle, Experiences in India and Implications for Cattle Industries Elsewhere, Animals 8 (5), 2018, acesso aberto, CC BY",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5981275/",
+   "autor": "Upasana Kennedy, Arvind Sharma e Clive J. C. Phillips",
+   "ano": 2018,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipédia em inglês, verbete Cow vigilante violence in India (que cita a Human Rights Watch)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Cow_vigilante_violence_in_India",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s10",
+   "titulo": "Federação Espírita de Umbanda, Primeiro Congresso Brasileiro do Espiritismo de Umbanda (Rio de Janeiro, 1942): trabalhos de 19 a 26 de outubro de 1941",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/primeirocongressobrasileirodoespiritismodeumbanda",
+   "autor": "Federação Espírita de Umbanda",
+   "ano": 1942,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s11",
+   "titulo": "Reginaldo Prandi, O Brasil com axé: candomblé e umbanda no mercado religioso, Estudos Avançados 18 (52), 2004 (só o resumo foi lido, pelo OpenAlex)",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ea/a/tFh5DWhR8wWVWNsXL4Z9yxv/",
+   "autor": "Reginaldo Prandi",
+   "ano": 2004,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s12",
+   "titulo": "Martinho Lutero, À nobreza cristã da nação alemã (1520), itens 12 e 21, em Works of Martin Luther, volume 2 (Filadélfia, A. J. Holman, 1916), tradução inglesa de C. M. Jacobs, no Projeto Gutenberg",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/34904",
+   "autor": "Martinho Lutero",
+   "ano": 1520,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s13",
+   "titulo": "Marvin Harris, Cows, Pigs, Wars and Witches: The Riddles of Culture (Nova York, Random House, 1974): ficha e sumário no Internet Archive (o livro não foi aberto)",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cowspigswarswitc00marv",
+   "autor": "Marvin Harris",
+   "ano": 1974,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s14",
+   "titulo": "Lamont Lindstrom, Tanna Times: Islanders in the World (University of Hawaiʻi Press, 2020, acesso aberto), capítulo 8, Nouar",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/oapen-20.500.12657-42982",
+   "autor": "Lamont Lindstrom",
+   "ano": 2020,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s15",
+   "titulo": "Wikipédia em inglês, verbete John Frum",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/John_Frum",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s16",
+   "titulo": "Wikipédia em inglês, verbete Cattle in religion and mythology",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Cattle_in_religion_and_mythology",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s17",
+   "titulo": "Wikipédia em inglês, verbete Marvin Harris (com o trecho de Cultural Materialism, 1979, página 57)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Marvin_Harris",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s19",
+   "titulo": "Wikipédia em inglês, verbete Cannibals and Kings (Marvin Harris, 1977): as seções sobre o porco e sobre a vaca",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Cannibals_and_Kings",
+   "visto_em": "2026-12-08"
+  }
+ ]
+}
