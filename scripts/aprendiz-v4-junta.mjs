@@ -20,7 +20,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { leTudo, confere } from './aprendiz-verbete.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const LOTE = /^g\d{2}[a-z]?(-[a-z0-9]+)*$/;
+const LOTE = /^g\d{2}[a-z]{0,3}(-[a-z0-9]+)*$/;
 const ID = /^[a-z0-9][a-z0-9-]*$/;
 const lista = async d => { try { return (await readdir(d)).sort(); } catch { return []; } };
 const lerJSON = async p => { try { return JSON.parse(await readFile(p, 'utf8')); } catch { return null; } };

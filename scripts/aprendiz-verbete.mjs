@@ -79,7 +79,7 @@ const normaliza = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]
 const ID = /^[a-z0-9][a-z0-9-]*$/;
 const DATA = /^\d{4}-\d{2}-\d{2}$/;
 const URL_OK = u => typeof u === 'string' && /^https:\/\/[^\s<>"']+$/.test(u);
-const LOTE = /^g(\d{2})[a-z]?(-[a-z0-9]+)*$/;
+const LOTE = /^g(\d{2})[a-z]{0,3}(-[a-z0-9]+)*$/;
 const GRAUS = ['alta', 'media', 'baixa'];
 const TIPOS_AFIRMACAO = ['fato', 'leitura', 'tradicao', 'disputa'];
 const TIPOS_FONTE = ['primaria', 'secundaria', 'museu', 'dados', 'imprensa', 'de-dentro'];

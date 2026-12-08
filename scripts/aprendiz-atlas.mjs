@@ -67,7 +67,7 @@ const GRAUS = ['alta', 'media', 'baixa'];
 const TIPOS_AFIRMACAO = ['fato', 'leitura', 'tradicao', 'disputa'];
 const TIPOS_BLOCO = ['texto', 'foto', 'peca', 'citacao', 'video', 'filme', 'livro', 'aposta', 'jogo', 'lentes', 'debate', 'exercicio', 'enquanto', 'fios', 'olhe', 'verbete'];
 /** lote da expansão v4 (g01a, g08c, g01-exemplo): nome dos arquivos de nos-abertos/ e, com "v4-" na frente, de conexoes/ e midias/ */
-const LOTE = /^g\d{2}[a-z]?(-[a-z0-9]+)*$/;
+const LOTE = /^g\d{2}[a-z]{0,3}(-[a-z0-9]+)*$/;
 const ehLoteV4 = g => /^v4-/.test(g) && LOTE.test(g.slice(3));
 /** os pontos previstos da expansão (fonte/previstos.json): id -> item */
 const previstosDe = F => new Map(((F.previstos && F.previstos.itens) || []).filter(i => i && ID.test(i.id || '')).map(i => [i.id, i]));

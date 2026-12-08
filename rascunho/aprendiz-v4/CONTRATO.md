@@ -36,7 +36,7 @@ Tudo do rascunho mora em `rascunho/aprendiz-v4/`. Ninguém edita arquivo que já
 | `u/<id>.json` | unidade nova da volta 4, no esquema de `aprendiz/fonte/u/`, com o campo a mais `"lote"` | o grupo dono da unidade (seção 4 do plano) |
 | `img/<imgid>-640.webp` e `-1280.webp` | as imagens das fichas `i-v4-...` | o lote da ficha |
 
-**Lote** é o nome do lote de trabalho: `g` + o número do grupo com dois dígitos + uma letra opcional + um sufixo opcional. Exemplos: `g01a`, `g08c`, `g11b`, `g01-exemplo`. O conferidor tira o grupo do número (`g08c` é do G8).
+**Lote** é o nome do lote de trabalho: `g` + o número do grupo com dois dígitos + até três letras opcionais + um sufixo opcional. Exemplos: `g01a`, `g08c`, `g11b`, `g03ea`, `g01-exemplo`. O conferidor tira o grupo do número (`g08c` é do G8).
 
 Regras de dono:
 
