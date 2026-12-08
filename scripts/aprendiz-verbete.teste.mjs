@@ -2,7 +2,7 @@
 // (Hécate, completo; Deméter, curto) para uma pasta temporária, confere que passam com --estrito e estraga uma coisa
 // de cada vez para ver o erro certo aparecer. Não usa rede e não grava nada no repositório.
 // Rodar: node scripts/aprendiz-verbete.teste.mjs
-import { mkdtemp, cp, readFile, writeFile, rm, unlink } from 'node:fs/promises';
+import { mkdtemp, cp, readFile, writeFile, rm, unlink, readdir, mkdir } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,6 +10,7 @@ import { leTudo, confere, dimWebp, MOLDES, grupoDoLote } from './aprendiz-verbet
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGEM = path.join(RAIZ, 'rascunho/aprendiz-v4');
+const EX = 'g01-exemplo';
 let falhas = 0, total = 0;
 const ok = (c, m) => { total++; if (!c) falhas++; console.log((c ? 'OK   ' : 'FALHA') + ' ' + m); return c; };
 
@@ -18,7 +19,15 @@ let n = 0;
 /** prepara uma cópia limpa dos exemplos, aplica a mudança e confere */
 async function caso(muda, opc = { estrito: true }) {
   const pasta = path.join(base, 'c' + (++n));
-  for (const sub of ['nos', 'verbetes', 'conexoes', 'midias', 'img']) await cp(path.join(ORIGEM, sub), path.join(pasta, sub), { recursive: true });
+  // só os arquivos do lote de exemplo: os outros lotes estão sendo escritos ao mesmo tempo e não entram aqui
+  for (const sub of ['nos', 'conexoes', 'midias']) await cp(path.join(ORIGEM, sub, EX + '.json'), path.join(pasta, sub, EX + '.json'));
+  for (const n of await readdir(path.join(ORIGEM, 'verbetes'))) {
+    const d = JSON.parse(await readFile(path.join(ORIGEM, 'verbetes', n), 'utf8').catch(() => '{}') || '{}');
+    if (d.lote === EX) await cp(path.join(ORIGEM, 'verbetes', n), path.join(pasta, 'verbetes', n));
+  }
+  await mkdir(path.join(pasta, 'verbetes'), { recursive: true });
+  const mEx = JSON.parse(await readFile(path.join(ORIGEM, 'midias', EX + '.json'), 'utf8'));
+  for (const i of mEx.imagens || []) for (const w of [640, 1280]) await cp(path.join(ORIGEM, 'img', i.arquivo + '-' + w + '.webp'), path.join(pasta, 'img', i.arquivo + '-' + w + '.webp'));
   await cp(path.join(ORIGEM, 'lista.json'), path.join(pasta, 'lista.json'));
   const J = {
     ler: async p => JSON.parse(await readFile(path.join(pasta, p), 'utf8')),

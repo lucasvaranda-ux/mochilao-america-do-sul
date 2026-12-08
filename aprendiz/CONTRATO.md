@@ -262,3 +262,135 @@ Tokens em `aprendiz.css`: tema claro "papel" e escuro "noite" (`:root`, `@media 
 ## 12. O que o teste confere (parte da A) e o que falta (F)
 
 Já confere: esquema e referências de toda a fonte, as regras de grau, tipo, fé, conexões e texto, `dados/` igual ao gerado, nada de `innerHTML`/`insertAdjacentHTML`/`document.write`/`eval` em `aprendiz/`, nenhum endereço de fora no código (só Google Fonts, `www.youtube-nocookie.com`, `www.youtube.com` para o link "Abrir no YouTube", `egito.madeinbr.app`), um IIFE por arquivo em base, modos e peças, cada peça e cada modo registrados com o nome do arquivo, peças com os args documentados, nenhum `style=""` ou `<style>` nas páginas, a API de `base.js` (num navegador de mentira), a escala do tempo e a projeção iguais às dos scripts, `mundo.json`, e o contraste das cores nos dois temas. Falta (F): `revisao.js`, `guarda.js`, hospedagem (`APPS`, redirecionamentos, CSP igual no `<meta>` e no cabeçalho, `noindex`, `Service-Worker-Allowed`), e rodar com `--estrito`.
+
+## 13. Volta 4 e verbetes (08/12/2026, frente A da expansão)
+
+O ponto do atlas ganha uma página de estudo própria, o **verbete**. A fonte do verbete está descrita em `rascunho/aprendiz-v4/CONTRATO.md` (seções 3 a 7; é o que os grupos de pesquisa escrevem). Esta seção fixa o que o gerador (`scripts/aprendiz-atlas.mjs`) **entrega** em `aprendiz/dados/`, para as frentes B (casca, rota `#/p/<id>`, busca, Caderno, Revisar, guarda), C (Atlas, painel do ponto, Estante, mapa) e D (as 4 peças novas) trabalharem contra ela. O código tem de funcionar com 2 verbetes, com 300 e com 1.030: nada aqui depende de quantos existem.
+
+### 13.1 Na fonte (o que entra e quem põe)
+
+| Caminho | O que é |
+|---|---|
+| `fonte/verbetes/<id>.json` | um verbete por ponto (esquema do contrato do verbete, seção 3). O nome do arquivo é o `no` |
+| `fonte/nos-abertos/<lote>.json` | os nós dos lotes (`{ v, lote, nos, porta?, pedidos?, sobre? }`), aplicados por cima de `nos.json` como remendo (`"novo": true` acrescenta) |
+| `fonte/conexoes/v4-<lote>.json`, `fonte/midias/v4-<lote>.json` | conexões e mídias dos lotes, no formato de sempre (ids `c-v4-…`, `f-v4-…`, `l-v4-…`, `v-v4-…`, `i-v4-…`) |
+| `fonte/midias/vozes.json` | (quando vier) os vídeos do painel Ouvir; cada vídeo pode ter `no` (o ponto de que fala) |
+| `fonte/previstos.json` | a lista dos pontos previstos da expansão (`{ v, sobre, itens: [{ id, t, dom, reg, est, g, f }] }`), cópia enxuta de `rascunho/aprendiz-v4/lista.json`. Serve para aceitar conexão com um ponto que ainda não chegou e para conferir dono e faixa do verbete |
+| `aprendiz/img/i-v4-…-640.webp` e `-1280.webp` | as imagens dos lotes |
+
+Quem copia do rascunho para a fonte é `node scripts/aprendiz-v4-junta.mjs` (seção 13.8). Ninguém edita `dados/` à mão.
+
+**Conexão pendente.** Uma conexão cuja ponta ainda não existe no atlas, mas está em `previstos.json`, não é erro: fica **pendente**. Ela não entra em `conexoes.json` (o Atlas só desenha o que tem as duas pontas) e aparece no verbete da ponta que existe, com `pendente: true` (seção 13.3). Quando o outro ponto chega, ela passa sozinha para `conexoes.json`. Ponta que não existe nem nos previstos continua sendo erro.
+
+### 13.2 O que muda em `base.json` (e, por ele, no topo de `atlas.json`)
+
+`atlas.json` leva `base.json` inteira (menos `v` e `sobre`), então tudo abaixo chega à casca na primeira carga:
+
+- `tipos_no`: mais `divindade` ("deus ou ser"), `historia` ("grande história"), `povo` ("povo"), `tema` ("tema que corta o mundo").
+- `regioes`: mais `{ "id": "artico", "nome": "Ártico", "continente": "mundo" }`.
+- `moldes`: `{ <molde>: { nome, prateleira, tipos: [tipos de nó], secoes: [{ id, titulo, curto: "miolo" | "escolha" | null }] } }`, os 7 (`cosmovisao`, `deus`, `historia`, `episodio`, `pessoa`, `povo`, `convergencia`), na ordem da Estante. `titulo` é o título fixo da seção (a casca mostra este, não o do arquivo; são iguais, o conferidor garante). `prateleira` é o nome no plural ("Deuses e seres"). Em fé viva ou refeita, `hoje` também é miolo (`moldes_hoje_no_miolo: ["cosmovisao", "deus"]`).
+- `molde_do_tipo`: `{ <tipo de nó>: <molde> }`, a prateleira de um ponto que ainda não tem verbete.
+- `tamanhos_verbete`: `{ completo: { nome, minutos }, curto: { nome, minutos } }` ("verbete completo", "15 a 20"; "verbete curto", "5 a 8").
+- `fe_hoje`: `{ viva: "fé viva", refeita: "culto refeito", extinta: "sem culto hoje" }`.
+- `papeis_voz`: `{ de_dentro, ao_publico, de_fora }` com o rótulo do painel Ouvir, nessa ordem.
+- `blocos_verbete`: os tipos de bloco que o verbete aceita: `texto, foto, olhe, peca, citacao, video, filme, livro, lentes, debate, fios`.
+- `bloco_unidade_verbete`: o bloco novo da unidade, `{ "t": "verbete", "no": <id>, "secao": <id da seção> }`, que mostra uma seção de um verbete dentro de uma sessão. A casca busca `dados/v/<no>.json` e desenha só aquela seção (com as afirmações, mídias e cartões que ela cita). O gerador confere que o verbete e a seção existem.
+- `pecas_genericas`: mais `cinco-cenas`, `quem-e-quem`, `uma-linha-por-povo`, `linha-do-episodio` (args no contrato do verbete, seção 3.8). Enquanto o arquivo da peça não existir, a casca esconde o quadro e mostra a `descricao`.
+- `tipos_cartao`: os mesmos (o verbete usa `pergunta`, `onde`, `conexao`, `principio`).
+
+### 13.3 `dados/v/<id>.json` (um por verbete; carregado só quando a pessoa abre o ponto)
+
+Uma linha de JSON. Campos, nesta ordem:
+
+```
+{
+  "v": 1,
+  "versao": "<8 hex>",                 // muda quando o verbete, as mídias, as conexões ou os fios dele mudam
+  "no": "hecate",
+  "molde": "deus", "tamanho": "completo" | "curto", "fe_hoje": "viva" | "refeita" | "extinta" | null,
+  "nomes": ["Hekate", "Ἑκάτη", ...],
+  "secoes": [{ "id", "titulo", "blocos": [...] }],     // como na fonte, na ordem do molde
+  "afirmacoes": [...], "cartoes": [...], "vozes": [...], "ver_e_ler": [...],
+  "perguntas": [...], "revisao_externa": null | { "pendente", "texto" }, "fontes": [...],
+  "lentes": [...], "principios": [...], "debates": [...],   // [] quando o verbete não tem
+  "sem_imagem": null | "motivo",
+  "midias": { "filmes": [], "livros": [], "videos": [], "imagens": [] },   // as fichas inteiras de tudo o que o verbete cita
+  "conexoes": [ { ...a conexão como em conexoes.json, "outro": <id da outra ponta>, "outro_titulo": <título>, "pendente": false | true } ],
+  "fios": [ { "id", "titulo", "pergunta", "passo": <índice, 0 é o primeiro>, "total", "antes": null | { "no", "titulo", "ponte" }, "depois": null | { "no", "titulo", "ponte" } } ],
+  "daqui": { "documentadas": [ids de conexão], "leituras": [ids], "fios": [ids de fio], "ao_mesmo_tempo": [2 ids de ponto], "unidades": [ids de unidade] }
+}
+```
+
+- `lote` e `sobre` da fonte não saem. O resto sai como está na fonte (blocos, afirmações com `certeza`, `tipo`, `de_quem`, `ressalva`, `conferido_em`; cartões com `id` `v-<no>-c<n>`).
+- `midias`: o que os blocos (`foto`, `olhe`, `video`, `filme`, `livro`), os `img` dos cartões e dos args das peças, as `vozes`, o `ver_e_ler` e os `debates` citam, já resolvido (ordem por id). Tudo isso também está em `midias.json` (com `pedido_por_verbete: [ids]`).
+- `conexoes`: todas as que têm o ponto numa ponta, ordenadas por id. `outro_titulo` vem do atlas ou, na pendente, do título de `previstos.json`. A pendente não tem `era_de`/`era_para`; a outra tem, como em `conexoes.json`.
+- `fios`: os fios prontos que passam pelo ponto. `antes.ponte` é a ponte do passo anterior para este; `depois.ponte`, a deste para o próximo.
+- `daqui` é o "Daqui para onde" (contrato do verbete, 3.10) já separado: `documentadas` e `leituras` (só as não pendentes, por `base`), `fios`, `ao_mesmo_tempo` (dois pontos abertos de outro continente, nunca `mundo`, os de início mais perto do início deste; com verbete primeiro no empate; os dois de continentes diferentes quando dá) e `unidades` (as que listam o ponto, igual a `unidades` do nó no atlas). As pendentes ficam só em `conexoes` (a casca pode mostrar "ainda por abrir").
+- O ponto em si (título, data, lugar, resumo, região, era, `lat`/`lon`) vem do nó em `atlas.json`, que está sempre carregado.
+
+### 13.4 Os nós em `atlas.json`
+
+Só o leve. O nó **com verbete** ganha três campos, depois de `n_conexoes`:
+
+```
+"verbete": "completo" | "curto", "molde": "deus", "nomes": ["Hekate", ...]
+```
+
+O nó sem verbete não ganha nada (o campo não existe; a casca testa `n.verbete`). O ponto de faixa B (só resumo) é um nó aberto sem verbete. A Estante chama "principal" o ponto com `verbete: "completo"` ou que uma unidade lista (`unidades.length`).
+
+### 13.5 A busca: dois arquivos
+
+Com 1.260 pontos, a busca se parte em dois:
+
+**`dados/busca.json`** (na carga, como hoje; o mesmo formato de item, com campos a mais no ponto):
+
+```
+{ "v": 1, "versao", "itens": [
+  { "k": "no", "id", "t": título, "s": "Domínio · quando · lugar", "d": domínio, "tp": tipo do nó,
+    "m"?: molde, "vb"?: "completo" | "curto", "o"?: [nomes],            // só nos pontos com verbete
+    "n": texto normalizado: título, curto, nomes, lugar, quando },
+  { "k": "unidade" | "filme" | "livro" | "video" | "fio", ... como antes }
+]}
+```
+
+`n` é minúsculo, sem acento, só `a-z0-9` e espaço (a função `norm` de sempre). O resumo **saiu** do `n` do ponto: está no arquivo abaixo. A busca de hoje continua funcionando (acha por título, nome, lugar e ano).
+
+**`dados/busca-texto.json`** (sob demanda, quando a busca por nome não basta):
+
+```
+{ "v": 1, "versao", "itens": [ { "id": <id do ponto>, "n": texto normalizado } ] }
+```
+
+Um item por ponto do atlas (aberto ou esqueleto): o resumo e, se houver verbete, os títulos dos blocos e o texto da seção de abertura (`em-uma-frase` ou `pergunta`), até 600 letras. Nos dois arquivos o `n` não repete palavra. A casca junta os dois pelo `id` (item `k: "no"` de `busca.json`).
+
+### 13.6 `dados/estante.json` (a vista Estante, `#/atlas?v=estante`)
+
+```
+{ "v": 1, "versao",
+  "prateleiras": [ { "id": <molde>, "nome": <prateleira>, "n", "completos", "curtos", "sem_verbete" } ],   // na ordem de base.moldes
+  "continentes": [ { "id", "nome", "n" } ],                                                                 // na ordem de base.continentes
+  "eras": [ { "id", "nome", "n" } ],                                                                        // na ordem de base.eras
+  "itens": [ { "id", "t", "p": prateleira, "m": molde | null, "vb": "completo" | "curto" | null,
+              "tp": tipo, "d": domínio, "c": continente, "r": região, "e": era, "a": início (ano), "q": quando_txt,
+              "u": nº de unidades que o listam } ]
+}
+```
+
+- Entram todos os pontos **abertos** (esqueleto não). `p` é o molde do verbete ou, sem verbete, `base.molde_do_tipo[tp]`.
+- `itens` vem ordenado por prateleira (ordem de `base.moldes`), continente (ordem de `base.continentes`), início e id. As contagens batem com os itens (o teste confere).
+- Os filtros da vista ("só histórias" = `p: "historia"`, "só deuses" = `p: "deus"`, "só o que tem verbete completo" = `vb: "completo"`, "o que ainda não li" = cruza com a guarda) são da casca.
+
+### 13.7 O resto de `dados/`
+
+- `conexoes.json`: igual, só com as conexões de pontas existentes (as pendentes ficam fora).
+- `midias.json`: igual; a mídia citada por verbete ganha `pedido_por_verbete: [ids]` (só quando há). `pedido_por` continua sendo só de unidades.
+- `u/<id>.json`: igual; um bloco `{ "t": "verbete", "no", "secao" }` sai como está (a casca busca `dados/v/<no>.json`).
+- O gerador apaga `dados/v/<id>.json` de verbete que saiu da fonte.
+
+### 13.8 Validação e o junta
+
+- O gerador lê `fonte/verbetes/*.json` e valida cada verbete com o **mesmo conferidor** dos grupos (`confere` de `scripts/aprendiz-verbete.mjs`, importado): esquema, molde e seções na ordem com o título fixo, contagens por tamanho, afirmações, cartões `v-<no>-c<n>`, vozes, ver e ler, peças, voz de dentro primeiro, a regra do Profeta, os selos. Os remendos `nos-abertos/<lote>.json` e os arquivos `v4-<lote>.json` de conexões e mídias passam pelo conferidor também (dono, faixa, prefixo das mídias). Erro do conferidor = erro do gerador (categoria `verbetes`); aviso = aviso (erro com `--estrito`).
+- O travessão é aceito só em `titulo_original` de vídeo (o oEmbed devolve o título como é).
+- `node scripts/aprendiz-v4-junta.mjs [--lote g01a,g08c] [--so-prontos] [--conferir]` copia do rascunho para a fonte, sem mexer no que já está igual: `nos/<lote>.json → fonte/nos-abertos/<lote>.json`; `verbetes/<id>.json` (pelo `lote` de dentro) `→ fonte/verbetes/`; `conexoes/<lote>.json → fonte/conexoes/v4-<lote>.json`; `midias/<lote>.json → fonte/midias/v4-<lote>.json`; as imagens das fichas do lote `→ aprendiz/img/`; `u/<id>.json` (pelo `lote`) `→ fonte/u/`; e sempre `lista.json → fonte/previstos.json` (enxuta). `--so-prontos` só leva os lotes que passam no conferidor com `--estrito`; `--conferir` só diz o que mudaria (sai com 1 se algo mudaria). Verbete de um lote levado que saiu do rascunho sai da fonte. Depois do junta, rodar o gerador e o teste.
+- Um lote juntado que continua no rascunho: o conferidor dos grupos lê o rascunho e ignora a cópia da fonte (`v4-<lote>.json` e as imagens das fichas dela), para não acusar id repetido. Quem mexe num lote juntado roda o junta de novo; o teste do Aprendiz acusa lote juntado fora de dia com o rascunho.
+- O teste (`node scripts/aprendiz.teste.mjs --estrito`, bloco "volta 4 e verbetes") confere, sobre `dados/`: `base.json` igual ao dicionário do conferidor, um `dados/v/<id>.json` por verbete no formato de 13.3, o nó leve, seções do molde e tamanhos, nomes, cartões `v-<no>-c<n>` (e que um cartão publicado no git não muda de tipo nem de pergunta), a voz de dentro primeiro, a regra do Profeta, as vozes dos dois lados, os selos, as mídias e conexões do verbete, a busca nos dois arquivos, a Estante, as peças usadas com arquivo (as 4 novas podem faltar sem `--estrito`) e o junta em dia.

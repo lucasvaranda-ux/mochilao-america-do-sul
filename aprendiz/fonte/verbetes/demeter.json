@@ -1,0 +1,220 @@
+{
+ "v": 1,
+ "no": "demeter",
+ "lote": "g01-exemplo",
+ "molde": "deus",
+ "tamanho": "curto",
+ "fe_hoje": "refeita",
+ "nomes": [
+  "Ceres",
+  "Deo",
+  "Δημήτηρ"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Deméter é a deusa grega do grão: a mãe que procura a filha levada para o mundo dos mortos e, quando a encontra, faz a terra dar fruto de novo."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e",
+   "titulo": "Quem é, pela tradição",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Na Teogonia, Deméter é filha de Reia e de Cronos e irmã de Zeus, Hera, Héstia, Hades e Poseidon. Cronos engolia cada filho que nascia, para que nenhum outro filho do Céu fosse rei entre os deuses."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "historias",
+   "titulo": "Histórias em que aparece",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-demeter-cratera"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A filha levada",
+     "texto": [
+      "No Hino homérico a Deméter, Hades leva Perséfone com a permissão de Zeus. Deméter procura a filha por nove dias, com tochas nas mãos, sem provar ambrosia nem néctar e sem se banhar.",
+      "No fim, Zeus aceita um acordo: Perséfone passa um terço do ano debaixo da terra e o resto com a mãe. Deméter faz a terra dar fruto de novo. Depois ensina aos reis de Elêusis, como Céleo e Triptólemo, os mistérios que ninguém pode contar, e só então volta ao Olimpo."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01-exemplo-demeter-misterios"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Os deuses gregos voltaram a ter culto no helenismo, reconhecido por lei na Grécia em 2017. Quem pratica fala em continuação ou renascimento; a maioria dos historiadores fala em reconstrução moderna."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na Teogonia, Deméter é filha de Reia e de Cronos, irmã de Héstia, Hera, Hades, Poseidon e Zeus. Cronos engolia cada filho que nascia, para que nenhum outro filho do Céu fosse rei entre os deuses.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 453 a 462, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "No Hino homérico a Deméter, Hades leva Perséfone, filha de Deméter, com a permissão de Zeus. Deméter procura a filha por nove dias, com tochas acesas nas mãos, sem provar ambrosia nem néctar e sem se banhar.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hino homérico a Deméter, versos 1 a 50, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Enquanto Deméter está irada, o grão branco fica escondido na terra por vontade dela, e a planície de Rário, antes rica, não dá nada. No fim do hino, Zeus aceita que Perséfone passe um terço do ano na escuridão, debaixo da terra, e os outros dois terços com a mãe e os deuses. Deméter faz brotar de novo o fruto da terra, e a terra inteira se cobre de folhas e flores.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hino homérico a Deméter, versos 450 a 473, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Deméter mostra aos reis de Elêusis, entre eles Céleo e Triptólemo, como fazer os ritos dela e ensina os seus mistérios, que ninguém pode transgredir, investigar nem contar. O hino chama de feliz quem os viu; quem não foi iniciado não terá a mesma sorte depois de morto. Só depois de ensinar tudo ela volta ao Olimpo.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hino homérico a Deméter, versos 473 a 484, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Os deuses gregos voltaram a ter culto no helenismo, reconhecido por lei na Grécia em 2017. Quem pratica e quem estuda contam essa volta de jeitos diferentes.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa. O verbete não diz quanto Deméter, em particular, é cultuada hoje.",
+   "de_quem": "praticantes do helenismo e historiadores, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Quem pratica descreve o helenismo como a continuação ou o renascimento de uma tradição religiosa que dura.",
+     "de_quem": "praticantes do helenismo, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    },
+    {
+     "texto": "A maioria dos historiadores vê nele uma reconstrução moderna da religião grega antiga.",
+     "de_quem": "historiadores, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-demeter-c1",
+   "tipo": "pergunta",
+   "frente": "No Hino a Deméter, quanto do ano Perséfone passa debaixo da terra?",
+   "verso": "Um terço. Os outros dois terços, com a mãe e os deuses."
+  },
+  {
+   "id": "v-demeter-c2",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01-exemplo-demeter-misterios"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Hino homérico a Deméter, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=2",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O hino inteiro, com a busca, o acordo e os mistérios de Elêusis."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma estudiosa da religião grega antiga."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Hesíodo, Teogonia, versos 453 a 462, tradução de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=453",
+   "autor": "Hesíodo",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Hino homérico a Deméter, tradução de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=2",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Hino homérico a Deméter, versos 449 a 495, tradução de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=2:card=449",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Hellenism (modern religion)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Hellenism_(modern_religion)",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Exemplo de verbete curto do contrato v4 (faixa I do G1), conferido de novo em 08/12/2026 no Perseus, na Wikipedia e na API do Met."
+}

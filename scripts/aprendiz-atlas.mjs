@@ -1,12 +1,16 @@
-// Aprendiz: valida aprendiz/fonte/ e gera aprendiz/dados/ (atlas.json, conexoes.json, midias.json, busca.json, u/<id>.json).
+// Aprendiz: valida aprendiz/fonte/ e gera aprendiz/dados/ (atlas.json, conexoes.json, midias.json, busca.json, busca-texto.json,
+// estante.json, lentes.json, u/<id>.json e, desde a expansão v4, v/<id>.json: um verbete por ponto). O formato de saída do
+// verbete, da busca e da Estante está em aprendiz/CONTRATO.md, seção 13.
 // Rodar: node scripts/aprendiz-atlas.mjs            (grava só se não houver erro; mostra os avisos)
 //        node scripts/aprendiz-atlas.mjs --estrito  (os avisos de "mínimo de conteúdo" e as unidades planejadas viram erro)
 //        node scripts/aprendiz-atlas.mjs --conferir (não grava; diz se dados/ está igual ao que sairia)
+//        node scripts/aprendiz-atlas.mjs --notas    (lista também as notas: as conexões pendentes, à espera do outro ponto)
 // O teste (scripts/aprendiz.teste.mjs) importa leFonte, valida e gera daqui. Nada aqui usa rede.
 // Não mexe em aprendiz/dados/filmes-onde.json (é do robô aprendiz-filmes.mjs).
 import { readFile, readdir, writeFile, mkdir, unlink, access } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
+import { confere as confereVerbetes } from './aprendiz-verbete.mjs';
 
 const RAIZ = new URL('../', import.meta.url);
 const ler = async (p, raiz) => readFile(new URL(p, raiz), 'utf8');
@@ -16,7 +20,7 @@ const lista = async (p, raiz) => (await existe(p, raiz)) ? (await readdir(new UR
 // ---------- leitura ----------
 /** lê fonte/ inteira. Erros de JSON vão para F.erros_leitura (o resto continua). */
 export async function leFonte(raiz = RAIZ) {
-  const F = { erros_leitura: [], unidades: [], conexoes: [], fios: [], midias: { filmes: [], livros: [], videos: [], imagens: [] }, remendos: [], arquivos: new Set() };
+  const F = { erros_leitura: [], unidades: [], conexoes: [], fios: [], midias: { filmes: [], livros: [], videos: [], imagens: [] }, remendos: [], verbetes: [], previstos: null, brutos: { conexoes: [], midias: [] }, arquivos: new Set() };
   const json = async (p) => { try { return JSON.parse(await ler(p, raiz)); } catch (e) { F.erros_leitura.push(p + ': ' + e.message); return null; } };
   F.base = await json('aprendiz/fonte/base.json');
   F.nosFonte = await json('aprendiz/fonte/nos.json');
@@ -29,6 +33,7 @@ export async function leFonte(raiz = RAIZ) {
     if (!n.endsWith('.json')) continue;
     const d = await json('aprendiz/fonte/conexoes/' + n); if (!d) continue;
     const grupo = n.replace(/\.json$/, '');
+    F.brutos.conexoes.push({ grupo, d });
     for (const c of d.conexoes || []) F.conexoes.push({ grupo, c });
     for (const f of d.fios || []) F.fios.push({ grupo, f });
   }
@@ -36,12 +41,19 @@ export async function leFonte(raiz = RAIZ) {
     if (!n.endsWith('.json')) continue;
     const d = await json('aprendiz/fonte/midias/' + n); if (!d) continue;
     const grupo = n.replace(/\.json$/, '');
+    F.brutos.midias.push({ grupo, d });
     for (const k of ['filmes', 'livros', 'videos', 'imagens']) for (const m of d[k] || []) F.midias[k].push({ grupo, m });
   }
   for (const n of await lista('aprendiz/fonte/nos-abertos/', raiz)) {
     if (!n.endsWith('.json')) continue;
-    const d = await json('aprendiz/fonte/nos-abertos/' + n); if (d) F.remendos.push({ grupo: n.replace(/\.json$/, ''), nos: d.nos || [] });
+    const d = await json('aprendiz/fonte/nos-abertos/' + n); if (d) F.remendos.push({ grupo: n.replace(/\.json$/, ''), nos: d.nos || [], d });
   }
+  // expansão v4: os verbetes (um por ponto) e a lista dos pontos previstos (para aceitar conexão com ponto que ainda não chegou)
+  for (const n of await lista('aprendiz/fonte/verbetes/', raiz)) {
+    if (!n.endsWith('.json')) continue;
+    const d = await json('aprendiz/fonte/verbetes/' + n); if (d) F.verbetes.push({ arquivo: n, d });
+  }
+  if (await existe('aprendiz/fonte/previstos.json', raiz)) F.previstos = await json('aprendiz/fonte/previstos.json');
   for (const n of await lista('aprendiz/pecas/', raiz)) F.arquivos.add('aprendiz/pecas/' + n);
   for (const n of await lista('aprendiz/img/', raiz)) F.arquivos.add('aprendiz/img/' + n);
   return F;
@@ -53,7 +65,12 @@ const DATA = /^\d{4}-\d{2}-\d{2}$/;
 const URL_OK = u => typeof u === 'string' && /^https:\/\/[^\s<>"']+$/.test(u);
 const GRAUS = ['alta', 'media', 'baixa'];
 const TIPOS_AFIRMACAO = ['fato', 'leitura', 'tradicao', 'disputa'];
-const TIPOS_BLOCO = ['texto', 'foto', 'peca', 'citacao', 'video', 'filme', 'livro', 'aposta', 'jogo', 'lentes', 'debate', 'exercicio', 'enquanto', 'fios', 'olhe'];
+const TIPOS_BLOCO = ['texto', 'foto', 'peca', 'citacao', 'video', 'filme', 'livro', 'aposta', 'jogo', 'lentes', 'debate', 'exercicio', 'enquanto', 'fios', 'olhe', 'verbete'];
+/** lote da expansão v4 (g01a, g08c, g01-exemplo): nome dos arquivos de nos-abertos/ e, com "v4-" na frente, de conexoes/ e midias/ */
+const LOTE = /^g\d{2}[a-z]?(-[a-z0-9]+)*$/;
+const ehLoteV4 = g => /^v4-/.test(g) && LOTE.test(g.slice(3));
+/** os pontos previstos da expansão (fonte/previstos.json): id -> item */
+const previstosDe = F => new Map(((F.previstos && F.previstos.itens) || []).filter(i => i && ID.test(i.id || '')).map(i => [i.id, i]));
 const TIPOS_FONTE = ['primaria', 'secundaria', 'museu', 'dados', 'imprensa', 'de-dentro'];
 const ORIGENS_IMG = ['commons', 'met', 'aic', 'museu'];
 export const LICENCA_OK = /^(Domínio público|CC0( 1\.0)?|CC BY(-SA)? [1-4]\.[05]( [A-Za-z]{2,5})?)$/;
@@ -63,14 +80,18 @@ const str = (v, min = 1) => typeof v === 'string' && v.trim().length >= min;
 const int = v => Number.isInteger(v);
 const seg = t => { const m = /^(\d{1,2}):(\d{2}):(\d{2})$/.exec(t || ''); return m ? (+m[1]) * 3600 + (+m[2]) * 60 + (+m[3]) : NaN; };
 
-/** valida tudo. Devolve { erros: [{cat, msg}], avisos: [{cat, msg}] }. opcoes.estrito: avisos de mínimo viram erro. */
+/** valida tudo. Devolve { erros: [{cat, msg}], avisos: [{cat, msg}], notas: [{cat, msg}] }. opcoes.estrito: avisos viram erro.
+ *  Notas não viram erro nunca (hoje: as conexões pendentes, com uma ponta que ainda não chegou). */
 export function valida(F, opcoes = {}) {
-  const erros = [], avisos = [];
+  const erros = [], avisos = [], notas = [];
   const E = (cat, msg) => erros.push({ cat, msg });
   const A = (cat, msg) => (opcoes.estrito ? erros : avisos).push({ cat, msg });
+  const N = (cat, msg) => notas.push({ cat, msg });
   for (const e of F.erros_leitura) E('leitura', e);
   const B = F.base, T = F.trilha;
-  if (!B || !F.nosFonte || !T) { E('leitura', 'faltam base.json, nos.json ou trilha.json'); return { erros, avisos }; }
+  if (!B || !F.nosFonte || !T) { E('leitura', 'faltam base.json, nos.json ou trilha.json'); return { erros, avisos, notas }; }
+  const PREV = previstosDe(F);
+  if (F.previstos && (F.previstos.v !== 1 || !Array.isArray(F.previstos.itens))) E('leitura', 'previstos.json é { "v": 1, "itens": [{ id, t, dom, reg, est, g, f }] }');
 
   // --- base ---
   const doms = new Set((B.dominios || []).map(d => d.id));
@@ -176,6 +197,7 @@ export function valida(F, opcoes = {}) {
     if (todasMidias.has(m.id)) E('midias', q + ': id repetido');
     todasMidias.add(m.id); midia[k].set(m.id, m);
     if (!GRAUS.includes(m.certeza || (k === 'imagens' ? 'alta' : ''))) E('midias', q + ': certeza');
+    if (m.no != null && !porNo.has(m.no) && !PREV.has(m.no)) E('midias', q + ': "no" cita ponto que não existe nem está previsto: ' + m.no);
     if (m.certeza && m.certeza !== 'alta' && !str(m.ressalva, 8)) E('midias', q + ': certeza ' + m.certeza + ' pede ressalva');
     if (k === 'filmes') {
       if (!str(m.titulo) || !str(m.direcao) || !int(m.ano) || m.ano < 1888 || m.ano > B.hoje) E('midias', q + ': título, direção e ano');
@@ -214,13 +236,17 @@ export function valida(F, opcoes = {}) {
   }
 
   // --- conexões e fios ---
-  const conexoes = new Map(), pares = new Set();
+  // conexões prontas (as duas pontas no atlas) em "conexoes"; pendentes (uma ponta ainda só em previstos.json) à parte
+  const conexoes = new Map(), pendentes = new Map(), todasCon = new Set(), pares = new Set();
   for (const { grupo, c } of F.conexoes) {
     const q = 'conexão ' + (c && c.id) + ' (' + grupo + ')';
     if (!c || !ID.test(c.id || '') || !c.id.startsWith('c-')) { E('conexoes', q + ': id começa com c-'); continue; }
-    if (conexoes.has(c.id)) E('conexoes', q + ': id repetido');
-    conexoes.set(c.id, { ...c, grupo });
-    if (!porNo.has(c.de) || !porNo.has(c.para) || c.de === c.para) E('conexoes', q + ': de e para são nós diferentes que existem');
+    if (todasCon.has(c.id)) E('conexoes', q + ': id repetido');
+    todasCon.add(c.id);
+    const faltam = [c.de, c.para].filter(id => !porNo.has(id));
+    if (c.de === c.para || faltam.some(id => !PREV.has(id))) E('conexoes', q + ': de e para são nós diferentes que existem (ou pontos previstos em previstos.json)');
+    else if (faltam.length) { pendentes.set(c.id, { ...c, grupo }); N('pendentes', q + ': pendente até chegar ' + faltam.join(' e ')); }
+    else conexoes.set(c.id, { ...c, grupo });
     if (!tiposCon[c.tipo]) E('conexoes', q + ': tipo desconhecido ' + c.tipo);
     if (c.tipos2 != null && !(Array.isArray(c.tipos2) && c.tipos2.every(t => tiposCon[t]))) E('conexoes', q + ': tipos2');
     if (!['documentada', 'leitura'].includes(c.base)) E('conexoes', q + ': base é documentada ou leitura');
@@ -233,7 +259,7 @@ export function valida(F, opcoes = {}) {
     if (c.fonte && c.fonte.url && !URL_OK(c.fonte.url)) E('conexoes', q + ': url só https');
     const semContato = [c.tipo, ...(c.tipos2 || [])].some(t => tiposCon[t] && tiposCon[t].sem_contato);
     if (semContato && c.base === 'documentada' && !/sem contato provado/i.test(c.texto || '')) E('conexoes', q + ': ' + c.tipo + ' documentada precisa dizer "sem contato provado" no texto');
-    for (const p of c.passa_por || []) if (!porNo.has(p)) E('conexoes', q + ': passa_por cita nó inexistente ' + p);
+    for (const p of c.passa_por || []) if (!porNo.has(p) && !PREV.has(p)) E('conexoes', q + ': passa_por cita nó inexistente ' + p);
     if (c.rota != null && !(Array.isArray(c.rota) && c.rota.length >= 2 && c.rota.every(p => Array.isArray(p) && p.length === 2 && Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180))) E('conexoes', q + ': rota é lista de [lat, lon]');
     const par = [c.de, c.para].sort().join('|') + '|' + c.tipo;
     if (pares.has(par)) E('conexoes', q + ': duplicada (mesmo par e mesmo tipo)');
@@ -252,6 +278,15 @@ export function valida(F, opcoes = {}) {
       if (p.unidade != null && !trilhaU.has(p.unidade) && !F.unidades.some(x => x.u.id === p.unidade)) E('conexoes', q + ': unidade desconhecida ' + p.unidade);
     });
   }
+
+  // --- verbetes (expansão v4): o mesmo conferidor dos grupos de pesquisa (scripts/aprendiz-verbete.mjs) ---
+  const VERB = new Map();
+  for (const { arquivo, d } of F.verbetes) {
+    if (!d || !ID.test(d.no || '') || arquivo !== d.no + '.json') { E('verbetes', 'verbetes/' + arquivo + ': "no" igual ao nome do arquivo'); continue; }
+    VERB.set(d.no, d);
+    if (!porNo.has(d.no)) E('verbetes', 'verbetes/' + arquivo + ': o ponto ' + d.no + ' não está no atlas (falta o remendo em nos-abertos/)');
+  }
+  for (const r of conferidorV4(F, opcoes)) (r.aviso ? A : E)('verbetes', r.msg);
 
   // --- unidades ---
   const numeros = new Set();
@@ -397,6 +432,7 @@ export function valida(F, opcoes = {}) {
           case 'exercicio': if (!str(b.texto, 20)) E(cat, qb + ': exercício com texto'); break;
           case 'fios': for (const c of b.conexoes || []) if (!conexoes.has(c)) E(cat, qb + ': conexão inexistente ' + c); break;
           case 'enquanto': if (b.nos != null && !(Array.isArray(b.nos) && b.nos.every(n => ei.some(x => x.no === n)))) E(cat, qb + ': nós do "enquanto isso"'); break;
+          case 'verbete': { const V = VERB.get(b.no); if (!V || !(V.secoes || []).some(s => s && s.id === b.secao)) E(cat, qb + ': verbete ' + b.no + ' sem a seção ' + b.secao); break; }
         }
       }
     }
@@ -460,25 +496,26 @@ export function valida(F, opcoes = {}) {
   for (const id of trilhaU.keys()) if (!F.unidades.some(x => x.u.id === id)) A('planejadas', 'unidade ' + id + ' ainda sem arquivo (aparece como planejada)');
 
   // --- texto: sem travessão, sem "<", "de memória" e "conferir" só na ressalva; endereços só https ---
-  const varre = (obj, onde, chave = '') => {
+  // o travessão é aceito só em titulo_original de vídeo (o título como o oEmbed devolveu); o "titulo" do vídeo vem limpo
+  const varre = (obj, onde, chave = '', video = false) => {
     if (typeof obj === 'string') {
-      if (/[—–]/.test(obj)) E('texto', onde + ' (' + chave + '): travessão');
+      if (/[—–]/.test(obj) && !(video && chave === 'titulo_original')) E('texto', onde + ' (' + chave + '): travessão');
       if (obj.includes('<')) E('texto', onde + ' (' + chave + '): "<" no texto');
       if (chave !== 'ressalva' && /de mem[óo]ria|\bconferir\b/i.test(obj)) E('texto', onde + ' (' + chave + '): "de memória" ou "conferir" fora da ressalva');
       if (/(^|_)url$|^pagina$/.test(chave) && obj !== '' && !URL_OK(obj)) E('texto', onde + ' (' + chave + '): endereço só https');
       return;
     }
-    if (Array.isArray(obj)) { obj.forEach(x => varre(x, onde, chave)); return; }
-    if (obj && typeof obj === 'object') for (const [k, v] of Object.entries(obj)) varre(v, onde, k);
+    if (Array.isArray(obj)) { obj.forEach(x => varre(x, onde, chave, video)); return; }
+    if (obj && typeof obj === 'object') for (const [k, v] of Object.entries(obj)) varre(v, onde, k, video);
   };
   varre(F.nosFonte, 'nos.json');
   for (const r of F.remendos) varre(r.nos, 'nos-abertos/' + r.grupo);
   for (const { u, arquivo } of F.unidades) varre(u, 'u/' + arquivo);
   for (const { grupo, c } of F.conexoes) varre(c, 'conexoes/' + grupo);
   for (const { grupo, f } of F.fios) varre(f, 'conexoes/' + grupo);
-  for (const k of Object.keys(F.midias)) for (const { grupo, m } of F.midias[k]) varre(m, 'midias/' + grupo);
+  for (const k of Object.keys(F.midias)) for (const { grupo, m } of F.midias[k]) varre(m, 'midias/' + grupo, '', k === 'videos');
   varre(F.trilha, 'trilha.json');
-  return { erros, avisos };
+  return { erros, avisos, notas };
 }
 
 /** aplica fonte/nos-abertos/*.json sobre nos.json: campos do remendo substituem os do nó; "novo": true acrescenta um nó */
@@ -503,6 +540,42 @@ export function aplicaRemendos(F) {
   return { nos, errosRemendo };
 }
 
+/** roda o conferidor dos grupos (scripts/aprendiz-verbete.mjs) sobre a fonte: os verbetes de fonte/verbetes/, os remendos dos
+ *  lotes (nos-abertos/<lote>.json) e as conexões e mídias dos lotes (conexoes/v4-<lote>.json, midias/v4-<lote>.json), com
+ *  previstos.json no lugar da lista. Devolve [{ msg, aviso }]. Sem nada da v4 na fonte, não roda. */
+export function conferidorV4(F, opcoes = {}) {
+  const remV4 = F.remendos.filter(r => LOTE.test(r.grupo));
+  const conV4 = F.brutos.conexoes.filter(x => ehLoteV4(x.grupo)), midV4 = F.brutos.midias.filter(x => ehLoteV4(x.grupo));
+  if (!F.verbetes.length && !remV4.length && !conV4.length && !midV4.length) return [];
+  const { nos: nosBase } = aplicaRemendos({ nosFonte: F.nosFonte, remendos: F.remendos.filter(r => !LOTE.test(r.grupo)) });
+  const midiasFonte = {};
+  for (const k of ['filmes', 'livros', 'videos', 'imagens']) midiasFonte[k] = F.midias[k].filter(x => !ehLoteV4(x.grupo)).map(x => x.m);
+  const T = {
+    errosLeitura: [], base: F.base, nosFonte: nosBase, trilha: F.trilha,
+    lista: (F.previstos && F.previstos.itens) || [],
+    unidadesFonte: F.unidades.map(x => x.u && x.u.id).filter(Boolean),
+    conexoesFonte: F.conexoes.filter(x => !ehLoteV4(x.grupo)).map(x => x.c), midiasFonte,
+    imgFonte: new Set([...F.arquivos].filter(a => a.startsWith('aprendiz/img/')).map(a => a.slice('aprendiz/img/'.length))),
+    pecasFonte: new Set([...F.arquivos].filter(a => /^aprendiz\/pecas\/[^/]+\.js$/.test(a)).map(a => a.slice('aprendiz/pecas/'.length, -3))),
+    rasc: {
+      nos: remV4.map(r => ({ arquivo: 'nos-abertos/' + r.grupo + '.json', nome: r.grupo, d: r.d })),
+      verbetes: F.verbetes.map(v => ({ arquivo: 'verbetes/' + v.arquivo, nome: v.arquivo.replace(/\.json$/, ''), d: v.d })),
+      conexoes: conV4.map(x => ({ arquivo: 'conexoes/' + x.grupo + '.json', nome: x.grupo.slice(3), d: x.d })),
+      midias: midV4.map(x => ({ arquivo: 'midias/' + x.grupo + '.json', nome: x.grupo.slice(3), d: x.d })),
+      unidades: [], img: []
+    }
+  };
+  const saida = [];
+  try {
+    const { porArquivo } = confereVerbetes(T, { estrito: false });
+    for (const [arq, r] of porArquivo) {
+      for (const m of r.erros) saida.push({ msg: arq + ': ' + m, aviso: false });
+      for (const m of r.avisos) saida.push({ msg: arq + ': ' + m, aviso: true });
+    }
+  } catch (e) { saida.push({ msg: 'o conferidor dos verbetes parou: ' + e.message, aviso: false }); }
+  return saida;
+}
+
 // ---------- geração ----------
 export function eraDe(ano, eras) {
   for (const e of eras) if (ano >= e.inicio && ano < e.fim) return e;
@@ -517,6 +590,8 @@ export function xTempo(ano, esc) {
 const r4 = v => Math.round(v * 10000) / 10000;
 const sha8 = t => createHash('sha1').update(t).digest('hex').slice(0, 8);
 const norm = t => String(t == null ? '' : t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+/** norm sem palavra repetida (a busca procura cada palavra da consulta dentro do texto; repetir não ajuda e pesa) */
+const normU = t => [...new Set(norm(t).split(' '))].filter(Boolean).join(' ');
 
 /** posição na constelação: x = tempo; y = raia do domínio, com sub-raias para os nós não se encostarem */
 function posicoes(nos, B) {
@@ -554,7 +629,11 @@ export function gera(F) {
   const regioes = new Map(B.regioes.map(r => [r.id, r]));
   const unidades = F.unidades.map(x => x.u);
   const porNo = new Map(nos.map(n => [n.id, n]));
-  const conexoes = F.conexoes.map(({ grupo, c }) => ({ ...c, grupo, era_de: eraDe(porNo.get(c.de).inicio, B.eras).id, era_para: eraDe(porNo.get(c.para).inicio, B.eras).id }));
+  // só as conexões com as duas pontas no atlas; as pendentes (uma ponta só em previstos.json) vão para o verbete da outra ponta
+  const conexoes = F.conexoes.filter(({ c }) => porNo.has(c.de) && porNo.has(c.para)).map(({ grupo, c }) => ({ ...c, grupo, era_de: eraDe(porNo.get(c.de).inicio, B.eras).id, era_para: eraDe(porNo.get(c.para).inicio, B.eras).id }));
+  const PREV = previstosDe(F);
+  const VERB = F.verbetes.map(x => x.d).filter(V => V && porNo.has(V.no)).sort((a, b) => (a.no < b.no ? -1 : 1));
+  const verbeteDe = new Map(VERB.map(V => [V.no, V]));
   const fios = F.fios.map(({ grupo, f }) => ({ ...f, grupo }));
   const nCon = new Map();
   for (const c of conexoes) for (const id of [c.de, c.para]) nCon.set(id, (nCon.get(id) || 0) + 1);
@@ -577,8 +656,10 @@ export function gera(F) {
     for (const d of u.debates || []) { if (d.filme) marca(d.filme, u.id); if (d.livro) marca(d.livro, u.id); }
     for (const k of u.cartoes || []) if (k.img) marca(k.img, u.id);
   }
+  const pedidoV = new Map();
+  for (const V of VERB) for (const id of midiasDoVerbete(V)) { if (!pedidoV.has(id)) pedidoV.set(id, []); pedidoV.get(id).push(V.no); }
   const midias = {};
-  for (const k of ['filmes', 'livros', 'videos', 'imagens']) midias[k] = F.midias[k].map(({ grupo, m }) => ({ ...m, grupo, pedido_por: pedido.get(m.id) || [] }));
+  for (const k of ['filmes', 'livros', 'videos', 'imagens']) midias[k] = F.midias[k].map(({ grupo, m }) => ({ ...m, grupo, pedido_por: pedido.get(m.id) || [], ...(pedidoV.has(m.id) ? { pedido_por_verbete: pedidoV.get(m.id) } : {}) }));
   const midiaPorId = new Map(Object.values(midias).flat().map(m => [m.id, m]));
 
   const toca = u => { const s = new Set(u.nos); return conexoes.filter(c => s.has(c.de) || s.has(c.para)); };
@@ -620,10 +701,15 @@ export function gera(F) {
   for (const n of nos) if (n.unidade && !arquivoDe.has(n.unidade)) { if (!unidadesDoNo.has(n.id)) unidadesDoNo.set(n.id, []); if (!unidadesDoNo.get(n.id).includes(n.unidade)) unidadesDoNo.get(n.id).push(n.unidade); }
 
   const xy = posicoes(nos, B);
-  const nosSaida = nos.map(n => ({
-    ...n, era: eraDe(n.inicio, B.eras).id, continente: regioes.get(n.regiao).continente, xy: xy.get(n.id),
-    unidades: unidadesDoNo.get(n.id) || [], n_conexoes: nCon.get(n.id) || 0
-  }));
+  const nosSaida = nos.map(n => {
+    const V = verbeteDe.get(n.id);
+    return {
+      ...n, era: eraDe(n.inicio, B.eras).id, continente: regioes.get(n.regiao).continente, xy: xy.get(n.id),
+      unidades: unidadesDoNo.get(n.id) || [], n_conexoes: nCon.get(n.id) || 0,
+      ...(V ? { verbete: V.tamanho, molde: V.molde, nomes: V.nomes || [] } : {})
+    };
+  });
+  const noSaida = new Map(nosSaida.map(n => [n.id, n]));
 
   const baseSaida = Object.fromEntries(Object.entries(B).filter(([k]) => !['v', 'sobre'].includes(k)));
   const atlas = {
@@ -639,13 +725,20 @@ export function gera(F) {
 
   const itens = [];
   const dom = new Map(B.dominios.map(d => [d.id, d.nome]));
-  for (const n of nosSaida) itens.push({ k: 'no', id: n.id, t: n.titulo, s: dom.get(n.dominio) + ' · ' + n.quando_txt + ' · ' + n.lugar, d: n.dominio, n: norm([n.titulo, n.curto, n.lugar, n.quando_txt, n.resumo].join(' ')) });
+  // busca.json leva o leve (título, nomes, lugar, quando); o resumo e o texto do verbete vão em busca-texto.json, sob demanda
+  for (const n of nosSaida) itens.push({
+    k: 'no', id: n.id, t: n.titulo, s: dom.get(n.dominio) + ' · ' + n.quando_txt + ' · ' + n.lugar, d: n.dominio, tp: n.tipo,
+    ...(n.verbete ? { m: n.molde, vb: n.verbete, ...(n.nomes.length ? { o: n.nomes } : {}) } : {}),
+    n: normU([n.titulo, n.curto, ...(n.nomes || []), n.lugar, n.quando_txt].join(' '))
+  });
   for (const u of resumoU) if (!u.exemplo) itens.push({ k: 'unidade', id: u.id, t: u.titulo, s: 'Unidade ' + u.n + ' · ' + u.pergunta, d: u.dominio, n: norm([u.titulo, u.curto, u.pergunta, u.ancora.lugar].join(' ')) });
   for (const m of midias.filmes) itens.push({ k: 'filme', id: m.id, t: m.titulo, s: 'Filme · ' + m.ano + ' · ' + m.direcao, n: norm([m.titulo, m.titulo_original, m.direcao, m.ano].join(' ')) });
   for (const m of midias.livros) itens.push({ k: 'livro', id: m.id, t: m.titulo, s: 'Livro · ' + m.autor + ' · ' + m.trecho, n: norm([m.titulo, m.autor, m.trecho].join(' ')) });
   for (const m of midias.videos) itens.push({ k: 'video', id: m.id, t: m.titulo, s: 'Vídeo · ' + m.canal, n: norm([m.titulo, m.canal].join(' ')) });
   for (const f of fios) itens.push({ k: 'fio', id: f.id, t: f.titulo, s: 'Fio · ' + f.pergunta, n: norm([f.titulo, f.pergunta].join(' ')) });
   saida['busca.json'] = comVersao({ v: 1, itens });
+  saida['busca-texto.json'] = comVersao({ v: 1, itens: nosSaida.map(n => ({ id: n.id, n: normU([n.resumo, textoDeBusca(verbeteDe.get(n.id))].join(' ')) })) });
+  saida['estante.json'] = comVersao(estante(nosSaida, B));
 
   // lentes.json (volta 3): o que as unidades já dizem, junto num lugar, para a tabela caso × lente da U34 e para os
   // brinquedos "Troque a lente" e "Advogado do outro lado". Nada aqui é texto novo.
@@ -685,15 +778,114 @@ export function gera(F) {
     const conU = toca(u);
     saida['u/' + u.id + '.json'] = JSON.stringify({ ...u, versao: sha8(JSON.stringify(u)), midias: res, conexoes: conU }) + '\n';
   }
+
+  // os verbetes (dados/v/<id>.json): o verbete da fonte, as mídias resolvidas, as conexões (com as pendentes), os fios e o "Daqui para onde"
+  const prontaPorId = new Map(conexoes.map(c => [c.id, c]));
+  const todasCon = F.conexoes.map(({ grupo, c }) => ({ ...c, grupo }));
+  const abertos = nosSaida.filter(n => n.estado === 'aberto');
+  for (const V of VERB) {
+    const id = V.no, p = noSaida.get(id);
+    const usa = midiasDoVerbete(V);
+    const res = { filmes: [], livros: [], videos: [], imagens: [] };
+    for (const mid of [...usa].sort()) { const m = midiaPorId.get(mid); if (m) res[{ f: 'filmes', l: 'livros', v: 'videos', i: 'imagens' }[mid[0]]].push(m); }
+    const conV = todasCon.filter(c => c.de === id || c.para === id).sort((a, b) => (a.id < b.id ? -1 : 1)).map(c => {
+      const outro = c.de === id ? c.para : c.de, pronta = prontaPorId.get(c.id);
+      return pronta ? { ...pronta, outro, outro_titulo: noSaida.get(outro).titulo, pendente: false } : { ...c, outro, outro_titulo: (PREV.get(outro) || {}).t || outro, pendente: true };
+    });
+    const fiosV = [];
+    for (const f of fios) (f.passos || []).forEach((ps, i) => {
+      if (ps.no !== id) return;
+      const ant = f.passos[i - 1], dep = f.passos[i + 1];
+      fiosV.push({ id: f.id, titulo: f.titulo, pergunta: f.pergunta, passo: i, total: f.passos.length,
+        antes: ant ? { no: ant.no, titulo: noSaida.get(ant.no)?.titulo || ant.no, ponte: ant.ponte || '' } : null,
+        depois: dep ? { no: dep.no, titulo: noSaida.get(dep.no)?.titulo || dep.no, ponte: ps.ponte || '' } : null });
+    });
+    const corpo = {
+      no: id, molde: V.molde, tamanho: V.tamanho, fe_hoje: V.fe_hoje || null, nomes: V.nomes || [],
+      secoes: V.secoes || [], afirmacoes: V.afirmacoes || [], cartoes: V.cartoes || [], vozes: V.vozes || [], ver_e_ler: V.ver_e_ler || [],
+      perguntas: V.perguntas || [], revisao_externa: V.revisao_externa || null, fontes: V.fontes || [],
+      lentes: V.lentes || [], principios: V.principios || [], debates: V.debates || [], sem_imagem: V.sem_imagem || null,
+      midias: res, conexoes: conV, fios: fiosV,
+      daqui: {
+        documentadas: conV.filter(c => !c.pendente && c.base === 'documentada').map(c => c.id),
+        leituras: conV.filter(c => !c.pendente && c.base === 'leitura').map(c => c.id),
+        fios: [...new Set(fiosV.map(f => f.id))],
+        ao_mesmo_tempo: aoMesmoTempo(p, abertos),
+        unidades: p.unidades
+      }
+    };
+    saida['v/' + id + '.json'] = JSON.stringify({ v: 1, versao: sha8(JSON.stringify(corpo)), ...corpo }) + '\n';
+  }
   return saida;
+}
+
+/** ids das mídias que um verbete cita: blocos, img dos cartões e dos args das peças, vozes, ver e ler, debates */
+export function midiasDoVerbete(V) {
+  const s = new Set();
+  const poe = x => { if (typeof x === 'string' && x) s.add(x); };
+  const imgs = o => { if (!o || typeof o !== 'object') return; for (const [k, v] of Object.entries(o)) { if (k === 'img') [].concat(v).forEach(poe); else if (typeof v === 'object') imgs(v); } };
+  for (const se of V.secoes || []) for (const b of (se && se.blocos) || []) {
+    if (!b) continue;
+    if (b.t === 'foto' || b.t === 'olhe') poe(b.img);
+    if (b.t === 'video') poe(b.video);
+    if (b.t === 'filme') poe(b.filme);
+    if (b.t === 'livro') poe(b.livro);
+    if (b.t === 'peca') imgs(b.args);
+  }
+  for (const k of V.cartoes || []) if (k) poe(k.img);
+  for (const v of V.vozes || []) if (v) { poe(v.video); poe(v.livro); }
+  for (const x of V.ver_e_ler || []) if (x) { poe(x.filme); poe(x.livro); poe(x.video); }
+  for (const d of V.debates || []) if (d) { poe(d.filme); poe(d.livro); }
+  return s;
+}
+
+/** o texto do verbete que entra em busca-texto.json: títulos dos blocos e a seção de abertura, até 600 letras */
+function textoDeBusca(V) {
+  if (!V) return '';
+  const partes = [];
+  for (const se of V.secoes || []) for (const b of (se && se.blocos) || []) if (b && b.titulo) partes.push(b.titulo);
+  const abre = (V.secoes || [])[0];
+  for (const b of (abre && abre.blocos) || []) if (b && b.t === 'texto') partes.push(...(b.texto || []));
+  return partes.join(' ').slice(0, 600);
+}
+
+/** "no mesmo tempo, em outro lugar": dois pontos abertos de outro continente (nunca "mundo"), de início mais perto;
+ *  no empate, o que tem verbete e depois o id; os dois de continentes diferentes quando dá (entre os 10 mais perto) */
+function aoMesmoTempo(p, abertos) {
+  const cand = abertos.filter(n => n.id !== p.id && n.continente !== 'mundo' && n.continente !== p.continente)
+    .map(n => ({ n, d: Math.abs(n.inicio - p.inicio) }))
+    .sort((a, b) => a.d - b.d || (b.n.verbete ? 1 : 0) - (a.n.verbete ? 1 : 0) || (a.n.id < b.n.id ? -1 : 1)).map(x => x.n);
+  if (!cand.length) return [];
+  const seg = cand.slice(1, 10).find(n => n.continente !== cand[0].continente) || cand[1];
+  return seg ? [cand[0].id, seg.id] : [cand[0].id];
+}
+
+/** a Estante (dados/estante.json): todos os pontos abertos, por prateleira (molde), continente e era */
+function estante(nosSaida, B) {
+  const moldes = Object.entries(B.moldes || {});
+  const ordemP = new Map(moldes.map(([id], i) => [id, i]));
+  const ordemC = new Map((B.continentes || []).map((c, i) => [c.id, i]));
+  const itens = nosSaida.filter(n => n.estado === 'aberto').map(n => ({
+    id: n.id, t: n.titulo, p: n.molde || (B.molde_do_tipo || {})[n.tipo] || 'cosmovisao', m: n.molde || null, vb: n.verbete || null,
+    tp: n.tipo, d: n.dominio, c: n.continente, r: n.regiao, e: n.era, a: n.inicio, q: n.quando_txt, u: n.unidades.length
+  })).sort((a, b) => (ordemP.get(a.p) ?? 99) - (ordemP.get(b.p) ?? 99) || (ordemC.get(a.c) ?? 99) - (ordemC.get(b.c) ?? 99) || a.a - b.a || (a.id < b.id ? -1 : 1));
+  const conta = f => itens.filter(f).length;
+  return {
+    v: 1,
+    prateleiras: moldes.map(([id, M]) => ({ id, nome: M.prateleira || M.nome, n: conta(x => x.p === id), completos: conta(x => x.p === id && x.vb === 'completo'), curtos: conta(x => x.p === id && x.vb === 'curto'), sem_verbete: conta(x => x.p === id && !x.vb) })),
+    continentes: (B.continentes || []).map(c => ({ id: c.id, nome: c.nome, n: conta(x => x.c === c.id) })),
+    eras: (B.eras || []).map(e => ({ id: e.id, nome: e.nome, n: conta(x => x.e === e.id) })),
+    itens
+  };
 }
 
 // ---------- linha de comando ----------
 async function principal() {
   const estrito = process.argv.includes('--estrito'), conferir = process.argv.includes('--conferir');
   const F = await leFonte();
-  const { erros, avisos } = valida(F, { estrito });
+  const { erros, avisos, notas } = valida(F, { estrito });
   for (const a of avisos) console.log('aviso  [' + a.cat + '] ' + a.msg);
+  if (process.argv.includes('--notas')) for (const a of notas) console.log('nota   [' + a.cat + '] ' + a.msg);
   if (erros.length) {
     for (const e of erros) console.log('ERRO   [' + e.cat + '] ' + e.msg);
     console.log('\n' + erros.length + ' erro(s): nada foi gravado.');
@@ -702,7 +894,7 @@ async function principal() {
   const saida = gera(F);
   const dir = new URL('aprendiz/dados/', RAIZ);
   let mudou = 0, iguais = 0, apagados = 0;
-  if (!conferir) { await mkdir(new URL('u/', dir), { recursive: true }); }
+  if (!conferir) { await mkdir(new URL('u/', dir), { recursive: true }); await mkdir(new URL('v/', dir), { recursive: true }); }
   for (const [nome, texto] of Object.entries(saida)) {
     const alvo = new URL(nome, dir);
     const antes = await readFile(alvo, 'utf8').catch(() => null);
@@ -711,11 +903,12 @@ async function principal() {
     if (conferir) console.log('diferente: dados/' + nome);
     else await writeFile(alvo, texto);
   }
-  for (const n of await lista('aprendiz/dados/u/', RAIZ)) {
-    if (n.endsWith('.json') && !saida['u/' + n]) { apagados++; if (conferir) console.log('sobrando: dados/u/' + n); else await unlink(new URL('u/' + n, dir)); }
+  for (const sub of ['u/', 'v/']) for (const n of await lista('aprendiz/dados/' + sub, RAIZ)) {
+    if (n.endsWith('.json') && !saida[sub + n]) { apagados++; if (conferir) console.log('sobrando: dados/' + sub + n); else await unlink(new URL(sub + n, dir)); }
   }
   const nNos = JSON.parse(saida['atlas.json']).nos.length;
-  console.log((conferir ? 'conferido: ' : 'gerado: ') + Object.keys(saida).length + ' arquivos (' + mudou + ' ' + (conferir ? 'diferentes' : 'gravados') + ', ' + iguais + ' iguais, ' + apagados + (conferir ? ' sobrando' : ' apagados') + '); ' + nNos + ' nós, ' + F.unidades.length + ' unidade(s) com arquivo, ' + F.conexoes.length + ' conexões, ' + avisos.length + ' aviso(s).');
+  const nV = Object.keys(saida).filter(k => k.startsWith('v/')).length, nPend = notas.filter(x => x.cat === 'pendentes').length;
+  console.log((conferir ? 'conferido: ' : 'gerado: ') + Object.keys(saida).length + ' arquivos (' + mudou + ' ' + (conferir ? 'diferentes' : 'gravados') + ', ' + iguais + ' iguais, ' + apagados + (conferir ? ' sobrando' : ' apagados') + '); ' + nNos + ' nós, ' + F.unidades.length + ' unidade(s) com arquivo, ' + nV + ' verbete(s), ' + F.conexoes.length + ' conexões (' + nPend + ' pendente(s), à espera do outro ponto; --notas lista), ' + avisos.length + ' aviso(s).');
   if (conferir && (mudou || apagados)) process.exit(1);
 }
 

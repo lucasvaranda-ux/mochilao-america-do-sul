@@ -161,13 +161,18 @@ export async function leTudo(opc = {}) {
     pecasFonte: new Set((await lista(path.join(raiz, 'aprendiz/pecas'))).filter(n => n.endsWith('.js')).map(n => n.slice(0, -3))),
     rasc: { nos: [], verbetes: [], conexoes: [], midias: [], unidades: [], img: [] }
   };
+  // um lote já juntado na fonte (conexoes/v4-<lote>.json, midias/v4-<lote>.json, feito por scripts/aprendiz-v4-junta.mjs) que
+  // ainda está no rascunho: vale o rascunho (a cópia da fonte é ignorada, com as imagens das fichas dela)
+  const noRasc = async sub => new Set((await lista(path.join(pasta, sub))).filter(n => n.endsWith('.json')).map(n => 'v4-' + n));
+  const conRasc = await noRasc('conexoes'), midRasc = await noRasc('midias');
   for (const n of await lista(path.join(fonte, 'conexoes'))) {
-    if (!n.endsWith('.json')) continue;
+    if (!n.endsWith('.json') || conRasc.has(n)) continue;
     const d = await lerJSON(path.join(fonte, 'conexoes', n), errosLeitura); if (d) for (const c of d.conexoes || []) T.conexoesFonte.push(c);
   }
   for (const n of await lista(path.join(fonte, 'midias'))) {
     if (!n.endsWith('.json')) continue;
     const d = await lerJSON(path.join(fonte, 'midias', n), errosLeitura); if (!d) continue;
+    if (midRasc.has(n)) { for (const i of d.imagens || []) if (i && i.arquivo) for (const w of [640, 1280]) T.imgFonte.delete(i.arquivo + '-' + w + '.webp'); continue; }
     for (const k of Object.keys(T.midiasFonte)) for (const m of d[k] || []) T.midiasFonte[k].push(m);
   }
   const rel = p => path.relative(pasta, p);

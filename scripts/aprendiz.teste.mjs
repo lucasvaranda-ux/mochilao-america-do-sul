@@ -14,7 +14,9 @@
 // chaves novas da guarda (o jl, o "E você?" da U34, o Advogado e o placar do Troque a lente).
 import { readFile, readdir, access } from 'node:fs/promises';
 import vm from 'node:vm';
-import { leFonte, valida, gera, xTempo as xTempoRobo, LICENCA_OK } from './aprendiz-atlas.mjs';
+import { leFonte, valida, gera, xTempo as xTempoRobo, LICENCA_OK, midiasDoVerbete } from './aprendiz-atlas.mjs';
+import { MOLDES, TAMANHOS, BLOCOS_VERBETE, FE_HOJE, PAPEIS_VOZ, PECAS_NOVAS, SEM_FIGURA, TIPOS_NO_NOVOS } from './aprendiz-verbete.mjs';
+import { plano as planoJunta, aplica as aplicaJunta } from './aprendiz-v4-junta.mjs';
 import { projeta as projetaMapa, PROJ as PROJ_MAPA } from './aprendiz-mapa.mjs';
 import { confereCena, CENAS_V2, CENAS_V3 } from './aprendiz-cenas.mjs';
 
@@ -49,7 +51,8 @@ const CATS = [
   ['unidades', 'unidades: esquema, sessões e blocos, afirmações com fonte, grau e tipo, referências (nó, mídia, peça, conexão, princípio, aposta)'],
   ['ilhadas', 'toda unidade com 3 conexões ou mais, uma para outro domínio e uma para outra era'],
   ['fe', 'fé: 3 lentes ou mais, a da tradição primeiro e com 80% do tamanho; voz de dentro e de fora'],
-  ['texto', 'texto: sem travessão, sem "<", "de memória" e "conferir" só na ressalva, endereços só https']
+  ['texto', 'texto: sem travessão, sem "<", "de memória" e "conferir" só na ressalva, endereços só https'],
+  ['verbetes', 'verbetes (v4): o conferidor dos grupos (scripts/aprendiz-verbete.mjs) sobre fonte/verbetes, os remendos dos lotes e as conexões e mídias v4']
 ];
 const porCat = c => erros.filter(e => e.cat === c);
 for (const [c, rot] of CATS) {
@@ -210,7 +213,8 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   // --- a unidade de exemplo não é publicada ---
   const restosEx = [...(await arvore('aprendiz/fonte/')), ...(await arvore('aprendiz/dados/')), ...(await arvore('aprendiz/img/')), ...(await arvore('aprendiz/pecas/'))].filter(p => /u00|pecas\/exemplo\.js$/.test(p));
   ok(restosEx.length === 0 && !DADOS.atlas.unidades.some(u => u.exemplo) && !DADOS.conexoes.conexoes.some(c => /u00/.test(c.grupo)) && !DADOS.midias.imagens.some(m => /u00/.test(m.id)), 'a unidade de exemplo (u00) saiu de fonte/, dados/, img/ e pecas/' + (restosEx.length ? ': ' + restosEx.slice(0, 4).join(', ') : ''));
-  ok(!(await existe('aprendiz/fonte/nos-abertos/')) || (await arvore('aprendiz/fonte/nos-abertos/')).length === 0, 'os remendos de nos-abertos/ foram juntados em nos.json (a pasta está vazia)');
+  const remAntigos = (await arvore('aprendiz/fonte/nos-abertos/')).filter(p => !/^aprendiz\/fonte\/nos-abertos\/g\d{2}[a-z]?(-[a-z0-9]+)*\.json$/.test(p));
+  ok(remAntigos.length === 0, 'os remendos antigos de nos-abertos/ foram juntados em nos.json (a pasta só tem os lotes da v4, g01a, g08c...)' + (remAntigos.length ? ': ' + remAntigos.join(', ') : ''));
 
   // --- afirmações (de novo, sobre os dados gerados) ---
   const probA = [], contagem = [];
@@ -627,9 +631,9 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     if (!g || g[0] !== i.largura || g[1] !== i.altura) probM.push(i.id + ': a ficha diz ' + i.largura + '×' + i.altura + ', o arquivo de 1280 tem ' + (g ? g.join('×') : 'nada'));
     if (!p || p[0] > 640) probM.push(i.id + ': o arquivo de 640 passa de 640 px');
   }
-  const naoUsadas = [...M.filmes, ...M.livros, ...M.videos, ...M.imagens].filter(m => !m.pedido_por.length);
+  const naoUsadas = [...M.filmes, ...M.livros, ...M.videos, ...M.imagens].filter(m => !m.pedido_por.length && !(m.pedido_por_verbete || []).length);
   ok(probM.length === 0, 'mídias: vídeo completo e sem reserva repetida, filme com ano e IMDb, livro com tradutor, imagem com licença livre e medidas iguais às do arquivo' + (probM.length ? '\n        ' + probM.slice(0, 6).join('\n        ') : ''));
-  ok(naoUsadas.length === 0, 'toda mídia publicada é pedida por alguma unidade' + (naoUsadas.length ? ': ' + naoUsadas.slice(0, 5).map(m => m.id).join(', ') : ''));
+  ok(naoUsadas.length === 0, 'toda mídia publicada é pedida por alguma unidade ou algum verbete' + (naoUsadas.length ? ': ' + naoUsadas.slice(0, 5).map(m => m.id).join(', ') : ''));
   info(M.filmes.length + ' filmes, ' + M.livros.length + ' livros, ' + M.videos.length + ' vídeos, ' + M.imagens.length + ' imagens');
   // onde assistir (scripts/aprendiz-filmes.mjs)
   let fo = null, SEM_CARTAZ = null;
@@ -657,7 +661,8 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     if (Array.isArray(o)) return o.forEach(x => varre(x, onde, k));
     if (o && typeof o === 'object') for (const [kk, v] of Object.entries(o)) varre(v, onde, kk);
   };
-  varre(DADOS.conexoes, 'conexoes.json'); varre(DADOS.midias, 'midias.json'); varre(DADOS.atlas.nos, 'atlas.json'); US.forEach(u => varre(u, 'u/' + u.id));
+  // o titulo_original de vídeo fica como o oEmbed devolveu (pode ter travessão); o "titulo" vem limpo
+  varre(DADOS.conexoes, 'conexoes.json'); varre({ ...DADOS.midias, videos: DADOS.midias.videos.map(({ titulo_original, ...v }) => v) }, 'midias.json'); varre(DADOS.atlas.nos, 'atlas.json'); US.forEach(u => varre(u, 'u/' + u.id));
   ok(probT.length === 0, 'texto dos dados gerados: sem travessão, sem "<", "de memória" e "conferir" só na ressalva' + (probT.length ? ': ' + probT.slice(0, 4).join('; ') : ''));
 
   // --- código: a CSP da página só deixa sair para as fontes do Google e o youtube-nocookie ---
@@ -681,6 +686,232 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     }
   }
   ok(piorMix >= 4.5, 'a tinta passa de 4,5 sobre toda mistura opaca de cor dos CSS das frentes, nos dois temas e com o acento de cada domínio (pior ' + piorMix.toFixed(2) + (piorMix < 4.5 ? ': ' + ondeMix : '') + ')');
+}
+
+// ---------- volta 4 e verbetes (expansão v4; aprendiz/CONTRATO.md, seção 13, e rascunho/aprendiz-v4/CONTRATO.md) ----------
+// O conferidor dos grupos já roda dentro do gerador (categoria "verbetes"). Aqui a conferência é independente, sobre os dados
+// gerados: base.json, um arquivo em dados/v por verbete, os campos leves do nó, a busca em dois arquivos, a Estante, as regras de
+// conteúdo que dá para conferir por texto, os cartões que nunca mudam, as peças novas e o junta.
+if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
+  const B = F.base, NO = new Map(DADOS.atlas.nos.map(n => [n.id, n]));
+  const normB = t => String(t == null ? '' : t).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  const normN = t => String(t || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const lerOuNada = async p => lerJ(p).catch(() => null);
+
+  // base.json
+  const probB = [];
+  for (const tp of TIPOS_NO_NOVOS) if (!(B.tipos_no || {})[tp]) probB.push('tipos_no sem ' + tp);
+  const art = (B.regioes || []).find(r => r.id === 'artico');
+  if (!art || art.continente !== 'mundo' || art.nome !== 'Ártico') probB.push('a região artico (Ártico, continente mundo)');
+  const BM = B.moldes || {};
+  if (JSON.stringify(Object.keys(BM)) !== JSON.stringify(Object.keys(MOLDES))) probB.push('moldes: os 7, na ordem do conferidor');
+  for (const [id, M] of Object.entries(MOLDES)) {
+    const b = BM[id]; if (!b) continue;
+    if (b.nome !== M.nome || !b.prateleira || JSON.stringify(b.tipos) !== JSON.stringify(M.tipos)) probB.push('molde ' + id + ': nome, prateleira e tipos');
+    const sec = M.secoes.map(([sid, tit]) => ({ id: sid, titulo: tit, curto: M.miolo.includes(sid) ? 'miolo' : M.escolha.includes(sid) ? 'escolha' : null }));
+    if (JSON.stringify(b.secoes) !== JSON.stringify(sec)) probB.push('molde ' + id + ': seções (id, título, curto) iguais às do conferidor');
+  }
+  if (JSON.stringify(B.moldes_hoje_no_miolo) !== JSON.stringify(['cosmovisao', 'deus'])) probB.push('moldes_hoje_no_miolo');
+  for (const tp of Object.keys(B.tipos_no || {})) if (!BM[(B.molde_do_tipo || {})[tp]]) probB.push('molde_do_tipo sem ' + tp);
+  for (const [tp, m] of Object.entries(B.molde_do_tipo || {})) if (BM[m] && BM[m].tipos.includes(tp) === false && !['periodo', 'lente'].includes(tp)) probB.push('molde_do_tipo: ' + tp + ' vai para ' + m + ', que não combina');
+  if (JSON.stringify(B.blocos_verbete) !== JSON.stringify(BLOCOS_VERBETE)) probB.push('blocos_verbete igual ao conferidor');
+  if (JSON.stringify(Object.keys(B.papeis_voz || {})) !== JSON.stringify(PAPEIS_VOZ)) probB.push('papeis_voz: de_dentro, ao_publico, de_fora');
+  if (JSON.stringify(Object.keys(B.fe_hoje || {})) !== JSON.stringify(FE_HOJE)) probB.push('fe_hoje: viva, refeita, extinta');
+  if (!PECAS_NOVAS.every(p => (B.pecas_genericas || []).includes(p))) probB.push('pecas_genericas com as 4 peças novas');
+  if (!(B.tamanhos_verbete && B.tamanhos_verbete.completo && B.tamanhos_verbete.curto)) probB.push('tamanhos_verbete');
+  if (!(B.bloco_unidade_verbete && B.bloco_unidade_verbete.t === 'verbete' && JSON.stringify(B.bloco_unidade_verbete.campos) === '["no","secao"]')) probB.push('bloco_unidade_verbete { t: verbete, campos: [no, secao] }');
+  ok(probB.length === 0, 'v4, base.json: os 4 tipos de nó, a região artico, os 7 moldes iguais aos do conferidor, molde_do_tipo, blocos, papéis de voz, fe_hoje, as 4 peças novas e o bloco verbete' + (probB.length ? ': ' + probB.join('; ') : ''));
+
+  // um arquivo por verbete, e o nó leve
+  const VS = F.verbetes.map(x => x.d).filter(Boolean);
+  const VD = new Map();
+  for (const V of VS) VD.set(V.no, await lerOuNada('aprendiz/dados/v/' + V.no + '.json'));
+  const probV = [];
+  for (const V of VS) {
+    const d = VD.get(V.no), n = NO.get(V.no);
+    if (!d) { probV.push(V.no + ': sem dados/v/' + V.no + '.json'); continue; }
+    if (d.v !== 1 || !/^[0-9a-f]{8}$/.test(d.versao || '') || d.no !== V.no || d.molde !== V.molde || d.tamanho !== V.tamanho || 'lote' in d || 'sobre' in d) probV.push(V.no + ': v, versao, no, molde e tamanho; sem lote e sobre');
+    if (!n || n.verbete !== V.tamanho || n.molde !== V.molde || JSON.stringify(n.nomes) !== JSON.stringify(V.nomes || [])) probV.push(V.no + ': o nó do atlas leva verbete, molde e nomes');
+    if (JSON.stringify(Object.keys(d)) !== JSON.stringify(['v', 'versao', 'no', 'molde', 'tamanho', 'fe_hoje', 'nomes', 'secoes', 'afirmacoes', 'cartoes', 'vozes', 'ver_e_ler', 'perguntas', 'revisao_externa', 'fontes', 'lentes', 'principios', 'debates', 'sem_imagem', 'midias', 'conexoes', 'fios', 'daqui'])) probV.push(V.no + ': campos na ordem do contrato (seção 13.3)');
+  }
+  const semV = DADOS.atlas.nos.filter(n => ('verbete' in n || 'molde' in n || 'nomes' in n) && !VS.some(V => V.no === n.id));
+  ok(probV.length === 0 && semV.length === 0, 'v4: cada verbete tem dados/v/<id>.json no formato do contrato, e o nó leva só verbete, molde e nomes (' + VS.length + ' verbetes: ' + VS.filter(V => V.tamanho === 'completo').length + ' completos, ' + VS.filter(V => V.tamanho === 'curto').length + ' curtos)' + (probV.length || semV.length ? ': ' + [...probV, ...semV.map(n => n.id + ': campos de verbete sem verbete')].slice(0, 6).join('; ') : ''));
+
+  // molde, seções, tamanhos, nomes, cartões
+  const probM4 = [], cartoesVistos = new Map();
+  for (const V of VS) {
+    const d = VD.get(V.no); if (!d) continue;
+    const M = BM[d.molde], q = d.no + ': ';
+    if (!M) { probM4.push(q + 'molde desconhecido'); continue; }
+    const ordemS = M.secoes.map(s => s.id), ids = d.secoes.map(s => s.id);
+    if (ids.some((s, i) => ordemS.indexOf(s) < 0 || (i && ordemS.indexOf(s) <= ordemS.indexOf(ids[i - 1])))) probM4.push(q + 'seções do molde, na ordem, sem repetir');
+    for (const s of d.secoes) { const m = M.secoes.find(x => x.id === s.id); if (m && s.titulo !== m.titulo) probM4.push(q + 'a seção ' + s.id + ' tem o título fixo "' + m.titulo + '"'); }
+    const fe = (B.moldes_hoje_no_miolo || []).includes(d.molde) && ['viva', 'refeita'].includes(d.fe_hoje);
+    if (d.tamanho === 'completo') { if (ids.length !== ordemS.length) probM4.push(q + 'completo tem todas as seções'); }
+    else {
+      const miolo = M.secoes.filter(s => s.curto === 'miolo' || (fe && s.id === 'hoje')).map(s => s.id);
+      if (!miolo.every(s => ids.includes(s)) || !ids.every(s => miolo.includes(s) || M.secoes.find(x => x.id === s).curto === 'escolha') || ids.length < 3 || ids.length > 4) probM4.push(q + 'curto: o miolo (' + miolo.join(', ') + '), só a escolha, 3 ou 4 seções');
+    }
+    const TM = TAMANHOS[d.tamanho];
+    if (!TM || d.afirmacoes.length < TM.afirmacoes[0] || d.afirmacoes.length > TM.afirmacoes[1]) probM4.push(q + d.tamanho + ' com ' + d.afirmacoes.length + ' afirmações');
+    if (!TM || d.cartoes.length < TM.cartoes[0] || d.cartoes.length > TM.cartoes[1]) probM4.push(q + d.tamanho + ' com ' + d.cartoes.length + ' cartões');
+    const vistosN = new Set([normN(NO.get(d.no)?.titulo), normN(NO.get(d.no)?.curto)]);
+    for (const x of d.nomes) { const k = normN(x); if (!k || vistosN.has(k) || x.length > 60) probM4.push(q + 'o nome "' + x + '" repete o título, o curto ou outro nome'); vistosN.add(k); }
+    if (d.nomes.length > 12) probM4.push(q + 'mais de 12 nomes');
+    for (const k of d.cartoes) {
+      if (!new RegExp('^v-' + d.no + '-c\\d+$').test(k.id)) probM4.push(q + 'cartão ' + k.id + ' fora do padrão v-<no>-c<n>');
+      if (cartoesVistos.has(k.id)) probM4.push(q + 'cartão ' + k.id + ' repetido'); cartoesVistos.set(k.id, k);
+    }
+    const blocos = d.secoes.flatMap(s => s.blocos);
+    const bids = blocos.filter(b => b.id).map(b => b.id);
+    if (new Set(bids).size !== bids.length || blocos.some(b => b.t === 'texto' && !b.id)) probM4.push(q + 'blocos de texto com id único');
+    if (blocos.some(b => !BLOCOS_VERBETE.includes(b.t))) probM4.push(q + 'bloco fora dos aceitos no verbete');
+  }
+  ok(probM4.length === 0, 'v4: seções do molde na ordem e com o título fixo, completo com todas, curto com o miolo, afirmações e cartões na faixa do tamanho, nomes sem repetir o título, cartões v-<no>-c<n>, blocos de texto com id' + (probM4.length ? '\n        ' + probM4.slice(0, 8).join('\n        ') : ''));
+
+  // regras de conteúdo: a voz de dentro primeiro, o Profeta, as vozes dos dois lados, os selos
+  const RE_PROF = /Maom[ée]|Mu[hḥ]amm?ad|Moh?amm?ed|Mi['ʿ’]?r[aā]j/;
+  const probC4 = [];
+  const afirmaEmOrdem = d => { const out = []; const anda = o => { if (!o || typeof o !== 'object') return; if (Array.isArray(o)) return o.forEach(anda); for (const [k, v] of Object.entries(o)) { if (k === 'afirma') out.push(...[].concat(v)); else anda(v); } }; d.secoes.forEach(s => s.blocos.forEach(anda)); return out; };
+  for (const V of VS) {
+    const d = VD.get(V.no); if (!d) continue;
+    const q = d.no + ': ', fe = ['cosmovisao', 'deus'].includes(d.molde);
+    const tipo = id => (d.afirmacoes.find(a => a.id === id) || {}).tipo;
+    if (fe && d.fe_hoje === 'viva') {
+      const l = afirmaEmOrdem(d), iT = l.findIndex(id => tipo(id) === 'tradicao'), iL = l.findIndex(id => tipo(id) === 'leitura');
+      if (iT < 0 || (iL >= 0 && iL < iT)) probC4.push(q + 'fé viva: uma afirmação tradicao antes da primeira leitura, na ordem de leitura');
+    }
+    if (fe && ['viva', 'refeita'].includes(d.fe_hoje) && !d.secoes.some(s => s.id === 'hoje')) probC4.push(q + 'fé ' + d.fe_hoje + ' com a seção hoje');
+    if ((fe && d.fe_hoje === 'viva') || d.molde === 'povo') if (!(d.revisao_externa && d.revisao_externa.pendente === true && /^Ainda não lida por .+\.$/.test(d.revisao_externa.texto || ''))) probC4.push(q + 'o selo "Ainda não lida por …."');
+    if (SEM_FIGURA.includes(d.no)) for (const i of d.midias.imagens) if (i.sem_figura !== true) probC4.push(q + 'a imagem ' + i.id + ' sem "sem_figura": true (nenhuma figura do Profeta)');
+    const papeis = d.vozes.map(v => v.papel);
+    if (papeis.some((p, i) => i && PAPEIS_VOZ.indexOf(p) < PAPEIS_VOZ.indexOf(papeis[i - 1]))) probC4.push(q + 'vozes na ordem de dentro, ao público, de fora');
+    const dentro = papeis.includes('de_dentro'), fora = papeis.includes('de_fora');
+    if (fe && ['viva', 'refeita'].includes(d.fe_hoje) && papeis.length && !(dentro && fora)) probC4.push(q + 'fé ' + d.fe_hoje + ': vozes vazias ou uma de dentro e uma de fora');
+    if (dentro && !fora) probC4.push(q + 'voz de dentro sem uma de fora');
+  }
+  for (const i of DADOS.midias.imagens) if (RE_PROF.test([i.alt, i.legenda, i.pagina].join(' ')) && i.sem_figura !== true) probC4.push(i.id + ': imagem ligada ao Profeta sem "sem_figura": true');
+  ok(probC4.length === 0, 'v4, conteúdo: fé viva com a voz de dentro antes da primeira leitura, a seção hoje em fé viva ou refeita, o selo em fé viva e em povo, nenhuma imagem do Profeta sem "sem_figura", vozes em ordem e de dentro só com uma de fora' + (probC4.length ? '\n        ' + probC4.slice(0, 8).join('\n        ') : ''));
+
+  // mídias resolvidas, conexões (com as pendentes), fios e "Daqui para onde"
+  const CID4 = new Map(DADOS.conexoes.conexoes.map(c => [c.id, c])), probD = [];
+  const MPID = new Map([...DADOS.midias.filmes, ...DADOS.midias.livros, ...DADOS.midias.videos, ...DADOS.midias.imagens].map(m => [m.id, m]));
+  for (const V of VS) {
+    const d = VD.get(V.no); if (!d) continue;
+    const q = d.no + ': ', n = NO.get(d.no);
+    const tem = new Set(Object.values(d.midias).flat().map(m => m.id));
+    for (const id of midiasDoVerbete(V)) { if (!tem.has(id)) probD.push(q + 'mídia ' + id + ' fora de "midias"'); if (!(MPID.get(id)?.pedido_por_verbete || []).includes(d.no)) probD.push(q + 'mídia ' + id + ' sem o verbete em pedido_por_verbete'); }
+    for (const c of d.conexoes) {
+      if (c.de !== d.no && c.para !== d.no) probD.push(q + c.id + ' não toca o ponto');
+      if (c.outro !== (c.de === d.no ? c.para : c.de) || !c.outro_titulo) probD.push(q + c.id + ': outro e outro_titulo');
+      if (c.pendente !== !NO.has(c.outro) || c.pendente === CID4.has(c.id)) probD.push(q + c.id + ': pendente só quando o outro ponto não está no atlas (e então fora de conexoes.json)');
+    }
+    const prontas = d.conexoes.filter(c => !c.pendente);
+    if (JSON.stringify(d.daqui.documentadas) !== JSON.stringify(prontas.filter(c => c.base === 'documentada').map(c => c.id)) || JSON.stringify(d.daqui.leituras) !== JSON.stringify(prontas.filter(c => c.base === 'leitura').map(c => c.id))) probD.push(q + 'daqui: documentadas e leituras');
+    const deFora = DADOS.conexoes.conexoes.filter(c => c.de === d.no || c.para === d.no).map(c => c.id).sort();
+    if (JSON.stringify(prontas.map(c => c.id).sort()) !== JSON.stringify(deFora)) probD.push(q + 'as conexões prontas do ponto são as de conexoes.json');
+    const fiosAqui = DADOS.conexoes.fios.filter(f => f.passos.some(p => p.no === d.no)).map(f => f.id).sort();
+    if (JSON.stringify([...d.daqui.fios].sort()) !== JSON.stringify(fiosAqui) || d.fios.some(f => f.passo < 0 || f.passo >= f.total)) probD.push(q + 'fios que passam pelo ponto');
+    const amt = d.daqui.ao_mesmo_tempo;
+    if (!Array.isArray(amt) || amt.length > 2 || amt.some(id => !NO.has(id) || NO.get(id).continente === 'mundo' || NO.get(id).continente === n.continente || NO.get(id).estado !== 'aberto')) probD.push(q + 'ao_mesmo_tempo: até 2 pontos abertos de outro continente');
+    if (JSON.stringify(d.daqui.unidades) !== JSON.stringify(n.unidades)) probD.push(q + 'daqui.unidades igual às unidades do nó');
+  }
+  ok(probD.length === 0, 'v4, dados/v: as mídias citadas resolvidas (e marcadas em midias.json), as conexões do ponto com as pendentes à parte, os fios e o "Daqui para onde"' + (probD.length ? '\n        ' + probD.slice(0, 8).join('\n        ') : ''));
+  const probT4 = [];
+  const varre4 = (o, onde, k = '') => {
+    if (typeof o === 'string') { if (/[—–]/.test(o) && k !== 'titulo_original') probT4.push(onde + ' (' + k + '): travessão'); if (o.includes('<')) probT4.push(onde + ' (' + k + '): "<"'); if (k !== 'ressalva' && k !== 'sobre' && /de mem[óo]ria|\bconferir\b/i.test(o)) probT4.push(onde + ' (' + k + '): "de memória" ou "conferir"'); return; }
+    if (Array.isArray(o)) return o.forEach(x => varre4(x, onde, k));
+    if (o && typeof o === 'object') for (const [kk, v] of Object.entries(o)) varre4(v, onde, kk);
+  };
+  for (const [id, d] of VD) if (d) varre4({ ...d, midias: { ...d.midias, videos: d.midias.videos.map(({ titulo_original, ...v }) => v) } }, 'v/' + id);
+  for (const n of DADOS.midias.videos) if (/[—–]/.test(n.titulo || '')) probT4.push(n.id + ': o "titulo" do vídeo vem limpo (só o titulo_original guarda o travessão)');
+  ok(probT4.length === 0, 'v4, texto dos verbetes gerados: sem travessão (fora o titulo_original de vídeo), sem "<", "de memória" e "conferir" só na ressalva' + (probT4.length ? ': ' + probT4.slice(0, 4).join('; ') : ''));
+
+  // a busca em dois arquivos
+  const BU = await lerOuNada('aprendiz/dados/busca.json'), BT = await lerOuNada('aprendiz/dados/busca-texto.json'), probBu = [];
+  if (!BU || !BT) probBu.push('faltam busca.json ou busca-texto.json');
+  else {
+    const itN = new Map(BU.itens.filter(i => i.k === 'no').map(i => [i.id, i]));
+    if (itN.size !== NO.size) probBu.push('busca.json: um item por ponto (' + itN.size + ' de ' + NO.size + ')');
+    for (const n of NO.values()) {
+      const i = itN.get(n.id); if (!i) continue;
+      if (i.tp !== n.tipo || i.t !== n.titulo) probBu.push(n.id + ': t e tp');
+      if (n.verbete ? (i.m !== n.molde || i.vb !== n.verbete || JSON.stringify(i.o || []) !== JSON.stringify(n.nomes)) : ('m' in i || 'vb' in i || 'o' in i)) probBu.push(n.id + ': m, vb e o só no ponto com verbete, iguais ao atlas');
+      const pal = new Set((i.n || '').split(' '));
+      for (const x of [n.titulo, ...(n.nomes || [])]) for (const w of normB(x).split(' ').filter(Boolean)) if (!pal.has(w)) probBu.push(n.id + ': "' + w + '" (de ' + x + ') fora do texto da busca');
+      if (/[^a-z0-9 ]/.test(i.n || '') || (i.n || '').split(' ').length !== pal.size) probBu.push(n.id + ': n normalizado e sem palavra repetida');
+    }
+    const ids = BT.itens.map(i => i.id);
+    if (new Set(ids).size !== ids.length || ids.length !== NO.size || !ids.every(id => NO.has(id))) probBu.push('busca-texto.json: um item por ponto do atlas');
+    for (const i of BT.itens) { const n = NO.get(i.id); if (n && !normB(n.resumo).split(' ').filter(Boolean).every(w => (' ' + i.n + ' ').includes(' ' + w + ' '))) probBu.push(i.id + ': o resumo fora de busca-texto'); }
+    if (VS.length && !VS.every(V => itN.get(V.no)?.vb)) probBu.push('todo verbete aparece na busca com o tamanho');
+  }
+  ok(probBu.length === 0, 'v4, busca: busca.json com um item por ponto (tipo, e molde, tamanho e outros nomes nos que têm verbete; acha por qualquer nome), busca-texto.json com o resumo de cada ponto' + (probBu.length ? '\n        ' + probBu.slice(0, 6).join('\n        ') : '') + (BU && BT ? ' (' + (JSON.stringify(BU).length / 1024).toFixed(0) + ' KB e ' + (JSON.stringify(BT).length / 1024).toFixed(0) + ' KB)' : ''));
+
+  // a Estante
+  const ES = await lerOuNada('aprendiz/dados/estante.json'), probE = [];
+  if (!ES) probE.push('falta estante.json');
+  else {
+    const abertos = DADOS.atlas.nos.filter(n => n.estado === 'aberto');
+    if (ES.itens.length !== abertos.length || !abertos.every(n => ES.itens.some(i => i.id === n.id))) probE.push('um item por ponto aberto (' + ES.itens.length + ' de ' + abertos.length + ')');
+    const oP = Object.keys(BM), oC = (B.continentes || []).map(c => c.id);
+    for (let k = 0; k < ES.itens.length; k++) {
+      const i = ES.itens[k], n = NO.get(i.id); if (!n) { probE.push(i.id + ': não está no atlas'); continue; }
+      if (i.p !== (n.molde || B.molde_do_tipo[n.tipo]) || i.m !== (n.molde || null) || i.vb !== (n.verbete || null) || i.c !== n.continente || i.e !== n.era || i.r !== n.regiao || i.a !== n.inicio || i.tp !== n.tipo || i.u !== n.unidades.length) probE.push(i.id + ': prateleira, molde, tamanho, continente, era e início iguais ao atlas');
+      const j = ES.itens[k - 1];
+      if (j && (oP.indexOf(j.p) > oP.indexOf(i.p) || (j.p === i.p && (oC.indexOf(j.c) > oC.indexOf(i.c) || (j.c === i.c && (j.a > i.a || (j.a === i.a && j.id > i.id))))))) probE.push(i.id + ': fora da ordem (prateleira, continente, início, id)');
+    }
+    if (JSON.stringify(ES.prateleiras.map(p => p.id)) !== JSON.stringify(oP) || ES.prateleiras.some(p => p.n !== ES.itens.filter(i => i.p === p.id).length || p.completos + p.curtos + p.sem_verbete !== p.n || p.completos !== ES.itens.filter(i => i.p === p.id && i.vb === 'completo').length)) probE.push('prateleiras na ordem dos moldes, com as contas certas');
+    if (ES.continentes.some(c => c.n !== ES.itens.filter(i => i.c === c.id).length) || ES.eras.some(e => e.n !== ES.itens.filter(i => i.e === e.id).length) || ES.continentes.reduce((s, c) => s + c.n, 0) !== ES.itens.length) probE.push('contas por continente e por era');
+  }
+  ok(probE.length === 0, 'v4, Estante: um item por ponto aberto, na prateleira do molde (ou do tipo, sem verbete), na ordem prateleira, continente, início; contas que batem' + (probE.length ? ': ' + probE.slice(0, 6).join('; ') : ''));
+
+  // as peças: a que um verbete usa existe (ou é uma das 4 novas, que a casca esconde até chegar); as novas que já chegaram se registram
+  const usadas = new Set(VS.flatMap(V => (V.secoes || []).flatMap(s => (s.blocos || []).filter(b => b.t === 'peca').map(b => b.peca))));
+  const faltaP = [];
+  for (const p of usadas) if (!(await existe('aprendiz/pecas/' + p + '.js'))) faltaP.push(p);
+  const faltaNova = faltaP.filter(p => PECAS_NOVAS.includes(p)), faltaVelha = faltaP.filter(p => !PECAS_NOVAS.includes(p));
+  ok(faltaVelha.length === 0 && (!estrito || faltaNova.length === 0), 'v4, peças: toda peça que um verbete usa tem arquivo em aprendiz/pecas/ (as 4 novas só podem faltar sem --estrito)' + (faltaP.length ? ': faltam ' + faltaP.join(', ') : ' (' + [...usadas].join(', ') + ')'));
+  if (faltaNova.length && !estrito) info('aviso: verbete usa peça nova ainda sem arquivo: ' + faltaNova.join(', ') + ' (a casca esconde o quadro e mostra a descrição)');
+  const novasArq = [];
+  for (const p of PECAS_NOVAS) if (await existe('aprendiz/pecas/' + p + '.js')) novasArq.push(p);
+  info('peças novas com arquivo: ' + (novasArq.join(', ') || 'nenhuma ainda'));
+
+  // os cartões nunca mudam: o que já foi publicado (git HEAD) continua com o mesmo tipo e a mesma frente
+  try {
+    const { execFileSync } = await import('node:child_process');
+    const git = a => execFileSync('git', a, { cwd: new URL('.', raiz).pathname, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    const antes = git(['ls-tree', '--name-only', 'HEAD', 'aprendiz/dados/v/']).split('\n').filter(x => x.endsWith('.json'));
+    const mudou = [];
+    for (const arq of antes) {
+      const velho = JSON.parse(git(['show', 'HEAD:' + arq]));
+      const novo = VD.get(velho.no);
+      for (const k of velho.cartoes || []) {
+        const k2 = novo && novo.cartoes.find(x => x.id === k.id);
+        if (k2 && (k2.tipo !== k.tipo || k2.frente !== k.frente || k2.conexao !== k.conexao || k2.no !== k.no || k2.principio !== k.principio)) mudou.push(k.id);
+      }
+    }
+    ok(mudou.length === 0, 'v4: os cartões já publicados (git HEAD) não mudaram de tipo nem de pergunta: mudou a pergunta, id novo (' + antes.length + ' verbete(s) no HEAD)' + (mudou.length ? ': ' + mudou.slice(0, 6).join(', ') : ''));
+  } catch (e) { info('cartões publicados: sem git aqui (' + e.message.split('\n')[0] + ')'); }
+
+  // previstos.json e o junta (os lotes já juntados estão em dia com o rascunho)
+  const PV = await lerOuNada('aprendiz/fonte/previstos.json');
+  const lotesFonte = (await arvore('aprendiz/fonte/nos-abertos/')).map(p => p.slice('aprendiz/fonte/nos-abertos/'.length, -5));
+  const probJ = [];
+  if (lotesFonte.length || VS.length) {
+    if (!PV || PV.v !== 1 || !Array.isArray(PV.itens) || new Set(PV.itens.map(i => i.id)).size !== PV.itens.length) probJ.push('previstos.json com v 1 e ids únicos');
+    else for (const V of VS) { const i = PV.itens.find(x => x.id === V.no); if (!i) probJ.push(V.no + ': fora de previstos.json'); }
+    for (const l of lotesFonte) for (const sub of ['conexoes', 'midias']) {
+      const arq = 'aprendiz/fonte/' + sub + '/v4-' + l + '.json';
+      if (await existe(arq)) { const d = await lerOuNada(arq); if (!d || d.lote !== l) probJ.push(arq + ': lote ' + l); }
+    }
+  }
+  if (await existe('rascunho/aprendiz-v4/lista.json')) {
+    const { passos } = await planoJunta({ raiz: new URL('.', raiz).pathname.replace(/\/$/, ''), lotes: lotesFonte });
+    const muda = await aplicaJunta(passos, { conferir: true });
+    if (muda.length) probJ.push('o junta mudaria ' + muda.length + ' arquivo(s) dos lotes já juntados (' + lotesFonte.join(', ') + '): rode node scripts/aprendiz-v4-junta.mjs --lote ' + lotesFonte.join(','));
+  } else info('sem rascunho/aprendiz-v4: o junta não foi conferido');
+  ok(probJ.length === 0, 'v4: previstos.json com os pontos da expansão, os arquivos v4 de cada lote juntado, e o junta em dia (lotes na fonte: ' + (lotesFonte.join(', ') || 'nenhum') + ')' + (probJ.length ? ': ' + probJ.slice(0, 4).join('; ') : ''));
 }
 
 // ---------- revisao.js (datas fixas) e guarda.js (estado estragado, chaves perigosas) ----------

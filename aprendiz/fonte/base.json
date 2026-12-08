@@ -50,6 +50,7 @@
     {"id": "europa-oeste", "nome": "Europa ocidental", "continente": "europa"},
     {"id": "europa-norte", "nome": "Norte e leste da Europa", "continente": "europa"},
     {"id": "oceania", "nome": "Austrália e Oceania", "continente": "oceania"},
+    {"id": "artico", "nome": "Ártico", "continente": "mundo"},
     {"id": "oceanos", "nome": "Mares e oceanos", "continente": "mundo"},
     {"id": "mundo", "nome": "Vários lugares", "continente": "mundo"}
   ],
@@ -114,7 +115,8 @@
   },
   "tipos_no": {
     "pessoa": "pessoa", "tradicao": "tradição", "escola": "escola ou grupo", "periodo": "período ou estilo", "obra": "obra",
-    "escrita": "escrita", "lingua": "língua", "evento": "acontecimento", "lugar": "lugar", "rota": "rota", "lente": "teoria"
+    "escrita": "escrita", "lingua": "língua", "evento": "acontecimento", "lugar": "lugar", "rota": "rota", "lente": "teoria",
+    "divindade": "deus ou ser", "historia": "grande história", "povo": "povo", "tema": "tema que corta o mundo"
   },
   "tipos_sessao": {
     "porta": "A porta", "chao": "O chão", "ideia": "Ideia", "casa": "Lição de casa", "debate": "Debate", "mao": "Mão na massa", "fios": "Fios"
@@ -135,5 +137,21 @@
   },
   "vozes": {"de_dentro": "voz de dentro", "de_fora": "voz de fora", "neutra": "neutra"},
   "cenas": ["tocha", "boi-vira-a", "cinco-vozes", "caverna", "tres-janelas", "palavra-viaja", "correntes", "tres-raizes", "potencia", "porta-fechada", "regra-do-dia", "livro-viaja", "buda-muda", "tres-respostas", "o-que-depende", "seita-a-imperio", "pedra-e-barro", "prensa", "troca-1492", "claro-escuro", "lampioes", "fazer-nacao", "devorar", "tres-roupas", "exilios", "roda", "frase-inteira", "elos", "efervescencia", "limiar", "piscadela", "conta-da-vaca", "quase-comum", "tabela-lentes"],
-  "pecas_genericas": ["mapa-mundo", "linha-local", "rede", "regua", "lentes", "dois-lados", "arvore", "passo-a-passo"]
+  "pecas_genericas": ["mapa-mundo", "linha-local", "rede", "regua", "lentes", "dois-lados", "arvore", "passo-a-passo", "cinco-cenas", "quem-e-quem", "uma-linha-por-povo", "linha-do-episodio"],
+  "moldes": {
+    "cosmovisao": {"nome":"Cosmovisão","prateleira":"Cosmovisões","tipos":["tradicao","escola","periodo"],"secoes":[{"id":"em-uma-frase","titulo":"Em uma frase","curto":"miolo"},{"id":"como-ve","titulo":"Como vê o mundo","curto":"miolo"},{"id":"deuses-e-seres","titulo":"Deuses e seres","curto":"escolha"},{"id":"historias","titulo":"Histórias","curto":"escolha"},{"id":"ritos-e-festas","titulo":"Ritos e festas","curto":null},{"id":"hoje","titulo":"Hoje","curto":"escolha"},{"id":"encontros","titulo":"Encontros com outras visões","curto":"escolha"},{"id":"discute","titulo":"O que se discute","curto":"escolha"}]},
+    "deus": {"nome":"Deus ou ser","prateleira":"Deuses e seres","tipos":["divindade"],"secoes":[{"id":"em-uma-frase","titulo":"Em uma frase","curto":"miolo"},{"id":"quem-e","titulo":"Quem é, pela tradição","curto":"miolo"},{"id":"historias","titulo":"Histórias em que aparece","curto":"miolo"},{"id":"culto","titulo":"Culto, lugares e festas","curto":"escolha"},{"id":"outros-povos","titulo":"Nomes e rostos em outros povos","curto":"escolha"},{"id":"hoje","titulo":"Hoje","curto":"escolha"},{"id":"discute","titulo":"O que se discute","curto":"escolha"}]},
+    "historia": {"nome":"Grande história","prateleira":"Grandes histórias","tipos":["historia","obra"],"secoes":[{"id":"em-uma-frase","titulo":"Em uma frase","curto":"miolo"},{"id":"cinco-cenas","titulo":"A história em cinco cenas","curto":"miolo"},{"id":"quem-e-quem","titulo":"Quem é quem","curto":"escolha"},{"id":"quem-contava","titulo":"Quem contava e como","curto":null},{"id":"versoes","titulo":"Versões e recontos","curto":"escolha"},{"id":"por-onde-viajou","titulo":"Por onde viajou","curto":null},{"id":"o-que-tiraram","titulo":"O que cada povo tirou dela","curto":"escolha"},{"id":"onde-ver","titulo":"Onde ver hoje","curto":null},{"id":"discute","titulo":"O que se discute","curto":"escolha"}]},
+    "episodio": {"nome":"Episódio","prateleira":"Episódios da história","tipos":["evento","periodo","rota"],"secoes":[{"id":"em-uma-frase","titulo":"Em uma frase","curto":"miolo"},{"id":"quem","titulo":"Quem","curto":"escolha"},{"id":"por-que","titulo":"Por quê","curto":"escolha"},{"id":"comeco-meio-fim","titulo":"Começo, meio e fim","curto":"miolo"},{"id":"o-que-ficou","titulo":"O que ficou","curto":"escolha"},{"id":"quem-conta","titulo":"Quem conta (cada lado)","curto":"miolo"},{"id":"onde-ver","titulo":"Onde ver hoje","curto":null}]},
+    "pessoa": {"nome":"Pessoa","prateleira":"Pessoas","tipos":["pessoa","lente"],"secoes":[{"id":"em-uma-frase","titulo":"Em uma frase","curto":"miolo"},{"id":"cinco-datas","titulo":"A vida em cinco datas","curto":"miolo"},{"id":"o-que-fez","titulo":"O que fez ou pensou","curto":"miolo"},{"id":"com-quem","titulo":"Com quem conversou","curto":"escolha"},{"id":"o-que-ficou","titulo":"O que ficou","curto":"escolha"},{"id":"discute","titulo":"O que se discute","curto":"escolha"}]},
+    "povo": {"nome":"Povo ou lugar","prateleira":"Povos e lugares","tipos":["povo","lugar","lingua","escrita"],"secoes":[{"id":"em-uma-frase","titulo":"Em uma frase","curto":"miolo"},{"id":"onde-e-quando","titulo":"Onde e quando","curto":"escolha"},{"id":"como-vive","titulo":"Como vive e crê","curto":"miolo"},{"id":"historias","titulo":"Histórias","curto":"escolha"},{"id":"encontro","titulo":"O encontro com os de fora","curto":"escolha"},{"id":"hoje","titulo":"Hoje, na voz deles","curto":"miolo"},{"id":"discute","titulo":"O que se discute","curto":"escolha"}]},
+    "convergencia": {"nome":"Convergência","prateleira":"Temas que cortam o mundo","tipos":["tema","lente"],"secoes":[{"id":"pergunta","titulo":"A pergunta","curto":"miolo"},{"id":"uma-linha-por-povo","titulo":"Uma linha por povo","curto":"miolo"},{"id":"contato","titulo":"Contato provado ou só semelhança","curto":"miolo"},{"id":"explicacoes","titulo":"As explicações","curto":null},{"id":"objecao","titulo":"A objeção","curto":"miolo"}]}
+  },
+  "moldes_hoje_no_miolo": ["cosmovisao", "deus"],
+  "molde_do_tipo": {"divindade": "deus", "historia": "historia", "obra": "historia", "evento": "episodio", "periodo": "episodio", "rota": "episodio", "pessoa": "pessoa", "povo": "povo", "lugar": "povo", "lingua": "povo", "escrita": "povo", "tema": "convergencia", "lente": "convergencia", "tradicao": "cosmovisao", "escola": "cosmovisao"},
+  "tamanhos_verbete": {"completo": {"nome": "verbete completo", "minutos": "15 a 20"}, "curto": {"nome": "verbete curto", "minutos": "5 a 8"}},
+  "fe_hoje": {"viva": "fé viva", "refeita": "culto refeito", "extinta": "sem culto hoje"},
+  "papeis_voz": {"de_dentro": "a voz de dentro", "ao_publico": "a voz que leva ao público", "de_fora": "a voz de fora"},
+  "blocos_verbete": ["texto","foto","olhe","peca","citacao","video","filme","livro","lentes","debate","fios"],
+  "bloco_unidade_verbete": {"t": "verbete", "campos": ["no", "secao"], "sobre": "mostra uma seção de um verbete dentro de uma sessão; a casca busca o arquivo do verbete em dados/v/"}
 }
