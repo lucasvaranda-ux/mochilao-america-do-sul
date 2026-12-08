@@ -7,6 +7,8 @@
    Celular: toda grade com minmax(0, 1fr); rótulo longo quebra linha. */
 
 .pc-pisc, .pc-vaca, .pc-qc, .pc-tl { overflow-wrap: anywhere; }
+/* o gêmeo em texto: só quebra palavra que não cabe (com "anywhere" a tabela encolhia as colunas até partir "Prato") */
+.pc-pisc .pc-tabela, .pc-vaca .pc-tabela, .pc-qc .pc-tabela, .pc-tl .pc-tabela { overflow-wrap: break-word; }
 .pc-pisc .pc-c-bt, .pc-vaca .pc-c-bt, .pc-qc .pc-c-bt, .pc-tl .pc-c-bt { white-space: normal; text-align: center; line-height: 1.25; padding-top: 6px; padding-bottom: 6px; }
 .pc-pisc .pc-botoes button, .pc-vaca .pc-botoes button, .pc-qc .pc-botoes button, .pc-tl .pc-botoes button { white-space: normal; line-height: 1.25; padding-top: 6px; padding-bottom: 6px; text-align: center; color: var(--tinta); }
 .pc-pisc .pc-botoes button[aria-pressed="true"], .pc-vaca .pc-botoes button[aria-pressed="true"], .pc-qc .pc-botoes button[aria-pressed="true"], .pc-tl .pc-botoes button[aria-pressed="true"] { color: var(--sobre-acento); }
@@ -84,9 +86,10 @@
 .pc-vaca-fora { border: 1.5px dashed var(--d-fe); background: color-mix(in srgb, var(--d-fe) 6%, var(--s1)); }
 .pc-vaca-fora .pc-vaca-desenho { margin: -2px -4px 6px; }
 .pc-vaca:not(.pc-largo) .pc-vaca-fora .pc-vaca-desenho { float: right; width: 92px; margin: 0 0 4px 8px; }
+.pc-vaca.pc-largo .pc-vaca-fora .pc-vaca-desenho { max-width: 240px; margin: 0 auto 8px; }
 .pc-vaca-desenho { min-width: 0; }
 .pc-c svg.pc-vaca-svg { display: block; width: 100%; height: auto; overflow: visible; }
-.pc-vaca-cab { display: flex; align-items: center; gap: 6px; margin: 0 0 6px; font-family: var(--serifa); font-weight: 600; font-size: 18px; line-height: 1.25; }
+.pc-vaca-cab { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 6px; font-family: var(--serifa); font-weight: 600; font-size: 18px; line-height: 1.25; }
 .pc-vaca-cab .glifo { fill: var(--d-fe); }
 .pc-vaca-fora-k { margin: 0 0 8px; font-size: 12.5px; font-weight: 600; color: var(--tinta2); }
 .pc-vaca-fora-t, .pc-vaca-item-t, .pc-vaca-critica-t { margin: 0; font-size: 15px; line-height: 1.5; }
@@ -97,7 +100,11 @@
 .pc-vaca-num { font-weight: 600; color: var(--tinta2); }
 .pc-vaca-item-ano { margin: 6px 0 0; padding-left: 8px; border-left: 3px solid var(--acento); font-size: 14px; line-height: 1.45; }
 .pc-vaca-item .pc-fonte { margin-top: 4px; }
-.pc-vaca-apaga { opacity: .58; }
+/* o que a escolha deixa de lado: o rótulo riscado, o texto legível (nada de opacidade: o contraste fica) */
+.pc-vaca-apaga .pc-vaca-item-r { color: var(--tinta2); text-decoration: line-through; text-decoration-thickness: 1.5px; }
+.pc-vaca-col.pc-vaca-sem { border-style: dashed; background: var(--fundo); }
+.pc-vaca-sit { margin-left: auto; padding: 1px 8px; border: 1px solid var(--linha); border-radius: 999px; font-family: var(--sem); font-size: 12px; font-weight: 700; color: var(--tinta2); line-height: 1.4; }
+.pc-vaca-sem .pc-vaca-sit { border-style: dashed; }
 .pc-vaca-r { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tinta2); }
 /* desenho */
 .pc-vaca-poste { fill: none; stroke: var(--tinta); stroke-width: 5; stroke-linecap: round; }

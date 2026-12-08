@@ -196,7 +196,7 @@
       var c0 = g.P(0, 0), c1 = g.P(WX, 0), c2 = g.P(WX, WZ), c3 = g.P(0, WZ);
       var plano = s('path', { d: caminho([c0, c1, c2, c3], true), class: 'pc-lim-plano' });
       svg.appendChild(plano);
-      var R2 = { svg: svg, marcas: [], g: g };
+      var R2 = { svg: svg, marcas: [], g: g, fundos: {} };
       // as marcas do plano
       var gm = s('g', { class: 'pc-lim-marcas' }), sorte = U.sorteio('limiar-' + W);
       for (var Z = 0.45; Z < WZ - 0.2; Z += 0.62) for (var X = 0.45; X < WX - 0.2; X += 0.78) {
@@ -211,7 +211,8 @@
         var cheio = [], muro = [], gap = 0.34, frente = Math.PI / 2;
         for (var k = 0; k <= 72; k++) { var th = k / 72 * Math.PI * 2; cheio.push(g.P(X0 + RHO * Math.cos(th), Z0 + RHO * Math.sin(th))); }
         for (var j = 0; j <= 64; j++) { var tt = frente + gap + j / 64 * (Math.PI * 2 - 2 * gap); muro.push(g.P(X0 + RHO * Math.cos(tt), Z0 + RHO * Math.sin(tt))); }
-        var ctr = g.P(X0, Z0), alto = H * 0.24;
+        // o eixo sobe acima do plano, para o céu vazio do desenho (o eixo liga o chão ao alto)
+        var ctr = g.P(X0, Z0), alto = clamp(ctr[1] - g.yTop * 0.55, H * 0.2, H * 0.36);
         var luz = s('ellipse', { cx: f1(ctr[0]), cy: f1(ctr[1]), rx: f1((cheio[0][0] - ctr[0]) * 1.2), ry: f1((g.P(X0, Z0 + RHO)[1] - ctr[1]) * 1.5), fill: 'url(#' + uid + '-luz)', class: 'pc-lim-luz' });
         var dentro = s('path', { d: caminho(cheio, true), class: 'pc-lim-dentro' + (reduz ? '' : ' pc-c-surge') });
         var paredeD = caminho(muro, false);
@@ -230,12 +231,14 @@
         var lugar = {
           fora: (function () { var fx = X0 > WX / 2 ? 1.1 : WX - 1.1; return g.P(fx, 0.9); })(),
           limiar: [(d1[0] + d2[0]) / 2, Math.min(H - 4, Math.max(d1[1], d2[1]) + 16)],
-          dentro: g.P(X0 + (X0 > WX / 2 ? -RHO * 0.5 : RHO * 0.5), Z0 + RHO * 0.02),
+          // dentro: um pouco à frente do centro e para o lado oposto ao de fora, sem cobrir o pé do eixo
+          dentro: g.P(X0 + (X0 > WX / 2 ? -RHO * 0.12 : RHO * 0.12), Z0 + RHO * 0.36),
           centro: [ctr[0], ctr[1] - alto - 14]
         };
         ordem.forEach(function (id) {
           var pl = lugar[id];
-          var t = s('text', { x: f1(pl[0]), y: f1(pl[1]), 'text-anchor': 'middle', class: 'pc-lim-rot pc-c-halo', 'data-p': id }, rotulo(id));
+          var anc = id === 'dentro' ? (X0 > WX / 2 ? 'end' : 'start') : 'middle';
+          var t = s('text', { x: f1(pl[0]), y: f1(pl[1]), 'text-anchor': anc, class: 'pc-lim-rot pc-c-halo', 'data-p': id }, rotulo(id));
           t.addEventListener('click', function (ev) { ev.stopPropagation(); escolhe(id, true); });
           gr2.appendChild(t); rots[id] = t;
         });
@@ -255,6 +258,7 @@
       });
       quadro.appendChild(svg);
       R = R2;
+      fundos();
       posiciona(); pintaSel();
     }
 
@@ -305,9 +309,29 @@
       if (!R || !R.svg) return;
       R.svg.setAttribute('data-sel', aberto ? sel : '');
       if (R.rots) Object.keys(R.rots).forEach(function (id) { R.rots[id].classList.toggle('pc-lim-rot-sel', id === sel); });
+      fundos();
     }
     function rotula() {
       if (R && R.rots) Object.keys(R.rots).forEach(function (id) { R.rots[id].textContent = rotulo(id); });
+      fundos();
+    }
+    // cada rótulo ganha um fundo do tamanho dele, para as marcas do plano não cortarem o texto
+    function fundos() {
+      if (!R || !R.rots) return;
+      Object.keys(R.rots).forEach(function (id) {
+        try {
+          var t = R.rots[id], b = t.getBBox(), f = R.fundos[id];
+          if (!b || !(b.width > 0)) return;
+          if (!f) {
+            f = s('rect', { class: 'pc-lim-rot-f', rx: 4, 'aria-hidden': 'true' });
+            f.addEventListener('click', function (ev) { ev.stopPropagation(); escolhe(id, true); });
+            t.parentNode.insertBefore(f, t);
+            R.fundos[id] = f;
+          }
+          f.setAttribute('x', f1(b.x - 5)); f.setAttribute('y', f1(b.y - 2));
+          f.setAttribute('width', f1(b.width + 10)); f.setAttribute('height', f1(b.height + 4));
+        } catch (e) { /* sem medida (fora da tela): fica sem fundo */ }
+      });
     }
     function pintaPolos() {
       if (!leitura) return;

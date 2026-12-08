@@ -213,7 +213,7 @@
         }
         if (cel.voz) alvo.appendChild(blocoVoz(cel.voz, '(na ' + rotU(t) + ')'));
         alvo.appendChild(blocoLeitura(t, cel));
-        alvo.appendChild(h('div', { class: 'pc-c-ctl' }, btUnidade(t, 'Abrir na ' + rotU(t))));
+        if (t.unidade !== aqui) alvo.appendChild(h('div', { class: 'pc-c-ctl' }, btUnidade(t, 'Abrir na ' + rotU(t))));
       }
 
       // ---------- a tabela (largura de 720 px ou mais) ----------

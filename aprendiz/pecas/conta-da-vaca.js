@@ -83,7 +83,7 @@
 
     // o prato de fora: pendurado num prego, sem balança
     function pratoForaSvg() {
-      var svg = s('svg', { viewBox: '0 0 200 190', class: 'pc-vaca-svg pc-vaca-svg-fora', 'aria-hidden': 'true', focusable: 'false' });
+      var svg = s('svg', { viewBox: '0 0 200 140', class: 'pc-vaca-svg pc-vaca-svg-fora', 'aria-hidden': 'true', focusable: 'false' });
       svg.appendChild(s('path', { d: 'M86 10H114', class: 'pc-vaca-trave-fora' }));
       svg.appendChild(s('circle', { cx: 100, cy: 14, r: 4, class: 'pc-vaca-prego' }));
       svg.appendChild(s('path', { d: 'M100 18L50 96M100 18L150 96', class: 'pc-vaca-fio pc-vaca-fio-fora' }));
@@ -151,9 +151,12 @@
     }
     function desenhaPratos() {
       U.limpa(colViva); U.limpa(colMorta);
-      colViva.appendChild(h('p', { class: 'pc-vaca-cab' }, 'Viva'));
+      // o prato que a escolha deixa de lado: borda tracejada, rótulos riscados e a situação dita em texto
+      colViva.classList.toggle('pc-vaca-sem', escolha === 'morta');
+      colMorta.classList.toggle('pc-vaca-sem', escolha === 'viva');
+      colViva.appendChild(h('p', { class: 'pc-vaca-cab' }, 'Viva', escolha === 'morta' ? h('span', { class: 'pc-vaca-sit' }, 'deixa de vir') : escolha === 'viva' ? h('span', { class: 'pc-vaca-sit' }, 'continua a vir') : null));
       colViva.appendChild(h('ul', { class: 'pc-vaca-itens' }, viva.map(function (x) { return linhaItem(x, escolha === 'morta'); })));
-      colMorta.appendChild(h('p', { class: 'pc-vaca-cab' }, 'Morta'));
+      colMorta.appendChild(h('p', { class: 'pc-vaca-cab' }, 'Morta', escolha === 'viva' ? h('span', { class: 'pc-vaca-sit' }, 'não vem') : escolha === 'morta' ? h('span', { class: 'pc-vaca-sit' }, 'vem agora, uma vez') : null));
       colMorta.appendChild(h('ul', { class: 'pc-vaca-itens' }, morta.map(function (x) { return linhaItem(x, escolha === 'viva'); })));
       legBal.textContent = escolha ? 'A balança pende para o lado que você escolheu: mostra a sua conta, não um peso medido.' : 'A balança está parada: falta a sua escolha.';
     }
