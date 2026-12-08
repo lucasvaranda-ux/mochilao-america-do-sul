@@ -868,6 +868,12 @@
       P.v = v; P.pseudo = pseudoUnidade(n, v);
       var d = daquiDe(v, n);
       montaGrade(n, v, d);
+      // abrir já conta: o ponto entra em "abertos" (Caderno › Pontos) e em "os pontos que abri" (guardar sem internet),
+      // mesmo antes de rolar até a primeira seção
+      try {
+        var s0 = (sec && por(P.secoes, sec)) ? sec : (P.secoes[0] && P.secoes[0].id);
+        if (s0 && G().vistaSecao(P.id, s0)) { var a0 = P.el.querySelector('.pt-ind-a[data-sec="' + s0 + '"]'); if (a0) a0.classList.add('vista'); }
+      } catch (e) { /* segue */ }
       if (sec && por(P.secoes, sec)) setTimeout(function () { if (gen === P.gen) vaiSecao(sec, true); }, 60);
       else setTimeout(function () { try { if (P.h1) P.h1.focus({ preventScroll: true }); } catch (e) { /* segue */ } }, 30);
     }).catch(function (e) {

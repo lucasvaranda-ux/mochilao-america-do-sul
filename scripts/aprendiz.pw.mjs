@@ -11,11 +11,18 @@
 // respostas, "E você?" e a volta à U1); os fios da última sessão recolhidos e os dois lados da U28; os brinquedos
 // Troque a lente e Advogado do outro lado (o outro lado só depois da resposta); Lição de casa, Caderno e busca com a
 // volta 3; as 8 cenas novas no banco de prova (exemplo e args de verdade, 390 e 1440, claro e escuro, com e sem
-// movimento reduzido); sem internet nos dois endereços (service worker v3, as 34 unidades, as lentes e as fotos
+// movimento reduzido); sem internet nos dois endereços (service worker v4, as unidades, as lentes e as fotos
 // guardadas); exportar, apagar e importar o Caderno com as respostas do jl; e todas as sessões das três voltas abrindo.
+// K (volta 4, verbetes e entrada livre; tudo pelos dados, com 2 ou com 1.030 verbetes): a rota #/p/<id> e com seção em
+// 390, 1280, 1440 e 1920, claro e escuro (painel ao lado do atlas no computador); o Voltar e o Esc de um ponto a outro;
+// todos os verbetes abrindo com as seções do molde e as peças montadas; a busca pelo outro nome ("Hekate" acha Hécate;
+// "Minerva" acha Atena quando ela existir), com duas letras trocadas e no texto; a Estante e "Estudar este ponto" no
+// Atlas; Marcar como lido, Quero ver depois e nota; os cartões do verbete no Revisar com relógio falso pelos sete
+// degraus; Caderno › Pontos; exportar e importar com os pontos; sem internet (o verbete aberto abre inteiro; o nunca
+// aberto mostra o resumo do atlas; "Guardar" leva só os pontos abertos e as fotos deles).
 //
-// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes]
-// Capturas (PNG reduzidos, até 30) em docs/aprendiz/capturas/v3/. Sai com código 1 se algo falhar.
+// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes,verbetes]
+// Capturas (PNG reduzidos, até 30) em docs/aprendiz/capturas/v3/ e, as da seção K (até 24), em v4/. Sai com código 1 se algo falhar.
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync, readdirSync, unlinkSync, renameSync, existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
@@ -165,7 +172,7 @@ if (faz('modos')) await seguro('modos', async () => {
   ok(r.status === 200 && /<title>Aprendiz<\/title>/.test(html) && /manifest-app\.webmanifest/.test(html), 'aprendiz.localhost/: o middleware serve a casca com o título e o manifesto do app');
   ok(meta && r.headers.get('content-security-policy') === meta + "; frame-ancestors 'none'" && r.headers.get('x-robots-tag') === 'noindex', 'a CSP do cabeçalho é a do <meta> mais frame-ancestors, e noindex');
   const sw = await pede(APP + '/aprendiz/sw.js');
-  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v3'/.test(await sw.text()), 'sw.js na versão v3, com Service-Worker-Allowed: /');
+  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v4'/.test(await sw.text()), 'sw.js na versão v4, com Service-Worker-Allowed: /');
   const red = await pede(APP + '/peru');
   ok([307, 308].includes(red.status) && red.headers.get('location') === '/', 'no endereço do app, /peru volta para /');
   const m = await pede(MOCH + '/aprendiz');
@@ -595,10 +602,11 @@ if (faz('banco')) await seguro('banco', async () => {
 
 // =====================================================================================================================
 if (faz('offline')) await seguro('offline', async () => {
-  secao('H. Sem internet: service worker v3 nos dois endereços');
+  secao('H. Sem internet: service worker v4 nos dois endereços');
   const s2 = await inicia({ porta: 0 });
   const BASE2 = 'http://aprendiz.localhost:' + s2.porta, MOCH2 = 'http://localhost:' + s2.porta;
-  const imagens = new Set(MIDIAS.imagens.map(i => i.arquivo)).size;
+  // as fotos que as unidades pedem (as dos verbetes só entram com o ponto aberto: seção K)
+  const imagens = new Set(MIDIAS.imagens.filter(i => (i.pedido_por || []).length || !Array.isArray(i.pedido_por_verbete)).map(i => i.arquivo)).size;
   for (const [nome, base, caminho, escopo, largura] of [['aprendiz.localhost', BASE2, '/', '/', 390], ['mochilao/aprendiz', MOCH2, '/aprendiz', '/aprendiz', 1440]]) {
     const A = await abre('#/trilha', { largura, sw: true, base, caminho, semRede: true });
     await pronto(A.p, 'trilha');
@@ -621,8 +629,8 @@ if (faz('offline')) await seguro('offline', async () => {
       const im = await caches.open('aprendiz-img'); out.img = (await im.keys()).filter(q => /-640\.webp$/.test(q.url)).length;
       return out;
     });
-    ok(cx.ks.includes('aprendiz-casca-v3') && cx.unidades === 34 && cx.lentes, nome + ': casca v3, as 34 unidades e as lentes guardadas (' + cx.unidades + ')');
-    ok(cx.img >= imagens, nome + ': as ' + imagens + ' fotos de 640 px guardadas (' + cx.img + ')');
+    ok(cx.ks.includes('aprendiz-casca-v4') && cx.unidades === UNIDADES.length && cx.lentes, nome + ': casca v4, as ' + UNIDADES.length + ' unidades e as lentes guardadas (' + cx.unidades + ')');
+    ok(cx.img >= imagens, nome + ': as ' + imagens + ' fotos de 640 px das unidades guardadas (' + cx.img + ')');
     // sem rede: a casca, uma unidade da volta 3 nunca aberta (com foto e cena), os brinquedos das lentes e a tabela
     await A.ctx.setOffline(true);
     await A.p.goto(base + caminho + '#/u/u31-eliade-otto/s4');
@@ -716,8 +724,381 @@ if (faz('sessoes')) await seguro('sessoes', async () => {
   }
 });
 
+// =====================================================================================================================
+// K. Verbetes e entrada livre (volta 4). Tudo sai dos dados: funciona com os 2 exemplos, com 300 e com 1.030 verbetes.
+const VERBETES = ATLAS.nos.filter(n => n.verbete);
+const VB = Object.fromEntries(VERBETES.map(n => [n.id, le('aprendiz/dados/v/' + n.id + '.json')]));
+// o ponto da vitrine: Hécate quando existe; senão o primeiro completo; senão o primeiro
+const V0 = VERBETES.find(n => n.id === 'hecate') || VERBETES.find(n => n.verbete === 'completo') || VERBETES[0];
+// um segundo ponto com verbete (para o Voltar de um ponto a outro e o "nunca aberto" sem rede)
+const V1 = VERBETES.find(n => n.id === 'demeter' && n !== V0) || VERBETES.find(n => n !== V0);
+const normaliza = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+let nCap4 = 0;
+const CAP4 = path.join(RAIZ, 'docs/aprendiz/capturas/v4');
+if (CAPTURAS && faz('verbetes')) { mkdirSync(CAP4, { recursive: true }); if (!SO.length || SO.includes('verbetes')) for (const f of readdirSync(CAP4)) if (f.endsWith('.png')) unlinkSync(path.join(CAP4, f)); }
+async function captura4(p, nome, opcoes = {}) {
+  if (!CAPTURAS || nCap4 >= 24) return;
+  nCap4++;
+  const bruto = path.join(TMP, 'v4-' + nome + '.png'), fim = path.join(CAP4, nome + '.png');
+  await p.screenshot({ path: bruto, ...opcoes });
+  if (temConvert && spawnSync('convert', [bruto, '-resize', '1280x>', '-strip', '-colors', '256', '-define', 'png:compression-level=9', fim]).status === 0) return;
+  renameSync(bruto, fim);
+}
+/** espera a página do ponto: o modo à vista, o título e (com verbete) as seções */
+async function prontoPonto(p, id, ms = 20000) {
+  try {
+    await p.waitForFunction(([i, comV]) => {
+      const s = document.getElementById('modo-ponto'); if (!s || s.hidden) return false;
+      const h1 = s.querySelector('h1'); if (!h1 || !h1.textContent.trim()) return false;
+      return comV ? s.querySelectorAll('.pt-sec').length > 0 || /abre com internet/.test(s.textContent) : true;
+    }, [id, !!(ATLAS.nos.find(n => n.id === id) || {}).verbete], { timeout: ms });
+    await p.waitForTimeout(350);
+    return true;
+  } catch { return false; }
+}
+const ladoALado = p => p.evaluate(() => {
+  const a = document.getElementById('conteudo').getBoundingClientRect(), b = document.getElementById('painel').getBoundingClientRect();
+  return { ok: a.width > 200 && b.width > 400 && b.left >= a.right - 2 && (b.right - a.left) / innerWidth > 0.9, conteudo: Math.round(a.width), painel: Math.round(b.width) };
+});
+/** a busca do topo: no celular, primeiro o botão da lupa; devolve os títulos dos resultados */
+async function buscaTopo(p, q, largura) {
+  if (largura < 900 && !(await p.evaluate(() => document.documentElement.classList.contains('busca-aberta')))) await p.click('#bt-busca');
+  await p.fill('#busca', q);
+  try { await p.waitForFunction(() => { const r = document.getElementById('busca-res'); return r && !r.hidden && r.querySelector('.busca-op'); }, null, { timeout: 4000 }); } catch { /* sem resultado */ }
+  await p.waitForTimeout(150);
+  return p.evaluate(() => [...document.querySelectorAll('#busca-res .busca-op')].map(o => ({ t: (o.querySelector('.busca-op-tit') || {}).textContent || '', k: (o.querySelector('.busca-k') || {}).textContent || '', s: (o.querySelector('.busca-op-s') || {}).textContent || '' })));
+}
+
+if (faz('verbetes')) await seguro('verbetes', async () => {
+  secao('K. Verbetes e entrada livre: ' + VERBETES.length + ' ponto(s) com verbete');
+  if (!ok(VERBETES.length > 0 && V0 && VB[V0.id], 'há pelo menos um verbete no atlas (' + VERBETES.map(n => n.id).slice(0, 6).join(', ') + (VERBETES.length > 6 ? '…' : '') + ')')) return;
+  const sec2 = (VB[V0.id].secoes[1] || VB[V0.id].secoes[0]).id;
+  ok((await pede(APP + '/aprendiz/dados/v/' + V0.id + '.json')).status === 200 && (await pede(APP + '/aprendiz/dados/estante.json')).status === 200, 'dados/v/' + V0.id + '.json e dados/estante.json publicados');
+
+  // K1. a rota #/p/<id> em 390, 1280, 1440 e 1920, claro e escuro
+  for (const largura of [390, 1280, 1440, 1920]) for (const tema of ['claro', 'escuro']) {
+    const A = await abre('#/p/' + V0.id, { largura, tema });
+    const pr = await prontoPonto(A.p, V0.id);
+    const info = await A.p.evaluate(() => ({
+      modo: document.documentElement.getAttribute('data-modo'), painel: !document.getElementById('painel').hidden,
+      h1: (document.querySelector('#modo-ponto h1') || {}).textContent || '', secoes: document.querySelectorAll('#modo-ponto .pt-sec').length,
+      indice: document.querySelectorAll('#modo-ponto .pt-ind-a').length, daqui: !!document.querySelector('#pt-daqui'), lido: !!document.querySelector('#modo-ponto .pt-lido-topo')
+    }));
+    const lat = await lateral(A.p);
+    const lado = largura >= 1280 ? await ladoALado(A.p) : { ok: true };
+    const prob = [];
+    if (!pr) prob.push('não abriu');
+    if (info.modo !== 'p' || !info.painel) prob.push('fora do painel (' + info.modo + ')');
+    if (info.h1.trim() !== V0.titulo) prob.push('título "' + info.h1 + '"');
+    if (info.secoes !== VB[V0.id].secoes.length || info.indice !== info.secoes) prob.push(info.secoes + ' seções, ' + info.indice + ' no índice');
+    if (!info.daqui || !info.lido) prob.push('sem Daqui para onde ou Marcar como lido');
+    if (lat > 1) prob.push('rolagem lateral de ' + lat + ' px');
+    if (!lado.ok) prob.push('no computador, o painel não fica ao lado do atlas na largura inteira (' + lado.conteudo + ' + ' + lado.painel + ')');
+    if (A.erros.length) prob.push(A.erros.slice(0, 2).join(' | '));
+    if (A.fora.length) prob.push('pedidos a terceiros: ' + [...new Set(A.fora)].join(', '));
+    ok(!prob.length, largura + ' px, ' + tema + ': #/p/' + V0.id + ' abre a página do ponto (' + info.secoes + ' seções, índice, Daqui para onde)' + (largura >= 1280 ? ', ao lado do atlas' : '') + (prob.length ? ' (' + prob.join('; ') + ')' : ''));
+    if ((largura === 1440 && tema === 'claro') || (largura === 390 && tema === 'escuro') || (largura === 1920 && tema === 'escuro') || (largura === 1280 && tema === 'claro')) await captura4(A.p, 'ponto-' + V0.id + '-' + largura + '-' + tema);
+    await A.fecha();
+  }
+  // com seção, o link mandado e o Voltar
+  {
+    const A = await abre('#/p/' + V0.id + '/' + sec2, { largura: 1440 });
+    await prontoPonto(A.p, V0.id);
+    await A.p.waitForTimeout(900);
+    const vis = await A.p.evaluate(s => { const e = document.getElementById('pt-s-' + s); if (!e) return false; const r = e.getBoundingClientRect(); return r.top < 320 && r.bottom > 0; }, sec2);
+    ok(vis && new RegExp('^#/p/' + V0.id + '/' + sec2).test(await A.p.evaluate(() => location.hash)), 'link direto #/p/' + V0.id + '/' + sec2 + ' abre a página já na seção');
+    ok(await A.p.evaluate(() => document.documentElement.getAttribute('data-base') === 'atlas' || !!document.querySelector('#modo-atlas:not([hidden])')), 'link mandado direto a um ponto: o Atlas fica ao lado');
+    await A.fecha();
+    const B = await abre('#/trilha', { largura: 1440 });
+    await pronto(B.p, 'trilha');
+    await vaiA(B.p, '#/p/' + V0.id); await prontoPonto(B.p, V0.id);
+    if (V1) { await vaiA(B.p, '#/p/' + V1.id); await prontoPonto(B.p, V1.id); }
+    await B.p.goBack(); await B.p.waitForTimeout(700);
+    const v1 = await B.p.evaluate(() => ({ modo: document.documentElement.getAttribute('data-modo'), h: location.hash }));
+    if (V1) {
+      ok(v1.modo === 'p' && new RegExp('^#/p/' + V0.id).test(v1.h), 'o Voltar do navegador, de um ponto a outro, volta ao ponto anterior (' + v1.h + ')');
+      await B.p.goBack(); await B.p.waitForTimeout(700);
+    }
+    const v2 = await B.p.evaluate(() => ({ modo: document.documentElement.getAttribute('data-modo'), painel: document.getElementById('painel').hidden, h: location.hash }));
+    ok(v2.modo === 'trilha' && v2.painel, 'o Voltar, no fim, fecha o ponto e volta à Trilha (' + v2.h + ')');
+    await vaiA(B.p, '#/p/' + V0.id); await prontoPonto(B.p, V0.id);
+    await B.p.keyboard.press('Escape'); await B.p.waitForTimeout(700);
+    ok(await B.p.evaluate(() => document.documentElement.getAttribute('data-modo') === 'trilha'), 'Esc fecha o ponto');
+    await B.p.goto(APP + '/#/p'); await B.p.waitForTimeout(700);
+    ok(await B.p.evaluate(() => location.hash === '#/atlas'), '#/p sem id vai ao Atlas');
+    ok(!B.erros.length && !B.fora.length, 'rota e Voltar: sem erro e sem pedido a terceiros' + (B.erros.length ? ' (' + B.erros[0] + ')' : ''));
+    await B.fecha();
+  }
+
+  // K2. todos os verbetes abrem, com as seções do molde e as peças montadas (no celular e no computador)
+  for (const largura of [390, 1440]) {
+    const A = await abre('#/atlas', { largura });
+    await pronto(A.p, 'atlas');
+    const ruins = []; let npecas = 0;
+    for (const n of VERBETES) {
+      const antes = A.erros.length;
+      await vaiA(A.p, '#/p/' + n.id);
+      let abriu = false;
+      try { await A.p.waitForFunction(([t, k]) => { const s = document.getElementById('modo-ponto'); const h = s && s.querySelector('h1'); return h && h.textContent.trim() === t && s.querySelectorAll('.pt-sec').length === k; }, [n.titulo, VB[n.id].secoes.length], { timeout: 12000 }); abriu = true; } catch { /* conta abaixo */ }
+      let vazias = 0;
+      if (abriu && largura >= 1280 && await conta(A.p, '#modo-ponto .bl-peca-alvo')) {
+        npecas += await A.p.evaluate(async () => { const l = [...document.querySelectorAll('#modo-ponto .bl-peca-alvo')]; for (const e of l) { e.scrollIntoView({ block: 'center' }); await new Promise(r => setTimeout(r, 150)); } return l.length; });
+        try { await A.p.waitForFunction(() => !document.querySelector('#modo-ponto .bl-peca-alvo.carregando'), null, { timeout: 6000 }); } catch { /* conta abaixo */ }
+        vazias = await conta(A.p, '#modo-ponto .bl-peca-alvo.vazia, #modo-ponto .bl-peca-alvo.carregando');
+      }
+      const lat = largura < 600 ? await lateral(A.p) : 0;
+      if (!abriu || A.erros.length > antes || lat > 1 || vazias) ruins.push(n.id + (abriu ? '' : ' não abriu') + (lat > 1 ? ' rolagem lateral' : '') + (vazias ? ' ' + vazias + ' peça(s) vazia(s)' : '') + (A.erros.length > antes ? ' ' + A.erros[antes] : ''));
+    }
+    ok(!ruins.length, largura + ' px: os ' + VERBETES.length + ' verbetes abrem com as seções do molde, sem erro' + (largura >= 1280 ? ' e com as ' + npecas + ' peça(s) montada(s)' : ', sem rolagem lateral') + (ruins.length ? ' (' + ruins.slice(0, 4).join(' / ') + ')' : ''));
+    ok(!A.fora.length, largura + ' px: os verbetes sem pedido a terceiros');
+    await A.fecha();
+  }
+
+  // K3. a busca: por nome alternativo, com erro de uma letra e no texto
+  for (const largura of [390, 1280, 1440, 1920]) for (const tema of ['claro', 'escuro']) {
+    const A = await abre('#/trilha', { largura, tema });
+    await pronto(A.p, 'trilha');
+    const prob = [];
+    if (V0.id === 'hecate') {
+      const r = await buscaTopo(A.p, 'Hekate', largura);
+      if (!r[0] || r[0].t !== 'Hécate') prob.push('"Hekate" deu ' + (r[0] ? r[0].t : 'nada'));
+      else if (!/Deus ou ser/.test(r[0].k) || !/completo · 15 a 20 min/.test(r[0].k)) prob.push('o resultado não diz o tipo e o tamanho (' + r[0].k + ')');
+    }
+    const atena = ATLAS.nos.find(n => n.id === 'atena' && n.verbete);
+    if (atena) { const r = await buscaTopo(A.p, 'Minerva', largura); if (!r.slice(0, 3).some(x => x.t === atena.titulo)) prob.push('"Minerva" não achou Atena'); }
+    const lat = await lateral(A.p);
+    if (lat > 1) prob.push('rolagem lateral de ' + lat + ' px');
+    if (A.erros.length) prob.push(A.erros[0]);
+    ok(!prob.length, largura + ' px, ' + tema + ': a busca acha pelo outro nome' + (V0.id === 'hecate' ? ' ("Hekate" → Hécate, com tipo e tamanho)' : '') + (atena ? ' e "Minerva" → Atena' : '') + (prob.length ? ' (' + prob.join('; ') + ')' : ''));
+    if ((largura === 390 && tema === 'claro') || (largura === 1440 && tema === 'escuro')) await captura4(A.p, 'busca-' + largura + '-' + tema);
+    await A.fecha();
+  }
+  if (!ATLAS.nos.some(n => n.id === 'atena' && n.verbete)) console.log('       (Atena ainda não tem verbete: a busca por "Minerva" entra sozinha quando ela chegar)');
+  {
+    const A = await abre('#/trilha', { largura: 1440 });
+    await pronto(A.p, 'trilha');
+    // cada verbete (até 80, sorteados de forma fixa) acha pelo primeiro outro nome escrito em letras latinas, com uma letra trocada também
+    const amostra = VERBETES.filter((n, i) => VERBETES.length <= 80 || i % Math.ceil(VERBETES.length / 80) === 0);
+    const ruins = []; let n2 = 0;
+    for (const n of amostra) {
+      const nome = (n.nomes || []).find(x => normaliza(x).length >= 4 && !normaliza(n.titulo).includes(normaliza(x)));
+      if (!nome) continue;
+      n2++;
+      const r = await buscaTopo(A.p, nome, 1440);
+      if (!r.slice(0, 8).some(x => x.t === n.titulo)) ruins.push(n.id + ' por "' + nome + '"');
+      const w = normaliza(nome).split(' ')[0];
+      if (w.length >= 5) {
+        const errado = w.slice(0, 2) + w[3] + w[2] + w.slice(4);   // duas letras trocadas
+        const r2 = await buscaTopo(A.p, errado, 1440);
+        if (!r2.slice(0, 8).some(x => x.t === n.titulo)) ruins.push(n.id + ' por "' + errado + '"');
+      }
+    }
+    ok(!ruins.length, 'a busca acha ' + n2 + ' verbete(s) pelo outro nome e com duas letras trocadas' + (ruins.length ? ' (' + ruins.slice(0, 5).join(', ') + ')' : ''));
+    if (V0.id === 'hecate') {
+      const r = await buscaTopo(A.p, 'macbeth', 1440);
+      let achou = r.some(x => x.t === 'Hécate' && /no texto/.test(x.k + x.s));
+      if (!achou) try { await A.p.waitForFunction(() => [...document.querySelectorAll('#busca-res .busca-op')].some(o => /Hécate/.test(o.textContent) && /achado no texto/.test(o.textContent)), null, { timeout: 5000 }); achou = true; } catch { /* segue */ }
+      ok(achou, '"macbeth" (só no texto do verbete) acha Hécate pelo busca-texto.json, marcada "achado no texto"');
+    }
+    await A.p.fill('#busca', V0.titulo); await A.p.waitForTimeout(400);
+    await A.p.press('#busca', 'Enter');
+    ok(await prontoPonto(A.p, V0.id) && new RegExp('^#/p/' + V0.id).test(await A.p.evaluate(() => location.hash)), 'Enter no primeiro resultado abre a página do ponto');
+    ok(!A.erros.length && !A.fora.length, 'busca: sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+
+  // K4. a Estante e o Atlas com "Estudar este ponto"
+  const EST = le('aprendiz/dados/estante.json');
+  for (const largura of [390, 1280, 1440, 1920]) for (const tema of ['claro', 'escuro']) {
+    const A = await abre('#/atlas?v=estante', { largura, tema });
+    let pr = true; try { await A.p.waitForSelector('.at-est-col', { timeout: 15000 }); await A.p.waitForTimeout(400); } catch { pr = false; }
+    const e = await A.p.evaluate(() => ({ cols: document.querySelectorAll('.at-est-col').length, itens: document.querySelectorAll('.at-est-i').length, linha: (() => { const c = [...document.querySelectorAll('.at-est-col')].map(x => x.getBoundingClientRect()); return c.length > 1 && Math.abs(c[0].top - c[1].top) < 2 && c[1].left > c[0].right - 2; })(), larg: (() => { const c = [...document.querySelectorAll('.at-est-col')].map(x => x.getBoundingClientRect()); return c.length ? (Math.max(...c.map(x => x.right)) - Math.min(...c.map(x => x.left))) / innerWidth : 0; })() }));
+    const lat = await lateral(A.p);
+    const prob = [];
+    if (!pr) prob.push('não abriu');
+    if (e.cols < Math.min(2, EST.prateleiras.filter(x => x.n).length) || e.itens < Math.min(30, EST.itens.length)) prob.push(e.cols + ' prateleiras, ' + e.itens + ' itens');
+    if (largura >= 1280 && (!e.linha || e.larg < 0.6)) prob.push('no computador, as prateleiras não ficam em colunas lado a lado (' + Math.round(e.larg * 100) + '% da largura)');
+    if (lat > 1) prob.push('rolagem lateral de ' + lat + ' px');
+    if (A.erros.length) prob.push(A.erros[0]);
+    if (A.fora.length) prob.push('pedidos a terceiros');
+    ok(!prob.length, largura + ' px, ' + tema + ': a Estante abre (' + e.cols + ' prateleiras, ' + e.itens + ' itens)' + (largura >= 1280 ? ', em colunas lado a lado' : '') + (prob.length ? ' (' + prob.join('; ') + ')' : ''));
+    if ((largura === 1440 && tema === 'claro') || (largura === 390 && tema === 'escuro')) await captura4(A.p, 'estante-' + largura + '-' + tema);
+    if (largura === 1440 && tema === 'claro') {
+      await A.p.fill('.at-est-busca', normaliza(V0.titulo)); await A.p.waitForTimeout(400);
+      const ach = await A.p.evaluate(() => [...document.querySelectorAll('.at-est-i .at-est-t')].map(x => x.textContent));
+      ok(ach.some(t => t.includes(V0.titulo)), 'Estante: filtrar por nome sem acento acha ' + V0.titulo);
+      await A.p.click('.at-est-i'); 
+      ok(await prontoPonto(A.p, V0.id) && (await ladoALado(A.p)).ok, 'Estante: o item abre a página do ponto, com a Estante ao lado');
+    }
+    await A.fecha();
+  }
+  for (const largura of [390, 1440]) {
+    const A = await abre('#/atlas?no=' + V0.id, { largura });
+    let tem = true; try { await A.p.waitForSelector('.at-card-no .at-estudar', { timeout: 15000 }); } catch { tem = false; }
+    ok(tem && (await texto(A.p, '.at-card-no .at-estudar')) === 'Estudar este ponto', largura + ' px: o cartão do ponto no Atlas tem "Estudar este ponto"');
+    if (tem) { await A.p.click('.at-card-no .at-estudar'); ok(await prontoPonto(A.p, V0.id) && new RegExp('^#/p/' + V0.id).test(await A.p.evaluate(() => location.hash)), largura + ' px: "Estudar este ponto" abre #/p/' + V0.id); }
+    if (largura === 1440) await captura4(A.p, 'atlas-estudar-ponto-1440-claro');
+    ok(!A.erros.length && !A.fora.length, largura + ' px: Atlas e ponto sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+
+  // K5. Marcar como lido, Quero ver depois, nota; os cartões no Revisar com relógio falso pelos sete degraus
+  const dia0 = new Date('2026-12-08T10:00:00');
+  const CART = VB[V0.id].cartoes;
+  const A = await abre('#/p/' + V0.id, { largura: 1440, hora: dia0 });
+  await prontoPonto(A.p, V0.id);
+  await A.p.click('#modo-ponto .pt-lido-topo');
+  await A.p.waitForTimeout(400);
+  const g1 = await A.p.evaluate(id => ({ lido: APRENDIZ.guarda.lido(id), ks: Object.keys(APRENDIZ.guarda.cartoes()).filter(k => k.startsWith('p.v-' + id + '-c')) }), V0.id);
+  ok(g1.lido && g1.ks.length === CART.length, 'Marcar como lido grava a data e põe os ' + CART.length + ' cartões do verbete na revisão (' + g1.ks.length + ')');
+  if (V1) { await vaiA(A.p, '#/p/' + V1.id); await prontoPonto(A.p, V1.id); await A.p.click('#modo-ponto .pt-depois-bt'); await A.p.waitForTimeout(300); }
+  ok(!V1 || (await A.p.evaluate(() => APRENDIZ.guarda.depoisTudo())).includes(V1.id), '"Quero ver depois" guarda o ponto' + (V1 ? ' (' + V1.id + ')' : ''));
+  await vaiA(A.p, '#/p/' + V0.id); await prontoPonto(A.p, V0.id);
+  const b1 = await A.p.evaluate(() => { const b = document.querySelector('#modo-ponto .bl[data-bloco] .nota-bt'); return b ? b.closest('.bl').getAttribute('data-bloco') : null; });
+  const NOTA = 'Uma nota minha neste ponto, para levar no arquivo.';
+  if (b1) {
+    await A.p.click('#modo-ponto .bl[data-bloco="' + b1 + '"] .nota-bt');
+    await A.p.fill('#modo-ponto .bl[data-bloco="' + b1 + '"] textarea', NOTA);
+    await A.p.click('#modo-ponto .bl[data-bloco="' + b1 + '"] .campo-pe .bt');
+    await A.p.waitForTimeout(300);
+  }
+  ok(b1 && (await A.p.evaluate(id => APRENDIZ.guarda.notas({ p: id }).map(n => n.texto), V0.id)).includes(NOTA), 'uma nota no bloco ' + b1 + ' fica guardada com o ponto');
+  let resp = 0;
+  const dias = [1, 4, 11, 21, 32, 92, 272, 637];
+  for (const d of dias) {
+    await A.p.clock.setFixedTime(new Date(dia0.getTime() + d * 86400000));
+    await A.p.goto('about:blank');
+    await A.p.goto(APP + '/#/revisar');
+    await pronto(A.p, 'revisar');
+    if (d === 1) await captura4(A.p, 'revisar-cartao-verbete-1440-claro');
+    for (let n = 0; n < 30; n++) {
+      if (!(await A.p.$('.rv-cartao'))) break;
+      if (await A.p.$('.rv-cartao .rv-virar')) { await A.p.click('.rv-cartao .rv-virar'); await A.p.waitForTimeout(80); }
+      const bt = await A.p.$('.rv-cartao .rv-tres .bt.pri') || await A.p.$('.rv-cartao .rv-bts .bt.pri');
+      if (!bt) break;
+      await bt.click(); resp++;
+      await A.p.waitForTimeout(80);
+    }
+  }
+  const cs = await guarda(A.p, 'cartoes');
+  const graus = CART.map(k => cs['p.' + k.id] && cs['p.' + k.id].d);
+  ok(graus.length && graus.every(g => g === 6), 'com o relógio falso, depois de 7 "Lembrei", os cartões do verbete chegam ao último degrau (' + graus.join(',') + '; ' + resp + ' respostas)');
+  // Caderno › Pontos
+  await vaiA(A.p, '#/caderno?s=pontos');
+  await pronto(A.p, 'caderno');
+  const cad = await texto(A.p, '#modo-caderno');
+  ok(cad.includes(V0.titulo) && /Lido em/.test(cad) && (!V1 || (/Quero ver depois/.test(cad) && cad.includes(V1.titulo))) && cad.includes(NOTA), 'Caderno › Pontos: o lido com a data, o "quero ver depois" e a nota do ponto');
+  await captura4(A.p, 'caderno-pontos-1440-claro');
+  // exportar, apagar e importar com os pontos
+  await vaiA(A.p, '#/caderno?s=guardar');
+  await pronto(A.p, 'caderno');
+  const [dl] = await Promise.all([A.p.waitForEvent('download'), A.p.click('text=Exportar (arquivo)')]);
+  const arq = path.join(TMP, 'caderno-pontos.json');
+  await dl.saveAs(arq);
+  const exp = JSON.parse(readFileSync(arq, 'utf8'));
+  ok(exp.estado && exp.estado.pontos && exp.estado.pontos[V0.id] && exp.estado.pontos[V0.id].lido_em && (!V1 || (exp.estado.depois || []).includes(V1.id)) && Object.keys(exp.estado.cartoes || {}).some(k => k.startsWith('p.v-' + V0.id)) && exp.notas.notas.some(n => n.p === V0.id && n.texto === NOTA), 'o arquivo exportado leva os pontos lidos, o "quero ver depois", os cartões do verbete e as notas do ponto');
+  await A.p.click('text=Apagar tudo deste aparelho');
+  await A.p.click('text=Toque de novo para apagar');
+  await A.p.waitForTimeout(300);
+  ok(!(await guarda(A.p, 'lido', V0.id)) && !(await guarda(A.p, 'notas', { p: true })).length, 'apagar tudo leva os pontos e as notas deles');
+  await A.p.setInputFiles('#cd-arquivo', arq);
+  await A.p.click('text=Juntar com o que está aqui');
+  await A.p.waitForTimeout(400);
+  ok(!!(await guarda(A.p, 'lido', V0.id)) && (!V1 || (await guarda(A.p, 'depoisTudo')).includes(V1.id)) && (await guarda(A.p, 'notas', { p: V0.id })).some(n => n.texto === NOTA) && Object.keys(await guarda(A.p, 'cartoes')).filter(k => k.startsWith('p.v-' + V0.id)).length === CART.length, 'importar (juntar) devolve o ponto lido, o "quero ver depois", a nota e os cartões');
+  ok(!A.erros.length && !A.fora.length, 'ler, revisar, Caderno e importar: sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+  await A.fecha();
+  // o Caderno › Pontos e o Revisar com um ponto lido em todas as larguras
+  const est4 = JSON.stringify({ v: 1, inicio: '2026-11-01', ui: {}, feitas: {}, cartoes: Object.fromEntries(CART.map(c => ['p.' + c.id, { d: 0, prox: '2026-12-09', erros: 0, ult: null }])), casa: {}, ultimo: null, sessoes: [], pontos: { [V0.id]: { lido_em: '2026-12-08T10:00:00', secoes: [] } }, depois: V1 ? [V1.id] : [] });
+  for (const largura of [390, 1280, 1440, 1920]) for (const tema of ['claro', 'escuro']) {
+    const ruins = [];
+    for (const [rota, modo] of [['#/caderno?s=pontos', 'caderno'], ['#/revisar', 'revisar']]) {
+      const B = await abre(rota, { largura, tema, estado: est4, hora: new Date('2026-12-09T10:00:00') });
+      const pr = await pronto(B.p, modo);
+      const t = await texto(B.p, '#modo-' + modo);
+      const lat = await lateral(B.p);
+      if (!pr || !t.includes(V0.titulo)) ruins.push(modo + ' sem ' + V0.titulo);
+      if (lat > 1) ruins.push(modo + ': rolagem lateral de ' + lat + ' px');
+      if (B.erros.length) ruins.push(modo + ': ' + B.erros[0]);
+      if (B.fora.length) ruins.push(modo + ': pedidos a terceiros');
+      if (largura === 390 && tema === 'escuro') await captura4(B.p, modo + '-pontos-390-escuro');
+      await B.fecha();
+    }
+    ok(!ruins.length, largura + ' px, ' + tema + ': Caderno › Pontos e o Revisar com o cartão do verbete' + (ruins.length ? ' (' + ruins.join('; ') + ')' : ''));
+  }
+});
+
+// =====================================================================================================================
+if (faz('verbetes')) await seguro('verbetes-offline', async () => {
+  secao('K. (cont.) Sem internet: o verbete aberto fica guardado; o nunca aberto mostra o resumo');
+  const V0b = VERBETES.find(n => n.id === 'hecate') || VERBETES[0];
+  const V1b = VERBETES.find(n => n.id === 'demeter' && n !== V0b) || VERBETES.find(n => n !== V0b);
+  if (!V0b) return;
+  const s3 = await inicia({ porta: 0 });
+  const BASE3 = 'http://aprendiz.localhost:' + s3.porta, MOCH3 = 'http://localhost:' + s3.porta;
+  for (const [nome, base, caminho, largura] of [['aprendiz.localhost', BASE3, '/', 390], ['mochilao/aprendiz', MOCH3, '/aprendiz', 1440]]) {
+    const A = await abre('#/trilha', { largura, sw: true, base, caminho, semRede: true });
+    await pronto(A.p, 'trilha');
+    await A.p.evaluate(async () => { await navigator.serviceWorker.ready; });
+    await A.p.reload();
+    await pronto(A.p, 'trilha');
+    ok(await A.p.evaluate(() => !!navigator.serviceWorker.controller), nome + ': a página fica sob o service worker');
+    // abre o ponto com rede: o verbete vai para o cache próprio
+    await vaiA(A.p, '#/p/' + V0b.id);
+    await prontoPonto(A.p, V0b.id);
+    let guardou = false;
+    try { await A.p.waitForFunction(async id => { const c = await caches.open('aprendiz-verbetes'); return (await c.keys()).some(q => new URL(q.url).pathname.endsWith('/dados/v/' + id + '.json')); }, V0b.id, { timeout: 8000, polling: 300 }); guardou = true; } catch { /* conta abaixo */ }
+    const ks = await A.p.evaluate(() => caches.keys());
+    ok(guardou && ks.includes('aprendiz-casca-v4') && ks.includes('aprendiz-verbetes'), nome + ': casca v4, e o verbete aberto guardado no cache aprendiz-verbetes');
+    ok(!!(await guarda(A.p, 'ponto', V0b.id)), nome + ': abrir o ponto o registra no aparelho (entra em "os pontos que abri")');
+    // "Guardar a trilha inteira e os pontos que abri", pelo botão (no celular, pelo menu Mais)
+    await vaiA(A.p, '#/trilha'); await pronto(A.p, 'trilha');
+    if (largura >= 900) await A.p.click('#bt-guardar');
+    else { await A.p.click('#bt-mais'); await A.p.click('.sob-item:has-text("Ler sem internet")'); }
+    const btG = A.p.locator('button:has-text("Guardar a trilha inteira")');
+    await btG.waitFor({ timeout: 8000 });
+    const rotG = await btG.textContent();
+    ok(/e os pontos que abri/.test(rotG), nome + ': o botão diz "' + rotG.trim() + '"');
+    await btG.click();
+    let fim = '';
+    try { await A.p.waitForFunction(() => [...document.querySelectorAll('[role="status"]')].some(e => /^(Guardado|Não deu)/.test(e.textContent)), null, { timeout: 120000 }); } catch { /* conta abaixo */ }
+    fim = await A.p.evaluate(() => ([...document.querySelectorAll('[role="status"]')].find(e => /^(Guardado|Não deu)/.test(e.textContent)) || {}).textContent || '');
+    ok(/^Guardado/.test(fim), nome + ': ' + (fim || 'sem resposta do service worker'));
+    const cx = await A.p.evaluate(async () => {
+      const v = await caches.open('aprendiz-verbetes'), vs = (await v.keys()).map(q => new URL(q.url).pathname.replace(/.*\/dados\/v\//, '').replace('.json', ''));
+      const im = await caches.open('aprendiz-img'), is = (await im.keys()).map(q => new URL(q.url).pathname);
+      const d = await caches.open('aprendiz-dados'), ds = (await d.keys()).map(q => new URL(q.url).pathname);
+      return { vs, is, est: ds.some(p => p.endsWith('/dados/estante.json')), unidades: ds.filter(p => /\/dados\/u\/u\d\d-/.test(p)).length };
+    });
+    const fotos0 = (VB[V0b.id].midias.imagens || []).map(i => i.arquivo + '-640.webp');
+    const so1 = V1b ? (VB[V1b.id].midias.imagens || []).filter(i => !(VB[V0b.id].midias.imagens || []).some(j => j.id === i.id) && !(MIDIAS.imagens.find(m => m.id === i.id) || {}).pedido_por?.length).map(i => i.arquivo + '-640.webp') : [];
+    ok(cx.vs.includes(V0b.id) && (!V1b || !cx.vs.includes(V1b.id)) && cx.est && cx.unidades === UNIDADES.length, nome + ': guardou o verbete aberto (e não os outros), a Estante e as ' + UNIDADES.length + ' unidades (verbetes: ' + cx.vs.join(', ') + ')');
+    ok(fotos0.every(f => cx.is.some(p => p.endsWith('/' + f))) && so1.every(f => !cx.is.some(p => p.endsWith('/' + f))), nome + ': guardou as fotos do verbete aberto (' + fotos0.length + ') e não as de verbetes nunca abertos' + (so1.length ? ' (' + so1.length + ')' : ''));
+    // sem rede
+    await A.ctx.setOffline(true);
+    await A.p.goto(base + caminho + '#/p/' + V0b.id);
+    const ab = await prontoPonto(A.p, V0b.id);
+    const t0 = await texto(A.p, '#modo-ponto');
+    ok(ab && await conta(A.p, '#modo-ponto .pt-sec') === VB[V0b.id].secoes.length && !/abre com internet/.test(t0), nome + ', sem rede: o verbete aberto antes abre inteiro (' + VB[V0b.id].secoes.length + ' seções)');
+    if (largura === 390) await captura4(A.p, 'sem-internet-' + V0b.id + '-390-claro');
+    if (V1b) {
+      await vaiA(A.p, '#/p/' + V1b.id);
+      try { await A.p.waitForFunction(() => /abre com internet/.test((document.getElementById('modo-ponto') || {}).textContent || ''), null, { timeout: 12000 }); } catch { /* conta abaixo */ }
+      const t1 = await texto(A.p, '#modo-ponto');
+      const n1 = ATLAS.nos.find(n => n.id === V1b.id);
+      ok(/abre com internet/.test(t1) && t1.includes(n1.titulo) && t1.includes(n1.resumo.slice(0, 40)), nome + ', sem rede: ' + V1b.id + ' (nunca aberto) mostra o resumo do atlas e "o resto abre com internet"');
+      if (largura === 390) await captura4(A.p, 'sem-internet-' + V1b.id + '-nunca-aberto-390-claro');
+    }
+    await A.p.goto(base + caminho + '#/atlas?v=estante');
+    let est = true; try { await A.p.waitForSelector('.at-est-i', { timeout: 15000 }); } catch { est = false; }
+    ok(est, nome + ', sem rede: a Estante abre (estante.json guardado)');
+    ok(!A.erros.length && !A.fora.length, nome + ': sem erro (fora as letras do Google, que sem rede não vêm) e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+  await s3.fecha();
+});
+
 await nav.close();
 await srv.fecha();
-console.log('\n' + (oks + falhas) + ' checagens: ' + oks + ' ok, ' + falhas + ' falha(s).' + (CAPTURAS ? ' ' + nCap + ' capturas em docs/aprendiz/capturas/v3/.' : ''));
+console.log('\n' + (oks + falhas) + ' checagens: ' + oks + ' ok, ' + falhas + ' falha(s).' + (CAPTURAS ? ' ' + nCap + ' capturas em docs/aprendiz/capturas/v3/ e ' + nCap4 + ' em v4/.' : ''));
 if (falhas) { console.log('\nFalhas:\n- ' + lista.join('\n- ')); process.exit(1); }
 console.log('TUDO OK');

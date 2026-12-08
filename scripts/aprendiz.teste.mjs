@@ -567,7 +567,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   // os CSS da volta 3 ligados na casca, no banco de prova e no service worker; a VERSAO do service worker
   const cssV3 = ['d5', 'd6', 'b3'];
   const faltaCss3 = cssV3.filter(c => !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(htmlCasca) || !new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(bancoTxt) || !swTxt.includes("R + 'css/" + c + ".css'"));
-  ok(faltaCss3.length === 0 && /css\/d4\.css[\s\S]*css\/d5\.css[\s\S]*css\/d6\.css[\s\S]*css\/b3\.css/.test(htmlCasca) && /var VERSAO = 'v3'/.test(swTxt), 'css/d5.css, d6.css e b3.css ligados na casca (depois de d4.css), no banco de prova e na casca do service worker, com a VERSAO v3' + (faltaCss3.length ? ': faltam ' + faltaCss3.join(', ') : ''));
+  ok(faltaCss3.length === 0 && /css\/d4\.css[\s\S]*css\/d5\.css[\s\S]*css\/d6\.css[\s\S]*css\/b3\.css/.test(htmlCasca) && +((swTxt.match(/var VERSAO = 'v(\d+)'/) || [])[1] || 0) >= 3, 'css/d5.css, d6.css e b3.css ligados na casca (depois de d4.css), no banco de prova e na casca do service worker, com a VERSAO v3 ou mais nova' + (faltaCss3.length ? ': faltam ' + faltaCss3.join(', ') : ''));
 
   // a casca da volta 3: o jl e a lista das sete na U34, Caderno › As lentes, os dois brinquedos
   const tBr = await le('aprendiz/modos/brincar.js');
@@ -1041,6 +1041,27 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   const faltam = []; for (const p of fixos) if (!(await existe(p))) faltam.push(p);
   ok(fixos.length >= 15 && faltam.length === 0, 'todo arquivo fixo da casca do service worker existe (' + fixos.length + (faltam.length ? '; faltam ' + faltam.join(', ') : '') + ')');
   ok(/var VERSAO = 'v\d+'/.test(sw) && /aprendiz-casca-/.test(sw) && /'aprendiz-dados'/.test(sw) && /'aprendiz-img'/.test(sw) && !/status === 404/.test(sw) && /tipo === 'guardar'/.test(sw), 'service worker: VERSAO, três caches (casca, dados, imagens), "guardar" e 404 tratado como erro comum');
+  // volta 4: o cache dos verbetes, o modo ponto, as 4 peças, os CSS novos, a Estante e a busca no texto; "Guardar" leva só os pontos abertos
+  {
+    const probSw = [];
+    if (!/var VERSAO = 'v4'/.test(sw)) probSw.push("VERSAO 'v4'");
+    if (!/var VERBETES = 'aprendiz-verbetes'/.test(sw) || !/function ehVerbete\(p\) \{ return p\.indexOf\(R \+ 'dados\/v\/'\) === 0; \}/.test(sw)) probSw.push('cache aprendiz-verbetes para dados/v/');
+    if (!/ehVerbete\(p\) \? VERBETES : DADOS/.test(sw)) probSw.push('o verbete vai para o cache próprio (rede primeiro, cópia sem rede)');
+    if (!/caches\.delete\(VERBETES\)/.test(sw)) probSw.push('"esquece" apaga os verbetes também');
+    if (!lista('MODOS').includes('ponto')) probSw.push('ponto em MODOS');
+    for (const pc of ['cinco-cenas', 'quem-e-quem', 'uma-linha-por-povo', 'linha-do-episodio']) if (!lista('PECAS').includes(pc)) probSw.push(pc + ' em PECAS');
+    const htmlC = await le('aprendiz.html'), banco = await le('aprendiz/pecas/teste.html');
+    for (const c of ['c4', 'd7', 'b4']) {
+      if (!sw.includes("R + 'css/" + c + ".css'")) probSw.push('css/' + c + '.css na casca do service worker');
+      if (!new RegExp('href="/aprendiz/css/' + c + '\\.css"').test(htmlC)) probSw.push('css/' + c + '.css na casca');
+    }
+    if (!/css\/b3\.css[\s\S]*css\/c4\.css[\s\S]*css\/d7\.css[\s\S]*css\/b4\.css/.test(htmlC)) probSw.push('na casca, a ordem b3, c4, d7, b4');
+    if (!/href="\/aprendiz\/css\/d7\.css"/.test(banco) || !/pecas\/teste\/banco5\.js/.test(banco)) probSw.push('d7.css e banco5.js no banco de prova');
+    for (const d of ['estante', 'busca-texto']) if (!sw.includes("R + 'dados/" + d + ".json'")) probSw.push('dados/' + d + '.json em DADOS_FIXOS');
+    if (!/pedido_por_verbete/.test(sw) || !/RE_VERBETE/.test(sw)) probSw.push('"guardar" leva só as fotos dos verbetes da lista');
+    if (!/dados\/v\/' \+ id \+ '\.json/.test(app) || !/e os pontos que abri/.test(app)) probSw.push('a página manda os pontos abertos para guardar ("e os pontos que abri")');
+    ok(probSw.length === 0, 'service worker v4: cache dos verbetes (rede primeiro, cópia sem rede), o modo ponto, as 4 peças, c4/d7/b4, a Estante e a busca no texto; "Guardar" leva só os pontos abertos e as fotos deles' + (probSw.length ? ': ' + probSw.join('; ') : ''));
+  }
   ok(/register\('\/aprendiz\/sw\.js', \{ scope: ehApp\(\) \? '\/' : '\/aprendiz' \}\)/.test(app) && /tipo: 'guardar'/.test(app), 'a página registra /aprendiz/sw.js com escopo "/" no endereço do app e "/aprendiz" fora dele, e pede para guardar a trilha');
 }
 console.log(falhas ? `\n${falhas} FALHA(S)` : '\nTUDO OK'); process.exit(falhas ? 1 : 0);
