@@ -63,6 +63,32 @@
   }
 
   // ---------- seções ----------
+  /** de onde é a nota: a seção do verbete ou a sessão da unidade, com o link para lá (nunca o código interno do trecho) */
+  function ondeNota(n) {
+    var span = h('span', { class: 'cd-onde' });
+    try {
+      if (n.p && n.bloco === 'geral') { span.textContent = ' · sobre o ponto inteiro'; return span; }
+      var nome = n.p ? ((noDe(n.p) || {}).verbete ? 'v/' + n.p : null) : (n.u && resumoU(n.u) ? 'u/' + n.u : null);
+      if (!nome || !n.bloco) return span;
+      A.dados(nome).then(function (d) {
+        try {
+          var ls = (d && (n.p ? d.secoes : d.sessoes)) || [];
+          ls.forEach(function (s, i) {
+            if (span.firstChild || !s) return;
+            (s.blocos || []).forEach(function (b, j) {
+              if (span.firstChild || !b) return;
+              var chave = b.id && /^[a-z0-9][a-z0-9-]*$/.test(b.id) ? b.id : s.id + '-' + (j + 1);
+              if (chave !== n.bloco) return;
+              var href = n.p ? '#/p/' + n.p + '/' + s.id : '#/u/' + n.u + '/' + s.id;
+              span.appendChild(document.createTextNode(n.p ? ' · em ' : ' · na sessão ' + (i + 1) + ', '));
+              span.appendChild(h('a', { href: href, 'data-ir': href }, txt(s.titulo)));
+            });
+          });
+        } catch (e) { /* fica sem o lugar */ }
+      }, function () { /* sem rede: fica sem o lugar */ });
+    } catch (e) { /* segue */ }
+    return span;
+  }
   /** uma lista de notas (de uma unidade ou de um ponto), cada uma com editar e apagar */
   function listaNotas(ns) {
     var g = G();
@@ -73,7 +99,7 @@
       function ver() {
         U.limpa(li);
         li.appendChild(h('p', { class: 'cd-txt' }, n.texto));
-        li.appendChild(h('p', { class: 'pequeno fraco' }, dataBR(n.em) + ' · trecho ' + n.bloco + ' · ',
+        li.appendChild(h('p', { class: 'pequeno fraco' }, dataBR(n.em), ondeNota(n), ' · ',
           h('button', { type: 'button', class: 'link-bt', onclick: editar }, 'editar'), ' · ',
           h('button', { type: 'button', class: 'link-bt', onclick: function () { g.apagaNota(n.id); desenha(); } }, 'apagar')));
       }

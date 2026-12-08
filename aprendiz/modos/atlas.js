@@ -833,7 +833,7 @@
   }
   function itemEstante(i, ld, regioes) {
     var m = h('span', { class: 'at-est-m' });
-    if (i.vb) m.appendChild(h('span', { class: 'selo', text: i.vb === 'completo' ? 'página' : 'página curta' }));
+    if (i.vb) m.appendChild(h('span', { class: 'selo', text: i.vb === 'completo' ? 'página completa' : 'página curta' }));
     if (ld.lidos[i.id]) m.appendChild(h('span', { class: 'selo at-est-lido', text: 'lido ✓' }));
     else if (ld.depois[i.id]) m.appendChild(h('span', { class: 'selo leitura', text: 'depois' }));
     var onde = regioes[i.r] || '';

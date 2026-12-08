@@ -1028,6 +1028,149 @@ if (faz('verbetes')) await seguro('verbetes', async () => {
 });
 
 // =====================================================================================================================
+// A revisão da experiência (entrar por um nome, ler, voltar): cada conserto tem a sua checagem aqui
+if (faz('verbetes')) await seguro('verbetes-revisao', async () => {
+  secao('K. (cont.) Revisão: a coluna do texto, as ligações, os cartões, o Voltar, o Caderno e a Estante');
+  if (!V0 || !VB[V0.id]) return;
+  const v0 = VB[V0.id];
+  // 1. a coluna do texto não fica espremida: o índice só vai para a esquerda quando sobra lugar, e a margem fica abaixo
+  //    da fita das seções (antes, em 1.280 e 1.440, o texto tinha 420 px e o "Onde e quando" sumia atrás da fita)
+  for (const [largura, tema] of [[1280, 'claro'], [1440, 'escuro'], [1920, 'claro'], [1920, 'escuro']]) {
+    const A = await abre('#/p/' + V0.id + '/' + v0.secoes[Math.min(2, v0.secoes.length - 1)].id, { largura, tema });
+    await prontoPonto(A.p, V0.id);
+    await A.p.waitForTimeout(1600);
+    const m = await A.p.evaluate(() => {
+      const r = s => { const e = document.querySelector('#modo-ponto ' + s); return e ? e.getBoundingClientRect() : null; };
+      const tx = r('.pt-texto'), ind = r('.pt-indice'), mg = r('.pt-margem');
+      const mg1 = document.querySelector('#modo-ponto .pt-margem > *');
+      return { texto: Math.round(tx.width), esquerda: !!ind && ind.right <= tx.left + 1, fita: !!ind && ind.right > tx.left + 1 && ind.width > tx.width,
+        indBaixo: ind ? Math.round(ind.bottom) : 0, mgTopo: mg1 ? Math.round(mg1.getBoundingClientRect().top) : 9999, mgVisivel: !!mg && mg.width > 100 };
+    });
+    const prob = [];
+    if (m.texto < 520) prob.push('texto com ' + m.texto + ' px');
+    if (largura >= 1920 && !m.esquerda) prob.push('em 1.920 o índice devia ficar à esquerda');
+    if (m.fita && m.mgVisivel && m.mgTopo < m.indBaixo) prob.push('a margem começa atrás da fita das seções (' + m.mgTopo + ' < ' + m.indBaixo + ')');
+    ok(!prob.length && !A.erros.length, largura + ' px, ' + tema + ': a coluna do texto do ponto tem ' + m.texto + ' px, ' + (m.esquerda ? 'índice à esquerda' : 'índice na fita de cima') + ', a margem à vista' + (prob.length ? ' (' + prob.join('; ') + ')' : '') + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+  // 2. ligações: a seta fica na linha do nome; no meio do texto, uma embaixo da outra (não em duas colunas espremidas);
+  //    3. o quadro "Cartões deste ponto" com o texto afastado da borda; 4. a setinha do "De onde vem" no canto
+  for (const [largura, tema] of [[390, 'claro'], [1440, 'escuro']]) {
+    const A = await abre('#/p/' + V0.id, { largura, tema });
+    await prontoPonto(A.p, V0.id);
+    const m = await A.p.evaluate(() => {
+      const setas = [...document.querySelectorAll('#modo-ponto .pt-cx-o')].map(o => {
+        const a = o.querySelector('.at-seta'), b = a && a.nextElementSibling;
+        if (!a || !b) return 0;
+        const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+        return Math.round((ra.top + ra.bottom) / 2 - rb.top);
+      });
+      const tx = document.querySelector('#modo-ponto .pt-texto').getBoundingClientRect().width;
+      const fios = [...document.querySelectorAll('#modo-ponto .pt-texto .bl-fios .pt-cx')].map(e => Math.round(e.getBoundingClientRect().width));
+      const c = document.querySelector('#modo-ponto .pt-cartoes'), c1 = c && c.querySelector('h2');
+      const sm = document.querySelector('#modo-ponto .pt-de-onde > summary');
+      return { setas, tx: Math.round(tx), fios, cart: c && c1 ? Math.round(c1.getBoundingClientRect().left - c.getBoundingClientRect().left) : 99,
+        seta: sm ? getComputedStyle(sm, '::after').position : 'absolute' };
+    });
+    const ruins = m.setas.filter(d => d < -4 || d > 30);
+    ok(!ruins.length, largura + ' px, ' + tema + ': nas ' + m.setas.length + ' ligações a seta fica na linha do nome do ponto' + (ruins.length ? ' (' + ruins.length + ' com a seta numa linha sozinha)' : ''));
+    ok(m.fios.every(w => w >= m.tx * 0.9), largura + ' px, ' + tema + ': as ligações no meio do texto (' + m.fios.length + ') ocupam a coluna inteira' + (m.fios.length ? ' (' + m.fios.join(', ') + ' de ' + m.tx + ' px)' : ''));
+    ok(m.cart >= 12, largura + ' px, ' + tema + ': o quadro dos cartões afasta o texto da borda (' + m.cart + ' px)');
+    ok(m.seta === 'absolute', largura + ' px, ' + tema + ': a setinha do "De onde vem" fica no canto, não numa linha sozinha');
+    await A.fecha();
+  }
+  // 4b. no celular, "Seções ▾" abre a folha com as seções numa lista de cima para baixo, todas à vista; tocar leva à seção
+  for (const tema of ['claro', 'escuro']) {
+    const A = await abre('#/p/' + V0.id, { largura: 390, tema });
+    await prontoPonto(A.p, V0.id);
+    await A.p.tap('#modo-ponto .pt-bt-s');
+    await A.p.waitForTimeout(400);
+    const m = await A.p.evaluate(() => {
+      const ls = [...document.querySelectorAll('.sobretela .pt-ind-a')].map(a => a.getBoundingClientRect());
+      return { n: ls.length, dentro: ls.every(r => r.left >= 0 && r.right <= innerWidth && r.bottom <= innerHeight + 1), coluna: ls.every((r, i) => !i || r.top >= ls[i - 1].bottom - 1) };
+    });
+    let foi = false;
+    if (m.n > 1) {
+      await A.p.tap('.sobretela .pt-ind-a >> nth=1');
+      foi = await A.p.waitForFunction(s2 => location.hash.endsWith('/' + s2) && !document.querySelector('.sobretela'), v0.secoes[1].id, { timeout: 4000 }).then(() => true, () => false);
+    }
+    ok(m.n === v0.secoes.length && m.dentro && m.coluna && (m.n < 2 || foi) && !A.erros.length, '390 px, ' + tema + ': "Seções ▾" mostra as ' + m.n + ' seções numa lista, todas à vista, e tocar leva à seção' + (m.dentro ? '' : ' (alguma cortada)') + (m.coluna ? '' : ' (não estão uma embaixo da outra)') + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+  // 5. o Voltar de outro ponto devolve ao mesmo lugar da página; um link novo abre no começo
+  for (const [largura, tema] of [[390, 'escuro'], [1440, 'claro'], [1920, 'escuro']]) {
+    const A = await abre('#/p/' + V0.id, { largura, tema });
+    await prontoPonto(A.p, V0.id);
+    await A.p.waitForTimeout(800);
+    const alvo = await A.p.evaluate(() => {
+      const l = document.querySelector('#pt-daqui a.pt-ponto-b');
+      if (!l) return null;
+      l.scrollIntoView({ block: 'center' });
+      return l.getAttribute('href');
+    });
+    if (!alvo) { ok(true, largura + ' px: Voltar (sem ligação aberta no "Daqui para onde", nada a conferir)'); await A.fecha(); continue; }
+    await A.p.waitForTimeout(700);
+    const antes = await A.p.evaluate(() => Math.round(document.querySelector('#pt-daqui').getBoundingClientRect().top));
+    await A.p.evaluate(() => document.querySelector('#pt-daqui a.pt-ponto-b').click());
+    const outro = alvo.replace(/^#\/p\//, '');
+    await prontoPonto(A.p, outro);
+    await A.p.goBack();
+    await prontoPonto(A.p, V0.id);
+    await A.p.waitForTimeout(2300);
+    const depois = await A.p.evaluate(() => { const d = document.querySelector('#pt-daqui'); return d ? Math.round(d.getBoundingClientRect().top) : 99999; });
+    ok(Math.abs(depois - antes) <= 40, largura + ' px, ' + tema + ': de ' + V0.titulo + ' a outro ponto pelo "Daqui para onde" e Voltar: a página volta ao mesmo lugar (' + antes + ' → ' + depois + ' px)');
+    // de lá, um link novo para o mesmo ponto abre no começo, não na posição guardada
+    await A.p.evaluate(o => APRENDIZ.ir({ modo: 'p', partes: [o], q: {} }), outro);
+    await prontoPonto(A.p, outro);
+    await A.p.evaluate(i => APRENDIZ.ir({ modo: 'p', partes: [i], q: {} }), V0.id);
+    await prontoPonto(A.p, V0.id);
+    await A.p.waitForTimeout(500);
+    const topo = await A.p.evaluate(() => { const h1 = document.querySelector('#modo-ponto h1'); const r = h1.getBoundingClientRect(); return r.top > 0 && r.bottom < innerHeight; });
+    ok(topo && !A.erros.length, largura + ' px, ' + tema + ': aberto por um link novo, o ponto começa no topo' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+  // 6. o Caderno diz onde está a nota (a seção do verbete, a sessão da unidade), nunca o código interno do trecho
+  {
+    const s0 = v0.secoes[0], b0 = (s0.blocos || []).find(b => b && b.t === 'texto') || s0.blocos[0];
+    const chaveV = b0.id && /^[a-z0-9][a-z0-9-]*$/.test(b0.id) ? b0.id : s0.id + '-' + (s0.blocos.indexOf(b0) + 1);
+    const u0 = UNIDADES[0], du = le('aprendiz/dados/u/' + u0.id + '.json'), su = du.sessoes[0], bu = su.blocos.findIndex(b => b && b.t === 'texto');
+    const chaveU = su.blocos[bu].id && /^[a-z0-9][a-z0-9-]*$/.test(su.blocos[bu].id) ? su.blocos[bu].id : su.id + '-' + (bu + 1);
+    for (const [largura, tema] of [[390, 'claro'], [1440, 'escuro']]) {
+      const A = await abre('#/trilha', { largura, tema });
+      await pronto(A.p, 'trilha');
+      await A.p.evaluate(([p, cv, u, cu]) => {
+        APRENDIZ.guarda.nota({ p, bloco: cv, texto: 'Nota no primeiro trecho.' });
+        APRENDIZ.guarda.nota({ p, bloco: 'geral', texto: 'Nota sobre o ponto inteiro.' });
+        APRENDIZ.guarda.nota({ u, bloco: cu, texto: 'Nota numa unidade.' });
+      }, [V0.id, chaveV, u0.id, chaveU]);
+      await vaiA(A.p, '#/caderno?s=pontos');
+      await pronto(A.p, 'caderno');
+      const achouV = await esperaTexto(A.p, '#modo-caderno', new RegExp('em ' + s0.titulo.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+      const tV = await texto(A.p, '#modo-caderno');
+      const linkV = await A.p.evaluate(h => !!document.querySelector('#modo-caderno a[href="' + h + '"]'), '#/p/' + V0.id + '/' + s0.id);
+      await vaiA(A.p, '#/caderno?s=notas');
+      await pronto(A.p, 'caderno');
+      const achouU = await esperaTexto(A.p, '#modo-caderno', /na sessão 1, /);
+      const tU = await texto(A.p, '#modo-caderno');
+      const jargao = /trecho [a-z0-9]+-?\d|trecho geral|trecho b\d/i;
+      ok(achouV && linkV && /sobre o ponto inteiro/.test(tV) && achouU && !jargao.test(tV) && !jargao.test(tU) && !A.erros.length,
+        largura + ' px, ' + tema + ': o Caderno diz "em ' + s0.titulo + '" (com o link), "sobre o ponto inteiro" e "na sessão 1, …", sem o código do trecho' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+      await A.fecha();
+    }
+  }
+  // 7. a Estante e o "Daqui para onde" chamam o verbete completo de "página completa", como o filtro e a contagem
+  {
+    const A = await abre('#/atlas?v=estante', { largura: 1440 });
+    await pronto(A.p, 'atlas');
+    await A.p.waitForTimeout(500);
+    const selos = await A.p.evaluate(() => [...document.querySelectorAll('.at-est-m .selo')].map(e => e.textContent.trim()));
+    const completos = VERBETES.filter(n => n.verbete === 'completo').length;
+    ok(!selos.includes('página') && (!completos || selos.includes('página completa')), 'a Estante marca o verbete completo como "página completa" (' + selos.filter(t => t === 'página completa').length + ' à vista)');
+    await A.fecha();
+  }
+});
+
+// =====================================================================================================================
 if (faz('verbetes')) await seguro('verbetes-offline', async () => {
   secao('K. (cont.) Sem internet: o verbete aberto fica guardado; o nunca aberto mostra o resumo');
   const V0b = VERBETES.find(n => n.id === 'hecate') || VERBETES[0];

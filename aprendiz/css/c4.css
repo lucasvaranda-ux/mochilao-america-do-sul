@@ -3,7 +3,9 @@
    Os blocos do verbete usam as classes das unidades (css/b.css): aqui só a moldura da página. */
 
 /* ---------- a página do ponto ---------- */
-.pt { container-type: inline-size; container-name: ponto; min-width: 0; }
+.pt { container-type: inline-size; container-name: ponto; min-width: 0; --pt-sob: calc(var(--topo) + 52px); }
+/* --pt-sob: onde acaba o que está preso no alto (a barra do app e a do ponto); no painel ao lado, só a do ponto */
+@media (min-width: 1100px) { html.com-painel .pt { --pt-sob: 52px; } }
 .pt-cab { padding-bottom: 16px; }
 .pt-cab h1 { overflow-wrap: anywhere; }
 .pt-nomes { margin: -2px 0 8px; font-size: 15px; line-height: 1.45; color: var(--tinta); overflow-wrap: anywhere; }
@@ -26,7 +28,7 @@
 .pt-margem .pt-mg-mapa { max-width: 520px; }
 
 /* índice: no celular, uma fita que corre de lado, presa logo abaixo da barra do topo */
-.pt-indice { position: sticky; top: calc(var(--topo) + 52px); z-index: 6; margin: 0 calc(-1 * var(--gut)); padding: 8px var(--gut); background: var(--vidro);
+.pt-indice { position: sticky; top: var(--pt-sob); z-index: 6; margin: 0 calc(-1 * var(--gut)); padding: 8px var(--gut); background: var(--vidro);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); overflow-x: auto; scrollbar-width: none; }
 .pt-indice::-webkit-scrollbar { display: none; }
 .pt-ind-k { display: none; }
@@ -39,7 +41,6 @@
 .pt-ind-n { display: inline-grid; place-items: center; min-width: 20px; height: 20px; border-radius: 999px; font-size: 12px; background: var(--s2); color: var(--tinta); }
 .pt-ind-a[aria-current] .pt-ind-n { background: var(--fundo); color: var(--tinta); }
 .pt-ind-a.vista:not([aria-current]) .pt-ind-n { background: var(--acento); color: var(--sobre-acento); }
-@media (min-width: 1100px) { html.com-painel .pt-indice { top: 52px; } }
 
 .pt-sec { padding-top: 22px; scroll-margin-top: 120px; }
 .pt-sec + .pt-sec { border-top: 1px solid var(--linha); }
@@ -48,9 +49,10 @@
 
 /* "de onde vem": as marcas do bloco à vista, a lista inteira num toque */
 .pt-de-onde { padding: 0; }
-.pt-de-onde > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; min-height: var(--toque); padding: 6px 12px; cursor: pointer; list-style: none; }
+.pt-de-onde > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; min-height: var(--toque); padding: 6px 34px 6px 12px; cursor: pointer; list-style: none; position: relative; }
 .pt-de-onde > summary::-webkit-details-marker { display: none; }
-.pt-de-onde > summary::after { content: '▾'; margin-left: auto; color: var(--tinta2); }
+/* a setinha fica no canto de cima: quando as marcas quebram de linha, ela não desce sozinha para uma linha vazia */
+.pt-de-onde > summary::after { content: '▾'; position: absolute; right: 12px; top: 11px; color: var(--tinta2); }
 .pt-de-onde[open] > summary::after { content: '▴'; }
 .pt-de-onde > summary .k { margin: 0; }
 .pt-marcas { display: inline-flex; flex-wrap: wrap; gap: 4px; }
@@ -62,7 +64,10 @@
 /* ligações e pontos */
 .pt-cxs { gap: 10px; }
 .pt-cx.pendente { background: transparent; border-style: dotted; }
-.pt-cx-o { margin: 2px 0 4px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.pt-cx-o { margin: 2px 0 4px; display: flex; align-items: baseline; gap: 6px; flex-wrap: nowrap; }
+/* a seta fica na linha do nome, mesmo quando o nome quebra em duas */
+.pt-cx-o > .at-seta { flex: none; }
+.pt-cx-o > .pt-ponto-b { flex: 0 1 auto; min-width: 0; }
 .pt-ponto-b { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; min-height: 36px; padding: 2px 0; color: var(--tinta); text-decoration: none; font-weight: 600; position: relative; }
 a.pt-ponto-b .pt-ponto-t { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a.pt-ponto-b::before { content: ''; position: absolute; inset: -3px -2px; }
@@ -108,6 +113,11 @@ a.pt-ponto-b::before { content: ''; position: absolute; inset: -3px -2px; }
 .pt-vel-t { margin: 2px 0 4px; font-weight: 600; overflow-wrap: anywhere; }
 .pt-vel-pq { margin: 4px 0 0; color: var(--tinta2); }
 .pt-cartoes .cartoes-l { margin-bottom: 10px; }
+/* o quadro dos cartões tem a borda de destaque: o texto não encosta nela */
+.pt-fim-s.pt-cartoes { padding: 16px 18px 18px; margin: 22px 0 8px; }
+.pt-fim-s.pt-cartoes > h2 { margin-top: 0; }
+/* as ligações no meio do texto vêm uma embaixo da outra: em duas colunas, a coluna do texto as espremia */
+.pt-texto .bl-fios .cxs { grid-template-columns: minmax(0, 1fr); }
 .pt-fim-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .pt-fontes { margin-bottom: 40px; }
 
@@ -142,14 +152,19 @@ a.pt-ponto-b::before { content: ''; position: absolute; inset: -3px -2px; }
   .pt-bt-s { display: none; }
   .pt-margem .pt-mg-ouvir, .pt-margem .pt-mg-daqui { display: block; }
   .pt-margem .pt-mg-onde { border-top: 0; padding-top: 0; }
-  .pt-margem { display: block; grid-area: margem; position: sticky; top: 64px; align-self: start; max-height: calc(100dvh - var(--topo) - var(--regua-h, 0px) - 80px); overflow: auto; overscroll-behavior: contain; padding: 14px 2px 20px 0; }
+  .pt-margem { display: block; grid-area: margem; position: sticky; top: calc(var(--pt-sob) + 12px); align-self: start; max-height: calc(100dvh - var(--topo) - var(--regua-h, 0px) - 80px); overflow: auto; overscroll-behavior: contain; padding: 14px 2px 20px 0; }
+  /* com a fita das seções presa no alto, a margem fica abaixo dela (antes, o "Onde e quando" sumia atrás da fita) */
+  .pt-grade.com-indice .pt-margem { top: calc(var(--pt-sob) + 68px); max-height: calc(100dvh - var(--topo) - var(--regua-h, 0px) - 136px); }
   .pt-ouvir-fim { display: none; }
   .pt-fio-nav { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .pt-daqui:not(.compacto) .pt-cxs { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
 }
-@container ponto (min-width: 980px) {
+/* o índice só vai para a esquerda quando sobra lugar: abaixo de 1.180 px de painel (o painel ao lado do atlas em 1.280 e
+   1.440), três colunas deixavam o texto com 420 px; ali o índice fica na fita de cima, como nas unidades */
+@container ponto (min-width: 1180px) {
   .pt-grade.com-indice { grid-template-columns: 200px minmax(0, 1fr) 270px; grid-template-areas: "indice texto margem"; column-gap: 32px; }
-  .pt-indice { position: sticky; top: 64px; align-self: start; margin: 0; padding: 18px 0 20px; background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
+  .pt-grade.com-indice .pt-margem { top: calc(var(--pt-sob) + 12px); max-height: calc(100dvh - var(--topo) - var(--regua-h, 0px) - 80px); }
+  .pt-indice { position: sticky; top: calc(var(--pt-sob) + 12px); align-self: start; margin: 0; padding: 18px 0 20px; background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
     border-bottom: 0; overflow: auto; max-height: calc(100dvh - var(--topo) - var(--regua-h, 0px) - 80px); }
   .pt-ind-k { display: block; }
   .pt-ind-l { display: grid; gap: 2px; }
@@ -216,3 +231,10 @@ a.pt-ponto-b::before { content: ''; position: absolute; inset: -3px -2px; }
 .at[data-lay="um"] .at-est-filtros::-webkit-scrollbar { display: none; }
 .at[data-lay="um"] .at-est-filtros .chip { flex: none; }
 @media (min-width: 1400px) { .at[data-lay="tres"] .at-est-cols { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); } }
+
+/* "Seções ▾" no celular: na folha, as seções numa lista de cima para baixo, todas à vista (antes vinha a fita que corre
+   de lado, cortada na borda) */
+.sobretela .pt-ind-l { display: grid; gap: 2px; }
+.sobretela .pt-ind-a { display: flex; width: 100%; min-height: 44px; white-space: normal; line-height: 1.3; border-color: transparent; background: none; border-radius: 10px; padding: 6px 10px; }
+.sobretela .pt-ind-a[aria-current] { background: var(--s2); color: var(--tinta); border-color: var(--acento); }
+.sobretela .pt-ind-a[aria-current] .pt-ind-n { background: var(--tinta); color: var(--fundo); }

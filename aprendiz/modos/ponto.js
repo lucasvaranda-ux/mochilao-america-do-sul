@@ -426,6 +426,52 @@
       }, ms);
     });
   }
+  // ---------- onde a pessoa estava: o Voltar de outro ponto devolve ao mesmo lugar da página ----------
+  // A posição vai no estado da entrada do histórico (history.state.ptRola), gravada ao rolar (com espera) e logo antes de
+  // qualquer toque que possa sair da página. Uma entrada nova (um link) não tem posição: abre no começo ou na seção pedida.
+  var esperaRola = 0;
+  // a âncora é um pedaço da página (seção, bloco, parte do fim) e quanto dele já passou do topo: as peças e as fotos
+  // podem ter outra altura na volta, e a posição em pixels sozinha cairia em outro lugar
+  var SEL_ANCORA = '.pt-cab, .pt-sec, .pt-sec > .bl, .pt-fim-s, .pt-fontes, .pt-hoje';
+  function topoRef(cx) { return cx ? cx.getBoundingClientRect().top : 0; }
+  function guardaRolagem() {
+    try {
+      if (!P.raiz || !P.id || !doc.body.contains(P.raiz) || P.restaurando) return;
+      var cx = rolador(P.raiz), y = Math.round(cx ? cx.scrollTop : (window.scrollY || 0)), ref = topoRef(cx) + 60;
+      var ls = P.raiz.querySelectorAll(SEL_ANCORA), a = -1, o = 0;
+      for (var i = 0; i < ls.length; i++) { var t = ls[i].getBoundingClientRect().top; if (t <= ref) { a = i; o = Math.round(t - ref); } else break; }
+      var st = history.state && typeof history.state === 'object' ? Object.assign({}, history.state) : {};
+      var r0 = st.ptRola;
+      if (r0 && r0.id === P.id && r0.y === y && r0.a === a) return;
+      st.ptRola = { id: P.id, y: y, a: a, o: o };
+      history.replaceState(st, '');
+    } catch (e) { /* segue */ }
+  }
+  doc.addEventListener('scroll', function () { if (!P.raiz) return; clearTimeout(esperaRola); esperaRola = setTimeout(guardaRolagem, 250); }, { capture: true, passive: true });
+  doc.addEventListener('click', function () { if (P.raiz) { clearTimeout(esperaRola); guardaRolagem(); } }, true);
+  window.addEventListener('pagehide', function () { if (P.raiz) guardaRolagem(); });
+  function rolagemGuardada(id) {
+    try { var r = history.state && history.state.ptRola; return r && r.id === id && typeof r.y === 'number' && r.y > 0 ? r : null; } catch (e) { return null; }
+  }
+  /** volta à posição guardada; as fotos e peças de cima podem crescer: acerta de novo, se a pessoa não mexeu */
+  function restauraRolagem(r, gen) {
+    var serie = P.serieRola;
+    P.restaurando = true;
+    function vai() {
+      try {
+        if (gen !== P.gen || serie !== P.serieRola || !P.raiz) return;
+        var cx = rolador(P.raiz), agora = cx ? cx.scrollTop : (window.scrollY || 0), alvo = r.y;
+        var el = typeof r.a === 'number' && r.a >= 0 ? P.raiz.querySelectorAll(SEL_ANCORA)[r.a] : null;
+        if (el) alvo = agora + (el.getBoundingClientRect().top - (topoRef(cx) + 60)) - (r.o || 0);
+        if (Math.abs(alvo - agora) < 2) return;
+        if (cx) cx.scrollTop = alvo; else window.scrollTo(0, alvo);
+      } catch (e) { /* segue */ }
+    }
+    vai();
+    [60, 250, 600, 1200, 2000].forEach(function (ms) { setTimeout(vai, ms); });
+    setTimeout(function () { if (gen === P.gen) P.restaurando = false; }, 2100);
+    try { if (P.h1) P.h1.focus({ preventScroll: true }); } catch (e) { /* segue */ }
+  }
   function vaiSecao(id, direto) {
     var s = P.el.querySelector('#pt-s-' + id);
     if (!s) return;
@@ -483,7 +529,7 @@
     return h('a', { href: '#/p/' + n.id, class: 'pt-ponto-b' + (n.estado === 'aberto' ? '' : ' esq'), 'data-dominio': n.dominio,
       onclick: function (ev) { if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button) return; ev.preventDefault(); irPonto(n.id); } },
       U.glifo(n.dominio), h('span', { class: 'pt-ponto-t' }, txt(n.titulo)),
-      n.verbete ? h('span', { class: 'pt-ponto-v', title: n.verbete === 'completo' ? 'Tem página de estudo completa' : 'Tem página de estudo curta' }, n.verbete === 'completo' ? 'página' : 'página curta') : null,
+      n.verbete ? h('span', { class: 'pt-ponto-v', title: n.verbete === 'completo' ? 'Tem página de estudo completa' : 'Tem página de estudo curta' }, n.verbete === 'completo' ? 'página completa' : 'página curta') : null,
       h('span', { class: 'pt-ponto-q fraco' }, extra || (n.quando_txt || U.ano(n.inicio))));
   }
   function cartaoLigacao(c, compacto) {
@@ -835,7 +881,7 @@
     P.gen++;
     var gen = P.gen;
     if (P.obs) { P.obs.disconnect(); P.obs = null; }
-    P.el = el; P.id = id; P.sec = sec; P.v = null; P.atual = null; P.botaoS = null; P.btLido = null; P.mgNotas = null;
+    P.el = el; P.id = id; P.sec = sec; P.v = null; P.atual = null; P.botaoS = null; P.btLido = null; P.mgNotas = null; P.restaurando = false;
     P.atlas = (ctx && ctx.atlas) || (app().atlas && app().atlas()) || P.atlas;
     U.limpa(el);
     if (!P.atlas) { el.appendChild(h('p', { class: 'carregando-app' }, 'Abrindo o atlas…')); A.dados('atlas').then(function (a) { if (gen === P.gen) { P.atlas = a; monta(el, ctx); } }, function () { if (gen === P.gen) falha(el, ctx, null); }); return; }
@@ -854,6 +900,8 @@
         var d = daquiDe(null, n);
         d.cartao = cartaoHoje(n, { titulo: 'Este ponto ainda não tem página de estudo.', texto: n.estado === 'aberto' ? 'Por enquanto há o resumo e a fonte. As ligações abaixo já levam a outros pontos.' : 'Ele ainda está por abrir: o que aparece aqui é de memória, sem fonte conferida.' });
         montaGrade(n, null, d);
+        var volta = rolagemGuardada(n.id);
+        if (volta) restauraRolagem(volta, gen);
       });
       return;
     }
@@ -874,7 +922,9 @@
         var s0 = (sec && por(P.secoes, sec)) ? sec : (P.secoes[0] && P.secoes[0].id);
         if (s0 && G().vistaSecao(P.id, s0)) { var a0 = P.el.querySelector('.pt-ind-a[data-sec="' + s0 + '"]'); if (a0) a0.classList.add('vista'); }
       } catch (e) { /* segue */ }
-      if (sec && por(P.secoes, sec)) setTimeout(function () { if (gen === P.gen) vaiSecao(sec, true); }, 60);
+      var volta = rolagemGuardada(n.id);
+      if (volta) restauraRolagem(volta, gen);
+      else if (sec && por(P.secoes, sec)) setTimeout(function () { if (gen === P.gen) vaiSecao(sec, true); }, 60);
       else setTimeout(function () { try { if (P.h1) P.h1.focus({ preventScroll: true }); } catch (e) { /* segue */ } }, 30);
     }).catch(function (e) {
       if (gen !== P.gen) return;
