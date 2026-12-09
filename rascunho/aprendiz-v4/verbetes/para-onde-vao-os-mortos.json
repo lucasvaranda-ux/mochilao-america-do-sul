@@ -1,0 +1,635 @@
+{
+ "v": 1,
+ "no": "para-onde-vao-os-mortos",
+ "lote": "g18ed",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Além",
+  "Afterlife",
+  "Vida após a morte",
+  "Mundo dos mortos",
+  "Outro mundo",
+  "Underworld",
+  "Pós-vida"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Quase todo povo que deixou textos conta o que acontece depois da morte. Uns falam de um juiz e de uma balança. Outros, de uma casa escura onde se come pó. Outros, de uma viagem por um rio, com um cão que ajuda ou que ameaça.",
+      "Esta página faz duas perguntas. Para onde cada povo diz que vão os mortos? E por que tantas respostas têm uma viagem, um guardião e um lugar para cada tipo de morte?"
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-para-onde-vao-os-mortos-caronte"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Para onde vão os mortos, segundo cada povo?",
+      "linhas": [
+       {
+        "povo": "Egípcios (Livro dos Mortos)",
+        "no": "livro-dos-mortos",
+        "afirma": "f1",
+        "parecido": "um juiz, uma balança e um campo de fartura para o justo",
+        "diferente": "o destino depende da conduta, pesada contra a pena da verdade",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Mesopotâmia (Gilgamesh)",
+        "no": "gilgamesh",
+        "afirma": "f2",
+        "parecido": "uma casa escura de onde não se volta",
+        "diferente": "todos vão para o mesmo pó, reis e sacerdotes",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Gregos (Odisseia)",
+        "no": "hades-persefone",
+        "afirma": "f3",
+        "parecido": "sombras sem força num reino escuro",
+        "diferente": "uns poucos escolhidos vão à planície Elísia",
+        "contato": "provado",
+        "conexao": "c-v4-g18ed-mortos-hades"
+       },
+       {
+        "povo": "Hebreus (Eclesiastes e Daniel)",
+        "no": "biblia-hebraica",
+        "afirma": "f4",
+        "parecido": "um lugar sem obra nem saber",
+        "diferente": "mais tarde, a ressurreição no fim dos tempos",
+        "contato": "provado",
+        "conexao": "c-v4-g18ed-mortos-hades"
+       },
+       {
+        "povo": "Índia (Chandogya Upanishad)",
+        "no": "karma-samsara-dharma",
+        "afirma": "f5",
+        "parecido": "uma viagem por estações, até a lua ou até Brahman",
+        "diferente": "quase todos voltam e nascem de novo, conforme a conduta",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g18ed-mortos-caes"
+       },
+       {
+        "povo": "Nórdicos (Edda de Snorri)",
+        "no": "valhala",
+        "afirma": "f6",
+        "parecido": "lugares diferentes para mortos diferentes",
+        "diferente": "decide o jeito de morrer: em combate ou de doença",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ed-mortos-guerreiros"
+       },
+       {
+        "povo": "Mexicas (Sahagún)",
+        "no": "mictlan",
+        "afirma": "f7",
+        "parecido": "uma viagem longa, um rio e um cão que ajuda a atravessar",
+        "diferente": "decide o jeito de morrer: doença, água ou guerra",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ed-mortos-guerreiros"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com sete linhas, uma por povo, na ordem: egípcios, com o julgamento de Osíris; Mesopotâmia, com a casa de pó de Gilgamesh; gregos, com o Hades da Odisseia e a planície Elísia; hebreus, com a sepultura do Eclesiastes e a ressurreição de Daniel; Índia, com os dois caminhos da Chandogya Upanishad; nórdicos, com o Valhala e Hel; mexicas, com o Mictlan, o Tlalocan e a casa do Sol. Cada linha diz o que é parecido, o que é diferente e se houve contato: provado entre hebreus e gregos, pela tradução grega da Bíblia; não se sabe ou só semelhança nos outros."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Egípcios: o coração na balança",
+     "texto": [
+      "O morto entra na Sala das Duas Verdades, diante de Osíris e de quarenta e dois deuses, e diz os males que não fez: não matei, não roubei, não deixei ninguém com fome.",
+      "O coração vai para um prato da balança; no outro fica a pena da verdade. Se o coração pesa como a pena, o morto vai ao Campo de Juncos, onde ara, colhe trigo alto e encontra os antepassados. Se não, Amemit, a Devoradora, come o coração."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-livro-dos-mortos-nauny"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Mesopotâmia: a casa de pó",
+     "texto": [
+      "Enkidu sonha que é arrastado para a casa escura de Irkalla. Quem entra não sai. Os mortos comem pó e lama, vestem penas como aves, e até os reis estão lá.",
+      "Depois que Enkidu morre, o espírito dele sobe por um buraco no chão, como um sopro, e conta pouca coisa: quem não foi enterrado não descansa, e quem não tem ninguém vaga comendo restos."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Gregos: as sombras do Hades",
+     "texto": [
+      "Ulisses derrama sangue numa cova, e as almas sobem do Hades para beber e falar. A mãe dele explica que, na morte, o fogo consome o corpo e a alma voa como um sonho; ele tenta abraçá-la três vezes, em vão.",
+      "Aquiles preferia ser empregado de um pobre, vivo, a ser rei dos mortos. Só alguns escolhidos, como Menelau, genro de Zeus, vão para a planície Elísia, onde não chove nem neva."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Hebreus: o pó e o despertar",
+     "texto": [
+      "O Eclesiastes manda fazer agora tudo o que se puder, porque na sepultura não há obra, nem ciência, nem sabedoria.",
+      "Em Daniel aparece outra coisa: no fim dos tempos, muitos dos que dormem no pó vão acordar, uns para a vida eterna, outros para a vergonha eterna."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Índia: o caminho dos deuses e o caminho dos pais",
+     "texto": [
+      "A Chandogya Upanishad conta dois caminhos. Quem sabe segue pela luz, pelo dia e pelo sol até Brahman, e não volta. Quem viveu de sacrifícios e esmolas segue pela fumaça e pela noite até o mundo dos pais e a lua.",
+      "Lá fica enquanto duram as boas obras. Depois volta como chuva, vira grão, é comido e nasce de novo, bem ou mal, conforme a conduta."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Nórdicos: o Valhala e Hel",
+     "texto": [
+      "Na Edda de Snorri, quem cai em combate é escolhido por Odin para o Valhala, e Freyja fica com metade desses mortos.",
+      "Quem morre de doença ou de velhice vai para Hel, filha de Loki, numa casa de muros altíssimos, onde a mesa se chama Fome e a faca, Inanição."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Mexicas: três lugares, três mortes",
+     "texto": [
+      "Os mexicas contaram a Sahagún três destinos, conforme o jeito de morrer. Quem morria de doença ia ao Mictlan, escuro e sem volta, numa viagem de quatro anos entre serras que se chocam, uma serpente e um vento de navalhas, até um rio que se atravessava nas costas de um cãozinho avermelhado.",
+      "Quem morria de raio ou afogado ia ao Tlalocan, sempre verde. Quem morria na guerra ia ao céu do Sol e, depois de quatro anos, virava ave e chupava as flores."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "texto": [
+      "Hebreus e gregos: contato provado, mas tardio. Quando a Bíblia hebraica foi traduzida para o grego, o lugar dos mortos ganhou o nome de Hades. A palavra grega passou a vestir a ideia hebraica.",
+      "Índia, Pérsia e Grécia: não se sabe. Os cães que guardam o caminho no Rig Veda, no Avesta e em Cérbero levaram Bloomfield a pensar numa raiz comum, mas o elo entre os nomes é discutido.",
+      "Escandinávia e México: só semelhança. Nos dois, o lugar depende do jeito de morrer, e não há prova de contato. Lembre ainda que o relato mexica foi escrito por um frade, que usou as palavras inferno e paraíso."
+     ],
+     "afirma": [
+      "f11",
+      "f8",
+      "f6",
+      "f7",
+      "f12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ed-mortos-hades",
+      "c-v4-g18ed-mortos-caes",
+      "c-v4-g18ed-mortos-guerreiros"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Difusão",
+     "texto": [
+      "Difusão: a ideia viaja com quem traduz e com quem conquista. Funciona para o Hades que entrou na Bíblia grega, e para as palavras cristãs que Sahagún pôs no Mictlan.",
+      "A objeção: a tradução grega veio muito depois. O Sheol já existia, com o seu silêncio, antes de ganhar nome grego, e a difusão não explica por que o Egito, a Índia e o México pensaram cada um o seu além."
+     ],
+     "afirma": [
+      "f11",
+      "f10",
+      "f12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Herança comum",
+     "texto": [
+      "Herança comum: povos aparentados guardariam uma história antiga. É o caminho de Bloomfield, que via nos cães da Índia, da Pérsia e da Grécia um mito dos povos indo-europeus.",
+      "A objeção: o elo entre os nomes é discutido, e o próprio Bloomfield lembrava que hurões e iroqueses também têm um cão que ataca a alma no rio, e ninguém mostrou herança comum entre eles e os indianos."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "A mente",
+     "texto": [
+      "A mente: para Tylor, todo povo vê corpos sem vida e sonha com os mortos. Dessas duas coisas nasceria a ideia de uma alma que sai do corpo e segue existindo. Por isso povos que nunca se viram pensam parecido.",
+      "A objeção: Tylor explica a alma, não o destino dela. Por que o juiz egípcio pesa a conduta e os mexicas olham o jeito de morrer? E Tylor punha os povos numa escada, dos de baixo aos de cima."
+     ],
+     "afirma": [
+      "f9",
+      "f1",
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O acaso",
+     "texto": [
+      "O acaso: cada povo responde com o que tem à mão. Um povo de lavradores imagina um campo de trigo para o justo; um povo de guerreiros, um salão para os que caem lutando.",
+      "A objeção: algumas peças se repetem demais para ser só acaso, como o rio e o cão no caminho, no Rig Veda, entre os gregos, entre os iroqueses e no México."
+     ],
+     "afirma": [
+      "f1",
+      "f6",
+      "f7",
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "texto": [
+      "Juntar todos os mortos numa tabela faz parecer que cada povo tem um além só, parado no tempo. Não é assim. Entre os hebreus, o Sheol silencioso do Eclesiastes ganha, em Daniel, a ressurreição. Entre os gregos, ao lado do Hades das sombras, há a planície Elísia de poucos.",
+      "E muitos relatos chegaram por mãos de fora. O Mictlan foi escrito por um frade, que o chamou de inferno e chamou Mictlantecuhtli de diabo. Cada versão vale pelo que diz e por quem a anotou."
+     ],
+     "afirma": [
+      "f10",
+      "f4",
+      "f3",
+      "f12",
+      "f7"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No capítulo 125 do Livro dos Mortos, o morto entra na Sala das Duas Verdades, onde Osíris está sentado com quarenta e dois deuses. Diante deles, diz os males que não fez: não matei, não roubei, não deixei ninguém com fome, não fiz ninguém chorar. Depois o coração dele vai para um prato da Grande Balança, e no outro fica a pena da verdade; Anúbis cuida da balança, e Tot escreve o resultado. Perto espera Amemit, a Devoradora dos Mortos, que come o coração dos condenados. O justo é declarado verdadeiro de voz e vai ao reino de Osíris, ao Campo de Juncos, onde ara, colhe trigo alto e encontra as almas dos seus antepassados.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro dos Mortos, capítulo 125 e vinheta do capítulo 110, no Papiro de Ani, na tradução e descrição inglesas de E. A. Wallis Budge",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Na Epopeia de Gilgamesh, Enkidu sonha que um ser de cara terrível, com garras de águia, o arrasta para o abismo escuro da deusa Irkalla. Quem entra ali não sai, e quem toma aquela estrada não volta. Lá não há luz; os moradores comem pó e se alimentam de lama, vestem penas e têm asas como aves. Até antigos reis e sacerdotes estão lá. Na tábua 12, o espírito de Enkidu sobe por um buraco no chão, como um sopro de vento, e conta a Gilgamesh pouca coisa. As últimas linhas parecem dizer que o morto sem enterro não descansa, e que o morto sem ninguém vaga pelas ruas comendo os restos jogados fora das panelas.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Epopeia de Gilgamesh, o sonho de Enkidu e a tábua 12, no resumo com trechos traduzidos de E. A. Wallis Budge (1920)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Na Odisseia, Ulisses cava uma cova, derrama o sangue de duas ovelhas, e as almas dos mortos sobem do Hades; só falam com ele depois de beber o sangue. A mãe dele, Anticleia, explica que, quando alguém morre, os nervos já não seguram a carne e os ossos, o fogo os consome, e a alma voa como um sonho; três vezes ele tenta abraçá-la, e três vezes ela escapa. Aquiles, príncipe entre os mortos, diz que preferiria ser empregado na casa de um pobre, em cima da terra, a ser rei de todos os mortos. No canto 4, porém, um deus do mar diz a Menelau que ele não vai morrer em Argos: os deuses o levarão à planície Elísia, no fim do mundo, onde não cai chuva, granizo nem neve, porque ele é genro de Zeus.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Homero, Odisseia, cantos 11 e 4, na tradução inglesa de Samuel Butler",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No Eclesiastes, o conselho é fazer agora, com toda a força, o que se tem de fazer, porque na sepultura, para onde vamos, não há obra, nem indústria, nem ciência, nem sabedoria alguma. No livro de Daniel aparece outra coisa: no fim dos tempos, muitos dos que dormem no pó da terra ressuscitarão, uns para a vida eterna, outros para a vergonha eterna.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Eclesiastes 9:10 e Daniel 12:2, na tradução de João Ferreira de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Na Chandogya Upanishad, os mortos seguem por dois caminhos. Os que sabem, e os que vivem na floresta com fé e austeridade, vão pela luz, pelo dia, pela metade clara da lua, até o sol e o relâmpago, e um ser que não é humano os leva a Brahman: é o caminho dos deuses. Os que vivem na aldeia, com sacrifícios, obras públicas e esmolas, vão pela fumaça, pela noite e pela metade escura da lua até o mundo dos pais e a lua. Ficam lá enquanto duram as suas boas obras e depois voltam: viram ar, fumaça, névoa, nuvem e chuva, nascem como arroz, grão e planta, e quem come o alimento os gera de novo. Quem teve boa conduta logo tem um bom nascimento; quem teve má conduta, um mau nascimento, até como cão ou porco.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Chandogya Upanishad 5.10, na tradução inglesa de F. Max Müller (Sacred Books of the East 1, 1879)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Na Edda em prosa de Snorri, Odin é o Pai dos Caídos, porque todos os que morrem em combate são filhos escolhidos dele: para eles prepara o Valhala, onde viram os einherjar. Freyja, quando cavalga para a batalha, fica com metade dos mortos, e a outra metade é de Odin. E Hel, filha de Loki, jogada em Niflheim, recebe os que morrem de doença ou de velhice; a casa dela tem muros altíssimos e portões enormes, a mesa dela se chama Fome e a faca, Inanição.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Snorri Sturluson, Edda em prosa (Gylfaginning), na tradução inglesa de Rasmus B. Anderson (1879), que cita o poema Grímnismál",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "tradicao",
+   "texto": "Os antigos do México contaram a Sahagún que as almas iam para um de três lugares, conforme o jeito de morrer. Quem morria de doença, senhor ou gente simples, ia ao Mictlan, de Mictlantecuhtli e da mulher dele, um lugar escuríssimo, sem luz nem janelas, de onde não se volta. O morto levava papéis para passar entre duas serras que se chocam, por uma serpente, por oito desertos e oito colinas e por um vento de navalhas; depois de quatro anos chegava a um rio largo, que atravessava nas costas de um cãozinho de pelo avermelhado. Quem morria de raio, afogado ou de certas doenças ia ao Tlalocan, de verão e verdura sem fim. Os mortos na guerra e os cativos mortos pelos inimigos iam ao céu onde vive o Sol e, depois de quatro anos, viravam aves de penas ricas que chupam as flores.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "tradição mexica anotada por Bernardino de Sahagún, Historia general de las cosas de Nueva España, livro 3, apêndice, capítulos 1 a 3 (edição de Bustamante, 1829)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Em 1905, Maurice Bloomfield juntou os cães do caminho dos mortos. No Rig Veda, a alma que vai para o céu é mandada passar correndo pelos dois cães de quatro olhos de Yama, um malhado e um escuro, que guardam a estrada; noutro verso, eles guiam o morto. No Avesta dos persas, cães guardam a ponte Chinvat, a ponte do paraíso. Os gregos têm Cérbero. Para Bloomfield, a história era dos povos indo-europeus, ou ao menos dos indianos, e dos dois cães de Yama teria saído o Cérbero grego. Ele achava que o nome do cão malhado, Śabala, e o grego Kérberos podiam ser a mesma palavra, o que outros estudiosos contestavam. E lembrava que hurões e iroqueses também falavam de um cão que ataca a alma na travessia de um rio. Não dizia que tudo vem de uma raiz só: um cão de guarda pode ter entrado em cada história por conta própria, embora ele achasse possível uma origem comum.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Maurice Bloomfield, Cerberus, the Dog of Hades (1905)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "Em 1871, Edward Tylor propôs que a ideia de alma nasce de duas perguntas: o que separa um corpo vivo de um morto, e quem são as figuras humanas que aparecem nos sonhos e nas visões. Juntando as duas respostas, surge uma alma que é como uma sombra ou um vapor, que sai do corpo e continua a aparecer depois da morte. Por isso, dizia ele, ideias parecidas entre povos distantes quase nunca provam contato entre eles. Tylor punha os povos numa escada, das que chamava de raças inferiores até as mais altas.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Edward B. Tylor, Primitive Culture, volume 1, capítulo 11 (1871; 3ª edição, 1891)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "Para R. H. Charles, o lugar hebraico dos mortos é o Sheol. Nos textos mais antigos, os mortos ali ainda lembram e sabem alguma coisa. Nos mais novos, como Jó, os Salmos e o Eclesiastes, o Sheol é a terra do esquecimento e do silêncio, onde reis e escravos, bons e maus, dormem todos um sono fundo. A ressurreição só aparece depois, em Isaías 26 e em Daniel 12.",
+   "fonte": "s10",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "R. H. Charles, A Critical History of the Doctrine of a Future Life (1899)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Na tradução grega da Bíblia hebraica, a dos Setenta, o Eclesiastes diz que não há obra nem saber no Hades, para onde vamos; e Jacó, chorando o filho, diz que descerá ao Hades. Onde o hebraico fala do lugar dos mortos, o grego usa o nome do reino dos mortos dos gregos.",
+   "fonte": "s11",
+   "certeza": "media",
+   "ressalva": "Visto na tradução inglesa de Brenton, que segue o grego; o texto grego e o hebraico não foram lidos aqui. Que o hebraico diga Sheol nesses versos vem de R. H. Charles (1899).",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Ao anotar o que os mexicas contavam, o frade franciscano Sahagún chama o Mictlan de infierno, o Tlalocan de Paraíso terrenal e o lugar do Sol de cielo, e diz que Mictlantecuhtli era un diablo.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-para-onde-vao-os-mortos-c1",
+   "tipo": "pergunta",
+   "frente": "No Livro dos Mortos, o que fica no outro prato da balança, diante do coração do morto?",
+   "verso": "A pena da verdade. Anúbis cuida da balança, e Tot escreve o resultado.",
+   "img": "i-v4-livro-dos-mortos-nauny"
+  },
+  {
+   "id": "v-para-onde-vao-os-mortos-c2",
+   "tipo": "pergunta",
+   "frente": "No relato que os mexicas fizeram a Sahagún, o que decidia para onde ia a alma?",
+   "verso": "O jeito de morrer: doença levava ao Mictlan; raio e afogamento, ao Tlalocan; a guerra, ao céu do Sol."
+  },
+  {
+   "id": "v-para-onde-vao-os-mortos-c3",
+   "tipo": "pergunta",
+   "frente": "O que Aquiles diz a Ulisses no mundo dos mortos, na Odisseia?",
+   "verso": "Que preferiria ser empregado de um pobre, em cima da terra, a ser rei de todos os mortos."
+  },
+  {
+   "id": "v-para-onde-vao-os-mortos-c4",
+   "tipo": "pergunta",
+   "frente": "Quais são os dois caminhos dos mortos na Chandogya Upanishad?",
+   "verso": "O caminho dos deuses, pela luz, até Brahman, sem volta; e o caminho dos pais, pela fumaça, até a lua, de onde se volta para nascer de novo."
+  },
+  {
+   "id": "v-para-onde-vao-os-mortos-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ed-mortos-hades"
+  },
+  {
+   "id": "v-para-onde-vao-os-mortos-c6",
+   "tipo": "pergunta",
+   "frente": "Que animal guarda ou ajuda no caminho dos mortos no Rig Veda, na Grécia e entre os mexicas?",
+   "verso": "O cão: os dois cães de Yama, Cérbero e o cãozinho avermelhado que leva o morto pelo rio."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "E. A. Wallis Budge, The Book of the Dead: The Papyrus of Ani, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7145",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O julgamento de Osíris contado capítulo a capítulo, com a confissão diante dos quarenta e dois deuses."
+  },
+  {
+   "site": {
+    "titulo": "Homero, Odisseia, tradução inglesa de Samuel Butler, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1727",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O canto 11 inteiro: a cova de sangue, a mãe de Ulisses, Aquiles entre os mortos."
+  },
+  {
+   "site": {
+    "titulo": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, tomo 1 (1829), no Internet Archive",
+    "url": "https://archive.org/details/historiagenerald01saha",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O apêndice do livro 3, em espanhol: os três destinos dos mortos e os ritos do enterro."
+  },
+  {
+   "site": {
+    "titulo": "The Upanishads, tradução de F. Max Müller (1879), no Internet Archive",
+    "url": "https://archive.org/details/upanishads01ml",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A Chandogya Upanishad, livro 5: as cinco perguntas sobre para onde vão os mortos e como voltam."
+  },
+  {
+   "site": {
+    "titulo": "Maurice Bloomfield, Cerberus, the Dog of Hades (1905), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/19119",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Um livro curto que segue o cão do caminho dos mortos da Índia à Grécia e pergunta de onde ele vem."
+  },
+  {
+   "filme": "f-v4-dia-de-muertos-viva",
+   "por_que": "Uma animação sobre a viagem à terra dos mortos no México de hoje, para comparar com o Mictlan de Sahagún."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso das religiões comparadas nem por quem vive as tradições citadas: judeus, hindus e povos do México."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "E. A. Wallis Budge, The Book of the Dead: The Papyrus of Ani, introdução e descrição dos capítulos, com o capítulo 125 em tradução inglesa, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/7145",
+   "autor": "E. A. Wallis Budge",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "E. A. Wallis Budge, The Babylonian Story of the Deluge and the Epic of Gilgamish (Londres, British Museum, 1920), com o resumo e trechos traduzidos da epopeia, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/7096",
+   "autor": "E. A. Wallis Budge",
+   "ano": 1920,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Homero, Odisseia, cantos 4 e 11, tradução inglesa de Samuel Butler, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1727",
+   "autor": "Homero",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida, Eclesiastes 9 e Daniel 12, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "The Upanishads, parte 1, tradução inglesa de F. Max Müller, Sacred Books of the East 1 (Oxford, 1879), Chandogya Upanishad 5.10, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/upanishads01ml",
+   "autor": "F. Max Müller (tradutor)",
+   "ano": 1879,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Snorri Sturluson, The Younger Edda, tradução inglesa de Rasmus B. Anderson (Chicago, 1879), capítulos sobre Odin, Freyja e Hel, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/18947",
+   "autor": "Snorri Sturluson",
+   "ano": 1879,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, edição de Carlos María de Bustamante (México, 1829), tomo 1, livro 3, apêndice, capítulos 1 a 3, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historiagenerald01saha",
+   "autor": "Bernardino de Sahagún",
+   "ano": 1829,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Maurice Bloomfield, Cerberus, the Dog of Hades: The History of an Idea (Chicago, 1905), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/19119",
+   "autor": "Maurice Bloomfield",
+   "ano": 1905,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Edward B. Tylor, Primitive Culture, volume 1 (1871; 3ª edição, 1891), capítulo 11, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/70458",
+   "autor": "Edward B. Tylor",
+   "ano": 1891,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s10",
+   "titulo": "R. H. Charles, A Critical History of the Doctrine of a Future Life in Israel, in Judaism, and in Christianity (Londres, 1899), capítulos 1 e 3, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/cu31924029318882",
+   "autor": "R. H. Charles",
+   "ano": 1899,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s11",
+   "titulo": "The Septuagint Version of the Old Testament, tradução inglesa de Lancelot C. L. Brenton (Londres, Bagster), Eclesiastes 9:10 e Gênesis 37:35, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/septuagintversio1879bren",
+   "autor": "Lancelot C. L. Brenton (tradutor)",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s12",
+   "titulo": "The Met, ficha do objeto 21.88.17 (lécito de fundo branco do Pintor de Sabouroff), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/251043",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Convergência do G18, lote g18ed. Sem vozes conferidas. A foto do Livro dos Mortos é a ficha i-v4-livro-dos-mortos-nauny, do lote g05eb. O filme é a ficha f-v4-dia-de-muertos-viva, do lote g18ea. Hosts que fizeram falta e não abriram: Encyclopaedia Iranica, Britannica, sacred-texts."
+}

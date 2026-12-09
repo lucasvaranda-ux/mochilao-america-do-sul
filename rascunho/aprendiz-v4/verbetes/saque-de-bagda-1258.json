@@ -1,0 +1,719 @@
+{
+ "v": 1,
+ "no": "saque-de-bagda-1258",
+ "lote": "g10ee",
+ "molde": "episodio",
+ "tamanho": "completo",
+ "nomes": [
+  "Siege of Baghdad",
+  "Fall of Baghdad",
+  "Queda de Bagdá",
+  "Cerco de Bagdá",
+  "Sack of Baghdad",
+  "سقوط بغداد"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em fevereiro de 1258, o exército mongol de Hülegü tomou Bagdá, a cidade dos califas abássidas. A cidade foi saqueada e queimada, muita gente foi morta, e dias depois o último califa, al-Musta'sim, foi morto. Para Rashid al-Din, o historiador da corte mongol, acabava ali um califado de 525 anos e 37 califas."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Dois lados e uma corte dividida",
+     "texto": [
+      "De um lado, Hülegü, que Marco Polo chama de Alaü, irmão do grande cã, com os generais Baiju, Buqa Temür e Su'unchaq. Ao lado dele, dois conselheiros que discordam: o astrólogo Husamuddin e o sábio Nasir al-Din Tusi.",
+      "Do outro lado, o califa al-Musta'sim e uma corte dividida. O vizir Ibn al-Alqami quer pagar e se submeter; Aybak, o dawatdar, chefe do exército, quer lutar e acusa o vizir de traição. No meio da cidade, os cristãos e o seu católico, Makika."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Hülegü",
+        "outros_nomes": [
+         "Hulagu",
+         "Alaü"
+        ],
+        "linha": "Comandante mongol, irmão do grande cã. Quer o califa diante dele e Bagdá aberta.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "al-Musta'sim",
+        "linha": "O último califa abássida de Bagdá. Confia no nome da sua casa e hesita entre pagar e lutar.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Ibn al-Alqami",
+        "linha": "O vizir do califa. Propõe presentes e o nome de Hülegü no sermão e nas moedas.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Aybak",
+        "outros_nomes": [
+         "o dawatdar"
+        ],
+        "linha": "Chefe do exército do califa e inimigo do vizir. Barra o tributo e quer lutar.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Husamuddin",
+        "linha": "O astrólogo da corte mongol. Prevê seis desgraças se Hülegü atacar Bagdá.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Nasir al-Din Tusi",
+        "outros_nomes": [
+         "Tusi"
+        ],
+        "linha": "Sábio a serviço de Hülegü. Diz que nenhuma desgraça virá e que Hülegü tomará o lugar do califa.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Baiju",
+        "linha": "General mongol. Atravessa o Tigre e cerca a cidade pelo lado oeste.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Makika",
+        "outros_nomes": [
+         "o católico"
+        ],
+        "linha": "O patriarca dos cristãos de Bagdá. Leva propostas a Hülegü e abriga os cristãos numa igreja.",
+        "afirma": "f6"
+       }
+      ]
+     },
+     "descricao": "Oito pessoas do cerco: Hülegü, o comandante mongol; al-Musta'sim, o último califa; Ibn al-Alqami, o vizir; Aybak, o dawatdar, chefe do exército; Husamuddin, o astrólogo; Nasir al-Din Tusi, o sábio; Baiju, o general; e Makika, o patriarca dos cristãos."
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "As cartas",
+     "texto": [
+      "Em 1257, Hülegü mandou ao califa uma carta dura. Queria as muralhas no chão, os fossos cheios e o califa diante dele, ou ao menos os três homens mais fortes da corte.",
+      "O califa respondeu de cima. Todos os que temem a Deus, do leste ao oeste, eram servos da sua corte. E todo rei que atacou os abássidas teve um fim triste. Enquanto isso, a corte brigava: o vizir queria pagar, o dawatdar queria lutar, e o califa desistiu de pagar."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Destrói as tuas muralhas, enche os teus fossos, entrega o reino ao teu filho e vem até nós.",
+     "obra": "Jami' al-tawarikh",
+     "onde": "a seção sobre Hülegü, na carta de 1257",
+     "autor": "Rashid al-Din",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa de W. M. Thackston",
+     "fonte": "s1"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "As estrelas",
+     "texto": [
+      "Hülegü quis ouvir as estrelas. O astrólogo Husamuddin previu seis desgraças: cavalos mortos, sol que não nasce, chuva que não cai, vento frio e terremoto, plantas que não brotam e um grande rei morto no mesmo ano.",
+      "Nasir al-Din Tusi disse o contrário. Nada disso viria, e Hülegü tomaria o lugar do califa. Vários califas já tinham sido mortos, lembrou ele, e o mundo continuou."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Começo: a água e a torre",
+     "texto": [
+      "Em 16 de janeiro de 1258, os generais de Hülegü atravessaram o Tigre. No dia seguinte, abriram os diques e alagaram a planície atrás do exército de Bagdá. Doze mil soldados morreram, conta Rashid al-Din, fora os afogados.",
+      "Em 22 de janeiro, a cidade estava cercada dos dois lados do rio. Flechas levaram para dentro dos muros seis decretos: juízes, sábios, xeiques, descendentes de Ali, padres nestorianos e quem não lutasse ficariam a salvo. Em 1º de fevereiro, a Torre Ajami caiu."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Meio: a rendição e o saque",
+     "texto": [
+      "Em 10 de fevereiro, o califa saiu com os três filhos e três mil notáveis. A mando de Hülegü, pediu ao povo que largasse as armas e saísse; quem saiu foi morto. Em 13 de fevereiro começaram o saque e a matança, e o fogo só poupou algumas casas de nestorianos e de estrangeiros.",
+      "Em 15 de fevereiro, Hülegü entrou no palácio e disse ao califa: você é o anfitrião, nós somos os convidados. Acharam um tanque cheio de barras de ouro."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Fim: o califa",
+     "texto": [
+      "Em 20 de fevereiro, com o ar da cidade podre, Hülegü levou o acampamento para a aldeia de Waqf. Ali o califa foi morto, com o filho mais velho. Como ele morreu, as fontes contam de jeitos diferentes."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1257,
+      "ate": 1258,
+      "marcos": [
+       {
+        "ano": 1257,
+        "data": "1257",
+        "titulo": "Hülegü manda ao califa a ordem de se render",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1258,
+        "data": "17 de janeiro",
+        "titulo": "Os diques abertos alagam o exército de Bagdá",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1258,
+        "data": "22 de janeiro",
+        "titulo": "Começa o cerco, dos dois lados do Tigre",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1258,
+        "data": "1º de fevereiro",
+        "titulo": "Cai a Torre Ajami",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1258,
+        "data": "10 de fevereiro",
+        "titulo": "O califa sai da cidade e se rende",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1258,
+        "data": "13 de fevereiro",
+        "titulo": "Começam o saque e a matança",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1258,
+        "data": "15 de fevereiro",
+        "titulo": "Hülegü no palácio do califa",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1258,
+        "data": "20 de fevereiro",
+        "titulo": "O califa é morto perto da aldeia de Waqf",
+        "afirma": "f5"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "A corte mongol (Rashid al-Din)",
+        "afirma": [
+         "f2",
+         "f4"
+        ]
+       },
+       {
+        "titulo": "Os cristãos (Bar Hebraeus)",
+        "afirma": [
+         "f6"
+        ]
+       },
+       {
+        "titulo": "Os muçulmanos de depois",
+        "afirma": [
+         "f7",
+         "f8"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1257 a 1258: a ordem de rendição em 1257; os diques abertos em 17 de janeiro; o começo do cerco em 22 de janeiro; a queda da Torre Ajami em 1º de fevereiro; a rendição do califa em 10 de fevereiro; o saque a partir de 13; Hülegü no palácio em 15; e a morte do califa em 20 de fevereiro. Embaixo, quem conta: a corte mongol, os cristãos e os muçulmanos de depois."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Um califa sem poder",
+     "texto": [
+      "Um membro da família abássida escapou para o Cairo, e os mamelucos o fizeram califa. Ele e os descendentes tinham o título, mas não o poder. O centro do poder na região passou de Bagdá para Tabriz, a capital do reino que Hülegü fundou, o Ilcanato."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "O lamento de um poeta",
+     "texto": [
+      "Em Xiraz, o poeta Sa'di chorou a queda em duas odes, uma em árabe e outra em persa. E depois escreveu poemas para os novos senhores mongóis."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Bagdá, meio século depois",
+     "texto": [
+      "Bagdá não morreu de vez. Meio século depois do saque, ali mesmo, o calígrafo Ahmad ibn al-Suhrawardi al-Bakri copiou um Corão enorme, com folhas de mais de meio metro de altura, em tinta, cor e ouro."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-saque-de-bagda-1258-corao"
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Os livros no rio?",
+     "texto": [
+      "Conta-se, desde o século 16, que tantos livros foram jogados no Tigre que o rio ficou preto. A historiadora Michal Biran mostrou que grandes bibliotecas da cidade voltaram a ensinar em até dois anos. Para os historiadores de hoje, culpar só o saque pelo fim da idade de ouro islâmica é simplificar demais."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g10ee-bagda-cidade",
+      "c-v4-g10ee-bagda-expansao",
+      "c-v4-g10ee-bagda-peste"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "A corte mongol",
+     "texto": [
+      "Rashid al-Din era vizir dos sucessores de Hülegü e dirigiu a equipe que escreveu a grande história dos mongóis. Conta tudo de dentro da corte: as cartas, o astrólogo, os decretos nas flechas, o ouro do palácio. Conta também a matança, sem esconder."
+     ],
+     "afirma": [
+      "f5",
+      "f2",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Um cronista cristão",
+     "texto": [
+      "Bar Hebraeus, cronista cristão de língua siríaca, escreveu poucas décadas depois. Para ele, os mongóis mataram dezenas de milhares de pessoas, e os cristãos, reunidos numa igreja pelo patriarca Makika, escaparam. Os árabes ricos que levaram as fortunas ao patriarca não escaparam."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Como morreu o califa",
+     "texto": [
+      "Sobre a morte do califa, cada um conta uma. Rashid al-Din fala de uma execução na aldeia de Waqf. Bar Hebraeus diz que o costuraram num saco e o mataram a pontapés, para o sangue não cair na terra. Marco Polo conta que Hülegü o trancou na torre do tesouro até ele morrer de fome. Outros falam de um tapete, de um saco pisoteado, da mão do próprio Hülegü."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Quantos morreram",
+     "texto": [
+      "Ninguém sabe quantos morreram. Bar Hebraeus fala em dezenas de milhares. Escritores muçulmanos de séculos depois falam de 800 mil a 2 milhões. Os historiadores de hoje lembram que os próprios mongóis aumentavam os números para meter medo."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "Uma página e uma pintura",
+     "texto": [
+      "Em Nova York, o Metropolitan Museum guarda a folha do Corão copiado em Bagdá em 1307 e 1308. Em Paris, a Biblioteca Nacional da França guarda um manuscrito persa da história de Rashid al-Din, de por volta de 1430, com uma pintura dos mongóis cercando a cidade. Os relatos de Rashid al-Din e de Bar Hebraeus podem ser lidos em inglês no Internet Archive."
+     ],
+     "afirma": [
+      "f10",
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Rashid al-Din conta que, em 1257, Hülegü mandou ao califa al-Musta'sim uma carta: que destruísse as muralhas, enchesse os fossos, entregasse o reino ao filho e viesse até ele; se não quisesse vir, que mandasse o vizir, Sulaymanshah e o dawatdar. O califa respondeu que, do leste ao oeste, todos os que temem a Deus eram servos da sua corte e soldados do seu exército, e mandou lembrar que todo rei que atacou os abássidas e Bagdá teve um fim triste. Na corte, o vizir Ibn al-Alqami propôs mandar presentes e pôr o nome de Hülegü no sermão e nas moedas; Aybak, o dawatdar, chefe do exército do califa e inimigo do vizir, o acusou de trabalhar para os mongóis, e o califa desistiu do tributo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Rashid al-Din conta que Hülegü pediu ao astrólogo Husamuddin o que diziam as estrelas. O astrólogo previu seis desgraças se ele atacasse Bagdá: os cavalos morreriam e os soldados adoeceriam, o sol não nasceria, não choveria, viria um vento frio e um terremoto, as plantas não brotariam e um grande rei morreria naquele ano. Hülegü chamou então Nasir al-Din Tusi, que respondeu que nada disso aconteceria e que Hülegü tomaria o lugar do califa. Num debate com o astrólogo, Tusi lembrou que vários califas já tinham sido mortos sem desgraça nenhuma.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Segundo Rashid al-Din, em 16 de janeiro de 1258 os generais Baiju, Buqa Temür e Su'unchaq atravessaram o Tigre. No dia seguinte, os mongóis abriram os diques e alagaram a planície atrás do exército de Bagdá, e doze mil soldados de Bagdá morreram, sem contar os afogados. A partir de 22 de janeiro, o exército cercou a cidade, Baiju do lado oeste e Hülegü do lado leste. Hülegü mandou atirar para dentro dos muros, presos a flechas, seis decretos: estavam a salvo os juízes, os sábios, os xeiques, os descendentes de Ali, os padres nestorianos e quem não lutasse. O califa mandou o vizir e o católico, o patriarca dos cristãos, negociar. Em 1º de fevereiro, a Torre Ajami caiu.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Rashid al-Din conta que, em 10 de fevereiro de 1258, o califa saiu da cidade com os três filhos e três mil sayyids, imãs, juízes e notáveis. A pedido de Hülegü, mandou o povo largar as armas e sair, e quem saiu foi morto. Em 13 de fevereiro começaram o saque e a matança: o exército queimou tudo, menos algumas casas de nestorianos e de estrangeiros. Em 15 de fevereiro, no palácio, Hülegü disse ao califa: você é o anfitrião, nós somos os convidados. No meio do palácio, achou-se um tanque cheio de barras de ouro. Em 20 de fevereiro, por causa do ar podre, Hülegü levou o acampamento para a aldeia de Waqf. O califado abássida, diz Rashid, tinha durado 525 anos, com 37 califas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Como morreu o último califa? As fontes não contam do mesmo jeito.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Rashid al-Din, Bar Hebraeus, Marco Polo e as versões reunidas por Henry Yule",
+   "conferido_em": "2026-12-09",
+   "lados": [
+    {
+     "texto": "Rashid al-Din, vizir dos sucessores de Hülegü, que dirigiu a equipe que escreveu o Jami' al-tawarikh: o califa, o filho mais velho e cinco criados foram executados na aldeia de Waqf, na tarde de 20 de fevereiro de 1258.",
+     "de_quem": "Rashid al-Din, na tradução de Thackston e na citação de Yule",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Bar Hebraeus, cronista cristão de língua siríaca: costuraram o califa num saco e o mataram a pontapés, porque uns árabes tinham dito a Hülegü que, se o sangue dele caísse na terra, nunca mais choveria ali.",
+     "de_quem": "Bar Hebraeus, Cronografia, na tradução de Budge",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Marco Polo, que chama Hülegü de Alaü, irmão do grande cã, e erra o ano (diz 1255): Alaü achou uma torre cheia de ouro e prata, trancou o califa nela, sem comida nem bebida, e mandou que comesse o seu tesouro; ele morreu em quatro dias.",
+     "de_quem": "Marco Polo, na tradução de Yule",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Outras versões, reunidas por Henry Yule: o historiador persa Wassaf diz que o enrolaram num tapete; Ibn al-Furat, do Cairo, diz que o puseram num saco e o pisotearam; historiadores armênios da época dizem que Hülegü o matou com a própria mão.",
+     "de_quem": "Henry Yule e Henri Cordier, nota 7",
+     "fonte": "s4"
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Bar Hebraeus, cronista cristão de língua siríaca, conta que os mongóis mataram dezenas de milhares de pessoas em Bagdá, e que os georgianos do exército mataram mais que todos. O católico Makika reuniu os cristãos na igreja do Terceiro Bazar e os protegeu, e nenhum cristão foi ferido. Árabes ricos levaram fortunas ao católico, esperando se salvar, mas foram todos mortos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "disputa",
+   "texto": "Ninguém sabe quantos morreram no saque de Bagdá; as estimativas vão de dezenas de milhares a 2 milhões.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "O segundo lado vem da Wikipedia em inglês; os livros que ela cita (Morgan, Jackson, Atwood, Buell) não foram abertos. O próprio verbete dá dois números diferentes para a carta de Hülegü (200 mil no quadro, 2 milhões no texto), e por isso o número dela fica de fora.",
+   "de_quem": "Bar Hebraeus e os escritores muçulmanos de séculos depois, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-09",
+   "lados": [
+    {
+     "texto": "Bar Hebraeus, que escreveu poucas décadas depois, fala em dezenas de milhares de mortos.",
+     "de_quem": "Bar Hebraeus, Cronografia",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Escritores muçulmanos de séculos depois estimaram entre 800 mil e 2 milhões de mortos. A contagem que o próprio Hülegü mandou ao rei Luís IX da França é tida pelos historiadores de hoje como inflada, porque os mongóis aumentavam os números para meter medo.",
+     "de_quem": "escritores muçulmanos posteriores e historiadores de hoje, segundo a Wikipedia em inglês",
+     "fonte": "s5"
+    }
+   ]
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "O poeta persa Sa'di, de Xiraz, escreveu duas odes, uma em árabe e outra em persa, chorando a queda do califado abássida e a morte de al-Musta'sim. Depois, mesmo assim, fez poemas em honra dos novos senhores mongóis e dos seus ministros persas.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que resume a Encyclopaedia Iranica (Losensky, 2000); a Iranica não abre daqui, e os poemas não foram lidos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "disputa",
+   "texto": "Os livros de Bagdá acabaram no Tigre? A imagem é antiga, e os historiadores de hoje a discutem.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o texto do século 16 e o estudo de Michal Biran (2019) que ela cita não foram abertos.",
+   "de_quem": "um historiador do século 16 e a historiadora Michal Biran, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-09",
+   "lados": [
+    {
+     "texto": "Uma descrição do século 16, muito citada, diz que tantos livros das bibliotecas de Bagdá foram jogados no Tigre que a cor do rio ficou preta.",
+     "de_quem": "um historiador do século 16, citado pela Wikipedia em inglês",
+     "fonte": "s5"
+    },
+    {
+     "texto": "A historiadora Michal Biran mostrou que grandes bibliotecas de Bagdá voltaram a ensinar em até dois anos depois do cerco. Para os historiadores de hoje, culpar só o saque pelo fim da idade de ouro islâmica é simplificar demais; os cercos de Timur, em 1393 e 1401, e o dos otomanos, em 1534, pesaram mais na decadência da cidade.",
+     "de_quem": "Michal Biran e outros historiadores, segundo a Wikipedia em inglês",
+     "fonte": "s5"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "O Metropolitan Museum, de Nova York, guarda uma folha de um Corão copiado em Bagdá e datado de 707 da Hégira (1307 e 1308 d.C.), meio século depois do saque. É de tinta, cor e ouro sobre papel, tem 51,3 cm de altura, e o calígrafo foi Ahmad ibn al-Suhrawardi al-Bakri, que morreu em 1320 ou 1321.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Um membro da família abássida chegou ao Cairo, onde os mamelucos o fizeram califa, com o nome de al-Mustansir II; ele e os descendentes foram califas sem poder, e os otomanos tomaram o título depois. O centro do poder passou de Bagdá para Tabriz, capital do Ilcanato, o reino que Hülegü fundou.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros que ela cita (Morgan, Jackson, Biran) não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Uma pintura dos mongóis cercando Bagdá está num manuscrito persa do Jami' al-tawarikh de Rashid al-Din feito por volta de 1430 a 1434, hoje na Biblioteca Nacional da França (Supplément persan 1113, folhas 180v e 181).",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da página do arquivo no Wikimedia Commons; a página da Biblioteca Nacional da França (Gallica) não abre daqui, e a imagem não pôde ser baixada.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-saque-de-bagda-1258-c1",
+   "tipo": "pergunta",
+   "frente": "O que o astrólogo Husamuddin previu se Hülegü atacasse Bagdá, e o que Nasir al-Din Tusi respondeu?",
+   "verso": "Seis desgraças, de cavalos mortos a um grande rei morto no mesmo ano. Tusi disse que nada disso viria e que Hülegü tomaria o lugar do califa."
+  },
+  {
+   "id": "v-saque-de-bagda-1258-c2",
+   "tipo": "pergunta",
+   "frente": "Como morreu o último califa abássida, al-Musta'sim?",
+   "verso": "As fontes não concordam: executado na aldeia de Waqf (Rashid al-Din), costurado num saco e morto a pontapés (Bar Hebraeus), trancado na torre do tesouro até morrer de fome (Marco Polo)."
+  },
+  {
+   "id": "v-saque-de-bagda-1258-c3",
+   "tipo": "pergunta",
+   "frente": "Que casas o fogo poupou no saque de Bagdá, segundo Rashid al-Din?",
+   "verso": "Algumas casas de nestorianos e de estrangeiros. Os decretos atirados com flechas também poupavam juízes, sábios, xeiques, descendentes de Ali, padres nestorianos e quem não lutasse.",
+   "img": "i-v4-saque-de-bagda-1258-corao"
+  },
+  {
+   "id": "v-saque-de-bagda-1258-c4",
+   "tipo": "pergunta",
+   "frente": "Quantas pessoas morreram no saque de Bagdá?",
+   "verso": "Ninguém sabe. Bar Hebraeus fala em dezenas de milhares; escritores muçulmanos de séculos depois, de 800 mil a 2 milhões."
+  },
+  {
+   "id": "v-saque-de-bagda-1258-c5",
+   "tipo": "onde",
+   "frente": "Onde foi o saque de 1258 que acabou com o califado abássida?",
+   "no": "saque-de-bagda-1258"
+  },
+  {
+   "id": "v-saque-de-bagda-1258-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10ee-bagda-marco-polo"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Rashid al-Din, Compendium of Chronicles, tradução de W. M. Thackston, no Internet Archive",
+    "url": "https://archive.org/details/rashiduddin-thackston",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A queda de Bagdá contada de dentro da corte mongol, dia por dia, na seção sobre Hülegü."
+  },
+  {
+   "site": {
+    "titulo": "Bar Hebraeus, Chronography, tradução de E. A. Wallis Budge, no Internet Archive",
+    "url": "https://archive.org/details/BarHebraeusChronography",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O mesmo cerco visto por um cristão: o capítulo sobre a tomada de Babel (Bagdá), nas páginas 504 a 507."
+  },
+  {
+   "site": {
+    "titulo": "Marco Polo, The Travels of Marco Polo, volume 1, tradução de Henry Yule, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10636",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O livro 1, capítulo 6: a torre do tesouro, e na nota 7 as outras versões da morte do califa."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador do mundo islâmico nem por um estudioso dos mongóis."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Rashid al-Din, Jami' al-tawarikh (Compêndio de Crônicas), a seção sobre Hülegü, tradução inglesa de W. M. Thackston (Universidade Harvard, 1998 e 1999), páginas 487 a 500, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/rashiduddin-thackston",
+   "autor": "Rashid al-Din",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Bar Hebraeus, Cronografia, tradução inglesa de E. A. Wallis Budge (1932), páginas 504 a 507, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/BarHebraeusChronography",
+   "autor": "Bar Hebraeus",
+   "ano": 1932,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Marco Polo, The Travels of Marco Polo, volume 1, tradução de Henry Yule revista por Henri Cordier (1903), livro 1, capítulo 6, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10636",
+   "autor": "Marco Polo",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Henry Yule e Henri Cordier, notas 1 e 7 ao livro 1, capítulo 6, de The Travels of Marco Polo (1903), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/10636",
+   "autor": "Henry Yule e Henri Cordier",
+   "ano": 1903,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Siege of Baghdad",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "The Met, ficha do objeto 55.44 (folha de um Corão copiado em Bagdá), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/451203",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Saadi Shirazi",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Saadi_Shirazi",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikimedia Commons, página do arquivo Bagdad1258.jpg (pintura do cerco num manuscrito persa do Jami' al-tawarikh)",
+   "tipo": "secundaria",
+   "url": "https://commons.wikimedia.org/wiki/File:Bagdad1258.jpg",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "A pintura do cerco (File:Bagdad1258.jpg, domínio público) não pôde ser baixada: upload.wikimedia.org respondeu 429 duas vezes, com minutos de espera."
+}

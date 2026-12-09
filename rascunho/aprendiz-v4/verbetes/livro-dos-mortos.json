@@ -1,0 +1,634 @@
+{
+ "v": 1,
+ "no": "livro-dos-mortos",
+ "lote": "g05eb",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Book of the Dead",
+  "Totenbuch",
+  "Todtenbuch",
+  "Fórmulas para sair durante o dia",
+  "Per-t em hru",
+  "Papiro de Ani"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Livro dos Mortos não é um livro só. É uma coleção de fórmulas, umas 190, que os egípcios copiavam em rolos de papiro e punham no túmulo, para o morto atravessar o outro mundo. Os egípcios o chamavam de fórmulas para sair durante o dia.",
+      "Cada rolo tinha a sua escolha de fórmulas, com desenhos coloridos. Juntas, elas contam uma viagem: o enterro, os perigos do caminho, o julgamento com o coração na balança e a vida nova no Campo de Juncos."
+     ],
+     "afirma": [
+      "f6",
+      "f9",
+      "f3",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O enterro e a boca aberta",
+     "texto": [
+      "No túmulo, o sacerdote que acompanha a múmia faz o papel do deus Thoth e promete ao morto fazer por ele tudo o que fez por Osíris. Uma fórmula dá ao corpo do espírito o poder de entrar no mundo de baixo logo depois do enterro, livre dos nove vermes que comem os mortos.",
+      "Outras abrem a boca do morto: Thoth diz as palavras, Ptah desata as faixas e Shu abre a boca. Assim o morto volta a respirar, pensar, comer e beber, e outra fórmula devolve a ele a memória."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os perigos do caminho",
+     "texto": [
+      "O caminho é cheio de bichos que querem a alma: o Grande Crocodilo, serpentes de nomes terríveis, um besouro, e Apep, a grande serpente. Para cada um há uma fórmula que o afasta.",
+      "Numa delas, cada parte do corpo do morto fica sob um deus: o cabelo com Nu, o rosto com o disco do Sol, os olhos com Hathor. E ele grita: não há membro do meu corpo que não seja membro de um deus. Outra fórmula o livra de morrer uma segunda vez."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O salão das duas verdades",
+     "texto": [
+      "O morto entra no salão de Maati, onde Osíris julga, com quarenta e dois deuses, vinte e um de cada lado. Ele precisa saber o nome de cada um.",
+      "Então diz o que não fez: não matei, não roubei, não menti, não fiz ninguém chorar, não deixei ninguém com fome, não tirei o leite da boca das crianças, não roubei no peso da balança, não parei a água que devia correr. E termina: sou puro, sou puro, sou puro, sou puro."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O coração na balança",
+     "texto": [
+      "Num prato da balança vai o coração do morto; no outro, a pena da verdade. Anúbis cuida do fiel, Thoth, o escriba dos deuses, anota, e Amemit, com cabeça de crocodilo, frente de leão e traseira de hipopótamo, espera para comer o coração que não passar.",
+      "O morto pede ao coração: coração da minha mãe, não te levantes contra mim. Thoth anuncia que nada de mau foi achado. Os deuses dizem que ele é justo de voz, e Hórus o leva pela mão até Osíris."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O Campo de Juncos",
+     "texto": [
+      "Quem passa vai para o Campo de Juncos, cortado por canais de água corrente. Lá o morto ara a terra, colhe e debulha o grão com bois, como numa fazenda do Egito, e encontra os antepassados. O trigo é altíssimo, e há barcos que andam sozinhos, para levar os espíritos aonde quiserem.",
+      "E há as estatuetas que iam no túmulo: quando o morto diz a fórmula gravada nelas, elas ganham vida e trabalham por ele."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O enterro e a boca aberta"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Os perigos do caminho"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O salão das duas verdades"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "O coração na balança",
+        "img": "i-v4-livro-dos-mortos-nauny"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O Campo de Juncos",
+        "img": "i-v4-livro-dos-mortos-campo-de-juncos"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros da viagem do morto, como as fórmulas do Livro dos Mortos a contam: o enterro e a abertura da boca; os bichos do caminho; a fala diante dos quarenta e dois juízes; o coração pesado contra a pena da verdade; e o Campo de Juncos, onde se ara e se colhe para sempre."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Ani",
+        "outros_nomes": [
+         "o escriba Ani"
+        ],
+        "linha": "Escriba, dono do papiro de onde vem a cena do julgamento. Quer passar e viver para sempre.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Osíris",
+        "outros_nomes": [
+         "Osiris",
+         "Un-Nefer"
+        ],
+        "linha": "O rei do mundo dos mortos. Julga no salão e recebe quem passa.",
+        "no": "osiris-set-horus",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Anúbis",
+        "outros_nomes": [
+         "Anpu",
+         "Anubis"
+        ],
+        "linha": "O deus com cabeça de chacal. Cuida do fiel da balança.",
+        "no": "anubis",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Thoth",
+        "outros_nomes": [
+         "Tehuti"
+        ],
+        "linha": "O escriba dos deuses. Anota o resultado da pesagem.",
+        "no": "thoth",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Amemit",
+        "outros_nomes": [
+         "Ammit",
+         "a devoradora dos mortos"
+        ],
+        "linha": "Cabeça de crocodilo, frente de leão, traseira de hipopótamo. Quer o coração de quem não passa.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Maat",
+        "outros_nomes": [
+         "a pena da verdade"
+        ],
+        "linha": "A verdade e a justiça. A pena dela vai no outro prato da balança.",
+        "no": "maat",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Os quarenta e dois juízes",
+        "outros_nomes": [
+         "os assessores de Maat"
+        ],
+        "linha": "Deuses do salão, um para cada província do Egito. O morto tem de saber o nome deles.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Hórus",
+        "outros_nomes": [
+         "Horus"
+        ],
+        "linha": "O filho de Ísis. Leva o morto pela mão até Osíris.",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Quem é quem no julgamento do Livro dos Mortos: Ani, o escriba dono do papiro; Osíris, o rei dos mortos; Anúbis, que cuida da balança; Thoth, o escriba dos deuses; Amemit, a devoradora; Maat, a verdade, cuja pena vai na balança; Os quarenta e dois juízes do salão; e Hórus, que leva o morto até Osíris."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Escrito, desenhado e dito em voz alta",
+     "texto": [
+      "No começo, as fórmulas eram escritas nas paredes das pirâmides e nos caixões. Com a 18ª dinastia, os escribas passaram a copiá-las em rolos de papiro. Primeiro o mesmo escriba escrevia e desenhava; depois, o escriba deixava espaços vazios e um pintor fazia os desenhos coloridos. O rolo de Ani tem quase 24 metros.",
+      "As fórmulas eram para ser ditas. Uma delas, segundo as instruções do próprio texto, só dava todo o seu proveito se recitada por um homem puro, que não tivesse comido peixe nem carne."
+     ],
+     "afirma": [
+      "f6",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Feito em oficina",
+     "texto": [
+      "Muitos rolos eram feitos com antecedência, em oficinas, com espaços deixados para o nome do morto. Um rolo podia custar um deben de prata, talvez metade do que um trabalhador ganhava num ano."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Das pirâmides aos papiros",
+     "texto": [
+      "Muitas fórmulas vêm de mais longe. Já estavam nos Textos das Pirâmides, gravados nas pirâmides dos reis Unas, Teti, Pepi I, Merenré e Pepi II, em Sacará, por volta de 2400 a.C. Outras aparecem pintadas dentro de caixões do Médio Império, os Textos dos Sarcófagos, por volta de 2100 a.C. O Livro dos Mortos propriamente dito começa por volta de 1700 a 1600 a.C., num caixão de rainha.",
+      "Depois ele mudou muitas vezes. Os sacerdotes de Amon acrescentaram hinos ao Sol. Mais tarde, os mortos passaram a levar folhas pequenas de papiro, com textos mais curtos, como o Livro das Respirações. O último uso é do século 1 a.C."
+     ],
+     "afirma": [
+      "f8",
+      "f9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Dos túmulos aos museus",
+     "texto": [
+      "Os rolos saíram dos túmulos de Tebas para os museus do mundo. O de Ani apareceu em Luxor em 1888, nas mãos de egípcios que vendiam antiguidades de forma ilegal, e foi comprado por Wallis Budge para o Museu Britânico. Em 1842, o egiptólogo Karl Richard Lepsius criou o nome Livro dos Mortos e contou 165 fórmulas; hoje se contam 192.",
+      "O de Nauny, cantora de Amon, foi achado em 1928 e 1929 pela escavação do Metropolitan em Deir el-Bahari, escondido dentro de uma figura de Osíris, e hoje está em Nova York."
+     ],
+     "afirma": [
+      "f9",
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "O Egito: todo morto vira Osíris",
+     "texto": [
+      "Nas cópias do Livro dos Mortos, o morto é sempre chamado de Osíris, e depois do nome vem a expressão justo de voz, que quer dizer inocente e absolvido. Os rolos eram feitos supondo que o dono passaria no julgamento."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O Ocidente: um modelo para ler outros livros",
+     "texto": [
+      "Em 1927, W. Y. Evans-Wentz publicou em inglês um livro tibetano que guia os mortos, o Bardo Thödol, com o título O Livro Tibetano dos Mortos, e o comparou ao egípcio. Para ele, os dois julgamentos se parecem tanto que deviam ter uma origem comum desconhecida: diante de Osíris, o coração contra a pena; diante do Rei do Dharma, pedrinhas pretas e brancas."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g05eb-osiris-livro",
+      "c-v4-g05eb-livro-tibetano",
+      "c-v4-g05eb-livro-platao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "No Metropolitan, em Nova York",
+     "texto": [
+      "O Livro dos Mortos de Nauny, cantora de Amon, tem 5,2 metros de papiro pintado, de cerca de 1050 a.C. No mesmo museu há uma cópia, feita em 1922 por Charles K. Wilkinson, da pintura do túmulo de Sennedjem, em Deir el-Medina, que mostra Sennedjem e a mulher, Iineferti, no Campo de Iaru, o Campo de Juncos."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-livro-dos-mortos-nauny"
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-livro-dos-mortos-campo-de-juncos"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Uma bíblia dos egípcios?",
+     "texto": [
+      "Não. Nenhum papiro tem todas as fórmulas, e não há dois iguais: a escolha, a ordem e os desenhos mudam de um rolo para outro. O nome Livro dos Mortos nem é egípcio: foi dado por Lepsius, no século 19."
+     ],
+     "afirma": [
+      "f6",
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Ética ou magia?",
+     "texto": [
+      "A lista do que o morto não fez parece um código de conduta. Mas a fórmula do coração pede justamente que ele não fale contra o dono. Para uns estudiosos, sem uma vida reta não havia esperança depois da morte. Para outros, o que garantia a passagem era saber os nomes certos dos juízes, como num feitiço contra demônios."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "O capítulo 1 era recitado pelo sacerdote que acompanhava a múmia ao túmulo; nele, o sacerdote assume o papel de Thoth e promete ao morto fazer por ele tudo o que fez por Osíris. O capítulo 1B dá ao corpo do espírito o poder de entrar no mundo de baixo logo depois do enterro e o livra dos nove vermes que vivem dos mortos; os capítulos 2 a 4 dão o poder de voltar à terra, juntar-se aos deuses e viajar pelo céu. Os capítulos 21 a 23 abrem a boca do morto: Thoth diz as fórmulas, Ptah desata as faixas e Shu abre a boca, e o morto ganha o poder de respirar, pensar, beber e comer; o capítulo 25 devolve a memória.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro dos Mortos, capítulos 1 a 25, no resumo de E. A. Wallis Budge",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Os capítulos 31 a 42 livram o morto do Grande Crocodilo Sui, das serpentes Rerek e Seksek, do besouro Apshait, da grande serpente Apep e de outros seres que matam as almas dos mortos. No capítulo 42, cada membro do morto é posto sob a proteção de um deus: o cabelo com Nu, o rosto com Aton, o disco do Sol, os olhos com Hathor; e o morto exclama: não há membro do meu corpo que não seja membro de um deus. O capítulo 44 impede que o morto morra uma segunda vez.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro dos Mortos, capítulos 31 a 44, no resumo de E. A. Wallis Budge",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No capítulo 125, o morto entra no Salão de Maati, onde Osíris julga, e diz que conhece o nome de Osíris e dos quarenta e dois que vivem com ele. Declara: não pequei contra os homens; não fiz mal; não causei dor; não deixei ninguém com fome; não fiz ninguém chorar; não matei; não roubei; não menti; não roubei as oferendas; não diminuí a medida nem roubei no peso da balança; não tirei o leite da boca das crianças; não parei a água quando ela devia correr; sou puro, sou puro, sou puro, sou puro. Os quarenta e dois deuses, cada um ligado a uma província do Egito, ficam em duas filas, vinte e um de cada lado, e o morto se dirige a cada um pelo nome.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro dos Mortos, capítulo 125, na tradução de E. A. Wallis Budge",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na cena do julgamento do Papiro de Ani, o coração de Ani vai num prato da balança e, no outro, a pena, sinal da verdade. Anúbis cuida do fiel; Thoth, o escriba dos deuses, está atrás dele, com Amemit, o monstro de cabeça de crocodilo, frente de leão e traseira de hipopótamo, que come os corações leves demais. Ani diz ao coração, com o capítulo 30B: coração da minha mãe, não te levantes contra mim como testemunha. Thoth anuncia que o coração foi pesado e que nenhuma maldade foi achada; os deuses dizem que Ani é justo de voz e que Amemit não terá poder sobre ele; Hórus, filho de Ísis, o leva pela mão até Osíris. Em todas as cópias do Livro dos Mortos, o morto é chamado de Osíris, e depois do nome vem justo de voz, que quer dizer inocente e absolvido, porque se supunha que o dono seria absolvido.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro dos Mortos, Papiro de Ani, capítulo 30B e a vinheta do julgamento, na tradução e na descrição de E. A. Wallis Budge",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "A vinheta grande do capítulo 110 mostra o lugar dos bem-aventurados: uma terra plana cortada por canais de água corrente sem peixes nem cobras, onde o morto ara, colhe e manda os bois debulharem o grão, como numa fazenda do Egito; ali ele encontra as almas dos antepassados; os espíritos têm sete côvados de altura e colhem trigo ou cevada de três côvados; há dois barcos que andam sozinhos e levam os espíritos aonde quiserem. O capítulo 6 era gravado nas estatuetas chamadas ushabtis, que iam no túmulo: quando o morto o recitava, elas ganhavam vida e faziam o que ele quisesse, inclusive o trabalho do campo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro dos Mortos, capítulos 6 e 110, no resumo de E. A. Wallis Budge",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Os egípcios chamavam a obra de Capítulos de sair durante o dia (per-t em hru). Na 18ª dinastia, os escribas passaram a escrever coleções de capítulos em rolos de papiro em vez de nos caixões; primeiro o mesmo homem escrevia o texto e fazia os desenhos; depois o escriba escrevia o texto e deixava espaços em branco para um pintor fazer as vinhetas coloridas. O Papiro de Ani tem 78 pés de comprimento (quase 24 metros). Uma rubrica manda que o texto seja recitado por um homem ritualmente puro, que não tenha comido peixe nem carne. Na versão tebana há uns 190 capítulos, mas nenhum papiro tem todos, e em dois papiros a escolha, a ordem e os desenhos nunca são iguais.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Muitos rolos do Livro dos Mortos eram feitos com antecedência em oficinas funerárias, com espaços deixados para o nome do morto. Uma fonte dá o preço de um deben de prata, talvez metade do que um trabalhador ganhava num ano.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos que ela cita para o preço não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Muitos capítulos têm formas mais antigas nos Textos das Pirâmides, gravados nas câmaras e corredores das pirâmides dos reis Unas, Teti, Pepi I, Merenré e Pepi II, em Sacará, na 5ª e na 6ª dinastias; outros aparecem nos caixões da 11ª e da 12ª dinastias. Sob os sumos sacerdotes de Amon, foram acrescentados hinos ao deus Sol. Mais tarde os mortos passaram a ser enterrados com folhas ou tiras pequenas de papiro, com textos como o Livro das Respirações.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "O nome egípcio, rw nw prt m hrw, quer dizer fórmulas para sair durante o dia. Karl Richard Lepsius criou o nome Livro dos Mortos (das Todtenbuch) em 1842 e identificou 165 fórmulas; hoje se contam 192. Os Textos das Pirâmides começam na pirâmide de Unas, por volta de 2400 a.C., e os Textos dos Sarcófagos, por volta de 2100 a.C.; as primeiras fórmulas do Livro dos Mortos são de um caixão da rainha Mentuhotep, por volta de 1700 ou 1600 a.C., e o último uso é do século 1 a.C. O Papiro de Ani foi achado em Luxor em 1888 por egípcios que vendiam antiguidades de forma ilegal, comprado por Wallis Budge e levado ao Museu Britânico.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que hesita entre c. 1700 e c. 1600 a.C. para as primeiras fórmulas; os estudos que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "O Metropolitan Museum of Art guarda o Livro dos Mortos da cantora de Amon Nauny: papiro pintado de 521,5 cm, da 21ª dinastia, c. 1050 a.C., achado pela escavação do museu de 1928 e 1929 em Deir el-Bahari, Tebas, no túmulo de Meritamun (TT 358), dentro de uma figura de Osíris, no primeiro corredor. Guarda também a cópia em têmpera feita por Charles K. Wilkinson em 1922 da pintura de Sennedjem e Iineferti no Campo de Iaru, do túmulo de Sennedjem (TT 1), em Deir el-Medina, da 19ª dinastia.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "W. Y. Evans-Wentz publicou o Bardo Thödol em inglês em 1927, com o título The Tibetan Book of the Dead. Para ele, o livro tibetano, como guia místico pelo outro mundo, parece o bastante com o Livro dos Mortos egípcio para sugerir alguma relação cultural antiga entre os dois. As cenas de julgamento se parecem tanto que sugerem uma origem comum ainda desconhecida: o Rei do Dharma corresponde a Osíris; diante dele se pesam pedrinhas pretas e brancas, as más e as boas ações, como diante de Osíris se pesam o coração e a pena.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "W. Y. Evans-Wentz, The Tibetan Book of the Dead (1927), introdução",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "Se o julgamento do capítulo 125 é ética ou magia é discutido entre os egiptólogos.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Os três lados vêm do resumo da Wikipedia em inglês; os livros de John Taylor, Ogden Goelet e Geraldine Pinch não foram abertos.",
+   "de_quem": "John Taylor, Ogden Goelet e Geraldine Pinch",
+   "conferido_em": "2026-12-08",
+   "lados": [
+    {
+     "texto": "Sem uma vida exemplar e moral, não havia esperança de uma boa vida depois da morte.",
+     "de_quem": "Ogden Goelet, segundo a Wikipedia em inglês",
+     "fonte": "s2"
+    },
+    {
+     "texto": "O texto das fórmulas 30B e 125 sugere uma moral prática: a fórmula do coração impede que ele testemunhe contra o morto.",
+     "de_quem": "John Taylor, segundo a Wikipedia em inglês",
+     "fonte": "s2"
+    },
+    {
+     "texto": "A confissão negativa se parece com fórmulas de proteção contra demônios, e o sucesso dependia de saber os nomes verdadeiros dos juízes, mais do que de ter vivido bem.",
+     "de_quem": "Geraldine Pinch, segundo a Wikipedia em inglês",
+     "fonte": "s2"
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-livro-dos-mortos-c1",
+   "tipo": "pergunta",
+   "frente": "Como os próprios egípcios chamavam o Livro dos Mortos?",
+   "verso": "Fórmulas (ou capítulos) para sair durante o dia. O nome Livro dos Mortos foi dado por Lepsius, em 1842."
+  },
+  {
+   "id": "v-livro-dos-mortos-c2",
+   "tipo": "pergunta",
+   "frente": "No julgamento, contra o que se pesa o coração do morto?",
+   "verso": "Contra a pena, sinal da verdade. Anúbis cuida da balança e Thoth anota.",
+   "img": "i-v4-livro-dos-mortos-nauny"
+  },
+  {
+   "id": "v-livro-dos-mortos-c3",
+   "tipo": "pergunta",
+   "frente": "Quem espera ao lado da balança, e para quê?",
+   "verso": "Amemit, com cabeça de crocodilo, frente de leão e traseira de hipopótamo: ela come o coração de quem não passa."
+  },
+  {
+   "id": "v-livro-dos-mortos-c4",
+   "tipo": "pergunta",
+   "frente": "Para que servia a fórmula gravada nas estatuetas ushabtis?",
+   "verso": "Quando o morto a recitava, elas ganhavam vida e trabalhavam por ele no outro mundo, inclusive no campo.",
+   "img": "i-v4-livro-dos-mortos-campo-de-juncos"
+  },
+  {
+   "id": "v-livro-dos-mortos-c5",
+   "tipo": "onde",
+   "frente": "Em que lugar de Tebas foi achado, dentro de uma figura de Osíris, o Livro dos Mortos da cantora Nauny?",
+   "no": "livro-dos-mortos"
+  },
+  {
+   "id": "v-livro-dos-mortos-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g05eb-livro-tibetano"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "E. A. Wallis Budge, The Book of the Dead (Papiro de Ani), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7145",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A introdução conta o que há em cada capítulo, e a descrição do julgamento de Ani traduz as falas da cena da balança."
+  },
+  {
+   "site": {
+    "titulo": "The Met, Livro dos Mortos da cantora de Amon Nauny (30.3.31)",
+    "url": "https://www.metmuseum.org/art/collection/search/548344",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Um rolo inteiro, de 5,2 metros, com a pesagem do coração, para ver de perto em alta resolução."
+  },
+  {
+   "site": {
+    "titulo": "The Met, Sennedjem e Iineferti no Campo de Iaru (30.4.2)",
+    "url": "https://www.metmuseum.org/art/collection/search/548354",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O Campo de Juncos pintado num túmulo de Deir el-Medina, na cópia de 1922."
+  },
+  {
+   "site": {
+    "titulo": "W. Y. Evans-Wentz, The Tibetan Book of the Dead (1927), no Internet Archive",
+    "url": "https://archive.org/details/tibetanbookofdea0000unse_w2j5",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A introdução compara o julgamento tibetano com o egípcio, capítulo por capítulo."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma egiptóloga."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "E. A. Wallis Budge, The Book of the Dead: The Papyrus of Ani, introdução e descrição dos capítulos, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/7145",
+   "autor": "E. A. Wallis Budge",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Book of the Dead",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "The Met, fichas dos objetos 30.3.31 (Livro dos Mortos de Nauny) e 30.4.2 (Sennedjem e Iineferti no Campo de Iaru), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/548344",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "W. Y. Evans-Wentz, The Tibetan Book of the Dead (Oxford, 1927), introdução, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/tibetanbookofdea0000unse_w2j5",
+   "autor": "W. Y. Evans-Wentz",
+   "ano": 1927,
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Lote g05eb, 08/12/2026. O Livro dos Mortos não conta uma história seguida; as cinco cenas seguem a viagem do morto que as fórmulas preparam, na ordem do caminho e com os números dos capítulos de Budge. As datas antigas que Budge dá na introdução (de antes de 1920) não foram usadas: as datas vêm da Wikipedia, com grau médio. Sem vozes: nenhuma voz conferida."
+}

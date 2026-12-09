@@ -1,0 +1,649 @@
+{
+ "v": 1,
+ "no": "bolivar",
+ "lote": "g16ee",
+ "molde": "pessoa",
+ "tamanho": "completo",
+ "nomes": [
+  "El Libertador",
+  "o Libertador",
+  "Simón José Antonio de la Santísima Trinidad Bolívar",
+  "Bolívar y Ponte",
+  "Simón Bolívar Palacios"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Simón Bolívar nasceu em Caracas em 1783, numa família rica da nobreza crioula. Comandou as guerras que tiraram da Espanha o que hoje são a Venezuela, a Colômbia, o Equador, o Panamá, o Peru e a Bolívia, que leva o nome dele. Sonhou uma América unida, governou como ditador e, um mês antes de morrer, em 1830, escreveu que quem serve a uma revolução ara no mar."
+     ],
+     "afirma": [
+      "l1",
+      "l3",
+      "l9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Caracas, Madri e Roma",
+     "texto": [
+      "1783. Nasce em Caracas, em 24 de julho. Aos 14 anos é mandado à Europa. Casa em Madri, volta à Venezuela e fica viúvo: a mulher morre de febre amarela.",
+      "1805. Em Roma, no Monte Sacro, ao lado do mestre Simón Rodríguez, jura libertar a pátria. Dezenove anos depois, ele mesmo lembraria o dia numa carta ao mestre."
+     ],
+     "afirma": [
+      "l1",
+      "l3",
+      "l2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Jamaica e Haiti",
+     "texto": [
+      "1815 e 1816. Escreve na Jamaica uma longa carta sobre o futuro da América. No Haiti, o presidente Pétion lhe dá ajuda militar. De volta à Venezuela, proclama a liberdade dos escravizados."
+     ],
+     "afirma": [
+      "l5",
+      "l6",
+      "l7",
+      "l3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Ayacucho, Bogotá e Santa Marta",
+     "texto": [
+      "1824. Em 9 de dezembro, o general Sucre vence os realistas em Ayacucho, no Peru. A Bolívia vai nascer com o nome dele.",
+      "1828 e 1830. Assume o poder supremo na Colômbia e escapa de um atentado pela janela, salvo por Manuela Sáenz. Morre de tuberculose perto de Santa Marta, em 17 de dezembro de 1830."
+     ],
+     "afirma": [
+      "l3",
+      "l12",
+      "l1"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1783,
+      "ate": 1830,
+      "marcos": [
+       {
+        "ano": 1783,
+        "data": "24 de julho",
+        "titulo": "Nasce em Caracas",
+        "afirma": "l1"
+       },
+       {
+        "ano": 1805,
+        "data": "18 de agosto",
+        "titulo": "O juramento no Monte Sacro, em Roma",
+        "afirma": "l3"
+       },
+       {
+        "ano": 1813,
+        "data": "15 de junho",
+        "titulo": "Decreto de guerra a morte",
+        "afirma": "l4"
+       },
+       {
+        "ano": 1815,
+        "data": "6 de setembro",
+        "titulo": "A Carta da Jamaica",
+        "afirma": "l5"
+       },
+       {
+        "ano": 1816,
+        "titulo": "Ajuda do Haiti; liberdade dos escravizados",
+        "afirma": "l6",
+        "no": "revolucao-haitiana"
+       },
+       {
+        "ano": 1822,
+        "data": "julho",
+        "titulo": "O encontro com San Martín em Guayaquil",
+        "afirma": "l8",
+        "no": "jose-san-martin"
+       },
+       {
+        "ano": 1824,
+        "data": "9 de dezembro",
+        "titulo": "Sucre vence em Ayacucho",
+        "afirma": "l3"
+       },
+       {
+        "ano": 1828,
+        "data": "25 de setembro",
+        "titulo": "O atentado em Bogotá",
+        "afirma": "l12"
+       },
+       {
+        "ano": 1830,
+        "data": "17 de dezembro",
+        "titulo": "Morre perto de Santa Marta",
+        "afirma": "l1"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1783 a 1830: nasce em Caracas (1783), jura no Monte Sacro (1805), assina o decreto de guerra a morte (1813), escreve a Carta da Jamaica (1815), recebe a ajuda do Haiti e proclama a liberdade dos escravizados (1816), encontra San Martín em Guayaquil (1822), vê Sucre vencer em Ayacucho (1824), escapa do atentado em Bogotá (1828) e morre perto de Santa Marta (1830)."
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Guerra a morte",
+     "texto": [
+      "Em 1813, depois de ver a primeira república da Venezuela cair, Bolívar assinou em Trujillo um decreto que separava as pessoas pelo lugar de nascimento. Espanhóis e canários que não ajudassem a independência podiam contar com a morte. Americanos podiam contar com a vida, mesmo culpados.",
+      "A guerra a morte foi feita pelos dois lados. Bolívar mandou executar prisioneiros espanhóis em Caracas e em La Guaira; o general realista Morillo mandou matar gente de Nova Granada. Só em 1820 os dois assinaram um tratado para regularizar a guerra."
+     ],
+     "afirma": [
+      "l4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A Carta da Jamaica",
+     "texto": [
+      "Em 1815, exilado em Kingston, Bolívar respondeu a um cavalheiro da ilha. Disse que os americanos do sul não são índios nem europeus, mas algo no meio, entre os donos legítimos da terra e os usurpadores espanhóis.",
+      "Queria ver nascer na América a maior nação do mundo, pela liberdade mais do que pelo tamanho. Mas achava impossível uma nação só, e sonhava com um congresso no Panamá, como o istmo de Corinto para os gregos."
+     ],
+     "afirma": [
+      "l5"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Nós somos um pequeno gênero humano; possuímos um mundo à parte, cercado por mares extensos, novo em quase todas as artes e ciências, embora de certo modo velho nos usos da sociedade civil.",
+     "obra": "Carta da Jamaica (Contestação de um americano meridional a um cavalheiro desta ilha)",
+     "onde": "Kingston, 6 de setembro de 1815",
+     "autor": "Simón Bolívar",
+     "tradutor": "tradução do Aprendiz a partir do espanhol, na edição de Vicente Lecuna",
+     "fonte": "s5"
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-bolivar-holl"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A liberdade prometida no Haiti",
+     "texto": [
+      "No Haiti, o presidente Pétion ajudou Bolívar depois que ele prometeu abolir a escravidão. Em fevereiro de 1816, Bolívar lhe escreveu que estava esmagado pelo peso dos favores, e perguntou se podia chamá-lo de autor da liberdade dos escravos.",
+      "Em junho, de volta à Venezuela, contou ao governador de Les Cayes que tinha proclamado a liberdade absoluta dos escravos. E se queixou de que só uns cem tinham vindo se juntar a ele."
+     ],
+     "afirma": [
+      "l3",
+      "l6",
+      "l7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Simón Rodríguez, o mestre",
+     "texto": [
+      "Simón Rodríguez, discípulo de Rousseau, foi o mestre dele. Estavam juntos no Monte Sacro, em Roma, em 1805. Em 1824, já Libertador, Bolívar escreveu ao velho mestre: o senhor formou o meu coração para a liberdade, para a justiça, para o grande, para o belo."
+     ],
+     "afirma": [
+      "l3",
+      "l2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "San Martín, em Guayaquil",
+     "texto": [
+      "Em julho de 1822, San Martín, o general que tinha tomado Lima e declarado a independência do Peru, veio a Guayaquil encontrar Bolívar. Ficou 36 ou 40 horas. Bolívar escreveu que não fizeram mais do que se abraçar, conversar e se despedir. Pouco depois, San Martín deixou o Peru e a América."
+     ],
+     "afirma": [
+      "l8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Manuela Sáenz",
+     "texto": [
+      "Nascida em Quito, viveu com Bolívar os últimos oito anos dele. Na noite de 25 de setembro de 1828, em Bogotá, fez ele fugir pela janela e segurou os atacantes. Bolívar passou a chamá-la de libertadora do Libertador."
+     ],
+     "afirma": [
+      "l12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ee-bolivar-rousseau",
+      "c-v4-g16ee-bolivar-san-martin",
+      "c-v4-g16ee-bolivar-haiti"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Arar no mar",
+     "texto": [
+      "Um mês antes de morrer, Bolívar resumiu vinte anos de mando numa carta amarga ao general Flores. A América é ingovernável para nós. Quem serve a uma revolução ara no mar. A única coisa que se pode fazer na América é emigrar."
+     ],
+     "afirma": [
+      "l9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "A última proclamação",
+     "texto": [
+      "Em 10 de dezembro de 1830, já doente, ditou a última proclamação aos colombianos. Perdoou os inimigos e pediu união."
+     ],
+     "afirma": [
+      "l10"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Colombianos! Meus últimos votos são pela felicidade da pátria: se a minha morte contribuir para que cessem os partidos e se consolide a união, descerei tranquilo ao sepulcro.",
+     "obra": "Proclamação aos povos da Colômbia",
+     "onde": "fazenda de San Pedro, Santa Marta, 10 de dezembro de 1830",
+     "autor": "Simón Bolívar",
+     "tradutor": "tradução do Aprendiz a partir do espanhol, na edição de Vicente Lecuna",
+     "fonte": "s8"
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Um nome em dois países",
+     "texto": [
+      "A Bolívia leva o nome dele, e a Venezuela se chama República Bolivariana. Em 2010, o governo de Hugo Chávez exumou os restos de Bolívar para saber se ele tinha sido envenenado. O resultado não confirmou nada."
+     ],
+     "afirma": [
+      "l3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ee-bolivar-napoleao",
+      "c-v4-g16ee-bolivar-marx"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Libertador ou ditador?",
+     "texto": [
+      "Bolívar se via como quem trabalhou pela liberdade sem pensar em si. Em 1858, um verbete de enciclopédia em Nova York, atribuído a Karl Marx, o pintou como ditador e como quem fugia diante do inimigo: teria entregado Miranda aos espanhóis e deixado a ditadura virar anarquia nas mãos de favoritos.",
+      "As duas imagens convivem. A Bolívia e a Venezuela levam o nome dele. E as cartas do fim da vida mostram um homem que achava ter arado no mar."
+     ],
+     "afirma": [
+      "l11",
+      "l10",
+      "l3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "O que se disse em Guayaquil",
+     "texto": [
+      "Na carta a Santander, a conversa com San Martín parece fácil: amizade, promessas e um homem cansado. No resumo dos historiadores, houve desacordo, e San Martín chegou a se oferecer para servir sob Bolívar."
+     ],
+     "afirma": [
+      "l8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "Prometer e cumprir",
+     "texto": [
+      "No Haiti, Bolívar prometeu a liberdade dos escravizados e a proclamou em 1816. Mas, quando poucos vieram lutar, escreveu que a tirania espanhola os tinha deixado com tanto terror que perderam até o desejo de ser livres. Na mesma carta, conta que muitos tinham sido levados por navios ingleses e vendidos."
+     ],
+     "afirma": [
+      "l6",
+      "l7"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "l1",
+   "tipo": "fato",
+   "texto": "O verbete de 1858 da New American Cyclopaedia diz que Simón Bolívar y Ponte nasceu em Caracas em 24 de julho de 1783 e morreu em San Pedro, perto de Santa Marta, em 17 de dezembro de 1830. Era filho de uma das famílias mantuanas, a nobreza crioula da Venezuela sob a Espanha. Aos 14 anos foi mandado à Europa, como era costume dos americanos ricos. Em 1802 casou em Madri e voltou à Venezuela, onde a mulher morreu de repente, de febre amarela.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l2",
+   "tipo": "fato",
+   "texto": "Em 19 de janeiro de 1824, de Pativilca, no Peru, Bolívar escreveu a Simón Rodríguez, o antigo mestre: lembra-se de quando fomos juntos ao Monte Sacro, em Roma, jurar sobre aquela terra santa a liberdade da pátria? E diz: o senhor formou o meu coração para a liberdade, para a justiça, para o grande, para o belo; eu segui o caminho que o senhor me apontou.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l3",
+   "tipo": "fato",
+   "texto": "Bolívar levou à independência o que hoje são a Bolívia, a Colômbia, o Equador, o Panamá, o Peru e a Venezuela. Em 18 de agosto de 1805, no Monte Sacro, em Roma, jurou acabar com o domínio espanhol nas Américas; o mestre dele, Simón Rodríguez, era discípulo de Rousseau, e essa tutela costuma ser vista como a base das ideias dele. Em 1816, depois de prometer abolir a escravidão, recebeu ajuda militar de Alexandre Pétion, presidente do Haiti. Em 9 de dezembro de 1824, Sucre venceu os realistas em Ayacucho. Bolívar aceitou a ditadura no Peru e, em 27 de agosto de 1828, assumiu o poder supremo na Colômbia. Em 25 de setembro de 1828, escapou de um atentado pela janela do palácio de San Carlos, em Bogotá. Morreu de tuberculose em 1830. A Bolívia e a Venezuela, que se chama República Bolivariana, levam o nome dele. Em 2010, uma comissão criada pelo presidente Hugo Chávez exumou os restos dele para ver se tinha sido envenenado, e o resultado, em 2011, foi inconclusivo.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Lynch, Arana, Masur e outros que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l4",
+   "tipo": "fato",
+   "texto": "Em 15 de junho de 1813, em Trujillo, na Venezuela, Bolívar assinou o decreto de guerra a morte: espanhóis e canários, contem com a morte, mesmo indiferentes, se não trabalharem ativamente pela independência da América; americanos, contem com a vida, mesmo culpados. O decreto justificava a medida com os crimes dos soldados espanhóis depois da queda da primeira república. A guerra a morte foi praticada pelos dois lados: Bolívar mandou executar prisioneiros espanhóis em Caracas e em La Guaira em fevereiro de 1814, e o general realista Morillo mandou matar cidadãos ilustres de Nova Granada de 1815 a 1817. O decreto valeu até 26 de novembro de 1820, quando Bolívar e Morillo assinaram um tratado para regularizar a guerra.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o texto do decreto foi lido numa tradução inglesa que a própria página diz estar sob revisão, e o original em espanhol não foi aberto.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l5",
+   "tipo": "fato",
+   "texto": "Na Carta da Jamaica, escrita em Kingston em 6 de setembro de 1815 como resposta a um cavalheiro da ilha, Bolívar diz que os americanos do sul são um pequeno gênero humano, com um mundo à parte; que não são índios nem europeus, mas uma espécie intermediária entre os legítimos proprietários do país e os usurpadores espanhóis. Diz que deseja ver formar-se na América a maior nação do mundo, menos pela extensão e pela riqueza do que pela liberdade e pela glória. Acha impossível uma nação só, porque climas, situações, interesses e caracteres dividem a América. E sonha com um congresso no istmo do Panamá, como o de Corinto para os gregos.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l6",
+   "tipo": "fato",
+   "texto": "Em Les Cayes, no Haiti, em 8 de fevereiro de 1816, Bolívar escreveu em francês ao presidente Pétion que estava esmagado pelo peso dos favores dele. Disse que, na proclamação aos venezuelanos e nos decretos que ia expedir pela liberdade dos escravos, não sabia se poderia deixar à posteridade um testemunho da filantropia de Pétion, e perguntou se devia nomeá-lo como o autor da liberdade deles.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l7",
+   "tipo": "fato",
+   "texto": "De Carúpano, na Venezuela, em 27 de junho de 1816, Bolívar escreveu ao general Marion, governador de Les Cayes: proclamei a liberdade absoluta dos escravos. E acrescentou que a tirania dos espanhóis os tinha deixado com tanto terror que tinham perdido até o desejo de ser livres; muitos seguiram os espanhóis ou foram levados por navios ingleses e vendidos nas colônias vizinhas, e só uns cem se apresentaram.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l8",
+   "tipo": "disputa",
+   "texto": "Em julho de 1822, Bolívar e San Martín, os dois grandes generais da independência do sul, se encontraram em Guayaquil. O que se disse ali, cada lado conta de um jeito.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "O segundo lado vem da Wikipedia em inglês; as cartas de San Martín e os estudos que ela resume não foram abertos.",
+   "de_quem": "Bolívar, em carta a Santander, e os historiadores resumidos pela Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Bolívar escreveu a Santander, em 29 de julho de 1822, que a visita durou 36 ou 40 horas e foi só isso, uma visita: abraçaram-se, conversaram e se despediram. San Martín não trouxe projeto nem exigiu nada, prometeu amizade eterna à Colômbia, não quer ser rei, mas também não quer a democracia, e sim um príncipe da Europa reinando no Peru. Disse que ia se retirar para Mendoza, cansado do mando.",
+     "de_quem": "Bolívar, carta a Santander",
+     "fonte": "s6"
+    },
+    {
+     "texto": "San Martín tinha tomado Lima e declarado a independência do Peru. Segundo o resumo da Wikipedia, os dois não chegaram a um acordo, nem quando San Martín se ofereceu para servir sob as ordens de Bolívar. Bolívar queria repúblicas; San Martín, monarquias constitucionais. Depois do encontro, San Martín renunciou no Peru, voltou à Argentina e foi morrer na França.",
+     "de_quem": "historiadores resumidos pela Wikipedia em inglês",
+     "fonte": "s7"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l9",
+   "tipo": "fato",
+   "texto": "De Barranquilla, em 9 de novembro de 1830, um mês antes de morrer, Bolívar escreveu ao general Juan José Flores que, em vinte anos de mando, só tirou poucas certezas: primeira, a América é ingovernável para nós; segunda, quem serve a uma revolução ara no mar; terceira, a única coisa que se pode fazer na América é emigrar. O organizador das cartas avisa que esse trecho vem de uma cópia e que não se sabe a ordem certa dos fragmentos.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l10",
+   "tipo": "fato",
+   "texto": "Na última proclamação, assinada na fazenda de San Pedro, em Santa Marta, em 10 de dezembro de 1830, Bolívar escreve aos colombianos: trabalhei com desinteresse, abandonando a minha fortuna e até a minha tranquilidade; meus inimigos abusaram da vossa credulidade e pisaram no que me é mais sagrado, a minha reputação e o meu amor à liberdade; eu os perdoo. E termina: se a minha morte contribuir para que cessem os partidos e se consolide a união, descerei tranquilo ao sepulcro.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l11",
+   "tipo": "disputa",
+   "texto": "Herói da liberdade ou ditador? A pergunta já estava viva no século 19.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O verbete de 1858 saiu sem assinatura; a autoria de Karl Marx vem da bibliografia da Wikipedia em inglês e não foi conferida em outra fonte. O texto digitalizado tem falhas de leitura, mas os trechos usados aqui se leem.",
+   "de_quem": "Bolívar sobre si mesmo e o verbete de 1858 da New American Cyclopaedia, atribuído a Karl Marx",
+   "lados": [
+    {
+     "texto": "Na última proclamação, Bolívar se vê como quem trabalhou com desinteresse pela liberdade e foi vítima de perseguidores.",
+     "de_quem": "Bolívar, última proclamação, 1830",
+     "fonte": "s8"
+    },
+    {
+     "texto": "O verbete de 1858 o pinta como um homem avesso a todo esforço prolongado, cuja ditadura virou anarquia militar nas mãos de favoritos. Diz que ele entregou Miranda, o primeiro chefe da independência, aos espanhóis em 1812, e que fugiu mais de uma vez diante do inimigo. Conta também que Pétion lhe deu grande ajuda depois que ele prometeu emancipar os escravos.",
+     "de_quem": "verbete Bolivar y Ponte, atribuído a Karl Marx",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "l12",
+   "tipo": "fato",
+   "texto": "Manuela Sáenz nasceu em Quito em 1797 e morreu em Paita, no Peru, em 1856. Viveu com Bolívar de 1822 até a morte dele. Em 25 de setembro de 1828, quando oficiais tentaram matá-lo em Bogotá, ela o convenceu a fugir pela janela, enfrentou os atacantes e os levou de sala em sala, fingindo se perder, até eles desistirem e a espancarem. Desde então Bolívar a chamou de libertadora do Libertador.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e as cartas que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-bolivar-c1",
+   "tipo": "pergunta",
+   "frente": "Na Carta da Jamaica, como Bolívar descreve os americanos do sul?",
+   "verso": "Nem índios nem europeus: uma espécie intermediária entre os legítimos donos da terra e os usurpadores espanhóis. Um pequeno gênero humano, com um mundo à parte."
+  },
+  {
+   "id": "v-bolivar-c2",
+   "tipo": "pergunta",
+   "frente": "Qual é a segunda certeza da carta de Bolívar a Flores, em 1830?",
+   "verso": "Quem serve a uma revolução ara no mar."
+  },
+  {
+   "id": "v-bolivar-c3",
+   "tipo": "pergunta",
+   "frente": "O que Bolívar prometeu ao presidente Pétion, do Haiti, em troca de ajuda?",
+   "verso": "Abolir a escravidão. Em 1816, perguntou a Pétion se podia chamá-lo de autor da liberdade dos escravos.",
+   "img": "i-v4-bolivar-holl"
+  },
+  {
+   "id": "v-bolivar-c4",
+   "tipo": "pergunta",
+   "frente": "Quem salvou Bolívar do atentado de 25 de setembro de 1828, em Bogotá?",
+   "verso": "Manuela Sáenz, que o fez fugir pela janela. Ele passou a chamá-la de libertadora do Libertador."
+  },
+  {
+   "id": "v-bolivar-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ee-bolivar-haiti"
+  },
+  {
+   "id": "v-bolivar-c6",
+   "tipo": "onde",
+   "frente": "Onde Bolívar nasceu?",
+   "no": "bolivar"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Cartas del Libertador, tomo 1, no Internet Archive (a Carta da Jamaica e as cartas do Haiti)",
+    "url": "https://archive.org/details/vicente-lecuna-cartas-del-libertador-tomo-I",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Bolívar com as próprias palavras, em espanhol: a Carta da Jamaica e o ano de 1816 no Haiti."
+  },
+  {
+   "site": {
+    "titulo": "Cartas del Libertador, tomo 9, no Internet Archive (as cartas de 1830)",
+    "url": "https://archive.org/details/vicente-lecuna-cartas-del-libertador-tomo-ix",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O último ano: a carta a Flores e a última proclamação."
+  },
+  {
+   "livro": "l-v4-bolivar-general-labirinto",
+   "por_que": "Gabriel García Márquez conta a última viagem de Bolívar pelo rio Magdalena, doente e derrotado, longe da estátua."
+  },
+  {
+   "site": {
+    "titulo": "The New American Cyclopaedia, volume 3 (1858), no Internet Archive",
+    "url": "https://archive.org/details/newamericancycl03riplgoog",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O verbete hostil atribuído a Marx, nas páginas 440 a 446. Leia junto com as cartas de Bolívar."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador venezuelano nem por um historiador do Haiti."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The New American Cyclopaedia, volume 3 (Nova York, D. Appleton, 1858), verbete Bolivar y Ponte, Simon, páginas 440 a 446, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/newamericancycl03riplgoog",
+   "ano": 1858,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Vicente Lecuna (org.), Cartas del Libertador, tomo 4 (Caracas, 1929), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/vicente-lecuna-cartas-del-libertador-tomo-iv",
+   "autor": "Simón Bolívar",
+   "ano": 1929,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Simón Bolívar",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Decree of War to the Death",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Decree_of_War_to_the_Death",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Vicente Lecuna (org.), Cartas del Libertador, tomo 1 (Caracas, 1929), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/vicente-lecuna-cartas-del-libertador-tomo-I",
+   "autor": "Simón Bolívar",
+   "ano": 1929,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Vicente Lecuna (org.), Cartas del Libertador, tomo 3 (Caracas, 1929), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/vicente-lecuna-cartas-del-libertador-tomo-iii",
+   "autor": "Simón Bolívar",
+   "ano": 1929,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Guayaquil Conference",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Guayaquil_Conference",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Vicente Lecuna (org.), Cartas del Libertador, tomo 9 (Caracas, 1929), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/vicente-lecuna-cartas-del-libertador-tomo-ix",
+   "autor": "Simón Bolívar",
+   "ano": 1929,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Manuela Sáenz",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Manuela_S%C3%A1enz",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Hosts fora do alcance nesta sessão: marxists.org, cervantesvirtual.com, scielo da Venezuela e da Colômbia, Britannica (403). O filme Libertador (2013) ficou sem ficha porque a página dele não abriu. A região veio da lista como europa-sul; o nó usa america-sul, a da cultura dele."
+}

@@ -1,0 +1,582 @@
+{
+ "v": 1,
+ "no": "axum",
+ "lote": "g11ec",
+ "molde": "episodio",
+ "tamanho": "completo",
+ "nomes": [
+  "Aksum",
+  "Reino de Aksum",
+  "Kingdom of Aksum",
+  "Império axumita",
+  "Auxumitas",
+  "አክሱም"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Axum foi um reino das terras altas da Etiópia e da Eritreia, ligado ao mar Vermelho pelo porto de Adúlis. Vendia marfim, trocava ouro, cunhava moedas e escrevia em ge'ez e em grego. No século 4, com o rei Ezana, passou a ser cristão. No fim do século 3, os escritos de Mani o contaram entre as quatro grandes potências do mundo."
+     ],
+     "afirma": [
+      "a1",
+      "a2",
+      "a7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Reis com nome",
+     "texto": [
+      "O primeiro nome vem de fora. O Périplo, guia de um mercador grego do século 1, fala de Zoscales, que governava a costa: avarento e sempre querendo mais, mas correto e conhecedor das letras gregas.",
+      "Depois, os reis falam de si. Ezana, no século 4, abre as inscrições com a sua lista: rei de Axum, de Himyar, de Raydan, de Sabá, de Salhen, de Siyamo, dos beja e de Kasu. Dois séculos depois, o rei Kaleb, que Cosmas chama de Elesbaan, se prepara para atravessar o mar Vermelho com um exército."
+     ],
+     "afirma": [
+      "a1",
+      "a2",
+      "a4",
+      "a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Marfim, ouro e um mar no meio",
+     "texto": [
+      "Axum ficava entre duas riquezas. De um lado, o interior, de onde vinha todo o marfim de além do Nilo. Do outro, o mar Vermelho, por onde chegavam panos do Egito, vidro, ferro e vinho.",
+      "Para o ouro, havia a troca muda de Sasu: os mercadores do rei deixavam carne, sal e ferro, os de lá punham pepitas ao lado, e ninguém dizia uma palavra. E o mar levava à Índia: Justiniano chegou a pedir que Axum comprasse seda indiana para os romanos, mas os persas compravam a carga inteira nos portos."
+     ],
+     "afirma": [
+      "a1",
+      "a5",
+      "a4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g11ec-axum-indico"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O começo: a cidade do marfim",
+     "texto": [
+      "No século 1, o Périplo já conhece a cidade dos axumitas, a oito dias do porto de Adúlis. No fim do século 3, Mani a põe ao lado de Roma, da Pérsia e da China."
+     ],
+     "afirma": [
+      "a1",
+      "a7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O meio: Ezana e a cruz",
+     "texto": [
+      "No século 4, Ezana se diz primeiro filho do deus Mahram; nas últimas inscrições, fala no Senhor do Céu. A cruz entra nas moedas no lugar do sol e da lua. Numa inscrição em ge'ez, ele conta como foi contra os noba e os de Kasu, no Nilo, queimou cidades e ergueu um trono ao Senhor do Céu onde dois rios se encontram."
+     ],
+     "afirma": [
+      "a2",
+      "a3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O meio: Kaleb do outro lado do mar",
+     "texto": [
+      "No século 6, segundo Procópio, o rei cristão de Axum atravessa o mar Vermelho contra os homeritas, que oprimiam os cristãos da outra margem. Vence, mata o rei deles e põe um rei cristão, que lhe paga tributo. Em Adúlis, por volta de 525, Cosmas vê o rei Elesbaan, também chamado Kaleb, se preparando para essa guerra."
+     ],
+     "afirma": [
+      "a4",
+      "a5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O fim: uma rainha ou o mar fechado?",
+     "texto": [
+      "Por volta de 615, Axum recebe muçulmanos de Meca que fogem da perseguição. Depois, aos poucos, perde o mar: o comércio com o mundo romano é cortado, as moedas param e a capital vai para o interior. Por volta de 960, Axum cai. A tradição fala de uma rainha que a saqueou; quem estuda discute."
+     ],
+     "afirma": [
+      "a7",
+      "a6",
+      "a9"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 50,
+      "ate": 960,
+      "marcos": [
+       {
+        "ano": 50,
+        "data": "século 1",
+        "titulo": "O Périplo fala da cidade dos axumitas",
+        "afirma": "a1"
+       },
+       {
+        "ano": 290,
+        "data": "fim do século 3",
+        "titulo": "Mani conta Axum entre quatro grandes reinos",
+        "afirma": "a7"
+       },
+       {
+        "ano": 356,
+        "titulo": "Constâncio escreve a Ezana e ao irmão",
+        "afirma": "a2"
+       },
+       {
+        "ano": 525,
+        "data": "c. 525",
+        "titulo": "Kaleb se prepara para atravessar o mar",
+        "afirma": "a5"
+       },
+       {
+        "ano": 615,
+        "titulo": "Refugiados de Meca chegam ao Negus",
+        "afirma": "a7"
+       },
+       {
+        "ano": 960,
+        "data": "c. 960",
+        "titulo": "Axum cai, em circunstâncias incertas",
+        "afirma": "a9"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Os reis de Axum",
+        "afirma": [
+         "a2",
+         "a3"
+        ]
+       },
+       {
+        "titulo": "Os que vinham de fora",
+        "afirma": [
+         "a1",
+         "a4",
+         "a5",
+         "a6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de Axum, do século 1 a c. 960: o Périplo fala da cidade dos axumitas; no fim do século 3, Mani a conta entre os quatro grandes reinos; em 356, o imperador Constâncio escreve a Ezana; por volta de 525, Kaleb se prepara para atravessar o mar; em 615, refugiados de Meca chegam ao Negus; por volta de 960, Axum cai. Embaixo, os dois lados que contam: os reis, nas inscrições, e os que vinham de fora."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Pedras de pé e uma língua",
+     "texto": [
+      "Ficaram as estelas, pedras altas que marcavam túmulos. A maior teria 33 metros se não tivesse quebrado. Uma de 24 metros foi levada para Roma em 1937 e só voltou em 2005.",
+      "Ficou a escrita: o ge'ez, que Ezana fez língua oficial ao lado do grego e que ganhou vogais. E ficou a lenda: Menelik teria trazido a Arca até Aksum, onde Satanás largou uma pedra enorme ao saber que ela chegava."
+     ],
+     "afirma": [
+      "a7",
+      "a8",
+      "a10"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g11ec-kebra-axum",
+      "c-v4-g11ec-axum-elesbao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Os reis falam de si",
+     "texto": [
+      "Ezana conta as guerras na primeira pessoa e diz que os inimigos quebraram juramentos e mataram os vizinhos. Conta os povos que venceu, as cidades que queimou e o trono que ergueu. É a voz do vencedor."
+     ],
+     "afirma": [
+      "a3",
+      "a2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Os de fora: mercadores e romanos",
+     "texto": [
+      "O mercador do Périplo olha para Axum como quem vende e compra. Cosmas copia as inscrições gregas de Adúlis e descreve a troca muda do ouro. Para Procópio, Axum é um aliado que Justiniano quer contra a Pérsia."
+     ],
+     "afirma": [
+      "a1",
+      "a5",
+      "a4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Os de fora: os refugiados de Meca",
+     "texto": [
+      "Para a tradição muçulmana, contada por Ibn Ishaq, o rei da Abissínia é o Negus justo que acolheu os perseguidos e chorou ao ouvir a sura de Maria."
+     ],
+     "afirma": [
+      "a6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "A terra conta a sua lenda",
+     "texto": [
+      "No norte da Etiópia, a história de Aksum se conta como lenda: a Arca chegou, Satanás fugiu, e a pedra que ele largou ainda está lá. E o fim do reino, para a tradição, tem o rosto de uma rainha, Gudit."
+     ],
+     "afirma": [
+      "a10",
+      "a9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O parque das estelas",
+     "texto": [
+      "Em Aksum, no parque das estelas do norte, está a estela de 24 metros que voltou de Roma e foi erguida de novo em 2008. Ao lado, jaz quebrada a Grande Estela. O sítio está na lista do patrimônio mundial da UNESCO desde 1980."
+     ],
+     "afirma": [
+      "a8"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "axum",
+       "kush-meroe",
+       "geo-alexandria"
+      ],
+      "recorte": "auto"
+     },
+     "descricao": "Um mapa do Nilo e do mar Vermelho com Aksum nas terras altas da Etiópia, Méroe, no Nilo, para onde Ezana mandou o seu exército, e Alexandria, de onde vinham mercadores para o porto de Adúlis."
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "a1",
+   "tipo": "fato",
+   "texto": "O Périplo do Mar Eritreu, guia escrito por um mercador do século 1, descreve Adúlis, um porto no fundo de uma baía do mar Vermelho. De lá são três dias até Coloe, o primeiro mercado de marfim, e mais cinco até a cidade dos axumitas, para onde vai todo o marfim de além do Nilo antes de descer a Adúlis. A costa é governada por Zoscales, avarento e sempre querendo mais, mas correto e conhecedor das letras gregas. Chegam ali panos do Egito, vidro, latão usado em pedaços no lugar de moeda, ferro para as lanças contra os elefantes e um pouco de vinho da Itália.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a2",
+   "tipo": "fato",
+   "texto": "As inscrições de Ezana começam todas com os seus títulos: rei de Axum, de Himyar, de Raydan, de Sabá, de Salhen, de Siyamo, dos beja e de Kasu. As primeiras o dizem filho do deus invencível Mahram; as últimas falam no Senhor do Céu. Nas moedas do fim do reinado, a cruz toma o lugar do disco do sol e do crescente da lua. Em 356 o imperador Constâncio escreveu a Aizanas e Sazanas, que Budge identifica com Ezana e o irmão dele.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a3",
+   "tipo": "fato",
+   "texto": "Numa inscrição em ge'ez, Ezana conta que, pela força do Senhor do Céu, fez guerra aos noba, que tinham quebrado os juramentos e atacado os povos vizinhos. Lutou no rio Takaze, perseguiu os fugitivos por 23 dias, queimou cidades de tijolo e de junco e jogou no rio Seda, o Nilo, a comida, o cobre, o ferro e o algodão deles; barcos cheios de homens e mulheres foram afundados. Depois enfrentou os de Kasu onde o Seda e o Takaze se encontram, mandou destruir as cidades de tijolo de Alwa e Daro e ergueu ali um trono ao Senhor do Céu.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a4",
+   "tipo": "fato",
+   "texto": "Procópio conta que os etíopes chamados auxomitas têm esse nome porque o rei mora na cidade de Auxomis, a cinco dias de barco do outro lado do mar. O rei Helesteu, cristão, soube que os homeritas, na outra margem, oprimiam os cristãos de lá: atravessou com uma frota, venceu, matou o rei deles e pôs um rei cristão, que lhe pagava tributo. O imperador Justiniano pediu que os etíopes fizessem causa comum com os romanos contra os persas e que comprassem seda da Índia e a vendessem aos romanos, mas isso não deu certo, porque os mercadores persas ficavam nos portos onde os navios indianos chegavam e compravam a carga inteira.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a5",
+   "tipo": "fato",
+   "texto": "Cosmas conta que Adúlis, o porto dos axomitas, recebe mercadores de Alexandria e do golfo de Elá, e que ali, na estrada para Axomis, havia uma cadeira de mármore coberta de letras gregas. Ele estava lá no começo do reinado de Justino, quando Elesbaan, rei dos axomitas, se preparava para atacar os homeritas; o tradutor McCrindle data essa visita por volta de 525, conta que Cosmas copiou ali as inscrições gregas a pedido do governador e cita a nota de Montfaucon segundo a qual Elesbaan também se chamava Kaleb. Cosmas também conta que, a cada dois anos, o rei manda agentes com uns quinhentos mercadores a Sasu, terra de minas de ouro: eles deixam carne, sal e ferro sobre uma cerca de espinhos, os de lá põem ao lado pepitas de ouro, e a troca se faz sem palavras, porque ninguém fala a língua do outro.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a6",
+   "tipo": "fato",
+   "texto": "Ibn Ishaq conta que, perseguidos em Meca, seguidores do Profeta fugiram para a Abissínia, oitenta e três homens além das crianças. Os coraixitas mandaram dois homens com presentes para pedir que o rei, o Negus, os entregasse. O Negus respondeu que não trairia quem tinha pedido a sua proteção sem ouvi-los. Ja'far falou por eles e leu um trecho da sura de Maria; o Negus chorou até molhar a barba e disse que aquilo e o que Jesus trouxe vinham do mesmo nicho. E os deixou viver em paz no seu país.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a7",
+   "tipo": "fato",
+   "texto": "No fim do século 3, os Kephalaia de Mani contaram Axum entre as quatro grandes potências do mundo, com Roma, a Pérsia e a China. No século 4, Ezana fez do ge'ez língua oficial, ao lado do grego, e a escrita ganhou vogais. Em 615, muçulmanos de Meca fugidos da perseguição receberam refúgio no reino. As estelas marcavam túmulos, e a maior teria 33 metros se não tivesse quebrado.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a8",
+   "tipo": "fato",
+   "texto": "Uma estela de Axum do século 4, com 24 metros e 160 toneladas, foi levada para a Itália em 1937 como despojo de guerra, cortada em três, e erguida em Roma, perto da Porta Capena. Por um acordo de 1947, a Itália se comprometeu a devolvê-la. Os três pedaços voltaram de avião em abril de 2005, e a estela foi erguida de novo em Axum e mostrada em 4 de setembro de 2008. A Grande Estela, de uns 33 metros, jaz quebrada no parque das estelas do norte. O sítio está na lista do patrimônio mundial da UNESCO desde 1980.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a9",
+   "tipo": "disputa",
+   "texto": "Axum caiu em circunstâncias incertas por volta de 960, depois de uns três séculos pouco conhecidos. Há mais de uma explicação.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "historiadores resumidos pela Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "A tradição local conta que uma rainha, Gudit, saqueou Axum por volta de 960; o viajante árabe Ibn Hawqal, por volta de 980, fala de uma rainha que reinava havia trinta anos. Estudiosos duvidam que ela tenha existido.",
+     "de_quem": "a tradição etíope e Ibn Hawqal, segundo a Wikipedia em inglês",
+     "fonte": "s7"
+    },
+    {
+     "texto": "Outros explicam a queda pelo comércio: as conquistas árabes cortaram o caminho para o mundo romano, os beja tomaram as terras altas da Eritreia no fim do século 7 e afastaram Axum dos portos, as moedas deixaram de ser cunhadas e a capital foi para o interior.",
+     "de_quem": "historiadores resumidos pela Wikipedia em inglês",
+     "fonte": "s7"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a10",
+   "tipo": "tradicao",
+   "texto": "Numa lenda contada no norte da Etiópia e resumida por Budge, Menelik leva a Arca de Maria até Aksum. Lá encontra Satanás construindo uma casa para lutar contra Deus. Quando sabe que a Arca chegou, Satanás para, derruba o que fez e vai embora. Com as pedras, Menelik constrói uma igreja para a Arca, e uma pedra enorme que Satanás deixou cair está até hoje no lugar onde caiu.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "uma lenda do norte da Etiópia, em várias versões, resumida por Budge na introdução ao Kebra Nagast (1922)",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-axum-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo o Périplo, o que chegava à cidade dos axumitas vindo de além do Nilo?",
+   "verso": "Todo o marfim, que depois descia para o porto de Adúlis, no mar Vermelho."
+  },
+  {
+   "id": "v-axum-c2",
+   "tipo": "pergunta",
+   "frente": "O que mudou nas moedas de Ezana no fim do reinado?",
+   "verso": "A cruz tomou o lugar do disco do sol e do crescente da lua."
+  },
+  {
+   "id": "v-axum-c3",
+   "tipo": "pergunta",
+   "frente": "Como os mercadores de Axum compravam ouro em Sasu, segundo Cosmas?",
+   "verso": "Por troca muda: deixavam carne, sal e ferro, os de lá punham pepitas de ouro ao lado, e ninguém falava a língua do outro."
+  },
+  {
+   "id": "v-axum-c4",
+   "tipo": "pergunta",
+   "frente": "O que o Negus respondeu aos enviados de Meca que pediam os refugiados?",
+   "verso": "Que não trairia quem tinha pedido a sua proteção. Ouviu Ja'far ler a sura de Maria, chorou e os deixou em paz."
+  },
+  {
+   "id": "v-axum-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g11ec-axum-kush"
+  },
+  {
+   "id": "v-axum-c6",
+   "tipo": "onde",
+   "frente": "Onde ficava a capital do reino cujo porto era Adúlis?",
+   "no": "axum"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "The Periplus of the Erythraean Sea, tradução de W. H. Schoff (1912), no Internet Archive",
+    "url": "https://archive.org/details/periplusoferythr00scho",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Os parágrafos 4 a 6: Adúlis, o caminho do marfim e o rei Zoscales."
+  },
+  {
+   "site": {
+    "titulo": "Cosmas Indicopleustes, Topografia Cristã, tradução de J. W. McCrindle (1897), no Internet Archive",
+    "url": "https://archive.org/details/christiantopogra00cosm",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O livro 2: a troca muda do ouro de Sasu e a cadeira de mármore de Adúlis."
+  },
+  {
+   "site": {
+    "titulo": "Procópio de Cesareia, História das Guerras, livros 1 e 2, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/16764",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O livro 1, capítulos 19 e 20: Kaleb no Iêmen e o pedido de Justiniano sobre a seda."
+  },
+  {
+   "site": {
+    "titulo": "E. A. Wallis Budge, A History of Ethiopia, Nubia and Abyssinia, volume 1 (1928), no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.499166",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "As inscrições de Ezana em inglês, da guerra contra os noba à lista dos títulos."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da Etiópia antiga nem por alguém de Aksum."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The Periplus of the Erythraean Sea, de um mercador do século 1, tradução inglesa de W. H. Schoff (1912), parágrafos 4 a 6, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/periplusoferythr00scho",
+   "autor": "W. H. Schoff (tradutor)",
+   "ano": 1912,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Inscrição de Ezana contra os noba (Littmann, número 11), na tradução de E. A. Wallis Budge, A History of Ethiopia, Nubia and Abyssinia, volume 1 (1928), páginas 249 a 257, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.499166",
+   "autor": "E. A. Wallis Budge (tradutor)",
+   "ano": 1928,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "E. A. Wallis Budge, A History of Ethiopia, Nubia and Abyssinia, volume 1 (1928), páginas 242 a 244, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.499166",
+   "autor": "E. A. Wallis Budge",
+   "ano": 1928,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Procópio de Cesareia, História das Guerras, livro 1, capítulos 19 e 20, tradução inglesa de H. B. Dewing (1914), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/16764",
+   "autor": "Procópio de Cesareia",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Cosmas Indicopleustes, Topografia Cristã, livro 2, tradução inglesa e notas de J. W. McCrindle (1897), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/christiantopogra00cosm",
+   "autor": "Cosmas Indicopleustes",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Ibn Ishaq, Sirat Rasul Allah, na tradução inglesa de A. Guillaume, The Life of Muhammad, a emigração para a Abissínia, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/IbnIshaqMuhammad",
+   "autor": "Ibn Ishaq",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Kingdom of Aksum",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Obelisk of Axum",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Obelisk_of_Axum",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "E. A. Wallis Budge, introdução à tradução do Kebra Nagast (1922), seção 4, lendas modernas do norte da Etiópia, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/queenofshebahero00kebr",
+   "autor": "E. A. Wallis Budge",
+   "ano": 1922,
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sem_imagem": "As fotos livres de Aksum estão no Commons, que respondeu 429 a todos os pedidos de download deste servidor, e o Met e o Art Institute não têm peça do reino de Axum com imagem livre.",
+ "sobre": "Fotos escolhidas no Commons e não baixadas por causa do 429: Aksum,_stele_3_detta_di_re_ezana,_l'unica_mai_crollata_01.jpg e Aksum,_iscrizione_di_re_ezana,_in_greco,_sabeo_e_ge'ez,_330-350_dc_ca._07_eizana.jpg, as duas de Sailko, CC BY 3.0. Se a costura conseguir baixar, podem entrar em o-que-ficou e em quem."
+}

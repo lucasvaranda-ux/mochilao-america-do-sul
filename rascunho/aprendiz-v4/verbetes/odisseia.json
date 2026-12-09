@@ -1,0 +1,702 @@
+{
+ "v": 1,
+ "no": "odisseia",
+ "lote": "g02ea",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Odyssey",
+  "Odysseia",
+  "Ὀδύσσεια",
+  "Odisea",
+  "Odyssée",
+  "Ulisses",
+  "Odisseu",
+  "Odysseus"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A Odisseia conta a volta de Odisseu, que os romanos chamaram Ulisses, da guerra de Troia para casa, na ilha de Ítaca. No caminho ele perde o navio e todos os companheiros. Em casa, a mulher, Penélope, segura os homens que querem casar com ela. O poema grego tem 24 cantos e é atribuído a Homero, mas quando e como foi feito ainda se discute."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f5",
+      "f11"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Conta-me, Musa, do homem astuto que andou por muitos caminhos depois de saquear a famosa cidade de Troia.",
+     "obra": "Odisseia",
+     "onde": "canto 1, primeiros versos",
+     "autor": "Homero (atribuída)",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa em prosa de Samuel Butler (1900)",
+     "fonte": "s1"
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Ítaca sem rei",
+     "texto": [
+      "Todos os que escaparam de Troia já estão em casa, menos Odisseu. A deusa Calipso o prende numa caverna e quer casar com ele. Os deuses têm pena dele, menos Poseidon.",
+      "Em Ítaca, os pretendentes gastam a casa em banquetes. Penélope prometeu escolher um deles quando acabasse a mortalha do sogro. De dia tecia, de noite desfazia, à luz de tochas. Enganou-os três anos, até uma criada contar. Atena, disfarçada, anima o filho, Telêmaco, a ir atrás de notícias do pai em Pilos e em Esparta."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A jangada e os feácios",
+     "texto": [
+      "Os deuses mandam Hermes a Calipso, e ela deixa Odisseu partir numa jangada. Poseidon a desmancha numa tempestade. Odisseu chega nadando à terra dos feácios. A princesa Nausícaa, que foi lavar roupa no rio, mostra a ele o caminho do palácio do pai, o rei Alcínoo.",
+      "No banquete, o cantor cego Demódoco canta a guerra de Troia. Odisseu cobre o rosto com o manto e chora. Só o rei percebe. Então ele diz quem é: Odisseu, filho de Laertes. E conta as suas viagens."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O ciclope, Circe e os mortos",
+     "texto": [
+      "O ciclope Polifemo, gigante de um olho só, prende os gregos numa caverna e come dois de cada vez. Odisseu diz que se chama Ninguém, embebeda o gigante e fura o olho dele com uma estaca em brasa. Polifemo grita aos vizinhos que Ninguém o está matando, e eles vão embora. Os gregos fogem agarrados aos carneiros.",
+      "Depois vêm Circe, que transforma homens em porcos, a casa dos mortos, onde Odisseu fala com o adivinho Tirésias e com a sombra da mãe, e as sereias, que ele ouve amarrado ao mastro. Na ilha do Sol, os companheiros comem os bois do deus. Zeus parte o navio com um raio. Só Odisseu escapa."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O mendigo em casa",
+     "texto": [
+      "Os feácios levam Odisseu dormindo até Ítaca. Atena o transforma num mendigo velho. Ele vai primeiro à cabana do porqueiro Eumeu, fiel ao dono, e ali se revela a Telêmaco.",
+      "No palácio, o velho cão Argos, largado no esterco, reconhece o dono, abana o rabo e morre. Os pretendentes zombam do mendigo. A velha ama Euricleia, ao lavar os pés dele, vê a cicatriz que um javali deixou e o reconhece. Ele a manda ficar quieta."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O arco e a cama",
+     "texto": [
+      "Penélope propõe uma prova: vai casar com quem armar o arco de Odisseu e passar a flecha pelos doze machados. Nenhum pretendente consegue. O mendigo arma o arco sem esforço e acerta. Com Telêmaco e dois servos fiéis, mata os pretendentes.",
+      "Penélope ainda desconfia. Manda tirar a cama do quarto. Odisseu se zanga: ele mesmo fez a cama em volta de um tronco de oliveira plantado no chão, e ninguém pode movê-la. Só então ela o abraça. No fim, Atena faz a paz em Ítaca."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "Ítaca sem rei"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "A jangada e os feácios"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O ciclope, Circe e os mortos"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "O mendigo em casa",
+        "img": "i-v4-odisseia-euricleia"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O arco e a cama",
+        "img": "i-v4-odisseia-penelope"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros da Odisseia, na ordem do poema: Ítaca tomada pelos pretendentes enquanto Penélope tece e desfaz a mortalha; a jangada de Odisseu e a chegada à terra dos feácios; o ciclope, Circe, os mortos e as sereias; Odisseu disfarçado de mendigo, reconhecido pelo cão Argos e pela ama Euricleia; a prova do arco, a morte dos pretendentes e o segredo da cama."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Odisseu",
+        "outros_nomes": [
+         "Ulisses",
+         "Odysseus"
+        ],
+        "linha": "Herói grego que lutou em Troia. Quer voltar para a mulher e para a sua terra, Ítaca.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Penélope",
+        "linha": "Mulher de Odisseu. Engana os pretendentes com uma mortalha que nunca fica pronta.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Telêmaco",
+        "linha": "Filho de Odisseu. Sai pelo mar atrás de notícias do pai.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Atena",
+        "outros_nomes": [
+         "Minerva"
+        ],
+        "linha": "Deusa que protege Odisseu e o filho. Muda de forma para ajudá-los.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Poseidon",
+        "outros_nomes": [
+         "Netuno"
+        ],
+        "linha": "Deus do mar. Persegue Odisseu porque ele cegou Polifemo, filho do deus.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Calipso",
+        "linha": "Deusa que prende Odisseu numa caverna e quer casar com ele.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Nausícaa",
+        "linha": "Princesa dos feácios. Encontra Odisseu e mostra a ele o caminho do palácio do pai, Alcínoo.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Demódoco",
+        "linha": "Cantor cego da corte dos feácios. Canta a guerra de Troia.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Polifemo",
+        "linha": "Ciclope, gigante de um olho só. Come os companheiros de Odisseu.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Circe",
+        "linha": "Feiticeira que transforma os homens de Odisseu em porcos.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Eumeu",
+        "linha": "Porqueiro de Odisseu, fiel ao dono.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Euricleia",
+        "linha": "A velha ama de Odisseu. Conhece a cicatriz que o javali deixou nele.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Argos",
+        "linha": "O cão de Odisseu, velho e largado no esterco.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Antínoo e Eurímaco",
+        "outros_nomes": [
+         "os pretendentes"
+        ],
+        "linha": "Dois dos pretendentes, jovens nobres que gastam a casa de Odisseu e querem casar com Penélope.",
+        "afirma": "f1"
+       }
+      ]
+     },
+     "descricao": "Os personagens da Odisseia: Odisseu (Ulisses), Penélope, Telêmaco, a deusa Atena (Minerva), o deus Poseidon (Netuno), a deusa Calipso, a princesa Nausícaa, o cantor Demódoco, o ciclope Polifemo, a feiticeira Circe, o porqueiro Eumeu, a ama Euricleia, o cão Argos e os pretendentes, como Antínoo e Eurímaco."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Cantores dentro do poema",
+     "texto": [
+      "O próprio poema mostra como essas histórias eram contadas. Em Ítaca, o cantor Fêmio canta para os pretendentes, com a lira. Na corte dos feácios, o cantor cego Demódoco canta a guerra de Troia depois do banquete, e o herói chora ao ouvir a própria história."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Os rapsodos de Atenas",
+     "texto": [
+      "Um diálogo atribuído a Platão conta que Hiparco, filho do tirano Pisístrato, trouxe os poemas de Homero para Atenas. E que obrigou os rapsodos, os recitadores, a dizê-los na festa das Panateneias em revezamento, um continuando de onde o outro parou.",
+      "Os estudiosos de hoje concordam que os poemas de Homero nasceram de uma tradição oral de séculos. No começo do século 20, Milman Parry e Albert Lord mostraram que eles têm as marcas da poesia composta de boca, por cantores que improvisavam com fórmulas prontas."
+     ],
+     "afirma": [
+      "f7",
+      "f11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "A última viagem, em Dante",
+     "texto": [
+      "No Inferno de Dante, Ulisses arde numa chama, entre os maus conselheiros. Ali ele conta outro fim. Nem o filho, nem o pai velho, nem Penélope venceram a vontade de conhecer o mundo. Já velho, passou com poucos companheiros o estreito onde Hércules pôs os marcos.",
+      "Disse a eles que não foram feitos para viver como bichos, mas para buscar virtude e conhecimento. Depois de cinco luas, viram uma montanha altíssima. Da terra nova veio um redemoinho, e o mar se fechou sobre eles."
+     ],
+     "afirma": [
+      "f10"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g02ea-divina-comedia-odisseia"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "De Monteverdi a Nolan",
+     "texto": [
+      "Monteverdi fez da segunda metade do poema uma ópera, encenada em 1640. Em 1922, o irlandês James Joyce publicou Ulisses, passado na Dublin do seu tempo, em dezoito episódios que se espelham nos cantos de Homero.",
+      "No cinema, os irmãos Coen levaram a história, muito solta, para o sul dos Estados Unidos em 2000. Em 2024, O Retorno filmou a volta a Ítaca, do canto 13 ao fim. Em 2026 saiu A Odisseia, de Christopher Nolan."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-odisseia-o-brother"
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Os lugares no mapa",
+     "texto": [
+      "Já na Antiguidade se tentava pôr as viagens de Odisseu no mapa. O historiador Tucídides, no século 5 a.C., escreve que os moradores mais antigos da Sicília de que se fala são os ciclopes e os lestrigões. Mas diz que não sabe de que povo eram nem de onde vieram, e deixa isso aos poetas."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "iliada",
+       "odisseia",
+       "eneida"
+      ],
+      "recorte": "mediterraneo"
+     },
+     "descricao": "Um mapa do Mediterrâneo com três pontos: Troia, de onde Odisseu parte; Ítaca, a casa dele, onde fica o pino deste ponto; e Roma, onde a Eneida retomou a viagem pelo lado dos troianos."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Uma escola para os gregos",
+     "texto": [
+      "Os gregos aprendiam com Homero. Num banquete escrito por Xenofonte, Nicerato conta que o pai, querendo fazer dele um homem bom, o obrigou a decorar Homero inteiro. E diz que ainda sabe recitar a Ilíada e a Odisseia de cor."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Um gigante nas histórias árabes",
+     "texto": [
+      "Algumas aventuras de Odisseu reaparecem nas histórias árabes de Simbá, o marujo. E um romancista da Irlanda, James Joyce, tirou dela o molde para contar a Dublin do tempo dele."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g02ea-odisseia-noites",
+      "c-v4-g02ea-odisseia-modernismo",
+      "c-v4-g02ea-odisseia-estrelas",
+      "c-v4-g13ec-mitos-tupis-odisseia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Duas placas de Melos",
+     "texto": [
+      "O Metropolitan Museum, em Nova York, guarda pequenas placas de barro da ilha de Melos, do século 5 a.C. Numa delas, segundo o museu, Odisseu, disfarçado de mendigo, chega diante de Penélope. O pai, o filho e o porqueiro olham."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-odisseia-penelope"
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-odisseia-euricleia"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Quem fez, quando, e onde acaba",
+     "texto": [
+      "Não há consenso sobre quando a Odisseia foi feita. Na Antiguidade, ninguém duvidava de que era de Homero. Hoje a maioria dos estudiosos acha que a Ilíada e a Odisseia foram compostas cada uma por si, dentro de longas tradições de cantores.",
+      "Até o fim do poema é discutido. Dois sábios de Alexandria, Aristarco e Aristófanes de Bizâncio, achavam que a Odisseia terminava de verdade no canto 23, versos 293 a 295. Ficariam de fora a visita ao pai, Laertes, e a paz feita por Atena."
+     ],
+     "afirma": [
+      "f11",
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Nos cantos 1 a 4, todos os que escaparam da guerra de Troia já estão em casa, menos Odisseu, que quer voltar para a mulher e para a sua terra, mas a deusa Calipso o prende numa grande caverna porque quer casar com ele. Os deuses têm pena dele, menos Poseidon, que o persegue porque Odisseu cegou o ciclope Polifemo, filho do deus. Em Ítaca, os pretendentes, como Antínoo e Eurímaco, gastam a casa em banquetes, e o cantor Fêmio canta para eles com a lira. Penélope prometera escolher um deles quando acabasse a mortalha do sogro, Laertes: tecia de dia e desfazia de noite, à luz de tochas, e enganou-os três anos, até uma criada contar. Atena, disfarçada, anima Telêmaco, que viaja a Pilos e a Esparta atrás de notícias do pai.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Odisseia, cantos 1 a 4, na tradução inglesa em prosa de Samuel Butler (1900), que usa os nomes latinos (Ulisses, Minerva, Netuno)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Nos cantos 5 a 8, os deuses mandam Hermes a Calipso, e ela deixa Odisseu partir numa jangada que ele mesmo constrói. Poseidon a desmancha numa tempestade, e Odisseu chega nadando à terra dos feácios. A princesa Nausícaa, que foi lavar roupa no rio, o encontra e mostra a ele o caminho do palácio do pai, o rei Alcínoo. Ali, o cantor Demódoco, a quem a Musa deu o canto e tirou a vista, canta a guerra de Troia; Odisseu cobre o rosto com o manto e chora, e só o rei percebe. No começo do canto 9, ele se apresenta: sou Odisseu, filho de Laertes.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Odisseia, cantos 5 a 9, na tradução inglesa em prosa de Samuel Butler (1900)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Nos cantos 9 a 12, Odisseu conta as viagens aos feácios. O ciclope Polifemo, gigante de um olho só, prende os gregos na caverna e come dois de cada vez. Odisseu diz que se chama Ninguém, embebeda o gigante e fura o olho dele com uma estaca de oliveira em brasa; quando os outros ciclopes perguntam, Polifemo grita que Ninguém o está matando, e eles vão embora. Os gregos fogem agarrados aos carneiros. Depois, a feiticeira Circe transforma os companheiros em porcos; na casa dos mortos, Odisseu fala com o adivinho Tirésias e com a sombra da mãe, Anticleia; ouve as sereias amarrado ao mastro, com cera nos ouvidos dos companheiros. Na ilha do Sol, os companheiros comem os bois do deus, e Zeus parte o navio com um raio: só Odisseu escapa.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Odisseia, cantos 9 a 12, na tradução inglesa em prosa de Samuel Butler (1900)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Nos cantos 13 a 20, os feácios levam Odisseu dormindo até Ítaca, e Atena o transforma num mendigo velho. Ele vai à cabana do porqueiro Eumeu, fiel ao dono, e se revela ao filho, Telêmaco. No palácio, o velho cão Argos, largado no esterco, reconhece o dono, abana o rabo e morre. Os pretendentes zombam do mendigo. A ama Euricleia, ao lavar os pés dele, reconhece a cicatriz que um javali deixou, e ele a manda calar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Odisseia, cantos 13 a 20, na tradução inglesa em prosa de Samuel Butler (1900)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Nos cantos 21 a 24, Penélope promete seguir quem armar o arco de Odisseu e passar uma flecha por doze machados. Nenhum pretendente consegue; o mendigo arma o arco e acerta. Com Telêmaco, o porqueiro Eumeu e o boieiro Filécio, Odisseu mata os pretendentes. Penélope o testa pedindo que tirem a cama do quarto; ele se zanga, porque fez a cama em volta de um tronco de oliveira que cresce no chão, e ela o reconhece. No fim, Odisseu visita o pai, Laertes, e Atena faz a paz entre ele e as famílias dos mortos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Odisseia, cantos 21 a 24, na tradução inglesa em prosa de Samuel Butler (1900)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "O Metropolitan Museum, de Nova York, guarda uma placa de terracota de Melos, de cerca de 460 a 450 a.C. (número 30.11.9), que a ficha do museu marca com o nome de Odisseu. Segundo a descrição do museu, ela mostra Odisseu, disfarçado de mendigo, diante de Penélope, enquanto o pai, Laertes, o filho, Telêmaco, e o porqueiro Eumeu olham.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "A ficha aberta, pela API do museu, dá o nome do objeto (placa com a volta de Odisseu), a data e o número. Quem são as outras figuras veio do resumo de uma busca, porque a página do objeto no site do museu não abriu daqui.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "No diálogo Hiparco, atribuído a Platão, Sócrates diz que Hiparco, o mais velho e mais sábio dos filhos de Pisístrato, foi o primeiro a trazer os poemas de Homero para Atenas e obrigou os rapsodos a recitá-los nas Panateneias em revezamento, um continuando de onde o outro parou, como ainda faziam.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "No Banquete de Xenofonte, Nicerato conta que o pai, querendo que ele fosse um homem bom, o obrigou a decorar todo Homero, e que ainda sabia recitar a Ilíada e a Odisseia de cor.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Tucídides escreve que os moradores mais antigos de que se fala na Sicília são os ciclopes e os lestrigões, mas que não sabe dizer de que povo eram, de onde vieram nem para onde foram, e deixa o leitor com o que os poetas disseram deles.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "No canto 26 do Inferno, Dante encontra Ulisses numa chama, junto com Diomedes, entre os maus conselheiros. Ulisses conta que nem o amor ao filho, nem ao pai velho, nem a Penélope venceram o desejo de conhecer o mundo. Partiu com um só navio e poucos companheiros; já velhos, passaram o estreito onde Hércules pôs os marcos. Disse a eles que não foram feitos para viver como brutos, mas para buscar virtude e conhecimento. Depois de cinco luas, viram uma montanha altíssima; da terra nova veio um redemoinho, que virou o navio três vezes e na quarta o afundou.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "disputa",
+   "texto": "A Odisseia tem 24 cantos e 12.109 versos em hexâmetro. Não há consenso sobre quando ela foi composta, nem sobre como saiu da tradição de cantores. O fim também se discute desde a Antiguidade: Aristarco de Samotrácia e Aristófanes de Bizâncio achavam que o poema acabava de verdade no canto 23, versos 293 a 295.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Lamberton, Pfeiffer, Parry e Lord que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "estudiosos antigos e modernos, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Na Antiguidade, a autoria de Homero era dada como certa. E, se os poemas de Homero estão entre as primeiras coisas escritas com o alfabeto que os gregos adotaram no século 8 a.C., foram compostos no fim daquele século.",
+     "de_quem": "os antigos e quem data os poemas pela chegada da escrita, segundo a Wikipedia em inglês",
+     "fonte": "s8"
+    },
+    {
+     "texto": "Hoje a maioria dos estudiosos supõe que a Ilíada e a Odisseia foram compostas cada uma por si, dentro de longas tradições orais. No começo do século 20, Milman Parry e Albert Lord mostraram que os poemas têm as marcas da poesia oral, que um cantor sem escrita pode improvisar com fórmulas.",
+     "de_quem": "a maioria dos estudiosos de hoje, segundo a Wikipedia em inglês",
+     "fonte": "s8"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Algumas aventuras de Odisseu reaparecem nas histórias árabes de Simbá, o marujo. Il ritorno d'Ulisse in patria, ópera de Claudio Monteverdi sobre a segunda metade do poema, foi encenada pela primeira vez em 1640. Ulisses (1922), romance do irlandês James Joyce, refaz a Odisseia na Dublin do tempo dele, em dezoito episódios que se espelham nos 24 cantos. No cinema, E Aí, Meu Irmão, Cadê Você? (2000), dos irmãos Coen, se baseia muito livremente no poema; O Retorno (2024), de Uberto Pasolini, filma os cantos 13 a 24; e A Odisseia (2026) é de Christopher Nolan.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros, a ópera e os filmes não foram vistos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-odisseia-c1",
+   "tipo": "pergunta",
+   "frente": "Que nome Odisseu dá ao ciclope Polifemo, e como isso o salva?",
+   "verso": "Ninguém. Quando Polifemo grita que Ninguém o está matando, os outros ciclopes vão embora."
+  },
+  {
+   "id": "v-odisseia-c2",
+   "tipo": "pergunta",
+   "frente": "Como Penélope engana os pretendentes durante três anos?",
+   "verso": "Tece de dia a mortalha do sogro, Laertes, e desfaz de noite, à luz de tochas."
+  },
+  {
+   "id": "v-odisseia-c3",
+   "tipo": "pergunta",
+   "frente": "Quem reconhece Odisseu disfarçado de mendigo, e como?",
+   "verso": "O cão Argos, que abana o rabo e morre. E a ama Euricleia, pela cicatriz do javali, ao lavar os pés dele.",
+   "img": "i-v4-odisseia-euricleia"
+  },
+  {
+   "id": "v-odisseia-c4",
+   "tipo": "pergunta",
+   "frente": "Por que a cama prova a Penélope que o mendigo é Odisseu?",
+   "verso": "Ele mesmo a fez em volta de um tronco de oliveira plantado no chão: ninguém pode tirá-la do lugar."
+  },
+  {
+   "id": "v-odisseia-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g02ea-divina-comedia-odisseia"
+  },
+  {
+   "id": "v-odisseia-c6",
+   "tipo": "onde",
+   "frente": "Onde fica Ítaca, a casa de Odisseu?",
+   "no": "odisseia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Homero, Odisseia, tradução inglesa em prosa de Samuel Butler, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1727",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O poema inteiro, em prosa fácil de seguir. Comece pelo canto 9, o do ciclope, e depois volte ao começo."
+  },
+  {
+   "site": {
+    "titulo": "Homero, Odisseia, tradução inglesa de A. T. Murray e o texto grego, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Uma tradução mais presa ao grego, com o original ao lado, verso a verso."
+  },
+  {
+   "filme": "f-v4-odisseia-o-brother",
+   "por_que": "A viagem de volta virou a fuga de três presos no sul dos Estados Unidos dos anos 1930. Procure o ciclope, as sereias e a mulher que espera."
+  },
+  {
+   "video": "v-v4-odisseia-lucia",
+   "por_que": "Uma leitura do poema como viagem interior, feita por uma escola de filosofia com doutrina própria. Ouça sabendo de onde ela fala."
+  },
+  {
+   "site": {
+    "titulo": "Dante Alighieri, Inferno, canto 26, tradução inglesa de Longfellow, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1004",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A última viagem de Ulisses, que não está em Homero."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma especialista em poesia grega antiga."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Homero, Odisseia, tradução inglesa em prosa de Samuel Butler (1900), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1727",
+   "autor": "Homero (atribuída)",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Platão (atribuído), Hiparco, 228b e 228c, tradução de W. R. M. Lamb, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0176:text=Hipparch.:page=228",
+   "autor": "Platão (atribuído)",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Xenofonte, Banquete, capítulo 3, seção 5, tradução de O. J. Todd, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Xen.%20Sym.%203.5",
+   "autor": "Xenofonte",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Tucídides, História da Guerra do Peloponeso, livro 6, capítulo 2, tradução de Richard Crawley, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=6:chapter=2",
+   "autor": "Tucídides",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Dante Alighieri, Inferno, canto 26, tradução inglesa de Henry Wadsworth Longfellow, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1004",
+   "autor": "Dante Alighieri",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "The Met, ficha do objeto 30.11.9 (placa de terracota de Melos), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/253053",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "The Met, ficha do objeto 25.78.26 (placa de terracota de Melos), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/251812",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Odyssey",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Odyssey",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Verbete completo da Odisseia, escrito em 08/12/2026. As cinco cenas seguem a tradução inglesa em prosa de Samuel Butler, baixada inteira do Project Gutenberg e conferida canto a canto. Platão (Hiparco), Xenofonte e Tucídides foram lidos no Perseus. A Britannica, o World History Encyclopedia e o site do Met recusaram a conexão daqui; a descrição da placa do Met veio de um resumo de busca, e a data e a autoria ficaram com a Wikipedia, em grau médio. Sem vozes: nenhuma voz de dentro nem de fora foi conferida. As duas imagens são do Met (CC0)."
+}

@@ -1,0 +1,228 @@
+{
+ "v": 1,
+ "lote": "g10eb",
+ "conexoes": [
+  {
+   "id": "c-v4-g10eb-pastoreio-estepe",
+   "de": "pastoreio-nomade",
+   "para": "geo-estepe",
+   "tipo": "tecnica",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O leite que deixou viver na estepe",
+   "texto": "Na estepe do leste, o capim seco é ruim para o trigo, mas sustenta rebanhos grandes. Proteínas nos dentes mostram gente tomando leite na Mongólia desde cerca de 3000 a.C., e leite de égua desde cerca de 1200 a.C. Para os autores, o leite ajudou essas populações a prosperar por cinco mil anos.",
+   "fonte": {
+    "titulo": "S. Wilkin e outros, Dairy pastoralism sustained eastern Eurasian steppe populations for 5,000 years (2020), no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7212056/"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-estepe-peste",
+   "de": "geo-estepe",
+   "para": "peste-negra",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A peste que saiu do Tian Shan",
+   "texto": "Perto do lago Issyk-Kul, no Quirguistão, lápides de 1338 e 1339 falam de mortes por pestilência, e o DNA desses mortos tem a bactéria da peste. A linhagem achada é a ancestral comum das que se ligam à Peste Negra, de 1346 a 1353. Para os autores, a peste nasceu ali, na Ásia Central, e de lá chegou ao mar Negro e à Europa.",
+   "fonte": {
+    "titulo": "M. A. Spyrou e outros, The source of the Black Death in fourteenth-century central Eurasia (2022), no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9217749/"
+   },
+   "certeza": "media",
+   "ressalva": "A data e o caminho são discutidos: para Monica Green (2020), a peste já andava pela Ásia Central no século 13, levada pelos mongóis. O caminho exato até o mar Negro não está no artigo."
+  },
+  {
+   "id": "c-v4-g10eb-estepe-citas",
+   "de": "geo-estepe",
+   "para": "citas",
+   "tipo": "mesmo-lugar",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "A Cítia dos tártaros",
+   "texto": "Em 1253, o frade Guilherme de Rubruck escreve que os tártaros dividiram entre si a Cítia, que vai do Danúbio até o nascer do sol. É o mesmo nome que Heródoto dava à terra dos citas, uns 1.700 anos antes: na mesma estepe, outros povos a cavalo.",
+   "fonte": {
+    "titulo": "The journey of William of Rubruck, 1253-55, tradução de W. W. Rockhill (1900), no Internet Archive",
+    "url": "https://archive.org/details/journeyofwilliam00ruys_0"
+   },
+   "certeza": "media",
+   "ressalva": "A fonte é o relato de Rubruck; a ligação com a Cítia de Heródoto e a conta dos anos são do Aprendiz."
+  },
+  {
+   "id": "c-v4-g10eb-estepe-gaucho",
+   "de": "geo-estepe",
+   "para": "gaucho-martin-fierro",
+   "tipo": "forma",
+   "base": "leitura",
+   "dirigida": false,
+   "titulo": "Dois mares de capim a cavalo",
+   "texto": "A estepe da Eurásia e o pampa são planícies de capim onde a vida passou a se fazer a cavalo. Na Patagônia, os aónikenk (tehuelches) já criavam e comiam cavalos em meados do século 17, antes de haver povoados europeus fixos. Mas o cavalo do pampa chegou com os europeus, e os gaúchos e os povos da estepe nunca se encontraram: é semelhança de paisagem e de vida, sem contato provado entre as duas culturas.",
+   "fonte": {
+    "titulo": "W. T. T. Taylor e outros, Interdisciplinary evidence for early domestic horse exploitation in southern Patagonia, Science Advances (2023), resumo",
+    "url": "https://doi.org/10.1126/sciadv.adk5201"
+   },
+   "certeza": "media",
+   "ressalva": "A semelhança é leitura do Aprendiz. A fonte trata dos cavalos dos aónikenk na Patagônia, não dos gaúchos nem da estepe.",
+   "de_quem": "Leitura do Aprendiz, a partir de Taylor e colegas (2023) sobre os cavalos da Patagônia"
+  },
+  {
+   "id": "c-v4-g10eb-agricultura-pastoreio",
+   "de": "revolucao-agricola",
+   "para": "pastoreio-nomade",
+   "tipo": "tecnica",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A cabra de Ganj Dareh",
+   "texto": "Nos montes Zagros, no Irã, gente do Neolítico já cuidava de cabras domésticas por volta de 8200 a.C.: prendia os animais num lugar, escolhia quais machos abater e criava em cativeiro. É um dos começos da criação de animais, que mais tarde, nas terras secas, virou o pastoreio nômade.",
+   "fonte": {
+    "titulo": "K. G. Daly e outros, Herded and hunted goat genomes from the dawn of domestication in the Zagros Mountains, PNAS (2021), resumo",
+    "url": "https://doi.org/10.1073/pnas.2100901118"
+   },
+   "certeza": "media",
+   "ressalva": "A fonte trata das cabras de Ganj Dareh; o passo até o pastoreio nômade é leitura do Aprendiz."
+  },
+  {
+   "id": "c-v4-g10eb-pastoreio-ibn-khaldun",
+   "de": "pastoreio-nomade",
+   "para": "ibn-khaldun",
+   "tipo": "lente",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O deserto antes da cidade",
+   "texto": "Na Muqaddimah, de 1377, Ibn Khaldun separa quem planta, quem cria ovelhas e gado e quem cria camelos. E diz que os beduínos vêm antes das cidades: a maioria dos moradores de uma cidade descende de beduínos das redondezas que enriqueceram e se acomodaram.",
+   "fonte": {
+    "titulo": "Ibn Khaldun, The Muqaddimah, volume 1, capítulo 2, tradução de Franz Rosenthal (1958), no Internet Archive",
+    "url": "https://archive.org/details/in.gov.ignca.16173"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-pastoreio-massai",
+   "de": "pastoreio-nomade",
+   "para": "massai-enkai",
+   "tipo": "mesma-pergunta",
+   "base": "leitura",
+   "dirigida": false,
+   "titulo": "A mesma pergunta na estepe e no vale do Rift",
+   "texto": "Na estepe da Ásia e no vale do Rift, na África, povos que nunca se encontraram responderam do mesmo jeito à mesma pergunta: como viver numa terra boa de capim e ruim de lavoura? A resposta foi o rebanho e o leite. Cada um chegou a ela no seu lugar e do seu jeito, sem contato provado entre os massai e os povos da estepe.",
+   "certeza": "media",
+   "ressalva": "Leitura do Aprendiz. O verbete dos massai é de outro lote e ainda não estava escrito; a ligação não se apoia numa fonte que compare os dois.",
+   "de_quem": "Leitura do Aprendiz"
+  },
+  {
+   "id": "c-v4-g10eb-cavalo-indo-europeu",
+   "de": "cavalo-e-carro",
+   "para": "indo-europeu",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O cavalo e as línguas",
+   "texto": "Para Pablo Librado e colegas, os cavalos não foram o motor da chegada das línguas indo-europeias à Europa por volta de 3000 a.C. Na Ásia foi diferente: no começo do 2º milênio a.C., as línguas indo-iranianas, os carros de guerra e o cavalo doméstico se espalharam juntos.",
+   "fonte": {
+    "titulo": "P. Librado e outros, The origins and spread of domestic horses from the Western Eurasian steppes, Nature (2021), no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8550961/"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-cavalo-ramses",
+   "de": "cavalo-e-carro",
+   "para": "ramses-ii",
+   "tipo": "tecnica",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Kadesh, a batalha dos carros",
+   "texto": "Em Kadesh, no quinto ano do reinado de Ramsés II, os hititas lançaram contra o faraó 2.500 carros, cada um com três homens, segundo o poema egípcio. Ramsés se fez lembrar como o rei que, sozinho no seu carro, carregou contra todos eles.",
+   "fonte": {
+    "titulo": "J. H. Breasted, Ancient records of Egypt, volume 3 (1906), a batalha de Kadesh, no Internet Archive",
+    "url": "https://archive.org/details/ancientrecordsof03brea_0"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-cavalo-planicies",
+   "de": "cavalo-e-carro",
+   "para": "povos-planicies-cavalo",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O cavalo do outro lado do oceano",
+   "texto": "Os cavalos da América do Norte têm parentesco ibérico. Na primeira metade do século 17, provavelmente pelas redes de troca dos povos indígenas, eles já tinham chegado às Montanhas Rochosas do norte e às planícies centrais, e estavam no manejo dos rebanhos e nas cerimônias desses povos antes dos observadores europeus do século 18.",
+   "fonte": {
+    "titulo": "W. T. T. Taylor e outros, Early dispersal of domestic horses into the Great Plains and northern Rockies, Science (2023), resumo",
+    "url": "https://doi.org/10.1126/science.adc9691"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-cavalo-citas",
+   "de": "cavalo-e-carro",
+   "para": "citas",
+   "tipo": "tecnica",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Do carro ao arqueiro montado",
+   "texto": "Séculos depois dos carros, o cavalo montado fez outro tipo de guerra. Heródoto escreve que os citas não tinham cidades nem fortes, eram todos arqueiros a cavalo e levavam as casas em carroças, e que por isso ninguém que os atacasse escapava.",
+   "fonte": {
+    "titulo": "Heródoto, Histórias, livro 4, capítulo 46, tradução de A. D. Godley, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=46"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-citas-persia",
+   "de": "imperio-persa",
+   "para": "citas",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Dario na Cítia",
+   "texto": "O rei persa Dario cruzou o Istro, o Danúbio, para conquistar a Cítia. Os citas recuaram, entupiram os poços e destruíram o pasto, e mandaram de presente um pássaro, um rato, uma rã e cinco flechas. Dario foi embora de noite sem vencê-los.",
+   "fonte": {
+    "titulo": "Heródoto, Histórias, livro 4, capítulos 120 a 136, tradução de A. D. Godley, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=131"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-citas-herodoto",
+   "de": "citas",
+   "para": "herodoto",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O que Heródoto ouviu",
+   "texto": "Quase tudo o que se sabe dos costumes dos citas vem do livro 4 das Histórias. Heródoto conta o que os próprios citas dizem da sua origem, o que dizem os gregos do mar Negro, e o que ouviu de Timnes, agente de um rei cita.",
+   "fonte": {
+    "titulo": "Heródoto, Histórias, livro 4, capítulos 5 a 11 e 76, tradução de A. D. Godley, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=5"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "id": "c-v4-g10eb-citas-anacarsis",
+   "de": "citas",
+   "para": "anacarsis",
+   "tipo": "reacao",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O sábio que os citas esqueceram",
+   "texto": "Anácarsis, o cita que viajou pela Grécia, foi morto pelo próprio rei, Saulio, com uma flecha, por celebrar o rito da Mãe dos Deuses que aprendeu com os gregos. Desde então, segundo Heródoto, os citas diziam não saber quem ele era.",
+   "fonte": {
+    "titulo": "Heródoto, Histórias, livro 4, capítulo 76, tradução de A. D. Godley, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=76"
+   },
+   "certeza": "alta",
+   "ressalva": ""
+  }
+ ]
+}

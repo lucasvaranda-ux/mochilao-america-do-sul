@@ -1,0 +1,772 @@
+{
+ "v": 1,
+ "no": "artur-graal",
+ "lote": "g02ea",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Rei Artur",
+  "King Arthur",
+  "Arthur",
+  "Merlin",
+  "Santo Graal",
+  "Holy Grail",
+  "Távola Redonda",
+  "Camelot",
+  "Matéria da Bretanha",
+  "Tristão e Isolda",
+  "Lancelote",
+  "Excalibur"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Artur é o rei dos bretões que tira a espada da pedra, reúne os cavaleiros da Távola Redonda e manda todos atrás do Graal. Perde o reino por causa de um amor proibido e de um filho traidor, e vai ferido para a ilha de Avalon, de onde talvez volte. A história aparece em crônicas em latim, vira romance na França no século 12 e é juntada em inglês por Thomas Malory, num livro impresso em 1485."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f6",
+      "f7",
+      "f2"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Quem tirar esta espada desta pedra e desta bigorna é, por direito de nascença, rei de toda a Inglaterra.",
+     "obra": "A Morte de Artur",
+     "onde": "livro 1, capítulo 5",
+     "autor": "Thomas Malory",
+     "tradutor": "tradução do Aprendiz a partir do inglês de Malory, na edição de 1485",
+     "fonte": "s1"
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A espada na pedra",
+     "texto": [
+      "O rei Uther deseja Igraine, mulher do duque da Cornualha. Com a ajuda de Merlim, entra no castelo de Tintagel com a aparência do marido dela. Do encontro nasce Artur, que Merlim leva embora e entrega a Sir Ector para criar.",
+      "Anos depois, num Natal, aparece no pátio da maior igreja de Londres uma espada cravada numa bigorna sobre uma pedra. Letras de ouro dizem que quem a tirar é o rei de direito. Os nobres tentam e falham. O menino Artur a tira sem esforço e é coroado."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Excalibur, a Távola e Merlim",
+     "texto": [
+      "Num lago, um braço vestido de seda branca segura uma espada acima da água. A Dama do Lago a dá a Artur: é Excalibur. Artur casa com Guinevere, e o pai dela manda de presente a Távola Redonda, que cabe cento e cinquenta cavaleiros.",
+      "Merlim, o mago que ajudou Artur desde antes do nascimento, se apaixona por uma moça do lago, Nimue. Ela aprende os segredos dele e o prende para sempre debaixo de uma grande pedra."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Dois amores proibidos",
+     "texto": [
+      "Lancelote, cavaleiro da Távola, ama a rainha Guinevere. Mordred e Agravaine contam tudo a Artur. A rainha é condenada à fogueira, Lancelote a salva à força, e a Távola se parte em guerra.",
+      "Na outra história, Tristão leva a princesa Isolda da Irlanda para casar com o tio dele, o rei Marcos. No navio, os dois bebem por engano o vinho de ervas feito para os noivos e se amam para sempre. No fim, Tristão morre esperando uma vela branca, e Isolda morre ao lado dele."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A demanda do Graal",
+     "texto": [
+      "Num Pentecostes, um trovão e um raio de sol enchem o salão. Entra o Santo Graal, coberto de seda branca, sem que ninguém veja quem o carrega, e cada cavaleiro come o que mais deseja. Os cavaleiros juram sair à procura dele.",
+      "Só três chegam ao fim. Galaaz, filho de Lancelote, vê na cidade de Sarras os mistérios do Graal e morre. Uma mão desce do céu e leva o vaso e a lança. Desde então, ninguém pôde dizer que viu o Graal."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A última batalha e Avalon",
+     "texto": [
+      "Enquanto Artur luta contra Lancelote na França, Mordred, filho dele, toma o trono. Na batalha final, Artur mata Mordred e é ferido de morte. Pede a Sir Bedivere que jogue Excalibur no lago. Na terceira vez, uma mão sai da água, agarra a espada, a brande três vezes e some.",
+      "Uma barca com três rainhas leva Artur para o vale de Avalon. Malory diz que há quem jure que ele não morreu e vai voltar, e que no túmulo dele está escrito: aqui jaz Artur, rei que foi e rei que será."
+     ],
+     "afirma": [
+      "f6",
+      "f3"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "A espada na pedra"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Excalibur, a Távola e Merlim"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "Dois amores proibidos"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A demanda do Graal"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "A última batalha e Avalon",
+        "img": "i-v4-artur-graal-cameron"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros da história de Artur, na ordem de Thomas Malory: a espada na pedra e a coroa; Excalibur, a Távola Redonda e o fim de Merlim; os amores proibidos de Lancelote e Guinevere e de Tristão e Isolda; o Graal no salão e a morte de Galaaz em Sarras; a última batalha contra Mordred e a barca que leva Artur a Avalon."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Artur",
+        "outros_nomes": [
+         "Arthur",
+         "Arturo"
+        ],
+        "linha": "Filho de Uther e Igraine, criado longe do pai. Tira a espada da pedra e vira rei.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Merlim",
+        "outros_nomes": [
+         "Merlin",
+         "Myrddin"
+        ],
+        "linha": "O mago que ajuda Artur desde antes do nascimento. Perde-se de amor por Nimue.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Uther Pendragon e Igraine",
+        "linha": "O rei e a duquesa de Tintagel, pais de Artur.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Sir Ector",
+        "linha": "O nobre que cria Artur, entregue a ele por Merlim.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "A Dama do Lago",
+        "outros_nomes": [
+         "Nimue"
+        ],
+        "linha": "Senhora encantada que dá Excalibur a Artur. Nimue, outra dama do lago, prende Merlim.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Guinevere",
+        "outros_nomes": [
+         "Genebra",
+         "Ginevra"
+        ],
+        "linha": "A rainha, mulher de Artur, amada por Lancelote.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Lancelote",
+        "outros_nomes": [
+         "Lancelot",
+         "Launcelot"
+        ],
+        "linha": "Cavaleiro da Távola. Ama a rainha Guinevere.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Galaaz",
+        "outros_nomes": [
+         "Galahad"
+        ],
+        "linha": "Filho de Lancelote. Vê os mistérios do Graal em Sarras.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Gawain",
+        "outros_nomes": [
+         "Galvão",
+         "Gauvain"
+        ],
+        "linha": "O primeiro a jurar que vai atrás do Graal.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Mordred",
+        "outros_nomes": [
+         "Modred",
+         "Medraut"
+        ],
+        "linha": "Filho de Artur. Denuncia a rainha e depois toma o trono do pai.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Bedivere",
+        "outros_nomes": [
+         "Bedwyr",
+         "Beduier"
+        ],
+        "linha": "O último cavaleiro ao lado de Artur, que devolve Excalibur ao lago.",
+        "afirma": "f6"
+       },
+       {
+        "nome": "Morgana",
+        "outros_nomes": [
+         "Morgan le Fay"
+        ],
+        "linha": "Irmã de Artur e uma das rainhas da barca que o leva a Avalon.",
+        "afirma": "f6"
+       },
+       {
+        "nome": "Tristão e Isolda",
+        "outros_nomes": [
+         "Tristan",
+         "Iseult",
+         "Isolde"
+        ],
+        "linha": "O sobrinho do rei Marcos e a princesa da Irlanda, presos por um amor que beberam.",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Os personagens da matéria de Artur: Artur, Merlim, Uther Pendragon e Igraine, Sir Ector, A Dama do Lago (e Nimue), Guinevere, Lancelote, Galaaz, Gawain, Mordred, Bedivere, Morgana e Tristão e Isolda."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Primeiro, nomes em crônicas",
+     "texto": [
+      "Gildas, que teria vivido no século 6, fala de uma grande vitória dos bretões no cerco do monte de Badon, mas não diz quem comandava. Séculos depois, a História dos Bretões, atribuída a Nênio, já conta que Artur venceu doze batalhas contra os saxões, a última em Badon."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Depois, um livro e uma corte",
+     "texto": [
+      "No começo do século 12, Godofredo de Monmouth escreveu em latim a História dos Reis da Bretanha. Diz que nem Gildas nem Beda falavam de Artur, mas que o povo contava os feitos dele de cor, e que ele traduziu um livro muito antigo na língua dos bretões. Ali Artur já é um grande rei e vai ferido para a ilha de Avalon.",
+      "Poucas décadas depois, Chrétien de Troyes escreveu romances em versos na corte da condessa Maria de Champanhe, na França. Foi ele quem contou o amor de Lancelote pela rainha e começou a história do Graal, que deixou sem terminar."
+     ],
+     "afirma": [
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Malory e a imprensa",
+     "texto": [
+      "Thomas Malory juntou as histórias em inglês, seguindo o que chama de livro francês. Terminou em 1469 ou 1470 e pediu que rezassem para Deus lhe dar boa libertação. Em 1485, William Caxton imprimiu o livro em Westminster, dividido em 21 livros."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Um Graal de muitas formas",
+     "texto": [
+      "O Graal muda de cara a cada versão. Em Chrétien, aparece num poema que ficou sem fim. No Parzival do alemão Wolfram von Eschenbach, escrito no começo do século 13, é uma pedra, a Lapis Exilis, que dá vida aos templários que a guardam. Em Malory, é o vaso sagrado que Galaaz vê por inteiro em Sarras."
+     ],
+     "afirma": [
+      "f8",
+      "f9",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Tristão, de muitas vozes",
+     "texto": [
+      "Tristão e Isolda teve muitos cantores. Joseph Bédier, que a recontou juntando as melhores fontes francesas, lembra alguns: Béroul, Thomas, Gilbert e Gottfried. Hilaire Belloc passou o reconto de Bédier para o inglês em 1913."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-artur-graal-cameron"
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-artur-graal-monty-python"
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Da Bretanha a Módena, a Champanhe e a Portugal",
+     "texto": [
+      "A história de Artur correu a Europa cedo. Na catedral de Módena, na Itália, um arco de pedra esculpido entre 1120 e 1140 mostra Artus de Bretania, com o nome escrito, atacando um castelo ao lado de outros cavaleiros.",
+      "Da França de Chrétien, passou à Alemanha de Wolfram. E chegou a Portugal: a Demanda do Santo Graal em português, guardada num códice da Biblioteca Nacional de Viena, é o texto mais completo de uma versão em prosa de meados do século 13."
+     ],
+     "afirma": [
+      "f12",
+      "f8",
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "artur-graal",
+       "megalitos",
+       "romanico-gotico",
+       "templarios"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa da Europa com quatro pontos: Glastonbury, na Inglaterra, onde Malory põe a capela do túmulo de Artur e onde fica o pino deste ponto; Stonehenge, as pedras que Merlim teria trazido da Irlanda; o românico e o gótico, cuja arte levou Artur para a pedra das catedrais; e os templários, que Wolfram pôs a guardar o Graal."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Os ingleses: um rei que volta",
+     "texto": [
+      "Malory conta que em muitas partes da Inglaterra se dizia que Artur não morreu, que foi levado para outro lugar e que voltará. Ele mesmo não quer afirmar isso. Prefere dizer que Artur mudou de vida, e copia o verso que muitos dizem estar no túmulo: rei que foi e rei que será."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Os portugueses: uma Demanda",
+     "texto": [
+      "Portugal guardou uma das versões mais completas da busca do Graal, a Demanda do Santo Graal. No Brasil, ela foi editada e comentada por Heitor Megale em 2008. Em 2015, Marcus Baccega traduziu para o português o manuscrito alemão de Heidelberg, de outra versão."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g02ea-eneida-artur-graal",
+      "c-v4-g02ea-artur-graal-divina-comedia",
+      "c-v4-g03eb-megalitos-merlim",
+      "c-v4-g02ea-templarios-artur-graal",
+      "c-v4-g02ea-artur-graal-layla-majnun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Módena e Glastonbury",
+     "texto": [
+      "Na catedral de Módena, na Itália, a Porta della Pescheria tem no arco a cena com Artus de Bretania, talvez a escultura monumental mais antiga com a história de Artur.",
+      "Na Inglaterra, Malory põe a capela onde um ermitão enterrou um corpo trazido por damas, talvez o de Artur, perto de Glastonbury."
+     ],
+     "afirma": [
+      "f12",
+      "f6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-artur-graal-tapecaria"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "Artur existiu?",
+     "texto": [
+      "Hoje, o consenso dos especialistas vê Artur como uma figura do mito e do folclore. Gildas, o mais antigo, não o nomeia. Houve quem defendesse um Artur real por trás da lenda, como Leslie Alcock. Outros, como Nicholas Higham, dizem que por trás das histórias não há fogo, só névoa."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b17",
+     "titulo": "Quem era Kiot?",
+     "texto": [
+      "Wolfram diz que tirou a história de Kiot, o provençal, que a teria achado num manuscrito árabe em Toledo. Nenhum poeta nem poema assim é conhecido. Os críticos discutem se Kiot existiu ou se Wolfram o inventou para esconder que seguia Chrétien."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Nos livros 1 a 4, o rei Uther Pendragon deseja Igraine, mulher do duque da Cornualha; com a ajuda de Merlim, entra no castelo de Tintagel com a aparência do marido dela, e o filho que nasce é entregue a Merlim e criado por Sir Ector. Num Natal, no pátio da maior igreja de Londres, aparece uma espada numa bigorna sobre uma pedra, com letras de ouro: quem a tirar é, por nascença, rei de toda a Inglaterra. Só Artur consegue, sem esforço, e é coroado. Num lago, um braço vestido de seda branca segura uma espada, e a Dama do Lago a dá a Artur: é Excalibur. O rei Leodegrance dá a filha, Guinevere, e a Távola Redonda, que Uther lhe dera, para cento e cinquenta cavaleiros. Merlim se apaixona por Nimue, uma das damas do lago; ela aprende com ele tudo o que quer e depois o prende para sempre debaixo de uma grande pedra.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Thomas Malory, A Morte de Artur, livros 1 a 4, na edição de Caxton (1485), no Project Gutenberg",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "No fim de A Morte de Artur, Malory diz que o livro foi terminado no nono ano do reinado de Eduardo IV, isto é, entre março de 1469 e março de 1470, e pede que rezem para que Deus lhe dê boa libertação. Caxton, o impressor, diz que dividiu a obra em 21 livros e terminou de imprimi-la na abadia de Westminster no último dia de julho de 1485. Malory diz muitas vezes que segue o livro francês.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Nos livros 20 e 21, Agravaine e Mordred revelam a Artur o amor entre Lancelote e a rainha Guinevere. Lancelote escapa, a rainha é levada à fogueira e Lancelote a salva à força, matando muitos cavaleiros; Artur vai à guerra contra ele e o cerca na França. Enquanto isso, Mordred se faz rei da Inglaterra e quer casar com a rainha, mulher do pai dele.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Thomas Malory, A Morte de Artur, livros 20 e 21, na edição de Caxton (1485), no Project Gutenberg",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Tristão, sobrinho do rei Marcos, da Cornualha, traz da Irlanda Isolda, a Loura, para casar com o tio. A mãe de Isolda prepara um vinho de ervas para os noivos beberem juntos na noite de núpcias, e quem o bebe ama para sempre. No navio, uma criada o serve por engano a Tristão e Isolda. No fim, ferido por uma lança envenenada na Bretanha, Tristão espera o navio que traz Isolda com uma vela branca; a mulher dele, Isolda das Mãos Brancas, diz que a vela é preta, e ele morre. Isolda chega, deita ao lado dele e morre também. Do túmulo de Tristão nasce uma roseira-brava que vai se enraizar junto ao de Isolda. Os bons cantores de antigamente, Béroul e Thomas, Gilbert e Gottfried, contaram essa história.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Joseph Bédier, O Romance de Tristão e Isolda, recontado a partir das melhores fontes francesas, na tradução inglesa de Hilaire Belloc (1913)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No livro 13, na festa de Pentecostes, um trovão e um raio de sol enchem o salão; entra o Santo Graal coberto de seda branca, sem que se veja quem o leva, e cada cavaleiro tem a comida e a bebida que mais deseja. Gawain jura sair atrás do Graal, e os outros juram com ele. No livro 17, Galaaz, Percival e Bors chegam à cidade de Sarras; Galaaz, filho de Lancelote, vê os mistérios do Graal e morre; Percival e Bors veem uma mão descer do céu e levar o vaso e a lança, e desde então ninguém pôde dizer que viu o Graal.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Thomas Malory, A Morte de Artur, livros 13 e 17, na edição de Caxton (1485), no Project Gutenberg",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "No livro 21, na batalha perto de Salisbury, Artur mata Mordred e é ferido de morte por ele. Sir Bedivere esconde Excalibur duas vezes; na terceira, joga-a no lago, e um braço sai da água, agarra a espada, a brande três vezes e some. Uma barca com três rainhas, entre elas Morgana, irmã de Artur, o leva para o vale de Avalon. Num ermitério perto de Glastonbury, um ermitão enterra um corpo trazido por damas. Malory diz que muitos na Inglaterra contam que Artur não morreu e vai voltar; ele mesmo prefere dizer que Artur mudou de vida, mas copia o verso que muitos dizem estar no túmulo: Hic jacet Arthurus, rex quondam, rexque futurus.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Thomas Malory, A Morte de Artur, livro 21, na edição de Caxton (1485), no Project Gutenberg",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Na dedicatória da História dos Reis da Bretanha, Godofredo de Monmouth diz que não achou em Gildas nem em Beda nada sobre Artur, embora os feitos dele fossem contados de cor por muita gente, e que traduziu para o latim um livro muito antigo na língua dos bretões, dado por Walter, arcediago de Oxford. No livro, Artur é ferido de morte e levado para a ilha de Avalon para curar as feridas, no ano de 542; a espada dele, Caliburn, fora feita em Avalon. O tradutor, J. A. Giles, diz que Godofredo viveu no começo do século 12 e dedicou a obra a Roberto de Gloucester, morto em 1147.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Chrétien de Troyes escreveu na Champanhe, no terceiro quarto do século 12; entre 1160 e 1172 vivia em Troyes, na corte da condessa Maria de Champanhe, filha de Leonor de Aquitânia. Escreveu Erec e Enide, Cligès, Yvain e Lancelote, o romance do resgate de Guinevere pelo seu amante, que ele diz ter recebido de Maria. O Perceval, o conto do Graal, foi composto por volta de 1175 para Filipe, conde de Flandres, e Chrétien só escreveu os primeiros 9 mil versos.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "No Parzival de Wolfram von Eschenbach, escrito, segundo a tradutora Jessie Weston, nos primeiros quinze anos do século 13, um ermitão conta que os templários que servem o Graal em Monsalväsch vivem de uma pedra pura e preciosa chamada Lapis Exilis. Wolfram diz que tirou a história de Kiot, o provençal, que a achou num manuscrito árabe em Toledo. Weston nota que nenhum poeta nem poema assim é conhecido, e que os críticos discutem se Kiot é uma fonte real ou inventada para esconder que Wolfram seguia Chrétien.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "A tradução portuguesa de A Demanda do Santo Graal, guardada no códice português da Biblioteca Nacional de Viena, é considerada o texto mais completo da segunda versão em prosa dos romances de Artur, de meados do século 13, e foi editada e comentada por Heitor Megale em 2008. O manuscrito alemão de Heidelberg segue outra versão, a primeira, chamada Vulgata, e foi traduzido para o português por Marcus Baccega (Hedra, 2015).",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "A resenha foi lida por uma ferramenta de leitura de páginas, porque o site da revista pede que o navegador rode JavaScript; a data do códice de Viena não está nela.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "disputa",
+   "texto": "Se houve um Artur de carne e osso é discutido. As fontes mais antigas falam da batalha do monte de Badon, mas só as mais tardias dão a Artur o comando.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Gildas e a História dos Bretões foram lidos na tradução de Giles; o consenso de hoje e as posições de Alcock e Higham vêm da Wikipedia em inglês, e os livros deles não foram abertos.",
+   "de_quem": "as crônicas antigas e os historiadores de hoje",
+   "lados": [
+    {
+     "texto": "Gildas, que teria vivido no século 6, conta que os bretões ora venciam, ora perdiam, até o ano do cerco do monte de Badon, a última grande matança dos inimigos, 44 anos depois da chegada dos saxões, e não nomeia nenhum chefe. A História dos Bretões, atribuída a Nênio, diz que o magnânimo Artur, com os reis da Bretanha, foi doze vezes escolhido comandante e doze vezes venceu os saxões, a última no monte de Badon. Giles diz que a data dela é incerta, entre 796 e 994.",
+     "de_quem": "Gildas e a História dos Bretões, na tradução de J. A. Giles",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Leslie Alcock defendeu que há prova histórica aceitável de que Artur foi uma figura real, e John Morris também, em 1977, mas a obra dele foi muito criticada.",
+     "de_quem": "os defensores de um Artur histórico, segundo a Wikipedia em inglês",
+     "fonte": "s8"
+    },
+    {
+     "texto": "O consenso atual dos especialistas no período vê Artur como figura mitológica ou do folclore. Para Nicholas Higham, não há fogo histórico por trás das histórias, só névoa.",
+     "de_quem": "a maioria dos especialistas de hoje, segundo a Wikipedia em inglês",
+     "fonte": "s8"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Na catedral de Módena, na Itália, a Porta della Pescheria tem no arco uma cena esculpida, datada de 1120 a 1140, com inscrições que dão aos guerreiros nomes da história de Artur: Artus de Bretania, Isdernus e outros atacam um castelo onde estão Mardoc e Winlogee, que seria Guinevere. Pode ser a escultura monumental mais antiga com a história de Artur.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a data é a proposta por Rita Lejeune, e os estudos de Loomis e Lejeune não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-artur-graal-c1",
+   "tipo": "pergunta",
+   "frente": "O que dizem as letras de ouro em volta da espada na pedra?",
+   "verso": "Que quem tirar a espada da pedra e da bigorna é, por nascença, rei de toda a Inglaterra."
+  },
+  {
+   "id": "v-artur-graal-c2",
+   "tipo": "pergunta",
+   "frente": "Como Artur recebe Excalibur, em Malory?",
+   "verso": "Um braço vestido de seda branca a segura acima de um lago, e a Dama do Lago a dá a ele."
+  },
+  {
+   "id": "v-artur-graal-c3",
+   "tipo": "pergunta",
+   "frente": "Que forma tem o Graal no Parzival de Wolfram von Eschenbach?",
+   "verso": "A de uma pedra, a Lapis Exilis, que dá vida aos templários que a guardam."
+  },
+  {
+   "id": "v-artur-graal-c4",
+   "tipo": "pergunta",
+   "frente": "O que diz o verso que Malory copia do túmulo de Artur?",
+   "verso": "Hic jacet Arthurus, rex quondam, rexque futurus: aqui jaz Artur, rei que foi e rei que será.",
+   "img": "i-v4-artur-graal-tapecaria"
+  },
+  {
+   "id": "v-artur-graal-c5",
+   "tipo": "pergunta",
+   "frente": "Gildas, o cronista mais antigo, fala da batalha de Badon. Ele nomeia Artur?",
+   "verso": "Não. Quem dá a Artur as doze batalhas é a História dos Bretões, bem mais tarde."
+  },
+  {
+   "id": "v-artur-graal-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g02ea-eneida-artur-graal"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Thomas Malory, A Morte de Artur, volume 1, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1251",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A espada na pedra, Excalibur e a Távola Redonda, no inglês do século 15, com ortografia atualizada."
+  },
+  {
+   "site": {
+    "titulo": "Thomas Malory, A Morte de Artur, volume 2, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1252",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O Graal, a queda da Távola e a barca de Avalon: o livro 21 se lê numa tarde."
+  },
+  {
+   "site": {
+    "titulo": "Joseph Bédier, O Romance de Tristão e Isolda, tradução inglesa de Hilaire Belloc, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/14244",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A história de Tristão inteira, curta e bonita, recontada das velhas fontes francesas."
+  },
+  {
+   "site": {
+    "titulo": "Chrétien de Troyes, quatro romances de Artur, tradução inglesa de W. W. Comfort, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/831",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Lancelote e Yvain, os romances da corte de Champanhe."
+  },
+  {
+   "filme": "f-v4-artur-graal-monty-python",
+   "por_que": "A demanda do Graal virada do avesso: rir dela é um jeito de conhecer todas as cenas."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um especialista em literatura de Artur na Idade Média."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Thomas Malory, A Morte de Artur, volume 1, edição de Caxton (1485), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1251",
+   "autor": "Thomas Malory",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Thomas Malory, A Morte de Artur, volume 2, edição de Caxton (1485), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1252",
+   "autor": "Thomas Malory",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Old English Chronicles (Gildas, Nênio e Godofredo de Monmouth), tradução de J. A. Giles (1848), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/37848",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Joseph Bédier, The Romance of Tristan and Iseult, tradução de Hilaire Belloc (1913), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/14244",
+   "autor": "Joseph Bédier",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Chrétien de Troyes, Four Arthurian Romances, tradução e introdução de W. W. Comfort, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/831",
+   "autor": "W. W. Comfort",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wolfram von Eschenbach, Parzival, volume 1, tradução e introdução de Jessie L. Weston (1894), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/47297",
+   "autor": "Wolfram von Eschenbach",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Ana Paula Tavares Magalhães, resenha de A demanda do Santo Graal: o manuscrito de Heidelberg, Estudos Avançados, volume 31, número 89 (2017), no SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ea/a/GH958T6wgTb7PrJKV6RYZWp/?lang=pt",
+   "autor": "Ana Paula Tavares Magalhães",
+   "ano": 2017,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Historicity of King Arthur",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Historicity_of_King_Arthur",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Modena Cathedral (seção Porta della Pescheria)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Modena_Cathedral",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Verbete completo de Artur, Merlim e o Graal, com Tristão e Isolda, escrito em 08/12/2026. As cinco cenas seguem Malory (os dois volumes do Project Gutenberg, baixados inteiros); Tristão segue Bédier na tradução de Belloc. Gildas, a História dos Bretões e Godofredo foram lidos na tradução de Giles; Chrétien, na introdução de Comfort; Wolfram, na tradução e introdução de Weston. A resenha do SciELO foi lida por uma ferramenta de leitura de páginas (o site pede JavaScript). A historicidade e Módena vêm da Wikipedia, em grau médio; a Britannica, o Camelot Project (Rochester) e o Fordham Sourcebook recusaram a conexão daqui. O filme Excalibur (1981) ficou de fora: o Wikidata respondeu 429 e o código IMDb não foi conferido. Sem vozes conferidas. As duas imagens são do Met (CC0)."
+}

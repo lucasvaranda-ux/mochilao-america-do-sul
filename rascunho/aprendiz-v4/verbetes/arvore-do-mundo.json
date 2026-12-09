@@ -1,0 +1,574 @@
+{
+ "v": 1,
+ "no": "arvore-do-mundo",
+ "lote": "g18eb",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Árvore cósmica",
+  "Axis mundi",
+  "World tree",
+  "Yggdrasil",
+  "Ceiba sagrada",
+  "Árvore da vida",
+  "Ashvattha"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os deuses do Norte se reúnem debaixo de um freixo cujos galhos cobrem o mundo. No Éden, uma árvore no meio do jardim dá a vida sem fim. Na Índia, uma figueira cresce de cabeça para baixo. No Altai, o xamã sobe uma bétula até o nono céu. Os maias põem uma ceiba verde no centro do mundo.",
+      "Desde os anos 1950, os estudiosos chamam isso de eixo do mundo. A pergunta é se é uma ideia só, que viajou, ou muitas, que cada povo teve por conta própria."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4",
+      "f6",
+      "f7",
+      "f12"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-arvore-do-mundo-yggdrasil"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Que árvore está no centro do mundo de cada povo?",
+      "linhas": [
+       {
+        "povo": "Nórdicos (Yggdrasil)",
+        "no": "cosmovisao-nordica",
+        "afirma": "f1",
+        "parecido": "a árvore no centro, com água na raiz e bichos na copa",
+        "diferente": "um freixo que sofre: o dragão rói, os cervos comem",
+        "contato": "leitura",
+        "conexao": "c-v4-g18eb-arvore-nordica"
+       },
+       {
+        "povo": "Hebreus e cristãos (a árvore da vida)",
+        "no": "genesis",
+        "afirma": "f3",
+        "parecido": "a árvore no meio do jardim, junto da água da vida",
+        "diferente": "não sustenta o mundo: dá a vida sem fim e está guardada",
+        "contato": "provado",
+        "conexao": "c-v4-g18eb-arvore-maias"
+       },
+       {
+        "povo": "Índia (a figueira invertida)",
+        "no": "bhagavad-gita",
+        "afirma": "f4",
+        "parecido": "uma árvore que liga o alto e o baixo",
+        "diferente": "as raízes estão no céu, e o sábio deve cortá-la",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g18eb-arvore-gita"
+       },
+       {
+        "povo": "China (a árvore Jian)",
+        "afirma": "f5",
+        "parecido": "no centro do mundo, por ela os deuses sobem e descem",
+        "diferente": "três árvores, uma delas com dez sóis",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Povos do Altai (a bétula do xamã)",
+        "no": "xamanismo-siberia",
+        "afirma": "f6",
+        "parecido": "a árvore com andares, que é escada para o céu",
+        "diferente": "uma árvore de verdade, cortada e subida no rito",
+        "contato": "leitura",
+        "conexao": "c-v4-g18eb-arvore-siberia"
+       },
+       {
+        "povo": "Maias (as ceibas da abundância)",
+        "no": "maias",
+        "afirma": "f7",
+        "parecido": "uma árvore no centro e uma em cada canto, segurando o céu",
+        "diferente": "cada árvore tem a sua cor e o seu canto",
+        "contato": "provado",
+        "conexao": "c-v4-g18eb-arvore-maias"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com seis linhas, uma por povo: nórdicos, com o freixo Yggdrasil; hebreus e cristãos, com a árvore da vida; Índia, com a figueira de raízes para cima; China, com a árvore Jian, por onde os deuses sobem e descem; povos do Altai, com a bétula do xamã; maias, com as ceibas da abundância. Cada linha diz o que é parecido, o que é diferente e se houve contato: provado entre a cruz cristã e as ceibas maias; nos outros, não se sabe ou só semelhança."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Nórdicos: Yggdrasil e as nove noites de Odin",
+     "texto": [
+      "Na Edda em prosa, o freixo Yggdrasil é o lugar mais sagrado dos deuses. Os galhos cobrem o mundo e sobem acima do céu. Três raízes descem: uma entre os deuses, outra entre os gigantes de gelo, junto do poço da sabedoria de Mimir, e a terceira em Niflheim, onde o dragão Nidhogg rói por baixo.",
+      "As nornas, que tecem a vida dos homens, regam a árvore todo dia. Na copa mora uma águia; um esquilo leva intrigas entre a águia e o dragão. E no Hávamál, Odin conta que ficou nove noites pendurado na árvore ventosa, ferido por uma lança, oferecido a si mesmo, até pegar as runas."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Hebreus e cristãos: a árvore da vida",
+     "texto": [
+      "No Éden, a árvore da vida fica no meio do jardim, ao lado da árvore do conhecimento do bem e do mal. Depois de comer desta, o homem é posto para fora, e querubins com uma espada de fogo guardam o caminho da outra.",
+      "No fim da Bíblia, no Apocalipse, a árvore da vida reaparece à beira do rio da água da vida, com doze frutos por ano e folhas que curam as nações."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Índia: a figueira de cabeça para baixo",
+     "texto": [
+      "Na Bhagavad Gita, Krishna fala de uma figueira sagrada de cabeça para baixo: raízes em cima, galhos embaixo, folhas que são hinos. Os galhos se enroscam como os atos dos homens, que os prendem ao mundo.",
+      "O conselho é cortá-la com o machado do desapego e buscar o lugar de onde ninguém volta. Aqui a árvore do mundo não é para subir: é para largar."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "China: a árvore por onde os deuses descem",
+     "texto": [
+      "No Huainanzi, um livro chinês antigo, quem sobe a montanha acima do Kunlun não morre, e mais acima, no céu, mora o Grande Senhor. No centro do céu e da terra fica a árvore Jian: os deuses sobem e descem por ela, ao meio-dia ela não faz sombra e um grito ali não tem eco.",
+      "Há ainda a árvore Fu, que o sol ilumina, e, a oeste da árvore Jian, a árvore Ruo, com dez sóis na ponta dos galhos."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Povos do Altai: a bétula do xamã",
+     "texto": [
+      "No Altai, quando o xamã vai trabalhar, ergue-se uma tenda com uma bétula no meio, a copa saindo pelo teto. Nove entalhes no tronco são os nove céus, e o xamã sobe de um em um.",
+      "Os poemas dos tártaros falam de uma bétula branca de sete galhos num monte de ferro no centro da terra, e de outra, de folhas de ouro, com uma bacia de água da vida ao pé."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Maias: as ceibas da abundância",
+     "texto": [
+      "No Chilam Balam de Chumayel, depois que a água e a queda do céu destroem o mundo, os deuses põem de pé as árvores da abundância: a branca ao norte, que segura o céu, a negra a oeste, a amarela ao sul e a verde no centro.",
+      "Em outra passagem, cada canto do mundo tem a sua ceiba, a sua cor, a sua pedra e o seu milho."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Par a par",
+     "texto": [
+      "Maias e cristãos: contato provado. Os livros de Chilam Balam foram escritos depois da conquista, e no de Chumayel a cruz cristã é chamada de Primeira Árvore do Mundo, restaurada, sinal do deus do alto. A ceiba e a cruz viraram uma coisa só.",
+      "Índia e Ásia Central, entre mongóis, buriatas e calmucos: contato pelo nome, para a montanha. Holmberg reconhece no Sumbur deles o Sumeru da Índia, que, para ele, chegou pronto com uma corrente de civilização. Holmberg aponta também um conto da Ásia Central em que a árvore do mundo cresce no alto do Sumeru.",
+      "Nórdicos e Altai: só semelhança. Eliade propôs que a árvore do xamã e a dos outros povos têm uma origem comum no Oriente, mas não há prova de caminho. Na China, a árvore Jian não tem ligação conhecida com as outras."
+     ],
+     "afirma": [
+      "f8",
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18eb-arvore-maias",
+      "c-v4-g18eb-arvore-meru",
+      "c-v4-g18eb-arvore-siberia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Difusão",
+     "texto": [
+      "Difusão: a montanha do centro foi da Índia para a Ásia Central, e Eliade achava que a imagem da ave no alto e da serpente na raiz vinha do Oriente. A objeção: Yggdrasil tem a águia e o dragão, mas ninguém mostrou o caminho entre o Oriente e a Islândia."
+     ],
+     "afirma": [
+      "f9",
+      "f10",
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Herança comum",
+     "texto": [
+      "Herança comum: para Holmberg, a árvore da vida dos iacutos e a do Éden vêm de uma ideia muito antiga do Oriente Próximo, já conhecida dos babilônios. A objeção: uma ideia comum de base não se prova só pela semelhança; faltam os textos do meio."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A mente",
+     "texto": [
+      "A mente: para Eliade, todo lugar habitado tem um centro sagrado, e uma árvore, uma montanha ou uma escada servem para marcar esse centro. A objeção: o conceito ficou tão largo que cabe tudo, da escada de Jacó à Caaba, e explica pouco."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O acaso, ou o lugar",
+     "texto": [
+      "O acaso, ou o lugar: cada povo usa a árvore que tem em volta. Os maias, a ceiba; os povos do Altai, a bétula; os do Norte, o freixo; povos de regiões temperadas da América, o abeto. A objeção: a árvore muda, mas a ideia de uma árvore no centro que liga os mundos continua, e isso o acaso sozinho não explica."
+     ],
+     "afirma": [
+      "f10",
+      "f6",
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Árvores lidas de fora",
+     "texto": [
+      "As fontes que temos passaram por mãos de fora ou tardias. Os poemas das Eddas foram escritos depois de 1100, na Islândia que aceitara o cristianismo no começo do século 11, e Bellows vê marcas cristãs até na Völuspá. O Chilam Balam é do tempo colonial e já mistura a ceiba e a cruz. Os poemas do Altai chegam até nós pelos livros de etnógrafos como Holmberg.",
+      "E o nome eixo do mundo é dos anos 1950. Ele ajuda a comparar, mas pode fazer parecer igual o que cada povo conta de um jeito: uma árvore para subir, uma para cortar, uma para não tocar."
+     ],
+     "afirma": [
+      "f11",
+      "f8",
+      "f12",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na Edda em prosa, o lugar mais sagrado dos deuses é o freixo Yggdrasil, onde eles se reúnem todo dia em conselho. É a maior e a melhor das árvores: os galhos se espalham sobre o mundo inteiro e sobem acima do céu. Três raízes a sustentam: uma junto dos deuses, outra junto dos gigantes de gelo, onde fica o poço de Mimir, com a sabedoria, e a terceira em Niflheim, onde o dragão Nidhogg rói a raiz por baixo. Junto do poço de Urd moram as três nornas, que dão forma à vida dos homens e regam a árvore todo dia com água e barro branco para que ela não seque. Na copa vive uma águia; um esquilo, Ratatosk, sobe e desce levando palavras de inveja entre a águia e o dragão; quatro cervos comem as folhas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Snorri Sturluson, Edda em prosa, Gylfaginning 15 e 16, na tradução inglesa de Rasmus B. Anderson",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "No Hávamál, Odin diz que ficou pendurado na árvore ventosa nove noites inteiras, ferido por uma lança e oferecido a Odin, ele mesmo a si mesmo, na árvore cujas raízes ninguém conhece. Ninguém lhe deu pão nem bebida; ele olhou para baixo, pegou as runas gritando e caiu. Para o tradutor Bellows, a árvore ventosa é Yggdrasil, cujo nome quer dizer cavalo de Odin por causa dessa história.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Edda poética, Hávamál, estrofes 138 a 140, na tradução inglesa e com a nota de Henry Adams Bellows",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No Gênesis, Deus planta um jardim no Éden e faz brotar a árvore da vida no meio do jardim, e a árvore do conhecimento do bem e do mal. Depois de comer da segunda, o homem é posto para fora, para não comer também da árvore da vida e viver para sempre, e querubins com uma espada de fogo guardam o caminho até ela. No fim da Bíblia, no Apocalipse, a árvore da vida volta à beira do rio da água da vida, dá doze frutos, um por mês, e as folhas dela servem para a saúde das nações.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 2:9 e 3:22 a 24 e Apocalipse 22:1 e 2, na tradução de João Ferreira de Almeida",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na Bhagavad Gita, Krishna fala da Ashvattha, a figueira sagrada, que tem as raízes em cima e os galhos embaixo e cujas folhas são hinos: quem a conhece conhece os Vedas. Os galhos descem e sobem como os atos dos homens, e as raízes os prendem ao mundo. Com o machado afiado do desapego, diz ele, é preciso cortar essa árvore da vida dos sentidos e buscar o lugar de onde não se volta.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Bhagavad Gita, capítulo 15, versos 1 a 4, na tradução inglesa em verso de Edwin Arnold (1885)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No Huainanzi, acima do monte Kunlun fica a Montanha do Vento Fresco: quem sobe nela não morre; mais acima fica o Jardim Suspenso, e mais acima ainda o céu, morada do Grande Senhor. A árvore Fu fica em Yangzhou, onde o sol a ilumina. A árvore Jian fica em Duguang: por ela os deuses sobem e descem, ao meio-dia ela não faz sombra e um grito ali não tem eco, porque ali é o centro do céu e da terra. A oeste dela fica a árvore Ruo, com dez sóis na ponta dos galhos e flores que iluminam a terra.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Huainanzi, capítulo 4, tradução do Aprendiz a partir do chinês",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Entre os tártaros do Altai, segundo Holmberg, quando o xamã vai trabalhar levanta-se uma tenda e, no meio dela, uma bétula cuja copa sai pelo buraco do teto. No tronco cortam-se nove entalhes, os nove andares do céu, e o xamã sobe de entalhe em entalhe até o céu mais alto. Um poema dos tártaros do Abakan fala da bétula branca de sete galhos num monte de ferro no centro da terra, e um poema de Minusinsk, de uma bétula de folhas de ouro que atravessa doze céus, com uma bacia de água da vida ao pé.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "tártaros do Altai, do Abakan e de Minusinsk, segundo Uno Holmberg (1927)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "tradicao",
+   "texto": "No Livro de Chilam Balam de Chumayel, depois de uma enxurrada e da queda do céu que destroem o mundo, os deuses põem de pé as árvores da abundância: a branca ao norte, que é um pilar do céu, a negra a oeste, a amarela ao sul, e a verde no centro do mundo, como lembrança da destruição. Em outra passagem, cada canto tem a sua ceiba da abundância e a sua cor: vermelha a leste, branca ao norte, negra a oeste, amarela ao sul.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro de Chilam Balam de Chumayel, na tradução inglesa de Ralph L. Roys (1933)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Os livros de Chilam Balam foram escritos em maia, com o alfabeto latino, depois da conquista espanhola, e guardam, diz Roys, o que os indígenas lembravam da cultura antiga e as reações deles à cultura europeia. Numa passagem do de Chumayel, a cruz cristã é chamada de Primeira Árvore do Mundo, restaurada e mostrada ao mundo como o sinal de Hunab Ku, o deus do alto.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "Para Holmberg, a montanha do centro do mundo dos mongóis, buriatas e calmucos, Sumbur ou Sumur, tem no nome o Sumeru da Índia, e a crença chegou pronta à Ásia Central com uma corrente de civilização vinda da Índia; num conto da Ásia Central, a grande árvore do mundo fica no alto do Sumeru. Ele também acha que a árvore da vida de um conto iacuto, junto da qual mora o primeiro homem, e a do Éden e do Apocalipse vêm de uma mesma ideia de base, já antiga entre os povos do Oriente Próximo: os babilônios já conheciam a montanha-paraíso dos deuses, a árvore e a água da vida.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Uno Holmberg, Finno-Ugric, Siberian (1927)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "Mircea Eliade, no livro sobre o xamanismo, propôs que a árvore do mundo é peça importante da visão xamânica e que a imagem típica dela, com uma ave no alto e uma serpente na raiz, vem provavelmente do Oriente. A espécie da árvore muda com o lugar: entre os maias é a ceiba, a árvore verde da abundância; entre povos indígenas de regiões temperadas da América, o abeto.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o livro de Eliade e os outros estudos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "Mircea Eliade e outros, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "Para Henry Adams Bellows, o poeta da Völuspá, que conta o começo e o fim do mundo dos deuses do Norte, quase certamente não era cristão. Mas as marcas de influência cristã no poema são fortes: os nórdicos do século 10 viviam em contato com povos celtas já convertidos. Bellows lembra também que os poemas viveram de boca em boca por gerações antes de serem escritos, que o cristianismo foi aceito na Noruega e na Islândia no começo do século 11 e que o tempo dos escritores veio depois de 1100.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Henry Adams Bellows, introdução à Völuspá (1923)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "leitura",
+   "texto": "O nome eixo do mundo, axis mundi, foi posto em circulação por Mircea Eliade nos anos 1950 e passou a servir para quase tudo o que liga o céu e a terra: uma árvore, uma montanha, uma escada, um templo. Para Eliade, todo lugar habitado tem um centro sagrado. Os exemplos se multiplicam: a escada de Jacó, o monte do Templo, a cruz do Calvário, a Caaba, o monte Kailash.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Eliade que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "Mircea Eliade e outros, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-arvore-do-mundo-c1",
+   "tipo": "pergunta",
+   "frente": "Na Edda em prosa, onde ficam as três raízes de Yggdrasil?",
+   "verso": "Uma entre os deuses, outra entre os gigantes de gelo, junto do poço de Mimir, e a terceira em Niflheim, onde o dragão Nidhogg a rói.",
+   "img": "i-v4-arvore-do-mundo-yggdrasil"
+  },
+  {
+   "id": "v-arvore-do-mundo-c2",
+   "tipo": "pergunta",
+   "frente": "Na Bhagavad Gita, como é a figueira Ashvattha, e o que fazer com ela?",
+   "verso": "Tem as raízes em cima e os galhos embaixo; deve ser cortada com o machado do desapego."
+  },
+  {
+   "id": "v-arvore-do-mundo-c3",
+   "tipo": "pergunta",
+   "frente": "No Chilam Balam de Chumayel, que árvore fica no centro do mundo?",
+   "verso": "A árvore verde da abundância. Nos cantos ficam a branca, ao norte, a negra, a oeste, e a amarela, ao sul."
+  },
+  {
+   "id": "v-arvore-do-mundo-c4",
+   "tipo": "pergunta",
+   "frente": "Como o xamã do Altai sobe ao céu, segundo Holmberg?",
+   "verso": "Por uma bétula plantada no meio da tenda, com nove entalhes, um para cada andar do céu."
+  },
+  {
+   "id": "v-arvore-do-mundo-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18eb-arvore-maias"
+  },
+  {
+   "id": "v-arvore-do-mundo-c6",
+   "tipo": "pergunta",
+   "frente": "O que diz o Huainanzi da árvore Jian?",
+   "verso": "Que fica no centro do céu e da terra: os deuses sobem e descem por ela, ao meio-dia não faz sombra e um grito ali não tem eco."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Snorri Sturluson, Edda em prosa, tradução de Rasmus B. Anderson, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/18947",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Os capítulos 15 e 16 de Gylfaginning: Yggdrasil, as raízes, os poços e as nornas."
+  },
+  {
+   "site": {
+    "titulo": "A Edda poética, tradução de Henry Adams Bellows, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/73533",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O Hávamál, com Odin pendurado na árvore, e a Völuspá, com a nota sobre as marcas cristãs."
+  },
+  {
+   "site": {
+    "titulo": "Bhagavad Gita, tradução de Edwin Arnold, The Song Celestial, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2388",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O capítulo 15, a figueira de cabeça para baixo."
+  },
+  {
+   "site": {
+    "titulo": "Ralph L. Roys, The Book of Chilam Balam of Chumayel (1933), no Internet Archive",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "As ceibas das quatro cores e a cruz chamada Primeira Árvore do Mundo."
+  },
+  {
+   "site": {
+    "titulo": "Uno Holmberg, Finno-Ugric, Siberian (1927), no Internet Archive",
+    "url": "https://archive.org/details/finnougricsiberi0000unoh",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Os capítulos sobre o pilar, a montanha e a árvore do mundo na Sibéria e na Ásia Central."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por quem vive as tradições citadas: maias, hindus, judeus e cristãos, povos do Altai e quem honra hoje os deuses do Norte."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Snorri Sturluson, A Edda mais nova, ou Edda em prosa, Gylfaginning 15 e 16, tradução inglesa de Rasmus B. Anderson (1880), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/18947",
+   "autor": "Snorri Sturluson",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "A Edda poética, Hávamál 138 a 141, com as notas e a introdução de Henry Adams Bellows (Nova York, 1923), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/73533",
+   "autor": "Henry Adams Bellows (tradutor)",
+   "ano": 1923,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida, Gênesis 2 e 3 e Apocalipse 22, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Bhagavad Gita, capítulo 15, na tradução inglesa em verso de Edwin Arnold, The Song Celestial (1885), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2388",
+   "autor": "Edwin Arnold (tradutor)",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Liu An (org.), Huainanzi, capítulo 4 (Zhuixing xun), texto chinês no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/24059",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Uno Holmberg, Finno-Ugric, Siberian, volume 4 de The Mythology of All Races (Boston, 1927), capítulos sobre o pilar, a montanha e a árvore do mundo, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/finnougricsiberi0000unoh",
+   "autor": "Uno Holmberg (Uno Harva)",
+   "ano": 1927,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Ralph L. Roys, The Book of Chilam Balam of Chumayel (Washington, Carnegie Institution, 1933), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel",
+   "autor": "Ralph L. Roys (tradutor)",
+   "ano": 1933,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete World tree",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/World_tree",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Axis mundi",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Axis_mundi",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Convergência do G18, lote g18eb. Sem vozes conferidas. A tradução do trecho do Huainanzi é do Aprendiz, a partir do texto chinês do Project Gutenberg. A data do Huainanzi não tem fonte aberta aqui e ficou fora do texto."
+}

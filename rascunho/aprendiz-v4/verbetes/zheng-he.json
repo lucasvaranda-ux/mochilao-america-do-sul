@@ -1,0 +1,566 @@
+{
+ "v": 1,
+ "no": "zheng-he",
+ "lote": "g16ec",
+ "molde": "episodio",
+ "tamanho": "completo",
+ "nomes": [
+  "Cheng Ho",
+  "鄭和",
+  "Ma He",
+  "Ma Ho",
+  "Sanbao",
+  "Sam Po",
+  "Frotas do tesouro",
+  "Treasure voyages",
+  "Viagens de Zheng He",
+  "Ma Huan"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Entre 1405 e 1433, o imperador da China mandou sete vezes uma frota enorme pelo oceano Índico. Quem comandava era Zheng He, um eunuco da corte de família muçulmana. As naus levavam presentes e soldados e voltavam com embaixadores, tributo e bichos nunca vistos na China, como a girafa."
+     ],
+     "afirma": [
+      "z1",
+      "z2",
+      "z3",
+      "z5",
+      "z6",
+      "z7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O eunuco do imperador",
+     "texto": [
+      "Zheng He nasceu Ma He, por volta de 1371, no Yunnan, no sudoeste da China. O bisavô tinha nome mongol. O pai era muçulmano e tinha ido a Meca.",
+      "Ainda jovem, entrou para o serviço do príncipe que depois virou o imperador Yongle. Em 1404, recebeu dele o sobrenome Zheng e o posto de grande eunuco."
+     ],
+     "afirma": [
+      "z1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O intérprete que escreveu",
+     "texto": [
+      "Quem contou as viagens foi Ma Huan, de família humilde, que virou muçulmano e aprendeu árabe ou persa. Foi tradutor oficial em três das expedições, e é por ele que se sabe como eram os portos e os reis do Índico. Talvez tenha chegado a Meca."
+     ],
+     "afirma": [
+      "z8",
+      "z7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Presentes, tributo e força",
+     "texto": [
+      "As frotas levavam presentes aos reis e traziam de volta os embaixadores que iam à corte. A quinta viagem, por exemplo, tinha um fim declarado: devolver aos seus países os embaixadores de dezenove reinos.",
+      "Mas havia também a força. Quem não mandava tributo era obrigado. Um rei do Ceilão, um chefe pirata de Palembang e um pretendente ao trono de Semudera foram levados presos para a China. Sessenta e sete Estados mandaram representantes à corte."
+     ],
+     "afirma": [
+      "z6",
+      "z5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Começo: o estaleiro de Nanjing",
+     "texto": [
+      "Os navios saíam do estaleiro das naus do tesouro, em Nanjing, e desciam o rio Yangtzé até o mar. A maior frota teve mais de trezentos navios e quase vinte e oito mil homens.",
+      "As datas certas das sete viagens só se conheceram por duas inscrições em pedra que o próprio Zheng He mandou pôr, em 1431."
+     ],
+     "afirma": [
+      "z3",
+      "z2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Meio: do Ceilão à África",
+     "texto": [
+      "Em 1409, no Ceilão, a frota deixa uma inscrição em chinês, tâmil e persa, agradecendo ao Buda. Dois anos depois, na mesma ilha, Zheng He vence o rei Alagakkonara e o leva preso para a China.",
+      "Na quinta viagem, de 1417 a 1419, a frota chega à África: Mogadíscio, Brava, Malindi. Em Áden, o rei recebe o édito do imperador na praia, e os chineses compram pérolas, coral, leões e girafas."
+     ],
+     "afirma": [
+      "z4",
+      "z5",
+      "z6",
+      "z7"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-zheng-he-girafa"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Fim: o imperador muda",
+     "texto": [
+      "Em 1424 morre o imperador Yongle, e o sucessor suspende as viagens. Zheng He fica em Nanjing, cuidando da cidade e de um grande templo. Em 1430 recebe a ordem da sétima viagem, que volta em 1433. Ele morre em 1435."
+     ],
+     "afirma": [
+      "z9"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1404,
+      "ate": 1435,
+      "marcos": [
+       {
+        "ano": 1404,
+        "titulo": "Ma He recebe o nome Zheng",
+        "afirma": "z1"
+       },
+       {
+        "ano": 1405,
+        "titulo": "Sai a primeira frota",
+        "afirma": "z2"
+       },
+       {
+        "ano": 1409,
+        "data": "15 de fevereiro",
+        "titulo": "A inscrição em três línguas do Ceilão",
+        "afirma": "z4"
+       },
+       {
+        "ano": 1411,
+        "titulo": "O rei do Ceilão é levado preso",
+        "afirma": "z5"
+       },
+       {
+        "ano": 1417,
+        "titulo": "A quinta frota chega à costa da África",
+        "afirma": "z6"
+       },
+       {
+        "ano": 1424,
+        "titulo": "Morre Yongle; as viagens são suspensas",
+        "afirma": "z9"
+       },
+       {
+        "ano": 1431,
+        "data": "14 de março",
+        "titulo": "A inscrição de Liujiagang",
+        "afirma": "z2"
+       },
+       {
+        "ano": 1433,
+        "titulo": "Volta a sétima e última frota",
+        "afirma": "z2"
+       },
+       {
+        "ano": 1435,
+        "titulo": "Zheng He morre em Nanjing",
+        "afirma": "z9"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Contado pela corte e por Ma Huan",
+        "afirma": [
+         "z2",
+         "z7"
+        ]
+       },
+       {
+        "titulo": "O que se vê do outro lado do mar",
+        "afirma": [
+         "z4",
+         "z5",
+         "z10"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1404 a 1435: Ma He recebe o nome Zheng (1404), sai a primeira frota (1405), a inscrição em chinês, tâmil e persa do Ceilão (1409), o rei do Ceilão é levado preso (1411), a quinta frota chega à África (1417), morre o imperador Yongle e as viagens param (1424), a inscrição de Liujiagang (1431), volta a última frota (1433) e Zheng He morre em Nanjing (1435). Embaixo, de um lado o que contam a corte e Ma Huan; do outro, o que se vê do lado de quem recebeu as frotas."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Uma girafa e um esquecimento",
+     "texto": [
+      "Ficou uma girafa que virou sinal do céu: na China, ela foi tomada por um qilin, prova de que o governo tinha o Mandato do Céu.",
+      "Ficou também um esquecimento. Depois da última viagem, a corte diminuiu Zheng He nas histórias oficiais. Ele só voltou à fama em 1904. Entre os chineses do Sudeste Asiático, porém, nunca foi esquecido: lá tem templos e devotos."
+     ],
+     "afirma": [
+      "z11"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-zheng-he-pagode-porcelana"
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Os navios gigantes",
+     "texto": [
+      "E ficou uma lenda sobre o tamanho dos navios. As crônicas falam em naus de quarenta e quatro zhang, o que daria uns cento e trinta e cinco metros. Os estudiosos de hoje duvidam, e o estaleiro de Nanjing, escavado em 2003 e 2004, era estreito e raso demais para navios assim."
+     ],
+     "afirma": [
+      "z12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ec-zheng-he-costa-suaili",
+      "c-v4-g16ec-zheng-he-colombo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A corte e o intérprete",
+     "texto": [
+      "Do lado chinês, quem conta são a corte e quem viajou. As inscrições de 1431 são do próprio Zheng He. O livro de Ma Huan mostra os reis recebendo o édito do imperador com reverência, como se todos quisessem pagar tributo."
+     ],
+     "afirma": [
+      "z2",
+      "z7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Quem recebeu as frotas",
+     "texto": [
+      "Do outro lado do mar, o que sobrou foi pouco. A inscrição de Galle, em três línguas, mostra uma frota que agradecia ao Buda do Ceilão. Mas no Ceilão a frota também fez guerra e levou o rei preso.",
+      "E quem estuda não concorda: para uns, os estrangeiros ficaram aterrorizados com as armadas; para outros, havia intenção pacífica."
+     ],
+     "afirma": [
+      "z4",
+      "z5",
+      "z10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Nanjing, Colombo e os templos de Sam Po",
+     "texto": [
+      "Em Nanjing há o túmulo que a tradição diz ser de Zheng He e o lugar do estaleiro das naus do tesouro, escavado em 2003 e 2004. A inscrição de Galle está no Museu Nacional de Colombo, no Sri Lanka. Em Jacarta, Cirebon, Surabaya e Semarang, na Indonésia, há templos dedicados a ele."
+     ],
+     "afirma": [
+      "z9",
+      "z11",
+      "z12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "z1",
+   "tipo": "fato",
+   "texto": "O nome de nascimento de Zheng He era Ma He. A família vivia em Kunyang, no Yunnan. O bisavô tinha o nome mongol de Bayan, e o pai usava o título de Haji, que indica um muçulmano que fez a peregrinação a Meca. Ma He nasceu por volta de 1371. Aos vinte anos entrou para o serviço do príncipe de Yan, que em 1403 virou o imperador Yongle, e em 1404 recebeu dele o sobrenome Zheng e o posto de grande eunuco.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z2",
+   "tipo": "fato",
+   "texto": "As datas das viagens foram confusas por muito tempo: a História dos Ming chega a inventar uma viagem que nunca aconteceu. Duas inscrições em pedra, que Zheng He e os companheiros puseram em Liujiagang em 14 de março de 1431 e em Changle no fim daquele ano, resolveram a dúvida. Por elas, as sete viagens foram em 1405 a 1407, 1407 a 1409, 1409 a 1411, 1413 a 1415, 1417 a 1419, 1421 a 1422 e 1431 a 1433.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z3",
+   "tipo": "fato",
+   "texto": "Segundo Mills, em cada viagem Zheng He comandava dezenas de milhares de soldados e mais de cem navios de alto mar; a maior frota passou de trezentos navios e de quase vinte e oito mil homens. Os navios saíam do estaleiro das naus do tesouro, em Nanjing, desciam o Yangtzé até Liujiagang, perto de onde hoje fica Xangai, e ali a frota se organizava, enquanto se faziam sacrifícios à Consorte Celeste, a deusa dos marinheiros.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z4",
+   "tipo": "fato",
+   "texto": "No Ceilão, Zheng He deixou uma inscrição em três línguas, chinês, tâmil e persa, datada de 15 de fevereiro de 1409. Ela registra presentes dados em nome do imperador a um templo budista do Ceilão e agradece ao Buda pela viagem tranquila da visita anterior.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z5",
+   "tipo": "fato",
+   "texto": "Na volta da terceira viagem, em 1411, houve guerra no Ceilão entre a tropa de Zheng He e a do rei Alagakkonara; depois de várias batalhas, o rei, a mulher, os filhos e os principais funcionários foram presos e levados para a China. Zheng He também levou preso um chefe pirata de Palembang e um pretendente ao trono de Semudera, em Sumatra. Quando um soberano não mandava tributo, ele usava a força. Representantes de sessenta e sete Estados de além-mar, entre eles sete reis, foram à corte do imperador levar tributo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z6",
+   "tipo": "fato",
+   "texto": "A ordem da quinta viagem é de 28 de dezembro de 1416. O fim declarado era levar de volta aos seus países os embaixadores de dezenove reinos que tinham chegado à corte em novembro de 1416 e dar presentes aos reis deles. Na lista estão Áden, Mogadíscio, Brava e Malindi. Nessa viagem, a frota chegou pela primeira vez à costa leste da África, e Zheng He teve de mostrar a força militar em Mogadíscio. A frota voltou à China em 8 de agosto de 1419.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z7",
+   "tipo": "fato",
+   "texto": "Ma Huan conta que, quando parte da frota chegou a Áden, o rei foi com os chefes até a praia receber o édito do imperador e os presentes, e ouviu a leitura com grande reverência. Depois mandou que só quem tinha coisas preciosas as vendesse. Os chineses compraram pedras olho de gato, pérolas, galhos de coral, âmbar, água de rosas, qilins, leões, zebras e avestruzes. Ele descreve o qilin: as patas da frente com mais de nove chi, o pescoço longo, dois chifres de carne perto das orelhas, rabo de boi e corpo de cervo. Mills traduz qilin por girafa.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z8",
+   "tipo": "fato",
+   "texto": "Ma Huan veio de família humilde, nasceu por volta de 1380 e, em data que não se sabe, virou muçulmano. Aprendeu a escrita árabe e o árabe ou o persa, e por isso entrou na equipe de Zheng He como tradutor oficial, a partir da ordem de 1412. Viajou em três das expedições. Mills acha provável que, na última, ele estivesse entre os sete enviados chineses que foram de Calicute a Meca.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z9",
+   "tipo": "fato",
+   "texto": "O imperador Yongle morreu em 1424, e um dos primeiros atos do sucessor foi suspender as expedições ao ultramar. Zheng He virou o defensor de Nanjing. Em 1428, o imperador Xuande mandou que ele terminasse o grande templo Bao'en, em Nanjing, e em 1430 o pôs à frente da sétima e última viagem. Zheng He morreu em Nanjing em 1435, aos sessenta e cinco anos, onde se vê até hoje o túmulo que a tradição diz ser o dele.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z10",
+   "tipo": "disputa",
+   "texto": "Os estudiosos não concordam sobre o que as frotas queriam: mostrar força ou fazer amigos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "estudiosos citados por J. V. G. Mills",
+   "lados": [
+    {
+     "texto": "Para Reischauer e Fairbank, os estrangeiros ficaram sem dúvida impressionados, se não aterrorizados, com as armadas chinesas.",
+     "de_quem": "E. O. Reischauer e J. K. Fairbank, citados por Mills",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para Tsui Chi, a quinta viagem tinha uma intenção pacífica.",
+     "de_quem": "Tsui Chi, A Short History of Chinese Civilisation (1947), citado por Mills",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z11",
+   "tipo": "fato",
+   "texto": "A girafa que a frota levou de Malindi foi tida na China como um qilin e usada como prova de que o governo tinha o Mandato do Céu. Depois da última viagem, os funcionários da corte diminuíram Zheng He nas histórias oficiais, e ele só voltou a ser famoso com a biografia que Liang Qichao publicou em 1904. Entre os chineses do Sudeste Asiático, virou figura de devoção popular, com templos em Jacarta, Cirebon, Surabaya e Semarang. A inscrição de Galle, achada em 1911, está no Museu Nacional de Colombo, no Sri Lanka.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Zheng He); os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "z12",
+   "tipo": "disputa",
+   "texto": "Quanto mediam as naus do tesouro? As crônicas chinesas falam em navios enormes, e o debate continua.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Zheng He); os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "crônicas chinesas e estudiosos de hoje, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Pelas crônicas, as maiores naus do tesouro teriam quarenta e quatro zhang de comprimento, o que costuma ser convertido em uns cento e trinta e cinco metros, quase o dobro de qualquer navio de madeira conhecido depois.",
+     "de_quem": "as crônicas chinesas e quem as lê ao pé da letra, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Muitos estudiosos acham isso improvável e propõem sessenta a setenta e cinco metros. As bacias do estaleiro de Nanjing, escavadas em 2003 e 2004, eram longas, mas estreitas e rasas demais para navios do tamanho dito nas crônicas.",
+     "de_quem": "estudiosos de hoje e a escavação do estaleiro, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-zheng-he-c1",
+   "tipo": "pergunta",
+   "frente": "Qual era o nome de nascimento de Zheng He, e de que fé era a família dele?",
+   "verso": "Ma He. A família, do Yunnan, era muçulmana: o pai tinha o título de Haji, de quem foi a Meca."
+  },
+  {
+   "id": "v-zheng-he-c2",
+   "tipo": "pergunta",
+   "frente": "Como se descobriram as datas certas das sete viagens?",
+   "verso": "Por duas inscrições em pedra que Zheng He e os companheiros puseram em 1431, em Liujiagang e em Changle."
+  },
+  {
+   "id": "v-zheng-he-c3",
+   "tipo": "pergunta",
+   "frente": "Em que três línguas está a inscrição que a frota deixou no Ceilão em 1409?",
+   "verso": "Chinês, tâmil e persa. Ela agradece ao Buda pela viagem tranquila e registra presentes a um templo."
+  },
+  {
+   "id": "v-zheng-he-c4",
+   "tipo": "pergunta",
+   "frente": "Que bicho Ma Huan descreve em Áden, de pescoço longo e rabo de boi, que os chineses chamavam de qilin?",
+   "verso": "A girafa.",
+   "img": "i-v4-zheng-he-girafa"
+  },
+  {
+   "id": "v-zheng-he-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ec-zheng-he-costa-suaili"
+  },
+  {
+   "id": "v-zheng-he-c6",
+   "tipo": "pergunta",
+   "frente": "O que aconteceu com as viagens quando o imperador Yongle morreu, em 1424?",
+   "verso": "O sucessor suspendeu as expedições. Só houve mais uma, a sétima, de 1431 a 1433."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Ma Huan, Ying-yai Sheng-lan, the Overall Survey of the Ocean's Shores (1433), tradução e introdução de J. V. G. Mills (Hakluyt Society, 1970), no Internet Archive",
+    "url": "https://archive.org/details/ying-yai-sheng-lan-1433",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O relato do intérprete da frota, porto por porto, com a introdução de Mills sobre a vida de Zheng He e as sete viagens."
+  },
+  {
+   "site": {
+    "titulo": "Peça do Pagode de Porcelana de Nanjing, ficha do Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/39583",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Um pedaço do templo que Zheng He recebeu a ordem de terminar em 1428."
+  },
+  {
+   "site": {
+    "titulo": "Girafa com dois tratadores, ficha do Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/art/collection/search/51649",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Uma pintura chinesa, de época mais tardia, do bicho que a frota levou para a China."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da China Ming nem por um historiador do oceano Índico."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "J. V. G. Mills, introdução a Ma Huan, Ying-yai Sheng-lan, the Overall Survey of the Ocean's Shores (Cambridge, Hakluyt Society, 1970), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/ying-yai-sheng-lan-1433",
+   "autor": "J. V. G. Mills",
+   "ano": 1970,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Ma Huan, Ying-yai Sheng-lan (1433), capítulo sobre Áden, tradução de J. V. G. Mills (1970), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/ying-yai-sheng-lan-1433",
+   "autor": "Ma Huan",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Zheng He",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Zheng_He",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "The Met, ficha do objeto 79.2.789 (peça do Pagode de Porcelana), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/39583",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "The Met, ficha do objeto 47.18.21 (Girafa com dois tratadores), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/51649",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Verbete completo do lote g16ec, escrito em 08/12/2026. A base é a introdução de J. V. G. Mills à tradução de Ma Huan (Hakluyt Society, 1970), lida no Internet Archive. A Wikipedia entra só como media (a girafa e o Mandato do Céu, a memória depois, o tamanho dos navios). Os textos chineses e a inscrição de Galle não foram abertos no original. Sem vozes conferidas. A pintura da girafa no Met é da dinastia Qing, mais tardia que as viagens: a legenda diz isso."
+}

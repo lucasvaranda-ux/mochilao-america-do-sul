@@ -1,0 +1,614 @@
+{
+ "v": 1,
+ "no": "transe-e-tambor",
+ "lote": "g18ed",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Transe",
+  "Possessão",
+  "Incorporação",
+  "Êxtase",
+  "Trance",
+  "Spirit possession",
+  "Viagem da alma",
+  "Estado de santo"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em muitos lugares, ao som de um tambor, alguém muda de estado. Cai como morto, dança até desmaiar, fala com outra voz. Quem pratica conta isso de dois jeitos.",
+      "No primeiro, a alma sai e viaja: o xamã da Sibéria monta o tambor como um cavalo e vai ao mundo dos espíritos. No segundo, algo vem e entra: o santo, o guia ou o lwa toma o corpo de quem dança. Esta página pergunta: o que cada povo diz que acontece? E por que o tambor está quase sempre lá?"
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f6",
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-transe-e-tambor-menade"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "O que acontece com quem entra em transe ao som do tambor, segundo cada povo?",
+      "linhas": [
+       {
+        "povo": "Povos da Sibéria",
+        "no": "xamanismo-siberia",
+        "afirma": "f1",
+        "parecido": "o tambor leva o transe",
+        "diferente": "o xamã viaja montado no tambor até o mundo dos espíritos",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g18ed-transe-sami"
+       },
+       {
+        "povo": "Sámi",
+        "no": "sami",
+        "afirma": "f2",
+        "parecido": "o tambor, o canto de todos e o corpo como morto",
+        "diferente": "a alma vai longe saber notícias e volta com sinais",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g18ed-transe-sami"
+       },
+       {
+        "povo": "Gregos (Bacantes)",
+        "no": "dioniso",
+        "afirma": "f3",
+        "parecido": "o tambor e a dança até o desmaio",
+        "diferente": "o deus vem morar em quem dança e fala por ele",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ed-transe-dioniso"
+       },
+       {
+        "povo": "Candomblé (Bahia)",
+        "no": "candomble",
+        "afirma": "f4",
+        "parecido": "a música leva à dança, e a dança ao santo",
+        "diferente": "o santo chega e toma o corpo, sem deixar lembrança",
+        "contato": "provado",
+        "conexao": "c-v4-g18ed-transe-candomble"
+       },
+       {
+        "povo": "Umbanda (Rio de Janeiro)",
+        "no": "umbanda",
+        "afirma": "f5",
+        "parecido": "os pontos cantados chamam o espírito",
+        "diferente": "o médium incorpora guias que dirigem a sessão",
+        "contato": "provado",
+        "conexao": "c-v4-g18ed-transe-umbanda"
+       },
+       {
+        "povo": "Vodu (Haiti)",
+        "no": "vodu-santeria",
+        "afirma": "f6",
+        "parecido": "tambores, cantos e dança chamam o espírito",
+        "diferente": "o lwa monta a pessoa como a um cavalo",
+        "contato": "provado",
+        "conexao": "c-u08-daome-haiti"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com seis linhas, uma por povo, na ordem: povos da Sibéria, com o xamã que monta o tambor; sámi, com o mestre do tambor que cai como morto; gregos, com as bacantes de Dioniso; candomblé da Bahia, com os filhos de santo; umbanda do Rio de Janeiro, com os médiuns que incorporam guias; vodu do Haiti, com o lwa que monta o cavalo. Cada linha diz o que é parecido, o que é diferente e se houve contato: provado entre a África, a Bahia, o Rio e o Haiti; não se sabe ou só semelhança nos outros."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Sibéria: montar o tambor",
+     "texto": [
+      "O xamã da Sibéria chama o tambor de cavalo, de cervo ou de águia, e diz que viaja montado nele. Um xamã das montanhas Sayan canta: sou xamã e monto o cervo bravo.",
+      "Ele vai ao mundo de baixo buscar a alma de um doente, ou levar a de um morto aos que morreram antes, e conta cantando o que vê pelo caminho."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Sámi: o corpo que fica e a notícia que volta",
+     "texto": [
+      "Entre os sámi, o mestre do tambor bate o tambor e canta um joik com todos os presentes. Então cai como morto, com o tambor sobre a cabeça.",
+      "Os outros não podem parar de cantar nem tocá-lo, ou ele não volta. Ao acordar, às vezes um dia depois, conta notícias de longe e mostra sinais."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Gregos: o deus que mora em quem dança",
+     "texto": [
+      "Dioniso chama as mulheres que o seguem a tocar o tímpano, o tambor da montanha. Elas dançam nas montanhas até desmaiar.",
+      "O adivinho Tirésias explica que, no frenesi, o próprio deus mora dentro de quem dança e diz o que vai acontecer."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Candomblé: a música, a dança e o santo",
+     "texto": [
+      "Na Bahia do fim do século 19, os filhos e filhas de santo diziam que a música os leva para a dança, e a dança para o santo. Há quem não possa ouvir a cantiga do primeiro transe sem que o santo chegue.",
+      "Quando o santo vai embora, a pessoa não deve lembrar do que se passou."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Umbanda: os pontos e a incorporação",
+     "texto": [
+      "Em 1941, a Federação Espírita de Umbanda escreveu que o médium é o mediador entre o espírito e os homens.",
+      "Na sessão, depois do Evangelho, cantam-se os pontos para o guia incorporar. O guia-chefe é o primeiro a chegar e o último a sair, e dirige os trabalhos."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Vodu: o cavalo e o cavaleiro",
+     "texto": [
+      "No vodu do Haiti, quem recebe o espírito é o cavalo, e o lwa o monta. A pessoa não lembra depois, porque o lwa tira dela a alma enquanto está ali.",
+      "Tambores, cantos e danças chamam os lwa, e o tambor é talvez o objeto mais sagrado da religião."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "Bahia, Rio e Haiti: contato provado. O candomblé guarda o rito de gente vinda da África, e Nina Rodrigues já notava que ele tinha mudado na Bahia. O vodu tem o nome e muitas palavras do fon, língua da África ocidental. A umbanda fala em médium e incorporação, palavras da codificação espírita.",
+      "Sibéria e sámi: não se sabe. Os tambores se parecem, e nos dois o xamã viaja, mas sem contato provado entre os sámi e cada povo da Sibéria.",
+      "Gregos e terreiros: só semelhança. Nas Bacantes e no candomblé, um deus toma o corpo de quem dança ao som do tambor, sem contato provado."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6",
+      "f1",
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ed-transe-candomble",
+      "c-u08-daome-haiti",
+      "c-v4-g18ed-transe-umbanda",
+      "c-v4-g18ed-transe-sami",
+      "c-v4-g18ed-transe-dioniso"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Difusão",
+     "texto": [
+      "Difusão: o transe atravessou o Atlântico com gente da África e mudou de forma no caminho. Na Bahia, segundo Nina Rodrigues, ficou mais comum do que parecia ser na África.",
+      "A objeção: a difusão explica a Bahia e o Haiti, mas não a Sibéria, os sámi e a Grécia antiga."
+     ],
+     "afirma": [
+      "f4",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Herança comum de uma ideia",
+     "texto": [
+      "Uma ideia comum de alma: para Tylor, a alma que sai e viaja e o espírito que entra e fala são dois lados de uma mesma ideia, a de uma alma que pode se separar do corpo, como no sonho.",
+      "A objeção: Tylor punha essas ideias no degrau mais baixo de uma escada de povos e as via como sobras na vida moderna. Quem pratica conta outra coisa: viagem, santo, guia, cavalo."
+     ],
+     "afirma": [
+      "f7",
+      "f8",
+      "f1",
+      "f4",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A mente",
+     "texto": [
+      "O corpo e a mente: Nina Rodrigues, médico, achava que o batuque provoca um sonambulismo, como o dos histéricos de Charcot. Mais tarde, Erika Bourguignon comparou o transe em muitas sociedades e notou onde ele é aceito e onde é visto como doença.",
+      "A objeção: o próprio Nina notou que a forma do transe se aprende na iniciação e com o exemplo dos outros. O tambor sozinho não explica por que cada santo chega de um jeito."
+     ],
+     "afirma": [
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O acaso",
+     "texto": [
+      "O acaso, ou a mesma solução: tambor, canto e dança estão à mão em quase todo lugar, e muitos povos podem ter chegado ao transe cada um por si.",
+      "A objeção: as palavras para dizer o que acontece se repetem demais, como o cavalo, que o xamã monta na Sibéria e que o lwa monta no Haiti, em sentidos opostos."
+     ],
+     "afirma": [
+      "f1",
+      "f6",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "texto": [
+      "Juntar tudo sob as palavras transe ou xamanismo pode criar uma coisa que não existe. Alice Kehoe criticou Eliade por fazer do xamanismo uma invenção feita de pedaços de muitos lugares, como se o tambor e o transe fossem marcas só dele.",
+      "E quem olha de fora decide o nome. Scheffer via o diabo no tambor sámi; Nina Rodrigues, a histeria; pastores de hoje, demônios para expulsar. Quem pratica fala de viagem, de santo, de guia, de cavalo. Aqui não entra rito fechado nem fundamento: só o que os textos tornaram público."
+     ],
+     "afirma": [
+      "f11",
+      "f2",
+      "f9",
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Nos cantos que os etnógrafos anotaram, o xamã da Sibéria chama o tambor de bicho e diz que viaja montado nele: uns o chamam de cavalo, outros de cervo ou de águia. Um xamã carágas, das montanhas Sayan, que cobre o tambor com pele de cervo, canta: sou xamã e monto o cervo bravo. Em certos mitos, o xamã voa no tambor. Ele vai ao mundo de baixo buscar a alma de um doente que saiu cedo demais do corpo, ou levar a alma de um morto até os que morreram antes, e canta para os presentes o que vê e o que enfrenta na viagem.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "xamãs da Sibéria, nos cantos e relatos reunidos por Uno Holmberg, Finno-Ugric, Siberian (1927)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Entre os sámi, contou Johannes Scheffer em 1673, juntando relatos de padres e escritores, quem quer saber de um parente distante procura um mestre do tambor. Ele bate o tambor e canta um canto que os sámi chamam joik; os homens e mulheres presentes cantam junto, uns mais alto, outros mais baixo. Depois ele cai no chão como morto, com o tambor sobre a cabeça. Os outros não param de cantar, para que ele lembre o que foi saber e porque, contam, ele não voltaria se parassem ou se alguém o tocasse. Fica assim até um dia inteiro, conforme a distância do lugar, e ao acordar conta o que viu, com sinais para provar. Uns achavam que a alma saía e viajava; Scheffer, que não acreditava nisso, dizia que o diabo só adormecia as faculdades da alma.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "costume sámi descrito por Johannes Scheffer, Lapponia (1673), na tradução inglesa de 1674, a partir de Samuel Rheen, Olaus Magnus e outros",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Nas Bacantes de Eurípides, Dioniso manda as mulheres que o seguem tocar o tímpano, o tambor da montanha que ele e a deusa Reia acharam. O coro conta que, em Creta, os coribantes tocaram esse tambor pela primeira vez, e que ele passou de Reia aos sátiros e acabou servindo a Dioniso. As bacantes dançam nas montanhas, ao som do tambor e das flautas, até desmaiar. E o adivinho Tirésias explica: o frenesi traz profecia, porque então o próprio deus mora em nós e diz o que vai acontecer.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Eurípides, As Bacantes (encenadas provavelmente em 405 a.C.), na tradução inglesa de Gilbert Murray",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Os filhos e filhas de santo da Bahia que Nina Rodrigues viu cair no santo, no fim do século 19, diziam todos a mesma coisa: é a música que os leva para a dança, e a dança para o santo. Há iniciados que não podem ouvir a cantiga do primeiro transe sem que o santo logo se manifeste. Quando o santo deixa a pessoa, ela não deve guardar lembrança do que se passou. Na Bahia, quase todos os filhos e filhas de santo podiam cair no santo, enquanto na África, achava Nina, isso parecia coisa de poucos; africanos que ele ouviu duvidavam de transes tão fáceis e frequentes.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "filhos e filhas de santo da Bahia, ouvidos por Raimundo Nina Rodrigues, O animismo fetichista dos negros baianos (1896; edição de 1935)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No Primeiro Congresso do Espiritismo de Umbanda, em 1941, no Rio de Janeiro, a Federação Espírita de Umbanda escreveu que a missão do médium é servir de mediador entre o espírito e os homens. Na ordem da sessão, depois da leitura do Evangelho, cantam-se os pontos para a incorporação do guia e das outras entidades. O guia-chefe do terreiro é sempre o primeiro a incorporar e o último a sair, e, incorporado, dirige os trabalhos.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Federação Espírita de Umbanda, Primeiro Congresso Brasileiro do Espiritismo de Umbanda (trabalhos de 1941, publicados em 1942)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "No vodu haitiano, quem recebe um espírito, um lwa, é chamado de chwal, o cavalo, e a possessão se diz montar o cavalo. Os praticantes dizem que o lwa entra na cabeça do cavalo e tira de lá a alma dele, o gwo bon anj; por isso a pessoa não lembra depois. Para chamar os lwa há tambores, cantos, orações e danças, e o tambor é talvez o objeto mais sagrado da religião. Muitas palavras do vodu vêm do fon, língua da África ocidental, a começar pela palavra vodu.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem do resumo da Wikipedia em inglês; Alfred Métraux, Karen McCarthy Brown e os outros autores que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "vodu haitiano, segundo o verbete Haitian Vodou da Wikipedia em inglês, que resume Alfred Métraux e outros",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "leitura",
+   "texto": "Em 1871, Edward Tylor notou, no mundo inteiro, o feiticeiro, sacerdote ou vidente que diz mandar o espírito em viagens distantes, e que talvez acredite mesmo que a alma sai do corpo por um tempo: o angakok da Groenlândia, cuja alma sai para buscar o espírito que o ajuda, e o xamã que fica deitado, em letargia, enquanto a alma vai buscar saber na terra dos espíritos. Para ele, era a mesma ideia da alma que sai do corpo no sonho.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Edward B. Tylor, Primitive Culture, volume 1, capítulo 11 (1871; 3ª edição, 1891)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "No segundo volume, Tylor descreve o outro jeito: a pessoa cai, se contorce, fala com uma voz que não é a dela, aconselha e prevê, como instrumento de um espírito que a tomou ou entrou nela e que às vezes diz o próprio nome; depois o espírito vai embora e deixa o médium cansado. Para Tylor, essa teoria da possessão foi feita no molde da teoria comum da alma que age sobre o corpo. Ele punha essa teoria no degrau dos povos que considerava mais baixos, e a via sobrevivendo até na vida moderna.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Edward B. Tylor, Primitive Culture, volume 2, capítulo 14 (1871; 3ª edição, 1891)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "Nina Rodrigues, médico, leu o estado de santo como um sonambulismo provocado, parecido com o dos histéricos de Charcot: o batuque monótono faria o papel do tam-tam do hospital da Salpêtrière. Mas notou que a forma que o transe toma, o jeito de cada santo, é obra da iniciação e do exemplo das pessoas em volta.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Raimundo Nina Rodrigues, O animismo fetichista dos negros baianos (1896; edição de 1935)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "A antropóloga Erika Bourguignon dirigiu, de 1963 a 1968, um estudo comparado dos estados de dissociação em muitas sociedades, publicado em 1973. No Haiti, onde fez pesquisa de campo, a possessão é uma parte aceita do vodu, e a maioria dos que entram em transe são mulheres. Ela também estudou os estados alterados que a sociedade não aceita, que muitas vezes são tratados como doença mental.",
+   "fonte": "s10",
+   "certeza": "media",
+   "ressalva": "Vem do verbete da Wikipedia em inglês; o livro de 1973 está num repositório que não abriu daqui, e os números do estudo comparado não foram conferidos.",
+   "de_quem": "Erika Bourguignon, segundo o verbete da Wikipedia em inglês",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "Mircea Eliade definiu o xamanismo como uma técnica do êxtase. A antropóloga Alice Kehoe criticou essa definição como uma invenção feita de pedaços de muitos lugares: tomar o tambor, o transe, o canto, a fala com espíritos e a cura como marcas do xamanismo esquece que essas coisas existem também fora dele, com papéis parecidos.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem do verbete da Wikipedia em inglês; os livros de Eliade (1951) e de Kehoe não foram abertos nesta pesquisa.",
+   "de_quem": "Mircea Eliade e Alice Kehoe, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Em 2004, o sociólogo Reginaldo Prandi notou que o neopentecostalismo ensina os fiéis a ver o diabo nos transes rituais dos terreiros de candomblé e de umbanda. Pastores da Igreja Universal do Reino de Deus, em cultos mostrados na televisão, fazem exorcismos em quem deixou essas religiões, em estado de transe, para humilhar e expulsar as entidades incorporadas, que eles tomam por demônios.",
+   "fonte": "s11",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-transe-e-tambor-c1",
+   "tipo": "pergunta",
+   "frente": "Como o xamã da Sibéria chama o tambor nos cantos que os etnógrafos anotaram?",
+   "verso": "De bicho em que ele viaja montado: cavalo, cervo ou águia."
+  },
+  {
+   "id": "v-transe-e-tambor-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo os filhos de santo ouvidos por Nina Rodrigues, o que os leva ao santo?",
+   "verso": "A música, que os leva para a dança; e a dança, que os leva ao santo."
+  },
+  {
+   "id": "v-transe-e-tambor-c3",
+   "tipo": "pergunta",
+   "frente": "No vodu do Haiti, como se chama quem recebe o lwa?",
+   "verso": "Chwal, o cavalo: a possessão se diz montar o cavalo."
+  },
+  {
+   "id": "v-transe-e-tambor-c4",
+   "tipo": "pergunta",
+   "frente": "Nas Bacantes, o que Tirésias diz que acontece no frenesi?",
+   "verso": "O próprio deus mora em quem está em frenesi e diz por ele o que vai acontecer.",
+   "img": "i-v4-transe-e-tambor-menade"
+  },
+  {
+   "id": "v-transe-e-tambor-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ed-transe-tylor"
+  },
+  {
+   "id": "v-transe-e-tambor-c6",
+   "tipo": "pergunta",
+   "frente": "Entre os sámi, segundo Scheffer, por que os presentes não param de cantar enquanto o mestre do tambor está caído?",
+   "verso": "Para que ele lembre o que foi saber, e porque, contavam, ele não voltaria se o canto parasse ou se alguém o tocasse."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Uno Holmberg, Finno-Ugric, Siberian (1927), no Internet Archive",
+    "url": "https://archive.org/details/finnougricsiberi0000unoh",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os capítulos sobre o xamã sámi e o siberiano: o tambor, a viagem e os cantos."
+  },
+  {
+   "site": {
+    "titulo": "Johannes Scheffer, The History of Lapland (1674), no Internet Archive",
+    "url": "https://archive.org/details/historyoflapland02sche",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O capítulo sobre as cerimônias com o tambor, com os desenhos do século 17; leia sabendo que Scheffer olhava de fora e via o diabo."
+  },
+  {
+   "site": {
+    "titulo": "Eurípides, As Bacantes, tradução de Gilbert Murray, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/35173",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A peça inteira, com o coro das bacantes e o tambor da montanha."
+  },
+  {
+   "site": {
+    "titulo": "Federação Espírita de Umbanda, Primeiro Congresso Brasileiro do Espiritismo de Umbanda (1942), no Internet Archive",
+    "url": "https://archive.org/details/primeirocongressobrasileirodoespiritismodeumbanda",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A umbanda falando de si em 1941: o médium, os pontos e a ordem da sessão."
+  },
+  {
+   "site": {
+    "titulo": "Reginaldo Prandi, O Brasil com axé (2004), na SciELO",
+    "url": "https://www.scielo.br/j/ea/a/tFh5DWhR8wWVWNsXL4Z9yxv/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O candomblé e a umbanda no Brasil de hoje, e a guerra que algumas igrejas fazem contra eles."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém de terreiro, por quem pratica o vodu, por um sámi nem por um xamã da Sibéria."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Uno Holmberg, Finno-Ugric, Siberian, volume 4 de The Mythology of All Races (Boston, 1927), capítulos sobre o xamã sámi e o xamanismo siberiano, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/finnougricsiberi0000unoh",
+   "autor": "Uno Holmberg",
+   "ano": 1927,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Johannes Scheffer, The History of Lapland (Oxford, 1674), tradução inglesa de Lapponia (1673), capítulo sobre as cerimônias com o tambor, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historyoflapland02sche",
+   "autor": "Johannes Scheffer",
+   "ano": 1674,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Eurípides, As Bacantes, tradução inglesa de Gilbert Murray, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/35173",
+   "autor": "Eurípides",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Raimundo Nina Rodrigues, O animismo fetichista dos negros baianos (1896 a 1900; edição de 1935), capítulo sobre o estado de santo, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/animismofetichista",
+   "autor": "Raimundo Nina Rodrigues",
+   "ano": 1935,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Federação Espírita de Umbanda, Primeiro Congresso Brasileiro do Espiritismo de Umbanda (Rio de Janeiro, Jornal do Commercio, 1942): trabalhos apresentados de 19 a 26 de outubro de 1941, no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/primeirocongressobrasileirodoespiritismodeumbanda",
+   "autor": "Federação Espírita de Umbanda",
+   "ano": 1942,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Haitian Vodou (seções sobre a possessão e o tambor)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Haitian_Vodou",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Edward B. Tylor, Primitive Culture, volume 1 (1871; 3ª edição, 1891), capítulo 11, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/70458",
+   "autor": "Edward B. Tylor",
+   "ano": 1891,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Edward B. Tylor, Primitive Culture, volume 2 (1871; 3ª edição, 1891), capítulo 14, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/70484",
+   "autor": "Edward B. Tylor",
+   "ano": 1891,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Shamanism (definição de Eliade e crítica de Alice Kehoe)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Shamanism",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s10",
+   "titulo": "Wikipedia em inglês, verbete Erika Bourguignon",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Erika_Bourguignon",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s11",
+   "titulo": "Reginaldo Prandi, O Brasil com axé: candomblé e umbanda no mercado religioso, Estudos Avançados 18 (52), 2004, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ea/a/tFh5DWhR8wWVWNsXL4Z9yxv/",
+   "autor": "Reginaldo Prandi",
+   "ano": 2004,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s12",
+   "titulo": "The Met, ficha do objeto 92.11.6 (painel de relevo em estuque com uma mênade), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/245836",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Convergência do G18, lote g18ed. Sem vozes conferidas e sem foto de transe: a imagem é um relevo romano de uma mênade. Nada de fundamento de terreiro nem de rito fechado; só o que foi publicado. A conexão do Haiti é a c-u08-daome-haiti, de aprendiz/fonte/conexoes. Hosts que fizeram falta e não abriram: o repositório da Ohio State University (o livro de Bourguignon, 1973). Os livros de Eliade, Lewis, Rouget e Deren no Internet Archive estão só para empréstimo."
+}
