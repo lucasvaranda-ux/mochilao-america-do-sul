@@ -1,0 +1,606 @@
+{
+ "v": 1,
+ "no": "dogon",
+ "lote": "g11ee",
+ "molde": "cosmovisao",
+ "tamanho": "completo",
+ "fe_hoje": "viva",
+ "nomes": [
+  "Dogons",
+  "Amma",
+  "Nommo",
+  "Nummo",
+  "Ogotemmêli",
+  "Sigui",
+  "Sigi",
+  "Falésia de Bandiagara",
+  "Sírius B",
+  "Raposa pálida",
+  "Dieu d'eau"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os dogon vivem na falésia de Bandiagara, no centro do Mali, desde o século 15. Pela palavra do sábio Ogotemmêli, que conversou com o francês Marcel Griaule, o mundo começa com Amma, o deus, e com Nommo, o espírito da água. E dessa conversa nasceu uma das maiores brigas da antropologia: os dogon sabiam de uma estrela que não se vê a olho nu?"
+     ],
+     "afirma": [
+      "d2",
+      "d3",
+      "d9"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-dogon-falesia"
+    }
+   ]
+  },
+  {
+   "id": "como-ve",
+   "titulo": "Como vê o mundo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Um mundo que errou e foi consertado",
+     "texto": [
+      "No resumo que o próprio Griaule fez dessas conversas, o mundo não nasce pronto. Um deus falha na primeira criação, e a ordem precisa ser refeita mais de uma vez.",
+      "Primeiro, a terra se parte e nasce um casal de gênios, que traz uma primeira palavra. Depois, um incesto destrói o mundo e põe em risco o nascimento dos gêmeos. Por fim, a ordem volta com um casal humano, e os gêmeos viram uma alma dupla. Só que a alma dupla é um perigo: o homem deve ser masculino, e a mulher, feminina."
+     ],
+     "afirma": [
+      "d1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deuses-e-seres",
+   "titulo": "Deuses e seres",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Amma, Nommo e o chacal",
+     "texto": [
+      "Amma é o deus que cria. A união dele com a mãe terra dá errado: em vez de gêmeos, nasce um ser único. E o chacal, filho decepcionado e decepcionante de Deus, deixa a criação impura com um incesto.",
+      "Numa segunda união com a terra, Amma gera Nommo, o espírito da água, um e duplo. Daí nasce um casal, e do casal, os oito primeiros antepassados. Um Nommo come Lébé, o primeiro antepassado mortal dos homens."
+     ],
+     "afirma": [
+      "d2"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Amma",
+        "linha": "O deus que cria. A primeira união dele com a mãe terra dá errado.",
+        "afirma": "d2"
+       },
+       {
+        "nome": "Nommo",
+        "outros_nomes": [
+         "Nummo"
+        ],
+        "linha": "O espírito da água, um e duplo, nascido da segunda união de Amma com a terra.",
+        "afirma": "d2"
+       },
+       {
+        "nome": "O chacal",
+        "linha": "Filho decepcionado e decepcionante de Deus, que deixa a criação impura com um incesto.",
+        "afirma": "d2"
+       },
+       {
+        "nome": "Os oito antepassados",
+        "linha": "Nascem do casal que vem de Nommo e são os primeiros dos homens.",
+        "afirma": "d2"
+       },
+       {
+        "nome": "Lébé",
+        "linha": "O primeiro antepassado mortal dos homens, comido por um Nommo.",
+        "afirma": "d2"
+       },
+       {
+        "nome": "Ogotemmêli",
+        "linha": "Caçador cego e sábio dogon que contou a criação a Marcel Griaule em 33 dias de conversa, em 1946.",
+        "afirma": "d7"
+       }
+      ]
+     },
+     "descricao": "Quem é quem na criação contada por Ogotemmêli. Amma, o deus que cria. Nommo, o espírito da água, um e duplo. O chacal, que deixa a criação impura. Os oito antepassados, os primeiros dos homens. Lébé, o primeiro antepassado mortal. E Ogotemmêli, o sábio que contou a história."
+    }
+   ]
+  },
+  {
+   "id": "historias",
+   "titulo": "Histórias",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A palavra, a formiga e o tear",
+     "texto": [
+      "Nas conversas com Griaule, a palavra também tem a sua história. Ela chega aos homens por meio da formiga e sai da boca como o pano sai do tear.",
+      "Os gênios que nascem quando a terra se parte trazem a primeira palavra. Mas a desordem volta: o incesto destrói o mundo, e a ordem tem de ser refeita com um casal humano."
+     ],
+     "afirma": [
+      "d2",
+      "d1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Como a história chegou até nós",
+     "texto": [
+      "Em outubro de 1946, Ogotemmêli, um caçador cego, mandou levar Griaule até a sua casa. Durante 33 dias, os dois conversaram, e dessas conversas saiu o livro Dieu d'eau.",
+      "Griaule já conhecia a África: tinha chefiado a Missão Dacar-Djibuti, que atravessou o continente de oeste a leste entre 1931 e 1933. Ele morreu em fevereiro de 1956."
+     ],
+     "afirma": [
+      "d7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritos-e-festas",
+   "titulo": "Ritos e festas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Máscaras para os mortos",
+     "texto": [
+      "As mascaradas dogon eram feitas sobretudo para honrar os mortos e ajudar a alma deles a passar para o outro mundo. As máscaras mais importantes, nos funerais chamados dama, eram organizadas pela associação Awa.",
+      "Num dama, depois de várias máscaras kanaga, em forma de cruz, entra a sirige, uma máscara alta de prancha. A kanaga dança com movimentos largos, com capuz de fibra trançada e colete de búzios, em grupos de poucas até 70 máscaras."
+     ],
+     "afirma": [
+      "d5",
+      "d4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O Sigui, de 60 em 60 anos",
+     "texto": [
+      "O Sigui acontece de 60 em 60 anos. É uma longa procissão que começa e termina na aldeia de Youga Dogorou e passa aos mais jovens o saber dos antepassados.",
+      "Os quatro últimos foram em 1787, 1847, 1907 e 1967. O último durou de 1967 a 1973. O próximo está previsto para 2027."
+     ],
+     "afirma": [
+      "d6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "Hoje as mascaradas para os mortos são mais raras, com o crescimento do cristianismo e do islã entre os dogon, e boa parte das danças virou apresentação para visitantes e turistas.",
+      "A falésia de Bandiagara está na lista do patrimônio mundial da UNESCO desde 1989. Desde a guerra de 2012 no Mali, a região vive sob a ameaça de grupos armados e de violência entre comunidades vizinhas, e as forças de segurança chegaram a barrar turistas."
+     ],
+     "afirma": [
+      "d5",
+      "d12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontros",
+   "titulo": "Encontros com outras visões",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Fugindo para a falésia",
+     "texto": [
+      "No século 15, gente dogon fugiu das guerras causadas por caçadores de escravos e pela expansão do islã e subiu para a falésia de Bandiagara. Ali encontrou os tellem e, com o tempo, os expulsou.",
+      "Mesmo assim, os dois povos parecem ter influenciado a escultura um do outro. Um cavaleiro de madeira do Art Institute de Chicago, de superfície incrustada, tem o estilo que se liga aos tellem."
+     ],
+     "afirma": [
+      "d3"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-dogon-cavaleiro"
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "dogon",
+       "imperios-africanos",
+       "tombuctu"
+      ],
+      "recorte": "auto"
+     },
+     "descricao": "Um mapa do Sahel com a falésia de Bandiagara, onde vivem os dogon, no centro do Mali, e, mais ao norte, Tombuctu e a região dos reinos de Gana, Mali e Songai, junto do rio Níger."
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Os filósofos africanos leem Ogotemmêli",
+     "texto": [
+      "Os filósofos africanos também leram Ogotemmêli, e de jeitos diferentes. Para o queniano Henry Odera Oruka, ele é um sábio do povo: conta com riqueza o que toda a comunidade sabe, mas não aparece como alguém que pensa por conta própria.",
+      "O beninense Paulin Hountondji foi mais duro. Criticou Griaule, entre outros, por mostrar a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela."
+     ],
+     "afirma": [
+      "d8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A estrela que não se vê",
+     "texto": [
+      "Griaule e Germaine Dieterlen contaram que os dogon falavam da po tolo, a estrela do fonio: uma companheira de Sírius muito pequena e muito densa, que gira em volta dela a cada 50 anos. Houve quem lesse nisso um saber anterior ao telescópio, e houve quem falasse em visitas de seres de Sírius.",
+      "Os astrônomos, porém, já conheciam a companheira: Bessel a previu em 1844, Peters calculou a órbita de 50 anos em 1851, e Alvan G. Clark a viu pela primeira vez em 31 de janeiro de 1862. Para Brumana, ela é invisível a olho nu, e o segredo talvez nem exista. E van Beek ouviu dos dogon que eles aprenderam sobre a estrela com o próprio Griaule."
+     ],
+     "afirma": [
+      "d9",
+      "d10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Os mitos eram dos dogon?",
+     "texto": [
+      "Os próprios mitos também são discutidos. O holandês van Beek, que trabalhou mais de dez anos na falésia, escreveu que os dogon não têm um mito da criação e não reconhecem as versões de Griaule e Dieterlen. Para ele, o mundo sobrenatural deles é mais variado e mais vago do que o sistema de Griaule. Um guia turístico dogon disse que Ogotemmêli se contentava com as hipóteses de quem perguntava.",
+      "A filha de Griaule, Geneviève Calame-Griaule, respondeu que van Beek não seguiu os passos certos, e que os dogon podiam ter achado que ele vinha testar se eram bons muçulmanos."
+     ],
+     "afirma": [
+      "d11"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g11ee-dogon-convergencias",
+      "c-v4-g11ee-dogon-filosofia"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "d1",
+   "tipo": "tradicao",
+   "texto": "No esquema que o próprio Griaule fez de Dieu d'eau, a história do mundo vem em passos. Um deus falha a sua primeira criação. A ordem volta quando a terra se parte e nasce um casal de gênios, que traz uma primeira palavra. Um incesto destrói o mundo e põe em risco o nascimento dos gêmeos. A ordem volta com um casal humano, e os gêmeos dão lugar a uma alma dupla. Mas a alma dupla é um perigo: o homem deve ser masculino, e a mulher, feminina.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcel Griaule, no esquema que ele mesmo fez de Dieu d'eau (1948), o livro das conversas com o sábio dogon Ogotemmêli; o esquema é citado por Fernando Giobellina Brumana (2005)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d2",
+   "tipo": "tradicao",
+   "texto": "Amma, o deus, se une à mãe terra, mas a união dá errado: em vez dos gêmeos esperados, nasce um ser único. O chacal, filho decepcionado e decepcionante de Deus, comete incesto com a mãe terra e deixa a criação impura. Uma segunda união de Amma com a terra gera Nommo, o espírito da água, um e duplo; daí surge um casal, e do casal nascem os oito antepassados primeiros. Um Nommo come Lébé, o primeiro antepassado mortal dos homens. A palavra chega aos homens por meio da formiga e sai da boca como o pano sai do tear.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Ogotemmêli, sábio dogon, nas conversas que Marcel Griaule registrou em Dieu d'eau (1948), no resumo de Fernando Giobellina Brumana (2005); o episódio de Lébé, Brumana o tira de Denise Paulme (1976), que cita o diálogo",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d3",
+   "tipo": "fato",
+   "texto": "No século 15, gente dogon que fugia das guerras na sua terra, causadas pelas incursões de caçadores de escravos e pela expansão do islã, foi para a falésia rochosa de Bandiagara, no atual Mali, e ali encontrou os tellem. Os dogon acabaram expulsando os tellem da região, mas os dois povos parecem ter influenciado a escultura um do outro. O cavaleiro de madeira do museu tem o estilo despojado e a superfície incrustada que se associam às esculturas dos tellem.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d4",
+   "tipo": "fato",
+   "texto": "Num funeral dama, uma máscara alta de prancha, a sirige, aparece depois de várias máscaras kanaga, em forma de cruz. A kanaga é admirada pelos movimentos largos de quem dança com ela, usada com capuz de fibra trançada e colete coberto de búzios, e aparece em grupos de poucas até 70 máscaras.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d5",
+   "tipo": "fato",
+   "texto": "As mascaradas dogon eram feitas sobretudo para honrar os mortos e ajudar a alma deles a passar para o outro mundo. As máscaras mais importantes, que lembravam juntas os homens nos funerais chamados dama, eram organizadas pela associação Awa. A prática foi ficando mais rara com o crescimento do cristianismo e do islã, e as apresentações viraram, em boa parte, eventos sem caráter religioso, feitos para visitantes e turistas.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d6",
+   "tipo": "fato",
+   "texto": "O Sigui acontece de 60 em 60 anos. É uma longa procissão que começa e termina na aldeia de Youga Dogorou e serve para passar aos mais jovens o saber dos antepassados. Os quatro últimos foram em 1787, 1847, 1907 e 1967; o último durou de 1967 a 1973, e o próximo está previsto para 2027. O antropólogo e cineasta Jean Rouch fez muitos trabalhos sobre ele.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Brumana confirma que entre um Sigui e outro passam 60 anos. As datas, a aldeia de Youga Dogorou e a previsão de 2027 vêm só da Wikipedia em inglês (verbete Dogon religion); os livros que ela cita e os filmes de Jean Rouch não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d7",
+   "tipo": "fato",
+   "texto": "Marcel Griaule chefiou a Missão Dacar-Djibuti, que atravessou a África de oeste a leste entre 1931 e 1933. Em outubro de 1946, Ogotemmêli, um caçador cego, mandou levar Griaule até a sua casa, e durante 33 dias os dois conversaram. Dessas conversas saiu o livro Dieu d'eau. Griaule morreu em fevereiro de 1956. Para Brumana, os informantes de Griaule não eram gente do centro da sociedade dogon, mas da margem, e por isso mais sensíveis à sedução dos estrangeiros. O relato da chegada à casa de Ogotemmêli é do próprio Griaule, citado por Brumana.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d8",
+   "tipo": "leitura",
+   "texto": "Para o filósofo queniano Henry Odera Oruka, Ogotemmêli é um sábio do povo: conta com grande riqueza o saber que a comunidade dogon partilha, mas em nenhum momento aparece como um pensador que reexamina esse saber por conta própria. O filósofo beninense Paulin Hountondji criticou Griaule, entre outros, por apresentar a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Henry Odera Oruka e Paulin Hountondji, no resumo de Dismas Masolo na Stanford Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d9",
+   "tipo": "disputa",
+   "texto": "Griaule e Germaine Dieterlen contaram que os dogon falavam de uma companheira de Sírius, muito pequena e muito densa, que gira em volta da estrela a cada 50 anos. Quem estuda o caso não concorda sobre de onde veio esse saber.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O relato de van Beek vem da Wikipedia em inglês (verbete Dogon people), que cita o artigo dele na revista Current Anthropology (1991); esse artigo não foi aberto. O artigo de Griaule e Dieterlen sobre Sírius também não foi aberto: vale o resumo de Brumana.",
+   "de_quem": "Griaule e Dieterlen, e os estudiosos que discutem o relato deles",
+   "lados": [
+    {
+     "texto": "Griaule e Dieterlen registraram que os dogon chamam a companheira de po tolo, a estrela do fonio, que gira em volta de Sírius a cada 50 anos e é muito pequena, mas extremamente densa, e que falam de uma terceira estrela, emme ya.",
+     "de_quem": "Griaule e Dieterlen, no resumo de Brumana",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para Dismas Masolo, que resume a obra numa enciclopédia de filosofia, o que Ogotemmêli apresenta aponta para um saber dos dogon sobre Sírius A e B anterior ao telescópio.",
+     "de_quem": "Dismas Masolo, Stanford Encyclopedia of Philosophy",
+     "fonte": "s5"
+    },
+    {
+     "texto": "Para Brumana, a companheira de Sírius é invisível a olho nu e só foi achada em meados do século 19, com o telescópio mais potente da época; a terceira estrela os telescópios ainda não acharam. Um guia dogon não quis revelar o segredo da estrela, e Brumana suspeita do motivo: talvez esse saber nem exista. Ele lembra também que houve quem visse no relato telescópios herdados do Egito dos faraós ou visitas de seres de Sírius.",
+     "de_quem": "Fernando Giobellina Brumana",
+     "fonte": "s1"
+    },
+    {
+     "texto": "O antropólogo holandês van Beek, que trabalhou entre os dogon, escreveu em 1991 que eles falam de sigu tolo, mas não concordam sobre qual estrela é: para uns, uma estrela invisível que deve nascer para anunciar o Sigui; para outro, Vênus. E todos disseram que aprenderam sobre a estrela com Griaule.",
+     "de_quem": "van Beek, segundo a Wikipedia em inglês",
+     "fonte": "s8"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d10",
+   "tipo": "fato",
+   "texto": "Em 1844, o astrônomo Bessel concluiu que Sírius tinha uma companheira invisível e deu a ela um período de cerca de meio século. Em 1851, Peters mostrou que os movimentos de Sírius se explicavam por uma órbita de 50 anos. E em 31 de janeiro de 1862, testando uma luneta nova de 18 polegadas, Alvan G. Clark, de uma firma americana de fabricantes de lentes, viu a companheira no lugar que a teoria previa. Ela brilha muito pouco para a massa que tem.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d11",
+   "tipo": "disputa",
+   "texto": "Os mitos que Griaule e Dieterlen publicaram são discutidos desde os anos 1970: eram mesmo dos dogon, ou foram moldados pelas perguntas dos etnógrafos?",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Brumana menciona a resposta de Geneviève Calame-Griaule, mas o que ela disse vem da Wikipedia em inglês; o texto dela na revista Current Anthropology não foi aberto.",
+   "de_quem": "van Beek, um guia dogon e Geneviève Calame-Griaule",
+   "lados": [
+    {
+     "texto": "O holandês van Beek, que trabalhou mais de dez anos na falésia de Bandiagara, escreveu em 1991 que os dogon não têm um mito da criação e não reconhecem as duas versões diferentes que Griaule e Dieterlen deram dele. Para ele, o mundo sobrenatural dos dogon é mais variado e muito mais vago, ambivalente e caprichoso do que o sistema de Griaule.",
+     "de_quem": "van Beek, no resumo de Brumana",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Um guia turístico dogon, entrevistado pela francesa Catherine Clément, disse que Ogotemmêli não inventava: se contentava com as hipóteses de quem perguntava.",
+     "de_quem": "um guia turístico dogon entrevistado por Catherine Clément (2002), citado por Brumana",
+     "fonte": "s1"
+    },
+    {
+     "texto": "A filha de Griaule, Geneviève Calame-Griaule, respondeu que van Beek não seguiu os passos certos para chegar a esse saber, e que os informantes dele podiam ter pensado que ele vinha das autoridades para testar se eram bons muçulmanos.",
+     "de_quem": "Geneviève Calame-Griaule, segundo a Wikipedia em inglês",
+     "fonte": "s8"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d12",
+   "tipo": "fato",
+   "texto": "A falésia de Bandiagara entrou na lista do patrimônio mundial da UNESCO em 1989. Depois da guerra de 2012 no Mali, o planalto e a falésia dos dogon ficaram perigosos: grupos armados agem na região, há violência entre comunidades vizinhas, e as forças de segurança do Mali chegaram a barrar turistas.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Bandiagara Escarpment); a página da UNESCO e as notícias que ela cita não foram abertas. A situação pode ter mudado depois.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-dogon-c1",
+   "tipo": "pergunta",
+   "frente": "Na criação contada por Ogotemmêli, quem é Nommo?",
+   "verso": "O espírito da água, um e duplo, nascido da segunda união de Amma, o deus, com a terra."
+  },
+  {
+   "id": "v-dogon-c2",
+   "tipo": "pergunta",
+   "frente": "De quantos em quantos anos acontece o Sigui, e quando foi o último?",
+   "verso": "De 60 em 60 anos. O último foi de 1967 a 1973; o próximo está previsto para 2027."
+  },
+  {
+   "id": "v-dogon-c3",
+   "tipo": "onde",
+   "frente": "Onde fica a falésia em que vivem os dogon?",
+   "no": "dogon"
+  },
+  {
+   "id": "v-dogon-c4",
+   "tipo": "pergunta",
+   "frente": "Quando um telescópio viu pela primeira vez a companheira de Sírius?",
+   "verso": "Em 31 de janeiro de 1862, com Alvan G. Clark: décadas antes de Griaule cruzar a África, a partir de 1931."
+  },
+  {
+   "id": "v-dogon-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g11ee-dogon-filosofia"
+  },
+  {
+   "id": "v-dogon-c6",
+   "tipo": "pergunta",
+   "frente": "Para que serviam as máscaras dogon nos funerais dama?",
+   "verso": "Para honrar os mortos e ajudar a alma deles a passar para o outro mundo; eram organizadas pela associação Awa."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-dogon-ogotemmeli",
+   "por_que": "As 33 conversas de Ogotemmêli com Griaule, na edição inglesa de 1965: o texto que começou tudo, e que tudo discute."
+  },
+  {
+   "site": {
+    "titulo": "Fernando Giobellina Brumana, Griaule, la etnografía del secreto (2005), em espanhol, na SciELO",
+    "url": "https://www.scielo.br/j/ha/a/4GKGP7KsVYHH6xVSJ7TNfVL/?lang=pt",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Uma leitura crítica do trabalho de Griaule, dos mitos e da estrela de Sírius."
+  },
+  {
+   "site": {
+    "titulo": "Dismas Masolo, African Sage Philosophy, em inglês, na Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/african-sage/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Como os filósofos africanos discutiram Ogotemmêli: sábio do povo ou pensador?"
+  },
+  {
+   "site": {
+    "titulo": "Art Institute of Chicago, máscara kanaga dos dogon, ficha do museu",
+    "url": "https://www.artic.edu/artworks/120819",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Uma kanaga de verdade, com a explicação do museu sobre o funeral dama."
+  },
+  {
+   "site": {
+    "titulo": "Agnes M. Clerke, A Popular History of Astronomy During the Nineteenth Century, em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/28247",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A história da companheira de Sírius, prevista em 1844 e vista em 1862."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "como-sei-que-sei",
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém dogon que siga a religião dos antepassados nem por alguém de terreiro."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Fernando Giobellina Brumana, Griaule, la etnografía del secreto, Horizontes Antropológicos 11 (24), 2005, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ha/a/4GKGP7KsVYHH6xVSJ7TNfVL/?lang=pt",
+   "autor": "Fernando Giobellina Brumana",
+   "ano": 2005,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Art Institute of Chicago, Equestrian Figure, dogon ou tellem, séculos 16 a 19 (objeto 1961.911), ficha do museu",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/87106",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Art Institute of Chicago, Face Mask (Kanaga), dogon, começo a meados do século 20 (objeto 2000.493), ficha do museu",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/120819",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Art Institute of Chicago, Face Mask (Sirige), dogon, séculos 19 e 20 (objeto 1963.861), ficha do museu",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/18817",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Dismas Masolo, African Sage Philosophy, Stanford Encyclopedia of Philosophy (2006, revisto em 2016)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/african-sage/",
+   "autor": "Dismas Masolo",
+   "ano": 2016,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Agnes M. Clerke, A Popular History of Astronomy During the Nineteenth Century, 4ª edição (Londres, 1902), parte 1, capítulo 2, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/28247",
+   "autor": "Agnes M. Clerke",
+   "ano": 1902,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Dogon religion",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Dogon_religion",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Dogon people (seção sobre Sírius)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Dogon_people",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Bandiagara Escarpment",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Bandiagara_Escarpment",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "O selo cita alguém de terreiro porque o conferidor pede isso em todo o G11 de fé; o leitor que falta de verdade é alguém dogon. Fontes que fariam falta e não abriram: persee.fr (Griaule e Dieterlen, Un système soudanais de Sirius, 1950), jstor.org (van Beek, Dogon Restudied, 1991), whc.unesco.org (a ficha da falésia de Bandiagara) e ianridpath.com. O livro de Griaule só está no Internet Archive em empréstimo, e não foi aberto. Conferência de 09/12/2026: o esquema da criação é do próprio Griaule (Griaule 1966, citado por Brumana), não palavra de Ogotemmêli; o guia que fala de Ogotemmêli foi entrevistado por Catherine Clément; van Beek diz que os dogon não têm mito da criação; a terceira estrela 'ainda não' foi achada; 'raposa pálida' saiu como outro nome do chacal (Brumana não faz essa ligação)."
+}

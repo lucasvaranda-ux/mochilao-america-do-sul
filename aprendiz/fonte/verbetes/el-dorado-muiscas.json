@@ -1,0 +1,732 @@
+{
+ "v": 1,
+ "no": "el-dorado-muiscas",
+ "lote": "g12ed",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Eldorado",
+  "O Dourado",
+  "el indio dorado",
+  "el rey dorado",
+  "Manoa",
+  "lagoa de Guatavita",
+  "Laguna de Guatavita",
+  "Balsa Muisca",
+  "Muisca raft",
+  "muíscas",
+  "chibchas"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "El Dorado começou como um homem, não como uma cidade. Um cronista de Bogotá conta que o herdeiro do senhor de Guatavita, coberto de ouro em pó, ia numa balsa ao meio da lagoa e jogava ouro na água. O boato desse índio dourado correu de Quito à Europa e, de expedição em expedição, virou um reino de ouro escondido na floresta."
+     ],
+     "afirma": [
+      "d1",
+      "d2",
+      "d6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O herdeiro na lagoa",
+     "texto": [
+      "O herdeiro do senhor de Guatavita passa seis anos numa caverna, sem ver o sol. Depois vai à lagoa. A margem está cheia de gente com plumas e coroas de ouro, e de fogueiras. Untam o corpo dele com terra pegajosa e o cobrem de ouro em pó. De pé numa balsa de juncos, com ouro e esmeraldas aos pés, ele vai ao meio da água. Faz-se silêncio, e ele joga o ouro na lagoa. Na volta, flautas e danças: agora ele é o senhor."
+     ],
+     "afirma": [
+      "d1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O índio dourado",
+     "texto": [
+      "Em Quito, recém-conquistada, um indígena de Bogotá conta ao capitão Sebastián de Belalcázar que, na terra dele, o rei é dourado numa lagoa. Belalcázar diz: vamos buscar este índio dourado.",
+      "Em Santo Domingo, o cronista Oviedo ouve a mesma notícia de outro jeito: um príncipe que se cobre de ouro moído toda manhã e se lava à noite. Gonzalo Pizarro sai de Quito para buscar a canela e esse príncipe."
+     ],
+     "afirma": [
+      "d2",
+      "d3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "As mulheres do rio",
+     "texto": [
+      "Pizarro manda Francisco de Orellana buscar comida rio abaixo, e Orellana não volta: desce o rio até o mar. Num combate, conta frei Gaspar de Carvajal, dez ou doze mulheres lutam à frente dos guerreiros, como capitãs. São altas, de cabelo trançado, com arcos e flechas. Carvajal diz que os índios dali eram súditos delas e as chama de amazonas."
+     ],
+     "afirma": [
+      "d3",
+      "d4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O homem da canoa",
+     "texto": [
+      "Mais ao norte, no Orinoco, um espanhol condenado à morte, Juan Martínez, é solto sozinho numa canoa. Índios o levam de olhos vendados até Manoa, a cidade do Inca. Ele mora lá sete meses e volta carregado de ouro, mas é roubado no caminho e só salva duas cabaças cheias de contas de ouro."
+     ],
+     "afirma": [
+      "d6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Ouro soprado por canas",
+     "texto": [
+      "Antes de morrer em Porto Rico, Martínez dá à igreja as duas cabaças de contas de ouro e deixa o relato da viagem. Berrío conta a Raleigh por que ele chamou Manoa de El Dorado. Nas festas do imperador, os que bebem com ele são untados de bálsamo branco, e criados sopram ouro em pó por canas ocas sobre os corpos nus, até brilharem dos pés à cabeça.",
+      "Walter Raleigh ouve a história e, em 1595, sobe o Orinoco atrás da cidade."
+     ],
+     "afirma": [
+      "d6"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O herdeiro na lagoa",
+        "img": "i-v4-el-dorado-muiscas-tunjo"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O índio dourado"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "As mulheres do rio"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "O homem da canoa"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Ouro soprado por canas"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros da história do Dorado, como ela cresceu: o herdeiro de Guatavita coberto de ouro na balsa; a notícia do índio dourado em Quito; as mulheres guerreiras que Carvajal viu no grande rio; Juan Martínez levado de olhos vendados a Manoa; e o ouro soprado por canas nas festas de Manoa, que deu o nome à cidade."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "O herdeiro de Guatavita",
+        "outros_nomes": [
+         "o índio dourado"
+        ],
+        "linha": "O sobrinho que vai herdar o senhorio. Jejua seis anos para poder ir à lagoa como senhor.",
+        "afirma": "d1"
+       },
+       {
+        "nome": "Dom Juan",
+        "linha": "Cacique de Guatavita no tempo de Freyle, sobrinho do senhor que os conquistadores encontraram. Guarda as antiguidades.",
+        "afirma": "d12"
+       },
+       {
+        "nome": "Juan Rodríguez Freyle",
+        "linha": "Filho de conquistadores, nascido em Santa Fé de Bogotá. Aos setenta anos, escreve o que ouviu.",
+        "afirma": "d12"
+       },
+       {
+        "nome": "Sebastián de Belalcázar",
+        "linha": "Capitão espanhol em Quito. Ouve falar do rei que se doura e quer ir buscá-lo.",
+        "afirma": "d2"
+       },
+       {
+        "nome": "Gonzalo Fernández de Oviedo",
+        "linha": "Cronista em Santo Domingo. Pergunta aos que vêm de Quito por que o príncipe se chama Dourado.",
+        "afirma": "d3"
+       },
+       {
+        "nome": "Gonzalo Pizarro",
+        "linha": "Capitão espanhol em Quito. Sai atrás da canela e do príncipe dourado.",
+        "afirma": "d3"
+       },
+       {
+        "nome": "Francisco de Orellana",
+        "linha": "Capitão de Pizarro. Vai buscar comida rio abaixo.",
+        "afirma": "d3"
+       },
+       {
+        "nome": "Gaspar de Carvajal",
+        "outros_nomes": [
+         "frei Gaspar"
+        ],
+        "linha": "Frade dominicano no barco de Orellana. Escreve a viagem.",
+        "afirma": "d4"
+       },
+       {
+        "nome": "Juan Martínez",
+        "linha": "Espanhol da expedição de Diego de Ordás, solto sozinho numa canoa no Orinoco.",
+        "afirma": "d6"
+       },
+       {
+        "nome": "Antonio de Berrío",
+        "outros_nomes": [
+         "Berreo"
+        ],
+        "linha": "Espanhol que procura Manoa e conta a Raleigh a história de Martínez.",
+        "afirma": "d6"
+       },
+       {
+        "nome": "Walter Raleigh",
+        "outros_nomes": [
+         "Ralegh"
+        ],
+        "linha": "Capitão da guarda da rainha da Inglaterra. Vai à Guiana em 1595, atrás de Manoa.",
+        "afirma": "d6"
+       },
+       {
+        "nome": "Lope de Aguirre",
+        "outros_nomes": [
+         "o tirano Aguirre"
+        ],
+        "linha": "Soldado da expedição de Ursúa. Quer a terra para si e desafia o rei.",
+        "afirma": "d7"
+       }
+      ]
+     },
+     "descricao": "Os personagens da história do Dorado. O herdeiro de Guatavita é o índio dourado. Dom Juan, cacique de Guatavita, conta as antiguidades ao cronista Juan Rodríguez Freyle. Sebastián de Belalcázar, Gonzalo Fernández de Oviedo e Gonzalo Pizarro ouvem falar do príncipe dourado. Francisco de Orellana e frei Gaspar de Carvajal descem o grande rio. Juan Martínez, Antonio de Berrío e Walter Raleigh vão atrás de Manoa. E Lope de Aguirre é o rebelde."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Um velho que ouviu um cacique",
+     "texto": [
+      "Juan Rodríguez Freyle nasceu em Santa Fé de Bogotá, filho de conquistadores. Escreveu o capítulo do Dorado na noite em que fazia setenta anos, em 25 de abril de 1636.",
+      "Ele diz de onde tirou a história: de um amigo, dom Juan, cacique de Guatavita, sobrinho do senhor que os conquistadores encontraram. E explica que, entre aqueles povos, ninguém lia nem escrevia; a memória do passado passava de uns a outros pelos relatos."
+     ],
+     "afirma": [
+      "d12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Notícias de segunda mão",
+     "texto": [
+      "Quase tudo o que se contou do Dorado é notícia de segunda mão. Oviedo escreve em Santo Domingo o que lhe contaram espanhóis vindos de Quito. Carvajal anota o que um índio interrogado disse das amazonas. Raleigh repete o que ouviu de Berrío, que tinha lido a relação de Martínez."
+     ],
+     "afirma": [
+      "d3",
+      "d5",
+      "d6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "O Eldorado de Voltaire",
+     "texto": [
+      "Em 1759, Voltaire leva Cândido e o criado Cacambo a um vale cercado de montanhas, onde crianças brincam com pedras de ouro, esmeralda e rubi. Um velho explica que aquela é a antiga terra dos incas, que os espanhóis chamaram de El Dorado, e que um inglês, Walter Raleigh, chegou perto dela.",
+      "No livro, o ouro do Eldorado é pedra de rua, e os europeus, diz o velho, matariam todos por esses seixos."
+     ],
+     "afirma": [
+      "d8"
+     ]
+    },
+    {
+     "t": "livro",
+     "livro": "l-u22-candido"
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-el-dorado-muiscas-aguirre"
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "De Guatavita à Guiana",
+     "texto": [
+      "Para o historiador inglês Clements Markham, em 1861, a história nasceu de um costume dos povos do altiplano de Bogotá. Os aventureiros puseram o rei dourado numa cidade de ouro e, a cada busca que falhava, o lugar ia mais para leste, na direção da Guiana."
+     ],
+     "afirma": [
+      "d9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "O tirano Aguirre",
+     "texto": [
+      "Em 1559, o vice-rei do Peru mandou Pedro de Ursúa procurar o Dorado e os omaguas. Os próprios homens o mataram no primeiro dia de 1561. Lope de Aguirre tomou a frente, escreveu ao rei Felipe II que era rebelde até a morte e foi morto em Barquisimeto, na Venezuela, no fim daquele ano."
+     ],
+     "afirma": [
+      "d7"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "passo-a-passo",
+     "args": {
+      "passos": [
+       {
+        "titulo": "Guatavita",
+        "texto": "O herdeiro coberto de ouro em pó joga ouro na lagoa, no altiplano de Bogotá."
+       },
+       {
+        "titulo": "Quito, logo depois da conquista",
+        "texto": "Um índio de Bogotá conta a Belalcázar do rei que se doura; nasce o índio dourado."
+       },
+       {
+        "titulo": "O grande rio, até 1542",
+        "texto": "Gonzalo Pizarro sai atrás da canela e do Dorado; Orellana desce o rio até o mar."
+       },
+       {
+        "titulo": "Os omaguas, 1560 e 1561",
+        "texto": "A expedição de Ursúa procura o Dorado e acaba na revolta de Aguirre."
+       },
+       {
+        "titulo": "A Guiana, 1595 e 1596",
+        "texto": "Raleigh sobe o Orinoco atrás de Manoa, a cidade de ouro do Inca."
+       }
+      ]
+     },
+     "descricao": "Cinco paradas do Dorado, na ordem em que a história andou: a lagoa de Guatavita; Quito, logo depois da conquista; o grande rio, até 1542; a terra dos omaguas, com Ursúa e Aguirre, em 1560 e 1561; e a Guiana de Raleigh, em 1595 e 1596."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Um rio com o nome das amazonas",
+     "texto": [
+      "O grande rio ganhou o nome das amazonas. Francisco López de Gómara reclamou disso no século 16: chamou de disparate o relato de Orellana, mas registrou que, por esse testemunho, muitos já chamavam o rio de Rio das Amazonas."
+     ],
+     "afirma": [
+      "d5",
+      "d4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Um lugar que não se acha",
+     "texto": [
+      "Os europeus tiraram dela um lugar que nunca acharam. Para Markham, a cada busca que falhava, o Dorado ia mais para leste. No século 18, Voltaire o põe num vale escondido, onde o ouro é pedra de rua e serve de brinquedo para as crianças."
+     ],
+     "afirma": [
+      "d9",
+      "d8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "A balsa de ouro",
+     "texto": [
+      "No Museu do Ouro, em Bogotá, está a balsa muísca, achada em 1969 numa caverna de Pasca. É uma peça de 19,5 cm, de uma liga de ouro, prata e cobre, fundida de uma vez só, com um chefe sentado no meio de uma balsa e dez figuras menores em volta."
+     ],
+     "afirma": [
+      "d10"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-el-dorado-muiscas-tunjo"
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Os tunjos",
+     "texto": [
+      "Há peças de ouro muíscas também em museus de fora. O Met, em Nova York, guarda um tunjo, uma figura feminina de ouro com 19,7 cm de altura, feita entre os séculos 10 e 16."
+     ],
+     "afirma": [
+      "d11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "O rito aconteceu como se conta?",
+     "texto": [
+      "Freyle escreveu em 1636, a partir do que ouviu de um cacique. Dom Juan lhe contou que ele mesmo estava no jejum quando os espanhóis chegaram. Markham, citando o coronel Joaquín Acosta, acha o contrário: a cerimônia já tinha parado uns quarenta anos antes, quando o zipa de Bogotá conquistou Guatavita.",
+      "E a balsa de ouro de Pasca, tantas vezes ligada a Guatavita, não foi achada lá; alguns estudiosos chamam essa ligação de eurocêntrica."
+     ],
+     "afirma": [
+      "d12",
+      "d9",
+      "d10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b17",
+     "titulo": "Quem eram as mulheres do rio?",
+     "texto": [
+      "Gómara chamou de disparate a história das amazonas. Medina, o editor de Carvajal no século 19, acha que havia mesmo mulheres à frente dos guerreiros, como em outros povos das Américas, mas que daí a dizer que eram amazonas vai grande distância."
+     ],
+     "afirma": [
+      "d5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "d1",
+   "tipo": "tradicao",
+   "texto": "O herdeiro do senhorio de Guatavita jejuava seis anos numa caverna, sem mulher, sem carne, sal nem pimenta, e sem ver o sol; só saía de noite. Depois ia à grande lagoa de Guatavita. Faziam uma balsa de juncos enfeitada, com quatro braseiros de moque e resinas. A margem ficava coberta de gente com plumas e coroas de ouro, e de fogueiras, até a fumaça tapar o dia. Despiam o herdeiro, untavam-no com uma terra pegajosa e o polvilhavam de ouro em pó, até ficar todo coberto. De pé na balsa, com ouro e esmeraldas aos pés e quatro caciques ao lado, ele ia ao meio da lagoa. A um sinal de bandeira, fazia-se silêncio, e ele jogava o ouro na água. Na volta, vinham gritos, flautas e danças, e ele ficava reconhecido como senhor.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Juan Rodríguez Freyle, El Carnero, capítulo 2 (1636), a partir do que lhe contou dom Juan, cacique de Guatavita",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d2",
+   "tipo": "tradicao",
+   "texto": "O nome Dorado soou primeiro no Peru. Sebastián de Belalcázar, conquistando Quito, encontrou um indígena de Bogotá que lhe disse: quando queriam fazer rei na terra dele, levavam-no a uma lagoa muito grande e ali o douravam todo. Belalcázar disse: vamos buscar este índio dourado. Daí a fama correu para Castela e para as outras partes das Índias, e Belalcázar veio buscá-lo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Juan Rodríguez Freyle, El Carnero, capítulo 2 (1636)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d3",
+   "tipo": "tradicao",
+   "texto": "Oviedo perguntou por que chamavam aquele príncipe de cacique ou rei Dourado. Espanhóis vindos de Quito lhe disseram que, segundo os índios, esse grande senhor andava sempre coberto de ouro moído, fino como sal: untava-se toda manhã com uma resina perfumada, cobria-se de ouro e lavava-se à noite. E Gonzalo Pizarro saiu de Quito para buscar a canela e esse príncipe que chamam o Dorado. Com fome, Pizarro mandou o capitão Francisco de Orellana com cinquenta homens buscar comida; o rio levou Orellana para longe, e ele seguiu a corrente até o mar do Norte.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gonzalo Fernández de Oviedo, Historia general y natural de las Indias, livro 49, capítulo 2, a partir do que lhe contaram espanhóis vindos de Quito",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d4",
+   "tipo": "tradicao",
+   "texto": "Descendo o grande rio com Orellana, frei Gaspar de Carvajal conta que os índios de uma margem lutavam tanto porque eram súditos e tributários das amazonas. Vieram dez ou doze delas, que lutavam à frente como capitãs e matavam a pauladas quem virasse as costas. Eram, diz ele, muito brancas e altas, de cabelo longo trançado, andavam nuas com arcos e flechas e faziam a guerra de dez índios; uma delas cravou um palmo de flecha num dos barcos.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gaspar de Carvajal, relação da viagem de Orellana (1542), na edição de José Toribio Medina (1894)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d5",
+   "tipo": "disputa",
+   "texto": "Desde o século 16 se discute o que Orellana e Carvajal viram no rio.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Francisco López de Gómara e José Toribio Medina, na introdução de Medina (1894)",
+   "conferido_em": "2026-12-09",
+   "lados": [
+    {
+     "texto": "Francisco López de Gómara chamou de disparate dizer que havia amazonas naquele rio. Que mulheres lutassem armadas não era muito, porque em outras partes das Índias se costumava; mas amazonas nunca se viram ali. E reclamou que, por esse testemunho, muitos já chamavam o rio de Rio das Amazonas.",
+     "de_quem": "Francisco López de Gómara, citado por Medina",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Para Medina, é inegável que entre os índios que lutaram contra a expedição havia mulheres à frente dos guerreiros, como Herrera também disse, mas disso a afirmar que eram amazonas vai grande distância. Carvajal só anotou o que um índio interrogado contou sobre elas.",
+     "de_quem": "José Toribio Medina (1894)",
+     "fonte": "s4"
+    }
+   ]
+  },
+  {
+   "id": "d6",
+   "tipo": "tradicao",
+   "texto": "Antonio de Berrío contou a Raleigh a história de Juan Martínez. Condenado à morte na expedição de Diego de Ordás, Martínez foi solto sozinho numa canoa no Orinoco. Índios o levaram de olhos vendados até Manoa, a cidade do Inca, e ele viveu lá sete meses. Na volta, perdeu para os ladrões quase todo o ouro que ganhou, menos duas cabaças de contas de ouro, que deu à igreja antes de morrer em San Juan de Porto Rico, quando entregou o relato da viagem. Segundo Berrío, nas festas do imperador de Manoa, os que bebiam com ele eram untados de um bálsamo branco, e criados sopravam ouro em pó por canas ocas sobre os corpos nus, até brilharem dos pés à cabeça. Por isso, e pelo muito ouro que viu, Martínez chamou a cidade de El Dorado. A relação de Martínez, diz Raleigh, estava na chancelaria de San Juan de Porto Rico, e Berrío tinha uma cópia. Raleigh, capitão da guarda da rainha da Inglaterra, fez a viagem à Guiana em 1595.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Walter Raleigh, The Discovery of Guiana (1596), a partir do que lhe contou Antonio de Berrío",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d7",
+   "tipo": "fato",
+   "texto": "Em 1559, em Lima, o vice-rei marquês de Cañete deu a Pedro de Ursúa o comando de uma expedição em busca do Dorado e dos omaguas. Ursúa foi morto pelos próprios homens em 1º de janeiro de 1561. Lope de Aguirre tomou a frente, escreveu ao rei Felipe II uma carta em que dizia que ele e os companheiros eram rebeldes e seriam até a morte, chegou à ilha Margarita em 1561 e foi morto em Barquisimeto, na Venezuela, no fim daquele ano.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d8",
+   "tipo": "fato",
+   "texto": "No Cândido, de Voltaire (1759), Cândido e o criado Cacambo descem um rio numa canoa, passam sob uma abóbada de rochas e chegam a um vale cercado de montanhas. Lá, crianças de roupa rasgada brincam com pedras de ouro, esmeralda e rubi. Um velho explica que aquela é a antiga terra dos incas, que os espanhóis tiveram uma ideia confusa dela e a chamaram de El Dorado, e que um inglês chamado Walter Raleigh chegou perto dela cerca de cem anos antes. Os europeus, diz o velho, têm uma paixão inconcebível pelos seixos e pela lama daquela terra e matariam todos por eles.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d9",
+   "tipo": "leitura",
+   "texto": "Para Clements Markham, a história do Dorado provavelmente nasceu de um costume dos povos do altiplano de Bogotá. Os aventureiros puseram o rei dourado numa cidade de ouro no meio da floresta e, a cada busca que falhava, o lugar ia mais para leste, na direção da Guiana. Citando o coronel Joaquín Acosta, ele acrescenta que a cerimônia não teria acontecido depois que o zipa de Bogotá, Nemequene, conquistou Guatavita, uns quarenta anos antes da chegada dos espanhóis; quando eles chegaram, só restava a lembrança.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Clements R. Markham, introdução a The expedition of Pedro de Ursua and Lope de Aguirre (1861)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d10",
+   "tipo": "fato",
+   "texto": "A balsa muísca de ouro foi achada em 1969 numa caverna de Pasca, na Colômbia, e está no Museu do Ouro, em Bogotá. Mede 19,5 por 10,2 por 10,1 cm, é de uma liga de ouro, prata e cobre, e foi fundida de uma vez só, pela técnica da cera perdida. Mostra um chefe grande sentado no meio de uma balsa de juncos, cercado de dez figuras menores. O carvão que ficou no molde deu data de 1295 a 1410. Ela é ligada tradicionalmente à cerimônia de Guatavita, mas alguns estudiosos chamam essa leitura de eurocêntrica, porque havia outras cerimônias em lagoas e a peça não foi achada em Guatavita. Uma balsa parecida, achada em 1856 perto de Siecha, se perdeu num incêndio no porto de Bremen, na Alemanha.",
+   "fonte": "s10",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a ficha do Museu do Ouro e os estudos citados não foram abertos (o site do museu está fora da rede desta pesquisa).",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d11",
+   "tipo": "fato",
+   "texto": "O Met, em Nova York, guarda uma figura feminina de ouro, um tunjo, feita pelos muíscas entre os séculos 10 e 16. Mede 19,7 cm de altura e 2,8 cm de largura.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "d12",
+   "tipo": "fato",
+   "texto": "Freyle escreve que nasceu em Santa Fé de Bogotá, que fazia setenta anos na noite em que escrevia aquele capítulo, 25 de abril de 1636, e que os pais foram dos primeiros conquistadores. Entre os amigos, teve dom Juan, cacique e senhor de Guatavita, sobrinho do que os conquistadores encontraram no poder, que lhe contou essas antiguidades. Dom Juan lhe disse que, quando os espanhóis entraram no reino, ele mesmo estava no jejum para herdar o senhorio do tio, porque ali herdavam os sobrinhos, filhos de irmã. Diz também que entre aqueles povos ninguém sabia ler nem escrever, e que a memória do passado passava de uns a outros pelos relatos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-el-dorado-muiscas-c1",
+   "tipo": "pergunta",
+   "frente": "Na história de Freyle, o que o herdeiro de Guatavita fazia antes de ir à lagoa?",
+   "verso": "Jejuava seis anos numa caverna, sem ver o sol, sem carne, sal nem pimenta."
+  },
+  {
+   "id": "v-el-dorado-muiscas-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo Oviedo, por que chamavam o príncipe de Dourado?",
+   "verso": "Porque andava coberto de ouro moído, fino como sal, que punha de manhã e lavava à noite."
+  },
+  {
+   "id": "v-el-dorado-muiscas-c3",
+   "tipo": "pergunta",
+   "frente": "De onde vem o nome do rio Amazonas, segundo Gómara?",
+   "verso": "Do relato de Orellana e Carvajal, que disseram ter lutado contra mulheres guerreiras, as amazonas."
+  },
+  {
+   "id": "v-el-dorado-muiscas-c4",
+   "tipo": "pergunta",
+   "frente": "No livro de Raleigh, como se douravam os que bebiam com o imperador de Manoa?",
+   "verso": "Eram untados de bálsamo branco, e criados sopravam ouro em pó por canas ocas sobre o corpo."
+  },
+  {
+   "id": "v-el-dorado-muiscas-c5",
+   "tipo": "onde",
+   "frente": "Onde fica a lagoa em que, segundo Freyle, o herdeiro jogava ouro na água?",
+   "no": "el-dorado-muiscas"
+  },
+  {
+   "id": "v-el-dorado-muiscas-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ed-el-dorado-candido"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Juan Rodríguez Freyle, El Carnero, edição de 1859, no Internet Archive",
+    "url": "https://archive.org/details/conquistaidescu00freygoog",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O capítulo 2: o jejum, a balsa, o ouro na lagoa e o índio dourado de Belalcázar."
+  },
+  {
+   "site": {
+    "titulo": "Walter Raleigh, The Discovery of Guiana, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2272",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A história de Juan Martínez e do ouro soprado por canas em Manoa."
+  },
+  {
+   "site": {
+    "titulo": "Gaspar de Carvajal, a relação de Orellana, na edição de Medina (1894), no Internet Archive",
+    "url": "https://archive.org/details/descubrimientod00carvgoog",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O combate com as mulheres guerreiras e, na introdução de Medina, a briga sobre as amazonas."
+  },
+  {
+   "livro": "l-u22-candido",
+   "por_que": "Os capítulos 17 e 18: Cândido e Cacambo chegam ao Eldorado."
+  },
+  {
+   "filme": "f-v4-el-dorado-muiscas-aguirre",
+   "por_que": "A expedição de Ursúa e Aguirre recontada no cinema, descendo um rio da floresta."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém do povo muísca nem por um arqueólogo do altiplano de Bogotá."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Juan Rodríguez Freyle, Conquista i descubrimiento del Nuevo Reino de Granada (El Carnero, escrito em 1636), capítulo 2, edição de 1859, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/conquistaidescu00freygoog",
+   "autor": "Juan Rodríguez Freyle",
+   "ano": 1636,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Gonzalo Fernández de Oviedo, Historia general y natural de las Indias, livro 49, capítulo 2, tomo 4, edição da Real Academia de la Historia (Madri, 1855), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historiageneral04fernguat",
+   "autor": "Gonzalo Fernández de Oviedo",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Gaspar de Carvajal, relação da viagem de Francisco de Orellana (1542), em José Toribio Medina, Descubrimiento del río de las Amazonas (Sevilha, 1894), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/descubrimientod00carvgoog",
+   "autor": "Gaspar de Carvajal",
+   "ano": 1894,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "José Toribio Medina, introdução a Descubrimiento del río de las Amazonas (Sevilha, 1894), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/descubrimientod00carvgoog",
+   "autor": "José Toribio Medina",
+   "ano": 1894,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Walter Raleigh, The Discovery of Guiana (1596), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2272",
+   "autor": "Walter Raleigh",
+   "ano": 1596,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Pedro Simón, The expedition of Pedro de Ursua and Lope de Aguirre in search of El Dorado and Omagua in 1560 and 1561, tradução de William Bollaert, com a carta de Aguirre a Felipe II (Hakluyt Society, 1861), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/expeditionofpedr00simrich",
+   "autor": "Pedro Simón",
+   "ano": 1861,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Clements R. Markham, introdução ao mesmo volume da Hakluyt Society (1861), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/expeditionofpedr00simrich",
+   "autor": "Clements R. Markham",
+   "ano": 1861,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Voltaire, Candide (1759), capítulos 17 e 18, tradução inglesa no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/19942",
+   "autor": "Voltaire",
+   "ano": 1759,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "The Met, ficha do objeto 1979.206.1050 (figura feminina, tunjo, muísca), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/313243",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s10",
+   "titulo": "Wikipedia em inglês, verbete Muisca raft",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Muisca_raft",
+   "visto_em": "2026-12-09"
+  }
+ ]
+}

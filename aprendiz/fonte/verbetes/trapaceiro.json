@@ -1,0 +1,586 @@
+{
+ "v": 1,
+ "no": "trapaceiro",
+ "lote": "g18eb",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Trickster",
+  "Malandro divino",
+  "Embusteiro sagrado",
+  "Herói trapaceiro"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Um bebê rouba o gado de um deus no dia em que nasce. Uma aranha compra as histórias do céu com truques. Um corvo engana o dono da luz e solta o sol. Em muitos povos, o ladrão esperto, mentiroso e engraçado está no meio do sagrado, e muitas vezes é ele quem traz algo bom para os homens.",
+      "Os estudiosos chamam essa figura de trapaceiro, em inglês trickster. A pergunta é se é a mesma figura em todo lugar, e por que ela aparece tanto."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4",
+      "f5",
+      "f8",
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Quem é o trapaceiro de cada povo, e o que ele apronta?",
+      "linhas": [
+       {
+        "povo": "Gregos (Hermes)",
+        "no": "hermes",
+        "afirma": "f1",
+        "parecido": "rouba no dia em que nasce, mente e acaba dando um presente",
+        "diferente": "é filho de Zeus e ganha um lugar entre os deuses",
+        "contato": "leitura",
+        "conexao": "c-v4-g18eb-trapaceiro-hermes"
+       },
+       {
+        "povo": "Nórdicos (Loki)",
+        "no": "loki",
+        "afirma": "f2",
+        "parecido": "conserta com um truque o problema que ele mesmo criou",
+        "diferente": "termina preso e contra os deuses",
+        "contato": "leitura",
+        "conexao": "c-v4-g18eb-trapaceiro-loki"
+       },
+       {
+        "povo": "Iorubás (Exu)",
+        "no": "exu",
+        "afirma": "f3",
+        "parecido": "apronta com deuses e homens e traz o melhor",
+        "diferente": "é um orixá, com culto nas encruzilhadas",
+        "contato": "leitura",
+        "conexao": "c-v4-g11ea-exu-trapaceiro"
+       },
+       {
+        "povo": "Akan e axantes (Anansi)",
+        "no": "anansi",
+        "afirma": "f4",
+        "parecido": "o pequeno que engana os fortes",
+        "diferente": "uma aranha, e o prêmio são as histórias",
+        "contato": "provado",
+        "conexao": "c-v4-g18eb-trapaceiro-anansi"
+       },
+       {
+        "povo": "Tlingits e tsimshians (o Corvo)",
+        "no": "trapaceiro-americas",
+        "afirma": "f5",
+        "parecido": "rouba a luz e a água por fome, e o mundo ganha",
+        "diferente": "um bicho que nasce de novo como neto do dono da luz",
+        "contato": "leitura",
+        "conexao": "c-v4-g18eb-trapaceiro-americas"
+       },
+       {
+        "povo": "Maoris (Maui)",
+        "no": "maui",
+        "afirma": "f6",
+        "parecido": "traz o fogo e a terra com truques",
+        "diferente": "um herói que morre tentando vencer a morte",
+        "contato": "leitura",
+        "conexao": "c-v4-g18eb-trapaceiro-maui"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com seis linhas, uma por povo: gregos, com Hermes; nórdicos, com Loki; iorubás, com Exu; akan e axantes, com a aranha Anansi; tlingits e tsimshians, com o Corvo; maoris, com Maui. Cada linha diz o que é parecido, o que é diferente e se houve contato: provado no caso de Anansi, que atravessou o Atlântico; nos outros, só semelhança."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Gregos: Hermes e o gado de Apolo",
+     "texto": [
+      "Hermes, filho de Zeus e de Maia, nasce de manhã numa caverna. Ao meio-dia faz a primeira lira com o casco de uma tartaruga. À tarde rouba o gado de Apolo e leva as vacas andando de ré, para as pegadas enganarem quem viesse atrás.",
+      "Pego, ainda de fraldas, nega tudo diante de Zeus, que cai na risada. No fim, Hermes toca a lira, Apolo se encanta, e os dois trocam: a lira pelo rebanho."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Nórdicos: Loki vira égua",
+     "texto": [
+      "Um construtor promete aos deuses uma muralha e pede como pagamento a deusa Freia, o sol e a lua. Por conselho de Loki, os deuses deixam que ele trabalhe com o seu cavalo, que carrega pedras enormes.",
+      "A obra quase fica pronta, e os deuses ameaçam matar Loki. Ele vira égua e atrai o cavalo para o bosque a noite inteira. A muralha não se completa, e Thor mata o construtor, que era um gigante. Tempos depois, Loki dá à luz Sleipnir, o cavalo de oito patas de Odin."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-loki-sam66"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Iorubás: Exu e os dezesseis cocos",
+     "texto": [
+      "Frobenius ouviu nas casas iorubás que Exu fez povos irmãos guerrearem, penhorou a lua, levou o sol e fez os deuses brigarem. E ouviu também que Exu não é mau.",
+      "Quando os deuses passavam fome, porque os homens tinham esquecido as oferendas, Exu conseguiu dos macacos, com astúcia, dezesseis cocos de dendê, aprendeu o sentido deles pelo mundo e o ensinou. Assim veio o oráculo de Ifá, e os homens voltaram a saber a vontade dos deuses."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-exu-ogo-elegbara"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Akan e axantes: Anansi compra as histórias",
+     "texto": [
+      "Kwaku Ananse, a aranha, quer comprar as histórias do Deus do Céu. O preço parece impossível: a píton, o leopardo, os marimbondos e uma fada.",
+      "Ananse engana um por um, com a ajuda da mulher, Aso: mede a píton com um galho até poder amarrá-la, faz os marimbondos acharem que chove e prende a fada num boneco de madeira coberto de seiva grudenta. O Deus do Céu reconhece a façanha, e desde então as histórias se chamam histórias da aranha."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Tlingits e tsimshians: o Corvo solta o sol",
+     "texto": [
+      "O Corvo tem fome. Uns pescadores que trabalham no escuro, porque o sol ainda não brilha, negam-lhe peixe. Ele vai à casa do chefe que guarda a luz do dia, vira uma agulha de tsuga e é engolido pela filha do chefe.",
+      "Nasce como neto, e o avô não lhe nega nada. O menino pede a caixa da luz, vira Corvo e solta o sol. Depois rouba a água doce e a derrama na fuga: por isso há rios e lagos por toda parte."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Maoris: Maui, o fogo e a morte",
+     "texto": [
+      "Maui puxa a terra do fundo do mar com um anzol feito do queixo da sua antepassada. Depois apaga os fogos da aldeia e vai pedir fogo a Mahuika, que tira das unhas o fogo; ele o apaga de propósito, unha por unha, até a deusa se enfurecer.",
+      "Por fim, quer passar pelo corpo de Hine-nui-te-po, a deusa da morte, para acabar com a morte. Um passarinho ri, e ela o esmaga. Por isso, conta a tradição maori, os homens morrem."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Par a par",
+     "texto": [
+      "Anansi: contato provado. A aranha dos akan atravessou o Atlântico com os africanos escravizados levados à Jamaica, entre eles os coromantis da Costa do Ouro. Em 1907 as histórias de Annancy já eram contadas na Jamaica, e Alice Werner lembrou que Anansi é a palavra twi para aranha. Nos Estados Unidos, o mesmo papel coube ao Coelho dos contos bantos.",
+      "Corvo e Coiote: para Boas, a história do herói que é também trapaceiro é das mais espalhadas entre os povos indígenas da América. Entre o Corvo e os trapaceiros dos outros continentes, só semelhança.",
+      "Hermes, Loki, Exu e Maui: só semelhança. Frobenius comparou Exu a Maui, mas não há sinal de contato. O mesmo vale para o Rei Macaco da Jornada ao Oeste, que desafia o céu e acaba preso pelo Buda debaixo de uma montanha."
+     ],
+     "afirma": [
+      "f7",
+      "f8",
+      "f9",
+      "f12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18eb-trapaceiro-anansi",
+      "c-v4-g18eb-trapaceiro-americas",
+      "c-v4-g11ea-exu-trapaceiro",
+      "c-v4-g18eb-trapaceiro-wukong"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Difusão",
+     "texto": [
+      "Difusão: no caso de Anansi, a história viajou com gente escravizada e mudou de nome, mas não de jeito. A objeção: a difusão explica a aranha da Jamaica, não Hermes nem Maui, que estão longe demais."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Herança, ou um mito que se estragou",
+     "texto": [
+      "Herança, ou um mito que se estragou: no século 19, Daniel Brinton achava que os contos grosseiros do herói eram acréscimos tardios a um mito mais puro.",
+      "A objeção veio de Boas: seria estranho que os mitos de tantos povos tivessem se estragado todos do mesmo jeito."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A mente",
+     "texto": [
+      "A mente: para Boas, a mistura de herói e trapaceiro é um traço das religiões desses povos. O herói age por interesse próprio, e o bem que faz vem de passagem. Para o escritor Lewis Hyde, o trapaceiro é quem cruza fronteiras: viola as regras da sociedade e da natureza, bagunça a vida por brincadeira e depois a refaz em outra base.",
+      "A objeção: nos povos em que o herói já age pelo bem dos outros, como o Manabozho dos algonquinos, a explicação de Boas fica mais difícil, como ele mesmo admite. E há diferenças grandes entre os trapaceiros de cada parte do mundo."
+     ],
+     "afirma": [
+      "f8",
+      "f10",
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O acaso",
+     "texto": [
+      "O acaso: será só coincidência? O Rei Macaco da Jornada ao Oeste também desafia o céu, mas termina preso pelo Buda debaixo de uma montanha; Anansi termina dono das histórias.",
+      "A objeção, de novo de Boas: a mesma mistura aparece em povos demais para ser acaso, e sem que todos tenham estragado os seus mitos do mesmo jeito."
+     ],
+     "afirma": [
+      "f12",
+      "f4",
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Uma caixa que não é deles",
+     "texto": [
+      "A palavra trapaceiro junta figuras que os povos não juntam. Exu é um orixá, com culto nas encruzilhadas; Anansi é personagem de histórias; Hermes é filho de Zeus e ganha lugar entre os deuses; Maui é um herói que morre querendo vencer a morte. Pôr todos na mesma caixa pode esconder o que cada um é para quem o conta.",
+      "Há também o risco do olhar de fora. Frobenius conta que os missionários ensinaram os iorubás a chamar Exu de Diabo; ele mesmo recusava essa troca. E Boas, para explicar o herói da América, comparou-o ao diabo da cristandade medieval. Quem lê um trapaceiro de fora tende a vê-lo com os olhos da própria fé."
+     ],
+     "afirma": [
+      "f9",
+      "f8",
+      "f11"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No Hino homérico a Hermes, o filho de Zeus e de Maia nasce ao amanhecer, ao meio-dia toca a lira e à tarde rouba o gado de Apolo. Na porta da caverna acha uma tartaruga e, do casco, faz a primeira lira. Depois leva as vacas de Apolo andando de ré, para enganar quem seguisse as pegadas. Diante de Zeus, ainda de fraldas, nega tudo, e Zeus ri alto do filho mentiroso. No fim, Hermes toca a lira, Apolo fica encantado, e os dois trocam: Hermes dá a lira, e Apolo lhe dá o chicote e a guarda dos rebanhos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hino homérico 4, a Hermes, na tradução inglesa de H. G. Evelyn-White (1914)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Na Edda em prosa, um construtor promete aos deuses uma muralha em três semestres e pede em troca a deusa Freia, o sol e a lua. Por conselho de Loki, os deuses deixam que ele use o seu cavalo, Svadilfari, que puxa pedras enormes. Quando a obra está quase pronta, os deuses ameaçam Loki de morte. Ele vira uma égua, sai do bosque e atrai o cavalo, que corre atrás dela a noite inteira; a muralha não fica pronta, e o construtor, que era um gigante, é morto por Thor. Algum tempo depois, Loki dá à luz um potro cinzento de oito patas: Sleipnir, o melhor cavalo entre deuses e homens.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Snorri Sturluson, Edda em prosa, Gylfaginning, na tradução inglesa de Rasmus B. Anderson",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Nas casas iorubás, contaram a Frobenius que Exu (que ele escreve Edju) pregou muitas peças: fez povos irmãos irem à guerra, penhorou a lua e levou o sol, fez os deuses brigarem entre si. Mas Exu não é mau, diziam: trouxe o oráculo de Ifá e o sol, e sem ele os campos seriam estéreis. Quando os deuses passavam fome porque os homens não lhes davam mais oferendas, Exu conseguiu dos macacos, com astúcia, dezesseis cocos de dendê, aprendeu o sentido deles em dezesseis lugares e ensinou aos deuses; desde então os homens sabem, todo dia, a vontade dos deuses.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "contadores iorubás ouvidos por Leo Frobenius, The Voice of Africa (1913), volume 1, páginas 229 e 230",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Kwaku Ananse, a aranha, vai até Nyankonpon, o Deus do Céu, comprar as histórias dele. Reis de grandes cidades já tinham tentado e não conseguiram. O preço é a píton Onini, o leopardo Osebo, os marimbondos Mmoboro e a fada Mmoatia. Com a ajuda da mulher, Aso, Ananse engana um por um: mede a píton com um galho até amarrá-la, convence os marimbondos de que está chovendo e prende a fada num boneco de madeira coberto de seiva grudenta. Leva tudo ao céu e ainda acrescenta a própria mãe. O Deus do Céu reúne os chefes e decide: de hoje em diante, as histórias do Deus do Céu se chamam histórias da aranha.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "conto akan-axante, na edição bilíngue de R. S. Rattray (1930), conto 1",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Nos contos do Corvo dos tlingits e dos tsimshians, resumidos por Franz Boas, o Corvo vaga pelo mundo atrás de comida. Uns pescadores no escuro (o sol ainda não brilhava) não lhe dão peixe e o chamam de mentiroso. Ele vai à casa do chefe que guarda a luz do dia, vira uma agulha de tsuga, uma árvore da floresta, é engolido pela filha do chefe e nasce como neto dele. O avô não lhe nega nada, e o menino pede para brincar com a caixa da luz: pega, vira Corvo de novo, voa e solta o sol. Depois rouba a água doce do chefe que a guardava e a derrama na fuga; por isso há água por toda parte.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "contos do Corvo dos tlingits e dos tsimshians, no resumo de Franz Boas (1898)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Na tradição maori recolhida por George Grey, Maui pesca a terra do fundo do mar com um anzol encantado, feito com um pedaço do queixo da sua antepassada Muri-ranga-whenua. Depois apaga todos os fogos da aldeia e vai pedir fogo a Mahuika, a deusa do fogo, que arranca as unhas de onde o fogo sai; Maui apaga uma depois da outra e volta para pedir mais, até ela se enfurecer e queimar tudo. Por fim, quer passar pelo corpo de Hine-nui-te-po, a deusa da morte, para acabar com a morte. Um passarinho ri, e ela o esmaga. Por isso, diz a tradição, os homens morrem.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "tradição maori, em George Grey, Polynesian Mythology (1855)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Em 1907, Walter Jekyll publicou dezenas de histórias de Annancy recolhidas na Jamaica. Na introdução, Alice Werner explica que Annancy, ou Anansi, é a palavra twi, a língua dos axantes, para aranha, e que a aranha é personagem grande dos contos da costa ocidental da África. Werner explica que os escravizados levados às Índias Ocidentais britânicas vinham sobretudo da Alta Guiné, e que entre os povos da Jamaica havia coromantis, da Costa do Ouro, e nagôs, isto é, iorubás. No sul dos Estados Unidos, para onde muitos foram levados da Baixa Guiné, o papel cabe ao Coelho, o Brer Rabbit, que vem de contos de povos bantos.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Para Franz Boas, a história do herói que dá forma ao mundo, mata monstros e ensina aos homens o fogo e as artes é das mais espalhadas entre os indígenas da América. Esse mesmo herói aparece, em outros contos da América do Norte, como um trapaceiro vaidoso, que engana e é castigado. Daniel Brinton achava que as histórias grosseiras eram acréscimos tardios a um mito mais puro. Boas achava improvável que todas essas mitologias tivessem se estragado do mesmo jeito e via ali um traço importante das religiões desses povos: o herói age por interesse próprio, e o bem que faz aos homens vem de passagem. E admitia que, nos povos em que o herói já age pelo bem dos outros, como o Manabozho dos algonquinos, a mistura de grande benfeitor e de histórias absurdas fica mais difícil de explicar. Ele compara a figura com a do diabo na cristandade medieval, poderoso e sempre atrás do próprio proveito, às vezes vencido pela esperteza dos outros.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Franz Boas, introdução às tradições do rio Thompson (1898)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "Frobenius escreve que os missionários, brancos e negros, vindos da costa, ensinaram os iorubás a chamar Exu de Diabo, e que onde um missionário pôs o pé se fala no Diabo Exu. Para ele, Exu não tem nada a ver com o diabo: é um companheiro de festa, pronto para todo tipo de jogo, parecido com Maui, o herói da Polinésia, e amigo dos homens a quem deu o oráculo de Ifá. Os iorubás do norte, em especial, cultuam Exu, que mora em todas as encruzilhadas.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Leo Frobenius, The Voice of Africa (1913), volume 1, página 229",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "O escritor Lewis Hyde descreve o trapaceiro como quem cruza fronteiras. Os trapaceiros violam a ordem da sociedade e da natureza, bagunçam a vida de todo dia por brincadeira e depois a refazem em outra base.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita Hyde e outro autor; os livros não foram abertos nesta pesquisa.",
+   "de_quem": "Lewis Hyde e outros, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "Há diferenças grandes entre os trapaceiros de cada parte do mundo. O trapaceiro dos povos indígenas da América do Norte não deve ser confundido com o pícaro dos romances europeus: em muitas tradições, palhaços e trapaceiros faziam parte das cerimônias mais sagradas, e o mesmo personagem é bobo num conto e sábio no outro.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita o artigo de Franchot Ballinger (1991); o artigo não foi aberto nesta pesquisa, e um trecho dessa parte do verbete não tem fonte.",
+   "de_quem": "Franchot Ballinger e outros, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "No capítulo 7 da Jornada ao Oeste, o Rei Macaco quer o trono do céu. O Buda aposta com ele: se sair da palma da sua mão direita com um salto, o céu é dele. O macaco, que de uma cambalhota cobre cento e oito mil li, voa até cinco colunas cor de carne no fim do mundo, escreve numa delas que o Grande Sábio Igual ao Céu esteve ali e urina na base de outra. Volta e descobre que as colunas eram os dedos do Buda, que o prende debaixo de uma montanha.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-trapaceiro-c1",
+   "tipo": "pergunta",
+   "frente": "No Hino a Hermes, o que o recém-nascido faz no primeiro dia?",
+   "verso": "Nasce de manhã, ao meio-dia toca a lira que fez com um casco de tartaruga e à tarde rouba o gado de Apolo, levando as vacas de ré."
+  },
+  {
+   "id": "v-trapaceiro-c2",
+   "tipo": "pergunta",
+   "frente": "Como Loki impede o gigante de acabar a muralha dos deuses?",
+   "verso": "Vira égua e atrai o cavalo do construtor; depois dá à luz Sleipnir, o cavalo de oito patas.",
+   "img": "i-v4-loki-sam66"
+  },
+  {
+   "id": "v-trapaceiro-c3",
+   "tipo": "pergunta",
+   "frente": "O que Anansi paga ao Deus do Céu pelas histórias?",
+   "verso": "A píton, o leopardo, os marimbondos e uma fada, e ainda a própria mãe. Desde então são as histórias da aranha."
+  },
+  {
+   "id": "v-trapaceiro-c4",
+   "tipo": "pergunta",
+   "frente": "Para Franz Boas, por que o herói que dá a luz e o fogo também é trapaceiro?",
+   "verso": "Porque age por interesse próprio: o bem que faz aos homens vem de passagem."
+  },
+  {
+   "id": "v-trapaceiro-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18eb-trapaceiro-anansi"
+  },
+  {
+   "id": "v-trapaceiro-c6",
+   "tipo": "pergunta",
+   "frente": "Segundo Frobenius, quem ensinou os iorubás a chamar Exu de Diabo?",
+   "verso": "Os missionários vindos da costa. Nas casas, diziam a Frobenius que Exu apronta, mas não é mau: trouxe o oráculo de Ifá.",
+   "img": "i-v4-exu-ogo-elegbara"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Hino homérico a Hermes, tradução de H. G. Evelyn-White, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O bebê ladrão inteiro, do berço à troca da lira pelo rebanho."
+  },
+  {
+   "site": {
+    "titulo": "R. S. Rattray, Akan-Ashanti Folk-Tales (1930), no Internet Archive",
+    "url": "https://archive.org/details/1930-rattray",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O conto de Anansi e das histórias do céu, em twi e em inglês, lado a lado."
+  },
+  {
+   "site": {
+    "titulo": "George Grey, Polynesian Mythology (1855), no Internet Archive",
+    "url": "https://archive.org/details/polynesianmythol00grey",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A lenda de Maui contada pela tradição maori, da pesca da terra à morte."
+  },
+  {
+   "site": {
+    "titulo": "Walter Jekyll, Jamaican Song and Story (1907), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/35410",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "As histórias de Annancy na Jamaica, com as cantigas que vão no meio delas."
+  },
+  {
+   "site": {
+    "titulo": "Snorri Sturluson, Edda em prosa, tradução de Rasmus B. Anderson, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/18947",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Loki, a muralha dos deuses e Sleipnir, e o fim de Loki preso na caverna."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém de terreiro nem por contadores dos povos akan, maori, tlingit e tsimshian."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Hino homérico 4, a Hermes, e a introdução de H. G. Evelyn-White, em Hesiod, the Homeric Hymns and Homerica (1914), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/348",
+   "autor": "H. G. Evelyn-White (tradutor)",
+   "ano": 1914,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Snorri Sturluson, A Edda mais nova, ou Edda em prosa, tradução inglesa de Rasmus B. Anderson (1880), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/18947",
+   "autor": "Snorri Sturluson",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Leo Frobenius, The Voice of Africa, volume 1 (Londres, 1913), páginas 229 e 230, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/voiceofafricabei01frobuoft",
+   "autor": "Leo Frobenius",
+   "ano": 1913,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "R. S. Rattray, Akan-Ashanti Folk-Tales (Oxford, Clarendon Press, 1930), conto 1, em twi e em inglês, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/1930-rattray",
+   "autor": "R. S. Rattray",
+   "ano": 1930,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Franz Boas, introdução a James Teit, Traditions of the Thompson River Indians of British Columbia (Boston, American Folk-Lore Society, 1898), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/traditionsofthom00teit",
+   "autor": "Franz Boas",
+   "ano": 1898,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "George Grey, Polynesian Mythology and Ancient Traditional History of the New Zealand Race (Londres, 1855), a lenda de Maui, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/polynesianmythol00grey",
+   "autor": "George Grey",
+   "ano": 1855,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Walter Jekyll (org.), Jamaican Song and Story (Londres, David Nutt, 1907), com introdução de Alice Werner, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/35410",
+   "autor": "Walter Jekyll e Alice Werner",
+   "ano": 1907,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wu Cheng'en (atribuído), Xiyouji (Jornada ao Oeste), capítulo 7, texto chinês no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/23962",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Trickster",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Trickster",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Convergência do G18, lote g18eb. Sem vozes conferidas e sem imagem nova livre de Hermes, Anansi, o Corvo ou Maui que desse para baixar: as duas fotos são fichas de outros lotes (i-v4-loki-sam66, do g03ec, e i-v4-exu-ogo-elegbara, do g11ea). Faltou um trapaceiro do Brasil com fonte aberta (Pedro Malasartes, o Saci): ficam para os verbetes deles."
+}

@@ -1,0 +1,611 @@
+{
+ "v": 1,
+ "no": "nzinga",
+ "lote": "g11eb",
+ "molde": "pessoa",
+ "tamanho": "completo",
+ "nomes": [
+  "Njinga",
+  "Nzinga Mbande",
+  "Njinga Mbandi",
+  "Ginga",
+  "Jinga",
+  "Ana de Sousa",
+  "Zingha",
+  "Anna Xinga"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Nzinga Mbandi foi rainha de Matamba, no norte da Angola de hoje, de 1631 até morrer, em 1663, e resistiu cerca de quarenta anos aos portugueses. Negociou com eles, aliou-se aos holandeses e aos guerreiros imbangalas, foi batizada na fé dos portugueses, deixou-a e voltou a ela, e morreu velha, ainda rainha. Em Angola, é lembrada como a Mãe de Angola."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f5",
+      "f9"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-nzinga-litografia"
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "nzinga",
+       "nzambi-inquices",
+       "trafico-atlantico"
+      ],
+      "recorte": "auto"
+     },
+     "descricao": "Um mapa do norte da Angola de hoje com três pontos: Matamba, na região de Malanje, o reino de Nzinga; Mbanza Kongo, a antiga capital do Reino do Congo; e Luanda, a cidade portuguesa na costa, onde ela negociou e foi batizada."
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1582,
+      "ate": 1663,
+      "marcos": [
+       {
+        "ano": 1582,
+        "titulo": "Nasce no Ndongo, filha da linhagem real",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1622,
+        "titulo": "Embaixada a Luanda e batismo como Ana",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1631,
+        "titulo": "Rainha de Matamba",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1641,
+        "titulo": "Aliança com os holandeses, que tomam Luanda",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1656,
+        "titulo": "Paz com Portugal e volta ao catolicismo",
+        "afirma": "f5"
+       },
+       {
+        "ano": 1663,
+        "data": "17 de dezembro",
+        "titulo": "Morre em Matamba, com cerca de 81 anos",
+        "afirma": "f7"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1582 a 1663: o nascimento, em 1582; a embaixada a Luanda e o batismo, em 1622; o reinado em Matamba, a partir de 1631; a aliança com os holandeses depois que eles tomam Luanda, em 1641; a paz com Portugal, em 1656; e a morte, em 17 de dezembro de 1663."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "1582 e 1622",
+     "texto": [
+      "Nzinga nasce em 1582, filha do rei do Ndongo com uma das mulheres escravizadas por ele. Em 1622, o irmão, que é o rei, a manda como embaixadora a Luanda. Lá ela negocia a paz e é batizada na catedral com o nome de Ana; a madrinha é a mulher do governador."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "1631, 1641 e 1648",
+     "texto": [
+      "Em 1630, acuada pela guerra, ela se muda para Matamba, mais para o interior, e a partir de 1631 governa como rainha. Em 1641, a Companhia Holandesa das Índias Ocidentais toma Luanda dos portugueses, e Matamba se alia aos holandeses. Em 1648, portugueses e luso-brasileiros, comandados por Salvador Correia de Sá, retomam a cidade."
+     ],
+     "afirma": [
+      "f3",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "1656 e 1663",
+     "texto": [
+      "Em 1656, depois de cerca de quarenta anos de guerra, faz a paz com os portugueses e volta ao catolicismo. Morre em Matamba no dia 17 de dezembro de 1663, ao nascer do sol, com cerca de 81 anos. O arco e as flechas, as insígnias reais, passam à irmã."
+     ],
+     "afirma": [
+      "f5",
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A cadeira que não havia",
+     "texto": [
+      "Na audiência de Luanda, o governador tinha uma cadeira de veludo, e para ela havia só almofadas no chão. Sem dizer nada, ela fez sinal a uma das suas damas, que se curvou com as mãos no chão e lhe serviu de assento até o fim.",
+      "Quando os portugueses pediram tributo, ela respondeu que tributo se cobra de povo vencido, não de quem oferece amizade. Ao sair, deixou a dama ali: a embaixadora de um rei, disse, não se senta duas vezes no mesmo assento."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A lei dos imbangalas",
+     "texto": [
+      "Sem o trono do Ndongo, ela foi para Matamba e adotou a lei dos jagas, como os europeus chamavam os imbangalas. Montou um kilombo, um acampamento de defesa com fim militar. Ligou-se a chefes jagas pelo que as fontes chamam de casamento, primeiro Kasa, depois Kasanje, e exigia ser chamada de rei, e não de rainha.",
+      "Um livro holandês da época a descreve vestida como homem, com peles, espada, machado, arco e flechas, dançando antes da guerra ao som de duas campainhas de ferro."
+     ],
+     "afirma": [
+      "f4",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A paz e a cruz",
+     "texto": [
+      "Em 1656, ela fez a paz e voltou ao catolicismo, deixando as ijila, as regras dos jagas. Os capuchinhos foram os católicos mais próximos dela. Uma carta de 1651 a Roma, que se diz mandada por ela, diz que receberia de boa vontade mais frades."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Ngola Mbandi",
+        "linha": "O irmão, rei do Ndongo, que a mandou como embaixadora a Luanda em 1622.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "João Correia de Sousa",
+        "linha": "O governador português que a recebeu em Luanda, sentado na única cadeira da sala.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Kasa e Kasanje",
+        "linha": "Chefes jagas, ou imbangalas, a quem ela se ligou pelo que as fontes chamam de casamento.",
+        "no": "imbangalas",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Os holandeses",
+        "linha": "A Companhia das Índias Ocidentais, que tomou Luanda em 1641 e foi sua aliada contra Portugal.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Salvador Correia de Sá",
+        "linha": "O comandante das forças portuguesas e luso-brasileiras que retomaram Luanda em 1648.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Giovanni Antonio Cavazzi",
+        "linha": "O frade capuchinho que ouviu dela parte da própria vida e estava com ela quando ela morreu.",
+        "afirma": "f7"
+       },
+       {
+        "nome": "Dona Barbara",
+        "outros_nomes": [
+         "Cambi",
+         "Kambu"
+        ],
+        "linha": "A irmã, batizada em Luanda em 1625, que herdou o arco e as flechas.",
+        "afirma": "f7"
+       }
+      ]
+     },
+     "descricao": "Com quem ela negociou e lutou: Ngola Mbandi, o irmão rei; João Correia de Sousa, o governador de Luanda; Kasa e Kasanje, os chefes jagas; Os holandeses da Companhia das Índias Ocidentais; Salvador Correia de Sá, que retomou Luanda; Giovanni Antonio Cavazzi, o frade que a ouviu; e Dona Barbara, a irmã herdeira."
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g11eb-nzinga-imbangalas",
+      "c-v4-g11eb-nzinga-brasil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Uma palavra que atravessou o mar",
+     "texto": [
+      "Kijila, em quimbundo, quer dizer proibição. Eram as regras dos jagas que ela adotou e depois deixou. Com os cativos angolanos levados ao Brasil, a palavra atravessou o mar. Em 1720, um dicionário de Lisboa já chamava de quijila uma maldição; em Minas Gerais, no mesmo século, quijila virou o nome de uma doença."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "A Mãe de Angola",
+     "texto": [
+      "Em Angola, ela virou símbolo da luta pela independência contra Portugal. Ganhou uma estátua em Luanda, no largo do Kinaxixi, em 2002, e uma moeda em 2014. Em 2013 saiu o filme angolano Njinga, Rainha de Angola.",
+      "Em 2014, o escritor José Eduardo Agualusa publicou o romance A Rainha Ginga."
+     ],
+     "afirma": [
+      "f9",
+      "f11"
+     ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-nzinga-rainha-de-angola"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Virago ou Mãe de Angola",
+     "texto": [
+      "Um livro holandês do século 17 a chamou de virago, astuta e prudente, e a acusou de sacrifícios humanos, que chamava de idolatria. Um frade capuchinho, Cavazzi, ouviu dela parte da própria vida e estava com ela quando ela morreu.",
+      "Em Angola, a mesma mulher é a Mãe de Angola, a negociadora que defendeu o seu povo."
+     ],
+     "afirma": [
+      "f9",
+      "f8",
+      "f2",
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Jagas canibais?",
+     "texto": [
+      "Os europeus chamavam os aliados dela de jagas e os acusavam de canibalismo. O historiador José Rivair Macedo mostra que jaga não era o nome de um povo, e que por trás do mito havia pequenos estados de guerreiros, os mbangalas, que viviam da guerra e do saque."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "A rainha e o comércio de gente",
+     "texto": [
+      "O acordo de paz de 1622 abria o comércio do Ndongo aos portugueses, sobretudo o de cativos. Depois da aliança com os holandeses, diz o historiador Alberto da Costa e Silva, ela se tornou a grande fornecedora de escravos para eles, em troca sobretudo de armas de fogo.",
+      "Do outro lado da guerra, Cadornega, português que foi lutar em Angola em 1639, escreveu por volta de 1680 que muito se poderia dizer do que esta valorosa mulher e rainha obrou."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Datas que não batem",
+     "texto": [
+      "As fontes não concordam em tudo. Cavazzi diz que ela tinha quarenta anos em 1622 e cerca de 81 ao morrer; Vainfas e Franco dão 1582 como o ano do nascimento. E o batismo aparece em 1622, em Cavazzi, e em 1621, num artigo de Edgleice Silva."
+     ],
+     "afirma": [
+      "f2",
+      "f7",
+      "f3",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Cavazzi conta que o rei do Ndongo, Ngola Mbandi, irmão de Zingha, mandou a irmã como embaixadora a Luanda, para negociar a paz com o governador português, João Correia de Sousa. Na sala da audiência havia uma cadeira de veludo para o governador e, diante dele, só duas almofadas sobre um tapete. Sem dizer uma palavra, ela fez um sinal a uma das suas damas, que se curvou com as mãos no chão e lhe serviu de assento durante toda a audiência. Quando os portugueses pediram que o rei pagasse tributo, ela respondeu que tributo se cobra de povo vencido, e não de quem oferece amizade por vontade própria. Ficou acertada só a devolução dos escravizados fugidos dos portugueses e a ajuda mútua contra os inimigos. No fim, deixou a dama ali: a embaixadora de um rei, disse, não se senta duas vezes no mesmo assento.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Segundo Cavazzi, ainda em Luanda, no ano de 1622, aos quarenta anos, ela foi batizada com grande cerimônia na catedral e recebeu o nome de Anna, porque a madrinha foi Dona Anna, a mulher do governador. Em 1625, as duas irmãs dela, Cambi e Fungi, também foram mandadas a Luanda e batizadas; Cambi recebeu o nome de Dona Barbara. Cavazzi escreve que ela mesma lhe contou várias dessas coisas.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Vainfas e Franco resumem: Njinga nasceu em 1582, filha do ngola Kiluanje, rei do Ndongo, com uma das mulheres escravizadas por ele, e foi rainha de Matamba de 1631 até a morte, em 1663. Em 1622, o irmão a mandou negociar a paz com os portugueses, e ela foi batizada em Luanda como Ana de Sousa. Depois que a Companhia Holandesa das Índias Ocidentais tomou Luanda, em 1641, Matamba se aliou aos holandeses. Em 1648, os portugueses e os luso-brasileiros, comandados por Salvador Correia de Sá, expulsaram os holandeses de Luanda. Os autores anotam ainda que ela nunca foi reconhecida como rainha pelos maiorais de Angola.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Macedo conta que Nzinga Mbandi, da linhagem dos ngola a kiluanje, não era de origem jaga. Ao deixar o Ndongo e ir para Matamba, ela teria adotado a lei dos jagas e implantado a organização de um kilombo, que Macedo explica como um acampamento de defesa, mais ou menos permanente, com fim militar. Reforçou a sua posição pelo que ele chama, entre aspas, de casamento: a ligação efetiva com outros líderes jagas, primeiro Kasa, depois Kasanje. E exigia ser chamada de rei.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Furtado escreve que Njinga adotou os preceitos e as proibições da ijila, as regras dos jagas, quando se aliou a eles. Acuada pela guerra, em 1630, estabeleceu o seu reino em Matamba. Em 1656, acuada pela guerra a que resistia havia cerca de quarenta anos, fez a paz com os portugueses e teve de deixar as ijila e adotar o catolicismo. Em quimbundo, o sentido básico de kijila é proibição, ou tabu. No começo do século 18, um dicionário português publicado em Lisboa em 1720 já definia quijila como uma maldição que os pais dos negros de Angola davam aos filhos; em Minas Gerais, no mesmo século, a quijila tinha virado uma doença.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Edgleice Silva mostra que, entre os católicos, os capuchinhos, que chegaram a Angola em 1645, foram os mais próximos da rainha. Uma carta de 15 de agosto de 1651 à Propaganda Fide, em Roma, que se diz mandada por ela, diz que receberia de boa vontade outros frades capuchinhos. O artigo cita o caso dela como exemplo conhecido de capuchinhos servindo de emissários entre poderes rivais. Numa nota, dá 1621 como o ano em que ela se converteu e tomou o nome de Ana de Souza, e trata a conversão como estratégia política.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Cavazzi, que estava com ela, conta que a rainha morreu ao nascer do dia 17 de dezembro de 1663, com cerca de 81 anos, abraçada ao crucifixo. No dia seguinte, os ministros reuniram o povo de Matamba na praça e entregaram à irmã dela, Dona Barbara, o arco e as flechas, as insígnias reais.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "O livro holandês de Dapper, vertido para o inglês por Ogilby em 1670, chama a rainha de Anna Xinga e a descreve como uma virago astuta e prudente, tão dada às armas que quase não tem outro exercício, e que nunca feria um português depois de lhe dar quartel. Diz que ela só se vestia como homem, com peles, espada, machado, arco e flechas, e dançava batendo duas campainhas de ferro. Conta que, em 1648, um comandante a serviço dos holandeses ficou com ela, com sessenta homens, contra os portugueses. O mesmo livro a acusa de sacrificar pessoas a um ídolo antes das guerras e chama esses ritos de idolatria e de superstição diabólica.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "disputa",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "O lado de hoje vem da Wikipedia em inglês; os estudos que ela resume, como a biografia de Linda Heywood, e a página do Banco Nacional de Angola sobre a moeda não foram abertos nesta pesquisa. O filme não foi assistido.",
+   "de_quem": "cronistas europeus do século 17 e a memória angolana de hoje",
+   "texto": "A imagem da rainha mudou com quem a contou.",
+   "lados": [
+    {
+     "texto": "O livro de Dapper a chama de virago astuta e prudente e a acusa de sacrificar pessoas a um ídolo antes das guerras, ritos que chama de idolatria.",
+     "de_quem": "Olfert Dapper, na tradução de Ogilby (1670)",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Em Angola, ela é lembrada como a Mãe de Angola, negociadora e protetora do seu povo. Foi símbolo da luta pela independência contra Portugal, ganhou uma estátua no largo do Kinaxixi, em Luanda, em 2002, uma grande rua de Luanda e uma moeda de 20 kwanzas em 2014. Em 2013 saiu um filme angolano sobre ela, Njinga, Rainha de Angola.",
+     "de_quem": "a memória angolana, segundo a Wikipedia em inglês",
+     "fonte": "s7"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "José Rivair Macedo (2013)",
+   "texto": "Para Macedo, jaga não era o nome de uma etnia. Os europeus usavam sem parar as ideias de \"ferocidade, selvageria e canibalismo\" para falar dos jagas. Por trás do nome havia grupos chamados em conjunto de mbangalas, vindos de áreas da periferia do império luba, que formavam muitos pequenos estados muito militarizados; o saque virou a razão de existir dessas sociedades. Macedo trata o jaga canibal como mito europeu e procura, por trás dele, o papel histórico dos mbangalas.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "José Eduardo Agualusa publicou em 2014, pela editora Quetzal, de Lisboa, o romance A Rainha Ginga.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "texto": "Vainfas e Franco lembram que o acordo de paz de 1622 abria o comércio do Ndongo aos portugueses, sobretudo o de cativos. Citam o historiador Alberto da Costa e Silva: depois da aliança com os holandeses, ela se tornou, em troca sobretudo de armas de fogo, a grande fornecedora de escravos para eles. E contam que Cadornega, português que se ofereceu para lutar em Angola e chegou em 1639, escreveu por volta de 1680 que muito se poderia dizer e escrever do que esta valorosa mulher e rainha obrou.",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-nzinga-c1",
+   "tipo": "pergunta",
+   "frente": "Na audiência de Luanda, em 1622, onde Nzinga se sentou?",
+   "verso": "Nas costas de uma das suas damas, que se curvou com as mãos no chão, porque só o governador tinha cadeira.",
+   "img": "i-v4-nzinga-litografia"
+  },
+  {
+   "id": "v-nzinga-c2",
+   "tipo": "pergunta",
+   "frente": "Que nome Nzinga recebeu no batismo em Luanda?",
+   "verso": "Ana, ou Ana de Sousa: a madrinha foi Dona Ana, a mulher do governador João Correia de Sousa."
+  },
+  {
+   "id": "v-nzinga-c3",
+   "tipo": "pergunta",
+   "frente": "Com quem Matamba se aliou depois que Luanda foi tomada em 1641?",
+   "verso": "Com os holandeses da Companhia das Índias Ocidentais, até que forças portuguesas e luso-brasileiras retomaram a cidade em 1648."
+  },
+  {
+   "id": "v-nzinga-c4",
+   "tipo": "pergunta",
+   "frente": "O que era um kilombo entre os imbangalas?",
+   "verso": "Um acampamento de defesa, mais ou menos permanente, com fim militar. Nzinga montou um em Matamba."
+  },
+  {
+   "id": "v-nzinga-c5",
+   "tipo": "onde",
+   "frente": "Onde ficava Matamba, o reino de Nzinga?",
+   "no": "nzinga"
+  },
+  {
+   "id": "v-nzinga-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g11eb-nzinga-quijila"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-v4-nzinga-rainha-de-angola",
+   "por_que": "O filme angolano sobre a vida dela, de 2013."
+  },
+  {
+   "livro": "l-v4-nzinga-agualusa",
+   "por_que": "O romance que o escritor angolano José Eduardo Agualusa dedicou à rainha, em 2014."
+  },
+  {
+   "site": {
+    "titulo": "José Rivair Macedo, Jagas, canibalismo e guerra preta (2013), na SciELO",
+    "url": "https://www.scielo.br/j/his/a/Fkm7w35xbMtSdSShjHwdh6y/?lang=pt",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Quem eram os imbangalas, os aliados de Nzinga, por trás do mito dos jagas."
+  },
+  {
+   "site": {
+    "titulo": "Giovanni Antonio Cavazzi, Istorica descrizione (1687), no Internet Archive",
+    "url": "https://archive.org/details/bub_gb_7MpQAAAAcAAJ",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O livro do frade que viveu com ela, com a cena da cadeira e a morte da rainha, em italiano do século 17."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "sobre": "A gravura do batismo no livro de Cavazzi (File:Christening of Njinga.png, domínio público) não foi baixada: o Commons respondeu 429. Fica para a costura, se quiser uma segunda imagem.",
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma historiadora angolana."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Giovanni Antonio Cavazzi, Istorica descrizione de' tre regni Congo, Matamba et Angola (Bolonha, 1687), livro 5, páginas 603 a 607, e livro 6, perto da página 717, a morte da rainha, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/bub_gb_7MpQAAAAcAAJ",
+   "autor": "Giovanni Antonio Cavazzi",
+   "ano": 1687,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Ronaldo Vainfas e Roberta Guimarães Franco, O cristão-novo Cadornega e sua obra sobre as guerras angolanas no século XVII, Tempo 29 (2), 2023, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/tem/a/7p5JGxXV5s8GcSzLTQWwd4g/?lang=pt",
+   "autor": "Ronaldo Vainfas e Roberta Guimarães Franco",
+   "ano": 2023,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "José Rivair Macedo, Jagas, canibalismo e guerra preta: os mbangalas, entre o mito europeu e as realidades sociais da África Central do século XVII, História (São Paulo) 32 (1), 2013, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/his/a/Fkm7w35xbMtSdSShjHwdh6y/?lang=pt",
+   "autor": "José Rivair Macedo",
+   "ano": 2013,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Junia Ferreira Furtado, Doenças de africanos, doença africana: transformações da quijila, entre a África centro-ocidental e as Minas Gerais, séculos XVII e XVIII, História, Ciências, Saúde Manguinhos 30, 2023, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/hcsm/a/dQPKGrKxVj6RSGGfHdSYPwH/?lang=pt",
+   "autor": "Junia Ferreira Furtado",
+   "ano": 2023,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Edgleice Santos da Silva, A disputa pelas almas: jesuítas e capuchinhos na África Centro-Ocidental no século XVII, Revista de História (São Paulo) 181, 2022, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rh/a/sdqPkPtyqNt8MxTQdqbcChQ/?lang=pt",
+   "autor": "Edgleice Santos da Silva",
+   "ano": 2022,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "John Ogilby, Africa (Londres, 1670), que verte para o inglês, com acréscimos, a descrição de Olfert Dapper; a parte sobre o reino de Angola, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/bim_early-english-books-1641-1700_africa-being-an-accurat_ogilby-john_1670",
+   "autor": "John Ogilby",
+   "ano": 1670,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Nzinga of Ndongo and Matamba (seção Legacy)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Open Library, ficha de A Rainha Ginga, de José Eduardo Agualusa (Quetzal, 2014)",
+   "tipo": "dados",
+   "url": "https://openlibrary.org/works/OL23343254W",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikimedia Commons, Ann Zingha, queen of Matamba (litografia do século 19, da New York Public Library)",
+   "tipo": "museu",
+   "url": "https://commons.wikimedia.org/wiki/File:Ann_Zingha,_queen_of_Matamba.jpg",
+   "visto_em": "2026-12-09"
+  }
+ ]
+}

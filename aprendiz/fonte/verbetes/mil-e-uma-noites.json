@@ -1,0 +1,668 @@
+{
+ "v": 1,
+ "no": "mil-e-uma-noites",
+ "lote": "g07ec",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Alf Layla wa-Layla",
+  "ألف ليلة وليلة",
+  "Arabian Nights",
+  "One Thousand and One Nights",
+  "Les Mille et Une Nuits",
+  "Hazar Afsan",
+  "Hezar Afsaneh",
+  "Xerazade",
+  "Sherazade",
+  "Scheherazade",
+  "Livro das Mil e Uma Noites"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "As Mil e Uma Noites são um livro de histórias dentro de uma história. Um rei, traído pela mulher, passa a casar com uma moça por noite e a mandar matá-la de manhã. Xerazade, a filha do vizir, se casa com ele e conta, noite após noite, histórias que param quando chega a aurora. O rei a deixa viver para ouvir o resto.",
+      "O livro veio de um livro persa, as Mil Histórias, passou ao árabe e cresceu por séculos. Em 1704 chegou à França, e dali ao mundo."
+     ],
+     "afirma": [
+      "n1",
+      "n2",
+      "n3",
+      "n6",
+      "n7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Dois reis traídos",
+     "texto": [
+      "Xazaman, rei de Samarcanda, sai para visitar o irmão mais velho, o rei Xariar. Volta ao palácio para buscar um colar esquecido e encontra a mulher nos braços de outro. Mata os dois. Na corte do irmão, descobre que a rainha de Xariar também o trai. Os dois reis largam tudo e saem pelo mundo. À beira do mar, um gênio sai das ondas com uma moça presa num cofre de cristal. Enquanto ele dorme, até ela o engana."
+     ],
+     "afirma": [
+      "n1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A lei de sangue",
+     "texto": [
+      "Xariar volta para casa e manda matar a rainha. Depois jura que, toda noite, vai casar com uma moça e mandar matá-la de manhã, porque, diz ele, não existe mulher fiel na terra. Por três anos o vizir obedece. A cidade amaldiçoa o rei, as mães choram e os pais fogem com as filhas. Um dia, o vizir sai à procura da noiva da noite e não acha nenhuma."
+     ],
+     "afirma": [
+      "n1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A filha do vizir",
+     "texto": [
+      "O vizir tem duas filhas, Xerazade e Duniazade. A mais velha leu os livros, as crônicas e as lendas dos reis antigos, sabe os poetas de cor e estudou filosofia e ciências. Ela pede ao pai: case-me com o rei. Ou eu vivo, ou serei o resgate das moças da cidade. O pai fica furioso e tenta assustá-la com uma história, a do boi e do burro. Ela não muda de ideia."
+     ],
+     "afirma": [
+      "n2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A primeira noite",
+     "texto": [
+      "Xerazade combina com a irmã: quando eu mandar chamar você, peça uma história. No palácio, ela chora e pede para se despedir de Duniazade. À meia-noite, a irmã pede uma história nova, e o rei, sem sono, deixa. Xerazade começa: um mercador joga longe os caroços de tâmara, e um gênio aparece de espada na mão, dizendo que um caroço matou o filho dele. A aurora chega, e ela para. O rei pensa: não vou matá-la até ouvir o resto."
+     ],
+     "afirma": [
+      "n3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Mil e uma noites depois",
+     "texto": [
+      "Noite após noite, as histórias se encadeiam. Quando termina a última, Xerazade já deu ao rei três filhos. Ela os traz e pede para não morrer, por eles. O rei chora, abraça os meninos e diz que já a tinha perdoado antes, porque a achou pura e devota. Arrependido, manda fazer o contrato de casamento. Xazaman volta e se casa com Duniazade."
+     ],
+     "afirma": [
+      "n4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "Dois reis traídos"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "A lei de sangue"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A filha do vizir"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A primeira noite"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Mil e uma noites depois"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem da história: dois reis traídos, a lei de sangue de Xariar, a filha do vizir que se oferece, a primeira noite de histórias e o fim, mil e uma noites depois."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Xariar",
+        "outros_nomes": [
+         "Shahryar",
+         "Shahriyar"
+        ],
+        "linha": "Rei traído pela rainha. Jura casar com uma moça por noite e mandar matá-la de manhã.",
+        "afirma": "n1"
+       },
+       {
+        "nome": "Xazaman",
+        "outros_nomes": [
+         "Shah Zaman"
+        ],
+        "linha": "Irmão mais novo de Xariar, rei de Samarcanda. É o primeiro a descobrir uma traição.",
+        "afirma": "n1"
+       },
+       {
+        "nome": "Xerazade",
+        "outros_nomes": [
+         "Shahrazad",
+         "Scheherazade",
+         "Sherazade"
+        ],
+        "linha": "Filha mais velha do vizir. Leu as crônicas dos reis e os poetas e quer acabar com a matança.",
+        "afirma": "n2"
+       },
+       {
+        "nome": "Duniazade",
+        "outros_nomes": [
+         "Dunyazad",
+         "Dinarzade"
+        ],
+        "linha": "Irmã de Xerazade. Toda noite pede a história.",
+        "afirma": "n3"
+       },
+       {
+        "nome": "O vizir",
+        "linha": "Pai das duas moças e encarregado das mortes. Tem medo de perder a filha.",
+        "afirma": "n2"
+       },
+       {
+        "nome": "O mercador e o gênio",
+        "linha": "Os da primeira história: um caroço de tâmara jogado ao acaso e um gênio que quer vingança.",
+        "afirma": "n3"
+       },
+       {
+        "nome": "Aladim",
+        "outros_nomes": [
+         "Aladdin",
+         "Ala al-Din"
+        ],
+        "linha": "O rapaz da lâmpada maravilhosa. Entrou nas Noites com Galland, que ouviu a história de Hanna Diyab.",
+        "afirma": "n12"
+       },
+       {
+        "nome": "Ali Babá",
+        "outros_nomes": [
+         "Ali Baba"
+        ],
+        "linha": "O homem dos quarenta ladrões. Outra das histórias que Galland ouviu de Hanna Diyab.",
+        "afirma": "n12"
+       }
+      ]
+     },
+     "descricao": "Oito nomes, um por linha: Xariar, o rei traído; Xazaman, o irmão; Xerazade, a filha do vizir que conta as histórias; Duniazade, a irmã que pede as histórias; O vizir, pai das duas; O mercador e o gênio, da primeira história; Aladim e Ali Babá, que entraram no livro com Galland."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Contadores da noite",
+     "texto": [
+      "No século 10, o historiador al-Masudi escreveu que essas histórias foram juntadas por homens que se faziam queridos dos reis contando-as, e que as decoravam para recitar. Ele cita o livro chamado em persa Hazar Afsana, as Mil Histórias, que o povo chamava de Mil Noites.",
+      "Em 987, Ibn al-Nadim, num catálogo de livros árabes, o Fihrist, contou que os primeiros a escrever histórias assim foram os antigos persas e que os árabes as traduziram e enfeitaram. Ele viu o Hazar Afsan inteiro várias vezes: mil noites e menos de duzentas histórias, porque uma história ocupava várias noites."
+     ],
+     "afirma": [
+      "n5",
+      "n6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Nos cafés do Cairo",
+     "texto": [
+      "No Cairo de 1833 a 1835, o inglês Edward Lane viu contadores de histórias nos cafés. Sentavam num banquinho na frente do café e contavam de modo vivo e teatral; o dono pagava um pouco para atrair fregueses.",
+      "Alguns anos antes, escreve Lane, eles também recitavam As Mil e Uma Noites. Já não recitavam porque as cópias eram raras, e um exemplar completo custava mais do que um contador podia pagar."
+     ],
+     "afirma": [
+      "n9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Do século 9 a Galland",
+     "texto": [
+      "O pedaço mais antigo das Noites que se conhece é um documento do século 9, achado em meados do século 20 pela estudiosa Nabia Abbott. A primeira versão europeia foi a francesa de Antoine Galland, de 1704 a 1717, feita a partir de um texto árabe do ramo sírio. No Cairo, a edição impressa de Bulaq saiu em 1835."
+     ],
+     "afirma": [
+      "n7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Aladim e Ali Babá",
+     "texto": [
+      "Galland pôs no livro histórias que não estão em nenhum manuscrito árabe. Em Paris, em 1709, ele ouviu Hanna Diyab, um cristão maronita de Alepo, na Síria. Anotou no diário as histórias que Diyab contava, entre elas Aladim, em 5 de maio, e Ali Babá, em 27 de maio. Pôs sete delas no livro. São as chamadas histórias órfãs."
+     ],
+     "afirma": [
+      "n12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Em português",
+     "texto": [
+      "Em português, Mamede Mustafa Jarouche, professor da USP, traduziu as Noites a partir dos manuscritos, em cinco volumes saídos entre 2005 e 2021. O primeiro ganhou o Prêmio Jabuti de tradução em 2006."
+     ],
+     "afirma": [
+      "n10"
+     ]
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-mil-e-uma-noites-jarouche"
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Da Pérsia a Paris",
+     "texto": [
+      "O caminho que as fontes antigas contam começa na Pérsia. Ibn al-Nadim diz que livros assim nasceram com os antigos persas, cresceram no tempo dos sassânidas e foram traduzidos para o árabe. Al-Masudi põe as Mil Histórias na mesma família dos livros vindos do persa, da Índia e do grego.",
+      "Em árabe, o livro ganhou um ramo sírio, que Galland levou a Paris e publicou a partir de 1704. No Cairo, o governo do Egito imprimiu a edição de Bulaq em 1835."
+     ],
+     "afirma": [
+      "n5",
+      "n6",
+      "n7"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "mil-e-uma-noites",
+       "expansao-isla",
+       "panchatantra",
+       "decameron",
+       "boom-latino"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa-múndi com cinco pontos: as Mil e Uma Noites, em Bagdá; a Bagdá dos abássidas, onde livros persas passaram ao árabe; o Panchatantra, as fábulas da Índia que fizeram um caminho parecido; o Decameron, em Florença, outro livro de histórias dentro de uma história; e Borges, em Buenos Aires, que escreveu sobre os tradutores das Noites."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Borges e Aladdin",
+     "texto": [
+      "Em 1936, o argentino Jorge Luis Borges escreveu um ensaio sobre os tradutores das Mil e Uma Noites. Nele diz que quem pensa nas Noites, na Europa ou nas Américas, pensa sempre na primeira tradução, a de Galland.",
+      "Em 1992, os estúdios Disney lançaram Aladdin, um desenho animado livremente baseado na história que Galland ouviu de Hanna Diyab."
+     ],
+     "afirma": [
+      "n11",
+      "n13",
+      "n12"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g07ec-noites-borges",
+       "c-v4-g07ec-noites-decameron"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Para ler e ver",
+     "texto": [
+      "Para ler em português, há a tradução de Mamede Mustafa Jarouche, feita a partir dos manuscritos. Para ver, o Aladdin da Disney, de 1992, mostra como a história de Hanna Diyab chegou ao cinema."
+     ],
+     "afirma": [
+      "n10",
+      "n13"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-mil-e-uma-noites-dalziel"
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-mil-e-uma-noites-aladdin"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Um livro de quem?",
+     "texto": [
+      "Quase nada nas Noites tem autor conhecido, e o valor do livro também já foi discutido. Ibn al-Nadim, que viu o livro inteiro no século 10, achou que era um livro estragado, de histórias frias.",
+      "Com Aladim, a discussão é outra. Galland pôs a história no livro como parte das Noites. Ruth Bottigheimer e Paulo Lemos Horta defendem que Hanna Diyab deve ser visto como o autor original de algumas dessas histórias órfãs."
+     ],
+     "afirma": [
+      "n6",
+      "n12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "n1",
+   "tipo": "tradicao",
+   "texto": "O rei Xazaman, de Samarcanda, sai para visitar o irmão mais velho, o rei Xariar, volta ao palácio para buscar um colar que ia dar de presente e encontra a mulher nos braços de outro; mata os dois. Na corte do irmão, descobre que a rainha de Xariar também o trai e conta tudo a ele. Os dois saem pelo mundo e, à beira do mar, veem um gênio que traz uma moça presa num cofre de cristal; enquanto ele dorme, a moça o engana. Xariar volta, manda matar a rainha e jura que vai casar com uma moça por noite e mandar matá-la de manhã, porque não haveria mulher fiel na terra. Isso dura três anos: a cidade amaldiçoa o rei, as mães choram e os pais fogem com as filhas, até que o vizir não acha mais noiva.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "As Mil e Uma Noites, a história-moldura, na tradução inglesa de Richard F. Burton, volume 1",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n2",
+   "tipo": "tradicao",
+   "texto": "O vizir tem duas filhas, Xerazade e Duniazade. A mais velha leu os livros, as crônicas e as lendas dos reis antigos, sabe de cor os poetas e estudou filosofia e ciências. Ela pede ao pai que a case com o rei: ou ela vive, ou será o resgate das filhas dos muçulmanos. O pai fica furioso e tenta convencê-la com a história do boi e do burro, mas ela não muda de ideia.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "As Mil e Uma Noites, a história-moldura, na tradução inglesa de Richard F. Burton, volume 1",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n3",
+   "tipo": "tradicao",
+   "texto": "Xerazade combina com Duniazade que ela vai pedir uma história. No palácio, Xerazade chora e pede para se despedir da irmã, que é chamada. À meia-noite, Duniazade pede uma história nova, e o rei, sem sono, deixa. Xerazade conta a do mercador que joga longe os caroços de tâmara e vê surgir um gênio de espada na mão, dizendo que um caroço matou o filho dele. Quando a aurora chega, ela para, e o rei pensa: não vou matá-la até ouvir o resto.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "As Mil e Uma Noites, primeira noite, na tradução inglesa de Richard F. Burton, volume 1",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n4",
+   "tipo": "tradicao",
+   "texto": "Quando termina a última história, Xerazade já deu ao rei três filhos. Ela os traz e pede que ele a livre da morte, por eles. O rei chora, abraça os meninos e diz que já a tinha perdoado antes, porque a achou casta, pura e devota. Arrependido, manda fazer o contrato de casamento. Xazaman volta e se casa com Duniazade.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "As Mil e Uma Noites, conclusão, na tradução inglesa de Richard F. Burton, volume 10",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n5",
+   "tipo": "fato",
+   "texto": "No ensaio final da sua tradução, Richard Burton traduz um trecho do historiador al-Masudi, do século 10: muitos acham que essas histórias foram juntadas por homens que se faziam queridos dos reis contando-as e que as decoravam para recitar; assim são os livros traduzidos do persa, da Índia e do grego; assim é o livro chamado Hazar Afsana, as Mil Histórias, que o povo conhece como Mil Noites, a história de um rei, do vizir, da filha do vizir e de uma criada, Xirzade e Dinarzade.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n6",
+   "tipo": "fato",
+   "texto": "No mesmo ensaio, Burton traduz o Fihrist, catálogo de livros escrito por Ibn al-Nadim em 987: os primeiros a fazer livros de histórias de imaginação foram os antigos persas; elas cresceram no tempo dos sassânidas, e os árabes as traduziram e enfeitaram. O primeiro livro assim foi o Hazar Afsan: um rei matava cada mulher depois de uma noite, até que Xerazade passou a lhe contar histórias que deixavam o fim para a noite seguinte, por mil noites. Ibn al-Nadim diz que viu o livro inteiro várias vezes, que ele tem mil noites e menos de duzentas histórias, e que é um livro estragado, de histórias frias.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n7",
+   "tipo": "fato",
+   "texto": "O pedaço mais antigo das Noites que se conhece é um documento do século 9, achado em meados do século 20 por Nabia Abbott. A primeira versão europeia foi a tradução francesa de Antoine Galland, publicada de 1704 a 1717, a partir de um texto árabe do ramo sírio. A edição impressa de Bulaq, em 1835, foi publicada pelo governo do Egito.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n9",
+   "tipo": "fato",
+   "texto": "No Cairo de 1833 a 1835, Edward Lane viu contadores de romances nos cafés: sentavam num banquinho na frente do café, contavam de modo vivo e teatral, e o dono pagava um pouco para atrair fregueses. Alguns anos antes, escreve ele, também recitavam As Mil e Uma Noites, mas já não as recitavam porque as cópias eram raríssimas, e um exemplar completo custava mais do que um contador podia pagar.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n10",
+   "tipo": "fato",
+   "texto": "Mamede Mustafa Jarouche, professor da Universidade de São Paulo, traduziu o Livro das Mil e Uma Noites para o português a partir dos manuscritos originais, em cinco volumes publicados pela editora Globo entre 2005 e 2021. O primeiro volume ganhou em 2006 o Prêmio Jabuti de tradução.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n11",
+   "tipo": "leitura",
+   "texto": "Em 1936, num ensaio sobre os tradutores das Mil e Uma Noites, Jorge Luis Borges escreveu que quem pensa nas Noites, na Europa ou nas Américas, pensa sempre na primeira tradução, a de Galland.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa. O ensaio de Borges não foi aberto.",
+   "de_quem": "Jorge Luis Borges, Os tradutores das 1001 Noites (1936)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "n12",
+   "tipo": "disputa",
+   "texto": "Aladim e Ali Babá aparecem pela primeira vez na tradução de Galland e não estão em nenhum dos manuscritos árabes. Galland os ouviu de Hanna Diyab, um cristão maronita de Alepo, que conheceu em Paris em 17 de março de 1709; anotou no diário Aladim em 5 de maio e Ali Babá em 27 de maio, e pôs sete dessas histórias no livro. São as chamadas histórias órfãs. De quem elas são é discutido.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "Antoine Galland e os estudiosos Ruth Bottigheimer e Paulo Lemos Horta, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-08",
+   "lados": [
+    {
+     "texto": "Galland pôs as histórias de Diyab no livro, ao lado das traduzidas do árabe, como parte das Mil e Uma Noites.",
+     "de_quem": "Antoine Galland, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Para Ruth Bottigheimer e Paulo Lemos Horta, Hanna Diyab deve ser visto como o autor original de algumas dessas histórias órfãs.",
+     "de_quem": "Ruth Bottigheimer e Paulo Lemos Horta, segundo a Wikipedia em inglês",
+     "fonte": "s5"
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "tipo": "fato",
+   "texto": "Em 1992, os estúdios Disney lançaram Aladdin, um desenho animado livremente baseado na história de mesmo nome.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-mil-e-uma-noites-c1",
+   "tipo": "pergunta",
+   "frente": "Por que o rei Xariar mandava matar cada noiva de manhã?",
+   "verso": "Porque a rainha o traiu, e ele jurou que não existia mulher fiel na terra."
+  },
+  {
+   "id": "v-mil-e-uma-noites-c2",
+   "tipo": "pergunta",
+   "frente": "Quem pede a Xerazade, toda noite, uma história?",
+   "verso": "A irmã dela, Duniazade, como as duas tinham combinado."
+  },
+  {
+   "id": "v-mil-e-uma-noites-c3",
+   "tipo": "pergunta",
+   "frente": "Como se chamava o livro persa de que as Noites vieram, segundo al-Masudi e Ibn al-Nadim?",
+   "verso": "Hazar Afsana, ou Hazar Afsan: as Mil Histórias."
+  },
+  {
+   "id": "v-mil-e-uma-noites-c4",
+   "tipo": "pergunta",
+   "frente": "De quem Antoine Galland ouviu Aladim e Ali Babá?",
+   "verso": "De Hanna Diyab, um cristão maronita de Alepo, em Paris, em 1709. Essas histórias não estão em nenhum manuscrito árabe."
+  },
+  {
+   "id": "v-mil-e-uma-noites-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g07ec-noites-decameron"
+  },
+  {
+   "id": "v-mil-e-uma-noites-c6",
+   "tipo": "pergunta",
+   "frente": "Por que, no Cairo de 1835, os contadores dos cafés já não recitavam as Noites?",
+   "verso": "Porque as cópias eram raras, e um exemplar completo custava mais do que um contador podia pagar, segundo Edward Lane."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "As Mil e Uma Noites, tradução inglesa de Richard F. Burton, volume 1, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/3435",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A história-moldura inteira e a primeira noite, na tradução mais completa em inglês."
+  },
+  {
+   "site": {
+    "titulo": "As Mil e Uma Noites, tradução inglesa de Edward W. Lane, volume 1, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/34206",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Outra tradução inglesa do século 19, de quem viveu no Cairo e viu os contadores dos cafés."
+  },
+  {
+   "livro": "l-v4-mil-e-uma-noites-jarouche",
+   "por_que": "A tradução brasileira feita a partir dos manuscritos árabes."
+  },
+  {
+   "filme": "f-v4-mil-e-uma-noites-aladdin",
+   "por_que": "Uma das histórias órfãs, a de Hanna Diyab, no desenho animado da Disney."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "o-que-e-belo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um especialista em literatura árabe."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The Book of the Thousand Nights and a Night, tradução inglesa de Richard F. Burton, volume 1 (1885), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/3435",
+   "autor": "tradução de Richard F. Burton",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "The Book of the Thousand Nights and a Night, tradução inglesa de Richard F. Burton, volume 10, conclusão, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/3444",
+   "autor": "tradução de Richard F. Burton",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Richard F. Burton, ensaio final (Terminal Essay), seção sobre a origem das Noites, no volume 10 da tradução, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/3444",
+   "autor": "Richard F. Burton",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete One Thousand and One Nights",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Les Mille et Une Nuits (a tradução de Galland)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Les_Mille_et_Une_Nuits",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Edward W. Lane, An Account of the Manners and Customs of the Modern Egyptians (1836), capítulo 21, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/70796",
+   "autor": "Edward W. Lane",
+   "ano": 1836,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em português, verbete Mamede Mustafa Jarouche",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Mamede_Mustafa_Jarouche",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Hanna Diyab",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Hanna_Diyab",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "The Met, ficha do objeto 2012.60.2 (gravura dos irmãos Dalziel), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/410109",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Lote g07ec. O nó já existia como obra; aqui passa a ser do tipo historia (livro de contos da tradição, sem autor). O artigo de Nabia Abbott (1949) e a edição crítica de Muhsin Mahdi não foram abertos (JSTOR e Brill não estão na rede desta sessão); es.wikipedia também não abriu, por isso o ensaio de Borges vem da Wikipedia em inglês."
+}

@@ -1,0 +1,608 @@
+{
+ "v": 1,
+ "no": "maui",
+ "lote": "g15ec",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Maui-tikitiki-a-Taranga",
+  "Maui-tinihanga",
+  "Maui of a thousand tricks",
+  "Maui dos mil truques",
+  "Tikitiki-a-Taranga",
+  "Tiitii"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Maui é o herói de mil truques da Polinésia. Pescou ilhas do fundo do mar com um anzol encantado, laçou o Sol para os dias ficarem longos, tirou o fogo da antepassada Mahuika e morreu tentando vencer a morte. É contado do Havaí à Nova Zelândia, mas nunca teve templo nem sacerdote."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O bebê jogado ao mar",
+     "texto": [
+      "Maui nasce antes do tempo, à beira do mar. A mãe, Taranga, o enrola num tufo do próprio cabelo e o joga na espuma. As algas o formam, as águas-vivas o cobrem, e um antepassado o salva das moscas e dos pássaros. Crescido, ele entra na casa de dança, se senta atrás dos irmãos e diz à mãe, que contava os filhos: eu também sou seu. Ela o chama Maui do coque de Taranga."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O Sol laçado",
+     "texto": [
+      "Os dias são curtos demais. Maui e os irmãos trançam cordas de linho, andam de noite até o lugar de onde o Sol nasce e armam um laço entre muros de barro. Quando o Sol passa a cabeça, eles puxam, e Maui o surra com a queixada encantada da antepassada. O Sol grita o seu segundo nome, Tama-nui-te-rā, e, ferido, passa a andar devagar."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O peixe que virou terra",
+     "texto": [
+      "Escondido na canoa, Maui leva os irmãos para alto-mar. Sem isca, dá um soco no nariz e passa o sangue no anzol. O anzol prende na porta de uma casa no fundo do mar, e Maui puxa cantando: sobe um peixe enorme, um pedaço de terra. Ele vai buscar um sacerdote e pede que esperem. Os irmãos cortam o peixe antes da oferenda aos deuses; o peixe se debate, e a ilha fica cheia de montanhas e vales."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "As unhas de Mahuika",
+     "texto": [
+      "Maui apaga os fogos da aldeia e vai pedir fogo à antepassada Mahuika. Ela arranca uma unha, e a unha é fogo. Ele apaga e volta, apaga e volta, até sobrar uma unha só. Furiosa, ela a joga no chão, e o mundo pega fogo. Maui vira águia e chama a chuva. Mahuika esconde as últimas fagulhas dentro de algumas árvores, e é de lá que se tira fogo esfregando a madeira."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A risada do rabo-de-leque",
+     "texto": [
+      "No batismo, o pai de Maui pulou parte das rezas, e sabe que o filho vai pagar. Maui decide entrar no corpo de Hine-nui-te-pō, a grande mulher da noite, para que os homens não morram mais. Pede aos passarinhos que não riam. Quando ele já está dentro, o tīwakawaka, o rabo-de-leque, não aguenta e ri. Ela acorda e o mata. Por isso os homens morrem."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O bebê jogado ao mar"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O Sol laçado"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O peixe que virou terra",
+        "img": "i-v4-maui-hilo-wailuku"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "As unhas de Mahuika"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "A risada do rabo-de-leque"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros da vida de Maui: o bebê enrolado no cabelo da mãe e jogado ao mar; o Sol preso no laço; o peixe enorme que sobe do fundo e vira terra; Mahuika tirando as unhas de fogo; e Maui entrando no corpo de Hine-nui-te-pō enquanto um passarinho ri."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Maui",
+        "outros_nomes": [
+         "Maui-tikitiki-a-Taranga",
+         "Maui-tinihanga"
+        ],
+        "linha": "O caçula, nascido antes do tempo. Esperto e atrevido, é o herói de mil truques.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Taranga",
+        "linha": "A mãe. Joga o bebê ao mar enrolado no próprio cabelo e depois o reconhece como filho.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Tama-nui-ki-te-Rangi",
+        "linha": "O antepassado que acha o bebê na praia e o cria perto do fogo.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Os irmãos de Maui",
+        "linha": "Quatro mais velhos. Ajudam a laçar o Sol, mas não querem Maui na canoa.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Muri-ranga-whenua",
+        "linha": "A antepassada cuja queixada encantada vira arma e ponta de anzol.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Tama-nui-te-rā",
+        "outros_nomes": [
+         "o Sol"
+        ],
+        "linha": "O Sol, que corria rápido demais pelo céu.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Mahuika",
+        "linha": "A antepassada que guarda o fogo nas unhas.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Hine-nui-te-pō",
+        "linha": "A grande mulher da noite. Quem passasse pelo corpo dela venceria a morte.",
+        "no": "hine-nui-te-po",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Tīwakawaka",
+        "outros_nomes": [
+         "rabo-de-leque"
+        ],
+        "linha": "O passarinho que não consegue segurar o riso.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Hina",
+        "linha": "A mãe de Maui nas versões havaianas, que não conseguia secar o kapa num dia tão curto.",
+        "afirma": "f8"
+       }
+      ]
+     },
+     "descricao": "Os personagens: Maui, o caçula de mil truques; Taranga, a mãe; Tama-nui-ki-te-Rangi, o antepassado que o salva; Muri-ranga-whenua, a da queixada encantada; Tama-nui-te-rā, o Sol; Mahuika, a do fogo; Hine-nui-te-pō, a mulher da noite; Tīwakawaka, o passarinho que ri; e Hina, a mãe nas versões havaianas. Os irmãos de Maui, quatro mais velhos, ajudam a laçar o Sol."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Com barbante e versos",
+     "texto": [
+      "Maui era contado em voz alta e também com as mãos. Nos jogos de cama-de-gato, quem sabe passa de uma figura de barbante a outra para mostrar Maui laçando o Sol, pescando a terra e enfrentando a deusa da morte, enquanto recita os versos. Os maoris chamam essas figuras de maui, porque o herói teria feito a primeira."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O que Cook não anotou",
+     "texto": [
+      "A primeira notícia escrita de Maui é de 1769, no Taiti. Cook viu uma figura de cestaria coberta de penas, com várias cabeças, carregada como um boneco de teatro. Tupaia, o intérprete, disse que era Maui e contou muitas histórias dele. Cook achou as histórias absurdas demais para anotar."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "No Havaí",
+     "texto": [
+      "No Havaí, o Sol é laçado do alto do Haleakalā, a casa do sol, porque a mãe, Hina, não conseguia secar o kapa, o pano de casca de árvore. As ilhas são pescadas com o anzol Mānaiakalani, e a isca é a ave alae da mãe. A isca se rompe, e por isso as ilhas saíram em pedaços, e não como uma terra inteira."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "No cinema",
+     "texto": [
+      "Em 2016, a Disney fez de Maui um dos dois heróis de Moana: um semideus que muda de forma, com um anzol mágico e tatuagens que se mexem. Consultores das ilhas pediram mudanças, e o Maui careca do primeiro desenho ganhou cabelo comprido."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-navegacao-pelas-estrelas-moana"
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "texto": [
+      "Maui foi junto com os navegadores. É conhecido do Havaí à Nova Zelândia e de Mangareva até Yap, na Micronésia, e às Novas Hébridas. Em Samoa, o herói tinha só o apelido, Tikitiki-a-Taranga, sem o nome Maui."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "maui",
+       "havaianos",
+       "maoris",
+       "tonga-samoa",
+       "tupaia",
+       "povoamento-polinesia",
+       "navegadores-micronesia"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa do Pacífico com os lugares onde Maui é contado: o Havaí, a Nova Zelândia, Tonga e Samoa, o Taiti de Tupaia e as ilhas da Micronésia."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "texto": [
+      "Os maoris chamam a Ilha do Norte de Te Ika-a-Maui, o peixe de Maui, e as montanhas e os vales dela são as marcas do peixe que os irmãos cortaram. A história também explica o dia longo, o fogo guardado na madeira e a morte.",
+      "Os havaianos guardam Maui no Haleakalā, a casa do sol, e nas pedras do rio Wailuku."
+     ],
+     "afirma": [
+      "f10",
+      "f3",
+      "f2",
+      "f4",
+      "f5",
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "texto": [
+      "Na Nova Zelândia, a ponta sul da baía de Hawke é o anzol de Maui, que virou um cabo; o texto de Grey diz que ali, em Heretaunga, ainda se mostra o anzol. No Havaí, há o Haleakalā e, em Hilo, a pedra comprida do rio Wailuku que se chama canoa de Maui."
+     ],
+     "afirma": [
+      "f10",
+      "f3",
+      "f8"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-maui-hilo-wailuku"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "texto": [
+      "Herói, deus ou homem? Os polinésios dão a Maui crédito por muitos bens, mas não culto. Os estudiosos europeus o vestiram com todas as teorias: deus do Sol, deus do vulcão, irmão de Moisés e de Édipo. Katharine Luomala, em 1949, o pôs ao lado de Thor, Prometeu e Loki, e notou que cada contador das ilhas tem a sua versão."
+     ],
+     "afirma": [
+      "f7",
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "texto": [
+      "O Maui da Disney também foi discutido. Uma fantasia infantil com a pele tatuada dele foi tirada das lojas depois de queixas de que era ofensiva."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g15ec-maui-thor",
+      "c-v4-g01ec-prometeu-maui",
+      "c-v4-g18eb-trapaceiro-maui"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Maui nasce antes do tempo, à beira do mar. A mãe, Taranga, corta um tufo do próprio cabelo, enrola nele o bebê e o joga na espuma das ondas. As algas o envolvem e o formam, os ventos o levam à praia, as águas-vivas o cobrem. Moscas e pássaros já vêm comê-lo quando o antepassado Tama-nui-ki-te-Rangi o acha, o leva para casa e o pendura no teto, perto do calor do fogo. Já crescido, Maui aparece na casa de dança onde a mãe contava os quatro filhos e diz: eu também sou seu filho. Ela o chama Maui-tikitiki-a-Taranga, Maui do coque de Taranga.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "texto maori publicado por George Grey em Polynesian Mythology (1855), capítulo 2, The Legend of Maui, na tradução inglesa dele, páginas 16 a 20",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Achando os dias curtos demais, Maui convence os irmãos a laçar o Sol. Eles trançam cordas de linho, e assim aprendem a fazer as cordas quadradas e as chatas. Andam de noite e se escondem de dia até o lugar de onde o Sol nasce, erguem muros de barro e armam o laço. Quando o Sol passa a cabeça e as patas, os irmãos puxam, e Maui o surra com a queixada encantada da antepassada Muri-ranga-whenua. O Sol grita o seu segundo nome, Tama-nui-te-rā, e, ferido, passa a andar devagar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "texto maori publicado por George Grey em Polynesian Mythology (1855), capítulo 2, The Legend of Maui, na tradução inglesa dele, páginas 33 a 38",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Escondido no fundo da canoa dos irmãos, Maui vai pescar com eles e os leva para alto-mar. Os irmãos negam isca; ele dá um soco no próprio nariz e passa o sangue no anzol, que tem a ponta feita da queixada da antepassada. O anzol desce até a porta de uma casa no fundo do mar, e Maui puxa cantando a reza que deixa leve o que é pesado. Sobe o peixe de Maui, um pedaço da Terra. Ele vai buscar um sacerdote para oferecer parte aos deuses e pede que ninguém corte o peixe. Os irmãos cortam e comem; o peixe se debate, e por isso a ilha tem montanhas e vales. O texto diz que em Heretaunga ainda se mostra o anzol de Maui, que virou um cabo na ponta sul da baía de Hawke.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "texto maori publicado por George Grey em Polynesian Mythology (1855), capítulo 2, The Legend of Maui, na tradução inglesa dele, páginas 38 a 45",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Maui apaga todos os fogos da aldeia e vai pedir fogo à antepassada Mahuika. Ela arranca uma unha, e da unha sai o fogo. Ele o apaga e volta para pedir mais, até ela tirar todas as unhas das mãos e dos pés, menos uma. Furiosa, ela joga a última no chão, e tudo pega fogo. Maui vira águia e quase morre; chama os antepassados, e a chuva mandada por Tāwhiri-mātea apaga o incêndio. Mahuika salva algumas fagulhas dentro de árvores como o kaikōmako, e por isso se tira fogo da madeira delas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "texto maori publicado por George Grey em Polynesian Mythology (1855), capítulo 2, The Legend of Maui, na tradução inglesa dele, páginas 45 a 50",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No batismo de Maui, o pai pulou, com pressa, parte das rezas que o tornariam sagrado, e sabe que os deuses vão castigar o erro com a morte do filho. Maui vai até Hine-nui-te-pō, a grande mulher da noite, para que os homens não morram mais. Leva passarinhos e pede que não riam enquanto ele entra no corpo dela, que dorme. Quando ele já está dentro, o tīwakawaka, o rabo-de-leque, não aguenta e ri. Ela acorda e o mata. Por isso, diz o texto, a morte tem poder sobre os homens.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "texto maori publicado por George Grey em Polynesian Mythology (1855), capítulo 2, The Legend of Maui, na tradução inglesa dele, páginas 32 e 54 a 58",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Segundo Katharine Luomala, Cook foi o primeiro europeu a escrever sobre Maui. Em junho de 1769, no Taiti, ele viu os taitianos carregarem uma figura de cestaria de mais de dois metros, coberta de penas, com várias cabeças, e anotou que ela não era cultuada: servia como um boneco de teatro. Tupaia, o intérprete, disse que era Maui e contou muitas histórias dele, que Cook achou absurdas demais para anotar.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Maui é conhecido do Havaí à Nova Zelândia e de Mangareva a Yap, na Micronésia, e às Novas Hébridas: uma área de mais de 13 milhões de milhas quadradas, num esboço de E. H. Bryan citado por Luomala. Em Samoa, o herói não tinha o nome Maui, só o apelido Tikitiki-a-Taranga na forma da língua de lá. Os polinésios lhe dão crédito por muitos bens, mas não lhe dão culto, sacerdotes nem templos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "tradicao",
+   "texto": "Nas versões havaianas, Maui sobe o Haleakalā, a casa do sol, para laçar o Sol, porque a mãe, Hina, não conseguia secar o seu kapa, o pano de casca de árvore, num dia tão curto. E pesca as ilhas com o anzol Mānaiakalani, usando como isca a ave alae da mãe; a isca se rompe, e por isso as ilhas saíram do fundo em pedaços, e não como uma terra inteira. No rio Wailuku, em Hilo, os havaianos mostram uma pedra comprida que chamam de canoa de Maui.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "versões havaianas reunidas por W. D. Westervelt, Legends of Ma-ui (1910), capítulos 2 e 4",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "As histórias de Maui também se contam com barbante. Nos jogos de cama-de-gato, os artistas passam de uma figura a outra para mostrar Maui laçando o Sol, pescando a terra e enfrentando a deusa da morte, enquanto recitam os versos. Os maoris chamam essas figuras de maui, porque o herói teria feito a primeira.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "A Ilha do Norte da Nova Zelândia é conhecida como Te Ika-a-Maui, o peixe de Maui, porque ele a puxou do fundo do mar; e a ponta sul da baía de Hawke é conhecida como o anzol de Maui.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "Para Luomala, toda teoria europeia já tentou vestir Maui: deus do Sol, deus do vulcão, irmão de Moisés e de Édipo. Ela mesma o compara: pesca ilhas como Thor puxa a Serpente do Mundo, rouba o fogo para os homens como Prometeu, desafia os velhos deuses como Loki e, como Moisés, é posto nas águas quando bebê. Ela nota também que cada contador das ilhas tem a sua versão.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Katharine Luomala, Maui-of-a-thousand-tricks (1949), páginas 12 e 13",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "No filme Moana, da Disney (2016), Maui é um semideus que muda de forma, anda com um anzol mágico e tem tatuagens que se mexem, desenhadas à mão. Um grupo de consultores das ilhas, o Oceanic Story Trust, recusou um Maui careca, e ele foi redesenhado com cabelo comprido. Uma fantasia infantil com a pele tatuada de Maui foi tirada da loja da Disney depois de queixas de que era ofensiva.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as matérias de jornal que ela cita sobre os consultores e a fantasia não foram abertas.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-maui-c1",
+   "tipo": "pergunta",
+   "frente": "Com que isca Maui pescou a terra, na versão maori?",
+   "verso": "Com o próprio sangue: deu um soco no nariz e passou o sangue no anzol, que tinha a ponta feita da queixada da antepassada."
+  },
+  {
+   "id": "v-maui-c2",
+   "tipo": "pergunta",
+   "frente": "Por que o Sol anda devagar, segundo a história de Maui?",
+   "verso": "Porque Maui e os irmãos o laçaram, e Maui o surrou com a queixada encantada; ferido, ele passou a andar devagar."
+  },
+  {
+   "id": "v-maui-c3",
+   "tipo": "pergunta",
+   "frente": "Quem acorda Hine-nui-te-pō e faz Maui morrer?",
+   "verso": "O tīwakawaka, o rabo-de-leque, que não aguenta e ri."
+  },
+  {
+   "id": "v-maui-c4",
+   "tipo": "onde",
+   "frente": "Onde fica o anzol de Maui, segundo os maoris?",
+   "no": "maui"
+  },
+  {
+   "id": "v-maui-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g15ec-maui-tupaia"
+  },
+  {
+   "id": "v-maui-c6",
+   "tipo": "pergunta",
+   "frente": "Maui tinha templos e sacerdotes?",
+   "verso": "Não. Os polinésios lhe dão crédito pelo dia longo, pelo fogo e pela terra firme, mas não lhe dão culto."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-rangi-papa-grey",
+   "por_que": "O ciclo inteiro de Maui, na versão maori que Grey publicou."
+  },
+  {
+   "livro": "l-v4-maui-westervelt",
+   "por_que": "As versões havaianas, com o Haleakalā e o anzol Mānaiakalani."
+  },
+  {
+   "livro": "l-v4-maui-luomala",
+   "por_que": "Um estudo inteiro sobre quem contava Maui nas ilhas e o que os europeus fizeram dele."
+  },
+  {
+   "filme": "f-v4-navegacao-pelas-estrelas-moana",
+   "por_que": "O Maui da Disney, feito com consultores das ilhas; ficção livre, não a história antiga."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "de-onde-veio-o-mundo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um maori nem por um havaiano."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "George Grey, Polynesian Mythology (Londres, John Murray, 1855), capítulo 2, The Legend of Maui, páginas 16 a 58, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/polynesianmythol00grey",
+   "autor": "George Grey",
+   "ano": 1855,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Katharine Luomala, Maui-of-a-thousand-tricks: his Oceanic and European biographers (Honolulu, Bishop Museum, 1949), páginas 3 a 13 e 76 e 77, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.78688",
+   "autor": "Katharine Luomala",
+   "ano": 1949,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "W. D. Westervelt, Legends of Ma-ui, a demi god of Polynesia, and of his mother Hina (Honolulu, 1910), capítulos 2 e 4, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/32601",
+   "autor": "W. D. Westervelt",
+   "ano": 1910,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Edward Tregear, The Maori-Polynesian Comparative Dictionary (Wellington, 1891), verbetes Ika-a-Maui e Maui, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/cu31924026916480",
+   "autor": "Edward Tregear",
+   "ano": 1891,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Moana (2016 film)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Moana_(2016_film)",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "O Commons recusou baixar imagens nesta sessão (política de robôs que pede contato no User-Agent); a ilustração de Wilhelm Dittmer (Te Tohunga, 1907) ficou de fora e a imagem veio do Met."
+}

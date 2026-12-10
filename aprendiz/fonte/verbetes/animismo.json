@@ -1,0 +1,558 @@
+{
+ "v": 1,
+ "no": "animismo",
+ "lote": "g10ee",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Animism",
+  "Animisme",
+  "Animismus",
+  "novo animismo",
+  "new animism"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Algumas pedras",
+     "texto": [
+      "Uma pedra pode ser alguém? Na língua ojíbua, a palavra pedra é do gênero dos seres vivos. O antropólogo Irving Hallowell perguntou a um velho ojíbua se todas as pedras em volta eram vivas. O velho pensou muito e respondeu: não, mas algumas são.",
+      "Em 1871, o inglês Edward Tylor deu nome a esse jeito de ver: animismo, a crença em almas e espíritos. A pergunta não ficou nos livros. Em 2017, uma lei da Nova Zelândia reconheceu um rio como pessoa."
+     ],
+     "afirma": [
+      "f2",
+      "f6",
+      "f11"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-animismo-bolsa"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Bichos, pedras, trovões e rios podem ser gente?",
+      "linhas": [
+       {
+        "povo": "Innu (montagnais), no Quebec",
+        "afirma": "f1",
+        "parecido": "o bicho tem alma e sabe o que se faz com ele",
+        "diferente": "cada espécie tem um irmão mais velho, dono da caça",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Ojíbuas (anishinaabe)",
+        "afirma": "f2",
+        "parecido": "pedras e trovões podem ser gente",
+        "diferente": "nem toda pedra é viva: só algumas",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Inuítes iglulik",
+        "afirma": "f3",
+        "parecido": "os bichos caçados têm alma como a nossa",
+        "diferente": "a alma do bicho pode se vingar: viver é um perigo",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g10ed-inuites-animismo"
+       },
+       {
+        "povo": "Povos do norte e o urso",
+        "afirma": "f4",
+        "no": "urso-sagrado-norte",
+        "parecido": "o urso é parente: avô, velho, ele",
+        "diferente": "o nome do urso não se diz",
+        "contato": "leitura",
+        "conexao": "c-v4-g10ee-animismo-urso"
+       },
+       {
+        "povo": "Povos indígenas das Américas, segundo Viveiros de Castro",
+        "afirma": "f5",
+        "no": "pensamento-indigena",
+        "parecido": "os bichos são gente",
+        "diferente": "cada um vê o mundo do seu corpo: o sangue da onça é cerveja",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g10ee-animismo-perspectivismo"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com cinco linhas, cada uma começando pelo que o povo diz: os innu e a alma do castor; os ojíbuas e as pedras, algumas vivas, e os Pássaros-Trovão; os inuítes iglulik e a comida feita de almas; os povos do norte que chamam o urso de avô; e povos indígenas das Américas para quem cada bicho se vê como gente. Para cada linha, o que é parecido, o que é diferente e se houve contato."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O castor que olha os ossos",
+     "texto": [
+      "Em 1634, os innu explicaram a um jesuíta por que não davam aos cães certos ossos de castor. A alma do castor, antes de partir, dá a volta na cabana de quem o matou e olha o que fazem com os ossos. Se forem para os cães, os outros castores ficam sabendo e fogem da armadilha. Cada espécie, diziam, tem um irmão mais velho enorme, e quem sonha com ele tem boa caça.",
+      "O padre riu. Os castores não sabem o que se faz com os ossos, disse ele. A resposta veio rápida: tu não sabes pegar castores e queres falar disso."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os Pássaros-Trovão",
+     "texto": [
+      "Para os ojíbuas que Hallowell ouviu, o trovão é gente: são os Pássaros-Trovão. Numa história deles, o caçula de dez irmãos casa com uma moça misteriosa que é, na verdade, uma Pássaro-Trovão. Vai atrás dela até a terra do alto e caça, com os cunhados, as cobras gigantes que eles perseguem quando troveja.",
+      "No fim, volta com as nove irmãs da mulher, que casam com os nove irmãos dele. O sogro promete poupar a gente da terra, porque agora são parentes."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A comida feita de almas",
+     "texto": [
+      "No Ártico da América do Norte, nos anos 1920, o xamã iglulik Aua disse a Knud Rasmussen que o seu povo teme o espírito do tempo, a grande mulher do fundo do mar, dona dos bichos do mar, e as almas dos bichos que se matam. O irmão dele, Ivaluardjuk, explicou o maior perigo de todos."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "O maior perigo da vida é que a comida das pessoas é feita só de almas.",
+     "obra": "Intellectual Culture of the Iglulik Eskimos",
+     "onde": "página 56",
+     "autor": "Ivaluardjuk, em fala anotada por Knud Rasmussen",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa de W. Worster",
+     "fonte": "a3"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O avô urso",
+     "texto": [
+      "No norte da América e da Ásia, muitos povos não chamam o urso pelo nome. Os iacutos acham pecado dizê-lo e o chamam de avô. Os tungues dizem velho e avô, por respeito. Os montagnais-naskapi, diante da toca, pedem: sai, avô, o sol já está quente. Os penobscot dizem que o urso é o avô de todos os bichos."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O que a onça vê",
+     "texto": [
+      "Para vários povos indígenas das Américas, conta o antropólogo Eduardo Viveiros de Castro, os bichos se veem como gente. A onça vê como cerveja o sangue que bebe, e o urubu vê os vermes como peixe assado. Pelos e penas são roupa, garras e bicos são enfeite."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Par a par",
+     "texto": [
+      "Innu e ojíbuas são povos algonquinos, e Hallowell os põe entre os que mais se parecem com os povos da Eurásia no trato com o urso. Ele achou provável uma raiz comum, mas era uma inclinação, não uma prova.",
+      "Os povos das Américas vieram da Eurásia: um estudo de 2018 põe a entrada no continente por volta de 15 mil anos atrás e acha as linhagens mais próximas na Ásia Central e no sul da Sibéria. Uma herança muito antiga é possível, mas nenhum documento mostra que esse jeito de ver veio junto. Entre a Amazônia e o Ártico, e entre todos eles e os maoris, não há contato provado. O próprio Tylor dizia que crenças parecidas em povos distantes raramente provam contato."
+     ],
+     "afirma": [
+      "f8",
+      "f7",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g10ee-animismo-urso",
+      "c-v4-g10ed-inuites-animismo",
+      "c-v4-g09ee-xinto-animismo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Veio de um só lugar?",
+     "texto": [
+      "Difusão e herança: Hallowell achou que os costumes do urso, do nordeste da América ao norte da Europa, vinham de raízes comuns muito antigas, ligadas à caça da rena e do caribu. A genética mostra que os povos das Américas vieram da Eurásia.",
+      "A objeção é dele mesmo: sobre a origem última, escreveu, um palpite vale tanto quanto outro."
+     ],
+     "afirma": [
+      "f8",
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Vem da mente humana?",
+     "texto": [
+      "A mente: para Tylor, a ideia de alma nasceu de dois enigmas, a morte e os sonhos. Para Stewart Guthrie, ver gente em tudo é uma aposta da mente que em geral compensa: melhor tomar uma pedra por um urso do que um urso por uma pedra. Justin Barrett chamou isso de detector de agentes hiperativo.",
+      "As objeções: Tylor punha esses povos \"muito baixo na escala da humanidade\", e Nurit Bird-David critica a linha de Guthrie por tratar o animismo como um engano. Hallowell, para o urso, achou que a aparência humana do bicho não basta para explicar os ritos."
+     ],
+     "afirma": [
+      "f6",
+      "f9",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Acaso?",
+     "texto": [
+      "E se for só acaso? Tylor não achava. Essas crenças, dizia ele, não são arbitrárias: respondem ao que os sentidos de qualquer pessoa mostram, a morte e o sonho. Não seria coincidência, e sim a mesma resposta aos mesmos enigmas."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Ou é outro jeito de conhecer?",
+     "texto": [
+      "Uma última linha muda a pergunta. Hallowell falou de um mundo de pessoas, das quais só algumas são humanas. Para Nurit Bird-David, é um jeito de conhecer: a árvore vira pessoa quando e porque se convive com ela. Philippe Descola diz que o animista vê o mesmo interior em corpos diferentes, e que o moderno vê o contrário, a mesma matéria com interiores diferentes.",
+      "A objeção, de Guthrie: assim a imaginação de cada lugar vira juiz do que existe."
+     ],
+     "afirma": [
+      "f10",
+      "f12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Uma palavra de fora",
+     "texto": [
+      "Animismo é uma palavra de fora. Nasceu em 1871, num livro que punha os povos numa escada, do mais baixo ao mais alto. O próprio Hallowell, o da pergunta das pedras, disse que os ojíbuas não são animistas no sentido de dar alma, por dogma, a tudo: deixam uma porta aberta, e quem decide é a experiência.",
+      "Há ainda dois cuidados. O retrato do indígena que protege a natureza por causa das crenças é romântico: a ligação é fraca. E a ideia de um povo ligado à sua terra também serviu a nacionalismos violentos, como o nazismo e o Japão imperial."
+     ],
+     "afirma": [
+      "f6",
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Os innu contaram ao jesuíta Paul Le Jeune que cada espécie de bicho tem um irmão mais velho, enorme, de onde vêm todos os outros: o do castor seria do tamanho de uma cabana. Quem sonha com o irmão mais velho dos castores caça castores. Não davam aos cães certos ossos de castor: antes de morrer de vez, a alma do castor dá a volta na cabana de quem o matou e olha o que fazem com os ossos; se forem para os cães, os outros castores ficam sabendo e se deixam pegar menos. Quando o padre riu e disse que os castores não sabem o que se faz com os ossos, responderam: tu não sabes pegar castores e queres falar disso.",
+   "fonte": "a1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os innu, que os franceses chamavam montagnais, nas falas anotadas pelo jesuíta Paul Le Jeune na Relação de 1634, escrita para combater o que anotava; tradução inglesa da edição de Thwaites",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Na língua ojíbua, a palavra pedra é do gênero dos seres animados. Hallowell perguntou a um velho se todas as pedras que eles viam em volta eram vivas. O velho pensou muito e respondeu: não, mas algumas são. Para os ojíbuas, o trovão é gente: são os Pássaros-Trovão. Numa história deles, o caçula de dez irmãos casa com uma moça que é, na verdade, uma Pássaro-Trovão. Vai atrás dela até a terra dos Pássaros-Trovão, caça com os cunhados as cobras gigantes que eles perseguem quando troveja e volta para casa com as nove irmãs da mulher, que casam com os nove irmãos dele. O sogro promete poupar a gente da terra, agora seus parentes.",
+   "fonte": "a2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os ojíbuas com quem A. Irving Hallowell conviveu, em Ojibwa Ontology (1960)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Aua, xamã iglulik, disse a Knud Rasmussen: nós tememos o espírito do tempo; tememos Takanakapsaluk, a grande mulher do fundo do mar, que manda em todos os bichos do mar; tememos as almas dos mortos e dos bichos que matamos; não explicamos nada, não cremos em nada, mas temos as nossas regras. O irmão dele, Ivaluardjuk, completou: o maior perigo da vida é que a comida das pessoas é feita só de almas. Todos os bichos que se matam para comer e vestir têm almas como as nossas, que não morrem com o corpo e precisam ser apaziguadas, para não se vingarem.",
+   "fonte": "a3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os inuítes iglulik Aua e Ivaluardjuk, em falas anotadas por Knud Rasmussen entre 1921 e 1924 e publicadas em 1929, na tradução inglesa de W. Worster",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No norte da América e da Ásia, muitos povos evitam chamar o urso pelo nome. Os iacutos acham pecado dizer o nome dele e o chamam de avô; os tungues o chamam de velho e de avô, em sinal de respeito; os iucaguires dizem avô, velho ou só ele. Entre os montagnais-naskapi, o urso na toca é chamado de avô ou de avó, conforme o sexo, e os caçadores pedem: sai, avô, o sol já está quente. Os penobscot explicaram que o urso é o avô de todos os bichos.",
+   "fonte": "a4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "iacutos, tungues, iucaguires, montagnais-naskapi e penobscot, nos relatos de viajantes e etnógrafos reunidos por A. Irving Hallowell (1926)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Entre vários povos indígenas das Américas, os bichos se veem como gente e veem os humanos como bichos. A onça vê como cerveja o sangue que bebe; o urubu vê os vermes como peixe assado. Pelos, penas, garras e bicos são, para eles, roupa e enfeite, e eles têm uma vida social organizada como a dos humanos.",
+   "fonte": "a5",
+   "certeza": "media",
+   "ressalva": "O artigo de Eduardo Viveiros de Castro (1998) não foi aberto, porque o SciELO pede verificação de navegador; vem do resumo da Internet Encyclopedia of Philosophy, que não nomeia os povos.",
+   "de_quem": "povos indígenas das Américas, segundo Eduardo Viveiros de Castro (1998), no resumo de Tiddy Smith na Internet Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Em 1871, Edward Tylor propôs como definição mínima de religião a crença em seres espirituais e deu a essa doutrina o nome de animismo. Para ele, homens de uma cultura ainda baixa ficaram impressionados com dois problemas: o que faz a diferença entre um corpo vivo e um morto, e o que são as figuras humanas que aparecem nos sonhos. Juntando os dois, chegaram à ideia de uma alma, uma imagem fina como vapor ou sombra, que pode sair do corpo e entrar em outros homens, em bichos e até em coisas. Tylor via o animismo em povos que ele punha \"muito baixo na escala da humanidade\", e dizia que ele chega, mudado, até a cultura moderna. Dizia também que essas crenças não são arbitrárias e que a semelhança entre povos distantes raramente prova contato: são respostas ao que os sentidos mostram.",
+   "fonte": "a6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Edward B. Tylor, Primitive Culture (1871), volume 1, capítulo 11",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Um estudo de 2018 sobre o cromossomo Y, de Lan-Hai Wei e colegas, põe a entrada dos humanos nas Américas por volta de 15 mil anos atrás, depois da última grande glaciação, e acha na Ásia Central e no sul da Sibéria as linhagens masculinas mais próximas das que fundaram as linhagens dos povos indígenas das Américas.",
+   "fonte": "a7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Hallowell comparou, em 1926, os costumes do urso do nordeste da América ao norte da Europa. Escreveu que animismo serve para descrever uma atitude diante dos bichos, mas não explica por que um bicho em particular é venerado. Viu que o urso parece gente (fica de pé, deixa pegadas como as nossas, geme quando ferido), mas achou que isso não basta, porque o respeito ao urso e os ritos não aparecem juntos nem do mesmo jeito em toda parte. Notou que os algonquinos do norte e do nordeste da América, como os montagnais-naskapi e os ojíbuas, têm todos os traços do complexo do urso e se parecem mais com os povos da Eurásia. A inclinação dele era a de raízes históricas comuns, muito antigas, ligadas à caça da rena e do caribu. Sobre a origem última, escreveu, um palpite vale tanto quanto outro.",
+   "fonte": "a4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A. Irving Hallowell, Bear Ceremonialism in the Northern Hemisphere (1926)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "Para o antropólogo Stewart Guthrie, ver gente e intenção no que não tem é o erro de uma estratégia que em geral dá certo: é melhor um caminhante tomar uma pedra por um urso do que um urso por uma pedra. Se erra, perde pouco; se acerta, ganha muito. Justin Barrett chamou essa tendência de detector de agentes hiperativo, uma peça da mente que já nasce com a gente. A crítica a essa linha, feita por Nurit Bird-David em 1999, é que ela trata o jeito de ver dos animistas como um engano.",
+   "fonte": "a5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Stewart Guthrie, Justin Barrett e Nurit Bird-David, no resumo de Tiddy Smith na Internet Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "Outra linha não pergunta de onde vem o erro, mas como se vive. Hallowell falou de um mundo de pessoas, das quais só algumas são humanas. Graham Harvey resumiu: o mundo está cheio de pessoas, só algumas humanas, e a vida é sempre vivida em relação com os outros. Para Nurit Bird-David, é um jeito de conhecer: ninguém supõe primeiro que uma árvore é pessoa para depois conviver com ela; ela vira pessoa quando e porque se convive com ela. Philippe Descola põe o animismo entre quatro jeitos de repartir o mundo: para o animista, humanos e não humanos têm o mesmo tipo de interior e corpos diferentes; para o naturalista moderno, é o contrário, corpos da mesma matéria e interiores diferentes.",
+   "fonte": "a5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A. Irving Hallowell, Graham Harvey, Nurit Bird-David e Philippe Descola, no resumo de Tiddy Smith na Internet Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Na Nova Zelândia, a lei deu personalidade jurídica a uma cadeia de montanhas, Te Urewera, em 2014, e a um rio, o Whanganui, com a lei Te Awa Tupua, em 2017, de acordo com os compromissos animistas tradicionais dos maoris do lugar.",
+   "fonte": "a5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "A palavra animismo ajuda ou atrapalha? Quem estuda não concorda.",
+   "fonte": "a5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A. Irving Hallowell, Stewart Guthrie e os críticos resumidos na Internet Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-09",
+   "lados": [
+    {
+     "texto": "Hallowell, o mesmo da pergunta das pedras, concluiu que os ojíbuas não são animistas no sentido de atribuir, por dogma, almas vivas a coisas sem vida: eles deixam aberta uma porta que o nosso jeito de pensar mantém fechada, e quem decide é a experiência.",
+     "de_quem": "A. Irving Hallowell, Ojibwa Ontology (1960)",
+     "fonte": "a2"
+    },
+    {
+     "texto": "Para Guthrie, tratar o animismo como um jeito de ver tão válido quanto o da ciência faz da imaginação local o juiz do que existe e abandona o compromisso da ciência com o real.",
+     "de_quem": "Stewart Guthrie (2000), no resumo da Internet Encyclopedia of Philosophy",
+     "fonte": "a5"
+    },
+    {
+     "texto": "Outros criticam o retrato romântico do indígena que protege a natureza por causa das suas crenças: a ligação entre crença animista e cuidado com o ambiente é fraca, e uma tradição que vê o fogo como sujeito e o campo como objeto não se preocupa quando um queima o outro. E a ligação entre um povo e a terra dos antepassados também serviu a nacionalismos, como o neopaganismo alemão a serviço do espaço vital nazista e o xintoísmo de Estado no Japão imperial.",
+     "de_quem": "críticos resumidos por Tiddy Smith na Internet Encyclopedia of Philosophy",
+     "fonte": "a5"
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-animismo-c1",
+   "tipo": "pergunta",
+   "frente": "O que o velho ojíbua respondeu quando Hallowell perguntou se todas as pedras eram vivas?",
+   "verso": "Pensou muito e disse: não, mas algumas são."
+  },
+  {
+   "id": "v-animismo-c2",
+   "tipo": "pergunta",
+   "frente": "Por que os innu não davam aos cães certos ossos de castor, segundo o jesuíta Le Jeune, em 1634?",
+   "verso": "Porque a alma do castor olha o que se faz com os ossos; se forem para os cães, os outros castores ficam sabendo e se deixam pegar menos."
+  },
+  {
+   "id": "v-animismo-c3",
+   "tipo": "pergunta",
+   "frente": "O que Ivaluardjuk disse a Knud Rasmussen sobre a comida?",
+   "verso": "Que o maior perigo da vida é que a comida das pessoas é feita só de almas."
+  },
+  {
+   "id": "v-animismo-c4",
+   "tipo": "pergunta",
+   "frente": "Como Tylor explicou, em 1871, a origem da ideia de alma?",
+   "verso": "Por dois enigmas: a diferença entre um corpo vivo e um morto, e as figuras humanas que aparecem nos sonhos."
+  },
+  {
+   "id": "v-animismo-c5",
+   "tipo": "pergunta",
+   "frente": "Por que, para Stewart Guthrie, é melhor tomar uma pedra por um urso?",
+   "verso": "Porque o erro custa pouco e o acerto vale muito. Ver gente em tudo seria uma aposta da mente que em geral compensa."
+  },
+  {
+   "id": "v-animismo-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10ee-animismo-tylor"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Tiddy Smith, Animism, Internet Encyclopedia of Philosophy",
+    "url": "https://iep.utm.edu/animism/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Um panorama das teorias, de Tylor ao novo animismo, com as críticas de cada uma."
+  },
+  {
+   "site": {
+    "titulo": "The Jesuit Relations and Allied Documents, volume 6 (1633 e 1634), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/51262",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O inverno do jesuíta Le Jeune com os innu: as almas dos bichos e as respostas que ele não esperava."
+  },
+  {
+   "site": {
+    "titulo": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929), no Internet Archive",
+    "url": "https://archive.org/details/intellectualcult00rasm_1",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "As falas de Aua e de Ivaluardjuk, nas páginas 55 e 56."
+  },
+  {
+   "site": {
+    "titulo": "A. Irving Hallowell, Ojibwa Ontology, Behavior, and World View (1960), no Internet Archive",
+    "url": "https://archive.org/details/dli.ernet.75533",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O ensaio da pergunta das pedras e dos Pássaros-Trovão, no livro em homenagem a Paul Radin."
+  },
+  {
+   "livro": "l-v4-animismo-queda-do-ceu",
+   "por_que": "A voz de dentro: um xamã yanomami conta o mundo da floresta e o encontro com os brancos."
+  },
+  {
+   "filme": "f-v4-animismo-dersu",
+   "por_que": "Um caçador da taiga e um explorador russo: para ver como o filme mostra quem trata a floresta como gente."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém dos povos citados: innu, ojíbua, inuíte, maori ou de um povo indígena da Amazônia."
+ },
+ "fontes": [
+  {
+   "id": "a1",
+   "titulo": "Paul Le Jeune, Relação do que aconteceu na Nova França em 1634, capítulo 4, em The Jesuit Relations and Allied Documents, volume 6, edição bilíngue de R. G. Thwaites (1897), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/51262",
+   "autor": "Paul Le Jeune",
+   "ano": 1634,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "a2",
+   "titulo": "A. Irving Hallowell, Ojibwa Ontology, Behavior, and World View, em Stanley Diamond (org.), Culture in History: Essays in Honor of Paul Radin (Nova York, Columbia University Press, 1960), páginas 19 a 52, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/dli.ernet.75533",
+   "autor": "A. Irving Hallowell",
+   "ano": 1960,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "a3",
+   "titulo": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos, Relatório da Quinta Expedição Thule, volume 7, número 1 (Copenhague, 1929), tradução inglesa de W. Worster, páginas 55 e 56, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/intellectualcult00rasm_1",
+   "autor": "Knud Rasmussen",
+   "ano": 1929,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "a4",
+   "titulo": "A. Irving Hallowell, Bear Ceremonialism in the Northern Hemisphere, American Anthropologist, nova série, volume 28 (1926), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/IA41547301_0065",
+   "autor": "A. Irving Hallowell",
+   "ano": 1926,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "a5",
+   "titulo": "Tiddy Smith, Animism, Internet Encyclopedia of Philosophy",
+   "tipo": "secundaria",
+   "url": "https://iep.utm.edu/animism/",
+   "autor": "Tiddy Smith",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "a6",
+   "titulo": "Edward B. Tylor, Primitive Culture, volume 1 (Londres, John Murray, 1871), capítulo 11, Animism, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/primitiveculture01tylo",
+   "autor": "Edward B. Tylor",
+   "ano": 1871,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "a7",
+   "titulo": "Lan-Hai Wei e outros, Paternal origin of Paleo-Indians in Siberia: insights from Y-chromosome sequences, European Journal of Human Genetics 26 (2018), páginas 1687 e seguintes, no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6189043/",
+   "autor": "Lan-Hai Wei e outros",
+   "ano": 2018,
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Molde convergência (tipo tema): animismo é uma palavra de fora que junta muitos povos; a forma de linha por povo, contato, explicações e objeção diz isso melhor que o molde de cosmovisão. Rituais restritos (a Midewiwin dos ojíbuas, que Hallowell cita) ficaram de fora de propósito."
+}

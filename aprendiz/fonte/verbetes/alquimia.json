@@ -1,0 +1,557 @@
+{
+ "v": 1,
+ "no": "alquimia",
+ "lote": "g04ea",
+ "molde": "cosmovisao",
+ "tamanho": "completo",
+ "fe_hoje": "refeita",
+ "nomes": [
+  "Alchemy",
+  "Alchimia",
+  "al-kīmiyā",
+  "Crisopeia",
+  "Arte hermética",
+  "Pedra filosofal",
+  "Chymistry"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A alquimia é a arte de purificar, amadurecer e aperfeiçoar a matéria. Os alquimistas buscavam transformar metais comuns em ouro e preparar um elixir que curasse tudo, e muitos ligavam essa obra ao aperfeiçoamento do corpo e da alma.",
+      "Ela aparece por escrito no Egito romano, em grego. Passou ao árabe, que lhe deu o nome, e ao latim. No século 17, Newton ainda a praticava, num tempo em que alquimia e química andavam misturadas."
+     ],
+     "afirma": [
+      "f5",
+      "f6",
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-ve",
+   "titulo": "Como vê o mundo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Um é o Todo",
+     "texto": [
+      "Os alquimistas gregos repetiam frases sobre a unidade de tudo. Uma delas, de um autor chamado Quimes, diz: Um é o Todo, e é por ele que o Todo nasceu; se o Todo não contivesse tudo, o Todo não teria nascido.",
+      "Outra é atribuída à profetisa hebreia, Maria: um vira dois, dois viram três, e por meio do terceiro o quarto completa a unidade."
+     ],
+     "afirma": [
+      "f4",
+      "f3"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Um é o Todo, e é por ele que o Todo nasceu.",
+     "obra": "Coleção dos antigos alquimistas gregos",
+     "onde": "segunda parte, a frase de Quimes",
+     "autor": "Quimes, citado num tratado grego",
+     "tradutor": "tradução do Aprendiz a partir da tradução francesa de Berthelot e Ruelle",
+     "fonte": "s1"
+    }
+   ]
+  },
+  {
+   "id": "deuses-e-seres",
+   "titulo": "Deuses e seres",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Hermes e os nomes antigos",
+     "texto": [
+      "A figura central da alquimia é Hermes Trismegisto, o três vezes grande, nome que vem do deus egípcio Thot e do grego Hermes.",
+      "Os textos mais antigos levam nomes emprestados ou de autores de quem quase nada se sabe, como Maria, a Judia, Agatodemon e um falso Demócrito. O primeiro autor de existência certa é Zósimo de Panópolis, por volta de 300. Ele dizia que a arte vinha do Egito dos faraós, onde era coisa dos sacerdotes."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "historias",
+   "titulo": "Histórias",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O sacerdote no altar de quinze degraus",
+     "texto": [
+      "Zósimo conta um sonho. Vê um sacrificador de pé no alto de um altar em forma de taça, com quinze degraus. Uma voz diz: desci os quinze degraus rumo à escuridão e subi rumo à luz; quem me sacrifica me renova, tirando de mim a natureza grossa do corpo.",
+      "O homem diz quem é: Íon, o sacerdote dos santuários. Alguém veio de manhã, cortou-o com uma espada, desmembrou-o segundo as regras da combinação e queimou carne e ossos no fogo. Foi assim, diz ele, que aprendeu a virar espírito pela transformação do corpo."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A água que ferve",
+     "texto": [
+      "Zósimo acorda, acha que entendeu e dorme de novo. Vê o mesmo altar, agora com água fervendo em cima e muita gente entrando nela. Um velho barbeiro explica: isto é a entrada, a saída e a mudança; quem quer a virtude entra aqui e vira espírito.",
+      "No fim aparece um homem de cobre, com uma tábua de chumbo na mão. O homem de cobre, diz o texto, mudou a cor da própria natureza e virou homem de prata; se quiseres, logo o terás como homem de ouro."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ritos-e-festas",
+   "titulo": "Ritos e festas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O laboratório de Maria",
+     "texto": [
+      "Os textos gregos citam muitas vezes uma mestra, Maria. Ela fala dos aparelhos, como a folha da kerotakis.",
+      "E ensina como os metais ganham cor: primeiro o cobre é tingido, e só então tinge os outros. Só Maria, diz o texto, proclama que uma única tintura serve para todos os metais."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A obra em cores",
+     "texto": [
+      "Os alquimistas descreviam a obra como uma sequência de cores. Num tratado grego, Agatodemon diz que o cobre é refinado, afinado e enegrecido, depois branqueado, e então vem um amarelo firme."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "passo-a-passo",
+     "args": {
+      "passos": [
+       {
+        "titulo": "Refinar",
+        "texto": "Primeiro, o cobre é refinado."
+       },
+       {
+        "titulo": "Enegrecer",
+        "texto": "Depois fica mais fino e escuro."
+       },
+       {
+        "titulo": "Branquear",
+        "texto": "Em seguida, é branqueado."
+       },
+       {
+        "titulo": "Amarelar",
+        "texto": "Por fim, toma um amarelo firme."
+       }
+      ]
+     },
+     "descricao": "Quatro passos da obra, segundo Agatodemon, num tratado grego: refinar o cobre, afiná-lo e escurecê-lo, branqueá-lo e, por fim, chegar a um amarelo firme."
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-alquimia-bruegel-alquimista"
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Um livro queimado no gramado",
+     "texto": [
+      "Em 1850 saiu, sem nome de autor, um livro sobre o mistério hermético. Era de uma jovem, Mary Anne South, depois Atwood. Logo o resto da edição foi recolhido e queimado no gramado de uma casa em Gosport, e ela passou a comprar de volta, às vezes caro, os exemplares que apareciam. Para ela e o pai, o assunto era sagrado.",
+      "O livro só voltou em 1918. Na nova introdução, a alquimia aparece como uma ciência divina, que trabalha o que há de mental, psíquico e espiritual na pessoa e que só convém a quem estiver moralmente preparado. Desde o renascimento da alquimia na Inglaterra vitoriana, muitos ocultistas a leem antes de tudo como esse caminho de transformação de si."
+     ],
+     "afirma": [
+      "f8",
+      "f10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "A alquimia na psicologia e nos romances",
+     "texto": [
+      "Carl Gustav Jung leu a alquimia como um mapa do que acontece dentro da gente. Para ele, a pedra filosofal é uma realidade dentro de cada pessoa, e os símbolos dos alquimistas aparecem nos sonhos dos seus pacientes.",
+      "Em 1988, o brasileiro Paulo Coelho publicou O Alquimista, a história de um pastor andaluz que atravessa o norte da África atrás de um tesouro e encontra um alquimista no caminho. O livro está traduzido em mais de 65 línguas."
+     ],
+     "afirma": [
+      "f9",
+      "f12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontros",
+   "titulo": "Encontros com outras visões",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Do grego ao árabe e ao latim",
+     "texto": [
+      "A palavra alquimia vem do árabe al-kimiya, que vem do grego khemeia. A arte passou de Alexandria ao mundo islâmico e, de lá, à Europa.",
+      "Em 11 de fevereiro de 1144, o inglês Robert de Chester terminou de traduzir do árabe para o latim o Livro da composição da alquimia, um diálogo entre um príncipe árabe e o seu mestre, um monge. É tido como a primeira obra de alquimia vertida do árabe para o latim."
+     ],
+     "afirma": [
+      "f5",
+      "f6",
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A outra alquimia, a da China",
+     "texto": [
+      "A China e a Índia também tiveram as suas alquimias. A da China andava junto com o taoismo. Os estudiosos ainda discutem se essas três tradições têm uma origem comum ou se se influenciaram."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Newton no laboratório",
+     "texto": [
+      "Isaac Newton comprou aparelhos de química e tratados de alquimia em 1669. No começo da década de 1690, escreveu o seu principal tratado de alquimia, a Praxis, e não o publicou. Os historiadores chamam essa mistura de alquimia e química do século 17 de chymistry."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g05ec-hermetismo-alquimia",
+      "c-v4-g04ea-alquimia-newton",
+      "c-v4-g04ea-alquimia-china"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Caminho da alma ou química em código?",
+     "texto": [
+      "Para quem lê a alquimia por dentro, como a introdução de 1918 ao livro de Mary Anne Atwood, ela é uma ciência divina, que trabalha o que há de mental, psíquico e espiritual na pessoa. Jung leu os mesmos símbolos como imagens do que acontece dentro da gente.",
+      "Para historiadores da ciência como Lawrence Principe e William Newman, as palavras em código dos alquimistas são substâncias de verdade, e eles refazem as experiências descritas nos textos."
+     ],
+     "afirma": [
+      "f10",
+      "f9"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Zósimo conta que adormeceu e viu um sacrificador de pé no alto de um altar em forma de taça, com quinze degraus. Uma voz disse: desci os quinze degraus rumo à escuridão e subi rumo à luz; é o sacrificador que me renova, rejeitando a natureza espessa do corpo. O homem disse ser Íon, o sacerdote dos santuários: alguém viera de manhã, o cortara com uma espada, o desmembrara segundo as regras da combinação e queimara os ossos e a carne no fogo, e assim ele aprendera, pela transformação do corpo, a se tornar espírito. Num segundo sonho, Zósimo viu o mesmo altar com água fervendo e muita gente; um velho barbeiro lhe disse que aquilo era a entrada, a saída e a mudança, e que quem quer obter a virtude entra ali e vira espírito. Apareceu um homem de cobre com uma tábua de chumbo; o texto diz que ele mudou a cor da sua natureza e virou homem de prata, e que logo se poderia tê-lo como homem de ouro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Zósimo de Panópolis, Sobre a virtude, lição 1, na tradução francesa de M. Berthelot e C.-É. Ruelle (1888)",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Nos tratados gregos de alquimia, Maria é citada como autoridade: sobre a folha da kerotakis, sobre o cobre que primeiro é tingido e depois tinge, e como a única a proclamar que uma só tintura serve para todos os metais.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Uma compilação grega, a do chamado Filósofo Cristão, cita a profetisa hebreia, que o editor identifica como Maria: um vira dois, e dois viram três, e por meio do terceiro o quarto completa a unidade.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Um tratado grego cita Quimes: Um é o Todo, e por ele o Todo nasceu; Um é o Todo, e se o Todo não contivesse tudo, o Todo não teria nascido. O mesmo trecho cita Agatodemon: depois do refino do cobre, do seu afinamento e do seu enegrecimento, e depois do seu branqueamento, acontece um amarelecimento firme.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "A alquimia do Ocidente começa no Egito de língua grega, e os seus textos mais antigos são difíceis de situar porque levam nomes emprestados. Zósimo de Panópolis (c. 300) é o primeiro autor de existência certa; ele se apoiou em autores mais antigos, como Maria, a Judia, um falso Demócrito e Agatodemon, de quem quase nada se sabe, e dizia que a arte vinha do Egito dos faraós, onde era coisa dos sacerdotes. A figura central da mitologia da alquimia é Hermes Trismegisto, nome que vem do deus egípcio Thot e do grego Hermes. Os objetivos comuns eram transformar metais comuns em ouro, fazer um elixir da imortalidade e remédios para todas as doenças, e a grande obra era tida como o caminho para aperfeiçoar o corpo e a alma. A palavra vem do árabe al-kimiya, que vem do grego khemeia.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Alchemy); os estudos que ela resume não foram abertos. A origem nos templos dos faraós é o que Zósimo dizia; a mesma Wikipedia lembra que quase não há prova dela.",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "O Livro da composição da alquimia (Liber de compositione alchemiae), atribuído falsamente ao príncipe omíada Khalid ibn Yazid, é um diálogo entre ele e o seu mestre, o monge Morieno. É considerado a primeira tradução de uma obra árabe de alquimia para o latim, terminada em 11 de fevereiro de 1144 pelo inglês Robert de Chester.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a edição de Lee Stavenhagen e o artigo de Richard Lemay sobre o prefácio de Robert de Chester, que ela cita, não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Newton comprou aparelhos de química e tratados de alquimia em 1669, e as suas experiências duraram anos. No começo da década de 1690 escreveu o seu principal tratado de alquimia, a Praxis, que não publicou. O verbete chama de chymistry a mistura de alquimia e química do século 17.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "A Suggestive Inquiry into the Hermetic Mystery saiu anônima em 1850, escrita por Mary Anne South, depois Atwood. Menos de cem exemplares chegaram a bibliotecas ou a compradores; o resto da edição foi recolhido e queimado no gramado de Bury House, em Gosport, e depois ela comprou de volta, às vezes por um preço alto, os exemplares que apareciam. O livro voltou em 1918. A introdução dessa edição, de Walter Leslie Wilmshurst, diz que para ela e o pai o assunto era sagrado, chama a alquimia de ciência exata e divina, que trata do que há de mental, psíquico e espiritual na pessoa, e diz que ela só convém a pessoas moralmente preparadas.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "Em Psicologia e Alquimia, Jung defende que a pedra filosofal é uma realidade dentro de cada pessoa, e não um objeto de fora, e que os símbolos dos alquimistas aparecem nos sonhos dos seus pacientes; ele compara a grande obra ao processo que chama de individuação.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Psychology and Alchemy); o livro de Jung não foi aberto nesta pesquisa.",
+   "de_quem": "Carl Gustav Jung",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f10",
+   "tipo": "disputa",
+   "texto": "O que os textos dos alquimistas descrevem é discutido: um caminho espiritual, ou operações de laboratório escritas em código.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "O primeiro lado foi lido na edição de 1918, no Internet Archive. Os outros dois vêm da Wikipedia em inglês; os trabalhos de Principe, Newman e dos outros estudiosos não foram abertos. A nota de Berthelot que lia o sonho de Zósimo como química em linguagem mística, citada na pesquisa, não foi achada na edição aberta e saiu.",
+   "de_quem": "leitores esotéricos e historiadores da ciência",
+   "lados": [
+    {
+     "texto": "A introdução de 1918 ao livro de Mary Anne Atwood chama a alquimia de ciência divina, que trata do que há de mental, psíquico e espiritual na pessoa e só convém a quem estiver moralmente preparado.",
+     "de_quem": "Walter Leslie Wilmshurst, na introdução de 1918 ao livro de Mary Anne Atwood",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Desde o renascimento vitoriano da alquimia, ocultistas a releem como prática espiritual de transformação de si, e só de passagem, ou nada, como trabalho com substâncias.",
+     "de_quem": "os ocultistas desde a era vitoriana, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Historiadores da ciência como Lawrence Principe e William Newman leem as palavras em código dos alquimistas como substâncias de verdade e refizeram experiências que, dizem eles, os textos medievais e modernos descrevem.",
+     "de_quem": "Lawrence M. Principe e William R. Newman, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Há três grandes correntes de alquimia, ao que parece independentes no começo: a chinesa, ligada ao taoismo; a indiana; e a ocidental, que passou do Egito greco-romano ao mundo islâmico e à Europa. Ainda se discute se elas têm uma origem comum ou até que ponto se influenciaram.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Alchemy); os estudos que ela resume não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "O Alquimista, romance do brasileiro Paulo Coelho publicado em 1988, conta a viagem de Santiago, um pastor andaluz, pelo norte da África até as pirâmides do Egito, atrás de um tesouro com que sonhou; no caminho ele encontra um alquimista. O livro foi traduzido para mais de 65 línguas.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete The Alchemist (novel)); o número de línguas muda com o tempo e não foi conferido na editora.",
+   "de_quem": "",
+   "conferido_em": "2026-12-10"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-alquimia-c1",
+   "tipo": "pergunta",
+   "frente": "No sonho de Zósimo, o que o sacerdote Íon diz ter aprendido?",
+   "verso": "Que, pela transformação do corpo, aprendeu a se tornar espírito."
+  },
+  {
+   "id": "v-alquimia-c2",
+   "tipo": "pergunta",
+   "frente": "Que cores Agatodemon põe na obra, depois do refino do cobre?",
+   "verso": "Enegrecer, branquear e, por fim, um amarelo firme."
+  },
+  {
+   "id": "v-alquimia-c3",
+   "tipo": "pergunta",
+   "frente": "Qual é tida como a primeira obra de alquimia traduzida do árabe para o latim, e quando?",
+   "verso": "O Livro da composição da alquimia, traduzido por Robert de Chester e terminado em 11 de fevereiro de 1144."
+  },
+  {
+   "id": "v-alquimia-c4",
+   "tipo": "pergunta",
+   "frente": "Em que ano Newton comprou tratados de alquimia?",
+   "verso": "Em 1669. Na década de 1690 escreveu a Praxis, que não publicou."
+  },
+  {
+   "id": "v-alquimia-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g04ea-alquimia-jung"
+  },
+  {
+   "id": "v-alquimia-c6",
+   "tipo": "pergunta",
+   "frente": "Segundo Maria, citada nos textos gregos, o que acontece com o cobre?",
+   "verso": "Primeiro ele é tingido, e só então tinge os outros."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "M. Berthelot e C.-É. Ruelle, Collection des anciens alchimistes grecs, segunda parte (1888), no Internet Archive (em francês e grego)",
+    "url": "https://archive.org/details/berthelot_alchimistes_grecs_2_seconde_livraison_1888_french",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os textos de Zósimo, de Maria e dos outros alquimistas gregos, com a tradução francesa; o sonho do altar está na lição 1 de Sobre a virtude."
+  },
+  {
+   "site": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Isaac Newton (em inglês)",
+    "url": "https://plato.stanford.edu/entries/newton/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Mostra o Newton que publicou os Principia e o Newton que, em segredo, fazia alquimia."
+  },
+  {
+   "site": {
+    "titulo": "Mary Anne Atwood, A Suggestive Inquiry into the Hermetic Mystery, edição de 1918, no Internet Archive",
+    "url": "https://archive.org/details/suggestiveinquir1918atwo",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O livro que a autora quis queimar, com a história dele contada na introdução."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma historiadora da alquimia nem por quem pratica a alquimia espiritual hoje."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "M. Berthelot e C.-É. Ruelle, Collection des anciens alchimistes grecs, segunda parte, tradução francesa (Paris, 1888), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/berthelot_alchimistes_grecs_2_seconde_livraison_1888_french",
+   "autor": "M. Berthelot e C.-É. Ruelle",
+   "ano": 1888,
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s2",
+   "titulo": "M. Berthelot e C.-É. Ruelle, Collection des anciens alchimistes grecs, terceira parte, tradução francesa (Paris, 1888), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/berthelot_alchimistes_grecs_3_troisieme_livraison_1888_french",
+   "autor": "M. Berthelot e C.-É. Ruelle",
+   "ano": 1888,
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Alchemy",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Alchemy",
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Liber de compositione alchemiae",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Liber_de_compositione_alchemiae",
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s5",
+   "titulo": "George Smith, Isaac Newton, Stanford Encyclopedia of Philosophy",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/newton/",
+   "autor": "George Smith",
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s6",
+   "titulo": "Mary Anne Atwood, A Suggestive Inquiry into the Hermetic Mystery, com introdução de Walter Leslie Wilmshurst (Belfast, 1918), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/suggestiveinquir1918atwo",
+   "autor": "Mary Anne Atwood",
+   "ano": 1918,
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Psychology and Alchemy",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Psychology_and_Alchemy",
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete The Alchemist (novel)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/The_Alchemist_(novel)",
+   "visto_em": "2026-12-10"
+  },
+  {
+   "id": "s9",
+   "titulo": "The Met, ficha do objeto 26.72.29 (O Alquimista, a partir de Bruegel), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/366817",
+   "visto_em": "2026-12-10"
+  }
+ ],
+ "sobre": "Lote g04ea. Fé refeita: a alquimia como prática de laboratório acabou no século 18, e o caminho espiritual foi refeito a partir do século 19 (Atwood, 1850). Sem vozes: nenhum vídeo conferido nesta rodada. A imagem do Commons da Crisopeia de Cleópatra (o ouroboros) não baixou: o Commons respondeu 429. Conferência de 10/12/2026: a nota de Berthelot sobre o sonho de Zósimo como química mística não apareceu no texto aberto e saiu da disputa (entrou o lado de Wilmshurst, de 1918); os nomes Cleópatra e Moisés, que a Wikipedia não traz, saíram."
+}

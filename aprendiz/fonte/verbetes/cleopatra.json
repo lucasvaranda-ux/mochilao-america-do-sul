@@ -1,0 +1,599 @@
+{
+ "v": 1,
+ "no": "cleopatra",
+ "lote": "g05ec",
+ "molde": "pessoa",
+ "tamanho": "completo",
+ "nomes": [
+  "Kleopatra",
+  "Κλεοπάτρα",
+  "Cleopatra VII Philopator",
+  "Cleópatra VII Filopátor",
+  "Cleópatra do Egito",
+  "Nova Ísis"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Cleópatra VII foi rainha do Egito por 22 anos. Era de uma família de reis de origem macedônia que nem falava a língua do país, e ela falava essa e muitas outras. Aliou-se a Júlio César e depois a Marco Antônio. Quando Otaviano venceu, ela morreu em Alexandria, aos 39 anos."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "69 e 51 a.C.: nascer e reinar",
+     "texto": [
+      "Cleópatra morreu com 39 anos, depois de 22 como rainha, e a morte dela é datada de 30 a.C. Contando para trás, ela nasceu por volta de 69 a.C. e começou a reinar por volta de 51 a.C."
+     ],
+     "afirma": [
+      "f1",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "48 a.C.: dentro de um saco",
+     "texto": [
+      "O irmão rei e o eunuco Potino a tinham expulsado do país. Quando Júlio César chegou a Alexandria, ela entrou no palácio à noite, escondida num saco de roupa de cama que Apolodoro, o siciliano, carregou até ele. Começava a aliança com Roma."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "31 e 30 a.C.: Ácio e o fim",
+     "texto": [
+      "Em 2 de setembro de 31 a.C., a frota de Antônio e Cleópatra perdeu a batalha naval de Ácio. No ano seguinte, com Otaviano dentro de Alexandria, Cleópatra morreu."
+     ],
+     "afirma": [
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": -69,
+      "ate": -30,
+      "marcos": [
+       {
+        "ano": -69,
+        "titulo": "Nasce Cleópatra (c.)",
+        "afirma": "f1"
+       },
+       {
+        "ano": -51,
+        "titulo": "Começa a reinar (c.)",
+        "afirma": "f1"
+       },
+       {
+        "ano": -48,
+        "titulo": "Entra no palácio e encontra César",
+        "afirma": "f4"
+       },
+       {
+        "ano": -31,
+        "data": "2 de setembro",
+        "titulo": "Batalha naval de Ácio",
+        "afirma": "f8"
+       },
+       {
+        "ano": -30,
+        "titulo": "Morre em Alexandria",
+        "afirma": "f8"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 69 a 30 a.C., com cinco marcos: Cleópatra nasce por volta de 69 a.C.; começa a reinar por volta de 51 a.C.; em 48 a.C. entra no palácio e encontra César; em 2 de setembro de 31 a.C. perde a batalha de Ácio; em 30 a.C. morre em Alexandria."
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Uma rainha que falava a língua dos outros",
+     "texto": [
+      "Plutarco diz que a beleza dela não era incomparável. O que encantava era a conversa e a voz. Ela falava sem intérprete com etíopes, trogloditas, hebreus, árabes, sírios, medos e partos.",
+      "E aprendeu a língua do Egito, coisa que os reis da família antes dela nem tentaram. Alguns tinham esquecido até o dialeto da Macedônia."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A Nova Ísis",
+     "texto": [
+      "Em Alexandria, Antônio sentou Cleópatra num trono de ouro, num ginásio cheio de gente, e a declarou rainha do Egito, de Chipre, da Líbia e da Celessíria, junto com Cesarião, que se dizia filho de César.",
+      "Em público, ela vestia uma roupa sagrada de Ísis e era chamada de Nova Ísis."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-cleopatra-moeda"
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Júlio César",
+     "texto": [
+      "Com César, a aliança começou num palácio cercado. Ele mandou matar Potino e enfrentou uma guerra difícil em Alexandria. O fogo que usou contra a frota inimiga passou para os estaleiros e destruiu a grande biblioteca, conta Plutarco.",
+      "No fim, César deixou Cleópatra no trono, e ela teve dele um filho, que os alexandrinos chamavam Cesarião."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Marco Antônio, no rio Cidno",
+     "texto": [
+      "Marco Antônio a chamou à Cilícia para responder a acusações. Ela veio subindo o rio Cidno num barco de popa dourada, velas roxas e remos de prata, ao som de flautas. Ia deitada sob um toldo de ouro, enfeitada como Vênus.",
+      "Correu a notícia de que Vênus vinha festejar com Baco, para o bem da Ásia."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Otaviano",
+     "texto": [
+      "Em Roma, votou-se a guerra contra Cleópatra, e não contra Antônio. Otaviano dizia que Antônio estava drogado e que quem governava eram as criadas e os eunucos dela.",
+      "Em Ácio, as 60 naves de Cleópatra içaram as velas e fugiram no meio da batalha. Antônio largou os que lutavam por ele e foi atrás."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g05ec-cleopatra-cesar",
+      "c-v4-g05ec-cleopatra-augusto"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A morte que Roma contou",
+     "texto": [
+      "Plutarco conta que um homem do campo trouxe um cesto de figos. Cleópatra mandou uma carta a Otaviano pedindo para ser enterrada com Antônio e fechou as portas.",
+      "Os mensageiros a acharam morta num leito de ouro, vestida de rainha. A criada Iras morria aos pés dela. A outra, Charmion, ajeitava o diadema e disse que aquilo era digno da descendente de tantos reis."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "O poeta do vencedor",
+     "texto": [
+      "Em Roma, Horácio escreveu que era hora de beber e chamou Cleópatra de monstro fatal. Mas fechou o poema de outro jeito: ela buscou uma morte mais nobre, pegou as serpentes sem medo e não quis desfilar, sem coroa, no triunfo do vencedor."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "não era uma mulher humilde",
+     "obra": "Odes",
+     "onde": "livro 1, ode 37, verso 32 (non humilis mulier)",
+     "autor": "Horácio",
+     "tradutor": "tradução do Aprendiz a partir do latim",
+     "fonte": "s5"
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O barco de Shakespeare e o nariz de Pascal",
+     "texto": [
+      "Mais de 1.600 anos depois, Shakespeare tirou o barco do rio Cidno da tradução inglesa de Plutarco feita por Thomas North. Na peça, Enobarbo conta: o barco em que ela sentava, como um trono polido, ardia sobre a água; a popa era de ouro batido, roxas as velas.",
+      "E Pascal, no século 17, escreveu que, se o nariz de Cleópatra fosse mais curto, toda a face do mundo teria mudado."
+     ],
+     "afirma": [
+      "f11",
+      "f9"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-cleopatra-estatua"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Como ela morreu",
+     "texto": [
+      "Nem os antigos sabiam ao certo como ela morreu. Plutarco conta duas versões da áspide, a serpente: escondida entre os figos ou guardada num jarro. E uma terceira: veneno num pente oco. Mas, diz ele, a verdade ninguém sabe.",
+      "Cássio Dio também diz que ninguém sabe: acharam só leves marcas no braço dela."
+     ],
+     "afirma": [
+      "f1",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Como ela era",
+     "texto": [
+      "Também se discute como ela era. Plutarco diz que a beleza dela não era incomparável; Dio fala de uma beleza extraordinária.",
+      "Os Ptolomeus eram gregos da Macedônia, mas não se sabe quem foi a mãe de Cleópatra. Em 2023, uma série da Netflix pôs uma atriz negra no papel. O governo do Egito chamou isso de falsificação da história egípcia. Os produtores disseram que quiseram mostrar uma rainha de origem mista, pelas teorias sobre uma possível ascendência egípcia."
+     ],
+     "afirma": [
+      "f2",
+      "f4",
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Plutarco conta a morte de Cleópatra: um homem do campo trouxe um cesto de figos; depois da refeição, ela mandou a Otaviano uma tábua escrita pedindo para ser enterrada com Antônio e fechou as portas. Os mensageiros a acharam morta num leito de ouro, vestida de rainha. Iras morria aos pés dela, e Charmion, ajeitando o diadema, disse que aquilo era digno da descendente de tantos reis. Plutarco dá duas versões da áspide (escondida entre os figos, ou guardada num jarro) e uma de veneno num pente oco, e diz que a verdade ninguém sabe. Ela morreu com 39 anos, tinha sido rainha por 22 e dividira o poder com Antônio por mais de 14. Otaviano mandou enterrá-la com Antônio, e as estátuas dela ficaram de pé porque um amigo, Arquíbio, pagou dois mil talentos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Para Plutarco, a beleza de Cleópatra não era incomparável nem espantava quem a via; o que prendia era a conversa, o jeito e a doçura da voz. Ela falava sem intérprete com etíopes, trogloditas, hebreus, árabes, sírios, medos e partos, e com muitos outros povos, enquanto os reis do Egito antes dela nem tentaram aprender a língua do país, e alguns até esqueceram o dialeto da Macedônia.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Plutarco conta que o eunuco Potino, o homem mais forte da corte do rei menino, tinha expulsado Cleópatra do país. Quando César chegou a Alexandria, logo depois da morte de Pompeu, mandou buscá-la em segredo. Ela veio num barquinho, só com Apolodoro, o siciliano, e entrou no palácio deitada dentro de um saco de roupa de cama que ele amarrou e carregou até César. César a reconciliou com o irmão, mandou matar Potino e enfrentou uma guerra difícil na cidade; o fogo que usou contra a frota inimiga passou dos estaleiros e destruiu a grande biblioteca. No fim, deixou Cleópatra no trono, e ela teve dele um filho que os alexandrinos chamavam Cesarião.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Cássio Dio, no trecho que a edição de Foster data de 48 a.C., conta que Cleópatra primeiro defendeu a sua causa diante de César por meio de outros; depois pediu para falar ela mesma e, à noite, sem o irmão Ptolomeu saber, entrou no palácio. Dio a descreve como uma mulher de beleza extraordinária, no auge da juventude, com uma voz deliciosa.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Antônio chamou Cleópatra à Cilícia para responder a acusações. Ela subiu o rio Cidno num barco de popa dourada, velas roxas e remos de prata, que batiam no ritmo das flautas. Ia deitada sob um toldo bordado de ouro, enfeitada como Vênus numa pintura, com meninos vestidos de Amores abanando-a. Correu a notícia de que Vênus vinha festejar com Baco, para o bem da Ásia.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Em Alexandria, num ginásio cheio de gente, Antônio pôs dois tronos de ouro sobre um estrado de prata e declarou Cleópatra rainha do Egito, de Chipre, da Líbia e da Celessíria, junto com Cesarião, que se dizia filho de César. Os filhos que ela teve com Antônio foram proclamados reis de reis. Em público, Cleópatra vestia uma roupa sagrada de Ísis e era chamada de Nova Ísis.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Em Roma, votou-se a guerra contra Cleópatra, para tirar de Antônio o poder que ele tinha entregado a uma mulher; Otaviano dizia que Antônio estava drogado e que quem governava eram o eunuco Mardião, Potino, Iras e Charmion. Na batalha naval de Ácio, as 60 naves de Cleópatra içaram as velas e fugiram pelo meio da luta, e Antônio largou os que lutavam por ele e foi atrás dela.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Cássio Dio diz que a batalha naval de Ácio foi em 2 de setembro, e que dali começa a contagem dos anos em que Otaviano teve sozinho todo o poder; a edição de Foster data a batalha de 31 a.C. e a morte de Cleópatra de 30 a.C. Quando Otaviano chegou diante de Alexandria, ela se fechou no túmulo que construía no palácio; depois foi levada para o palácio, onde morreu. Sobre a morte, Dio diz que ninguém sabe ao certo como foi: acharam só leves marcas no braço dela. Uns falam de uma áspide trazida num jarro de água ou entre flores; outros, de um alfinete de cabelo com veneno.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Pascal escreveu: o nariz de Cleópatra, se fosse mais curto, toda a face do mundo teria mudado.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Na ode 1.37, Horácio celebra a vitória: agora é hora de beber (nunc est bibendum). Diz que a rainha ameaçava o Capitólio e chama Cleópatra de monstro fatal (fatale monstrum). Mas termina dizendo que ela buscou uma morte mais nobre, pegou sem medo as serpentes e não quis ser levada, sem coroa, no desfile do triunfo: não era uma mulher humilde (non humilis mulier).",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Na tradução inglesa de Plutarco feita por Thomas North, Cleópatra sobe o rio Cidno num barco de popa de ouro, velas roxas e remos de prata, deitada sob um pavilhão de tecido de ouro, vestida como a deusa Vênus. Skeat, que reuniu em 1875 os trechos de North usados por Shakespeare, diz que as peças Coriolano, Júlio César e Antônio e Cleópatra estão cheias de ecos desse livro. Em Antônio e Cleópatra, Enobarbo descreve: o barco em que ela sentava, como um trono polido, ardia sobre a água; a popa era de ouro batido, roxas as velas, e os remos eram de prata.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "Discute-se a aparência e a família de Cleópatra. Os Ptolomeus eram uma dinastia grega da Macedônia, mas a mãe de Cleópatra não é conhecida ao certo. Em 2023, a série documental Queen Cleopatra, da Netflix, pôs no papel uma atriz negra, Adele James, e o caso dividiu opiniões.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa. A nota do Ministério do Egito e as falas dos produtores não foram abertas no original.",
+   "de_quem": "o governo do Egito, os produtores da série e historiadores, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "O Ministério do Turismo e das Antiguidades do Egito chamou a série de falsificação da história egípcia e disse que Cleópatra tinha pele clara e traços helênicos.",
+     "de_quem": "Ministério do Turismo e das Antiguidades do Egito, segundo a Wikipedia em inglês",
+     "fonte": "s9"
+    },
+    {
+     "texto": "Os produtores disseram que a cor da pele não era o foco, e que quiseram mostrá-la de origem mista por causa das teorias sobre uma possível ascendência egípcia e do Egito multicultural.",
+     "de_quem": "os produtores da série, segundo a Wikipedia em inglês",
+     "fonte": "s9"
+    },
+    {
+     "texto": "Historiadores lembram que a família era grega da Macedônia, com algum sangue persa, e que a mãe de Cleópatra é incerta; Duane Roller especula que ela pode ter sido meio egípcia, de uma família de sacerdotes de Mênfis.",
+     "de_quem": "historiadores resumidos pela Wikipedia em inglês (Schiff, Roller e outros)",
+     "fonte": "s10"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-cleopatra-c1",
+   "tipo": "pergunta",
+   "frente": "Com que povos Cleópatra falava sem intérprete, segundo Plutarco?",
+   "verso": "Etíopes, trogloditas, hebreus, árabes, sírios, medos e partos. E aprendeu a língua do Egito, que os reis antes dela nem tentaram aprender."
+  },
+  {
+   "id": "v-cleopatra-c2",
+   "tipo": "pergunta",
+   "frente": "Como Cleópatra entrou no palácio para encontrar César, segundo Plutarco?",
+   "verso": "À noite, escondida num saco de roupa de cama que Apolodoro, o siciliano, carregou até ele."
+  },
+  {
+   "id": "v-cleopatra-c3",
+   "tipo": "pergunta",
+   "frente": "Contra quem Roma votou a guerra que acabou em Ácio?",
+   "verso": "Contra Cleópatra, e não contra Antônio.",
+   "img": "i-v4-cleopatra-moeda"
+  },
+  {
+   "id": "v-cleopatra-c4",
+   "tipo": "pergunta",
+   "frente": "Como Horácio termina a ode sobre a morte de Cleópatra?",
+   "verso": "Dizendo que ela buscou uma morte mais nobre e não quis desfilar no triunfo: não era uma mulher humilde (non humilis mulier)."
+  },
+  {
+   "id": "v-cleopatra-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g05ec-cleopatra-shakespeare"
+  },
+  {
+   "id": "v-cleopatra-c6",
+   "tipo": "onde",
+   "frente": "Em que cidade Cleópatra reinou e morreu?",
+   "no": "cleopatra"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Plutarco, Vida de Antônio, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Ant.+25",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A fonte de quase tudo o que se conta de Cleópatra: o rio Cidno (capítulo 26), as línguas (27), Ácio (66) e a morte (85 e 86)."
+  },
+  {
+   "site": {
+    "titulo": "Plutarco, Vida de César, capítulos 48 e 49, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Caes.+48",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O saco de roupa de cama, a guerra de Alexandria e o fogo na biblioteca."
+  },
+  {
+   "site": {
+    "titulo": "Horácio, Odes, livro 1, ode 37, em latim e em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0024:book=1:poem=37",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O poema que comemora a vitória e, no fim, admira a rainha vencida."
+  },
+  {
+   "site": {
+    "titulo": "William Shakespeare, Antony and Cleopatra, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1534",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O ato 2, cena 2: Enobarbo descreve o barco no rio Cidno, quase com as palavras de Plutarco."
+  },
+  {
+   "site": {
+    "titulo": "Blaise Pascal, Pensées, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/18269",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O pensamento 162, sobre o nariz de Cleópatra e o acaso na história."
+  },
+  {
+   "filme": "f-v4-cleopatra-1963",
+   "por_que": "A Cleópatra de Hollywood, que tirou o enredo de Plutarco, de Suetônio e de Apiano. Compare o barco e a morte com o que eles contam."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma historiadora do Egito ptolomaico."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Plutarco, Vida de Antônio, capítulos 25 a 27, 54, 60, 66, 85 e 86, tradução de Bernadotte Perrin (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Ant.+26",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Plutarco, Vida de César, capítulos 48 e 49, tradução de Bernadotte Perrin (1919), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Caes.+49",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "Cássio Dio, História Romana, livro 42, capítulos 34 e 35, em Dio's Rome, volume 2, tradução de Herbert Baldwin Foster (1905), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/11607",
+   "autor": "Cássio Dio",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Cássio Dio, História Romana, livro 51, capítulos 1 e 14, em Dio's Rome, volume 3, tradução de Herbert Baldwin Foster (1905), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10162",
+   "autor": "Cássio Dio",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Horácio, Odes, livro 1, ode 37, texto latino (Shorey e Laing, 1919) e tradução inglesa de John Conington (1882), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0024:book=1:poem=37",
+   "autor": "Horácio",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Walter W. Skeat (org.), Shakespeare's Plutarch: a selection from the lives in North's Plutarch which illustrate Shakespeare's plays (Londres, 1875), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/cu31924013155175",
+   "autor": "Walter W. Skeat",
+   "ano": 1875,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "William Shakespeare, Antony and Cleopatra, ato 2, cena 2, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1534",
+   "autor": "William Shakespeare",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Blaise Pascal, Pensées, pensamento 162, tradução de W. F. Trotter, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/18269",
+   "autor": "Blaise Pascal",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete African Queens (seção Queen Cleopatra)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/African_Queens",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s10",
+   "titulo": "Wikipedia em inglês, verbete Cleopatra (seção Ancestry)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Cleopatra",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Quase tudo vem de fontes antigas abertas no Perseus e no Gutenberg (Plutarco, Cássio Dio, Horácio). O papiro de 33 a.C. com a palavra ginesthoi, talvez escrita pela mão dela, ficou de fora por falta de vaga (só a Wikipedia o confirmava). A Britannica respondeu 403. As imagens são do Met e do Art Institute, em CC0; a API do Commons respondeu 429."
+}

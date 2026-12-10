@@ -1,0 +1,715 @@
+{
+ "v": 1,
+ "no": "exodo-moises",
+ "lote": "g06eb",
+ "molde": "historia",
+ "tamanho": "completo",
+ "fe_hoje": "viva",
+ "nomes": [
+  "Exodus",
+  "Shemot",
+  "Moshe",
+  "Moses",
+  "Musa",
+  "Dez Mandamentos",
+  "Saída do Egito"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Abrão deixa a sua terra por uma promessa. Mais tarde, os filhos de Israel são escravos no Egito, e Moisés, chamado do meio de uma sarça em chamas, os tira de lá. No monte Sinai, Deus lhes dá os mandamentos, e Moisés morre olhando de longe a terra prometida."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A promessa e as estrelas",
+     "texto": [
+      "O Senhor diz a Abrão: sai da tua terra e da casa do teu pai, para a terra que eu te mostrarei; farei de ti uma grande nação. Abrão parte de Harã com setenta e cinco anos, com Sarai, sua mulher.",
+      "Mais tarde, ainda sem filhos, Abrão ouve de Deus: olha para os céus e conta as estrelas, se as podes contar; assim será a tua descendência. Abrão crê."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O menino das águas",
+     "texto": [
+      "No Egito, um novo faraó põe os hebreus a fazer tijolos e manda lançar no rio todo menino que nascer. Uma mãe esconde o filho três meses, depois o põe numa arca de juncos, uma cesta untada de betume, na beira do rio.",
+      "A filha do faraó o encontra e o chama Moisés, porque o tirou das águas. Já homem, Moisés mata um egípcio que batia num hebreu e foge para Midiã."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A sarça que não se queima",
+     "texto": [
+      "Moisés cuida das ovelhas do sogro, no monte Horebe, quando vê uma sarça que arde e não se queima. Dali, Deus o chama: tira as sandálias, porque esta terra é santa.",
+      "Deus diz que viu a aflição do seu povo e manda Moisés ao faraó. Moisés pergunta o nome de quem o envia. A resposta, na tradução de Almeida, é: SEREI O QUE SEREI."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A noite e o mar",
+     "texto": [
+      "À meia-noite, morre todo primogênito do Egito. As casas de Israel, marcadas com o sangue de um cordeiro nos umbrais, comem com pão sem fermento e ervas amargas, de sandálias nos pés e cajado na mão, prontas para partir.",
+      "Diante do mar, Moisés estende a mão; um vento forte abre as águas, que ficam como muros, e o povo passa a pé enxuto. Os carros do faraó vêm atrás, e o mar volta sobre eles. Miriã pega o tamboril, e as mulheres dançam."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O monte e a terra vista de longe",
+     "texto": [
+      "No monte Sinai, entre trovões e fumaça, Deus fala: não terás outros deuses diante de mim; lembra-te do sábado; honra pai e mãe; não matarás; não furtarás.",
+      "No fim, no monte Nebo, Deus mostra a Moisés a terra inteira: tu a verás, mas não entrarás nela. Moisés morre ali, com cento e vinte anos, e ninguém sabe onde está a sua sepultura."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "A promessa e as estrelas"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O menino das águas"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A sarça que não se queima"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A noite e o mar"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O monte e a terra vista de longe",
+        "img": "i-v4-exodo-moises-tabuas"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem da Bíblia: Abrão deixa Harã e conta as estrelas; o menino posto numa cesta no rio e tirado das águas pela filha do faraó; Moisés diante da sarça que arde e não se queima; a noite da Páscoa e a passagem pelo mar; as palavras do Sinai e a morte de Moisés no monte Nebo, olhando a terra."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Abrão",
+        "outros_nomes": [
+         "Abraão",
+         "Ibrahim"
+        ],
+        "linha": "Deixa a sua terra por uma promessa de descendência tão grande quanto as estrelas.",
+        "no": "abraao",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Sarai",
+        "outros_nomes": [
+         "Sara"
+        ],
+        "linha": "Mulher de Abrão, que parte com ele de Harã.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "O faraó",
+        "linha": "Rei do Egito que não conhecera José e quer o povo hebreu trabalhando e sem filhos homens.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "A filha do faraó",
+        "linha": "Acha o menino no rio, tem pena dele e lhe dá o nome.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Moisés",
+        "outros_nomes": [
+         "Moshe",
+         "Musa"
+        ],
+        "linha": "Adotado pela filha do faraó, mata um egípcio que batia num hebreu e foge para Midiã.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Jetro",
+        "linha": "Sacerdote de Midiã e sogro de Moisés, de quem Moisés cuida do rebanho.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Arão",
+        "outros_nomes": [
+         "Aarão",
+         "Harun"
+        ],
+        "linha": "Irmão de Moisés, o levita que fala por ele.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Miriã",
+        "outros_nomes": [
+         "Miriam"
+        ],
+        "linha": "Profetisa, irmã de Arão, que canta e dança depois do mar.",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Os personagens da história, um por linha. Abrão (Abraão). Sarai (Sara). O faraó. A filha do faraó. Moisés. Jetro. Arão. Miriã."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "À mesa do Pessach",
+     "texto": [
+      "A história do Êxodo não é só lida: é contada à mesa, todo ano, na ceia do Pessach. Na Hagadá, o livro dessa ceia, quem conduz levanta o pão sem fermento e diz: este é o pão da aflição que nossos pais comeram no Egito; venha comer quem tem fome.",
+      "O mais novo pergunta: por que esta noite é diferente de todas as outras? E a resposta fala na primeira pessoa: foi pelo que o Senhor fez por mim, quando eu saí do Egito."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Este é o pão da aflição que nossos pais comeram na terra do Egito. Venha comer quem tem fome. Venha celebrar a Páscoa conosco quem passa necessidade.",
+     "obra": "The Union Haggadah",
+     "onde": "abertura da ceia",
+     "autor": "Central Conference of American Rabbis (1923)",
+     "tradutor": "tradução do Aprendiz a partir do inglês",
+     "fonte": "s2"
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "No Corão, Musa",
+     "texto": [
+      "O Corão conta Moisés com o nome de Musa. A mãe recebe a ordem de pô-lo numa arca e lançá-lo ao rio. Adulto, viajando com a família, ele vê um fogo no monte e ouve: ó Moisés, eu sou o teu Senhor; tira as sandálias, porque estás no vale santo de Tuwa."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Em Freud, um Moisés egípcio",
+     "texto": [
+      "Em 1939, Freud contou outro Moisés: um egípcio, seguidor do deus Aton, do faraó Akhenaton, que teria sido morto pelo próprio povo. É uma leitura dele, não da tradição nem da arqueologia."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-u03-principe-egito"
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06eb-exodo-freud",
+      "c-v4-g05ea-hammurabi-exodo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Desce, Moisés",
+     "texto": [
+      "Na vida de Harriet Tubman, contada em 1886, o Êxodo virou mapa de fuga. Tubman, que fugiu da escravidão e voltou muitas vezes para tirar outros, era chamada de Moisés do seu povo.",
+      "Para avisar os escondidos, cantava: desce, Moisés, à terra do Egito, e diz ao velho faraó: deixa o meu povo ir. A terra de onde fugiam era o Egito; o Canadá, a terra prometida."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06eb-exodo-spirituals"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "exodo-moises",
+       "spirituals",
+       "teologia-libertacao",
+       "freud"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa com o caminho do Êxodo: o monte Nebo, onde Moisés morre olhando a terra; os Estados Unidos dos spirituals; a América Latina da teologia da libertação; e a Viena de Freud."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Uma festa, uma fuga, uma teologia",
+     "texto": [
+      "Para os judeus, o Êxodo é a festa do Pessach, contada à mesa como memória de cada um. Para Harriet Tubman e os que fugiam com ela, era o caminho para a liberdade.",
+      "Na América Latina, os teólogos da libertação leram o Êxodo como o modelo de todo processo de libertação. No Brasil, o biblista Carlos Mesters dizia às comunidades de base, em 1981: Deus não abandona o seu povo; ele escuta os gritos do povo e ajuda o povo a libertar-se."
+     ],
+     "afirma": [
+      "f6",
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06eb-exodo-libertacao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "À mesa e no museu",
+     "texto": [
+      "À mesa de qualquer ceia de Pessach, onde a história é contada de novo.",
+      "No The Cloisters, em Nova York, está um Moisés de pedra com as tábuas da lei, feito em Noyon, na França, por volta de 1170."
+     ],
+     "afirma": [
+      "f6",
+      "f11"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-exodo-moises-tabuas"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Aconteceu?",
+     "texto": [
+      "Para quem celebra o Pessach, a saída do Egito é a memória do próprio povo. Fora da Bíblia, a menção mais antiga a Israel é uma estela do faraó Merneptah, que diz: Israel está arrasado, a sua semente não existe mais. Israel aparece ali numa lista de povos e cidades vencidos, junto com Ascalão e Gezer.",
+      "Os estudiosos de hoje, em sua maioria, não acham prova direta do Êxodo e veem os israelitas nascendo em Canaã. Há quem os traga de fora e quem os faça nascer de dentro, e a briga entre o texto e a arqueologia continua."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "O Senhor diz a Abrão: sai da tua terra, da tua parentela e da casa do teu pai, para a terra que eu te mostrarei; farei de ti uma grande nação. Abrão parte de Harã com setenta e cinco anos, levando Sarai, sua mulher, e Ló. Mais tarde, ainda sem filhos, ouve de Deus: olha para os céus e conta as estrelas, se as podes contar; assim será a tua descendência. Abrão crê, e isso lhe é contado como justiça.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 12.1 a 5 e 15.5 a 6, na tradução de João Ferreira de Almeida (edição de Lisboa, 1911)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Um novo rei do Egito, que não conhecera José, põe os filhos de Israel a construir as cidades de Pitom e Ramessés, com barro e tijolos, e manda lançar no rio todo menino que nascer. Uma mulher da casa de Levi esconde o filho três meses e depois o põe numa arca de juncos, untada de betume, entre os juncos da beira do rio, com a irmã dele vigiando de longe. A filha do faraó acha o menino, a irmã oferece uma ama hebreia, que é a própria mãe, e, quando o menino cresce, a princesa o adota e o chama Moisés, porque das águas o tirou. Já adulto, Moisés vê um egípcio ferir um hebreu, mata o egípcio, esconde-o na areia e, quando o faraó o procura para matá-lo, foge para Midiã.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Êxodo 1 e 2, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Moisés apascenta o rebanho de Jetro, seu sogro, sacerdote de Midiã, e chega ao Horebe, o monte de Deus. O anjo do Senhor aparece numa chama de fogo, no meio de uma sarça que arde e não se consome. Deus chama: Moisés, Moisés; ele responde: eis-me aqui. Tira as sandálias, diz Deus, porque o lugar em que estás é terra santa. Eu sou o Deus de teu pai, o Deus de Abraão, de Isaque e de Jacó. Moisés cobre o rosto. Deus diz que viu a aflição do seu povo no Egito e desceu para livrá-lo e levá-lo a uma terra que mana leite e mel. Quando Moisés pergunta o seu nome, Deus responde: SEREI O QUE SEREI. E, quando Moisés diz que não sabe falar, Deus lembra que Arão, o levita, seu irmão, falará por ele.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Êxodo 3 e 4.10 a 16, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Moisés anuncia que, à meia-noite, o Senhor passará pelo Egito e morrerá todo primogênito, do filho do faraó ao filho da serva que está atrás da mó. Cada casa de Israel toma um cordeiro sem defeito, põe o sangue dele nos umbrais e na verga da porta e o come assado, com pães ázimos e ervas amargas, com os lombos cingidos, as sandálias nos pés e o cajado na mão. Diante do mar, Moisés estende a mão, e um forte vento oriental, a noite inteira, faz do mar terra seca; as águas ficam como muro à direita e à esquerda, e os filhos de Israel passam. Os egípcios entram atrás, e as águas voltam sobre os cavalos e os carros. Miriã, a profetisa, irmã de Arão, toma o tamboril, e as mulheres saem atrás dela dançando: cantai ao Senhor, que lançou no mar o cavalo e o cavaleiro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Êxodo 11, 12, 14 e 15, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No monte Sinai há trovões e relâmpagos, e o monte fumega. Deus fala as palavras: eu sou o Senhor teu Deus, que te tirei da terra do Egito, da casa da servidão; não terás outros deuses diante de mim; lembra-te do dia do sábado; honra a teu pai e a tua mãe; não matarás; não furtarás. No fim, Moisés sobe ao monte Nebo, ao cume do Pisga, defronte de Jericó, e o Senhor lhe mostra toda a terra: tu a verás com os teus olhos, mas não passarás para lá. Moisés morre ali, na terra de Moabe, com cento e vinte anos, sem que os olhos se lhe escurecessem, e ninguém sabe até hoje onde está a sua sepultura. Nunca mais se levantou em Israel profeta como Moisés, a quem o Senhor conhecia cara a cara.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Êxodo 19 e 20 e Deuteronômio 34, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Na Hagadá da União, publicada pela Conferência Central dos Rabinos Americanos para a mesa do Pessach, quem conduz levanta os pães ázimos e diz: este é o pão da aflição que nossos pais comeram na terra do Egito; venha comer quem tem fome. O mais novo da mesa pergunta por que esta noite é diferente de todas as outras. Ao filho que se põe fora do povo, responde-se: é por causa do que o Senhor fez por mim quando eu saí do Egito. E todos repetem o refrão Daienu, isso nos teria bastado.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "tradicao",
+   "texto": "No Corão, Moisés se chama Musa. Deus lembra que mandou a mãe dele pô-lo numa arca e lançá-lo ao rio, e que a irmã ofereceu quem o criasse. Já adulto, viajando com a família, Musa vê um fogo na encosta do monte e vai até lá; uma voz o chama: ó Moisés, eu sou o teu Senhor; tira as sandálias, porque estás no vale santo de Tuwa.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "O Corão, suras 20 (Ta Ha) e 28 (A História), na tradução inglesa de J. M. Rodwell",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Em Moisés e o monoteísmo, de 1939, Freud propõe que Moisés era egípcio: o nome dele lembra nomes de reis egípcios como Ahmés, Tutmés e Ramsés. Liga a fé de Moisés à religião de Aton, o deus do faraó Akhenaton, e, seguindo o estudioso E. Sellin, supõe que o Moisés egípcio foi morto pelo próprio povo e que a religião dele foi abandonada.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sigmund Freud, Moses and Monotheism, na tradução inglesa de Katherine Jones (1939)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Sarah Bradford, no livro de 1886 sobre a vida de Harriet Tubman, conta que ela era chamada de Moisés do seu povo. Fugida da escravidão, Tubman voltava muitas vezes à terra de onde fugira, que ela via como a terra do Egito, para tirar outros. Para avisar os escondidos de que era ela, cantava uma canção proibida no sul: desce, Moisés, à terra do Egito, e diz ao velho faraó: deixa o meu povo ir. Para os que ela levava, o Canadá virou a terra prometida.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Michael Löwy escreve, em 1989, que os teólogos da libertação da América Latina leem o Êxodo como o modelo de todo processo de libertação. Para Gustavo Gutiérrez, a lição do Êxodo é a construção do homem por si mesmo na luta política. O biblista Carlos Mesters dizia, num encontro nacional das comunidades eclesiais de base do Brasil, em abril de 1981: Deus não abandona o seu povo; ele escuta os gritos do povo e ajuda o povo a libertar-se.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "O Metropolitan Museum of Art guarda no The Cloisters, em Nova York, uma escultura de Moisés com as tábuas da lei, feita em Noyon, na França, por volta de 1170: calcário com restos de pintura, com 124,5 centímetros de altura. Foi doada por Raymond Pitcairn em 1965.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "Se a saída do Egito aconteceu como o livro conta é discutido.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "O lado do consenso dos estudiosos vem da Wikipedia em inglês (verbete The Exodus); os livros e artigos que ela cita não foram abertos. Os outros lados foram lidos nas fontes.",
+   "de_quem": "quem celebra o Pessach, Breasted, os estudiosos resumidos pela Wikipedia e Ribeiro e Righi",
+   "lados": [
+    {
+     "texto": "Para quem celebra o Pessach, a saída do Egito é memória do próprio povo: cada um diz que o Senhor fez aquilo por ele, quando ele saiu do Egito.",
+     "de_quem": "a Hagadá da União (1923)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "A estela do faraó Merneptah, do quinto ano do reinado dele, diz: Israel está arrasado, a sua semente não existe mais. Para Breasted, em 1906, é a menção mais antiga a Israel que se conhece, mais antiga até que as Escrituras hebraicas. Israel aparece numa lista de povos e cidades vencidos, junto com Ascalão, Gezer e Yenoam.",
+     "de_quem": "James Henry Breasted, Ancient Records of Egypt, volume 3 (1906)",
+     "fonte": "s8"
+    },
+    {
+     "texto": "O consenso dos estudiosos de hoje é que a Torá não dá um relato exato da origem dos israelitas, que parecem ter surgido nas terras altas do centro de Canaã, no fim do segundo milênio a.C., da própria cultura cananeia. Não há prova direta de nenhuma das pessoas ou dos fatos do Êxodo em textos antigos fora da Bíblia nem na arqueologia.",
+     "de_quem": "estudiosos resumidos pela Wikipedia em inglês",
+     "fonte": "s9"
+    },
+    {
+     "texto": "Há modelos que trazem os israelitas de fora de Canaã, como a conquista rápida e a infiltração pacífica, e modelos que os fazem nascer de dentro, como a revolta camponesa. Desde Israel Finkelstein, dizem Ribeiro e Righi, o texto bíblico virou para muitos um apêndice literário da arqueologia, e críticos como James Hoffmeier contestam Finkelstein.",
+     "de_quem": "Celia Maria Ribeiro e Maurício G. Righi (2024)",
+     "fonte": "s10"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-exodo-moises-c1",
+   "tipo": "pergunta",
+   "frente": "Por que, pela história, o menino se chama Moisés?",
+   "verso": "Porque a filha do faraó o tirou das águas do rio.",
+   "img": "i-v4-exodo-moises-tabuas"
+  },
+  {
+   "id": "v-exodo-moises-c2",
+   "tipo": "pergunta",
+   "frente": "Que nome Deus dá a si mesmo na sarça, na tradução de Almeida?",
+   "verso": "SEREI O QUE SEREI."
+  },
+  {
+   "id": "v-exodo-moises-c3",
+   "tipo": "pergunta",
+   "frente": "Na ceia do Pessach, quem pergunta por que esta noite é diferente de todas as outras?",
+   "verso": "O mais novo da mesa."
+  },
+  {
+   "id": "v-exodo-moises-c4",
+   "tipo": "pergunta",
+   "frente": "Que canção Harriet Tubman cantava para avisar os fugitivos de que era ela?",
+   "verso": "Go down, Moses: desce, Moisés, à terra do Egito, e diz ao velho faraó: deixa o meu povo ir."
+  },
+  {
+   "id": "v-exodo-moises-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g06eb-exodo-libertacao"
+  },
+  {
+   "id": "v-exodo-moises-c6",
+   "tipo": "pergunta",
+   "frente": "Qual é a menção mais antiga a Israel fora da Bíblia, segundo Breasted?",
+   "verso": "A estela do faraó Merneptah: Israel está arrasado, a sua semente não existe mais."
+  }
+ ],
+ "vozes": [
+  {
+   "papel": "de_dentro",
+   "texto": {
+    "titulo": "The Union Haggadah: Home Service for the Passover (1923)",
+    "autor": "Central Conference of American Rabbis",
+    "url": "https://archive.org/details/unionhaggadah0000vari",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O livro da ceia do Pessach, feito por rabinos para as famílias, conta o Êxodo como memória de quem está à mesa."
+  },
+  {
+   "papel": "de_fora",
+   "texto": {
+    "titulo": "A oferta de Caim e a linguagem do progresso, Perspectiva Teológica (2024)",
+    "autor": "Celia Maria Ribeiro e Maurício G. Righi",
+    "url": "https://www.scielo.br/j/pteo/a/pqFskCMWBLg35HL4bHSxJYs/?format=html&lang=pt",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Um artigo acadêmico brasileiro que resume os modelos de origem de Israel e a briga entre o texto bíblico e a arqueologia."
+  }
+ ],
+ "ver_e_ler": [
+  {
+   "filme": "f-u03-principe-egito",
+   "por_que": "A animação conta o Êxodo pelos olhos de Moisés, do cesto no rio ao mar aberto."
+  },
+  {
+   "site": {
+    "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida (Lisboa, 1911), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/62383",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Êxodo 1 a 20 e Deuteronômio 34: a história inteira, do berço à morte de Moisés."
+  },
+  {
+   "site": {
+    "titulo": "The Union Haggadah (1923), no Internet Archive",
+    "url": "https://archive.org/details/unionhaggadah0000vari",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A ceia do Pessach passo a passo, com as quatro perguntas e o Daienu."
+  },
+  {
+   "site": {
+    "titulo": "Sarah H. Bradford, Harriet, the Moses of Her People, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/9999",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A vida de Harriet Tubman contada em 1886, com a letra de Go down, Moses."
+  },
+  {
+   "site": {
+    "titulo": "Michael Löwy, O catolicismo latino-americano radicalizado (1989), na SciELO",
+    "url": "https://www.scielo.br/j/ea/a/ftGR5WDJyTjz7dctNtRgVNg/?format=html&lang=pt",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Como a teologia da libertação leu o Êxodo, com as falas de Gutiérrez e de Carlos Mesters."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um judeu praticante, por um muçulmano nem por um estudioso da Bíblia hebraica."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida, edição revista e corrigida (Lisboa, 1911), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "autor": "João Ferreira de Almeida (tradutor)",
+   "ano": 1911,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "The Union Haggadah: Home Service for the Passover, Central Conference of American Rabbis (1923), no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/unionhaggadah0000vari",
+   "autor": "Central Conference of American Rabbis",
+   "ano": 1923,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "O Corão, tradução inglesa de J. M. Rodwell, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2800",
+   "autor": "J. M. Rodwell (tradutor)",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Sigmund Freud, Moses and Monotheism, tradução de Katherine Jones (Hogarth Press, 1939; segunda edição, 1940), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/mosesandmonotheism",
+   "autor": "Sigmund Freud",
+   "ano": 1939,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Sarah H. Bradford, Harriet, the Moses of Her People (1886), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/9999",
+   "autor": "Sarah H. Bradford",
+   "ano": 1886,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Michael Löwy, O catolicismo latino-americano radicalizado, Estudos Avançados 3 (5), 1989, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ea/a/ftGR5WDJyTjz7dctNtRgVNg/?format=html&lang=pt",
+   "autor": "Michael Löwy",
+   "ano": 1989,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "The Met, ficha do objeto 65.268 (Moisés com as tábuas da lei, Noyon, cerca de 1170), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/471850",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "James Henry Breasted, Ancient Records of Egypt, volume 3 (Chicago, 1906), parágrafos 602 a 617, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/ancientrecordsof03brea",
+   "autor": "James Henry Breasted",
+   "ano": 1906,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete The Exodus",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/The_Exodus",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s10",
+   "titulo": "Celia Maria Ribeiro e Maurício G. Righi, A oferta de Caim e a linguagem do progresso, Perspectiva Teológica 56 (2), 2024, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/pteo/a/pqFskCMWBLg35HL4bHSxJYs/?format=html&lang=pt",
+   "autor": "Celia Maria Ribeiro e Maurício G. Righi",
+   "ano": 2024,
+   "visto_em": "2026-12-09"
+  }
+ ]
+}

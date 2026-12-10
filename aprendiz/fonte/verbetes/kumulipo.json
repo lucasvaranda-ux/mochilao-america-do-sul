@@ -1,0 +1,707 @@
+{
+ "v": 1,
+ "no": "kumulipo",
+ "lote": "g15ed",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "The Kumulipo",
+  "He Pule Hoʻolaʻa Aliʻi",
+  "Kumulipo ka Pō",
+  "Canto havaiano da criação",
+  "Hawaiian Creation Chant"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Kumulipo é o grande canto havaiano da criação: em 2.102 versos, do escuro do começo nascem o coral, os peixes, as aves, os deuses e os homens, e a genealogia desce, par a par, até o menino chefe a quem foi dedicado. Uma rainha deposta o traduziu, quase todo na prisão."
+     ],
+     "afirma": [
+      "f7",
+      "f1",
+      "f5",
+      "f9"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A noite que dá à luz",
+     "texto": [
+      "A terra fica quente, o céu se vira, é o tempo das Plêiades. Do lodo vem a terra; do fundo do escuro vem a noite. A noite dá à luz Kumulipo, um macho, e Pōʻele, uma fêmea. O primeiro a nascer é o pólipo do coral. Depois o verme que cava a terra, a estrela-do-mar, os ouriços, as conchas. Cada ser do mar tem na terra um parente que o guarda: a alga do mar é guardada pela samambaia da terra. E o refrão volta sempre: o deus entra, o homem não pode entrar."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Ainda é noite",
+     "texto": [
+      "A vida continua nascendo no escuro, sempre aos pares. Vêm os peixes do mar e a floresta da terra. Vêm os insetos e as aves. Vêm os bichos que se arrastam e passam do mar para a terra. Vêm o porco que fuça a roça, os ratos que roem a plantação e, por fim, o cão. São sete partes assim. A sétima termina com duas palavras: ainda é noite."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O dia e os primeiros",
+     "texto": [
+      "No oitavo canto começa o dia. Nascem homens às centenas, vindos em ondas, uns atrás dos outros. A testa do deus é vermelha, a do homem é escura. Há um momento de calma, e a calma dá nome à primeira mulher, Laʻilaʻi. Com ela nascem três: Kiʻi, um homem; Kāne, um deus; e Kanaloa, o polvo que golpeia quente."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Wākea, Papa e o taro",
+     "texto": [
+      "Muitas gerações depois, aparecem Papa, a terra que dá à luz ilhas, e Wākea, que vive com ela. Nascem o ciúme e a raiva: Wākea engana Papa. Dá ordens ao sol e à lua, separa as noites e põe tabus, sobre a casa dele e sobre o taro. Junto à casa da mulher foi enterrado Hāloa, e ali cresceu um taro de caule comprido. A descendência de Hāloa nasce para o dia."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Maui e o último verso",
+     "texto": [
+      "Hina do fogo tem os irmãos Maui. Ela tem vontade de peixe e manda o filho pescar. Com o anzol do pai, Mānaiakalani, feito para juntar as terras do oceano, Maui fisga o peixe que grita sobre o mar. Depois prende o sol no laço da sua corda. A genealogia segue, geração após geração, até o último verso, que diz o nome de Lono-i-ka-makahiki."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "A noite que dá à luz"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Ainda é noite"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O dia e os primeiros"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Wākea, Papa e o taro"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Maui e o último verso"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem do canto: a noite que dá à luz o coral; as partes da noite em que nascem peixes, aves, bichos que se arrastam, porco, ratos e cão; o dia, com Laʻilaʻi, Kiʻi, Kāne e Kanaloa; Wākea, Papa e o taro de Hāloa; Maui, o sol e o último verso, com o nome de Lono-i-ka-makahiki."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Kumulipo",
+        "linha": "O macho que a noite dá à luz no começo. O nome quer dizer começo no escuro fundo e batiza o canto.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Pōʻele",
+        "linha": "A fêmea que nasce com ele, a noite escura. Dos dois nasce o coral.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Laʻilaʻi",
+        "linha": "A mulher que nasce quando o dia começa, num momento de calma que lhe dá o nome.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Kiʻi",
+        "linha": "O homem que nasce junto com Laʻilaʻi.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Kāne",
+        "linha": "O deus que nasce junto com eles.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Kanaloa",
+        "linha": "O quarto a nascer no começo do dia: o polvo que golpeia quente.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Haumea",
+        "linha": "A mulher cujos filhos nascem pela cabeça.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Papa",
+        "outros_nomes": [
+         "Papahānaumoku"
+        ],
+        "linha": "A terra, a grande Papa que dá à luz ilhas. Vive com Wākea e é enganada por ele.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Wākea",
+        "linha": "Vive com Papa. Dá ordens ao sol e à lua e põe os tabus.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Hāloa",
+        "linha": "O enterrado junto à casa da mulher, de onde cresce o taro de caule comprido.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Hina do fogo",
+        "outros_nomes": [
+         "Hina-a-ke-ahi"
+        ],
+        "linha": "A mãe dos irmãos Maui. Tem vontade de peixe e manda o filho pescar.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Maui",
+        "linha": "O filho que pesca com o anzol Mānaiakalani e prende o sol no laço.",
+        "no": "maui",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Lono-i-ka-makahiki",
+        "outros_nomes": [
+         "Ka-ʻī-i-mamao"
+        ],
+        "linha": "O menino a quem o canto é dedicado. O último verso diz o nome dele.",
+        "afirma": "f6"
+       }
+      ]
+     },
+     "descricao": "Os personagens do canto, um por linha: Kumulipo e Pōʻele, o casal da noite; Laʻilaʻi, Kiʻi, Kāne e Kanaloa, os quatro do começo do dia; Haumea, a mulher dos filhos nascidos pela cabeça; Papa, a terra, e Wākea, que a engana; Hāloa, o taro; Hina do fogo e o filho Maui; e Lono-i-ka-makahiki, também chamado Ka-ʻī-i-mamao, o menino a quem o canto é dedicado."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Um canto de mestre",
+     "texto": [
+      "O Kumulipo é uma oração em forma de genealogia. Liga uma família de chefes aos deuses de todo o povo, às estrelas, às plantas e aos bichos. Tem dezesseis partes, os wā: sete no Pō, a noite, e nove no Ao, o dia. Mais de mil dos versos são só nomes, aos pares, de homem e mulher.",
+      "Quem compunha um canto assim era o haku mele, o mestre do canto da corte, que também guardava a genealogia de cor, com outros que a decoravam junto. A voz tinha de ser firme, quase numa nota só. Um fôlego fora de hora, um erro, uma hesitação, era azar para a família louvada."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Onde foi dito",
+     "texto": [
+      "Uma nota que acompanha o texto impresso conta onde o canto foi dito. O menino recebeu o nome e o kapu mais alto no templo de Kueku, em Kahaluʻu, na costa de Kona, quando lhe cortaram o cordão do umbigo. Dois sacerdotes o recitaram para Alapaʻi-wahine em Koko, em Oʻahu, quando um grande chefe estava morrendo.",
+      "E o sacerdote Puʻou o recitou para o capitão Cook, no templo de Hikiau, em 1779, enquanto lhe ofereciam porco. Era Lono quem voltava, diziam."
+     ],
+     "afirma": [
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g15ed-kumulipo-cook"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Do folheto do rei à tradução da rainha",
+     "texto": [
+      "O canto passou da voz para o papel em pouco mais de um século. Em 1881, o alemão Adolf Bastian publicou em Leipzig trechos das onze primeiras partes, tirados da cópia que o rei lhe emprestou. Em 1889, o rei Kalākaua mandou imprimir o canto inteiro, num folheto de 66 páginas.",
+      "A irmã dele, a rainha Liliʻuokalani, deposta, traduziu verso a verso para o inglês, e a tradução saiu em Boston em 1897. Em 1902, Joseph Kukahi imprimiu em havaiano as oito primeiras partes. Em 1951, Martha Beckwith publicou outra tradução, revista por Mary Kawena Pukui."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-kumulipo-liliuokalani"
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A tradução da prisão",
+     "texto": [
+      "A rainha contou a história da tradução nas memórias que publicou em 1898. Fez quase tudo na prisão e terminou em Washington. Não era um livro para vender: era para os amigos e para as bibliotecas de sociedades científicas."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Durante a minha prisão, eu tinha quase traduzido um poema antigo, que foi passado só na nossa família desde os primeiros dias. É o canto que foi cantado ao capitão Cook num dos templos antigos do Havaí, e conta a criação do mundo e dos seres vivos, do marisco à raça humana, segundo as tradições havaianas.",
+     "obra": "Hawaii's Story by Hawaii's Queen",
+     "onde": "páginas 350 e 351",
+     "autor": "Liliʻuokalani",
+     "tradutor": "tradução do Aprendiz a partir do inglês",
+     "fonte": "s3"
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1700,
+      "ate": 2019,
+      "marcos": [
+       {
+        "ano": 1700,
+        "data": "c. 1700",
+        "titulo": "A data que a rainha dá à composição",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1779,
+        "titulo": "Recitado para Cook no templo de Hikiau",
+        "afirma": "f6"
+       },
+       {
+        "ano": 1881,
+        "titulo": "Bastian publica trechos em Leipzig",
+        "afirma": "f8"
+       },
+       {
+        "ano": 1889,
+        "titulo": "Kalākaua imprime o canto inteiro",
+        "afirma": "f8"
+       },
+       {
+        "ano": 1897,
+        "titulo": "A tradução de Liliʻuokalani sai em Boston",
+        "afirma": "f9"
+       },
+       {
+        "ano": 1951,
+        "titulo": "A tradução de Beckwith, com Mary Kawena Pukui",
+        "afirma": "f8"
+       },
+       {
+        "ano": 2019,
+        "titulo": "Um buraco negro ganha o nome Pōwehi",
+        "afirma": "f12"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo do canto: a data de 1700 que a rainha dá à composição; a recitação para Cook em 1779; os trechos de Bastian em 1881; o folheto de Kalākaua em 1889; a tradução de Liliʻuokalani em 1897; a de Beckwith em 1951; e, em 2019, o nome Pōwehi dado a um buraco negro."
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "De Kona a Leipzig, Boston e Chicago",
+     "texto": [
+      "O Kumulipo nasceu para uma família de chefes da ilha do Havaí. Foi dito em Kona e em Oʻahu, de cor, por sacerdotes. Saiu das ilhas pelas mãos de Bastian, que levou trechos para Leipzig. Voltou impresso em Honolulu. Foi a Boston na tradução da rainha e a Chicago na de Beckwith."
+     ],
+     "afirma": [
+      "f8",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g15ed-kumulipo-rangi-papa",
+      "c-v4-g15ed-kumulipo-maui"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Um trunfo para o rei",
+     "texto": [
+      "Para Beckwith, o rei Kalākaua viu no canto um jeito de firmar o direito ao trono, numa terra onde a genealogia era a prova final da posição. Katharine Luomala vai além: com o poder dos estrangeiros crescendo nas ilhas, no fim o canto era quase tudo o que restava ao rei para guardar o prestígio da família."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O buraco negro com nome do canto",
+     "texto": [
+      "Em 2019 saiu a primeira imagem de um buraco negro, o do centro da galáxia M87. No Havaí ele ganhou um nome tirado do Kumulipo: Pōwehi, a escuridão funda e enfeitada da criação."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g15ed-kumulipo-genesis",
+      "c-v4-g15ed-kumulipo-darwin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "texto": [
+      "O manuscrito que Kalākaua mandou imprimir está desde 1922 no Bishop Museum, em Honolulu. Na costa de Kona, na ilha do Havaí, ficam Kahaluʻu, onde o menino do canto foi consagrado, e a baía de Kealakekua, com o templo de Hikiau, onde o canto foi dito para Cook."
+     ],
+     "afirma": [
+      "f8",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Quatro leituras do kaona",
+     "texto": [
+      "O que o canto quer dizer por baixo das palavras é discutido até entre havaianos. A leitura mais comum vê nele uma história da vida, do coral ao homem, e o compara à Teogonia e ao Gênesis. David Malo Kupihea o lia pelo lado político. Pokini Robinson via nas partes da noite o crescimento de um menino chefe. Outra leitura vê a criança ainda no ventre. Beckwith seguiu o conselho de um jovem havaiano: provavelmente todas estão certas."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "Quem compôs, e quando",
+     "texto": [
+      "A rainha deu ao canto a data de 1700 e o nome de um compositor, Keaulumoku. Beckwith acha as duas coisas muito incertas: um poeta com esse nome viveu mais tarde, no tempo de Kamehameha, e talvez o nome passasse de poeta a poeta. Mas, se o canto foi feito para o nascimento do filho de Keawe, 1700 pode não estar longe."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "O canto começa no tempo em que a terra ficou quente e o céu se virou, no tempo das Plêiades. Do lodo vem a origem da terra; do fundo do escuro vem a noite. A noite dá à luz Kumulipo, um macho, e Pōʻele, uma fêmea; Kumulipo quer dizer começo no escuro fundo. Nasce o pólipo do coral, depois o coral, o verme que cava a terra, a estrela-do-mar, o pepino-do-mar, os ouriços, as conchas. Cada ser do mar tem na terra um parente que o guarda: a alga ʻekaha, que mora no mar, é guardada pela samambaia ʻekahakaha, que mora em terra. E o refrão diz: o homem para o rio estreito, a mulher para o rio largo; o deus entra, o homem não pode entrar. Nas seis partes seguintes nascem os peixes e a floresta, os insetos e as aves, os bichos que se arrastam e passam do mar para a terra, o porco que fuça a roça, os ratos que roem a plantação e o cão. A sétima parte termina dizendo: ainda é noite.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Kumulipo, cantos 1 a 7 (versos 1 a 594), na tradução inglesa e no resumo de cada canto de Martha Beckwith (1951)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "disputa",
+   "texto": "Não se sabe com certeza quem compôs o Kumulipo, nem quando.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Os dois lados foram lidos no livro de Beckwith; a página de rosto da tradução da rainha, de 1897, não foi aberta: ela é citada por Beckwith.",
+   "de_quem": "a rainha Liliʻuokalani e Martha Beckwith",
+   "lados": [
+    {
+     "texto": "Na página de rosto da tradução de 1897, a rainha Liliʻuokalani dá o ano de 1700 para a composição e o nome de Keaulumoku para o compositor.",
+     "de_quem": "Liliʻuokalani, citada por Beckwith",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para Beckwith, as duas coisas são muito incertas. Um poeta chamado Keaulumoku, que teria vivido de 1716 a 1784, é o autor de uma profecia da conquista de Kamehameha; talvez o nome passasse de um poeta da corte a outro. Mas, se o canto foi mesmo feito para o nascimento do filho de Keawe, o ano de 1700 pode não estar longe.",
+     "de_quem": "Martha Beckwith (1951), capítulo 6",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No oitavo canto começa o Ao, o dia. É bem formada a criança. Nascem homens às centenas: o homem para o rio estreito, a mulher para o rio largo. Nasce a noite dos deuses. Os homens vêm em ondas, uns atrás dos outros; vermelha é a testa do deus, escura a do homem, branca a barba do queixo. O tempo fica calmo, e por isso se chama Laʻilaʻi, calma. Então nascem Laʻilaʻi, uma mulher; Kiʻi, um homem; Kāne, um deus; e Kanaloa, o polvo que golpeia quente.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Kumulipo, canto 8, versos 595 a 615, na tradução inglesa de Martha Beckwith",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No décimo terceiro canto aparece Haumea, a mulher cujos filhos nascem pela cabeça, e que vive com o deus Kanaloa. Vêm depois os nomes de Papa: Papa que procura a terra, Papa que procura o céu, a grande Papa que dá à luz ilhas. Papa vive com Wākea. Nascem o ciúme e a raiva. Wākea engana Papa: dá ordens ao sol e à lua, separa as noites e põe tabus, sobre a casa onde ele vive, sobre o taro, sobre o caule do taro que fica junto à casa da mulher. Ali Hāloa foi enterrado, e cresceu um taro de caule comprido. A descendência de Hāloa nasce para o dia.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Kumulipo, canto 13, versos 1779 a 1813, na tradução inglesa de Martha Beckwith",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No décimo quinto canto, Akalana e Hina do fogo têm os irmãos Maui. Hina tem vontade de peixe e manda Maui aprender a pescar: o pai dele tem a linha e o anzol, Mānaiakalani, o anzol feito para juntar as terras do velho oceano. Maui fisga o peixe que grita sobre o mar. E todos sabem da luta de Maui com o sol, que ele prende no laço da sua corda. O décimo sexto canto segue a linhagem até o último verso, o de número 2.102, que diz: a Lono-i-ka-makahiki.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Kumulipo, cantos 15 e 16, versos 1984 a 2038 e 2095 a 2102, na tradução inglesa de Martha Beckwith",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Uma nota em prosa presa ao texto impresso em 1889 conta como o canto era usado. O menino Ka-ʻī-i-mamao, que a mãe chamou de Lono-i-ka-makahiki, recebeu o nome e o kapu mais alto no templo de Kueku, em Kahaluʻu, Kona, quando lhe cortaram o cordão do umbigo. Os sacerdotes Hewahewa e Ahukai recitaram o canto para Alapaʻi-wahine em Koko, em Oʻahu, quando o chefe Keʻeaumoku estava morrendo. E Puʻou o recitou para Lono, o capitão Cook, chegado em 1779, no templo de Hikiau, em Kealakekua, enquanto lhe ofereciam porco. A nota diz que por isso Cook foi chamado Lono.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "O Kumulipo é uma oração em forma de genealogia, que liga uma família de chefes aos deuses de todo o povo, às estrelas e às plantas e aos bichos úteis à vida. Tem 2.102 versos, em dezesseis partes chamadas wā: as sete primeiras ficam no Pō, a noite, e as nove seguintes no Ao, o dia. Mais de mil versos são só nomes, aos pares, de homem e mulher. Quem compunha um canto assim era o haku mele, o mestre do canto da corte, que também guardava a genealogia; outros a decoravam com ele. A voz tinha de ser firme e quase numa nota só; um fôlego fora de hora, um erro ou uma hesitação era sinal de azar para a família louvada.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Em 1881, o etnólogo alemão Adolf Bastian, que passou um mês em Honolulu e pegou emprestada a cópia do rei, publicou em Leipzig trechos das onze primeiras partes, traduzidos. Em 1889, o rei Kalākaua mandou imprimir o canto inteiro em Honolulu, num folheto de 66 páginas. A irmã e sucessora dele, a rainha Liliʻuokalani, deposta, traduziu o canto verso a verso; a tradução saiu em Boston em 1897. Em 1902, Joseph Kukahi, de Kona, imprimiu em havaiano as oito primeiras partes, com comentário. Em 1951, Martha Beckwith publicou pela editora da Universidade de Chicago uma tradução nova, revista por Mary Kawena Pukui, do Bishop Museum. O manuscrito do rei está nesse museu, em Honolulu, desde 1922.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Nas memórias que publicou em 1898, Liliʻuokalani conta que quase terminou a tradução de um poema antigo, passado só na família dela desde os primeiros dias, durante a sua prisão, e que a completou em Washington. Diz que é o canto cantado ao capitão Cook num dos templos antigos do Havaí, e que ele conta a criação do mundo e dos seres vivos, do marisco à raça humana. A edição não era para o grande público: era para os amigos e para as bibliotecas de algumas sociedades científicas.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "disputa",
+   "texto": "O que o canto quer dizer por baixo das palavras, o kaona, é discutido até entre havaianos. Beckwith reuniu quatro leituras e seguiu o conselho de um jovem havaiano: provavelmente todas estão certas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "as leituras reunidas por Martha Beckwith (1951), capítulo 7",
+   "lados": [
+    {
+     "texto": "A leitura mais comum vê no canto uma história da vida na terra, do começo até o homem, e daí a linhagem sem quebra até a criança a quem é dedicado. Por isso ele é comparado à Teogonia grega e ao Gênesis hebraico.",
+     "de_quem": "a leitura geral, segundo Beckwith",
+     "fonte": "s1"
+    },
+    {
+     "texto": "David Malo Kupihea, de uma família de sacerdotes de Molokaʻi, lia o canto pelo lado político: o rei Kalākaua teria mexido no material para zombar de chefes rivais e louvar a própria família.",
+     "de_quem": "David Malo Kupihea, segundo Beckwith",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para Pokini Robinson, de uma família de chefes de Maui, as sete partes da noite são as etapas do chefe sagrado da infância à adolescência; no dia vêm o casamento, a casa e os filhos.",
+     "de_quem": "Pokini Robinson, segundo Beckwith",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Outra ideia, que Beckwith atribui ao Dr. Handy, é que a noite mostra as etapas da criança ainda no ventre da mãe.",
+     "de_quem": "E. S. C. Handy, segundo Beckwith",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "Para Beckwith, o interesse de Bastian deve ter levado Kalākaua a imprimir o canto, e o rei viu nele também um jeito de firmar o seu direito ao trono, entre súditos que tinham a genealogia como a prova final da posição. Katharine Luomala, no prefácio de 1972, acrescenta: com o poder dos estrangeiros crescendo nas ilhas, no fim restava a Kalākaua só o canto para guardar o prestígio da família.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Martha Beckwith (1951) e Katharine Luomala (1972)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Em 2019, quando saiu a primeira imagem de um buraco negro, o do centro da galáxia M87, ele ganhou o nome havaiano Pōwehi, tirado do Kumulipo: a escuridão funda e enfeitada da criação.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a notícia do New York Times que ela cita e o anúncio da Universidade do Havaí não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-kumulipo-c1",
+   "tipo": "pergunta",
+   "frente": "No Kumulipo, qual é o primeiro ser a nascer depois do casal da noite?",
+   "verso": "O pólipo do coral. Depois vêm o coral, o verme que cava a terra, a estrela-do-mar, os ouriços e as conchas."
+  },
+  {
+   "id": "v-kumulipo-c2",
+   "tipo": "pergunta",
+   "frente": "Em quantas partes se divide o Kumulipo, e como elas se agrupam?",
+   "verso": "Dezesseis partes, os wā: sete no Pō, a noite, e nove no Ao, o dia. São 2.102 versos."
+  },
+  {
+   "id": "v-kumulipo-c3",
+   "tipo": "pergunta",
+   "frente": "Quem traduziu o Kumulipo para o inglês, em boa parte na prisão?",
+   "verso": "A rainha Liliʻuokalani, deposta. A tradução saiu em Boston em 1897.",
+   "img": "i-v4-kumulipo-liliuokalani"
+  },
+  {
+   "id": "v-kumulipo-c4",
+   "tipo": "onde",
+   "frente": "Onde fica Kahaluʻu, onde o menino a quem o Kumulipo é dedicado recebeu o kapu, segundo a nota do texto?",
+   "no": "kumulipo"
+  },
+  {
+   "id": "v-kumulipo-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g15ed-kumulipo-cook"
+  },
+  {
+   "id": "v-kumulipo-c6",
+   "tipo": "pergunta",
+   "frente": "Que nome tirado do Kumulipo ganhou o buraco negro fotografado em 2019?",
+   "verso": "Pōwehi: a escuridão funda e enfeitada da criação."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-kumulipo-beckwith",
+   "por_que": "O canto inteiro, em havaiano e em inglês, com a nota em prosa e as leituras dos havaianos que ajudaram a traduzir."
+  },
+  {
+   "livro": "l-v4-havaianos-liliuokalani",
+   "por_que": "As memórias da rainha que traduziu o canto, contadas por ela mesma."
+  },
+  {
+   "site": {
+    "titulo": "Kumulipo, texto havaiano e tradução verso a verso, edição interlinear de David Stampe, no Internet Archive",
+    "url": "https://archive.org/details/kumulipo-hawaiian-english",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Para ler o havaiano e o inglês lado a lado, verso por verso."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um havaiano que conheça o canto, nem por um estudioso da poesia havaiana."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Martha Warren Beckwith, The Kumulipo: A Hawaiian Creation Chant (University of Chicago Press, 1951; fac-símile da University Press of Hawaii, 1972, com prefácio de Katharine Luomala), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/kumulipo-beckwith",
+   "autor": "Martha Warren Beckwith",
+   "ano": 1951,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Kumulipo, texto havaiano do folheto de 1889 e tradução inglesa de Martha Warren Beckwith, verso a verso, na edição interlinear de David Stampe (Universidade do Havaí), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/kumulipo-hawaiian-english",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Liliʻuokalani, Hawaii's Story by Hawaii's Queen (Boston, Lee and Shepard, 1898), páginas 350 e 351, no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/hawaiisstorybyh00lili",
+   "autor": "Liliʻuokalani",
+   "ano": 1898,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Kumulipo",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Kumulipo",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Messier 87 (a seção sobre o buraco negro e o nome Pōwehi)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Messier_87",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Lote g15ed, 09/12/2026. Os textos do canto foram lidos no Internet Archive (o livro de Beckwith e a edição interlinear de Stampe, que são cópias postas lá por usuários; o original de 1951 é da University of Chicago Press). Hosts fora da rede da sessão: sacred-texts.com, hawaii.edu (ScholarSpace, eVols, a página de Stampe), ulukau.org, hathitrust, loc.gov e britannica.com (403). A tradução da rainha de 1897 não foi achada aberta; a página de rosto dela vem citada por Beckwith."
+}

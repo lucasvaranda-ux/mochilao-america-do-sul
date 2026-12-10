@@ -1,0 +1,589 @@
+{
+ "v": 1,
+ "no": "turcos",
+ "lote": "g10ec",
+ "molde": "povo",
+ "tamanho": "completo",
+ "nomes": [
+  "Türk",
+  "Turks",
+  "Göktürks",
+  "Kök Türk",
+  "Tujue",
+  "突厥"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os turcos aparecem na história como ferreiros a serviço de outro povo da estepe, os rouranos. Em meados do século 6, o chefe Bumin se revolta, toma o título de cã e funda um império. Em 732, um cã manda escrever em pedra a história do seu povo, nos textos mais antigos numa língua turca. Em 1071, outros turcos vencem Bizâncio e entram na Anatólia. Hoje, cerca de 200 milhões de pessoas falam línguas turcas."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f7",
+      "f9",
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-e-quando",
+   "titulo": "Onde e quando",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Ferreiros da estepe",
+     "texto": [
+      "Segundo as histórias chinesas, resumidas por E. H. Parker, os turcos trabalhavam o ferro para os rouranos, os senhores da estepe. O nome deles viria de um morro com forma de capacete, e capacete é o que a palavra turk ainda quer dizer em alguns dialetos. Eles chegavam à fronteira da China para trocar e comprar seda.",
+      "O chefe Tumen, o Bumin das pedras turcas, pediu uma princesa rourana. O cã dos rouranos respondeu com a guerra e chamou os turcos de escravos ferreiros. Tumen o venceu, tomou o título de cã e chamou a esposa de catun."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Pedras no vale do Orkhon",
+     "texto": [
+      "As duas pedras mais famosas dos turcos antigos ficam perto do lago Kocho Tsaidam, a oeste do rio Orkhon, na Mongólia, umas 50 milhas ao norte das ruínas de Karakorum. São dois grandes blocos de quatro faces, para o príncipe Kül Tegin e para o irmão dele, o cã Bilge. Em três faces, o texto é turco, em letras parecidas com runas; na quarta, chinês, e diz outra coisa."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Para o oeste",
+     "texto": [
+      "Séculos depois, outros turcos, os seljúcidas, desceram da estepe para a Pérsia. Em 26 de agosto de 1071, perto de Manzikert, no leste da Turquia de hoje, o sultão Alp Arslan venceu o exército bizantino e prendeu o imperador Romano 4º. A vitória abriu a Anatólia, que foi se tornando turca aos poucos."
+     ],
+     "afirma": [
+      "f9"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10ec-turcos-seljucidas"
+      ]
+     }
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "turcos",
+       "sogdianos",
+       "seljucidas",
+       "imperio-otomano"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa da Ásia com quatro pontos: os turcos, nas pedras do vale do Orkhon, na Mongólia; os sogdianos, mercadores da Ásia Central que serviam aos cãs turcos; os seljúcidas, que levaram os turcos à Pérsia e à Anatólia; e o Império Otomano, em Istambul."
+    }
+   ]
+  },
+  {
+   "id": "como-vive",
+   "titulo": "Como vive e crê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O acampamento do cã",
+     "texto": [
+      "Um enviado de Bizâncio, Zemarco, foi ao acampamento do cã turco. Logo na chegada, uns turcos ofereceram ferro para vender. Outros, que se diziam afastadores de maus presságios, puseram a bagagem dos visitantes no meio, tocaram um sino e um tambor, correram em volta com folhas de incenso acesas e fizeram o próprio Zemarco passar pelo fogo.",
+      "O cã recebeu os enviados numa tenda forrada de seda colorida, sentado numa cadeira de ouro com duas rodas, que um cavalo podia puxar. A bebida não era vinho de uva."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O Céu e a floresta de Ötüken",
+     "texto": [
+      "Nas pedras do Orkhon, quem faz os cãs é o Céu. Bilge Cã diz que se tornou cã pela vontade do Céu. E diz onde fica o coração do reino: a floresta do monte Ötüken, que não tem senhor estrangeiro. Enquanto o povo ficar ali e mandar caravanas, terá um reino para sempre."
+     ],
+     "afirma": [
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10ec-turcos-tengri"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "historias",
+   "titulo": "Histórias",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A loba",
+     "texto": [
+      "Os turcos contavam, segundo as histórias chinesas, que a família dos seus cãs, os Ashina, descende de uma loba que se uniu a um menino do povo xiongnu. Por isso punham uma cabeça de lobo de ouro no alto dos estandartes, e os guardas do cã se chamavam büri, lobo. Assim, diz o texto chinês, eles nunca esqueciam que vinham de uma loba."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O que a pedra conta",
+     "texto": [
+      "A pedra de Kül Tegin conta a história do povo como uma lição. Quando foram feitos o céu e a terra, os antepassados Bumin e Istemi reinaram sobre os homens, venceram os povos dos quatro cantos do mundo e puseram ordem entre os turcos azuis. Depois vieram cãs fracos. Os irmãos brigaram entre si, e a astúcia chinesa desfez o reino.",
+      "Os nobres turcos trocaram os seus títulos por títulos chineses e serviram ao imperador da China por cinquenta anos. E o povo dizia: eu era um povo com o meu próprio reino; onde está o meu reino agora? Para quem conquisto reinos?"
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Se ficares na terra de Ötüken e mandares caravanas, nunca passarás necessidade. Se ficares na floresta do monte Ötüken, terás para sempre um reino eterno, ó povo turco, e viverás saciado.",
+     "obra": "Inscrição de Kül Tegin",
+     "onde": "lado sul, linhas 8 e 9",
+     "autor": "Bilge Cã",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa de E. Denison Ross",
+     "fonte": "s1"
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Escrito na pedra eterna",
+     "texto": [
+      "Bilge Cã termina dizendo que escreveu tudo aquilo na pedra eterna, para que os nobres e o povo de agora obedeçam e não falhem. Mandou vir pintores da corte do imperador da China para decorar o salão do monumento. Quem gravou o texto foi Yolig Tegin."
+     ],
+     "afirma": [
+      "f4",
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontro",
+   "titulo": "O encontro com os de fora",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A seda queimada",
+     "texto": [
+      "Os sogdianos, mercadores da Ásia Central, viviam sob os turcos e queriam vender seda na Pérsia. O cã mandou uma embaixada de sogdianos. O rei da Pérsia comprou a seda e a queimou na frente deles. Da segunda vez, mandou envenenar a maior parte dos enviados e espalhou que tinham morrido do calor.",
+      "O sogdiano Maniakh propôs ao cã vender a seda aos romanos, que a usavam mais que todos. Em 568 ele chegou a Constantinopla com uma carta escrita na língua dos turcos. O imperador Justino 2º o recebeu, e Maniakh jurou amizade em nome do cã. Pouco depois, Bizâncio mandou Zemarco ao acampamento turco."
+     ],
+     "afirma": [
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10ec-turcos-sogdianos"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "As palavras doces da China",
+     "texto": [
+      "Com a China, a pedra de Kül Tegin é dura. Os chineses dão ouro, prata e seda em abundância, com palavras doces e riquezas que amolecem, e assim atraem os povos de longe. Muitos turcos que foram morar perto deles, na planície, se perderam. O conselho é ficar em Ötüken e mandar caravanas."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g10ec-turcos-sogdianos",
+      "c-v4-g10ec-xiongnu-turcos",
+      "c-v4-g10ec-turcos-tengri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje, na voz deles",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Duzentos milhões de falantes",
+     "texto": [
+      "Hoje, cerca de 200 milhões de pessoas falam línguas turcas. A que tem mais falantes é o turco da Anatólia e dos Bálcãs, com cerca de 38% deles, seguido do uzbeque. Os textos mais antigos dessas línguas são as pedras do Orkhon, achadas em 1889. O primeiro grande dicionário delas, com o primeiro mapa conhecido dos povos turcos, foi escrito no século 11 por Mahmud de Kashgar.",
+      "Na Turquia, a língua se escreve com um alfabeto latino de 29 letras, adotado por lei em 1º de novembro de 1928, numa reforma de Atatürk. Ele mesmo viajou pelo país ensinando as letras novas."
+     ],
+     "afirma": [
+      "f8",
+      "f10"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-turcos-tapete-tekke"
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Os estados turcos",
+     "texto": [
+      "Cinco estados de língua turca, Azerbaijão, Cazaquistão, Quirguistão, Turquia e Uzbequistão, formam a Organização dos Estados Turcos, fundada em 2009 em Nakhchivan, no Azerbaijão, com o nome atual desde 2021. O objetivo dela é a cooperação entre os povos turcos.",
+      "A Presidência da Turquia conta dezesseis grandes estados turcos na história, de Modu, chanyu dos xiongnu, a Bumin, aos seljúcidas e aos otomanos."
+     ],
+     "afirma": [
+      "f11",
+      "f12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Dezesseis estados?",
+     "texto": [
+      "Os xiongnu e os hunos de Átila eram turcos? A lista dos dezesseis estados diz que sim, e põe os dois no começo da história turca. Mas a lista é uma ideia do nacionalismo turco, criada em 1969 e transformada em símbolo nacional nos anos 1980. Até um escritor nacionalista, Nihal Atsız, a chamou de fabricação."
+     ],
+     "afirma": [
+      "f12"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10ec-xiongnu-turcos",
+       "c-v4-g10ec-hunos-turcos"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Runas turcas?",
+     "texto": [
+      "Ross chama as letras das pedras de rúnicas, o mesmo nome das runas dos povos germânicos. Se as duas escritas têm algo em comum além da aparência é o que a ligação com as runas discute."
+     ],
+     "afirma": [
+      "f7"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10ec-turcos-runas"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "A família Ashina, de onde saíram os cãs turcos, descende de uma loba que se uniu a um menino do povo xiongnu. Por isso os turcos põem uma cabeça de lobo de ouro no alto dos estandartes, e os guardas do cã se chamam fu-li, em turco büri, que quer dizer lobo; assim não esquecem que vêm de uma loba.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os turcos, segundo as histórias chinesas (Zhoushu e Beishi, capítulo 99), citadas e traduzidas por Édouard Chavannes (1903)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Segundo E. H. Parker, que resume as histórias chinesas, os turcos tomaram o nome de um morro com forma de capacete, e turk ainda quer dizer capacete em pelo menos alguns dialetos turcos; serviam aos rouranos como trabalhadores do ferro; no fim do século 5 apareceram pela primeira vez na fronteira chinesa para comerciar e comprar seda. Em meados do século 6, o chefe turco Tumen pediu uma princesa rourana; o cã dos rouranos, Anagui, respondeu com a guerra, chamando os turcos de escravos ferreiros, foi completamente vencido e se matou. Tumen tomou o título de cã e chamou a esposa de catun.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Parker põe o pedido da princesa em 546; a Wikipedia em inglês (verbete Rouran Khaganate) o põe em 551 e a vitória sobre os rouranos em 552, e chama o chefe de Bumin, o mesmo das pedras do Orkhon. Os textos chineses que Parker resume não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "No lado leste da pedra de Kül Tegin, o cã conta que, quando foram feitos o céu azul em cima e a terra escura embaixo, os seus antepassados Bumin Cã e Istemi Cã reinaram sobre os filhos dos homens, venceram os povos dos quatro cantos do mundo e puseram ordem entre os turcos azuis (kök türk). Depois vieram cãs incapazes; por causa da desunião entre nobres e povo, da astúcia e das intrigas dos chineses e das brigas entre irmãos, o reino se desfez. Os nobres turcos largaram os títulos turcos, tomaram títulos chineses e serviram ao imperador da China por cinquenta anos, e o povo dizia: eu era um povo com reino próprio, onde está agora o meu reino? Para quem conquisto reinos?",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "No lado sul da pedra de Kül Tegin, Bilge Cã diz que a floresta do monte Ötüken não tem senhor estrangeiro e é de onde se segura o reino; que os chineses, que dão ouro, prata e seda em abundância, sempre usaram palavras doces e riquezas que amolecem para atrair os povos de longe, e que muitos turcos que foram morar perto deles, na planície, se perderam; que, se o povo ficar na terra de Ötüken e mandar caravanas, nunca terá necessidade e terá um reino eterno. Diz que se tornou cã pela vontade do Céu, que fez rico o povo pobre e numeroso o povo pequeno, e que escreveu tudo na pedra eterna; mandou vir pintores da corte do imperador da China para decorar o salão do monumento.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Menandro conta que os sogdianos, antes sujeitos aos heftalitas e agora aos turcos, pediram ao cã que mandasse uma embaixada à Pérsia para poderem vender seda lá; o rei Cosroes comprou a seda e a queimou na frente dos embaixadores; da segunda vez, mandou envenenar quase todos os enviados e espalhou que tinham morrido do calor seco da Pérsia. O sogdiano Maniakh aconselhou o cã a vender a seda aos romanos, que a usavam mais que ninguém, e chegou a Constantinopla no quarto ano do imperador Justino (568) com presentes de seda e uma carta escrita na língua dos citas, como Menandro chama os turcos; ele e os companheiros juraram amizade em nome do cã e do povo inteiro.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Menandro conta que, quando o enviado Zemarco chegou à terra dos sogdianos, uns turcos lhe ofereceram ferro para vender; outros, que se diziam afastadores de maus presságios, puseram a bagagem no meio, tocaram um sino e um tambor, correram em volta com folhas de incenso acesas e fizeram o próprio Zemarco passar pelo fogo. Depois o levaram ao cã, numa montanha que em grego se diria Montanha de Ouro. O cã estava numa tenda, sentado numa cadeira de ouro com duas rodas, que um cavalo podia puxar; a tenda era forrada de seda de várias cores, e a bebida não era vinho de uva.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "As duas pedras famosas, para Kül Tegin e para o irmão dele, Bilge Cã, ficam perto do lago Kocho Tsaidam, a oeste do rio Orkhon, umas 50 milhas ao norte do mosteiro de Erdeni Zuu, onde ficava Karakorum. São dois grandes monólitos quadrados, com longos textos turcos em caracteres rúnicos em três faces e, na face oeste, um texto chinês de conteúdo inteiramente diferente. As pedras foram erguidas em 732 e 735. Vilhelm Thomsen publicou a primeira decifração em 1896. Quem gravou a inscrição foi Yolig Tegin.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "As línguas turcas são faladas hoje por cerca de 200 milhões de pessoas; a de mais falantes é o turco, falado sobretudo na Anatólia e nos Bálcãs, com cerca de 38% deles, seguido do uzbeque. Os registros mais antigos são as inscrições do Orkhon, achadas em 1889 na Mongólia e datadas do século 8. O Compêndio dos dialetos turcos, escrito no século 11 por Mahmud de Kashgar, é o primeiro dicionário amplo das línguas turcas e traz o primeiro mapa conhecido de onde viviam os seus falantes.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os censos e estudos que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Em 26 de agosto de 1071, perto de Manzikert (hoje Malazgirt, no leste da Turquia), o exército seljúcida do sultão Alp Arslan venceu o exército bizantino e prendeu o imperador Romano 4º Diógenes. A derrota enfraqueceu Bizâncio na Anatólia e na Armênia e abriu caminho para a Anatólia se tornar turca aos poucos; muitos turcos que vinham para o oeste viram a vitória como a porta da Ásia Menor.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as crônicas bizantinas e persas que ela resume não foram abertas.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "O turco se escreve hoje com um alfabeto latino de 29 letras, imposto em 1928 como parte das reformas de Atatürk. A lei 1353, de 1º de novembro de 1928, oficializou a troca; Atatürk viajou pelo país explicando o alfabeto novo.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o texto da lei não foi aberto.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "A Organização dos Estados Turcos reúne Azerbaijão, Cazaquistão, Quirguistão, Turquia e Uzbequistão, com Hungria, Turcomenistão e Chipre do Norte como observadores. Foi fundada em 3 de outubro de 2009, pelo Acordo de Nakhchivan, e tem o nome atual desde 2021; o objetivo é a cooperação entre os povos turcos.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o site da organização não abriu daqui.",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "A lista dos dezesseis grandes estados turcos põe os xiongnu e os hunos no começo da história turca. Quem a publica e quem a estuda contam de jeitos diferentes.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o site da Presidência da Turquia, que ela cita, não abriu daqui.",
+   "de_quem": "a Presidência da Turquia e os estudiosos resumidos pela Wikipedia",
+   "lados": [
+    {
+     "texto": "A Presidência da Turquia lista dezesseis grandes estados turcos: o grande império huno de Modu, o império huno do oeste, o império huno da Europa de Átila, o dos hunos brancos, o dos göktürks de Bumin, o dos ávaros, o dos cazares, o dos uigures, o dos caracânidas e outros, até os seljúcidas e os otomanos.",
+     "de_quem": "a Presidência da Turquia, segundo a Wikipedia",
+     "fonte": "s9"
+    },
+    {
+     "texto": "A lista é uma ideia do nacionalismo turco, criada em 1969 por Akib Özbek, oficial do serviço de mapas, que virou símbolo nacional depois do golpe de 1980, no governo de Kenan Evren; em 1985 passou a explicar as 16 estrelas do selo presidencial, que já existiam. O escritor nacionalista Nihal Atsız chamou a lista de fabricação: ela inclui estados de identidade turca duvidosa e deixa outros de fora.",
+     "de_quem": "os estudiosos e o escritor Nihal Atsız, segundo a Wikipedia em inglês, verbete 16 Great Turkic Empires",
+     "fonte": "s9"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-turcos-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo a tradição registrada nas histórias chinesas, de quem descende a família Ashina, dos cãs turcos?",
+   "verso": "De uma loba que se uniu a um menino do povo xiongnu. Por isso os estandartes tinham uma cabeça de lobo de ouro."
+  },
+  {
+   "id": "v-turcos-c2",
+   "tipo": "pergunta",
+   "frente": "O que o rei da Pérsia fez com a seda que os sogdianos levaram em nome dos turcos?",
+   "verso": "Comprou a seda e a queimou na frente dos embaixadores."
+  },
+  {
+   "id": "v-turcos-c3",
+   "tipo": "pergunta",
+   "frente": "Que conselho a pedra de Kül Tegin dá ao povo turco?",
+   "verso": "Ficar na floresta do monte Ötüken e mandar caravanas, sem se deixar levar pelas palavras doces e pela seda da China."
+  },
+  {
+   "id": "v-turcos-c4",
+   "tipo": "onde",
+   "frente": "Onde estão as pedras de Kül Tegin e de Bilge Cã?",
+   "no": "turcos"
+  },
+  {
+   "id": "v-turcos-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10ec-turcos-seljucidas"
+  },
+  {
+   "id": "v-turcos-c6",
+   "tipo": "pergunta",
+   "frente": "Em que ano o turco passou a ser escrito com letras latinas?",
+   "verso": "Em 1928, numa reforma de Atatürk.",
+   "img": "i-v4-turcos-tapete-tekke"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-pastoreio-nomade-orkhon",
+   "por_que": "As pedras de Kül Tegin e de Bilge Cã inteiras: a história do povo contada pelo próprio cã."
+  },
+  {
+   "site": {
+    "titulo": "Henry Yule, Cathay and the Way Thither, volume 1 (1866), nota 8, com os fragmentos de Menandro sobre as embaixadas entre turcos e bizantinos, no Internet Archive",
+    "url": "https://archive.org/details/CathayAndTheWayThitherVol1",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A seda queimada na Pérsia, Maniakh em Constantinopla e Zemarco passando pelo fogo."
+  },
+  {
+   "site": {
+    "titulo": "Édouard Chavannes, Documents sur les Tou-kiue (Turcs) occidentaux (1903), em francês, no Internet Archive",
+    "url": "https://archive.org/details/ChavanessDocumentsTouKiueTurcs",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Os turcos do oeste nas histórias chinesas, traduzidas e comentadas."
+  },
+  {
+   "site": {
+    "titulo": "The Met: tapete principal tekke, Turcomenistão, começo do século 19",
+    "url": "https://www.metmuseum.org/art/collection/search/447504",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "Um tapete de um povo de língua turca de hoje, os turcomenos."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém de um povo turco nem por um estudioso das línguas turcas."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "E. Denison Ross, The Orkhon Inscriptions, tradução da versão dinamarquesa final de Vilhelm Thomsen (Bulletin of the School of Oriental Studies, 1930), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/orkhoninscriptions",
+   "autor": "Bilge Cã e Yolig Tegin, traduzidos por Vilhelm Thomsen e E. Denison Ross",
+   "ano": 1930,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Édouard Chavannes, Documents sur les Tou-kiue (Turcs) occidentaux (São Petersburgo, 1903), nota 3 da página sobre Ta-t'eou, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/ChavanessDocumentsTouKiueTurcs",
+   "autor": "Édouard Chavannes",
+   "ano": 1903,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "E. H. Parker, A Thousand Years of the Tartars (Xangai, 1895), livro 4, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/athousandyearst01parkgoog",
+   "autor": "Edward Harper Parker",
+   "ano": 1895,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Menandro Protetor, fragmentos sobre as embaixadas entre turcos e bizantinos, tradução inglesa em Henry Yule, Cathay and the Way Thither, volume 1 (1866), nota 8, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/CathayAndTheWayThitherVol1",
+   "autor": "Menandro Protetor, traduzido por Henry Yule",
+   "ano": 1866,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Battle of Manzikert",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Turkic languages",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Turkic_languages",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Turkish alphabet",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Turkish_alphabet",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Organization of Turkic States",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Organization_of_Turkic_States",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete 16 Great Turkic Empires",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/16_Great_Turkic_Empires",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s10",
+   "titulo": "The Met, ficha do objeto 22.100.45 (tapete principal tekke), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/447504",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "Lote g10ec, 08/12/2026. O ponto vai da origem na Mongólia à Anatólia; os seljúcidas, os otomanos, Tengri e os sogdianos têm pontos próprios, e aqui só se ligam. A voz de dentro antiga é a das pedras do Orkhon, na tradução de Ross (o ponto tengri, do mesmo grupo, já usa o começo do lado leste; aqui entra sobretudo o lado sul). A lenda da loba vem por Chavannes, que cita o Zhoushu e o Beishi; ctext.org, onde estão os textos chineses, não abre daqui. A foto da pedra de Kül Tegin no Commons (Vezirtonyukuk, CC BY-SA 4.0) não baixou: 429 duas vezes; ficou o tapete tekke do Met, de um povo de língua turca de hoje. Sem vozes conferidas."
+}

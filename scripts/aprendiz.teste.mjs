@@ -213,7 +213,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   // --- a unidade de exemplo não é publicada ---
   const restosEx = [...(await arvore('aprendiz/fonte/')), ...(await arvore('aprendiz/dados/')), ...(await arvore('aprendiz/img/')), ...(await arvore('aprendiz/pecas/'))].filter(p => /u00|pecas\/exemplo\.js$/.test(p));
   ok(restosEx.length === 0 && !DADOS.atlas.unidades.some(u => u.exemplo) && !DADOS.conexoes.conexoes.some(c => /u00/.test(c.grupo)) && !DADOS.midias.imagens.some(m => /u00/.test(m.id)), 'a unidade de exemplo (u00) saiu de fonte/, dados/, img/ e pecas/' + (restosEx.length ? ': ' + restosEx.slice(0, 4).join(', ') : ''));
-  const remAntigos = (await arvore('aprendiz/fonte/nos-abertos/')).filter(p => !/^aprendiz\/fonte\/nos-abertos\/g\d{2}[a-z]?(-[a-z0-9]+)*\.json$/.test(p));
+  const remAntigos = (await arvore('aprendiz/fonte/nos-abertos/')).filter(p => !/^aprendiz\/fonte\/nos-abertos\/g\d{2}[a-z]{0,3}(-[a-z0-9]+)*\.json$/.test(p));
   ok(remAntigos.length === 0, 'os remendos antigos de nos-abertos/ foram juntados em nos.json (a pasta só tem os lotes da v4, g01a, g08c...)' + (remAntigos.length ? ': ' + remAntigos.join(', ') : ''));
 
   // --- afirmações (de novo, sobre os dados gerados) ---
@@ -271,7 +271,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   const FORTES_V1_IDS = ['c-forte-buda-de-toga', 'c-forte-aristoteles-deserto', 'c-forte-cinco-vozes', 'c-forte-paraiso', 'c-forte-prensa-teses', 'c-forte-onda-arles', 'c-forte-vulcao-frankenstein', 'c-forte-dezesseis', 'c-forte-schopenhauer-upanixades', 'c-forte-kandinsky-teosofia'];
   const nV1 = C.filter(c => V1.has(c.grupo) || FORTES_V1_IDS.includes(c.id)).length;
   ok(nV1 >= 60 && nV1 <= 120, 'a volta 1 tem de 60 a 90 conexões, como o plano pede (folga até 120): ' + nV1);
-  ok(C.length >= 6 * US.length && C.length <= 12 * US.length, 'o atlas inteiro tem de 6 a 12 conexões por unidade com arquivo (' + US.length + ' unidades): ' + C.length);
+  { const CU = C.filter(c => !/^c-v4-/.test(c.id)); ok(CU.length >= 6 * US.length && CU.length <= 12 * US.length, 'as conexões das unidades (sem as dos verbetes da volta 4) são de 6 a 12 por unidade com arquivo (' + US.length + ' unidades): ' + CU.length); }
   // as 15 fortes da trilha (desenho da trilha, seção 3): a 10 caiu na conferência e as reservas entraram
   const FORTES = { 1: 'c-u02-cabeca-de-boi', 2: 'c-forte-buda-de-toga', 3: 'c-forte-aristoteles-deserto', 4: 'c-forte-cinco-vozes', 5: 'c-u02-diluvio', 6: 'c-u07-jones-familia', 7: 'c-forte-paraiso', 8: 'c-forte-prensa-teses', 9: 'c-forte-onda-arles', 10: 'c-forte-schopenhauer-upanixades', 11: 'c-u09-kardec-umbanda', 12: 'c-u09-umbanda-quimbundo', 13: 'c-u01-gobekli-agricultura', 14: 'c-forte-vulcao-frankenstein', 15: 'c-forte-dezesseis', reserva: 'c-forte-kandinsky-teosofia' };
   const faltaF = Object.entries(FORTES).filter(([, id]) => !CID.has(id));
@@ -524,13 +524,13 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
 
   // os cuidados de conteúdo que dá para conferir por texto
   const probK = [];
-  // (1) a frase do ópio nunca anda sozinha: todo texto com "ópio" traz "suspiro" (as frases da cena frase-inteira contam juntas)
+  // (1) a frase do ópio nunca anda sozinha: todo texto com "ópio do povo" traz "suspiro" (a guerra do ópio e o ópio como droga não contam) (as frases da cena frase-inteira contam juntas)
   const semSuspiro = [];
   const anda = (o, onde) => {
-    if (typeof o === 'string') { if (/ópio/i.test(o) && !/suspiro/i.test(o)) semSuspiro.push(onde + ': ' + o.slice(0, 60)); return; }
+    if (typeof o === 'string') { if (/ópio d[oa] povo/i.test(o) && !/suspiro/i.test(o)) semSuspiro.push(onde + ': ' + o.slice(0, 60)); return; }
     if (Array.isArray(o)) return o.forEach((x, i) => anda(x, onde));
     if (o && typeof o === 'object') {
-      if (Array.isArray(o.frases) && typeof o.famosa === 'number') { const j = o.frases.map(f => (f && f.texto) || '').join(' '); if (/ópio/i.test(j) && !/suspiro/i.test(j)) semSuspiro.push(onde + ': frases da frase-inteira'); for (const [k, v] of Object.entries(o)) if (k !== 'frases') anda(v, onde); return; }
+      if (Array.isArray(o.frases) && typeof o.famosa === 'number') { const j = o.frases.map(f => (f && f.texto) || '').join(' '); if (/ópio d[oa] povo/i.test(j) && !/suspiro/i.test(j)) semSuspiro.push(onde + ': frases da frase-inteira'); for (const [k, v] of Object.entries(o)) if (k !== 'frases') anda(v, onde); return; }
       for (const v of Object.values(o)) anda(v, onde);
     }
   };

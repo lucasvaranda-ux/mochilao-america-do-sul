@@ -1,0 +1,653 @@
+{
+ "v": 1,
+ "no": "evangelhos",
+ "lote": "g06ea",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Evangelho",
+  "Gospels",
+  "Euangélion",
+  "Εὐαγγέλιον",
+  "Evangelho de Marcos",
+  "Evangelho de Mateus",
+  "Evangelho de Lucas",
+  "Evangelho de João",
+  "Evangelhos sinóticos",
+  "Quatro evangelhos"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os Evangelhos são quatro livros curtos, escritos em grego entre os anos 70 e 100: Marcos, Mateus, Lucas e João. Cada um conta, do seu jeito, a vida de Jesus: o batismo, a pregação na Galileia, a última semana em Jerusalém, a cruz e o túmulo vazio.",
+      "Evangelho quer dizer boa notícia, e é com essa palavra que Marcos abre o seu livro."
+     ],
+     "afirma": [
+      "e1",
+      "e3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O menino em Belém",
+     "texto": [
+      "Lucas conta que um decreto de César Augusto manda todos se recensearem. José sobe de Nazaré a Belém, a cidade de Davi, com Maria, grávida. Ali nasce o menino; ela o enrola em panos e o deita numa manjedoura, porque não há lugar na hospedaria. Um anjo anuncia a pastores que nasceu o Salvador, e eles vão ver. Mateus conta outra visita: magos do Oriente, que seguiram uma estrela."
+     ],
+     "afirma": [
+      "e2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O batismo no Jordão",
+     "texto": [
+      "Marcos começa assim: princípio do evangelho de Jesus Cristo. No deserto, João, vestido de pelo de camelo, batiza e avisa que vem alguém mais forte do que ele. Jesus chega de Nazaré e é batizado no Jordão. Ao sair da água, vê o céu se abrir e o Espírito descer como uma pomba. Uma voz diz: tu és o meu Filho amado. Depois ele passa quarenta dias no deserto, tentado por Satanás."
+     ],
+     "afirma": [
+      "e3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O Reino na Galileia",
+     "texto": [
+      "João é preso, e Jesus vai para a Galileia anunciar que o Reino de Deus está perto. Ensina na sinagoga de Cafarnaum. Compara o Reino a um grão de mostarda, a menor das sementes, que cresce até as aves pousarem à sua sombra. Em Mateus, sobe a um monte e diz quem é feliz. Felizes os pobres de espírito, os que choram e os mansos. Felizes os que têm fome e sede de justiça, os misericordiosos, os puros de coração e os que promovem a paz."
+     ],
+     "afirma": [
+      "e4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A última semana",
+     "texto": [
+      "Jesus entra em Jerusalém num jumentinho, e o povo grita hosana. No Templo, derruba as mesas dos cambistas, e os sacerdotes e os escribas passam a procurar um jeito de matá-lo. Na ceia da Páscoa, ele parte o pão: isto é o meu corpo. No Getsêmani, reza e encontra os discípulos dormindo. Judas, um dos doze, chega com gente armada e o entrega com um beijo. Pilatos pergunta se ele é o rei dos judeus, solta Barrabás e manda crucificá-lo. Na cruz escrevem: o rei dos judeus. Na hora nona, ele grita: meu Deus, meu Deus, por que me abandonaste?"
+     ],
+     "afirma": [
+      "e5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O túmulo vazio",
+     "texto": [
+      "Passado o sábado, Maria Madalena, Maria, mãe de Tiago, e Salomé vão ao túmulo com perfumes. A pedra está rolada. Dentro, um jovem de branco diz: ele ressuscitou, não está aqui; avisai os discípulos e Pedro que ele vai adiante de vós para a Galileia. Em Marcos, a história para aí: elas fogem tremendo e não contam nada a ninguém, porque têm medo."
+     ],
+     "afirma": [
+      "e6"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O menino em Belém"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O batismo no Jordão"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O Reino na Galileia"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A última semana"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O túmulo vazio",
+        "img": "i-u17-evangelhos-etiopia"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem da história: o nascimento em Belém, como Lucas conta; o batismo no Jordão, como Marcos conta; a pregação do Reino na Galileia; a última semana em Jerusalém, da entrada à cruz; e o túmulo vazio, com o fim abrupto de Marcos."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Jesus",
+        "outros_nomes": [
+         "Yeshua",
+         "o Nazareno"
+        ],
+        "linha": "Um pregador de Nazaré, na Galileia. Anuncia que o Reino de Deus está perto.",
+        "no": "yeshua",
+        "afirma": "e4"
+       },
+       {
+        "nome": "Maria",
+        "linha": "A mãe. Em Lucas, dá à luz em Belém, longe de casa.",
+        "no": "maria",
+        "afirma": "e2"
+       },
+       {
+        "nome": "José",
+        "linha": "O noivo de Maria, da casa de Davi. Leva a família de Nazaré a Belém para o recenseamento.",
+        "afirma": "e2"
+       },
+       {
+        "nome": "João Batista",
+        "linha": "Batiza no deserto, vestido de pelo de camelo, e anuncia alguém mais forte do que ele.",
+        "no": "joao-batista",
+        "afirma": "e3"
+       },
+       {
+        "nome": "Pedro",
+        "outros_nomes": [
+         "Simão",
+         "Cefas"
+        ],
+        "linha": "Discípulo de Jesus. O jovem do túmulo vazio manda avisar os discípulos e Pedro.",
+        "afirma": "e6"
+       },
+       {
+        "nome": "Judas Iscariotes",
+        "linha": "Um dos doze. É ele quem leva os homens armados até Jesus.",
+        "afirma": "e5"
+       },
+       {
+        "nome": "Maria Madalena",
+        "linha": "Vai ao túmulo com perfumes, passado o sábado, e o encontra aberto.",
+        "no": "maria-madalena",
+        "afirma": "e6"
+       },
+       {
+        "nome": "Os sacerdotes e os escribas",
+        "linha": "Os chefes do Templo. Temem o pregador, porque o povo fica admirado com o que ele ensina.",
+        "afirma": "e5"
+       },
+       {
+        "nome": "Pôncio Pilatos",
+        "linha": "O governador da Judeia. Pergunta ao preso se ele é o rei dos judeus.",
+        "afirma": "e5"
+       },
+       {
+        "nome": "Barrabás",
+        "linha": "Um preso. A multidão pede que ele seja solto no lugar de Jesus.",
+        "afirma": "e5"
+       }
+      ]
+     },
+     "descricao": "Dez nomes da história: Jesus, o pregador de Nazaré; Maria, a mãe; José, o noivo dela; João Batista, que batiza no deserto; Pedro, discípulo de Jesus; Judas Iscariotes, um dos doze; e Maria Madalena, que vai ao túmulo. Os sacerdotes e os escribas são os chefes do Templo. Pôncio Pilatos é o governador da Judeia, e Barrabás, um preso."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Por que escreveram",
+     "texto": [
+      "Dois dos evangelistas dizem por que escrevem. Lucas abre o seu livro dizendo que muitos já tinham posto em ordem o que se contava, como as testemunhas transmitiram desde o começo. Ele também resolveu escrever tudo em ordem, para que um certo Teófilo conheça a certeza do que aprendeu.",
+      "João fecha o seu dizendo que Jesus fez muitos outros sinais que não estão ali, e que aqueles foram escritos para que se creia."
+     ],
+     "afirma": [
+      "e7"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "No dia chamado do Sol, todos os que moram nas cidades ou no campo se reúnem num mesmo lugar, e se leem as memórias dos apóstolos ou os escritos dos profetas, enquanto o tempo permite.",
+     "obra": "Primeira Apologia",
+     "onde": "capítulo 67",
+     "autor": "Justino",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa de The Ante-Nicene Fathers",
+     "fonte": "s3"
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Quem eram os quatro",
+     "texto": [
+      "Mais tarde, a igreja deu um nome a cada livro. Irineu de Lyon conta a tradição: Mateus escreveu entre os hebreus; Marcos pôs por escrito o que Pedro pregava; Lucas, o que Paulo pregava; e João escreveu o seu em Éfeso.",
+      "Os próprios livros não trazem o nome de quem os escreveu. Os títulos vieram da tradição."
+     ],
+     "afirma": [
+      "e8",
+      "e1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Três que se parecem e um diferente",
+     "texto": [
+      "Mateus, Marcos e Lucas se parecem tanto que se leem lado a lado. Em 1924, B. H. Streeter resumiu o que já era a visão aceita: Marcos veio primeiro. Mateus repete 90% do assunto de Marcos, quase com as mesmas palavras, e Lucas, um pouco mais da metade.",
+      "O que Mateus e Lucas têm em comum e Marcos não tem, uns 200 versículos, quase todos falas de Jesus, viria de um livro perdido. Os estudiosos o chamam de Q."
+     ],
+     "afirma": [
+      "e10"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Por que quatro",
+     "texto": [
+      "Irineu escreve que os evangelhos não podem ser mais nem menos do que quatro. O argumento dele: são quatro as regiões do mundo e quatro os ventos principais."
+     ],
+     "afirma": [
+      "e8"
+     ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-u17-evangelho-mateus"
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Do grego para o mundo",
+     "texto": [
+      "Os quatro foram escritos em grego comum, o coiné. A tradição que Irineu conta já espalha os autores pelo mapa: Mateus escreve entre os hebreus, enquanto Pedro e Paulo pregam em Roma; João escreve em Éfeso, na Ásia.",
+      "E chegaram longe: mais de mil anos depois, nas terras altas da Etiópia, ainda se faziam livros dos Evangelhos à mão."
+     ],
+     "afirma": [
+      "e1",
+      "e8",
+      "e9"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "geo-jerusalem",
+       "geo-mediterraneo",
+       "etiopia-crista",
+       "aleijadinho"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa com quatro pontos: Jerusalém, onde a história termina; o Mediterrâneo, onde os evangelhos foram escritos em grego e lidos nas cidades; a Etiópia cristã, onde os Evangelhos eram copiados e pintados à mão; e Minas Gerais, onde o Aleijadinho esculpiu três cenas da Paixão."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O Evangelho no Corão",
+     "texto": [
+      "O Corão também fala de um Evangelho. Diz que Deus deu a Jesus, filho de Maria, o Evangelho, com orientação e luz, confirmando a Lei que veio antes.",
+      "O tradutor inglês J. M. Rodwell avisa numa nota que esse Evangelho não é o livro do Novo Testamento, mas a revelação que Deus fez a Jesus."
+     ],
+     "afirma": [
+      "e11"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06ea-evangelhos-aleijadinho",
+      "c-v4-g06ea-evangelhos-etiopia-crista",
+      "c-v4-g06ea-yeshua-corao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Um livro etíope em Nova York",
+     "texto": [
+      "No Metropolitan Museum, em Nova York, está um Livro dos Evangelhos feito nas terras altas da Etiópia, no fim do século 14 ou no começo do 15. É de pergaminho, com capas de madeira de acácia, pintado a têmpera."
+     ],
+     "afirma": [
+      "e9"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-u17-evangelhos-etiopia"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Quem escreveu, e quando",
+     "texto": [
+      "A tradição que Irineu conta liga cada livro a alguém próximo de Jesus. Mateus escreveu entre os hebreus; Marcos era o intérprete de Pedro; Lucas, o companheiro de Paulo; e João, o discípulo que se recostou no peito do Senhor. A maioria dos estudiosos de hoje lê os quatro como livros anônimos, escritos entre 70 e 100, e acha que os nomes vieram depois."
+     ],
+     "afirma": [
+      "e8",
+      "e1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Como termina Marcos",
+     "texto": [
+      "Nos dois manuscritos completos mais antigos, ambos do século 4, Marcos acaba em 16:8: as mulheres fogem do túmulo com medo e não contam nada a ninguém. Os doze versículos seguintes, com as aparições de Jesus, não estão lá."
+     ],
+     "afirma": [
+      "e12",
+      "e6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "e1",
+   "tipo": "fato",
+   "texto": "Os quatro evangelhos foram escritos em grego comum, o coiné. Marcos é de por volta do ano 70; Mateus e Lucas, de 80 a 90; João, de 90 a 100. Os quatro são anônimos, como as biografias da época; os nomes vieram da tradição. A palavra grega euangélion quer dizer boa notícia e, no século 2, passou a nomear também os livros que contavam essa notícia.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos que ela resume não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e2",
+   "tipo": "tradicao",
+   "texto": "Lucas conta que saiu um decreto de César Augusto para que todo o mundo fosse recenseado. José, que é da casa de Davi, sobe de Nazaré, na Galileia, a Belém, a cidade de Davi, com Maria, sua noiva, que está grávida. Ali ela dá à luz o primeiro filho, envolve-o em panos e o deita numa manjedoura, porque não havia lugar na hospedaria. Um anjo anuncia a pastores que nasceu o Salvador, e eles vão depressa e acham o menino. Mateus conta outra visita: magos do Oriente, que viram a estrela dele e chegam a Jerusalém perguntando pelo rei dos judeus que acabou de nascer.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lucas 2:1 a 16 e Mateus 2:1 e 2, na versão inglesa King James",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e3",
+   "tipo": "tradicao",
+   "texto": "Marcos começa assim: princípio do evangelho de Jesus Cristo, Filho de Deus. João batiza no deserto, vestido de pelo de camelo, comendo gafanhotos e mel silvestre, e anuncia que vem depois dele alguém mais forte. Jesus chega de Nazaré e é batizado no Jordão. Ao sair da água, vê os céus se abrirem e o Espírito descer como uma pomba, e uma voz diz: tu és o meu Filho amado. Logo o Espírito o leva ao deserto, onde ele passa quarenta dias, tentado por Satanás, entre as feras.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcos 1:1 a 13, na versão King James",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e4",
+   "tipo": "tradicao",
+   "texto": "Depois que João é preso, Jesus vai para a Galileia e anuncia que o Reino de Deus está perto. Ensina na sinagoga de Cafarnaum. Compara o Reino a um grão de mostarda, a menor das sementes, que cresce até as aves pousarem à sua sombra. Num monte, Mateus põe na boca dele as bem-aventuranças: felizes os pobres de espírito, os que choram, os mansos, os que têm fome e sede de justiça, os misericordiosos, os puros de coração e os que promovem a paz.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcos 1:14 a 21 e 4:30 a 32 e Mateus 5:1 a 9, na versão King James",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e5",
+   "tipo": "tradicao",
+   "texto": "Jesus entra em Jerusalém montado num jumentinho, e o povo grita hosana. No Templo, derruba as mesas dos cambistas. Os sacerdotes e os escribas procuram um jeito de matá-lo, porque o temem: o povo todo está admirado com o que ele ensina. Na ceia da Páscoa, ele parte o pão: isto é o meu corpo. No Getsêmani, reza e encontra os discípulos dormindo. Judas, um dos doze, chega com gente armada e o entrega com um beijo. De manhã, o conselho o leva a Pilatos, que Lucas chama de governador da Judeia. Pilatos pergunta: és tu o rei dos judeus? A multidão pede Barrabás. Pilatos solta Barrabás, manda açoitar Jesus e o entrega para ser crucificado. Na cruz escrevem a acusação: o rei dos judeus. Na hora nona, ele grita: meu Deus, meu Deus, por que me abandonaste?",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcos 11:7 a 18, 14:12 a 46 e 15:1 a 37, e Lucas 3:1, na versão King James",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e6",
+   "tipo": "tradicao",
+   "texto": "Passado o sábado, Maria Madalena, Maria, mãe de Tiago, e Salomé vão ao túmulo bem cedo, com perfumes para ungir o corpo. A pedra, que era muito grande, já está rolada. Lá dentro, um jovem vestido de branco diz: não vos assusteis; buscais Jesus de Nazaré, que foi crucificado; ele ressuscitou, não está aqui; ide dizer aos discípulos e a Pedro que ele vai adiante de vós para a Galileia. Elas fogem do túmulo tremendo e não dizem nada a ninguém, porque tinham medo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcos 16:1 a 8, na versão King James",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e7",
+   "tipo": "fato",
+   "texto": "Lucas abre o seu evangelho dizendo a Teófilo que muitos já tinham tentado pôr em ordem os fatos, como os transmitiram os que foram testemunhas e ministros da palavra desde o começo, e que ele também resolveu escrever tudo em ordem, para que Teófilo conheça a certeza do que aprendeu. João fecha o seu dizendo que Jesus fez muitos outros sinais que não estão escritos ali, e que estes foram escritos para que se creia que Jesus é o Cristo, o Filho de Deus.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e8",
+   "tipo": "tradicao",
+   "texto": "Irineu de Lyon conta o que a igreja dizia sobre os autores. Mateus escreveu um evangelho entre os hebreus, na língua deles, quando Pedro e Paulo pregavam em Roma. Marcos, discípulo e intérprete de Pedro, pôs por escrito o que Pedro pregava. Lucas, companheiro de Paulo, registrou num livro o evangelho que Paulo pregava. E João, o discípulo que se recostou no peito do Senhor, publicou o seu quando morava em Éfeso, na Ásia. Irineu diz ainda que os evangelhos não podem ser mais nem menos do que quatro, porque são quatro as regiões do mundo e quatro os ventos principais.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Irineu de Lyon, Contra as heresias 3.1.1 e 3.11.8, na tradução inglesa de The Ante-Nicene Fathers",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e9",
+   "tipo": "fato",
+   "texto": "O Metropolitan Museum de Nova York guarda um Livro dos Evangelhos feito nas terras altas da Etiópia, na região do lago Tana, no fim do século 14 ou no começo do 15. É de pergaminho, com capas de madeira de acácia, pintado a têmpera e escrito a tinta.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e10",
+   "tipo": "leitura",
+   "texto": "Para B. H. Streeter, que chama isso de visão aceita, Marcos foi fonte de Mateus e de Lucas. Mateus reproduz 90% do assunto de Marcos, quase sempre com as mesmas palavras; Lucas, um pouco mais da metade. Os cerca de 200 versículos, quase todos discursos, que Mateus e Lucas têm em comum e que não estão em Marcos viriam de um documento perdido, que os estudiosos chamam de Q.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "B. H. Streeter, The Four Gospels (1924), na edição de 1925",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e11",
+   "tipo": "fato",
+   "texto": "O Corão diz que Deus fez Jesus, filho de Maria, seguir os passos dos profetas, confirmando a Lei que veio antes dele, e que lhe deu o Evangelho, com orientação e luz. Numa nota, o tradutor J. M. Rodwell explica que esse Evangelho não é o volume do Novo Testamento, mas a revelação feita a Jesus pelo próprio Deus.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "e12",
+   "tipo": "fato",
+   "texto": "Os dois manuscritos completos mais antigos de Marcos, o Códice Sinaítico e o Códice Vaticano, ambos do século 4, não trazem os últimos doze versículos (16:9 a 20), com as aparições de Jesus. Terminam em 16:8, com as mulheres fugindo do túmulo. No Vaticano, depois de 16:8 há uma coluna deixada em branco.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos que ela resume não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-evangelhos-c1",
+   "tipo": "pergunta",
+   "frente": "Qual é o evangelho mais antigo, para a maioria dos estudiosos?",
+   "verso": "Marcos, escrito por volta do ano 70."
+  },
+  {
+   "id": "v-evangelhos-c2",
+   "tipo": "pergunta",
+   "frente": "Por que Irineu diz que os evangelhos são quatro, nem mais nem menos?",
+   "verso": "Porque são quatro as regiões do mundo e quatro os ventos principais."
+  },
+  {
+   "id": "v-evangelhos-c3",
+   "tipo": "pergunta",
+   "frente": "Como termina Marcos nos dois manuscritos completos mais antigos?",
+   "verso": "Em 16:8: as mulheres fogem do túmulo com medo e não dizem nada a ninguém."
+  },
+  {
+   "id": "v-evangelhos-c4",
+   "tipo": "pergunta",
+   "frente": "O que é Q, para B. H. Streeter?",
+   "verso": "O livro perdido de onde viriam os cerca de 200 versículos que Mateus e Lucas têm em comum e Marcos não tem."
+  },
+  {
+   "id": "v-evangelhos-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g06ea-evangelhos-aleijadinho"
+  },
+  {
+   "id": "v-evangelhos-c6",
+   "tipo": "pergunta",
+   "frente": "Segundo Justino, o que se lia nas reuniões dos cristãos no dia do Sol?",
+   "verso": "As memórias dos apóstolos ou os escritos dos profetas.",
+   "img": "i-u17-evangelhos-etiopia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-u17-evangelho-mateus",
+   "por_que": "O Evangelho de Mateus filmado por Pasolini, cena por cena, em preto e branco."
+  },
+  {
+   "site": {
+    "titulo": "Bíblia, versão inglesa King James, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/10",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os quatro evangelhos inteiros, para ler Marcos de uma vez, em uma hora."
+  },
+  {
+   "site": {
+    "titulo": "B. H. Streeter, The Four Gospels (1924), em inglês, no Internet Archive",
+    "url": "https://archive.org/details/fourgospelsstudy1925stre",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O livro clássico sobre por que Marcos veio primeiro e o que seria Q."
+  },
+  {
+   "site": {
+    "titulo": "The Ante-Nicene Fathers, volume 1, em inglês, no Internet Archive",
+    "url": "https://archive.org/details/antenicenefather01robe",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Justino conta as reuniões de domingo; Irineu explica por que os evangelhos são quatro."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso do Novo Testamento nem por um leitor cristão dos Evangelhos."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Bíblia, versão inglesa King James (1611), no Project Gutenberg: os evangelhos de Mateus, Marcos, Lucas e João",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Irineu de Lyon, Contra as heresias, livro 3, capítulos 1 e 11, em The Ante-Nicene Fathers, volume 1 (1885): Justino, Primeira Apologia, e Irineu, Contra as heresias, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/antenicenefather01robe",
+   "autor": "Irineu de Lyon",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Justino, Primeira Apologia, capítulo 67, em The Ante-Nicene Fathers, volume 1 (1885): Justino, Primeira Apologia, e Irineu, Contra as heresias, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/antenicenefather01robe",
+   "autor": "Justino",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "B. H. Streeter, The Four Gospels: A Study of Origins (Londres, Macmillan, 1924; edição de 1925), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/fourgospelsstudy1925stre",
+   "autor": "B. H. Streeter",
+   "ano": 1924,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Gospel",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Gospel",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Mark 16",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Mark_16",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "O Corão, tradução inglesa de J. M. Rodwell (1861), no Project Gutenberg: suras 5 e 57, com as notas do tradutor",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2800",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "The Metropolitan Museum of Art, ficha do objeto 1998.66 (Book of the Gospels), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/317618",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Lote g06ea, 08/12/2026. A imagem é a do Livro dos Evangelhos da Etiópia que a unidade 17 já usa (i-u17-evangelhos-etiopia), reaproveitada pelo id. O texto dos evangelhos foi lido na versão King James do Project Gutenberg; o Novo Testamento grego do Perseus não foi aberto. A Wikipedia sustenta só as datas, o anonimato e o fim de Marcos (media). Conferência de 09/12/2026: todos os versículos reabertos na King James do Project Gutenberg; Irineu e Justino reabertos no volume 1 de The Ante-Nicene Fathers; Streeter, o Corão de Rodwell e a ficha do Met reabertos. Corrigidos: as linhas de Pedro, Maria Madalena, dos sacerdotes, de Pilatos e de Barrabás em Quem é quem, que diziam mais do que as afirmações; e10 e o bloco b9 passam a dizer que Streeter resumia a visão já aceita."
+}

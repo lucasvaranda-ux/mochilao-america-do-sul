@@ -1,0 +1,599 @@
+{
+  "v": 1,
+  "no": "megalitos",
+  "lote": "g03eb",
+  "molde": "povo",
+  "tamanho": "completo",
+  "nomes": [
+    "Stonehenge",
+    "Newgrange",
+    "Brú na Bóinne",
+    "Carnac",
+    "Dólmen",
+    "Menir",
+    "Menhir",
+    "Megaliths",
+    "Cromeleque"
+  ],
+  "secoes": [
+    {
+      "id": "em-uma-frase",
+      "titulo": "Em uma frase",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b1",
+          "texto": [
+            "Na costa da Europa há cerca de 35 mil monumentos de pedras enormes, erguidos por agricultores que não escreviam: túmulos, pedras em pé, círculos e fileiras. Os mais famosos, Stonehenge, na Inglaterra, e Newgrange, na Irlanda, se alinham com o sol dos solstícios."
+          ],
+          "afirma": [
+            "f1",
+            "f3",
+            "f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onde-e-quando",
+      "titulo": "Onde e quando",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b2",
+          "titulo": "Da Bretanha para a costa da Europa",
+          "texto": [
+            "A palavra megalito vem do grego e quer dizer pedra grande. Eles ficam quase todos perto do mar: na costa atlântica, da Suécia e da Dinamarca a Portugal, e no Mediterrâneo, da Espanha a Malta.",
+            "Os primeiros túmulos de pedra eram pequenas câmaras de lajes, cobertas por um monte de terra ou de pedras. Pelas datas de carbono, surgiram entre 4794 e 3986 a.C., provavelmente num intervalo de só 200 a 300 anos, no noroeste da França e em outros pontos da costa. O túmulo de Saint-Michel, em Carnac, na Bretanha, teve a primeira fase de obras entre 4782 e 4594 a.C."
+          ],
+          "afirma": [
+            "f1",
+            "f2"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b3",
+          "titulo": "Stonehenge e Newgrange",
+          "texto": [
+            "Newgrange, um túmulo com corredor de pedra na Irlanda, foi feito por volta de 3100 a.C. Stonehenge, na Inglaterra, começou por volta de 3100 a.C., com uma vala e um barranco, e foi mudando até cerca de 1600 a.C. O círculo de grandes pedras de arenito foi erguido entre 2600 e 2400 a.C."
+          ],
+          "afirma": [
+            "f3",
+            "f4"
+          ]
+        },
+        {
+          "t": "peca",
+          "peca": "linha-local",
+          "args": {
+            "nos": [
+              "gobekli-tepe",
+              "megalitos",
+              "celtas-druidas",
+              "vikings"
+            ],
+            "de": -10000,
+            "ate": 1100
+          },
+          "descricao": "Uma linha do tempo de 10000 a.C. ao ano 1100 com quatro faixas: Göbekli Tepe, os megalitos da Europa (c. 4800 a 1600 a.C.), os celtas e os druidas (desde c. 800 a.C.) e os vikings (793 a 1066)."
+        }
+      ]
+    },
+    {
+      "id": "como-vive",
+      "titulo": "Como vive e crê",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b4",
+          "titulo": "Túmulos virados para o sol",
+          "texto": [
+            "Por toda a Europa, os túmulos de pedra costumam estar virados para o leste ou o sudeste, para onde o sol nasce.",
+            "Em Newgrange, no nascer do sol do solstício de inverno, a luz entra por uma abertura acima da porta e enche a câmara do fundo. Stonehenge se alinha com o nascer do sol no solstício de verão e com o pôr do sol no de inverno."
+          ],
+          "afirma": [
+            "f1",
+            "f4",
+            "f3"
+          ]
+        },
+        {
+          "t": "peca",
+          "peca": "dois-lados",
+          "args": {
+            "titulo": "Dois monumentos, o mesmo sol",
+            "esquerda": {
+              "titulo": "Stonehenge",
+              "itens": [
+                {
+                  "rotulo": "quando",
+                  "texto": "em fases, de c. 3100 a 1600 a.C."
+                },
+                {
+                  "rotulo": "o sol",
+                  "texto": "alinhado com o nascer do sol no solstício de verão e com o pôr no de inverno"
+                },
+                {
+                  "rotulo": "os mortos",
+                  "texto": "ossos humanos depositados desde c. 3000 a.C., por pelo menos 500 anos"
+                }
+              ]
+            },
+            "direita": {
+              "titulo": "Newgrange",
+              "itens": [
+                {
+                  "rotulo": "quando",
+                  "texto": "c. 3100 a.C."
+                },
+                {
+                  "rotulo": "o sol",
+                  "texto": "no solstício de inverno, a luz entra por uma abertura sobre a porta e enche a câmara"
+                },
+                {
+                  "rotulo": "os mortos",
+                  "texto": "um túmulo com corredor, com restos humanos lá dentro"
+                }
+              ]
+            },
+            "pontes": [
+              "Os dois foram feitos por gente que não escrevia, e os dois marcam o sol dos solstícios."
+            ],
+            "fonte": "s2"
+          },
+          "descricao": "Stonehenge e Newgrange lado a lado: quando foram feitos (Stonehenge em fases de c. 3100 a 1600 a.C.; Newgrange por volta de 3100 a.C.), como se alinham com o sol dos solstícios e o que guardam dos mortos."
+        },
+        {
+          "t": "texto",
+          "id": "b5",
+          "titulo": "Para que servia Stonehenge?",
+          "texto": [
+            "Ninguém sabe ao certo. Nos anos 1960, Gerald Hawkins defendeu que era um observatório do sol e da lua. Os arqueólogos Geoffrey Wainwright e Timothy Darvill propuseram um lugar de cura. Mike Parker Pearson lembra que foi um lugar de enterro desde o começo: ossos humanos foram depositados ali a partir de cerca de 3000 a.C., por pelo menos 500 anos."
+          ],
+          "afirma": [
+            "f3"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b6",
+          "titulo": "Uma família no alto?",
+          "texto": [
+            "Em Newgrange, no nicho mais decorado da câmara do fundo, foram achados os restos de um homem adulto. O DNA mostrou que os pais dele eram parentes de primeiro grau: irmãos, ou pai ou mãe e filho. Parentes dele estavam em outros túmulos, entre eles os de Carrowmore e Carrowkeel, uns 150 quilômetros a oeste.",
+            "Para a equipe de Lara Cassidy, que fez o estudo em 2020, isso sugere uma elite que se casava entre si, com a aceitação de todos. É uma leitura dos autores."
+          ],
+          "afirma": [
+            "f6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historias",
+      "titulo": "Histórias",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b7",
+          "titulo": "Merlim e a Dança dos Gigantes",
+          "texto": [
+            "Geoffrey de Monmouth conta que o rei Aurélio queria um monumento para os seus chefes mortos. Merlim mandou buscar a Dança dos Gigantes, num monte da Irlanda: pedras enormes que gigantes tinham trazido da ponta da África e que curavam quem fosse lavado com a água delas.",
+            "O rei riu. Os bretões foram com um exército, venceram os irlandeses, mas não conseguiram mover as pedras com cordas e escadas. Merlim riu deles, montou as suas máquinas e desmontou tudo com facilidade. As pedras foram de navio para a Bretanha e erguidas em volta dos túmulos."
+          ],
+          "afirma": [
+            "f7"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b8",
+          "titulo": "O dia que não acabou",
+          "texto": [
+            "Na Irlanda, Newgrange é a casa dos deuses antigos, os Tuatha Dé Danann. Numa história, o Dagda deseja Boann, a deusa do rio Boyne, que mora ali com o marido, Elcmar. O Dagda manda Elcmar fazer uma viagem de um dia e faz o sol parar no céu. Quando Elcmar volta, achando que só se passou um dia, Boann já deu à luz um filho, Aengus.",
+            "Mais tarde, Aengus pede o lugar por um dia e uma noite, e depois diz que é dele para sempre, porque todo o tempo é feito de dias e noites."
+          ],
+          "afirma": [
+            "f5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "encontro",
+      "titulo": "O encontro com os de fora",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b9",
+          "titulo": "Os que chegaram depois",
+          "texto": [
+            "Por volta de 2500 a.C., um novo jeito de viver, conhecido pelos copos de cerâmica em forma de sino, já tinha se espalhado pela Europa ocidental. Na Grã-Bretanha, quem chegou com ele trazia muitos antepassados vindos das estepes.",
+            "O DNA antigo mostra que, em poucos séculos, cerca de 90% dos genes da população da ilha foram substituídos. Os genes de quem ergueu os primeiros monumentos ficaram em minoria."
+          ],
+          "afirma": [
+            "f9"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b10",
+          "titulo": "Stukeley: um templo dos druidas",
+          "texto": [
+            "Milênios depois, os estudiosos também chegaram de fora. Em 1740, o médico e pastor William Stukeley publicou um livro chamado Stonehenge, um templo restituído aos druidas britânicos. Para ele, os druidas eram da religião de Abraão e ergueram as pedras.",
+            "Stukeley acertou uma coisa: notou que a avenida de Stonehenge aponta para o nordeste, onde o sol nasce nos dias mais longos."
+          ],
+          "afirma": [
+            "f8",
+            "f3"
+          ]
+        },
+        {
+          "t": "foto",
+          "img": "i-v4-megalitos-dolmen-lundbye"
+        }
+      ]
+    },
+    {
+      "id": "hoje",
+      "titulo": "Hoje, na voz deles",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b11",
+          "titulo": "Os solstícios em Stonehenge",
+          "texto": [
+            "Os neodruidas chegaram a Stonehenge no século 20: em 1905, uma ordem de druidas fez lá uma iniciação. De 1985 até o fim dos anos 1990, ninguém podia entrar no círculo nos solstícios e equinócios. Depois de uma decisão do Tribunal Europeu dos Direitos Humanos, que reconheceu Stonehenge como lugar de culto de neodruidas e de outras religiões ligadas à terra, as portas se abriram de novo.",
+            "Em 2000, cerca de 7 mil pessoas foram ver o sol nascer no solstício de verão; em 2001, cerca de 10 mil."
+          ],
+          "afirma": [
+            "f10"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b12",
+          "titulo": "O sorteio de Newgrange",
+          "texto": [
+            "Em Newgrange, para ver de dentro a luz do solstício de inverno, é preciso ganhar um sorteio. Dezenas de milhares de pessoas se inscrevem, e 60 são escolhidas a cada ano, em grupos de dez, nos cinco dias em volta do solstício."
+          ],
+          "afirma": [
+            "f4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discute",
+      "titulo": "O que se discute",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b13",
+          "titulo": "Uma ideia que viajou pelo mar, ou muitas ideias?",
+          "texto": [
+            "Por muito tempo se achou que os megalitos vinham de um lugar só, o Oriente Próximo, e que viajaram pela costa. Depois das primeiras datas de carbono, nos anos 1970, ganhou força a ideia contrária: cada região teria inventado os seus.",
+            "Em 2019, Bettina Schulz Paulsson reuniu 2.410 datas de carbono e voltou à primeira ideia, com outro ponto de partida: o noroeste da França. Para ela, os megalitos se espalharam pelo mar, em três grandes fases."
+          ],
+          "afirma": [
+            "f12"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b14",
+          "titulo": "A pedra que veio da Escócia",
+          "texto": [
+            "A Pedra do Altar, um bloco de 6 toneladas no meio de Stonehenge, tem a mesma assinatura das rochas da bacia das Órcadas, no nordeste da Escócia. Isso quer dizer pelo menos 750 quilômetros de viagem, provavelmente por mar."
+          ],
+          "afirma": [
+            "f11"
+          ]
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "tipo": "fato",
+      "texto": "Há cerca de 35 mil megalitos na Europa, palavra que vem do grego megas, grande, e lithos, pedra: túmulos, pedras em pé, círculos, fileiras e templos. A maioria é do Neolítico e da Idade do Cobre e fica perto do mar, na costa atlântica (Suécia, Dinamarca, norte da Alemanha, Holanda, Bélgica, Escócia, Inglaterra, País de Gales, Irlanda, noroeste da França, norte da Espanha e Portugal) e no Mediterrâneo (sul da Espanha e da França, Córsega, Sardenha, Sicília, Malta, Baleares, Apúlia, norte da Itália e Suíça). Há sinais em toda a Europa de que os túmulos se viravam para o leste ou o sudeste, na direção do sol nascente.",
+      "fonte": "s1",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f2",
+      "tipo": "fato",
+      "texto": "Pelas datas de carbono, os primeiros túmulos megalíticos da Europa eram estruturas pequenas e fechadas, dólmens de lajes acima do chão cobertos por um monte de terra ou de pedras. Surgiram entre 4794 e 3986 a.C., provavelmente num intervalo de 200 a 300 anos, no noroeste da França, nas ilhas do Canal, na Catalunha, no sudoeste da França, na Córsega e na Sardenha. Os primeiros grandes túmulos surgem na Bretanha, sobretudo na região de Carnac, e a primeira fase de obras do túmulo de Saint-Michel, em Carnac, é de 4782 a 4594 a.C.",
+      "fonte": "s1",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f3",
+      "tipo": "disputa",
+      "texto": "Stonehenge foi feito em fases, de cerca de 3100 a.C., com a vala e o barranco em volta, até cerca de 1600 a.C.; o círculo de grandes pedras de arenito foi erguido entre 2600 e 2400 a.C. O monumento se alinha com o nascer do sol no solstício de verão e com o pôr do sol no de inverno, e ossos humanos foram depositados ali a partir de cerca de 3000 a.C., por pelo menos 500 anos. Para que ele servia é discutido.",
+      "fonte": "s2",
+      "certeza": "media",
+      "ressalva": "Vem da Wikipedia em inglês; os relatórios de escavação e os livros que ela cita não foram abertos.",
+      "de_quem": "arqueólogos resumidos pela Wikipedia em inglês",
+      "lados": [
+        {
+          "texto": "Era um observatório, montado para acompanhar o sol e a lua num ciclo de 56 anos.",
+          "de_quem": "Gerald Hawkins, nos anos 1960, segundo a Wikipedia",
+          "fonte": "s2"
+        },
+        {
+          "texto": "Era um lugar de cura, o que explicaria os muitos enterros na região e os sinais de doença e de ferimentos nos ossos.",
+          "de_quem": "Geoffrey Wainwright e Timothy Darvill, segundo a Wikipedia",
+          "fonte": "s2"
+        },
+        {
+          "texto": "Foi um lugar de enterro desde o começo até o auge.",
+          "de_quem": "Mike Parker Pearson, segundo a Wikipedia",
+          "fonte": "s2"
+        }
+      ],
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f4",
+      "tipo": "fato",
+      "texto": "Newgrange é um grande túmulo com corredor, no condado de Meath, na Irlanda, feito por volta de 3100 a.C., antes de Stonehenge e das pirâmides do Egito. Ele se alinha de modo que o sol nascente do solstício de inverno entra por uma abertura acima da entrada e enche a câmara do fundo. Hoje, para ver isso de dentro, é preciso ganhar um sorteio: das dezenas de milhares de inscritos, 60 são escolhidos por ano, em grupos de dez, nos cinco dias em volta do solstício.",
+      "fonte": "s3",
+      "certeza": "media",
+      "ressalva": "Vem da Wikipedia em inglês; os relatórios de escavação e a página do centro de visitantes não foram abertos.",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f5",
+      "tipo": "tradicao",
+      "texto": "Na tradição irlandesa, Newgrange (Síd in Broga) é uma porta para o Outro Mundo e morada dos Tuatha Dé Danann. Numa história, o Dagda deseja Boann, deusa do rio Boyne, que mora em Brú na Bóinne com o marido, Elcmar; ele manda Elcmar numa viagem de um dia e faz o sol parar, e Boann dá à luz Aengus. Mais tarde Aengus pede o Brú por um dia e uma noite e depois o reclama para sempre, porque todo o tempo é feito de dia e noite.",
+      "fonte": "s3",
+      "certeza": "media",
+      "ressalva": "Vem do resumo da Wikipedia em inglês; os textos irlandeses medievais que contam a história não foram abertos.",
+      "de_quem": "contos irlandeses medievais sobre o Brú, resumidos pela Wikipedia em inglês",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f6",
+      "tipo": "leitura",
+      "texto": "Lara Cassidy e colegas, num estudo de 2020 com 44 genomas antigos, acharam em Newgrange, no nicho mais decorado da câmara do fundo, um homem adulto filho de uma união entre parentes de primeiro grau, e os dados não dizem se os pais eram irmãos ou pai ou mãe e filho; acharam parentes dele em outros túmulos, entre eles os grandes cemitérios de Carrowmore e Carrowkeel, uns 150 quilômetros a oeste, perto do Atlântico. Eles leem isso como sinal de uma elite que se casava entre si, aceita pela sociedade, e lembram que uma tradição irlandesa escrita no século 11 fala de um rei construtor que faz o sol voltar a andar dormindo com a irmã.",
+      "fonte": "s4",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "Lara M. Cassidy e outros, A dynastic elite in monumental Neolithic society, Nature (2020)",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f7",
+      "tipo": "tradicao",
+      "texto": "Na História dos Reis da Bretanha, Aurélio quer um monumento para os chefes mortos, e Merlim manda buscar a Dança dos Gigantes, no monte Killaraus, na Irlanda: pedras enormes, místicas e curadoras, que gigantes trouxeram da ponta da África, e com cuja água lavavam os doentes. O rei ri. Os bretões vão com um exército, vencem o rei irlandês Gillomanius, mas não conseguem mover as pedras com cabos, cordas e escadas; Merlim ri deles, monta as suas máquinas e as desmonta com facilidade. As pedras vão de navio para a Bretanha e são erguidas em volta dos túmulos.",
+      "fonte": "s5",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "Geoffrey de Monmouth, História dos Reis da Bretanha, livro 8, capítulos 10 a 12, na tradução inglesa de J. A. Giles",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f8",
+      "tipo": "fato",
+      "texto": "Em 1740, William Stukeley, médico e pároco em Stamford, publicou Stonehenge, a Temple Restor'd to the British Druids. Ele escreve que os druidas foram inteiramente da religião de Abraão, ao menos nos primeiros tempos, e que a avenida de Stonehenge segue a linha principal do monumento, para o nordeste, onde o sol nasce nos dias mais longos.",
+      "fonte": "s6",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f9",
+      "tipo": "fato",
+      "texto": "Por volta de 2500 a.C., o complexo dos copos campaniformes já tinha se espalhado pela Europa ocidental. Na Grã-Bretanha, depois de 2450 a.C., aparecem pessoas com muita ascendência ligada às estepes, e a chegada desse complexo veio com a troca de cerca de 90% dos genes da população da ilha em poucos séculos.",
+      "fonte": "s7",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f10",
+      "tipo": "fato",
+      "texto": "Em agosto de 1905, a Ancient Order of Druids fez uma iniciação coletiva, com 259 membros novos, em Stonehenge. De 1985 até pouco antes do ano 2000, ninguém pôde entrar no círculo por motivo religioso nos solstícios e equinócios. Uma decisão do Tribunal Europeu dos Direitos Humanos, obtida por ativistas, reconheceu Stonehenge como lugar de culto de neodruidas e de outras religiões ligadas à terra, e as restrições caíram. Em 2000, cerca de 7 mil pessoas foram ao solstício de verão; em 2001, cerca de 10 mil.",
+      "fonte": "s2",
+      "certeza": "media",
+      "ressalva": "Vem da Wikipedia em inglês; a decisão do tribunal e os relatórios de visitantes que ela cita não foram abertos.",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f11",
+      "tipo": "fato",
+      "texto": "A Pedra do Altar de Stonehenge, um bloco de 6 toneladas, tem idades e química de minerais muito parecidas com as do Arenito Vermelho Antigo da bacia das Órcadas, no nordeste da Escócia. Isso quer dizer que veio de pelo menos 750 quilômetros, e a dificuldade de levar uma carga assim por terra sugere que foi por mar.",
+      "fonte": "s8",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f12",
+      "tipo": "disputa",
+      "texto": "Há duas hipóteses para a origem dos megalitos na Europa, e Bettina Schulz Paulsson, em 2019, com 2.410 datas de carbono, tomou partido de uma delas.",
+      "fonte": "s1",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "arqueólogos resumidos por Schulz Paulsson (2019)",
+      "lados": [
+        {
+          "texto": "Uma origem só, de onde a ideia se espalhou: para Montelius, no fim do século 19, o Oriente Próximo; para Childe, uma difusão pelo mar, levada por sacerdotes que migravam.",
+          "de_quem": "Oscar Montelius e V. Gordon Childe, segundo Schulz Paulsson",
+          "fonte": "s1"
+        },
+        {
+          "texto": "Desenvolvimentos independentes em cada região, ideia que ganhou força com as primeiras datas de carbono, nos anos 1970, e dominou as pesquisas desde então.",
+          "de_quem": "a maioria dos estudiosos desde os anos 1970, segundo Schulz Paulsson",
+          "fonte": "s1"
+        },
+        {
+          "texto": "As datas apoiam a difusão pelo mar em três grandes fases, a partir do noroeste da França, onde estão os únicos monumentos anteriores aos megalitos.",
+          "de_quem": "Bettina Schulz Paulsson (2019)",
+          "fonte": "s1"
+        }
+      ],
+      "conferido_em": "2026-12-10"
+    }
+  ],
+  "cartoes": [
+    {
+      "id": "v-megalitos-c1",
+      "tipo": "pergunta",
+      "frente": "Quantos megalitos existem ainda na Europa, e onde ficam quase todos?",
+      "verso": "Cerca de 35 mil, quase todos perto do mar: na costa atlântica e no Mediterrâneo."
+    },
+    {
+      "id": "v-megalitos-c2",
+      "tipo": "pergunta",
+      "frente": "Onde surgiram os primeiros túmulos megalíticos, segundo as datas de carbono reunidas em 2019?",
+      "verso": "No noroeste da França e em outros pontos da costa, entre 4794 e 3986 a.C.; de lá se espalharam pelo mar."
+    },
+    {
+      "id": "v-megalitos-c3",
+      "tipo": "pergunta",
+      "frente": "Em que dia do ano a luz do sol entra até o fundo de Newgrange?",
+      "verso": "No nascer do sol do solstício de inverno, por uma abertura acima da entrada."
+    },
+    {
+      "id": "v-megalitos-c4",
+      "tipo": "pergunta",
+      "frente": "Segundo Geoffrey de Monmouth, quem trouxe as pedras de Stonehenge, e de onde?",
+      "verso": "Merlim, de um monte da Irlanda: a Dança dos Gigantes, pedras curadoras que gigantes tinham trazido da África."
+    },
+    {
+      "id": "v-megalitos-c5",
+      "tipo": "conexao",
+      "conexao": "c-v4-g03eb-megalitos-druidas"
+    },
+    {
+      "id": "v-megalitos-c6",
+      "tipo": "onde",
+      "frente": "Onde fica Stonehenge?",
+      "no": "megalitos"
+    }
+  ],
+  "vozes": [],
+  "ver_e_ler": [
+    {
+      "site": {
+        "titulo": "Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe, no PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "O mapa e as datas dos primeiros megalitos da Europa, com a história da discussão desde o século 19."
+    },
+    {
+      "site": {
+        "titulo": "Geoffrey de Monmouth, História dos Reis da Bretanha, em Old English Chronicles, no Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/37848",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "O livro 8, com Merlim e a Dança dos Gigantes."
+    },
+    {
+      "site": {
+        "titulo": "William Stukeley, Stonehenge, a Temple Restor'd to the British Druids (1740), no Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/61567",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "O livro que ligou Stonehenge aos druidas, com as medidas e desenhos de Stukeley."
+    },
+    {
+      "site": {
+        "titulo": "Lara M. Cassidy e outros, A dynastic elite in monumental Neolithic society, no PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7116870/",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "O estudo do DNA dos túmulos irlandeses, com o homem do nicho mais decorado de Newgrange."
+    }
+  ],
+  "perguntas": [
+    "o-que-acontece-quando-morro",
+    "de-onde-veio-o-mundo"
+  ],
+  "revisao_externa": {
+    "pendente": true,
+    "texto": "Ainda não lida por uma arqueóloga do Neolítico atlântico."
+  },
+  "fontes": [
+    {
+      "id": "s1",
+      "titulo": "Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe, PNAS 116 (2019), páginas 3460 a 3465, no PubMed Central",
+      "tipo": "secundaria",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/",
+      "autor": "Bettina Schulz Paulsson",
+      "ano": 2019,
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "titulo": "Wikipedia em inglês, verbete Stonehenge",
+      "tipo": "secundaria",
+      "url": "https://en.wikipedia.org/wiki/Stonehenge",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "titulo": "Wikipedia em inglês, verbete Newgrange",
+      "tipo": "secundaria",
+      "url": "https://en.wikipedia.org/wiki/Newgrange",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "titulo": "Lara M. Cassidy e outros, A dynastic elite in monumental Neolithic society, Nature 582 (2020), páginas 384 a 388, no PubMed Central",
+      "tipo": "secundaria",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7116870/",
+      "ano": 2020,
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "titulo": "Geoffrey de Monmouth, História dos Reis da Bretanha, livro 8, capítulos 10 a 12, em Old English Chronicles, tradução de J. A. Giles, no Project Gutenberg",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/37848",
+      "autor": "Geoffrey de Monmouth",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s6",
+      "titulo": "William Stukeley, Stonehenge, a Temple Restor'd to the British Druids (Londres, 1740), no Project Gutenberg",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/61567",
+      "autor": "William Stukeley",
+      "ano": 1740,
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s7",
+      "titulo": "Iñigo Olalde e outros, The Beaker phenomenon and the genomic transformation of northwest Europe, Nature 555 (2018), no PubMed Central",
+      "tipo": "secundaria",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5973796/",
+      "ano": 2018,
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s8",
+      "titulo": "Anthony J. I. Clarke e outros, A Scottish provenance for the Altar Stone of Stonehenge, Nature 632 (2024), no PubMed Central",
+      "tipo": "secundaria",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11324516/",
+      "ano": 2024,
+      "visto_em": "2026-12-10"
+    }
+  ],
+  "sobre": "Verbete do lote g03eb; o ponto já existia como esqueleto (Megalitos e Stonehenge) e foi aberto com o título da lista. Molde povo, porque o tipo do nó é lugar. As fotos de Stonehenge e de Newgrange no Commons não baixaram (upload.wikimedia.org respondeu 429 citando a política de robôs), e o site da English Heritage, a UNESCO e a Britannica não abrem neste ambiente; por isso várias datas vêm da Wikipedia, com certeza media. Uma crítica de 2025 à leitura de Cassidy (Smyth e outros) apareceu na busca, mas não foi aberta. Sem vozes: nenhum vídeo conferido."
+}

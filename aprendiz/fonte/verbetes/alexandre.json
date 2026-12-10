@@ -1,0 +1,556 @@
+{
+ "v": 1,
+ "no": "alexandre",
+ "lote": "g16ea",
+ "molde": "pessoa",
+ "tamanho": "completo",
+ "nomes": [
+  "Alexandre Magno",
+  "Alexander the Great",
+  "Alexandros",
+  "Ἀλέξανδρος",
+  "Alexandre III da Macedônia",
+  "Iskandar",
+  "Sikandar",
+  "Eskandar",
+  "Dhul-Qarnayn"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Alexandre, rei da Macedônia, saiu de Pela, atravessou para a Ásia em 334 a.C., venceu o rei dos persas, chegou à Índia e morreu na Babilônia em 323, com 32 anos. Depois, cada povo o contou de novo: o maldito, num livro zoroastriano; o filho de um rei persa, no Shahnameh."
+     ],
+     "afirma": [
+      "a1",
+      "a6",
+      "a8",
+      "a9",
+      "a10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Da Macedônia ao Egito e à Pérsia",
+     "texto": [
+      "356 a.C. Nasce em Pela, filho de Filipe II e de Olímpia. Plutarco conta que foi no mesmo dia em que pegou fogo o templo de Ártemis, em Éfeso.",
+      "334 a.C. Atravessa para a Ásia e vence no rio Grânico, onde a cavalaria persa foge. No ano seguinte, em Isso, é Dario quem foge, de noite.",
+      "331 a.C. Depois de fundar Alexandria, no Egito, vence Dario em Gaugamela. O rei persa foge e, mais tarde, é morto pelos seus."
+     ],
+     "afirma": [
+      "a1",
+      "a2",
+      "a4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Da Índia à Babilônia",
+     "texto": [
+      "326 a.C. Vence o rei Poro no rio Hidaspes, na Índia. No rio Hífase, o exército se recusa a seguir, e ele volta.",
+      "323 a.C. Morre na Babilônia, em junho, depois de dias de febre. Tinha 32 anos e 8 meses."
+     ],
+     "afirma": [
+      "a1",
+      "a6",
+      "a8"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": -356,
+      "ate": -323,
+      "marcos": [
+       {
+        "ano": -356,
+        "titulo": "Nasce em Pela",
+        "afirma": "a1"
+       },
+       {
+        "ano": -334,
+        "titulo": "Atravessa para a Ásia; batalha do Grânico",
+        "afirma": "a1"
+       },
+       {
+        "ano": -333,
+        "titulo": "Batalha de Isso",
+        "afirma": "a1"
+       },
+       {
+        "ano": -331,
+        "titulo": "Alexandria; batalha de Gaugamela",
+        "afirma": "a4"
+       },
+       {
+        "ano": -326,
+        "titulo": "Hidaspes e a volta no rio Hífase",
+        "afirma": "a6"
+       },
+       {
+        "ano": -323,
+        "titulo": "Morre na Babilônia",
+        "afirma": "a8"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 356 a 323 a.C.: nasce em Pela (356), atravessa para a Ásia e vence no Grânico (334), vence Dario em Isso (333), funda Alexandria e vence em Gaugamela (331), vence Poro no Hidaspes e volta no rio Hífase (326) e morre na Babilônia (323)."
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O nó de Górdio",
+     "texto": [
+      "Em Górdio havia uma carroça amarrada com um nó sem ponta nem começo, e dizia-se que quem o desatasse reinaria sobre a Ásia. Uns contam que Alexandre cortou o nó com a espada. Outros, que tirou o pino que o prendia. Arriano diz que não pode afirmar como foi."
+     ],
+     "afirma": [
+      "a3"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-alexandre-estater"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Uma cidade fundada e um palácio queimado",
+     "texto": [
+      "No Egito, escolheu o lugar de uma cidade nova, Alexandria, e marcou ele mesmo a praça, os templos dos deuses gregos e um templo para Ísis.",
+      "Em Persépolis, a capital dos reis persas, mandou queimar o palácio, dizendo que vingava os templos de Atenas queimados pelos persas. Arriano acha que ele não agiu com prudência."
+     ],
+     "afirma": [
+      "a4",
+      "a5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g16ea-guerras-medicas-alexandre"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Os casamentos de Susa",
+     "texto": [
+      "Em Susa, casou com Barsine, filha de Dario, e casou oitenta companheiros com filhas de nobres persas e medos, num casamento à moda persa. Mandou registrar os mais de dez mil macedônios casados com mulheres da Ásia e deu presentes a todos."
+     ],
+     "afirma": [
+      "a7"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "alexandre",
+       "geo-alexandria",
+       "imperio-persa",
+       "babilonia",
+       "arte-gandara"
+      ],
+      "recorte": "auto"
+     },
+     "descricao": "Um mapa do Mediterrâneo oriental até o vale do Indo, com cinco pontos: Pela, onde Alexandre nasceu; Alexandria, no Egito; Persépolis, a capital persa cujo palácio ele queimou; a Babilônia, onde morreu; e Gandara, no atual Paquistão, onde séculos depois escultores juntaram o jeito grego e o indiano."
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Um mestre e um filósofo que não queria nada",
+     "texto": [
+      "Com Aristóteles, que Filipe chamou para ensinar o filho. Alexandre levava a Ilíada na campanha, na cópia corrigida pelo mestre, e dormia com ela e com um punhal debaixo do travesseiro.",
+      "Com Diógenes, em Corinto. O filósofo tomava sol e, quando o rei perguntou se queria alguma coisa, pediu que saísse da frente do sol. Alexandre disse que, se não fosse Alexandre, queria ser Diógenes."
+     ],
+     "afirma": [
+      "a2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Dois reis",
+     "texto": [
+      "Com Poro, rei na Índia, vencido no rio Hidaspes. Perguntado como queria ser tratado, Poro disse: como um rei. Alexandre lhe devolveu o reino.",
+      "E com Dario, a quem nunca falou. O rei persa fugiu de Isso e de Gaugamela e foi ferido e largado pelos seus. Morreu antes de Alexandre chegar, e Alexandre mandou enterrá-lo no túmulo dos reis."
+     ],
+     "afirma": [
+      "a6",
+      "a1",
+      "a4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "O maldito",
+     "texto": [
+      "No Irã, a memória dele se dividiu em duas. Num livro zoroastriano, o de Arda Viraf, ele é o maldito Alexandre, que matou o rei, destruiu a capital e queimou o Avesta, os escritos da religião, em peles de boi com tinta de ouro."
+     ],
+     "afirma": [
+      "a9",
+      "a11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "O filho do rei",
+     "texto": [
+      "No Shahnameh, o Livro dos Reis do poeta persa Firdausi, ele virou Sikandar, filho do rei persa Darab com uma princesa grega. O nome vem de uma erva, iskandar, com que um médico curou o hálito da mãe. Assim o conquistador nasce irmão do rei que vai vencer.",
+      "Para os tradutores ingleses do poema, isso foi obra de persas que se tornaram muçulmanos: o perseguidor dos sassânidas virou herói mandado por Deus, e bastou dar a ele um pai persa, como o Romance de Alexandre já lhe tinha dado um pai egípcio."
+     ],
+     "afirma": [
+      "a10",
+      "a11"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g16ea-alexandre-shahnameh",
+       "c-v4-g16ea-alexandre-romance-de-alexandre"
+      ]
+     }
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ea-alexandre-zoroastrismo",
+      "c-v4-g16ea-alexandre-shahnameh",
+      "c-v4-g16ea-alexandre-romance-de-alexandre"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Alexandre no Corão?",
+     "texto": [
+      "O Corão conta a história de Dhul-Qarnayn, o de dois chifres, que foi até onde o sol se põe e até onde ele nasce e ergueu uma muralha de ferro e bronze contra Gog e Magog. Muitos o leram como Alexandre. Outros, entre os sábios muçulmanos, recusam essa leitura, e alguns hoje defendem que é Ciro, o Grande."
+     ],
+     "afirma": [
+      "a12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Um herói julgado pelo próprio biógrafo",
+     "texto": [
+      "Também se discute o que ele mesmo quis. Arriano acha que queimar Persépolis foi falta de prudência. E já no tempo dos historiadores antigos corria o boato de que ele tinha sido envenenado. Arriano o registra, mas diz que não acredita nele."
+     ],
+     "afirma": [
+      "a5",
+      "a8"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "a1",
+   "tipo": "fato",
+   "texto": "Alexandre, filho de Filipe II e de Olímpia, nasceu em Pela em 356 a.C. Foi aluno de Aristóteles e, aos 18 anos, ajudou o pai a vencer a batalha de Queroneia. Nas notas de Chinnock à Anábase, as grandes datas são estas: o rio Grânico em 334 a.C., Isso no fim de outubro ou começo de novembro de 333, Gaugamela em 331, o rio Hidaspes entre abril e maio de 326 e a morte, na Babilônia, em junho de 323. Arriano conta que, no Grânico, a cavalaria persa cedeu e fugiu, e que, depois de Isso, Dario fugiu de noite com poucos homens.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a2",
+   "tipo": "fato",
+   "texto": "Plutarco conta que Alexandre nasceu no sexto dia do mês hecatombeon, no mesmo dia em que pegou fogo o templo de Ártemis em Éfeso. Filipe chamou Aristóteles para ensinar o filho. Alexandre dormia com a Ilíada, na cópia corrigida por Aristóteles, e com um punhal debaixo do travesseiro, e depois guardou a Ilíada num cofre precioso tomado de Dario. Em Corinto, foi ver Diógenes, que tomava sol deitado. Perguntou se ele queria alguma coisa. Diógenes respondeu que queria que ele saísse da frente do sol. Alexandre disse aos seus que, se não fosse Alexandre, queria ser Diógenes.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a3",
+   "tipo": "fato",
+   "texto": "Arriano conta que em Górdio havia uma carroça amarrada com uma corda de casca de cornizo, sem ponta nem começo à vista, e que quem a desatasse havia de reinar sobre a Ásia. Uns dizem que Alexandre cortou a corda com a espada. Aristobulo diz que ele tirou o pino que prendia o nó. Arriano diz que não pode afirmar como foi.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a4",
+   "tipo": "fato",
+   "texto": "Arriano conta que, no Egito, Alexandre escolheu o lugar de Alexandria e marcou ele mesmo onde ficariam a ágora, os templos dos deuses gregos e um templo para Ísis, a deusa egípcia. Depois de Gaugamela, Dario fugiu. Mais tarde, Besso e os seus levavam Dario numa carroça fechada, feriram-no e o deixaram para trás. Dario morreu antes de Alexandre o ver, e Alexandre mandou enterrá-lo no túmulo dos reis persas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a5",
+   "tipo": "fato",
+   "texto": "Arriano conta que Alexandre queimou o palácio dos reis persas em Persépolis, contra o conselho de Parmênio, dizendo que vingava a invasão da Grécia, quando os persas arrasaram Atenas e queimaram os templos. Arriano acha que ele não agiu com prudência e que aquilo não era castigo nenhum para os persas antigos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a6",
+   "tipo": "fato",
+   "texto": "Depois da batalha do Hidaspes, segundo Arriano, Alexandre perguntou ao rei indiano Poro como queria ser tratado. Poro respondeu: como um rei. Alexandre lhe devolveu o reino e lhe deu mais terras. No rio Hífase, o exército não quis seguir. Os sacrifícios não foram favoráveis, e Alexandre anunciou a volta. Os soldados choraram de alegria, e ele mandou erguer doze altares altos como torres.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a7",
+   "tipo": "fato",
+   "texto": "Em Susa, segundo Arriano, Alexandre casou com Barsine, a filha mais velha de Dario, e com Parisátis; já era casado com Roxana, filha de um nobre da Báctria. Deu a oitenta dos seus companheiros as filhas dos persas e dos medos mais nobres, num casamento à moda persa. Mandou registrar os nomes dos macedônios casados com mulheres da Ásia, mais de dez mil, e deu presentes a todos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a8",
+   "tipo": "fato",
+   "texto": "Arriano conta que Alexandre morreu na Babilônia, depois de dias de febre, sem conseguir falar, cumprimentando com a mão os soldados que passavam diante dele. Alguns autores dizem que, perguntado a quem deixava o reino, respondeu: ao melhor. Arriano registra também o boato de veneno, mas diz que não acredita nele. Alexandre viveu 32 anos e 8 meses e reinou 12 anos e 8 meses.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a9",
+   "tipo": "tradicao",
+   "texto": "O livro de Arda Viraf conta que a fé de Zoroastro ficou pura por trezentos anos, até o espírito do mal instigar o maldito Alexandre, o romano, que morava no Egito. Ele veio ao Irã com crueldade e guerra, matou o rei, destruiu a capital e queimou o Avesta, os escritos da religião, em peles de boi com tinta de ouro, guardados em Istakhr. Matou também sacerdotes, juízes e sábios.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "O livro de Arda Viraf, texto em pálavi do zoroastrismo, capítulo 1, na tradução inglesa de Haug e West (1872)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a10",
+   "tipo": "tradicao",
+   "texto": "No Shahnameh, de Firdausi, o rei persa Darab casa com Nahid, filha de Failakus, o rei dos rumanos (Filipe). Ela tem mau hálito, e um médico a cura com uma erva que se chama iskandar. Mesmo assim Darab a manda de volta, grávida, e ela dá à luz um menino que chama de Sikandar. Assim o conquistador nasce meio-irmão de Dara, o rei que ele vai vencer.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Firdausi, Shahnameh, na tradução inglesa de A. G. Warner e E. Warner, volume 6 (1912)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a11",
+   "tipo": "leitura",
+   "texto": "Para os Warner, tradutores do Shahnameh, nos tempos sassânidas Alexandre era odiado como o perseguidor da fé de Zoroastro, ao lado dos vilões Zahhak e Afrasiyab. Os persas que se tornaram muçulmanos passaram a vê-lo como um herói mandado por Deus. Para dar a ele um lugar entre os reis do Irã, bastou fazê-lo filho de um rei persa, como o Romance de Alexandre, em grego, já o tinha feito filho do último faraó, Nectanebo II, que teria se passado por Amon, o deus de dois chifres. Nas versões em pálavi e em siríaco, ele ainda era filho de Nectanebo.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Arthur George Warner e Edmond Warner, introdução ao volume 6 do Shahnama (1912)",
+   "conferido_em": "2026-12-08"
+  },
+  {
+   "id": "a12",
+   "tipo": "disputa",
+   "texto": "O Corão conta a história de Dhul-Qarnayn, o de dois chifres: um homem a quem Deus deu poder, que foi até onde o sol se põe e até onde ele nasce e que ergueu uma muralha de ferro e bronze contra Gog e Magog. Quem é ele, discute-se.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "O segundo lado vem da Wikipedia em inglês; os comentários do Corão que ela cita não foram abertos.",
+   "de_quem": "o Corão, sura 18, versículos 83 a 98, e os seus leitores",
+   "lados": [
+    {
+     "texto": "A maioria dos historiadores do Ocidente e dos sábios muçulmanos antigos identificou Dhul-Qarnayn com Alexandre. Rodwell, tradutor do Corão em 1861, anota: provavelmente Alexandre, o Grande. Os Warner ligam o nome a uma lenda em siríaco em que Deus faz crescer chifres de ferro na cabeça de Alexandre.",
+     "de_quem": "J. M. Rodwell, nota à sura 18, e os Warner (1912)",
+     "fonte": "s5"
+    },
+    {
+     "texto": "Comentadores muçulmanos como Ibn Kathir recusaram essa leitura, porque Alexandre adorava vários deuses. Hoje, alguns sábios muçulmanos, como Abul Kalam Azad, defendem que Dhul-Qarnayn é Ciro, o Grande.",
+     "de_quem": "comentadores muçulmanos, segundo a Wikipedia em inglês",
+     "fonte": "s6"
+    }
+   ],
+   "conferido_em": "2026-12-08"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-alexandre-c1",
+   "tipo": "pergunta",
+   "frente": "O que Diógenes pediu a Alexandre, segundo Plutarco?",
+   "verso": "Que saísse da frente do sol. Alexandre disse que, se não fosse Alexandre, queria ser Diógenes."
+  },
+  {
+   "id": "v-alexandre-c2",
+   "tipo": "pergunta",
+   "frente": "Como Alexandre desfez o nó de Górdio?",
+   "verso": "Ninguém sabe ao certo. Uns dizem que o cortou com a espada; Aristobulo diz que tirou o pino. Arriano não afirma nenhum dos dois."
+  },
+  {
+   "id": "v-alexandre-c3",
+   "tipo": "pergunta",
+   "frente": "No livro de Arda Viraf, o que Alexandre fez com o Avesta?",
+   "verso": "Queimou-o. O livro o chama de maldito Alexandre, o romano."
+  },
+  {
+   "id": "v-alexandre-c4",
+   "tipo": "pergunta",
+   "frente": "No Shahnameh, quem é o pai de Sikandar?",
+   "verso": "O rei persa Darab. A mãe é Nahid, filha de Failakus, o Filipe dos gregos.",
+   "img": "i-v4-alexandre-estater"
+  },
+  {
+   "id": "v-alexandre-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ea-alexandre-aristoteles"
+  },
+  {
+   "id": "v-alexandre-c6",
+   "tipo": "onde",
+   "frente": "Onde Alexandre nasceu?",
+   "no": "alexandre"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Arriano, Anábase de Alexandre, em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/46976",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A vida de Alexandre contada por um grego do Império Romano que leu os generais dele. Comece pelo livro 7, a morte na Babilônia."
+  },
+  {
+   "site": {
+    "titulo": "Plutarco, Vida de Alexandre, em inglês, em Plutarch: Lives, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/674",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O Alexandre das histórias: o nascimento, Aristóteles, a Ilíada debaixo do travesseiro, Diógenes."
+  },
+  {
+   "site": {
+    "titulo": "O livro de Arda Viraf, em inglês, no Internet Archive",
+    "url": "https://archive.org/details/bookofardaviraf00haug",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "O primeiro capítulo mostra Alexandre visto por quem guardava o Avesta."
+  },
+  {
+   "site": {
+    "titulo": "Firdausi, O Shahnama, volume 6, em inglês, no Internet Archive",
+    "url": "https://archive.org/details/shahnamaoffirdau06arth",
+    "visto_em": "2026-12-08"
+   },
+   "por_que": "A história de Sikandar no Livro dos Reis, com a introdução que conta como ele virou persa."
+  },
+  {
+   "filme": "f-v4-alexandre-oliver-stone",
+   "por_que": "Uma superprodução de 2004 que vai de Gaugamela ao Hidaspes, narrada por Ptolomeu, um dos generais dele."
+  }
+ ],
+ "perguntas": [
+  "como-viver-bem",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um zoroastriano nem por um estudioso muçulmano do Corão."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Arriano, Anábase de Alexandre, tradução e notas de E. J. Chinnock (1884), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/46976",
+   "autor": "Arriano",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s2",
+   "titulo": "Plutarco, Vidas paralelas, Vida de Alexandre, tradução de John Dryden revista por Arthur Hugh Clough, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/674",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s3",
+   "titulo": "O livro de Arda Viraf, capítulo 1, tradução de Martin Haug e E. W. West (1872), no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/bookofardaviraf00haug",
+   "ano": 1872,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s4",
+   "titulo": "Firdausi, O Shahnama, volume 6, tradução e introdução de Arthur George Warner e Edmond Warner (1912), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/shahnamaoffirdau06arth",
+   "autor": "Firdausi",
+   "ano": 1912,
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s5",
+   "titulo": "O Corão, sura 18, tradução de J. M. Rodwell, com as notas dele, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2800",
+   "visto_em": "2026-12-08"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Dhu al-Qarnayn",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Dhu_al-Qarnayn",
+   "visto_em": "2026-12-08"
+  }
+ ],
+ "sobre": "A segunda imagem seria o mosaico de Alexandre, de Nápoles (Commons, File:Alexandermosaic.jpg, CC BY-SA 3.0, foto de Magrippa); o servidor de imagens do Commons respondeu 429 duas vezes, com minutos de intervalo, e a imagem ficou de fora. A Encyclopaedia Iranica (iranicaonline.org), que traria o Alexandre da tradição persa com mais fontes, não abre daqui: pedido de host em nos/g16ea.json."
+}

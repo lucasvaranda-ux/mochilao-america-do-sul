@@ -1,0 +1,681 @@
+{
+ "v": 1,
+ "no": "genesis",
+ "lote": "g06eb",
+ "molde": "historia",
+ "tamanho": "completo",
+ "fe_hoje": "viva",
+ "nomes": [
+  "Bereshit",
+  "Bereshith",
+  "Gênese",
+  "Book of Genesis",
+  "Primeiro livro de Moisés",
+  "בראשית"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Gênesis é o primeiro livro da Bíblia e da Torá. Começa com Deus criando o mundo em seis dias e descansando no sétimo. Depois conta o jardim do Éden e a serpente, Caim e Abel, o dilúvio de Noé e a torre de Babel."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Seis dias e um descanso",
+     "texto": [
+      "No começo, a terra é sem forma e vazia, e há trevas sobre o abismo. Deus diz: haja luz, e há luz. Em seis dias, separa as águas, faz aparecer o seco, as plantas, o sol, a lua e as estrelas, os peixes, as aves e os bichos da terra.",
+      "Por último, faz o homem e a mulher à sua imagem e lhes diz: frutificai e multiplicai-vos. Vê tudo o que fez, e é muito bom. No sétimo dia, descansa, abençoa o dia e o santifica."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O jardim e a serpente",
+     "texto": [
+      "Deus forma o homem do pó e sopra nele o fôlego da vida. Põe o homem num jardim no Éden e proíbe o fruto da árvore do bem e do mal. Da costela do homem, forma a mulher.",
+      "A serpente diz à mulher: não morrereis; sereis como Deus. Ela come e dá ao marido. Os dois se veem nus e se escondem. Deus pergunta: onde estás? Eles são mandados para fora do jardim, e uma espada de fogo guarda o caminho da árvore da vida."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Caim e Abel",
+     "texto": [
+      "Caim lavra a terra; Abel cuida de ovelhas. Os dois trazem ofertas ao Senhor, que atenta para a de Abel e não para a de Caim. Caim se ira.",
+      "No campo, mata o irmão. O Senhor pergunta: onde está Abel, teu irmão? Caim responde: sou eu guardador do meu irmão? O sangue clama desde a terra. Caim sai pelo mundo como fugitivo, com um sinal para que ninguém o mate, e constrói uma cidade."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O dilúvio e o arco",
+     "texto": [
+      "A maldade dos homens cresce, e Deus se arrepende de tê-los feito. Só Noé, homem justo, acha graça. Ele faz uma arca, entra com a família e os animais, de dois em dois, e o próprio Senhor fecha a porta.",
+      "Chove quarenta dias e quarenta noites. A arca para nos montes de Ararat. Noé solta um corvo e depois uma pomba, que volta com uma folha de oliveira no bico. Deus põe o arco nas nuvens, como sinal da aliança."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A torre de Babel",
+     "texto": [
+      "Toda a terra fala uma só língua. Na terra de Sinear, os homens fazem tijolos e começam uma cidade e uma torre que toque o céu, para ganhar um nome e não se espalhar.",
+      "O Senhor desce para ver e confunde a língua deles: um já não entende o outro. Eles param a obra e se espalham pela terra. Por isso a cidade se chama Babel."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "Seis dias e um descanso"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O jardim e a serpente"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "Caim e Abel"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "O dilúvio e o arco",
+        "img": "i-v4-genesis-arca"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "A torre de Babel",
+        "img": "i-v4-genesis-babel"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros do começo do Gênesis, na ordem do livro: a criação em seis dias e o descanso no sétimo; o jardim do Éden e a serpente; Caim, que mata o irmão Abel; o dilúvio, com a arca de Noé e o arco nas nuvens; e a torre de Babel, onde as línguas se confundem."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Deus",
+        "outros_nomes": [
+         "o Senhor Deus"
+        ],
+        "linha": "Cria o mundo em seis dias, descansa no sétimo e abençoa esse dia.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Adão",
+        "linha": "O homem feito do pó, que vive no jardim e dá nome aos animais e à mulher.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Eva",
+        "linha": "A mulher feita da costela do homem; Adão a chama Eva, porque ela é a mãe de todos os viventes.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "A serpente",
+        "linha": "O mais astuto dos animais, que promete à mulher que ela será como Deus.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Caim",
+        "linha": "O filho mais velho, lavrador, que quer ver a sua oferta aceita.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Abel",
+        "linha": "O irmão pastor, cuja oferta agrada ao Senhor.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Noé",
+        "linha": "Homem justo, que constrói a arca e salva a família e os animais.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Os construtores de Babel",
+        "linha": "Querem uma torre que toque o céu para ganhar um nome e não se espalhar.",
+        "afirma": "f5"
+       }
+      ]
+     },
+     "descricao": "Os personagens do começo do Gênesis, um por linha. Deus. Adão. Eva. A serpente. Caim. Abel. Noé. Os construtores de Babel."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Dois relatos da criação?",
+     "texto": [
+      "Josefo, no século 1, dizia que os cinco livros de Moisés trazem as tradições da origem dos homens. No século 19, Julius Wellhausen leu ali dois textos costurados.",
+      "O primeiro relato da criação, o dos seis dias, gosta de número, medida e fórmula, e viria de um Código Sacerdotal escrito depois do exílio. A história do jardim viria de um texto mais antigo, que ele chamou de jeovista."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Lido de novo, todo ano",
+     "texto": [
+      "Até hoje, o Gênesis é lido em voz alta, em partes, ao longo do ano. No Simchat Torá, a alegria da Torá, as sinagogas leem o fim do Deuteronômio e, logo em seguida, o começo do Gênesis. É costume que um começo venha logo depois de um fim, e as pessoas dançam com os rolos."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "No Corão, os nomes de todas as coisas",
+     "texto": [
+      "O Corão conta Adão de outro jeito. Deus anuncia aos anjos que vai pôr alguém em seu lugar na terra, e eles temem que essa criatura derrame sangue. Deus ensina a Adão o nome de todas as coisas. Quando manda os anjos se prostrarem diante de Adão, todos obedecem, menos Iblis. Depois Satanás sussurra a Adão no jardim."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Em Milton, um poema inteiro",
+     "texto": [
+      "O poeta inglês John Milton fez do jardim um poema. O Paraíso Perdido abre cantando a primeira desobediência do homem e o fruto da árvore proibida, que trouxe a morte ao mundo e a perda do Éden."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-u02-diluvio",
+      "c-v4-g05ea-enuma-genesis",
+      "c-v4-g07ea-isla-genesis",
+      "c-v4-g06eb-genesis-milton"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Da Judeia a Hipona, e às Américas",
+     "texto": [
+      "Com o cristianismo, o Gênesis chegou ao latim e ao norte da África. Agostinho, bispo de Hipona, na Argélia de hoje, lia a Bíblia em latim. Entre 401 e 416, escreveu A interpretação literal do Gênesis, para tirar dos primeiros capítulos uma visão do cosmo que a filosofia pudesse aceitar."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06eb-genesis-agostinho",
+      "c-v4-g12ea-viracocha-genesis",
+      "c-v4-g12ee-huarochiri-genesis",
+      "c-v4-g13ec-mitos-tupis-genesis"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "genesis",
+       "agostinho",
+       "paraiso-perdido",
+       "viracocha",
+       "mitos-tupis"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa com o caminho de leitura do Gênesis: Jerusalém, onde o livro foi escrito; Hipona, no norte da África, onde Agostinho o comentou; a Inglaterra de Milton; e, nas Américas, os Andes e a costa do Brasil, onde cronistas e padres europeus leram pela Bíblia os dilúvios contados ali."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O sábado e o pecado original",
+     "texto": [
+      "Do sétimo dia, os judeus tiraram o sábado. Nos Dez Mandamentos, o descanso se apoia na criação: seis dias trabalharás, mas o sétimo é do Senhor, porque em seis dias ele fez os céus e a terra e no sétimo descansou.",
+      "Do jardim, Agostinho tirou o pecado original: ao escolher mal, Adão e Eva teriam abandonado a liberdade para si e para toda a humanidade."
+     ],
+     "afirma": [
+      "f11",
+      "f10"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06eb-genesis-shabat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Na sinagoga e no museu",
+     "texto": [
+      "Na sinagoga, no Simchat Torá, quando a leitura da Torá recomeça do Gênesis, logo depois do último trecho do Deuteronômio, e as pessoas dançam com os rolos."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-genesis-babel"
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-genesis-arca"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Quem escreveu, e quando",
+     "texto": [
+      "Para Josefo, o livro é de Moisés. Para Wellhausen e muitos depois dele, o Gênesis junta textos de tempos diferentes: o relato dos seis dias seria de depois do exílio em Babilônia; o do jardim, mais antigo."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Por que a oferta de Caim não agrada?",
+     "texto": [
+      "Por que o Senhor aceita a oferta de Abel e não a de Caim? O livro não diz. Celia Maria Ribeiro e Maurício G. Righi leem ali uma mudança na religião, ligada a mudanças na economia: Caim, que cultiva o solo e constrói a primeira cidade, representaria o mundo das cidades, do metal e do comércio."
+     ],
+     "afirma": [
+      "f3",
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No princípio, Deus cria os céus e a terra. A terra é sem forma e vazia, há trevas sobre o abismo, e o Espírito de Deus se move sobre as águas. Deus diz: haja luz, e há luz. Em seis dias, separa a luz das trevas e as águas de cima das de baixo, junta os mares e faz aparecer a porção seca; faz as plantas, os dois grandes luminares e as estrelas, os peixes, as aves e os animais da terra; e por fim faz o homem à sua imagem, macho e fêmea, e lhes diz: frutificai e multiplicai-vos. Vê tudo o que fez, e é muito bom. No sétimo dia, descansa de toda a sua obra, abençoa esse dia e o santifica.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 1.1 a 2.3, na tradução de João Ferreira de Almeida (edição de Lisboa, 1911)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "O Senhor Deus forma o homem do pó da terra e sopra nas suas narinas o fôlego da vida. Planta um jardim no Éden, com a árvore da vida no meio e a árvore da ciência do bem e do mal, e proíbe comer desta. Traz ao homem os animais, e o homem dá nome a cada um. Do homem adormecido, tira uma costela e forma a mulher. A serpente, a mais astuta dos animais, diz à mulher: certamente não morrereis; sereis como Deus, sabendo o bem e o mal. Ela come e dá ao marido, e os olhos dos dois se abrem: veem que estão nus e se cobrem com folhas de figueira. Deus pergunta: onde estás? A serpente é amaldiçoada, a mulher terá dor ao parir, e o homem tirará da terra o seu sustento com dor até voltar ao pó. Adão chama a mulher de Eva, mãe de todos os viventes, e os dois são mandados para fora do jardim; querubins e uma espada de fogo guardam o caminho da árvore da vida.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 2.4 a 3.24, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Eva tem dois filhos: Caim, que lavra a terra, e Abel, pastor de ovelhas. Caim traz ao Senhor uma oferta dos frutos da terra; Abel, dos primogênitos das suas ovelhas. O Senhor atenta para Abel e para a sua oferta, mas não para a de Caim, que se ira. Deus o avisa: o pecado jaz à porta. No campo, Caim se levanta contra o irmão e o mata. O Senhor pergunta: onde está Abel, teu irmão? Caim responde: não sei; sou eu guardador do meu irmão? A voz do sangue do irmão clama desde a terra. Caim sai como fugitivo, com um sinal para que ninguém o mate, mora na terra de Nod e constrói uma cidade.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 4.1 a 17, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "O Senhor vê que a maldade dos homens se multiplicou e se arrepende de tê-los feito, mas Noé, homem justo, acha graça aos seus olhos. Deus manda Noé fazer uma arca de madeira de gofer e entrar nela com a família e com os animais, de dois em dois, e o próprio Senhor fecha a porta. Chove quarenta dias e quarenta noites, e as águas cobrem a terra. A arca repousa sobre os montes de Ararat. Noé solta um corvo e depois uma pomba; na segunda vez, ela volta com uma folha de oliveira no bico; na terceira, não volta mais. Deus põe o seu arco nas nuvens como sinal da aliança.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 6 a 9, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Toda a terra tem uma só língua. Num vale da terra de Sinear, os homens dizem: façamos tijolos, edifiquemos uma cidade e uma torre cujo cume toque nos céus, e façamo-nos um nome, para não sermos espalhados. O Senhor desce para ver a cidade e a torre e confunde ali a língua deles, para que um não entenda o outro. Eles param de construir e são espalhados pela face da terra. Por isso a cidade se chama Babel.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 11.1 a 9, na tradução de Almeida",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Quem escreveu o Gênesis, e quando, é discutido.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Flávio Josefo e Julius Wellhausen",
+   "lados": [
+    {
+     "texto": "Para Josefo, no século 1, os cinco livros de Moisés trazem as leis e as tradições da origem dos homens até a morte dele.",
+     "de_quem": "Flávio Josefo, Contra Apião 1.8",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Para Wellhausen, em 1878, a Bíblia começa com o relato da criação do Código Sacerdotal, um texto que gosta de número, medida e fórmula, e que ele data de depois do exílio. A história do jardim, de Gênesis 2.4 a 3.24, vem de outro texto, mais antigo, que ele chama de jeovista.",
+     "de_quem": "Julius Wellhausen, Prolegomena (1878)",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "No Simchat Torá, a alegria da Torá, as sinagogas terminam o ciclo anual de leitura pública da Torá e começam outro: lê-se a última parte do Deuteronômio e, logo em seguida, o começo do Gênesis, do capítulo 1 ao 2.3. É costume que um começo venha logo depois de um fim. Quando a arca se abre, as pessoas dançam e cantam com os rolos da Torá.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "tradicao",
+   "texto": "No Corão, Deus diz aos anjos que vai pôr na terra alguém em seu lugar, e eles perguntam se será alguém que fará o mal e derramará sangue. Deus ensina a Adão o nome de todas as coisas, que os anjos não sabem dizer. Quando Deus manda os anjos se prostrarem diante de Adão, todos se prostram, menos Iblis, que se recusa. Depois Satanás sussurra a Adão no jardim.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "O Corão, suras 2 (A Vaca) e 20 (Ta Ha), na tradução inglesa de J. M. Rodwell",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "O Paraíso Perdido, poema do inglês John Milton, abre cantando a primeira desobediência do homem e o fruto da árvore proibida, cujo gosto mortal trouxe a morte ao mundo e toda a nossa dor, com a perda do Éden. E pede ajuda à Musa celeste que, no monte Horebe ou no Sinai, inspirou o pastor que primeiro ensinou ao povo escolhido como, no princípio, os céus e a terra saíram do caos.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "leitura",
+   "texto": "Agostinho, bispo de Hipona, cidade da costa da Argélia de hoje, lia a Bíblia numa versão latina. Entre 401 e 416, escreveu A interpretação literal do Gênesis, uma tentativa de tirar dos primeiros capítulos do livro uma visão do cosmo que a filosofia pudesse aceitar. Para ele, Adão e Eva, ao escolher mal, abandonaram a liberdade para si e para toda a humanidade: o pecado original trocou a capacidade de não pecar pela incapacidade de não pecar.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Agostinho de Hipona, segundo a Stanford Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Nos Dez Mandamentos, o sábado se apoia na criação: lembra-te do dia do sábado; seis dias trabalharás, mas o sétimo é o sábado do Senhor, e nele ninguém trabalha, nem o filho, nem o servo, nem o animal, nem o estrangeiro; porque em seis dias o Senhor fez os céus, a terra e o mar, e ao sétimo dia descansou.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "leitura",
+   "texto": "Celia Maria Ribeiro e Maurício G. Righi leem o choque entre as ofertas de Caim e de Abel como sinal de mudanças no sistema religioso, que apontam transformações econômicas e sociais e uma resposta teológica a elas. Para eles, Caim, cultivador do solo e construtor de cidade, e a sua linhagem representam o grosso do desenvolvimento técnico e urbano: os que fabricam armas de metal, os comerciantes e, sobretudo, os que constroem cidades.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Celia Maria Ribeiro e Maurício G. Righi, Perspectiva Teológica (2024)",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-genesis-c1",
+   "tipo": "pergunta",
+   "frente": "No Gênesis, o que Deus faz no sétimo dia?",
+   "verso": "Descansa de toda a sua obra, abençoa o dia e o santifica."
+  },
+  {
+   "id": "v-genesis-c2",
+   "tipo": "pergunta",
+   "frente": "Que pássaros Noé solta da arca, e o que volta no bico da pomba?",
+   "verso": "Um corvo e depois uma pomba; na segunda vez, ela volta com uma folha de oliveira.",
+   "img": "i-v4-genesis-arca"
+  },
+  {
+   "id": "v-genesis-c3",
+   "tipo": "pergunta",
+   "frente": "Por que, na história, a torre de Babel fica sem terminar?",
+   "verso": "Deus confunde a língua dos construtores: um deixa de entender o outro, e eles se espalham pela terra.",
+   "img": "i-v4-genesis-babel"
+  },
+  {
+   "id": "v-genesis-c4",
+   "tipo": "conexao",
+   "conexao": "c-v4-g06eb-genesis-agostinho"
+  },
+  {
+   "id": "v-genesis-c5",
+   "tipo": "pergunta",
+   "frente": "Em que festa a sinagoga termina o Deuteronômio e recomeça logo o Gênesis?",
+   "verso": "No Simchat Torá, a alegria da Torá."
+  },
+  {
+   "id": "v-genesis-c6",
+   "tipo": "pergunta",
+   "frente": "Para Wellhausen, de onde vêm os dois relatos da criação?",
+   "verso": "O dos seis dias, de um Código Sacerdotal de depois do exílio; o do jardim, de um texto mais antigo, que ele chama de jeovista."
+  }
+ ],
+ "vozes": [
+  {
+   "papel": "de_dentro",
+   "texto": {
+    "titulo": "Pirkê Avot, capítulo 5: com dez palavras o mundo foi criado, na tradução inglesa de Joseph I. Gorfinkle (1913)",
+    "autor": "os mestres da Mishná, traduzidos por Joseph I. Gorfinkle",
+    "url": "https://www.gutenberg.org/ebooks/8547",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os rabinos leem a criação de dentro: o mundo foi feito com dez palavras, e de Adão a Noé passaram dez gerações."
+  },
+  {
+   "papel": "de_fora",
+   "video": "v-v4-genesis-gleiser",
+   "por_que": "Um físico brasileiro que estuda os mitos de criação comenta o Gênesis em três minutos."
+  }
+ ],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida (Lisboa, 1911), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/62383",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os onze primeiros capítulos do Gênesis se leem em menos de uma hora."
+  },
+  {
+   "site": {
+    "titulo": "John Milton, Paradise Lost, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/26",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os primeiros 26 versos do livro 1 resumem o poema inteiro."
+  },
+  {
+   "site": {
+    "titulo": "O Corão, tradução de J. M. Rodwell, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2800",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Na sura 2, A Vaca, e na sura 20, Ta Ha, a história de Adão e dos anjos."
+  },
+  {
+   "video": "v-v4-genesis-gleiser",
+   "por_que": "Três minutos sobre o Gênesis visto por um físico, para comparar com o texto."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um judeu praticante, por um cristão nem por um estudioso da Bíblia hebraica."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida, edição revista e corrigida (Lisboa, 1911), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "autor": "João Ferreira de Almeida (tradutor)",
+   "ano": 1911,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Flávio Josefo, Contra Apião, livro 1, capítulo 8, tradução de William Whiston, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=J.+Ap.+1.8",
+   "autor": "Flávio Josefo",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Julius Wellhausen, Prolegomena to the History of Israel (1878), tradução inglesa de J. S. Black e A. Menzies (1885), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/4732",
+   "autor": "Julius Wellhausen",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Simchat Torah",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Simchat_Torah",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "O Corão, tradução inglesa de J. M. Rodwell, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2800",
+   "autor": "J. M. Rodwell (tradutor)",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "John Milton, Paradise Lost, livro 1, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/26",
+   "autor": "John Milton",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Augustine of Hippo",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/augustine/",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Celia Maria Ribeiro e Maurício G. Righi, A oferta de Caim e a linguagem do progresso, Perspectiva Teológica 56 (2), 2024, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/pteo/a/pqFskCMWBLg35HL4bHSxJYs/?format=html&lang=pt",
+   "autor": "Celia Maria Ribeiro e Maurício G. Righi",
+   "ano": 2024,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Pirkê Avot, The Sayings of the Jewish Fathers, tradução de Joseph I. Gorfinkle (1913), no Project Gutenberg",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/8547",
+   "autor": "Joseph I. Gorfinkle (tradutor)",
+   "ano": 1913,
+   "visto_em": "2026-12-09"
+  }
+ ]
+}

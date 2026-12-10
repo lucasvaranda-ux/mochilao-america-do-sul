@@ -1,0 +1,485 @@
+{
+ "v": 1,
+ "no": "xamanismo",
+ "lote": "g18ee",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Xamanismo",
+  "Shaman",
+  "Shamanism",
+  "Šaman",
+  "Pajé",
+  "Angakoq",
+  "Kam",
+  "Bo",
+  "Técnicas arcaicas do êxtase"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Xamã é uma palavra de um povo só, os tungues da Sibéria, hoje chamados evenkis. Os russos a tomaram, um holandês a levou para a Europa, e os antropólogos a espalharam pelo mundo. Hoje se chama de xamã o kam dos altaicos, o angakoq dos inuítes, o caraíba dos tupinambás.",
+      "Esta página pergunta: o que cada povo diz do seu especialista em espíritos? Por trás da palavra, há mesmo uma coisa só?"
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f8"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-xamanismo-siberia-witsen"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Como alguém vira especialista em espíritos, e o que faz, segundo cada povo?",
+      "linhas": [
+       {
+        "povo": "Tungues (evenkis)",
+        "no": "xamanismo-siberia",
+        "afirma": "f3",
+        "parecido": "o chamado vem em sonho, de um espírito ou de um xamã morto",
+        "diferente": "é deles a palavra saman, que o mundo tomou emprestada",
+        "contato": "provado",
+        "conexao": "c-v4-g10ea-xamanismo-palavra"
+       },
+       {
+        "povo": "Buriates",
+        "no": "povos-siberia",
+        "afirma": "f4",
+        "parecido": "o xamã voa no tambor para buscar a alma do doente",
+        "diferente": "chamam o xamã de bo, e o primeiro xamã foi filho da águia",
+        "contato": "provado",
+        "conexao": "c-v4-g10ea-xamanismo-palavra"
+       },
+       {
+        "povo": "Inuítes iglulik",
+        "no": "inuites",
+        "afirma": "f5",
+        "parecido": "o xamã vê o que os outros não veem e tem espíritos auxiliares",
+        "diferente": "Aua virou angakoq numa alegria que o fez cantar",
+        "contato": "leitura",
+        "conexao": "c-v4-g10ed-inuites-xamanismo"
+       },
+       {
+        "povo": "Tupinambás",
+        "no": "mitos-tupis",
+        "afirma": "f6",
+        "parecido": "o especialista anda de aldeia em aldeia com o maracá",
+        "diferente": "os caraíbas fazem o povo alimentar os maracás enfeitados",
+        "contato": "nao-se-sabe"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com quatro linhas, uma por povo: os tungues, ou evenkis, da Sibéria, de quem vem a palavra; os buriates, com o primeiro xamã que voou no tambor; os inuítes iglulik, com Aua e a luz do xamã; e os tupinambás, com os caraíbas e os maracás. Cada linha diz o que é parecido, o que é diferente e se houve contato: provado entre os povos da Sibéria, pela palavra; leitura entre a Sibéria e os inuítes; não se sabe entre a Sibéria e o Brasil."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Tungues: o chamado em sonho",
+     "texto": [
+      "Entre os tungues da Transbaicália, quem quer ser xamã diz que um xamã morto lhe apareceu em sonho e mandou que fosse o seu sucessor. Antes, todo candidato se mostra louco, atordoado e medroso.",
+      "Mais ao norte, em Turukhansk, o destinado vê em sonho o espírito khargi fazendo os ritos, e é assim que aprende os segredos do ofício."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Buriates: o xamã que picou Deus",
+     "texto": [
+      "Os buriates contam que o primeiro xamã, Khara-Gyrgen, tinha poder sem limite. Deus escondeu a alma de uma moça doente numa garrafa, sobre a mesa dele, tampada com um dedo. O xamã voou até lá montado no tambor.",
+      "Virou uma aranha amarela e picou Deus na face. Deus levou a mão ao rosto, e a alma escapou. Furioso, Deus limitou o poder do xamã, e desde então os xamãs vão ficando mais fracos."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Inuítes: a luz de Aua",
+     "texto": [
+      "Aua, xamã iglulik, contou a Knud Rasmussen que procurou muitos mestres sem sucesso. Ficou sozinho, melancólico, chorando sem saber por quê. De repente veio uma alegria tão grande que ele teve de cantar: alegria, alegria.",
+      "Nessa alegria virou xamã. Ganhou o qaumaneq, a luz do xamã no cérebro e no corpo. Via através da escuridão, e a luz saía dele, visível aos espíritos, que vieram ser os seus ajudantes."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Tupinambás: os caraíbas e os maracás",
+     "texto": [
+      "Jean de Léry conta que, entre os tupinambás da baía de Guanabara, os caraíbas iam de aldeia em aldeia. Faziam cada família enfeitar de penas os maracás, os chocalhos de cabaça, e fincá-los no chão das casas.",
+      "O povo dava aos maracás farinha, carne, peixe e cauim: para eles, diz Léry, os maracás comiam de noite. Léry, que olhava de fora, chamava os caraíbas de enganadores."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Povos da Sibéria: contato provado, pela palavra. Saman é tungue; os buriates e os iacutos a usavam também, ao lado das suas próprias, bo e oyun. Os russos a tomaram, e ela chegou à Europa.",
+      "Sibéria e inuítes: uma leitura. Os dois lados falam de espíritos auxiliares e de uma visão que atravessa a escuridão, mas aqui não há prova de contato.",
+      "Sibéria e tupinambás: não se sabe. O que os une é o nome que os de fora puseram. Para Léry, eram caraíbas; para os antropólogos de hoje, xamãs."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g10ea-xamanismo-palavra",
+      "c-v4-g13eb-xamanismo-xamanismo",
+      "c-v4-g18ee-xamanismo-diabo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Difusão: a palavra viajou, sem dúvida, da Sibéria para o mundo, levada pelos russos, por Witsen e pelos antropólogos. Para Eliade, até a palavra podia ter vindo de mais longe, do sânscrito sramana, com o budismo.",
+      "A objeção: a difusão da palavra não prova a da coisa. Nas fontes desta página, nada liga os tungues aos caraíbas da Guanabara."
+     ],
+     "afirma": [
+      "f2",
+      "f8",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "Herança comum: para Mircea Eliade, o xamanismo é uma técnica arcaica do êxtase, e as semelhanças vêm dessa antiguidade.",
+      "A objeção: Alice Kehoe diz que esse xamanismo é uma invenção feita com pedaços de muitos lugares. Tambor, transe e cura existem também fora dele."
+     ],
+     "afirma": [
+      "f8",
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "texto": [
+      "A mente, ou o jeito de ver o mundo: para Eduardo Viveiros de Castro, onde os animais são gente vestida de bicho, é preciso alguém que passe de uma espécie à outra e volte para contar. O xamã ameríndio nasce dessa ideia do mundo.",
+      "A objeção: isso explica as Américas, não a Sibéria. E é a leitura de um antropólogo; cada povo diz do seu jeito o que o seu especialista faz."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "texto": [
+      "O acaso, ou a mesma necessidade: talvez os relatos se pareçam porque as tarefas se parecem. Khara-Gyrgen busca a alma de uma doente; Aua ganha espíritos que o ajudam; os caraíbas ensinam cada casa a alimentar os seus maracás.",
+      "A objeção: os nomes que os povos dão a essa pessoa e ao que ela faz mudam muito, como mostra a lista de Mikhailowski."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6",
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "texto": [
+      "Quem chama alguém de xamã é quase sempre quem vem de fora. Witsen desenhou um sacerdote do diabo, com garras nos pés. Léry viu enganadores. Mikhailowski chamou de diabo o espírito khargi dos tungues. Depois, os antropólogos fizeram da palavra uma categoria do mundo, e Kehoe acha que ela junta coisas que não se juntam.",
+      "Hoje a palavra voltou para casa. Na Mongólia e na Rússia, depois de 1990, os xamãs buriates se multiplicaram numa busca das raízes. E Kehoe critica a Nova Era, que deturpa as práticas indígenas que diz seguir."
+     ],
+     "afirma": [
+      "f2",
+      "f6",
+      "f3",
+      "f9",
+      "f10"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Para o etnógrafo russo V. M. Mikhailowski, que escreveu em 1892, a palavra xamã só existia entre os tungues, os buriates e os iacutos, e só entre os tungues era palavra nativa. Os buriates, como os mongóis, chamavam o xamã de bo, e a xamã de utygan; os iacutos diziam oyun e udagan; os altaicos, kam; os samoiedos, tadibei. Apesar dos nomes diferentes, diz ele, o que esses xamãs fazem é o mesmo em todos esses povos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "A palavra entrou no russo como šaman, a partir de uma língua tungue, talvez um dialeto evenki. Aparece nas memórias do arcipreste russo Avvakum, escritas antes de 1676, e chegou à Europa ocidental pelo holandês Nicolaes Witsen, no livro Noord en Oost Tartaryen, de 1692. Witsen chamou o xamã que desenhou de sacerdote do diabo e lhe deu pés com garras. Mircea Eliade lembrou outra origem possível, a palavra sânscrita sramana, o monge andarilho, que viajou pela Ásia Central com o budismo.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita Ronald Hutton (2001) e outros; os livros não foram abertos, nem as memórias de Avvakum.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Entre os tungues da Transbaicália, quem quer ser xamã diz que um xamã morto lhe apareceu em sonho e mandou que fosse o seu sucessor; antes de virar xamã, todo candidato se mostra louco, atordoado e medroso. Entre os tungues de Turukhansk, o destinado vê em sonho o espírito khargi fazendo os ritos de xamã, e é então que aprende os segredos do ofício.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "tungues (evenkis) da Sibéria, nos relatos reunidos por V. M. Mikhailowski (1892), que chama o khargi de diabo",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Os buriates contam que o primeiro xamã, Khara-Gyrgen, tinha poder sem limite. Deus, para prová-lo, tomou a alma de uma moça rica, e ela adoeceu. O xamã voou pelo céu montado no tambor, procurando a alma, e a viu numa garrafa sobre a mesa de Deus, tampada com um dedo. Virou então uma aranha amarela e picou Deus na face; Deus levou a mão ao rosto, e a alma escapou. Furioso, Deus limitou o poder de Khara-Gyrgen, e desde então os xamãs vão ficando mais fracos. Outra história buriate conta que os bons espíritos do oeste, os tengri, deram primeiro aos homens uma águia como xamã, e que o primeiro xamã humano foi filho da águia.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "buriates, em lendas copiadas por Shashkov e resumidas por V. M. Mikhailowski (1892)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Aua, xamã iglulik, contou a Knud Rasmussen como virou xamã. Procurou muitos xamãs famosos para virar angakoq, xamã, sem sucesso. Buscou a solidão e ficou melancólico, chorando sem saber por quê. Então, de repente, veio uma alegria tão forte que ele teve de cantar com toda a voz uma canção de uma palavra só: alegria, alegria. No meio dessa alegria virou xamã. Ganhou o seu qaumaneq, a luz do xamã no cérebro e no corpo: via através da escuridão da vida, e a mesma luz saía dele, invisível aos homens e visível aos espíritos da terra, do céu e do mar, que vieram ser os seus espíritos auxiliares. O primeiro foi uma pequena aua, um espírito mulher da beira do mar.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Aua, xamã iglulik, na fala registrada por Knud Rasmussen (1929)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Jean de Léry, que viveu com os tupinambás da baía de Guanabara, conta que os caraíbas iam de aldeia em aldeia. Faziam cada família enfeitar com as mais belas penas três ou quatro maracás, os chocalhos de cabaça, fincá-los no chão das casas e lhes dar de comer e de beber. Segundo Léry, para os tupinambás os maracás comiam e bebiam de noite; por isso punham junto deles farinha, carne, peixe e cauim, e os serviam por duas ou três semanas, atribuindo a eles uma santidade. Léry, que olhava de fora, chamava os caraíbas de enganadores e os comparava aos falsos profetas de Baal.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "tupinambás, no relato hostil de Jean de Léry (1578)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "leitura",
+   "texto": "Para Eduardo Viveiros de Castro, em muitos povos ameríndios os animais se veem como gente, e a forma de cada espécie é uma roupa que esconde uma forma interna humana, visível só para a própria espécie ou para seres que passam entre as espécies, como os xamãs. Os xamãs administram as relações dos humanos com o espírito dos não humanos, porque podem assumir o ponto de vista desses seres e, principalmente, voltar para contar a história. O perspectivismo, diz ele, é ao mesmo tempo o fundamento teórico e o campo de operação do xamanismo ameríndio.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Eduardo Viveiros de Castro, Os pronomes cosmológicos e o perspectivismo ameríndio (1996)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Os antropólogos ocidentais usaram a palavra primeiro para os povos da Sibéria e depois, em sentido largo, para práticas sem parentesco na Ásia, na África, na Oceania e nas Américas. Mircea Eliade, no livro O xamanismo e as técnicas arcaicas do êxtase, de 1951, propôs como primeira definição: xamanismo é uma técnica do êxtase religioso.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o livro de Eliade não foi aberto.",
+   "de_quem": "Mircea Eliade (1951), segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "A antropóloga Alice Kehoe, no livro Shamans and Religion (2000), critica o próprio termo. Para ela, o xamanismo de Eliade é uma invenção montada com pedaços de muitos lugares: tambor, transe, canto, plantas, fala com espíritos e cura existem também fora do que se chama xamanismo, e cada cultura os usa do seu jeito. Ela critica também as formas da Nova Era, que deturpam as práticas indígenas.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o livro de Kehoe não foi aberto.",
+   "de_quem": "Alice Kehoe (2000), segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Depois de 1990, o número de xamãs buriates cresceu muito na Mongólia, na Rússia e na China; os estudiosos leem esse crescimento como uma busca das raízes por um povo que se sentia à margem. Hoje há xamãs negros, que chamam as divindades xamânicas tradicionais, e xamãs brancos, que chamam divindades budistas.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita Shimamura (2004) e outros; os estudos não foram abertos.",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-xamanismo-c1",
+   "tipo": "pergunta",
+   "frente": "De que povo vem a palavra xamã?",
+   "verso": "Dos tungues da Sibéria, hoje chamados evenkis. Entre os buriates e os iacutos ela existia ao lado das palavras deles, bo e oyun.",
+   "img": "i-v4-xamanismo-siberia-witsen"
+  },
+  {
+   "id": "v-xamanismo-c2",
+   "tipo": "pergunta",
+   "frente": "Na lenda buriate, como Khara-Gyrgen solta a alma que Deus guardava numa garrafa?",
+   "verso": "Vira uma aranha amarela e pica Deus na face. Deus leva a mão ao rosto, e a alma escapa."
+  },
+  {
+   "id": "v-xamanismo-c3",
+   "tipo": "pergunta",
+   "frente": "O que é o qaumaneq, segundo o xamã iglulik Aua?",
+   "verso": "A luz do xamã no cérebro e no corpo: com ela ele vê através da escuridão, e os espíritos a veem e vêm ajudá-lo."
+  },
+  {
+   "id": "v-xamanismo-c4",
+   "tipo": "pergunta",
+   "frente": "Segundo Léry, o que os tupinambás davam aos maracás enfeitados pelos caraíbas?",
+   "verso": "Farinha, carne, peixe e cauim: segundo Léry, para eles os maracás comiam e bebiam de noite."
+  },
+  {
+   "id": "v-xamanismo-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ee-xamanismo-diabo"
+  },
+  {
+   "id": "v-xamanismo-c6",
+   "tipo": "pergunta",
+   "frente": "Para Viveiros de Castro, por que os povos ameríndios precisam de xamãs?",
+   "verso": "Porque os animais se veem como gente, vestidos de bicho, e o xamã é quem pode assumir o ponto de vista deles e voltar para contar."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-u20-queda-ceu",
+   "por_que": "Um xamã yanomami conta, com as próprias palavras, como virou xamã e o que os espíritos xapiri lhe ensinaram."
+  },
+  {
+   "site": {
+    "titulo": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929), no Internet Archive",
+    "url": "https://archive.org/details/intellectualcult00rasm_1",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A fala de Aua sobre como virou xamã, e sobre o medo: não cremos, temos medo."
+  },
+  {
+   "site": {
+    "titulo": "V. M. Mikhailowski, Shamanism in Siberia and European Russia (1895), no Internet Archive",
+    "url": "https://archive.org/details/FolkloreShamanismRussia1895",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os nomes do xamã em cada povo da Sibéria e as lendas do primeiro xamã. Leia sabendo que o autor, de 1892, via os xamãs do seu tempo como decadentes."
+  },
+  {
+   "site": {
+    "titulo": "Eduardo Viveiros de Castro, Os pronomes cosmológicos e o perspectivismo ameríndio (1996), no SciELO",
+    "url": "https://www.scielo.br/j/mana/a/F5BtW5NF3KVT4NRnfM93pSs/?lang=pt",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O texto que explica por que, para muitos povos das Américas, o xamã é quem passa de uma espécie à outra."
+  },
+  {
+   "filme": "f-v4-xamanismo-ex-paje",
+   "por_que": "Um documentário brasileiro sobre um pajé que deixou de ser pajé depois que a igreja chegou à aldeia."
+  },
+  {
+   "filme": "f-u20-abraco-serpente",
+   "por_que": "A história de um xamã da Amazônia e de dois viajantes estrangeiros, contada do lado do xamã."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um evenki, um buriate, um inuíte, um yanomami nem por alguém dos povos tupis."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "V. M. Mikhailowski, Shamanism in Siberia and European Russia, segunda parte de Shamanstvo (1892), tradução inglesa de Oliver Wardrop, Journal of the Anthropological Institute 24 (1895), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/FolkloreShamanismRussia1895",
+   "autor": "V. M. Mikhailowski",
+   "ano": 1895,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Shamanism (seções sobre a palavra, as definições e a crítica)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Shamanism",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos, Report of the Fifth Thule Expedition 7 (1), Copenhague, 1929, capítulo sobre os xamãs e a fala de Aua, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/intellectualcult00rasm_1",
+   "autor": "Knud Rasmussen",
+   "ano": 1929,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Jean de Léry, Histoire d’un voyage fait en la terre du Bresil (La Rochelle, 1578), capítulo 16, sobre a religião dos tupinambás, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/histoiredunvoyag01lryj",
+   "autor": "Jean de Léry",
+   "ano": 1578,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Eduardo Viveiros de Castro, Os pronomes cosmológicos e o perspectivismo ameríndio, Mana 2 (2), 1996, no SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/mana/a/F5BtW5NF3KVT4NRnfM93pSs/?lang=pt",
+   "autor": "Eduardo Viveiros de Castro",
+   "ano": 1996,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Mongolian shamanism (seção sobre os xamãs buriates de hoje)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Mongolian_shamanism",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Convergência do G18, lote g18ee. A imagem é a de Witsen, fichada pelo lote g10ea (i-v4-xamanismo-siberia-witsen). Usa as conexões c-v4-g10ea-xamanismo-palavra, c-v4-g13eb-xamanismo-xamanismo e c-v4-g10ed-inuites-xamanismo, de outros lotes. Sem rito fechado e sem foto de transe. Hosts que fizeram falta: a PubMed Central pediu verificação de robô para o artigo do enterro de Hilazon Tachtit (PNAS, 2008), que ficou de fora; as resenhas de A queda do céu em periódicos universitários não abriram. A cópia de A queda do céu que existe no Internet Archive é de usuário e não foi usada."
+}
