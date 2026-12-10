@@ -4,126 +4,580 @@
   "lote": "g03eb",
   "molde": "episodio",
   "tamanho": "completo",
-  "nomes": ["Viking", "Era viking", "Nórdicos", "Norsemen", "Northmen", "Homens do Norte", "Varegues", "Varangians", "Rus", "Normandos"],
+  "nomes": [
+    "Viking",
+    "Era viking",
+    "Nórdicos",
+    "Norsemen",
+    "Northmen",
+    "Homens do Norte",
+    "Varegues",
+    "Varangians",
+    "Rus",
+    "Normandos"
+  ],
   "secoes": [
-    {"id": "em-uma-frase", "titulo": "Em uma frase", "blocos": [
-      {"t": "texto", "id": "b1", "texto": [
-        "De 793 a 1066, gente do Norte da Europa saiu em barcos para saquear igrejas e mosteiros na Inglaterra, negociar nos rios do leste, servir a imperatriz de Constantinopla, ganhar terras na França e chegar à Terra Nova, do outro lado do oceano. A era começa com um ataque a uma ilha santa e acaba numa ponte inglesa."
-      ], "afirma": ["f2", "f8", "f6", "f10", "f4", "f12", "f5"]}
-    ]},
-    {"id": "quem", "titulo": "Quem", "blocos": [
-      {"t": "texto", "id": "b2", "titulo": "Um povo, muitos nomes", "texto": [
-        "Cada um que os encontrou deu a eles um nome. Os cronistas ingleses falam de homens do Norte e de dinamarqueses. Em Kiev, a crônica os chama de varegues e diz que um grupo deles se chamava rus, assim como outros se chamavam suecos, normandos, anglos ou godos.",
-        "Em Constantinopla, a saga chama de varegues os homens do Norte a soldo da imperatriz. No Volga, um viajante de Bagdá os chamou de rus."
-      ], "afirma": ["f1", "f3", "f4", "f10"]}
-    ]},
-    {"id": "por-que", "titulo": "Por quê", "blocos": [
-      {"t": "texto", "id": "b3", "titulo": "Ninguém sabe ao certo", "texto": [
-        "Os historiadores discutem até hoje o que empurrou os vikings para fora de casa. Para o historiador Peter Sawyer, os mosteiros ingleses eram atacados porque eram ricos e tinham fazendas cheias, e não por religião.",
-        "Outros falam em vingança contra as guerras de Carlos Magno, que batizou os saxões à força; em falta de terra para os filhos mais novos; ou em falta de mulheres para casar, porque os ricos tinham muitas esposas. Nenhuma dessas explicações foi provada."
-      ], "afirma": ["f8"]}
-    ]},
-    {"id": "comeco-meio-fim", "titulo": "Começo, meio e fim", "blocos": [
-      {"t": "texto", "id": "b4", "titulo": "O começo: navios na costa inglesa", "texto": [
-        "Por volta de 787, segundo a Crônica Anglo-Saxônica, chegam à Inglaterra os primeiros três navios de homens do Norte. Um oficial do rei vai até eles para levá-los à cidade do rei, sem saber quem são, e é morto.",
-        "Em 793, depois de clarões no céu, redemoinhos e dragões de fogo, e de uma grande fome, homens que não eram cristãos destroem a igreja de Lindisfarne, a Ilha Santa, com saque e matança."
-      ], "afirma": ["f1", "f2"]},
-      {"t": "texto", "id": "b5", "titulo": "O meio: do Volga à Terra Nova", "texto": [
-        "Por volta de 862, segundo a crônica de Kiev, os varegues Rurik e os irmãos são chamados para governar o norte da futura Rússia. Em 911, o chefe Rollo recebe do rei dos francos as terras da foz do Sena, a futura Normandia, e promete se batizar e defender o rio de outros vikings.",
-        "Em 921, um enviado do califa de Bagdá encontra os comerciantes rus no Volga. Em 1021, alguém corta madeira com lâminas de metal num acampamento nórdico na Terra Nova. E em 1031, conta a saga, o norueguês Haroldo parte para a Rússia e depois para Constantinopla, onde vira chefe dos varegues."
-      ], "afirma": ["f3", "f12", "f10", "f5", "f4"]},
-      {"t": "texto", "id": "b6", "titulo": "O fim: a ponte de Stamford, 1066", "texto": [
-        "Em 1066, Haroldo, agora rei da Noruega, chega ao norte da Inglaterra com uma grande frota e o conde Tostig, irmão do rei inglês. Os dois vencem uma primeira batalha e entram em York.",
-        "Então o rei inglês, também chamado Haroldo, aparece de surpresa em Stamford Bridge. O rei norueguês e Tostig morrem. O rei inglês deixa os sobreviventes voltarem para casa depois de jurarem amizade."
-      ], "afirma": ["f6", "f7"]},
-      {"t": "peca", "peca": "linha-do-episodio", "args": {"de": 787, "ate": 1066, "marcos": [
-        {"ano": 787, "titulo": "Os primeiros três navios na Inglaterra", "afirma": "f1"},
-        {"ano": 793, "titulo": "O ataque a Lindisfarne", "afirma": "f2"},
-        {"ano": 862, "data": "c. 860 a 862", "titulo": "Rurik é chamado a Novgorod", "afirma": "f3", "no": "eslavos"},
-        {"ano": 911, "titulo": "Rollo recebe a Normandia", "afirma": "f12"},
-        {"ano": 921, "titulo": "Ibn Fadlan parte de Bagdá rumo ao Volga", "afirma": "f10", "no": "ibn-fadlan"},
-        {"ano": 1021, "titulo": "Madeira cortada na Terra Nova", "afirma": "f5"},
-        {"ano": 1031, "titulo": "Haroldo parte para a Rússia e Constantinopla", "afirma": "f4"},
-        {"ano": 1066, "titulo": "A batalha de Stamford Bridge", "afirma": "f6"}
-      ], "lados": [
-        {"titulo": "Os cronistas ingleses", "afirma": ["f1", "f2", "f6"]},
-        {"titulo": "A saga de Snorri", "afirma": ["f4", "f7"]}
-      ]}, "descricao": "Uma linha do tempo de 787 a 1066 com oito marcos: os primeiros navios na Inglaterra (787), o ataque a Lindisfarne (793), Rurik chamado a Novgorod (c. 862), Rollo na Normandia (911), Ibn Fadlan a caminho do Volga (921), a madeira cortada na Terra Nova (1021), Haroldo a caminho de Constantinopla (1031) e a batalha de Stamford Bridge (1066). Embaixo, as fontes de cada lado: os cronistas ingleses e a saga de Snorri."}
-    ]},
-    {"id": "o-que-ficou", "titulo": "O que ficou", "blocos": [
-      {"t": "texto", "id": "b7", "titulo": "Nomes no mapa", "texto": [
-        "A Normandia, na França, é a terra dada a Rollo em 911. E a crônica de Kiev diz que foi por causa dos varegues que a região de Novgorod passou a se chamar terra da Rus."
-      ], "afirma": ["f12", "f3"]},
-      {"t": "foto", "img": "i-v4-vikings-broche"},
-      {"t": "texto", "id": "b8", "titulo": "Um capacete que nunca existiu", "texto": [
-        "O viking de capacete com chifres é invenção moderna. Os textos da época falam muito de capacetes, mas nunca de chifres, e os poucos capacetes achados não têm chifres. A imagem começou no século 19 e se espalhou com as óperas nórdicas de Richard Wagner."
-      ], "afirma": ["f11"]}
-    ]},
-    {"id": "quem-conta", "titulo": "Quem conta (cada lado)", "blocos": [
-      {"t": "texto", "id": "b9", "titulo": "Os monges e a saga", "texto": [
-        "Os primeiros ataques são contados do lado de quem os sofreu. Para a Crônica Anglo-Saxônica, Lindisfarne é uma desgraça anunciada por dragões de fogo no céu.",
-        "A mesma batalha de Stamford Bridge é contada dos dois lados. A crônica inglesa fala de um norueguês que segurou a ponte sozinho até ser ferido por baixo dela. A saga de Snorri conta a oferta do rei inglês ao irmão Tostig: a Nortúmbria inteira, ou um terço do reino. E para o rei da Noruega, sete pés de chão inglês, ou um pouco mais, porque ele era mais alto que os outros homens."
-      ], "afirma": ["f2", "f6", "f7"]},
-      {"t": "texto", "id": "b10", "titulo": "Um árabe no Volga e uma briga russa", "texto": [
-        "No leste, quem escreve é um enviado de Bagdá, Ibn Fadlan. Ele admira o corpo dos rus e acha nojenta a higiene deles.",
-        "E a própria história dos rus virou briga. No século 18, estudiosos alemães da Academia Imperial russa leram a crônica ao pé da letra e disseram que os rus eram escandinavos. O russo Lomonosov se opôs com força e, em 1749, impediu um desses discursos na Academia."
-      ], "afirma": ["f10", "f9"]}
-    ]},
-    {"id": "onde-ver", "titulo": "Onde ver hoje", "blocos": [
-      {"t": "texto", "id": "b11", "texto": [
-        "Em L'Anse aux Meadows, na Terra Nova, no Canadá, está o único lugar nórdico confirmado nas Américas. Foi ali que a madeira cortada em 1021 foi achada.",
-        "Lindisfarne, a Ilha Santa, fica na Nortúmbria, no norte da Inglaterra."
-      ], "afirma": ["f5", "f2"]}
-    ]}
+    {
+      "id": "em-uma-frase",
+      "titulo": "Em uma frase",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b1",
+          "texto": [
+            "De 793 a 1066, gente do Norte da Europa saiu em barcos para saquear igrejas e mosteiros na Inglaterra, negociar nos rios do leste, servir a imperatriz de Constantinopla, ganhar terras na França e chegar à Terra Nova, do outro lado do oceano. A era começa com um ataque a uma ilha santa e acaba numa ponte inglesa."
+          ],
+          "afirma": [
+            "f2",
+            "f8",
+            "f6",
+            "f10",
+            "f4",
+            "f12",
+            "f5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quem",
+      "titulo": "Quem",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b2",
+          "titulo": "Um povo, muitos nomes",
+          "texto": [
+            "Cada um que os encontrou deu a eles um nome. Os cronistas ingleses falam de homens do Norte e de dinamarqueses. Em Kiev, a crônica os chama de varegues e diz que um grupo deles se chamava rus, assim como outros se chamavam suecos, normandos, anglos ou godos.",
+            "Em Constantinopla, a saga chama de varegues os homens do Norte a soldo da imperatriz. No Volga, um viajante de Bagdá os chamou de rus."
+          ],
+          "afirma": [
+            "f1",
+            "f3",
+            "f4",
+            "f10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "por-que",
+      "titulo": "Por quê",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b3",
+          "titulo": "Ninguém sabe ao certo",
+          "texto": [
+            "Os historiadores discutem até hoje o que empurrou os vikings para fora de casa. Para o historiador Peter Sawyer, os mosteiros ingleses eram atacados porque eram ricos e tinham fazendas cheias, e não por religião.",
+            "Outros falam em vingança contra as guerras de Carlos Magno, que batizou os saxões à força; em falta de terra para os filhos mais novos; ou em falta de mulheres para casar, porque os ricos tinham muitas esposas. Nenhuma dessas explicações foi provada."
+          ],
+          "afirma": [
+            "f8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comeco-meio-fim",
+      "titulo": "Começo, meio e fim",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b4",
+          "titulo": "O começo: navios na costa inglesa",
+          "texto": [
+            "Por volta de 787, segundo a Crônica Anglo-Saxônica, chegam à Inglaterra os primeiros três navios de homens do Norte. Um oficial do rei vai até eles para levá-los à cidade do rei, sem saber quem são, e é morto.",
+            "Em 793, depois de clarões no céu, redemoinhos e dragões de fogo, e de uma grande fome, homens que não eram cristãos destroem a igreja de Lindisfarne, a Ilha Santa, com saque e matança."
+          ],
+          "afirma": [
+            "f1",
+            "f2"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b5",
+          "titulo": "O meio: do Volga à Terra Nova",
+          "texto": [
+            "Por volta de 862, segundo a crônica de Kiev, os varegues Rurik e os irmãos são chamados para governar o norte da futura Rússia. Em 911, o chefe Rollo recebe do rei dos francos as terras da foz do Sena, a futura Normandia, e promete se batizar e defender o rio de outros vikings.",
+            "Em 921, um enviado do califa de Bagdá encontra os comerciantes rus no Volga. Em 1021, alguém corta madeira com lâminas de metal num acampamento nórdico na Terra Nova. E em 1031, conta a saga, o norueguês Haroldo parte para a Rússia e depois para Constantinopla, onde vira chefe dos varegues."
+          ],
+          "afirma": [
+            "f3",
+            "f12",
+            "f10",
+            "f5",
+            "f4"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b6",
+          "titulo": "O fim: a ponte de Stamford, 1066",
+          "texto": [
+            "Em 1066, Haroldo, agora rei da Noruega, chega ao norte da Inglaterra com uma grande frota e o conde Tostig, irmão do rei inglês. Os dois vencem uma primeira batalha e entram em York.",
+            "Então o rei inglês, também chamado Haroldo, aparece de surpresa em Stamford Bridge. O rei norueguês e Tostig morrem. O rei inglês deixa os sobreviventes voltarem para casa depois de jurarem amizade."
+          ],
+          "afirma": [
+            "f6",
+            "f7"
+          ]
+        },
+        {
+          "t": "peca",
+          "peca": "linha-do-episodio",
+          "args": {
+            "de": 787,
+            "ate": 1066,
+            "marcos": [
+              {
+                "ano": 787,
+                "titulo": "Os primeiros três navios na Inglaterra",
+                "afirma": "f1"
+              },
+              {
+                "ano": 793,
+                "titulo": "O ataque a Lindisfarne",
+                "afirma": "f2"
+              },
+              {
+                "ano": 862,
+                "data": "c. 860 a 862",
+                "titulo": "Rurik é chamado a Novgorod",
+                "afirma": "f3",
+                "no": "eslavos"
+              },
+              {
+                "ano": 911,
+                "titulo": "Rollo recebe a Normandia",
+                "afirma": "f12"
+              },
+              {
+                "ano": 921,
+                "titulo": "Ibn Fadlan parte de Bagdá rumo ao Volga",
+                "afirma": "f10",
+                "no": "ibn-fadlan"
+              },
+              {
+                "ano": 1021,
+                "titulo": "Madeira cortada na Terra Nova",
+                "afirma": "f5"
+              },
+              {
+                "ano": 1031,
+                "titulo": "Haroldo parte para a Rússia e Constantinopla",
+                "afirma": "f4"
+              },
+              {
+                "ano": 1066,
+                "titulo": "A batalha de Stamford Bridge",
+                "afirma": "f6"
+              }
+            ],
+            "lados": [
+              {
+                "titulo": "Os cronistas ingleses",
+                "afirma": [
+                  "f1",
+                  "f2",
+                  "f6"
+                ]
+              },
+              {
+                "titulo": "A saga de Snorri",
+                "afirma": [
+                  "f4",
+                  "f7"
+                ]
+              }
+            ]
+          },
+          "descricao": "Uma linha do tempo de 787 a 1066 com oito marcos: os primeiros navios na Inglaterra (787), o ataque a Lindisfarne (793), Rurik chamado a Novgorod (c. 862), Rollo na Normandia (911), Ibn Fadlan a caminho do Volga (921), a madeira cortada na Terra Nova (1021), Haroldo a caminho de Constantinopla (1031) e a batalha de Stamford Bridge (1066). Embaixo, as fontes de cada lado: os cronistas ingleses e a saga de Snorri."
+        }
+      ]
+    },
+    {
+      "id": "o-que-ficou",
+      "titulo": "O que ficou",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b7",
+          "titulo": "Nomes no mapa",
+          "texto": [
+            "A Normandia, na França, é a terra dada a Rollo em 911. E a crônica de Kiev diz que foi por causa dos varegues que a região de Novgorod passou a se chamar terra da Rus."
+          ],
+          "afirma": [
+            "f12",
+            "f3"
+          ]
+        },
+        {
+          "t": "foto",
+          "img": "i-v4-vikings-broche"
+        },
+        {
+          "t": "texto",
+          "id": "b8",
+          "titulo": "Um capacete que nunca existiu",
+          "texto": [
+            "O viking de capacete com chifres é invenção moderna. Os textos da época falam muito de capacetes, mas nunca de chifres, e os poucos capacetes achados não têm chifres. A imagem começou no século 19 e se espalhou com as óperas nórdicas de Richard Wagner."
+          ],
+          "afirma": [
+            "f11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quem-conta",
+      "titulo": "Quem conta (cada lado)",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b9",
+          "titulo": "Os monges e a saga",
+          "texto": [
+            "Os primeiros ataques são contados do lado de quem os sofreu. Para a Crônica Anglo-Saxônica, Lindisfarne é uma desgraça anunciada por dragões de fogo no céu.",
+            "A mesma batalha de Stamford Bridge é contada dos dois lados. A crônica inglesa fala de um norueguês que segurou a ponte sozinho até ser ferido por baixo dela. A saga de Snorri conta a oferta do rei inglês ao irmão Tostig: a Nortúmbria inteira, ou um terço do reino. E para o rei da Noruega, sete pés de chão inglês, ou tanto mais quanto ele fosse mais alto que os outros."
+          ],
+          "afirma": [
+            "f2",
+            "f6",
+            "f7"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b10",
+          "titulo": "Um árabe no Volga e uma briga russa",
+          "texto": [
+            "No leste, quem escreve é um enviado de Bagdá, Ibn Fadlan. Ele admira o corpo dos rus e acha nojenta a higiene deles.",
+            "E a própria história dos rus virou briga. No século 18, estudiosos alemães da Academia Imperial russa leram a crônica ao pé da letra e disseram que os rus eram escandinavos. O russo Lomonosov se opôs com força e, em 1749, impediu um desses discursos na Academia."
+          ],
+          "afirma": [
+            "f10",
+            "f9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "onde-ver",
+      "titulo": "Onde ver hoje",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b11",
+          "texto": [
+            "Em L'Anse aux Meadows, na Terra Nova, no Canadá, está o único lugar nórdico confirmado nas Américas. Foi ali que a madeira cortada em 1021 foi achada.",
+            "Lindisfarne, a Ilha Santa, fica na Nortúmbria, no norte da Inglaterra."
+          ],
+          "afirma": [
+            "f5",
+            "f2"
+          ]
+        }
+      ]
+    }
   ],
   "afirmacoes": [
-    {"id": "f1", "tipo": "fato", "texto": "A Crônica Anglo-Saxônica conta, no ano de 787, que vieram pela primeira vez três navios de homens do Norte. O oficial do rei cavalgou até eles para levá-los à cidade do rei, sem saber quem eram, e foi morto. Foram os primeiros navios de dinamarqueses a buscar a terra dos ingleses.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-08"},
-    {"id": "f2", "tipo": "fato", "texto": "A Crônica Anglo-Saxônica conta, no ano de 793, que sinais terríveis assustaram a Nortúmbria: grandes clarões no ar, redemoinhos e dragões de fogo voando no céu. Veio depois uma grande fome e, pouco depois, as incursões de homens não cristãos destruíram a igreja de Deus na Ilha Santa, Lindisfarne, com saque e matança.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-08"},
-    {"id": "f3", "tipo": "fato", "texto": "A Crônica dos Tempos Passados, de Kiev, conta nos anos de 860 a 862 que os povos do norte expulsaram os varegues para além do mar, mas brigaram entre si e foram buscá-los de volta: nossa terra é grande e rica, mas não há ordem nela; venham reinar sobre nós. Esses varegues se chamavam rus, assim como outros se chamavam suecos, normandos, anglos e godos. Três irmãos vieram; Rurik, o mais velho, ficou em Novgorod, e por causa desses varegues a região passou a se chamar terra da Rus.", "fonte": "s3", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-08"},
-    {"id": "f4", "tipo": "fato", "texto": "Na Saga de Haroldo, o Severo (Heimskringla), Snorri conta que Haroldo e Ragnvald foram em 1031 para a Rússia, onde o rei Jarisleif os recebeu, e que depois Haroldo foi a Constantinopla, se pôs a soldo da imperatriz Zoé, virou chefe dos varegues e lutou contra piratas nas ilhas gregas.", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-08"},
-    {"id": "f5", "tipo": "fato", "texto": "L'Anse aux Meadows, na Terra Nova, Canadá, é o único lugar nórdico confirmado nas Américas. Pedaços de madeira achados ali foram cortados por ferramentas de metal, que os povos indígenas da região não faziam na época, e o ano do corte, achado pelos anéis das árvores, é 1021. Até então a data dependia muito das sagas islandesas, histórias orais escritas séculos depois, que falam de terras chamadas Helluland, Markland e Vinland.", "fonte": "s4", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-08"},
-    {"id": "f6", "tipo": "fato", "texto": "A Crônica Anglo-Saxônica conta, no ano de 1066, que Haroldo, rei da Noruega, chegou com cerca de trezentos navios e o conde Tostig; os condes Edwin e Morkar lutaram com eles e perderam, e os noruegueses entraram em York. Depois Haroldo, rei dos ingleses, chegou de surpresa em Stamford Bridge; lá morreram o rei da Noruega e Tostig. Um norueguês segurou a ponte sozinho até ser ferido por baixo dela. O rei inglês deixou os sobreviventes voltarem para casa, depois de jurarem amizade.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "Crônica Anglo-Saxônica, na tradução de J. Ingram", "conferido_em": "2026-12-08"},
-    {"id": "f7", "tipo": "fato", "texto": "Na Heimskringla, Snorri conta que, antes da batalha de Stamford Bridge, o rei inglês mandou dizer ao irmão, o conde Tostig, que lhe daria a Nortúmbria inteira, ou um terço do reino; e ao rei da Noruega, sete pés de chão inglês, ou um pouco mais, porque ele era mais alto que os outros homens. Tostig recusou trair o aliado. Haroldo da Noruega morreu com uma flecha na garganta.", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "Snorri Sturluson, Saga de Haroldo, o Severo, na tradução de Samuel Laing", "conferido_em": "2026-12-08"},
-    {"id": "f8", "tipo": "disputa", "texto": "Os historiadores não concordam sobre o que levou os vikings a sair de casa, e nenhuma explicação foi provada.", "fonte": "s5", "certeza": "media", "ressalva": "Vem da Wikipedia em inglês; os livros de Peter Sawyer e os outros estudos que ela cita não foram abertos.", "de_quem": "historiadores resumidos pela Wikipedia em inglês", "lados": [
-      {"texto": "Os mosteiros ingleses foram atacados porque eram centros de riqueza, com fazendas bem abastecidas, e não por motivo religioso.", "de_quem": "o historiador Peter Sawyer, segundo a Wikipedia", "fonte": "s5"},
-      {"texto": "Foi vingança contra as guerras de Carlos Magno contra os saxões, que matavam quem não aceitasse o batismo.", "de_quem": "quem defende a ideia da vingança, segundo a Wikipedia", "fonte": "s5"},
-      {"texto": "Faltava terra, sobretudo no oeste da Noruega, e os filhos mais novos, que não herdavam, tinham de buscar fortuna fora.", "de_quem": "outros estudiosos, segundo a Wikipedia", "fonte": "s5"},
-      {"texto": "Os homens ricos tinham muitas esposas, e os outros, sem com quem casar, arriscavam mais para ganhar riqueza e fama.", "de_quem": "outros estudiosos, segundo a Wikipedia", "fonte": "s5"}
-    ], "conferido_em": "2026-12-08"},
-    {"id": "f9", "tipo": "disputa", "texto": "Para Samuel H. Cross, que traduziu a crônica de Kiev em 1930, a história do chamado dos príncipes varegues gerou mais briga do que qualquer outro ponto da história russa.", "fonte": "s3", "certeza": "alta", "ressalva": "", "de_quem": "Samuel H. Cross, introdução a The Russian Primary Chronicle (1930)", "lados": [
-      {"texto": "Os estudiosos alemães da Academia Imperial, como Gottlieb Bayer e Gerhard Friedrich Müller, leram a crônica ao pé da letra e disseram que os varegues e os rus eram escandinavos.", "de_quem": "Bayer e Müller, século 18, segundo Cross", "fonte": "s3"},
-      {"texto": "O historiador russo Lomonosov se opôs com força e, em 1749, impediu que Müller lesse na Academia o seu discurso sobre a origem dos russos.", "de_quem": "Lomonosov, segundo Cross", "fonte": "s3"}
-    ], "conferido_em": "2026-12-08"},
-    {"id": "f10", "tipo": "fato", "texto": "Em 921, Ibn Fadlan, jurista da corte do califa abássida al-Muqtadir, partiu de Bagdá como secretário de uma embaixada ao rei dos búlgaros do Volga. Ele descreveu os comerciantes rus acampados na margem do rio: altos como palmeiras, louros, tatuados do pé ao pescoço e armados de machado, espada e faca. Admirou o corpo deles e achou a higiene deles nojenta. Em geral se pensa que eram de origem escandinava, com tripulações que incluíam finlandeses e eslavos.", "fonte": "s6", "certeza": "media", "ressalva": "Vem da Wikipedia em inglês; a tradução do relato de Ibn Fadlan e os estudos que ela cita não foram abertos.", "de_quem": "", "conferido_em": "2026-12-08"},
-    {"id": "f11", "tipo": "fato", "texto": "O capacete com chifres dos vikings é uma associação moderna, que começou no século 19 e se popularizou com as óperas nórdicas de Richard Wagner. Os textos da era viking falam de capacetes, mas nunca de chifres, e os poucos capacetes da época achados não têm chifres.", "fonte": "s7", "certeza": "media", "ressalva": "Vem da Wikipedia em inglês; os estudos sobre os capacetes e sobre os figurinos das óperas não foram abertos.", "de_quem": "", "conferido_em": "2026-12-08"},
-    {"id": "f12", "tipo": "fato", "texto": "Em 911, depois de um cerco fracassado a Chartres, o chefe viking Rollo, que depois foi o primeiro a governar a Normandia, fez com Carlos, o Simples, rei da Frância Ocidental, o tratado de Saint-Clair-sur-Epte: recebeu as terras entre o rio Epte e o mar em troca de parar os saques, jurar lealdade ao rei, se converter ao cristianismo e defender a foz do Sena de outros vikings.", "fonte": "s8", "certeza": "media", "ressalva": "Vem da Wikipedia em inglês; a crônica de Dudo de Saint-Quentin e os estudos que ela cita não foram abertos.", "de_quem": "", "conferido_em": "2026-12-08"}
+    {
+      "id": "f1",
+      "tipo": "fato",
+      "texto": "A Crônica Anglo-Saxônica conta, no ano de 787, que vieram pela primeira vez três navios de homens do Norte. O oficial do rei cavalgou até eles para levá-los à cidade do rei, sem saber quem eram, e foi morto. Foram os primeiros navios de dinamarqueses a buscar a terra dos ingleses.",
+      "fonte": "s1",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f2",
+      "tipo": "fato",
+      "texto": "A Crônica Anglo-Saxônica conta, no ano de 793, que sinais terríveis assustaram a Nortúmbria: grandes clarões no ar, redemoinhos e dragões de fogo voando no céu. Veio depois uma grande fome e, pouco depois, as incursões de homens não cristãos destruíram a igreja de Deus na Ilha Santa, Lindisfarne, com saque e matança.",
+      "fonte": "s1",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f3",
+      "tipo": "fato",
+      "texto": "A Crônica dos Tempos Passados, de Kiev, conta nos anos de 860 a 862 que os povos do norte expulsaram os varegues para além do mar, mas brigaram entre si e foram buscá-los de volta: nossa terra é grande e rica, mas não há ordem nela; venham reinar sobre nós. Esses varegues se chamavam rus, assim como outros se chamavam suecos, normandos, anglos e godos. Três irmãos vieram; Rurik, o mais velho, ficou em Novgorod, e por causa desses varegues a região passou a se chamar terra da Rus.",
+      "fonte": "s3",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f4",
+      "tipo": "fato",
+      "texto": "Na Saga de Haroldo, o Severo (Heimskringla), Snorri conta que Haroldo e Ragnvald foram na primavera de 1031 (o ano é do tradutor) para a Rússia, onde o rei Jarisleif os recebeu. Depois de vários anos na Rússia, Haroldo foi a Constantinopla, se pôs a soldo da imperatriz Zoé, virou chefe dos varegues e lutou contra piratas nas ilhas gregas.",
+      "fonte": "s2",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f5",
+      "tipo": "fato",
+      "texto": "L'Anse aux Meadows, na Terra Nova, Canadá, é o único lugar nórdico confirmado nas Américas. Pedaços de madeira achados ali foram cortados por ferramentas de metal, que os povos indígenas da região não faziam na época, e o ano do corte, achado pelos anéis das árvores, é 1021. Até então a data dependia muito das sagas islandesas, histórias orais escritas séculos depois, que falam de terras chamadas Helluland, Markland e Vinland.",
+      "fonte": "s4",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f6",
+      "tipo": "fato",
+      "texto": "A Crônica Anglo-Saxônica conta, no ano de 1066, que Haroldo, rei da Noruega, chegou com cerca de trezentos navios e o conde Tostig; os condes Edwin e Morkar lutaram com eles e perderam, e os noruegueses entraram em York. Depois Haroldo, rei dos ingleses, chegou de surpresa em Stamford Bridge; lá morreram o rei da Noruega e Tostig. Um norueguês segurou a ponte sozinho até ser ferido por baixo dela. O rei inglês deixou os sobreviventes voltarem para casa, depois de jurarem amizade.",
+      "fonte": "s1",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "Crônica Anglo-Saxônica, na tradução de J. Ingram",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f7",
+      "tipo": "fato",
+      "texto": "Na Heimskringla, Snorri conta que, antes da batalha de Stamford Bridge, o rei inglês mandou dizer ao irmão, o conde Tostig, que lhe daria a Nortúmbria inteira, ou um terço do reino; e ao rei da Noruega, sete pés de chão inglês, ou tanto mais quanto ele fosse mais alto que os outros homens. Tostig recusou trair o aliado. Haroldo da Noruega morreu com uma flecha na garganta.",
+      "fonte": "s2",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "Snorri Sturluson, Saga de Haroldo, o Severo, na tradução de Samuel Laing",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f8",
+      "tipo": "disputa",
+      "texto": "Os historiadores não concordam sobre o que levou os vikings a sair de casa, e nenhuma explicação foi provada.",
+      "fonte": "s5",
+      "certeza": "media",
+      "ressalva": "Vem da Wikipedia em inglês; os livros de Peter Sawyer e os outros estudos que ela cita não foram abertos.",
+      "de_quem": "historiadores resumidos pela Wikipedia em inglês",
+      "lados": [
+        {
+          "texto": "Os mosteiros ingleses foram atacados porque eram centros de riqueza, com fazendas bem abastecidas, e não por motivo religioso.",
+          "de_quem": "o historiador Peter Sawyer, segundo a Wikipedia",
+          "fonte": "s5"
+        },
+        {
+          "texto": "Foi vingança contra as guerras de Carlos Magno contra os saxões, que matavam quem não aceitasse o batismo.",
+          "de_quem": "quem defende a ideia da vingança, segundo a Wikipedia",
+          "fonte": "s5"
+        },
+        {
+          "texto": "Faltava terra, sobretudo no oeste da Noruega, e os filhos mais novos, que não herdavam, tinham de buscar fortuna fora.",
+          "de_quem": "outros estudiosos, segundo a Wikipedia",
+          "fonte": "s5"
+        },
+        {
+          "texto": "Os homens ricos tinham muitas esposas, e os outros, sem com quem casar, arriscavam mais para ganhar riqueza e fama.",
+          "de_quem": "outros estudiosos, segundo a Wikipedia",
+          "fonte": "s5"
+        }
+      ],
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f9",
+      "tipo": "disputa",
+      "texto": "Para Samuel H. Cross, que traduziu a crônica de Kiev em 1930, a história do chamado dos príncipes varegues gerou mais briga do que qualquer outro ponto da história russa.",
+      "fonte": "s3",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "Samuel H. Cross, introdução a The Russian Primary Chronicle (1930)",
+      "lados": [
+        {
+          "texto": "Os estudiosos alemães da Academia Imperial, como Gottlieb Bayer e Gerhard Friedrich Müller, leram a crônica ao pé da letra e disseram que os varegues e os rus eram escandinavos.",
+          "de_quem": "Bayer e Müller, século 18, segundo Cross",
+          "fonte": "s3"
+        },
+        {
+          "texto": "O historiador russo Lomonosov se opôs com força e, em 1749, impediu que Müller lesse na Academia o seu discurso sobre a origem dos russos.",
+          "de_quem": "Lomonosov, segundo Cross",
+          "fonte": "s3"
+        }
+      ],
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f10",
+      "tipo": "fato",
+      "texto": "Em 921, Ibn Fadlan, especialista em direito e fé islâmicos na corte do califa abássida al-Muqtadir, partiu de Bagdá como secretário do enviado do califa ao rei dos búlgaros do Volga. Ele descreveu os comerciantes rus acampados na margem do rio: altos como palmeiras, louros, tatuados da ponta dos pés ao pescoço e armados de machado, espada e faca. Admirou o corpo deles e achou a higiene deles nojenta. Os comerciantes provavelmente eram de origem escandinava, e as tripulações incluíam também finlandeses, eslavos e outros.",
+      "fonte": "s6",
+      "certeza": "media",
+      "ressalva": "Vem da Wikipedia em inglês; a tradução do relato de Ibn Fadlan e os estudos que ela cita não foram abertos.",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f11",
+      "tipo": "fato",
+      "texto": "O capacete com chifres dos vikings é uma associação moderna, que começou no século 19 e se popularizou com as óperas nórdicas de Richard Wagner. Os textos da era viking falam de capacetes, mas nunca de chifres, e os poucos capacetes da época achados não têm chifres.",
+      "fonte": "s7",
+      "certeza": "media",
+      "ressalva": "Vem da Wikipedia em inglês; os estudos sobre os capacetes e sobre os figurinos das óperas não foram abertos.",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    },
+    {
+      "id": "f12",
+      "tipo": "fato",
+      "texto": "Em 911, depois de um cerco fracassado a Chartres, o chefe viking Rollo, que depois foi o primeiro a governar a Normandia, fez com Carlos, o Simples, rei da Frância Ocidental, o tratado de Saint-Clair-sur-Epte: recebeu as terras entre o rio Epte e o mar em troca de parar os saques, jurar lealdade ao rei, se converter ao cristianismo e defender a foz do Sena de outros vikings.",
+      "fonte": "s8",
+      "certeza": "media",
+      "ressalva": "Vem da Wikipedia em inglês; a crônica de Dudo de Saint-Quentin e os estudos que ela cita não foram abertos.",
+      "de_quem": "",
+      "conferido_em": "2026-12-10"
+    }
   ],
   "cartoes": [
-    {"id": "v-vikings-c1", "tipo": "pergunta", "frente": "Em que ano a Crônica Anglo-Saxônica põe o ataque a Lindisfarne?", "verso": "793, depois de clarões no céu, dragões de fogo e uma grande fome."},
-    {"id": "v-vikings-c2", "tipo": "pergunta", "frente": "Na saga, quanto de terra inglesa o rei inglês oferece ao rei da Noruega antes de Stamford Bridge?", "verso": "Sete pés de chão inglês, ou um pouco mais, porque ele era mais alto que os outros homens."},
-    {"id": "v-vikings-c3", "tipo": "pergunta", "frente": "O que os povos do norte da futura Rússia mandaram dizer aos varegues, segundo a crônica de Kiev?", "verso": "Nossa terra é grande e rica, mas não há ordem nela. Venham reinar sobre nós."},
-    {"id": "v-vikings-c4", "tipo": "conexao", "conexao": "c-v4-g03eb-vikings-vinland"},
-    {"id": "v-vikings-c5", "tipo": "onde", "frente": "Onde fica a ilha cuja igreja foi atacada em 793?", "no": "vikings"},
-    {"id": "v-vikings-c6", "tipo": "pergunta", "frente": "Os vikings usavam capacete com chifres?", "verso": "Não há sinal disso: os textos da época nunca falam de chifres e os capacetes achados não os têm. A imagem é do século 19."}
+    {
+      "id": "v-vikings-c1",
+      "tipo": "pergunta",
+      "frente": "Em que ano a Crônica Anglo-Saxônica põe o ataque a Lindisfarne?",
+      "verso": "793, depois de clarões no céu, dragões de fogo e uma grande fome."
+    },
+    {
+      "id": "v-vikings-c2",
+      "tipo": "pergunta",
+      "frente": "Na saga, quanto de terra inglesa o rei inglês oferece ao rei da Noruega antes de Stamford Bridge?",
+      "verso": "Sete pés de chão inglês, ou tanto mais quanto ele fosse mais alto que os outros homens."
+    },
+    {
+      "id": "v-vikings-c3",
+      "tipo": "pergunta",
+      "frente": "O que os povos do norte da futura Rússia mandaram dizer aos varegues, segundo a crônica de Kiev?",
+      "verso": "Nossa terra é grande e rica, mas não há ordem nela. Venham reinar sobre nós."
+    },
+    {
+      "id": "v-vikings-c4",
+      "tipo": "conexao",
+      "conexao": "c-v4-g03eb-vikings-vinland"
+    },
+    {
+      "id": "v-vikings-c5",
+      "tipo": "onde",
+      "frente": "Onde fica a ilha cuja igreja foi atacada em 793?",
+      "no": "vikings"
+    },
+    {
+      "id": "v-vikings-c6",
+      "tipo": "pergunta",
+      "frente": "Os vikings usavam capacete com chifres?",
+      "verso": "Não há sinal disso: os textos da época nunca falam de chifres e os capacetes achados não os têm. A imagem é do século 19."
+    }
   ],
   "vozes": [],
   "ver_e_ler": [
-    {"site": {"titulo": "The Anglo-Saxon Chronicle, tradução de J. Ingram, no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/657", "visto_em": "2026-12-08"}, "por_que": "Os anos de 787, 793 e 1066 contados por quem estava do lado inglês."},
-    {"site": {"titulo": "Heimskringla, de Snorri Sturluson, tradução de Samuel Laing, no Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/598", "visto_em": "2026-12-08"}, "por_que": "A Saga de Haroldo, o Severo: da Rússia e de Constantinopla até a ponte de Stamford."},
-    {"site": {"titulo": "The Russian Primary Chronicle, tradução de Samuel H. Cross (1930), no Internet Archive", "url": "https://archive.org/details/doncarlosthemeha0000fred", "visto_em": "2026-12-08"}, "por_que": "O chamado dos varegues, nos anos de 860 a 862, e a introdução de Cross sobre a briga em torno dele."},
-    {"site": {"titulo": "Kuitems e outros, Evidence for European presence in the Americas in AD 1021, no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119/", "visto_em": "2026-12-08"}, "por_que": "Como os anéis das árvores deram o ano exato do acampamento nórdico na Terra Nova."}
+    {
+      "site": {
+        "titulo": "The Anglo-Saxon Chronicle, tradução de J. Ingram, no Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/657",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "Os anos de 787, 793 e 1066 contados por quem estava do lado inglês."
+    },
+    {
+      "site": {
+        "titulo": "Heimskringla, de Snorri Sturluson, tradução de Samuel Laing, no Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/598",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "A Saga de Haroldo, o Severo: da Rússia e de Constantinopla até a ponte de Stamford."
+    },
+    {
+      "site": {
+        "titulo": "The Russian Primary Chronicle, tradução de Samuel H. Cross (1930), no Internet Archive",
+        "url": "https://archive.org/details/doncarlosthemeha0000fred",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "O chamado dos varegues, nos anos de 860 a 862, e a introdução de Cross sobre a briga em torno dele."
+    },
+    {
+      "site": {
+        "titulo": "Kuitems e outros, Evidence for European presence in the Americas in AD 1021, no PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119/",
+        "visto_em": "2026-12-10"
+      },
+      "por_que": "Como os anéis das árvores deram o ano exato do acampamento nórdico na Terra Nova."
+    }
   ],
-  "perguntas": ["como-viver-junto"],
-  "revisao_externa": {"pendente": true, "texto": "Ainda não lida por um historiador da Escandinávia medieval."},
+  "perguntas": [
+    "como-viver-junto"
+  ],
+  "revisao_externa": {
+    "pendente": true,
+    "texto": "Ainda não lida por um historiador da Escandinávia medieval."
+  },
   "fontes": [
-    {"id": "s1", "titulo": "The Anglo-Saxon Chronicle, tradução de J. Ingram, anos 787, 793 e 1066, no Project Gutenberg", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/657", "visto_em": "2026-12-08"},
-    {"id": "s2", "titulo": "Snorri Sturluson, Heimskringla, Saga de Haroldo, o Severo, capítulos 2, 93, 94 e 96, tradução de Samuel Laing, no Project Gutenberg", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/598", "autor": "Snorri Sturluson", "visto_em": "2026-12-08"},
-    {"id": "s3", "titulo": "The Russian Primary Chronicle, tradução e introdução de Samuel H. Cross, Harvard Studies and Notes in Philology and Literature 12 (1930), no Internet Archive", "tipo": "primaria", "url": "https://archive.org/details/doncarlosthemeha0000fred", "autor": "Samuel H. Cross (tradutor)", "ano": 1930, "visto_em": "2026-12-08"},
-    {"id": "s4", "titulo": "Margot Kuitems e outros, Evidence for European presence in the Americas in AD 1021, Nature 601 (2022), páginas 388 a 391, no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119/", "ano": 2022, "visto_em": "2026-12-08"},
-    {"id": "s5", "titulo": "Wikipedia em inglês, verbete Viking expansion (seção Motivation for expansion)", "tipo": "secundaria", "url": "https://en.wikipedia.org/wiki/Viking_expansion", "visto_em": "2026-12-08"},
-    {"id": "s6", "titulo": "Wikipedia em inglês, verbete Ahmad ibn Fadlan", "tipo": "secundaria", "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan", "visto_em": "2026-12-08"},
-    {"id": "s7", "titulo": "Wikipedia em inglês, verbete Horned helmet (seção Popular association with Vikings)", "tipo": "secundaria", "url": "https://en.wikipedia.org/wiki/Horned_helmet", "visto_em": "2026-12-08"},
-    {"id": "s8", "titulo": "Wikipedia em inglês, verbete Rollo", "tipo": "secundaria", "url": "https://en.wikipedia.org/wiki/Rollo", "visto_em": "2026-12-08"}
+    {
+      "id": "s1",
+      "titulo": "The Anglo-Saxon Chronicle, tradução de J. Ingram, anos 787, 793 e 1066, no Project Gutenberg",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/657",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s2",
+      "titulo": "Snorri Sturluson, Heimskringla, Saga de Haroldo, o Severo, capítulos 2, 3, 93, 94 e 96, tradução de Samuel Laing, no Project Gutenberg",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/598",
+      "autor": "Snorri Sturluson",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s3",
+      "titulo": "The Russian Primary Chronicle, tradução e introdução de Samuel H. Cross, Harvard Studies and Notes in Philology and Literature 12 (1930), no Internet Archive",
+      "tipo": "primaria",
+      "url": "https://archive.org/details/doncarlosthemeha0000fred",
+      "autor": "Samuel H. Cross (tradutor)",
+      "ano": 1930,
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s4",
+      "titulo": "Margot Kuitems e outros, Evidence for European presence in the Americas in AD 1021, Nature 601 (2022), páginas 388 a 391, no PubMed Central",
+      "tipo": "secundaria",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119/",
+      "ano": 2022,
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s5",
+      "titulo": "Wikipedia em inglês, verbete Viking expansion (seção Motivation for expansion)",
+      "tipo": "secundaria",
+      "url": "https://en.wikipedia.org/wiki/Viking_expansion",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s6",
+      "titulo": "Wikipedia em inglês, verbete Ahmad ibn Fadlan",
+      "tipo": "secundaria",
+      "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s7",
+      "titulo": "Wikipedia em inglês, verbete Horned helmet (seção Popular association with Vikings)",
+      "tipo": "secundaria",
+      "url": "https://en.wikipedia.org/wiki/Horned_helmet",
+      "visto_em": "2026-12-10"
+    },
+    {
+      "id": "s8",
+      "titulo": "Wikipedia em inglês, verbete Rollo",
+      "tipo": "secundaria",
+      "url": "https://en.wikipedia.org/wiki/Rollo",
+      "visto_em": "2026-12-10"
+    }
   ],
   "sobre": "Verbete do lote g03eb. Ibn Fadlan é ponto do G10: aqui ele entra só como quem conta. A carta de Alcuíno sobre Lindisfarne não entrou: não achamos tradução aberta num endereço que este ambiente alcança. Os números de mortos não entram: as fontes abertas não trazem estimativa. Sem vozes: nenhum vídeo conferido."
 }

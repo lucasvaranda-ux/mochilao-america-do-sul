@@ -27,17 +27,17 @@
         {
           "titulo": "Henry Adams Bellows (tradutor), The Poetic Edda (1923), Grímnismál, no Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/73533",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         },
         {
           "titulo": "Snorri Sturluson, The Younger Edda, tradução de Rasmus B. Anderson (1879), no Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/18947",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         },
         {
           "titulo": "Wikipedia em inglês, verbete Codex Regius",
           "url": "https://en.wikipedia.org/wiki/Codex_Regius",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         }
       ],
       "certeza": "media",
@@ -67,21 +67,21 @@
         {
           "titulo": "The Anglo-Saxon Chronicle, tradução de J. Ingram, anos 793 e 1066, no Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/657",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         },
         {
           "titulo": "Margot Kuitems e outros, Evidence for European presence in the Americas in AD 1021, Nature 601 (2022), no PubMed Central",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8770119/",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         },
         {
           "titulo": "Snorri Sturluson, Heimskringla, Saga de Haroldo, o Severo, tradução de Samuel Laing, no Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/598",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         }
       ],
-      "certeza": "alta",
-      "ressalva": ""
+      "certeza": "media",
+      "ressalva": "Os anos 793 e 1066, que marcam por convenção o começo e o fim da era, estão na Crônica Anglo-Saxônica, e Constantinopla está na saga de Snorri. O Volga e a terra dada na França vêm da Wikipedia (verbetes Ahmad ibn Fadlan e Rollo), não conferida nas fontes dela."
     },
     {
       "novo": true,
@@ -108,17 +108,17 @@
         {
           "titulo": "Heródoto, Histórias, livro 2, capítulo 33, tradução de A. D. Godley, no Perseus",
           "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=33",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         },
         {
           "titulo": "Júlio César, Guerra da Gália, livro 6, capítulos 13 a 18, tradução de McDevitte e Bohn, no Perseus",
           "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0001:book=6:chapter=13",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         },
         {
           "titulo": "Wikipedia em inglês, verbete Celts",
           "url": "https://en.wikipedia.org/wiki/Celts",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         }
       ],
       "certeza": "media",
@@ -145,12 +145,12 @@
         {
           "titulo": "Bettina Schulz Paulsson, Radiocarbon dates and Bayesian modeling support maritime diffusion model for megaliths in Europe, PNAS 116 (2019), no PubMed Central",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6397522/",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         },
         {
           "titulo": "Wikipedia em inglês, verbete Stonehenge",
           "url": "https://en.wikipedia.org/wiki/Stonehenge",
-          "visto_em": "2026-12-08"
+          "visto_em": "2026-12-10"
         }
       ],
       "certeza": "media",
@@ -158,16 +158,6 @@
     }
   ],
   "pedidos": [
-    {
-      "tipo": "outro",
-      "texto": "O conferidor (LOTE em scripts/aprendiz-verbete.mjs) só aceita uma letra depois do número do grupo, e recusa o nome deste lote, g03eb, que foi o nome dado pela tarefa. Os arquivos foram conferidos numa cópia com o lote trocado para g03e, e passaram sem erro nem aviso. Pedimos que o conferidor aceite duas letras (como g01eb e g03eb) ou que a costura renomeie o lote.",
-      "ids": [
-        "valhala",
-        "vikings",
-        "celtas-druidas",
-        "megalitos"
-      ]
-    },
     {
       "tipo": "juntar",
       "texto": "Em aprendiz/fonte/nos.json existe o esqueleto religiao-nordica-celta (Nórdicos e celtas), fora da lista. O conteúdo dele agora está repartido entre cosmovisao-nordica, valhala, vikings e celtas-druidas. A costura decide se ele some ou vira um ponto de porta.",
@@ -186,7 +176,7 @@
     },
     {
       "tipo": "host",
-      "texto": "Fizeram falta neste lote: upload.wikimedia.org (respondeu 429 citando a política de robôs, sem baixar nenhuma imagem do Commons), www.artic.edu/iiif (403), www.english-heritage.org.uk, whc.unesco.org, www.britannica.com e www.sacred-texts.com (bloqueados no proxy). As datas de Stonehenge, Newgrange e Hallstatt ficaram em media por virem da Wikipedia."
+      "texto": "Fizeram falta neste lote: upload.wikimedia.org (respondeu 429 citando a política de robôs, sem baixar nenhuma imagem do Commons), www.artic.edu/iiif (403), www.english-heritage.org.uk, whc.unesco.org, www.britannica.com e www.sacred-texts.com (bloqueados no proxy). As datas de Stonehenge, Newgrange e Hallstatt ficaram em media por virem da Wikipedia. Na conferência (10/12/2026) também fizeram falta www.legislation.gov.uk (a lei galesa de 2011 sobre a língua) e www.library.wales (a Gorsedd contada pela Biblioteca Nacional do País de Gales), que seriam a voz de dentro na seção Hoje dos celtas."
     }
   ]
 }
