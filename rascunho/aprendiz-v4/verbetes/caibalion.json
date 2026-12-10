@@ -1,0 +1,717 @@
+{
+ "v": 1,
+ "no": "caibalion",
+ "lote": "g19eb",
+ "molde": "historia",
+ "tamanho": "completo",
+ "nomes": [
+  "Kybalion",
+  "The Kybalion",
+  "El Kybalion",
+  "Três Iniciados",
+  "Three Initiates",
+  "sete princípios herméticos"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Caibalion é um livro curto, publicado em Chicago em 1908 e assinado por Três Iniciados. Diz trazer, em sete princípios, o ensino de Hermes Trismegisto, um sábio do Egito antigo. O primeiro princípio é “O Todo é Mente; o Universo é mental”.",
+      "Não é um texto antigo. Em 1912, o escritor William Walker Atkinson, de Chicago, o pôs na lista dos livros que tinha publicado sem assinar."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-caibalion-folha-de-rosto"
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A dedicatória e a promessa",
+     "texto": [
+      "O livro abre com uma dedicatória a Hermes Trismegisto, “o grande grande” e “mestre dos mestres”. Na folha de rosto, uma frase avisa: os lábios da sabedoria estão fechados, a não ser para os ouvidos do entendimento.",
+      "Os autores se chamam só de Três Iniciados. Prometem dar as máximas de um ensino antigo, o Caibalion, com as explicações deles."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Hermes, o mestre dos mestres",
+     "texto": [
+      "O primeiro capítulo conta quem teria sido Hermes. Viveu no Egito antigo, no tempo de Abraão. Foi o pai da sabedoria oculta, o fundador da astrologia e o descobridor da alquimia. Depois de morto, os egípcios o fizeram deus, com o nome de Thoth.",
+      "Os seguidores dele guardaram o ensino em segredo, de boca a ouvido, e o Caibalion seria essa coleção de máximas, nunca escrita. O capítulo acaba dizendo que a lei da atração vai juntar o livro e o leitor que estiver pronto."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Os sete princípios",
+     "texto": [
+      "O segundo capítulo diz que toda a filosofia hermética se apoia em sete princípios. Mentalismo: o Todo é Mente, e o Universo é mental. Correspondência: o que está em cima é como o que está embaixo. Vibração: nada está parado, tudo vibra.",
+      "Polaridade: tudo tem dois polos, e os opostos só mudam de grau. Ritmo: tudo vai e volta, como um pêndulo. Causa e efeito: o acaso é só uma lei que não se conhece. Gênero: tudo tem um princípio masculino e um feminino."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A alquimia da mente",
+     "texto": [
+      "Nos capítulos seguintes, o livro explica cada princípio e diz para que serve. A alquimia de Hermes, conta, não era transformar metal comum em ouro. Era transformar um tipo de vibração mental em outro. A pedra filosofal seria uma alegoria.",
+      "Quem domina a polaridade muda o ódio em amor, com a vontade. Quem domina o ritmo se firma num polo e neutraliza o pêndulo que o levaria ao outro."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Os axiomas e o fim",
+     "texto": [
+      "O último capítulo junta axiomas para usar. Saber e não agir, diz, é como guardar metais preciosos: uma coisa vã. Para mudar o humor, mude a vibração. A vontade guia a atenção, e a atenção muda a vibração.",
+      "O livro fecha com a frase do primeiro princípio: “O Todo é Mente; o Universo é mental.”"
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "A dedicatória e a promessa",
+        "img": "i-v4-caibalion-folha-de-rosto"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Hermes, o mestre dos mestres"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "Os sete princípios"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A alquimia da mente"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Os axiomas e o fim"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem do livro: a dedicatória a Hermes e a promessa dos Três Iniciados; quem teria sido Hermes; os sete princípios; a alquimia da mente; e os axiomas do último capítulo."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Hermes Trismegisto",
+        "outros_nomes": [
+         "Thoth"
+        ],
+        "linha": "O sábio do Egito antigo a quem o livro atribui o ensino. Para o livro, viveu no tempo de Abraão e virou o deus Thoth.",
+        "no": "hermetismo",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Os Três Iniciados",
+        "linha": "A assinatura do livro. Os autores se dizem estudantes de Hermes e não dão o próprio nome.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "William Walker Atkinson",
+        "linha": "Escritor do Novo Pensamento em Chicago, nascido em 1862. Em 1912 pôs o Caibalion entre os livros que publicou sem assinar.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Yogi Ramacharaka",
+        "linha": "Outro nome de Atkinson, usado nos livros de ioga, que saíram pela mesma editora do Caibalion.",
+        "afirma": "f7"
+       },
+       {
+        "nome": "Antônio Olívio Rodrigues",
+        "linha": "Editor luso-brasileiro em São Paulo. Em 1910 levou ao português um livro de ioga de Atkinson.",
+        "afirma": "f9"
+       },
+       {
+        "nome": "Lúcia Helena Galvão",
+        "linha": "Professora da Nova Acrópole do Brasil. Desde 2021 explica o Caibalion em livros, um deles para crianças.",
+        "no": "lucia-helena-galvao",
+        "afirma": "f10"
+       }
+      ]
+     },
+     "descricao": "Quem é quem no Caibalion: Hermes Trismegisto, a quem o livro atribui o ensino; Os Três Iniciados, a assinatura; William Walker Atkinson, o escritor que o pôs na sua lista de livros; Yogi Ramacharaka, outro nome dele; Antônio Olívio Rodrigues, o editor que levou Atkinson ao português; e Lúcia Helena Galvão, que explica o livro hoje no Brasil."
+    }
+   ]
+  },
+  {
+   "id": "quem-contava",
+   "titulo": "Quem contava e como",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Um livro de uma editora de cursos",
+     "texto": [
+      "O Caibalion saiu pela Yogi Publication Society, que ficava no Masonic Temple de Chicago. A mesma editora publicava os livros de ioga de Yogi Ramacharaka, e alguns saíram primeiro em folhetos mensais, como um curso por correspondência.",
+      "Os autores do Caibalion não puseram o nome na capa. Em 1912, William Walker Atkinson, o homem por trás de Ramacharaka, listou o Caibalion entre as obras que tinha publicado anonimamente."
+     ],
+     "afirma": [
+      "f1",
+      "f7",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Um manual de sucesso, para uma historiadora",
+     "texto": [
+      "Para a historiadora Catherine L. Albanese, Atkinson criou autores com pseudônimo para promover a sua marca. Com a ideia da mente mestra, fez da lei da atração uma ferramenta para controlar a si mesmo e aos outros. O Caibalion, diz ela, virou um manual oculto de sucesso no começo do século 20."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Um guia para adultos",
+     "texto": [
+      "No Brasil, a editora Pensamento diz que editou O Caibalion em 1912. Em 2021, a mesma editora lançou Para entender o Caibalion, de Lúcia Helena Galvão, professora da Nova Acrópole, e o apresenta como o primeiro estudo crítico do livro."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-caibalion-lucia"
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Uma versão para crianças",
+     "texto": [
+      "Em 2022, Lúcia Helena Galvão contou o Caibalion para crianças e jovens. Em Caibalion: a viagem da vida, Hermes, o mais velho, guia Elias, o mais novo, numa viagem pelos sete princípios. A ficha do livro diz que essa sabedoria tem mais de 3.500 anos."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-onde-viajou",
+   "titulo": "Por onde viajou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "De Chicago a São Paulo",
+     "texto": [
+      "Os livros de Atkinson chegaram cedo ao Brasil. Em 1910, um livro de ioga dele, assinado Yogi Ramacharaka, saiu em português em São Paulo. Quem cuidou da autorização, da tradução, da edição e da venda foi o editor luso-brasileiro Antônio Olívio Rodrigues.",
+      "Dois anos depois, segundo a editora Pensamento, foi a vez do Caibalion."
+     ],
+     "afirma": [
+      "f9",
+      "f10"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "mapa-mundo",
+     "args": {
+      "nos": [
+       "caibalion",
+       "lucia-helena-galvao",
+       "hermetismo"
+      ],
+      "recorte": "mundo"
+     },
+     "descricao": "Um mapa do mundo com três pontos: Chicago, onde o Caibalion saiu em 1908; Brasília, onde Lúcia Helena Galvão o ensina hoje; e Alexandria, no Egito, o ponto dos escritos atribuídos a Hermes, de onde o livro diz vir."
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Nos Estados Unidos, a lei da atração",
+     "texto": [
+      "O Caibalion já fala em lei da atração: no primeiro capítulo, ela é um aspecto da causa e efeito, que junta o livro e o leitor pronto. Para Catherine L. Albanese, o livro virou, nos Estados Unidos, um manual de sucesso."
+     ],
+     "afirma": [
+      "f3",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "No Brasil, uma escola de filosofia",
+     "texto": [
+      "No Brasil, a Nova Acrópole ensina o Caibalion como filosofia hermética. Lúcia Helena Galvão, professora da escola, escreveu um guia para adultos e uma versão para crianças, que nasceu de estudos da Nova Acrópole com os mais novos."
+     ],
+     "afirma": [
+      "f10",
+      "f11"
+     ]
+    },
+    {
+     "t": "video",
+     "video": "v-v4-caibalion-lucia-ep1"
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g19eb-caibalion-nova-acropole",
+      "c-v4-g19eb-caibalion-lucia",
+      "c-v4-g19eb-caibalion-nova-era"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "O livro de 1908, aberto",
+     "texto": [
+      "Um exemplar da primeira edição, com a folha de rosto de 1908, está na biblioteca Harold B. Lee, da Universidade Brigham Young, e foi digitalizado pelo Internet Archive: dá para ler o livro inteiro, página por página.",
+      "O Who's Who in America de 1912, com a lista de Atkinson, também está digitalizado."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-caibalion-masonic-temple"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Antigo ou de 1908?",
+     "texto": [
+      "O livro diz guardar um ensino do Egito antigo, passado de boca a ouvido desde o tempo de Abraão. Os historiadores contam outra coisa. Os escritos atribuídos a Hermes são da Antiguidade tardia, como Isaac Casaubon mostrou no começo do século 17. E o Caibalion é de 1908."
+     ],
+     "afirma": [
+      "f12",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b16",
+     "titulo": "Quanto dele é hermético?",
+     "texto": [
+      "Para Nicholas E. Chapel, algumas ideias vêm mesmo de textos herméticos, como o “o que está em cima é como o que está embaixo”, da Tábua de Esmeralda. Outras não: a vibração vem do filósofo inglês David Hartley, do século 18.",
+      "Os textos herméticos antigos falam muito de Deus e da união com o divino. O Caibalion deixa a teologia de lado e põe no centro a transmutação mental. Por isso, diz Chapel, ele pertence ao Novo Pensamento do começo do século 20."
+     ],
+     "afirma": [
+      "f12"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g19eb-hermetismo-caibalion",
+       "c-v4-g19eb-alquimia-caibalion"
+      ]
+     }
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g19eb-hermetismo-caibalion",
+      "c-v4-g19eb-alquimia-caibalion"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Na folha de rosto da primeira edição, o livro se chama The Kybalion: um estudo da filosofia hermética do antigo Egito e da Grécia, e é assinado por Três Iniciados. Saiu pela Yogi Publication Society, no Masonic Temple de Chicago, com copyright de 1908. Traz a frase “os lábios da sabedoria estão fechados, exceto para os ouvidos do entendimento” e é dedicado a Hermes Trismegisto, “o grande grande” e “mestre dos mestres”. Um exemplar dessa edição, da biblioteca Harold B. Lee, da Universidade Brigham Young, foi digitalizado pelo Internet Archive.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "No Who's Who in America de 1912 e 1913, o verbete de William Walker Atkinson, escritor nascido em Baltimore em 1862, diz que ele editou a revista New Thought, em Chicago, de 1901 a 1905, que assinou livros de ioga com o pseudônimo Yogi Ramacharaka e que publicou anonimamente, entre outros, The Kybalion, de 1908. O volume está digitalizado no Internet Archive.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Na introdução e no primeiro capítulo, os autores dizem que Hermes Trismegisto viveu no Egito antigo, no tempo de Abraão, e foi o pai da sabedoria oculta, o fundador da astrologia e o descobridor da alquimia; os egípcios o teriam feito deus, com o nome de Thoth. Os seguidores dele guardaram o ensino em segredo, de boca a ouvido. O Caibalion seria uma coleção de máximas desse ensino que, até onde eles sabem, nunca foi escrita nem impressa, e eles prometem dar as máximas com as suas explicações. No fim do primeiro capítulo, dizem que o princípio de causa e efeito, no seu aspecto de lei da atração, vai juntar o livro e o leitor que estiver pronto.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "No segundo capítulo, o livro diz que toda a filosofia hermética se apoia em sete princípios: o mentalismo (“O Todo é Mente; o Universo é mental”), a correspondência (“O que está em cima é como o que está embaixo; o que está embaixo é como o que está em cima”), a vibração (“Nada está parado; tudo se move; tudo vibra”), a polaridade (tudo é duplo, e os opostos são idênticos em natureza e diferentes em grau), o ritmo (tudo flui para fora e para dentro, como um pêndulo), a causa e efeito (o acaso é só um nome para uma lei que não se conhece) e o gênero (tudo tem os seus princípios masculino e feminino).",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O livro diz que a alquimia hermética tratava de forças mentais, e não de metais: transformar um tipo de vibração mental em outro. A pedra filosofal, que transformaria metal comum em ouro, seria uma alegoria. Pela polaridade, quem estuda pode mudar o ódio em amor, com a vontade; pelo ritmo, o mestre se firma num polo e neutraliza o balanço do pêndulo que o levaria ao outro.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "No último capítulo, Axiomas herméticos, o livro diz que ter conhecimento sem pô-lo em ação é como guardar metais preciosos, uma coisa vã. Ensina que, para mudar o humor ou o estado mental, é preciso mudar a vibração: a vontade guia a atenção, e a atenção muda a vibração. E termina repetindo: “O Todo é Mente; o Universo é mental.”",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Fourteen Lessons in Yogi Philosophy and Oriental Occultism (Quatorze lições de filosofia iogue e ocultismo oriental), assinado por Yogi Ramacharaka, saiu pela mesma Yogi Publication Society, no mesmo Masonic Temple de Chicago, com copyright de 1903 e 1904. O aviso dos editores diz que as lições saíram primeiro em folhetos mensais, como um curso por correspondência de 1904.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Para a historiadora Catherine L. Albanese, Atkinson começou como balconista, virou advogado e, em Chicago, mergulhou no Novo Pensamento e na teosofia. Escreveu mais de cem livros e criou uma série de autores com pseudônimo para promover a sua marca; o mais famoso foi Ramacharaka. Com a ideia da mente mestra, fez da lei da atração uma ferramenta para controlar a si mesmo e aos outros. O Caibalion, diz ela, virou um manual oculto de sucesso no começo do século 20.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Catherine L. Albanese, historiadora da religião nos Estados Unidos, no capítulo 10 de The Delight Makers (2023)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Um estudo de Bruno Guaraldo de Paula Silveira (2023) mostra que um livro de ioga de Atkinson, assinado Yogi Ramacharaka, saiu em português em São Paulo em 1910, como Quatorze lições sobre philosophia yogi e occultismo oriental. Isso foi possível graças ao editor luso-brasileiro Antônio Olívio Rodrigues (1879 a 1943), que cuidou da autorização, da tradução, da edição e da venda do livro.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "A editora Pensamento diz que O Caibalion foi editado no Brasil em 1912, por ela. Em 2021, a mesma editora lançou Para entender o Caibalion, de Lúcia Helena Galvão, professora da Nova Acrópole do Brasil, e o apresenta como o primeiro estudo crítico do livro: um guia para entender os ensinamentos e vê-los na rotina.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Em Caibalion: a viagem da vida (2022), livro para crianças e jovens de Lúcia Helena Galvão, Hermes, o mais velho, guia Elias, o mais novo, numa viagem pelos sete princípios. A ficha da editora diz que essa sabedoria data de mais de 3.500 anos e que o livro nasceu de uma prática de estudos da Nova Acrópole voltada para crianças e jovens.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "O Caibalion diz guardar um ensino do Egito antigo. Os historiadores datam os escritos atribuídos a Hermes da Antiguidade tardia e o Caibalion de 1908, e discutem quanto dele vem mesmo da tradição hermética.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "O lado de Nicholas E. Chapel vem da Wikipedia em inglês; o artigo dele (Journal of the Western Mystery Tradition, 2013) não abriu neste ambiente. Pelo mesmo verbete, o nome Kybalion não tem sentido conhecido em grego.",
+   "de_quem": "o próprio livro, de um lado; historiadores do hermetismo, do outro",
+   "lados": [
+    {
+     "texto": "O livro põe a origem do ensino em Hermes, no Egito antigo, no tempo de Abraão, e diz que o Caibalion foi passado de boca a ouvido por séculos.",
+     "de_quem": "Três Iniciados, The Kybalion (1908), introdução e capítulo 1",
+     "fonte": "s3"
+    },
+    {
+     "texto": "No começo do século 17, Isaac Casaubon provou que os escritos atribuídos a Hermes não podiam ser tão antigos quanto se pensava; hoje são vistos como obras da Antiguidade tardia.",
+     "de_quem": "Stanford Encyclopedia of Philosophy, verbete Marsilio Ficino",
+     "fonte": "s10"
+    },
+    {
+     "texto": "Para Nicholas E. Chapel (2013), algumas ideias do Caibalion vêm de textos herméticos antigos e medievais, como o mentalismo, os pares de opostos com gênero e o “o que está em cima é como o que está embaixo”, tirado da Tábua de Esmeralda. Outras não: a vibração vem do filósofo inglês David Hartley, do século 18. Os textos herméticos falam muito de Deus e da união com o divino; o Caibalion deixa a teologia de lado e põe no centro a transmutação mental. Por isso, conclui, ele está preso demais ao Novo Pensamento para representar a tradição hermética.",
+     "de_quem": "Nicholas E. Chapel (2013), resumido pela Wikipedia em inglês",
+     "fonte": "s9"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-caibalion-c1",
+   "tipo": "pergunta",
+   "frente": "Em que ano e em que cidade saiu o Caibalion?",
+   "verso": "Em 1908, em Chicago, pela Yogi Publication Society, que ficava no Masonic Temple.",
+   "img": "i-v4-caibalion-folha-de-rosto"
+  },
+  {
+   "id": "v-caibalion-c2",
+   "tipo": "pergunta",
+   "frente": "Como se sabe que William Walker Atkinson está por trás do Caibalion?",
+   "verso": "No Who's Who in America de 1912 e 1913, ele listou The Kybalion, de 1908, entre os livros que publicou anonimamente."
+  },
+  {
+   "id": "v-caibalion-c3",
+   "tipo": "pergunta",
+   "frente": "Qual é o primeiro dos sete princípios do Caibalion?",
+   "verso": "O mentalismo: “O Todo é Mente; o Universo é mental.”"
+  },
+  {
+   "id": "v-caibalion-c4",
+   "tipo": "pergunta",
+   "frente": "Para o Caibalion, o que a alquimia de Hermes transformava?",
+   "verso": "Vibrações mentais, e não metais. A pedra filosofal seria uma alegoria."
+  },
+  {
+   "id": "v-caibalion-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g19eb-hermetismo-caibalion"
+  },
+  {
+   "id": "v-caibalion-c6",
+   "tipo": "pergunta",
+   "frente": "Os escritos atribuídos a Hermes são do tempo de Abraão?",
+   "verso": "Não. Isaac Casaubon mostrou, no começo do século 17, que são da Antiguidade tardia. E o Caibalion é de 1908."
+  }
+ ],
+ "vozes": [
+  {
+   "papel": "de_dentro",
+   "video": "v-v4-caibalion-lucia-ep1",
+   "por_que": "Lúcia Helena Galvão, professora da Nova Acrópole, abre uma série de palestras em que lê o Caibalion como filosofia hermética, por dentro da escola que o ensina no Brasil."
+  },
+  {
+   "papel": "de_fora",
+   "texto": {
+    "titulo": "Arcanes of Prosperity: The Multiverses of William Walker Atkinson, capítulo 10 de The Delight Makers (University of Chicago Press, 2023)",
+    "autor": "Catherine L. Albanese",
+    "url": "https://doi.org/10.7208/chicago/9780226823348.003.0011",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Uma historiadora da religião nos Estados Unidos conta quem foi Atkinson e lê o Caibalion como um manual de sucesso do começo do século 20."
+  }
+ ],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "The Kybalion, texto integral em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/14209",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O livro inteiro, em quinze capítulos curtos."
+  },
+  {
+   "site": {
+    "titulo": "The Kybalion, primeira edição (1908), no Internet Archive",
+    "url": "https://archive.org/details/kybalionstudyofh00init",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A edição de 1908 página por página, com a folha de rosto e a dedicatória a Hermes."
+  },
+  {
+   "site": {
+    "titulo": "Who's Who in America, 1912 e 1913, no Internet Archive",
+    "url": "https://archive.org/details/whoswhoinamerica0000albe",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Na letra A, o verbete de William Walker Atkinson, com os livros que ele publicou sem assinar."
+  },
+  {
+   "livro": "l-v4-caibalion-lucia",
+   "por_que": "Um guia do Caibalion escrito por dentro da escola que o ensina no Brasil."
+  },
+  {
+   "site": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Marsilio Ficino",
+    "url": "https://plato.stanford.edu/entries/ficino/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Para ver quem era Hermes Trismegisto para os eruditos do Renascimento e como Casaubon datou os escritos dele."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso do esoterismo ocidental nem por quem estuda o Caibalion como ensino hermético."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Três Iniciados, The Kybalion (Chicago, Yogi Publication Society, 1908), exemplar da biblioteca Harold B. Lee, da Universidade Brigham Young, digitalizado pelo Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/kybalionstudyofh00init",
+   "autor": "Três Iniciados",
+   "ano": 1908,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "Who's Who in America, volume 7 (1912 e 1913), organizado por Albert Nelson Marquis (Chicago, A. N. Marquis), verbete Atkinson, William Walker, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/whoswhoinamerica0000albe",
+   "ano": 1912,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Três Iniciados, The Kybalion, texto integral no Project Gutenberg (eBook 14209)",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/14209",
+   "autor": "Três Iniciados",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Catherine L. Albanese, Arcanes of Prosperity: The Multiverses of William Walker Atkinson, capítulo 10 de The Delight Makers (University of Chicago Press, 2023), resumo do capítulo no registro da OpenAlex",
+   "tipo": "secundaria",
+   "url": "https://api.openalex.org/works/W4391671667",
+   "autor": "Catherine L. Albanese",
+   "ano": 2023,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Bruno Guaraldo de Paula Silveira, Quatorze lições sobre philosophia yogi e occultismo oriental: um livro de ioga e seu trânsito editorial transnacional de Chicago a São Paulo (1903 a 1910), ArtCultura 25 (46), 2023, resumo no registro da OpenAlex",
+   "tipo": "secundaria",
+   "url": "https://api.openalex.org/works/W4389807837",
+   "autor": "Bruno Guaraldo de Paula Silveira",
+   "ano": 2023,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Lúcia Helena Galvão, Para entender o Caibalion (Editora Pensamento, 2021), ficha e descrição da editora no Google Livros",
+   "tipo": "de-dentro",
+   "url": "https://books.google.com/books?id=q1s7EAAAQBAJ",
+   "autor": "Lúcia Helena Galvão",
+   "ano": 2021,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Lúcia Helena Galvão, Caibalion: a viagem da vida (Hanoi Editora, 2022), ficha e descrição da editora no Google Livros",
+   "tipo": "de-dentro",
+   "url": "https://books.google.com/books?id=p_MF0AEACAAJ",
+   "autor": "Lúcia Helena Galvão",
+   "ano": 2022,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Yogi Ramacharaka, Fourteen Lessons in Yogi Philosophy and Oriental Occultism (Chicago, Yogi Publication Society, 1905), exemplar da Biblioteca da Universidade Cornell, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cu31924022985398",
+   "autor": "Yogi Ramacharaka",
+   "ano": 1905,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete The Kybalion",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/The_Kybalion",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s10",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Marsilio Ficino",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/ficino/",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Lote g19eb, verbete completo (molde historia, nó do tipo obra): as cinco cenas seguem a ordem do livro e se apoiam no próprio texto (fato com fonte primária). Data e autoria conferidas na folha de rosto de 1908 (Internet Archive) e no Who's Who in America de 1912 e 1913. Não abriram neste ambiente: penguinrandomhouse.com (a edição de Philip Deslippe, 2011), jwmt.org (o artigo de Chapel), substack (Mitch Horowitz), theosophy.wiki e os repositórios brasileiros (UFU, PUC-SP)."
+}

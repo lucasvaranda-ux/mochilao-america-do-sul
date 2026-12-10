@@ -1,21 +1,11 @@
 {
  "v": 1,
  "lote": "g12ec",
- "sobre": "Lote g12ec (G12, faixa E): machu-picchu, tiwanaku-wari, nazca e potosi, os quatro novos. Moldes: povo (machu-picchu e nazca, tipo lugar; tiwanaku-wari, tipo povo) e episódio (potosi, tipo período). Domínio e região da lista mantidos.",
+ "sobre": "Lote g12ec (G12, faixa E): machu-picchu, tiwanaku-wari, nazca e potosi, os quatro novos. Moldes: povo (machu-picchu e nazca, tipo lugar; tiwanaku-wari, tipo povo) e episódio (potosi, tipo período). Domínio e região da lista mantidos. Pesquisa em 08/12/2026; conferência em 09/12/2026, com as fontes reabertas.",
  "pedidos": [
   {
-   "tipo": "outro",
-   "texto": "Como o g12eb, o nome deste lote tem duas letras depois do número, e a regra LOTE de scripts/aprendiz-verbete.mjs só aceita uma: com o conferidor do repositório, todo arquivo do lote dá erro de nome. Conferi com uma cópia do conferidor que aceita duas letras. Pedido: aceitar duas letras ou dizer o nome a usar.",
-   "ids": [
-    "machu-picchu",
-    "tiwanaku-wari",
-    "nazca",
-    "potosi"
-   ]
-  },
-  {
    "tipo": "host",
-   "texto": "Fontes que fariam falta e não abriram daqui: cambridge.org (Burger e equipe 2021, Antiquity, as datas de Machu Picchu), whc.unesco.org (fichas de Machu Picchu, Tiwanaku, Nazca e Potosí), friendsofpotosi.tulane.edu (a carta de Domingo de Santo Tomás de 1550), faculty.georgetown.edu (Arzáns), lexivox.org (o decreto boliviano do Willkakuti) e machupicchu.gob.pe."
+   "texto": "Fontes que fariam falta e não abriram daqui (o proxy recusa ou o nome não resolve): cambridge.org (Burger e equipe 2021, Antiquity, as datas de Machu Picchu; e o artigo sobre o trabalho nas minas de Potosí, 1680 a 1812), whc.unesco.org (403; fichas de Machu Picchu, Tiwanaku, Nazca e Potosí), news.yale.edu e npr.org (a volta das peças de Machu Picchu), revistas.um.es (o decreto de 1812 que aboliu a mita), www.kb.dk (o fac-símile de Guaman Poma, a voz andina sobre Potosí), skepticalinquirer.org (o condor de Joe Nickell, 1982), dle.rae.es, friendsofpotosi.tulane.edu (a carta de Domingo de Santo Tomás de 1550), faculty.georgetown.edu (Arzáns), lexivox.org (o decreto boliviano do Willkakuti) e machupicchu.gob.pe. O pmc.ncbi.nlm.nih.gov respondeu com verificação de robô ao curl depois de alguns pedidos; os artigos foram lidos pelo WebFetch."
   }
  ],
  "nos": [
@@ -33,7 +23,7 @@
    "regiao": "america-sul",
    "lat": -13.163,
    "lon": -72.545,
-   "resumo": "Palácio de pedra numa serra sobre o rio Urubamba, nas terras do inca Pachacuti, ocupado de c. 1420 a c. 1532. Em 1911, um guia e dois lavradores levaram Hiram Bingham até lá.",
+   "resumo": "Palácio de pedra numa serra sobre o rio Urubamba, nas terras do inca Pachacuti, ocupado de c. 1420 a c. 1532. Em 1911, um arrendatário do vale e um menino levaram Hiram Bingham até lá.",
    "perguntas": [
     "como-viver-junto",
     "o-que-e-belo"
@@ -44,12 +34,12 @@
     {
      "titulo": "Salazar, Burger e equipe, o DNA dos moradores de Machu Picchu, Science Advances 9 (30), 2023, no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11318671/",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Hiram Bingham, Inca Land (1922), no Project Gutenberg",
      "url": "https://www.gutenberg.org/ebooks/10772",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -80,17 +70,17 @@
     {
      "titulo": "Marsh e equipe, The center cannot hold: A Bayesian chronology for the collapse of Tiwanaku, PLoS One, 2023, no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10664893/",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Moseley e equipe, Burning down the brewery (Cerro Baúl), PNAS, 2005, no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Popović e equipe, Ancient genomes reveal long-range influence of the pre-Columbian culture and site of Tiwanaku, Science Advances, 2021, no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462900/",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -121,12 +111,12 @@
     {
      "titulo": "Sakai e equipe, AI-accelerated Nazca survey nearly doubles the number of known figurative geoglyphs, PNAS, 2024, no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Nazca lines",
      "url": "https://en.wikipedia.org/wiki/Nazca_lines",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -157,16 +147,16 @@
     {
      "titulo": "José de Acosta, Historia natural y moral de las Indias (1590), livro 4, capítulos 6 a 9, no Project Gutenberg",
      "url": "https://www.gutenberg.org/ebooks/70219",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Robins e Hagan, Mercury production and use in colonial Andean silver production, Environmental Health Perspectives, 2012, no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3346781/",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
-   "ressalva": "O começo é o registro de 21 de abril de 1545, segundo Acosta; Cieza dá 1546. O fim, c. 1810, é o fim das contas de mercúrio de Robins e Hagan, não a data de uma lei: o ano em que a mita acabou não foi aberto numa fonte. O pino fica no Cerro Rico, com a coordenada aproximada."
+   "ressalva": "O começo é o registro de 21 de abril de 1545, segundo Acosta; Cieza dá 1546. O fim, c. 1810, é o fim das contas de mercúrio de Robins e Hagan, não a data de uma lei. Resumos de artigos acadêmicos vistos numa busca dizem que as Cortes de Cádiz aboliram a mita por decreto de 9 de novembro de 1812, e que Fernando VII revogou o decreto depois; esses artigos não abriram daqui. O pino fica no Cerro Rico, com a coordenada aproximada."
   }
  ]
 }

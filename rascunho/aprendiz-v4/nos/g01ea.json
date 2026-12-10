@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g01ea",
- "sobre": "Lote g01ea (G1, faixa E): os deuses da Grécia, Zeus, Atena e Apolo. Escrito em 08/12/2026.",
+ "sobre": "Lote g01ea (G1, faixa E): os deuses da Grécia, Zeus, Atena e Apolo. Escrito em 08/12/2026. Conferido por outra passagem em 09/12/2026.",
  "nos": [
   {
    "id": "religiao-grega",
@@ -21,12 +21,12 @@
     {
      "titulo": "Heródoto, Histórias, livro 2, capítulo 53, tradução de A. D. Godley, no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=53:section=2",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Michael Ventris e John Chadwick, Documents in Mycenaean Greek (1956), no Internet Archive",
      "url": "https://archive.org/details/in.gov.ignca.17617",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Ancient Greek religion",
@@ -62,17 +62,17 @@
     {
      "titulo": "Hesíodo, Teogonia, tradução de H. G. Evelyn-White (1914), no Project Gutenberg",
      "url": "https://www.gutenberg.org/ebooks/348",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Michael Ventris e John Chadwick, Documents in Mycenaean Greek (1956), no Internet Archive",
      "url": "https://archive.org/details/in.gov.ignca.17617",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Estrabão, Geografia, 8.3.30, no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=8:chapter=3:section=30",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -103,21 +103,21 @@
     {
      "titulo": "Hino homérico a Atena (hino 28), tradução de H. G. Evelyn-White (1914), no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=28",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Michael Ventris e John Chadwick, Documents in Mycenaean Greek (1956), no Internet Archive",
      "url": "https://archive.org/details/in.gov.ignca.17617",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Pausânias, Descrição da Grécia, 1.24.5 a 7, no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=24:section=5",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
-   "ressalva": "Atena aparece uma vez nas tabuinhas de Cnossos, como a senhora de Atana, segundo Ventris e Chadwick; a data dessas tabuinhas, c. 1400 a.C., é a dos manuais e não foi conferida ali. O fim do culto antigo vem da Wikipedia."
+   "ressalva": "Atena aparece com clareza uma vez nas tabuinhas de Cnossos, chamada Senhora (Potnia), segundo Ventris e Chadwick; a data dessas tabuinhas, c. 1400 a.C., é a dos manuais e não foi conferida ali. O fim do culto antigo vem da Wikipedia."
   },
   {
    "novo": true,
@@ -144,17 +144,17 @@
     {
      "titulo": "Hino homérico a Apolo, tradução de H. G. Evelyn-White (1914), no Project Gutenberg",
      "url": "https://www.gutenberg.org/ebooks/348",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Homero, Ilíada, canto 1, tradução de A. T. Murray (1924), no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=1:card=1",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Pausânias, Descrição da Grécia, 10.24.1, no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=10:chapter=24:section=1",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -163,18 +163,8 @@
  ],
  "pedidos": [
   {
-   "tipo": "outro",
-   "texto": "O conferidor (scripts/aprendiz-verbete.mjs) só aceita lote com uma letra depois do número (regra /^g(\\d{2})[a-z]?(-[a-z0-9]+)*$/), e este lote se chama g01ea, como a tarefa pediu. Com a regra trocada para aceitar duas letras numa cópia fora do repositório, o lote passa com 0 erros e 0 avisos em --estrito. Pedido: aceitar duas letras no nome do lote, ou dizer o nome que o lote deve ter.",
-   "ids": [
-    "religiao-grega",
-    "zeus",
-    "atena",
-    "apolo"
-   ]
-  },
-  {
    "tipo": "host",
-   "texto": "Nesta sessão não abriram (403 ou fora da rede): britannica.com, worldhistory.org, whc.unesco.org, britishmuseum.org, theacropolismuseum.gr, ecb.europa.eu, nasa.gov e sites.utexas.edu (o artigo de Thomas Palaima sobre a religião micênica). Com eles, as afirmações sobre o helenismo de hoje, as esculturas do Partenon, as moedas de euro e o programa Apollo, hoje em media pela Wikipedia, poderiam subir para alta.",
+   "texto": "Nesta sessão não abriram (403 ou fora da rede): britannica.com, worldhistory.org, whc.unesco.org, britishmuseum.org, theacropolismuseum.gr, ecb.europa.eu, nasa.gov e sites.utexas.edu (o artigo de Thomas Palaima sobre a religião micênica); na conferência de 09/12/2026, também buscape.com.br e os periódicos da UFMG, UFRGS, UnB e UFU (para a ficha da Teogonia de Jaa Torrano). Com eles, o helenismo de hoje, as esculturas do Partenon, as moedas de euro e Nashville, hoje em media pela Wikipedia, poderiam subir para alta. O nome do programa Apollo já subiu, pelo livro da NASA no Internet Archive.",
    "ids": [
     "religiao-grega",
     "zeus",

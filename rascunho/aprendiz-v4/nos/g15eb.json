@@ -1,63 +1,219 @@
 {
   "v": 1,
   "lote": "g15eb",
-  "sobre": "G15, Oceania e os povos do mar, lote g15eb (faixa E): Uluru e Kata Tjuta, o Pacífico, o povoamento da Polinésia e a navegação pelas estrelas. Pesquisa de 08 e 09/12/2026. Hosts fora da rede desta sessão (não abertos): parksaustralia.gov.au, teara.govt.nz, aiatsis.gov.au, unesco.org (a página 447 deu 403), hokulea.com, scholarspace.manoa.hawaii.edu.",
+  "sobre": "G15, Oceania e os povos do mar, lote g15eb (faixa E): Uluru e Kata Tjuta, o Pacífico, o povoamento da Polinésia e a navegação pelas estrelas. Pesquisa de 08 e 09/12/2026. Hosts fora da rede desta sessão (não abertos): parksaustralia.gov.au, teara.govt.nz, aiatsis.gov.au, unesco.org (a página 447 deu 403), hokulea.com, scholarspace.manoa.hawaii.edu. Conferência de 09/12/2026 (outro agente): fontes reabertas, correções anotadas no campo sobre de cada verbete.",
   "nos": [
-    {"novo": true, "id": "uluru", "titulo": "Uluru e Kata Tjuta", "curto": "Uluru", "dominio": "terra", "tipo": "lugar",
-     "inicio": -20000, "fim": null,
-     "quando_txt": "terra dos anangu; gente na região há mais de 22 mil anos, segundo o parque; devolvida aos anangu em 1985",
-     "lugar": "Centro da Austrália, no Território do Norte, terra dos anangu (pitjantjatjara e yankunytjatjara); Kata Tjuta fica 25 km a oeste de Uluru",
-     "regiao": "oceania", "lat": -25.345, "lon": 131.036,
-     "resumo": "Duas formações de pedra no deserto do centro da Austrália, sagradas para os anangu, que leem nelas o Tjukurpa. A terra voltou para eles em 1985; a subida a Uluru acabou em 2019.",
-     "perguntas": ["de-onde-veio-o-mundo", "como-viver-junto"], "unidade": null, "estado": "aberto",
-     "fontes": [
-       {"titulo": "Parks Australia, Geology, Uluru-Kata Tjuta National Park (folha do parque, cópia no Internet Archive)", "url": "https://archive.org/details/geology-uluru-kata-tjuta-national-park", "visto_em": "2026-12-09"},
-       {"titulo": "Wikipedia em inglês, verbete Uluru", "url": "https://en.wikipedia.org/wiki/Uluru", "visto_em": "2026-12-09"}
-     ],
-     "certeza": "media",
-     "ressalva": "O começo (mais de 22 mil anos) vem da folha de geologia do parque; a Wikipedia fala em mais de 10 mil anos. A devolução de 1985 e o fim da subida em 2019 vêm da Wikipedia em inglês, porque as páginas do parque não abriram nesta pesquisa. O ponto fica em Uluru."},
-    {"novo": true, "id": "geo-pacifico", "titulo": "O Pacífico", "curto": "O Pacífico", "dominio": "terra", "tipo": "lugar",
-     "inicio": -1500, "fim": null,
-     "quando_txt": "as ilhas longe da Nova Guiné recebem gente de c. 1500 a.C. a c. 1300 d.C.; as ilhas perto dela tinham gente muito antes",
-     "lugar": "Oceano Pacífico, da Ásia e da Austrália às Américas; o ponto fica no meio do triângulo polinésio, perto do Taiti, só para situar",
-     "regiao": "oceania", "lat": -16.0, "lon": -151.0,
-     "resumo": "O maior oceano, um terço da superfície da Terra, e a última grande região do planeta a ganhar gente. Para Epeli Hauʻofa, não são ilhas num mar distante, mas um mar de ilhas.",
-     "perguntas": ["como-viver-junto", "quem-sou-eu"], "unidade": null, "estado": "aberto",
-     "fontes": [
-       {"titulo": "P. Skoglund e outros, Genomic insights into the peopling of the Southwest Pacific (Nature, 2016), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515717/", "visto_em": "2026-12-09"},
-       {"titulo": "E. Fache e outros, A sea of connections: reflections on connectivity from/in Oceania (Ambio, 2022), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9554394/", "visto_em": "2026-12-09"},
-       {"titulo": "Wikipedia em inglês, verbete Pacific Ocean", "url": "https://en.wikipedia.org/wiki/Pacific_Ocean", "visto_em": "2026-12-09"}
-     ],
-     "certeza": "media",
-     "ressalva": "O começo em c. 1500 a.C. é o da Oceania Remota, além das ilhas Salomão (Skoglund e outros); as ilhas perto da Nova Guiné tinham gente dezenas de milhares de anos antes. O tamanho do oceano vem da Wikipedia em inglês. O ponto do mapa é só para situar."},
-    {"novo": true, "id": "povoamento-polinesia", "titulo": "O povoamento da Polinésia: os lapita, a longa pausa e a última grande viagem", "curto": "Povoamento da Polinésia", "dominio": "historia", "tipo": "periodo",
-     "inicio": -1450, "fim": 1300,
-     "quando_txt": "de c. 1450 a.C. (a cerâmica lapita no arquipélago de Bismarck) a c. 1300 d.C. (a Nova Zelândia, a última grande terra)",
-     "lugar": "Do arquipélago de Bismarck (Papua-Nova Guiné) a Vanuatu, Fiji, Tonga e Samoa, e depois ao triângulo polinésio; o ponto fica em Nukuleka, em Tonga, o primeiro lugar povoado da Polinésia",
-     "regiao": "oceania", "lat": -21.1, "lon": -175.1,
-     "resumo": "Do arquipélago de Bismarck a Tonga e Samoa em poucos séculos; depois, uns 1.800 anos de pausa; por fim, em um ou dois séculos, Havaí, Rapa Nui e Nova Zelândia.",
-     "perguntas": ["quem-sou-eu", "como-viver-junto"], "unidade": null, "estado": "aberto",
-     "fontes": [
-       {"titulo": "J. M. Wilmshurst e outros, High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (PNAS, 2011), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/", "visto_em": "2026-12-09"},
-       {"titulo": "D. Burley e outros, Bayesian modeling and chronological precision for Polynesian settlement of Tonga (PLoS One, 2015), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4370570/", "visto_em": "2026-12-09"},
-       {"titulo": "P. Skoglund e outros, Genomic insights into the peopling of the Southwest Pacific (Nature, 2016), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515717/", "visto_em": "2026-12-09"}
-     ],
-     "certeza": "media",
-     "ressalva": "As datas são de radiocarbono e ainda se discutem. A pausa e o fim seguem Wilmshurst e outros (2011); um estudo de 2020 põe gente nas ilhas Cook por volta de 900 d.C. O começo em c. 1450 a.C. é o meio da faixa de início da cultura lapita (3.450 a 3.250 anos atrás) dada por Skoglund e outros.",
-     "rota": [[-4.0, 152.0], [-17.8, 168.4], [-17.8, 178.0], [-21.1, -175.1], [-13.8, -171.8], [-17.6, -149.5], [-9.8, -139.0], [20.8, -156.3], [-27.1, -109.4], [-41.0, 174.0]]},
-    {"novo": true, "id": "navegacao-pelas-estrelas", "titulo": "A navegação pelas estrelas", "curto": "Navegação pelas estrelas", "dominio": "fe", "tipo": "tradicao",
-     "inicio": -1450, "fim": null,
-     "quando_txt": "saber das viagens desde a cultura lapita (c. 1450 a.C.); vivo nas ilhas Carolinas e de volta à Polinésia desde 1976",
-     "lugar": "Ilhas do Pacífico; o ponto fica em Satawal, nas ilhas Carolinas (Micronésia), a ilha do mestre Mau Piailug",
-     "regiao": "oceania", "lat": 7.37, "lon": 147.03,
-     "resumo": "Achar uma ilha sem bússola: pelos pontos onde as estrelas nascem e se põem, pelas ondas, pelos pássaros e pelas nuvens. Nas Carolinas, o saber passou de mestre a aprendiz; no Havaí, voltou em 1976.",
-     "perguntas": ["como-sei-que-sei", "como-viver-junto"], "unidade": null, "estado": "aberto",
-     "fontes": [
-       {"titulo": "Ward H. Goodenough, Native Astronomy in the Central Carolines (Museu da Universidade da Pensilvânia, 1953), no Internet Archive", "url": "https://archive.org/details/in.gov.ignca.3797", "visto_em": "2026-12-09"},
-       {"titulo": "H. Farr e outros, Navigating the Narrative: Integrating Traditional Knowledge and Embodied Practice within Computational Models of Ancient Seafaring (Journal of Maritime Archaeology, 2025), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12637376/", "visto_em": "2026-12-09"},
-       {"titulo": "R. B. Larson, Hokule'a: A Field Trip (Universidade do Havaí, 1989), documento ERIC no Internet Archive", "url": "https://archive.org/details/micro_IA41153503_0164", "visto_em": "2026-12-09"}
-     ],
-     "certeza": "media",
-     "ressalva": "O começo é o das viagens lapitas, que só se conhecem pela arqueologia: não há relato dos métodos antes dos europeus do século 18. A volta de 1976 vem de um guia escolar da Universidade do Havaí."}
+    {
+      "novo": true,
+      "id": "uluru",
+      "titulo": "Uluru e Kata Tjuta",
+      "curto": "Uluru",
+      "dominio": "terra",
+      "tipo": "lugar",
+      "inicio": -20000,
+      "fim": null,
+      "quando_txt": "terra dos anangu; gente na região há mais de 22 mil anos, segundo o parque; devolvida aos anangu em 1985",
+      "lugar": "Centro da Austrália, no Território do Norte, terra dos anangu (pitjantjatjara e yankunytjatjara); Kata Tjuta fica 25 km a oeste de Uluru",
+      "regiao": "oceania",
+      "lat": -25.345,
+      "lon": 131.036,
+      "resumo": "Duas formações de pedra no deserto do centro da Austrália, sagradas para os anangu, que leem nelas o Tjukurpa. A terra voltou para eles em 1985; a subida a Uluru acabou em 2019.",
+      "perguntas": [
+        "de-onde-veio-o-mundo",
+        "como-viver-junto"
+      ],
+      "unidade": null,
+      "estado": "aberto",
+      "fontes": [
+        {
+          "titulo": "Parks Australia, Geology, Uluru-Kata Tjuta National Park (folha do parque, cópia no Internet Archive)",
+          "url": "https://archive.org/details/geology-uluru-kata-tjuta-national-park",
+          "visto_em": "2026-12-09"
+        },
+        {
+          "titulo": "Wikipedia em inglês, verbete Uluru",
+          "url": "https://en.wikipedia.org/wiki/Uluru",
+          "visto_em": "2026-12-09"
+        }
+      ],
+      "certeza": "media",
+      "ressalva": "O começo (mais de 22 mil anos) vem da folha de geologia do parque; a Wikipedia fala em mais de 10 mil anos. A devolução de 1985 e o fim da subida em 2019 vêm da Wikipedia em inglês, porque as páginas do parque não abriram nesta pesquisa. O ponto fica em Uluru."
+    },
+    {
+      "novo": true,
+      "id": "geo-pacifico",
+      "titulo": "O Pacífico",
+      "curto": "O Pacífico",
+      "dominio": "terra",
+      "tipo": "lugar",
+      "inicio": -1500,
+      "fim": null,
+      "quando_txt": "as ilhas longe da Nova Guiné recebem gente de c. 1500 a.C. a c. 1300 d.C.; as ilhas perto dela tinham gente muito antes",
+      "lugar": "Oceano Pacífico, da Ásia e da Austrália às Américas; o ponto fica no meio do triângulo polinésio, perto do Taiti, só para situar",
+      "regiao": "oceania",
+      "lat": -16.0,
+      "lon": -151.0,
+      "resumo": "O maior oceano, um terço da superfície da Terra, e a última grande região do planeta a ganhar gente. Para Epeli Hauʻofa, não são ilhas num mar distante, mas um mar de ilhas.",
+      "perguntas": [
+        "como-viver-junto",
+        "quem-sou-eu"
+      ],
+      "unidade": null,
+      "estado": "aberto",
+      "fontes": [
+        {
+          "titulo": "P. Skoglund e outros, Genomic insights into the peopling of the Southwest Pacific (Nature, 2016), no PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515717/",
+          "visto_em": "2026-12-09"
+        },
+        {
+          "titulo": "E. Fache e outros, A sea of connections: reflections on connectivity from/in Oceania (Ambio, 2022), no PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9554394/",
+          "visto_em": "2026-12-09"
+        },
+        {
+          "titulo": "Wikipedia em inglês, verbete Pacific Ocean",
+          "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+          "visto_em": "2026-12-09"
+        }
+      ],
+      "certeza": "media",
+      "ressalva": "O começo em c. 1500 a.C. é o da Oceania Remota, além das ilhas Salomão (Skoglund e outros); as ilhas perto da Nova Guiné tinham gente dezenas de milhares de anos antes. O tamanho do oceano vem da Wikipedia em inglês. O ponto do mapa é só para situar."
+    },
+    {
+      "novo": true,
+      "id": "povoamento-polinesia",
+      "titulo": "O povoamento da Polinésia: os lapita, a longa pausa e a última grande viagem",
+      "curto": "Povoamento da Polinésia",
+      "dominio": "historia",
+      "tipo": "periodo",
+      "inicio": -1450,
+      "fim": 1300,
+      "quando_txt": "de c. 1450 a.C. (a cerâmica lapita no arquipélago de Bismarck) a c. 1300 d.C. (a Nova Zelândia, a última grande terra)",
+      "lugar": "Do arquipélago de Bismarck (Papua-Nova Guiné) a Vanuatu, Fiji, Tonga e Samoa, e depois ao triângulo polinésio; o ponto fica em Nukuleka, em Tonga, o primeiro lugar povoado da Polinésia",
+      "regiao": "oceania",
+      "lat": -21.1,
+      "lon": -175.1,
+      "resumo": "Do arquipélago de Bismarck a Tonga e Samoa em poucos séculos; depois, uns 1.800 anos de pausa; por fim, em um ou dois séculos, Havaí, Rapa Nui e Nova Zelândia.",
+      "perguntas": [
+        "quem-sou-eu",
+        "como-viver-junto"
+      ],
+      "unidade": null,
+      "estado": "aberto",
+      "fontes": [
+        {
+          "titulo": "J. M. Wilmshurst e outros, High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (PNAS, 2011), no PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/",
+          "visto_em": "2026-12-09"
+        },
+        {
+          "titulo": "D. Burley e outros, Bayesian modeling and chronological precision for Polynesian settlement of Tonga (PLoS One, 2015), no PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4370570/",
+          "visto_em": "2026-12-09"
+        },
+        {
+          "titulo": "P. Skoglund e outros, Genomic insights into the peopling of the Southwest Pacific (Nature, 2016), no PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515717/",
+          "visto_em": "2026-12-09"
+        }
+      ],
+      "certeza": "media",
+      "ressalva": "As datas são de radiocarbono e ainda se discutem. A pausa e o fim seguem Wilmshurst e outros (2011); um estudo de 2020 põe gente nas ilhas Cook por volta de 900 d.C. O começo em c. 1450 a.C. é o meio da faixa de início da cultura lapita (3.450 a 3.250 anos atrás) dada por Skoglund e outros.",
+      "rota": [
+        [
+          -4.0,
+          152.0
+        ],
+        [
+          -17.8,
+          168.4
+        ],
+        [
+          -17.8,
+          178.0
+        ],
+        [
+          -21.1,
+          -175.1
+        ],
+        [
+          -13.8,
+          -171.8
+        ],
+        [
+          -17.6,
+          -149.5
+        ],
+        [
+          -9.8,
+          -139.0
+        ],
+        [
+          20.8,
+          -156.3
+        ],
+        [
+          -27.1,
+          -109.4
+        ],
+        [
+          -41.0,
+          174.0
+        ]
+      ]
+    },
+    {
+      "novo": true,
+      "id": "navegacao-pelas-estrelas",
+      "titulo": "A navegação pelas estrelas",
+      "curto": "Navegação pelas estrelas",
+      "dominio": "fe",
+      "tipo": "tradicao",
+      "inicio": -1450,
+      "fim": null,
+      "quando_txt": "saber das viagens desde a cultura lapita (c. 1450 a.C.); vivo nas ilhas Carolinas e de volta à Polinésia desde 1976",
+      "lugar": "Ilhas do Pacífico; o ponto fica em Satawal, nas ilhas Carolinas (Micronésia), a ilha do mestre Mau Piailug",
+      "regiao": "oceania",
+      "lat": 7.37,
+      "lon": 147.03,
+      "resumo": "Achar uma ilha sem bússola: pelos pontos onde as estrelas nascem e se põem, pelas ondas, pelos pássaros e pelas nuvens. Nas Carolinas, o saber passou de mestre a aprendiz; no Havaí, voltou em 1976.",
+      "perguntas": [
+        "como-sei-que-sei",
+        "como-viver-junto"
+      ],
+      "unidade": null,
+      "estado": "aberto",
+      "fontes": [
+        {
+          "titulo": "Ward H. Goodenough, Native Astronomy in the Central Carolines (Museu da Universidade da Pensilvânia, 1953), no Internet Archive",
+          "url": "https://archive.org/details/in.gov.ignca.3797",
+          "visto_em": "2026-12-09"
+        },
+        {
+          "titulo": "H. Farr e outros, Navigating the Narrative: Integrating Traditional Knowledge and Embodied Practice within Computational Models of Ancient Seafaring (Journal of Maritime Archaeology, 2025), no PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12637376/",
+          "visto_em": "2026-12-09"
+        },
+        {
+          "titulo": "R. B. Larson, Hokule'a: A Field Trip (Universidade do Havaí, 1989), documento ERIC no Internet Archive",
+          "url": "https://archive.org/details/micro_IA41153503_0164",
+          "visto_em": "2026-12-09"
+        }
+      ],
+      "certeza": "media",
+      "ressalva": "O começo é o das viagens lapitas, que só se conhecem pela arqueologia: não há relato dos métodos antes dos europeus do século 18. A volta de 1976 vem de um guia escolar da Universidade do Havaí."
+    }
+  ],
+  "pedidos": [
+    {
+      "tipo": "host",
+      "texto": "Liberar parksaustralia.gov.au (não resolve nesta rede) para conferir na fonte do parque as histórias dos anangu, a devolução de 1985, a subida e as fotos (uluru, f3 a f5 e f7 a f9, hoje media pela Wikipedia). Também ajudariam teara.govt.nz, aiatsis.gov.au, hokulea.com e scholarspace.manoa.hawaii.edu (o ensaio de Hauʻofa).",
+      "ids": [
+        "uluru",
+        "geo-pacifico",
+        "navegacao-pelas-estrelas"
+      ]
+    }
   ]
 }

@@ -1,145 +1,639 @@
 {
-  "v": 1,
-  "no": "povoamento-polinesia",
-  "lote": "g15eb",
-  "molde": "episodio",
-  "tamanho": "completo",
-  "nomes": ["Povoamento do Pacífico", "Settlement of Polynesia", "Peopling of the Pacific", "Cultura lapita", "Lapita", "Longa pausa", "Long Pause", "Expansão austronésia"],
-  "secoes": [
-    {"id": "em-uma-frase", "titulo": "Em uma frase", "blocos": [
-      {"t": "texto", "id": "b1", "texto": [
-        "As ilhas do meio do Pacífico foram os últimos lugares grandes do mundo a ganhar gente. Primeiro vieram os lapita, de cerâmica enfeitada, que em poucos séculos foram do arquipélago de Bismarck a Tonga e Samoa. Depois houve uma pausa de uns 1.800 anos. Por fim, entre os séculos 11 e 13, os polinésios acharam em pouco mais de cem anos quase todas as ilhas que faltavam, do Havaí a Rapa Nui e à Nova Zelândia."
-      ], "afirma": ["f1", "f3", "f4"]}
-    ]},
-    {"id": "quem", "titulo": "Quem", "blocos": [
-      {"t": "texto", "id": "b2", "titulo": "Os oleiros lapita", "texto": [
-        "Os primeiros a chegar às ilhas além das Salomão são chamados de lapita. Um sítio lapita se reconhece pela cerâmica muito enfeitada. A cultura vai de uns 3.450 a uns 2.500 anos atrás.",
-        "Em Teouma, na ilha de Efate, em Vanuatu, fica o cemitério mais antigo achado no Pacífico, com 68 sepulturas de uns 3 mil anos e mais de cem vasos lapita remontados."
-      ], "afirma": ["f1", "f2"]},
-      {"t": "foto", "img": "i-v4-povoamento-polinesia-prato-lapita"},
-      {"t": "texto", "id": "b3", "titulo": "De onde vinham", "texto": [
-        "O DNA de três pessoas enterradas em Teouma e de uma enterrada em Tonga mostra quase nenhuma ancestralidade papua, a da gente da Nova Guiné. Elas se parecem mais com povos indígenas de Taiwan, como os amis e os atayal, e com povos das Filipinas.",
-        "A ancestralidade papua chegou depois, entre uns 2.300 e 1.500 anos atrás. Os polinésios de hoje carregam as duas."
-      ], "afirma": ["f1"]}
-    ]},
-    {"id": "por-que", "titulo": "Por quê", "blocos": [
-      {"t": "texto", "id": "b4", "titulo": "Por que partir", "texto": [
-        "Ninguém sabe ao certo. Para a equipe de Janet Wilmshurst, a grande leva final pode ter vindo do crescimento da população, de vontade de explorar ou de canoas melhores, ou ainda de mudanças do ambiente ou de desastres. Ela coincide com um tempo de muitos El Niño, quando os ventos podem ter ajudado a ir para ilhas longe."
-      ], "afirma": ["f6"]},
-      {"t": "texto", "id": "b5", "titulo": "O vento certo e a seca", "texto": [
-        "Outros estudos olham o clima. Para Ian Goodwin e colegas, os ventos abriram janelas: entre 1140 e 1260 havia um caminho com o vento de lado para a Nova Zelândia, e em vários momentos entre 800 e 1280 ventos de oeste facilitaram ir a Rapa Nui. Assim, as canoas não precisavam subir contra o vento.",
-        "Para David Sear e colegas, uma seca de 200 a 400 anos nas ilhas do oeste empurrou gente para o leste, e a volta da chuva depois de 1150 ajudou a povoar as ilhas do centro."
-      ], "afirma": ["f7", "f5"]}
-    ]},
-    {"id": "comeco-meio-fim", "titulo": "Começo, meio e fim", "blocos": [
-      {"t": "texto", "id": "b6", "titulo": "Começo: de Bismarck a Samoa", "texto": [
-        "A cerâmica lapita aparece no arquipélago de Bismarck, ao norte da Nova Guiné, entre uns 3.450 e 3.250 anos atrás. Por volta de 1000 a.C., há gente em Teouma, em Vanuatu.",
-        "Nukuleka, em Tonga, é o primeiro lugar povoado da Polinésia: a data mais antiga dali é de 2.838 anos antes de 1950, mais ou menos 8 anos, por volta de 888 a.C. Samoa ganha gente por volta de 800 a.C."
-      ], "afirma": ["f1", "f2", "f3", "f4"]},
-      {"t": "texto", "id": "b7", "titulo": "Meio: a longa pausa", "texto": [
-        "Depois de Samoa, ninguém foi mais para leste por uns 1.800 anos, segundo a conta de Wilmshurst e colegas. As ilhas da Sociedade, onde fica o Taiti, só ganham gente por volta de 1025 a 1120.",
-        "Um estudo de 2020 encontrou, no fundo de um lago de Atiu, nas ilhas Cook, sinais de porcos ou de gente por volta de 900, um pouco antes."
-      ], "afirma": ["f4", "f5"]},
-      {"t": "texto", "id": "b8", "titulo": "Fim: a última grande viagem", "texto": [
-        "De 1190 a 1290, numa só leva, os polinésios chegam a quase todas as ilhas que faltavam: as Marquesas, o Havaí por volta de 1219 a 1266, Rapa Nui por volta de 1200 a 1253 e a Nova Zelândia, a última grande terra, por volta de 1230 a 1282.",
-        "No meio dessa leva, por volta de 1200, polinésios se encontraram com indígenas da América do Sul: o sinal ficou nos genes de gente das Marquesas, das Tuamotu, de Mangareva e de Rapa Nui."
-      ], "afirma": ["f4", "f8"]},
-      {"t": "peca", "peca": "linha-do-episodio", "args": {
-        "de": -1450, "ate": 1300,
-        "marcos": [
-          {"ano": -1400, "data": "c. 1500 a 1300 a.C.", "titulo": "A cerâmica lapita no arquipélago de Bismarck", "afirma": "f1"},
-          {"ano": -950, "data": "c. 1050 a 900 a.C.", "titulo": "Teouma, em Vanuatu: o cemitério mais antigo do Pacífico", "afirma": "f2"},
-          {"ano": -888, "data": "c. 888 a.C.", "titulo": "Nukuleka, em Tonga: o começo da Polinésia", "afirma": "f3"},
-          {"ano": -800, "data": "c. 800 a.C.", "titulo": "Samoa ganha gente; começa a longa pausa", "afirma": "f4"},
-          {"ano": 900, "data": "c. 900 d.C.", "titulo": "Sinais de porcos ou de gente em Atiu, nas ilhas Cook", "afirma": "f5"},
-          {"ano": 1025, "data": "c. 1025 a 1120", "titulo": "As ilhas da Sociedade ganham gente", "afirma": "f4"},
-          {"ano": 1190, "data": "c. 1190 a 1290", "titulo": "Começa a última grande leva", "afirma": "f4"},
-          {"ano": 1200, "data": "c. 1150 a 1230", "titulo": "Encontro com indígenas da América do Sul", "afirma": "f8"},
-          {"ano": 1219, "data": "c. 1219 a 1266", "titulo": "Havaí", "afirma": "f4", "no": "havaianos"},
-          {"ano": 1230, "data": "c. 1230 a 1282", "titulo": "Nova Zelândia, a última grande terra", "afirma": "f4", "no": "maoris"}
-        ],
-        "lados": [
-          {"titulo": "A conta curta (Wilmshurst e colegas, 2011)", "afirma": ["f4"]},
-          {"titulo": "A conta mais longa (Sear e colegas, 2020)", "afirma": ["f5"]}
+ "v": 1,
+ "no": "povoamento-polinesia",
+ "lote": "g15eb",
+ "molde": "episodio",
+ "tamanho": "completo",
+ "nomes": [
+  "Povoamento do Pacífico",
+  "Settlement of Polynesia",
+  "Peopling of the Pacific",
+  "Cultura lapita",
+  "Lapita",
+  "Longa pausa",
+  "Long Pause"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "As ilhas do meio do Pacífico foram os últimos lugares grandes do mundo a ganhar gente. Primeiro vieram os lapita, de cerâmica enfeitada, que em poucos séculos foram do arquipélago de Bismarck a Tonga e Samoa. Depois houve uma pausa de uns 1.800 anos. Por fim, entre os séculos 11 e 13, os polinésios acharam em pouco mais de cem anos quase todas as ilhas que faltavam, do Havaí a Rapa Nui e à Nova Zelândia."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os oleiros lapita",
+     "texto": [
+      "Os primeiros a chegar às ilhas além das Salomão são chamados de lapita. Um sítio lapita se reconhece pela cerâmica muito enfeitada. A cultura vai de uns 3.450 a uns 2.500 anos atrás.",
+      "Em Teouma, na ilha de Efate, em Vanuatu, fica o cemitério mais antigo achado no Pacífico, com 68 sepulturas de uns 3 mil anos e mais de cem vasos lapita remontados."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-povoamento-polinesia-prato-lapita"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "De onde vinham",
+     "texto": [
+      "O DNA de três pessoas enterradas em Teouma e de uma enterrada em Tonga mostra quase nenhuma ancestralidade papua, a da gente da Nova Guiné. Elas se parecem mais com povos indígenas de Taiwan, como os amis e os atayal, e com povos das Filipinas.",
+      "A ancestralidade papua chegou depois, entre uns 2.300 e 1.500 anos atrás. Os polinésios de hoje carregam as duas."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Por que partir",
+     "texto": [
+      "Ninguém sabe ao certo. Para a equipe de Janet Wilmshurst, a grande leva final pode ter vindo do crescimento da população, da vontade de explorar ou de canoas melhores. Ou ainda de mudanças do ambiente ou de desastres. Ela coincide com um tempo de muitos El Niño, quando os ventos podem ter ajudado a ir para ilhas longe."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O vento certo e a seca",
+     "texto": [
+      "Outros estudos olham o clima. Para Ian Goodwin e colegas, os ventos abriram janelas: entre 1140 e 1260 havia um caminho com o vento a favor para a Nova Zelândia, e em vários momentos entre 800 e 1280 ventos de oeste facilitaram ir a Rapa Nui. Assim, as canoas não precisavam subir contra o vento.",
+      "Para David Sear e colegas, uma seca de 200 a 400 anos nas ilhas do oeste empurrou gente para o leste. A volta da chuva, depois de 1150, ajudou a povoar as ilhas do centro."
+     ],
+     "afirma": [
+      "f7",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Começo: de Bismarck a Samoa",
+     "texto": [
+      "A cerâmica lapita aparece no arquipélago de Bismarck, ao norte da Nova Guiné, entre uns 3.450 e 3.250 anos atrás. Por volta de 1000 a.C., há gente em Teouma, em Vanuatu.",
+      "Nukuleka, em Tonga, é o primeiro lugar povoado da Polinésia: a data mais antiga dali é de 2.838 anos antes de 1950, mais ou menos 8 anos, por volta de 888 a.C. Samoa ganha gente por volta de 800 a.C."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Meio: a longa pausa",
+     "texto": [
+      "Depois de Samoa, ninguém foi mais para leste por uns 1.800 anos, segundo a conta de Wilmshurst e colegas. As ilhas da Sociedade, onde fica o Taiti, só ganham gente por volta de 1025 a 1120.",
+      "Um estudo de 2020 encontrou, no fundo de um lago de Atiu, nas ilhas Cook, sinais de porcos ou de gente por volta de 900, um pouco antes."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Fim: a última grande viagem",
+     "texto": [
+      "De 1190 a 1290, numa só leva, os polinésios chegam a quase todas as ilhas que faltavam: as Marquesas, o Havaí por volta de 1219 a 1266, Rapa Nui por volta de 1200 a 1253 e a Nova Zelândia, a última grande terra, por volta de 1230 a 1282.",
+      "No meio dessa leva, por volta de 1200, polinésios se encontraram com indígenas da América do Sul. O sinal ficou nos genes de gente das Marquesas, das Tuamotu e de Mangareva; em Rapa Nui também, com uma data mais tardia."
+     ],
+     "afirma": [
+      "f4",
+      "f8"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": -1450,
+      "ate": 1300,
+      "marcos": [
+       {
+        "ano": -1400,
+        "data": "c. 1500 a 1300 a.C.",
+        "titulo": "A cerâmica lapita no arquipélago de Bismarck",
+        "afirma": "f1"
+       },
+       {
+        "ano": -950,
+        "data": "c. 1050 a 900 a.C.",
+        "titulo": "Teouma, em Vanuatu: o cemitério mais antigo do Pacífico",
+        "afirma": "f2"
+       },
+       {
+        "ano": -888,
+        "data": "c. 888 a.C.",
+        "titulo": "Nukuleka, em Tonga: o começo da Polinésia",
+        "afirma": "f3"
+       },
+       {
+        "ano": -800,
+        "data": "c. 800 a.C.",
+        "titulo": "Samoa ganha gente; começa a longa pausa",
+        "afirma": "f4"
+       },
+       {
+        "ano": 900,
+        "data": "c. 900 d.C.",
+        "titulo": "Sinais de porcos ou de gente em Atiu, nas ilhas Cook",
+        "afirma": "f5"
+       },
+       {
+        "ano": 1025,
+        "data": "c. 1025 a 1120",
+        "titulo": "As ilhas da Sociedade ganham gente",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1190,
+        "data": "c. 1190 a 1290",
+        "titulo": "Começa a última grande leva",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1200,
+        "data": "c. 1150 a 1230",
+        "titulo": "Encontro com indígenas da América do Sul",
+        "afirma": "f8"
+       },
+       {
+        "ano": 1219,
+        "data": "c. 1219 a 1266",
+        "titulo": "Havaí",
+        "afirma": "f4",
+        "no": "havaianos"
+       },
+       {
+        "ano": 1230,
+        "data": "c. 1230 a 1282",
+        "titulo": "Nova Zelândia, a última grande terra",
+        "afirma": "f4",
+        "no": "maoris"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "A conta curta (Wilmshurst e colegas, 2011)",
+        "afirma": [
+         "f4"
         ]
-      }, "descricao": "Uma linha do tempo de 1450 a.C. a 1300 d.C., com dez marcos: a cerâmica lapita em Bismarck; Teouma, em Vanuatu; Nukuleka, em Tonga; Samoa e o começo da pausa; os sinais de Atiu, por volta de 900; as ilhas da Sociedade, por volta de 1025; a última grande leva, de 1190 a 1290; o encontro com indígenas da América do Sul, por volta de 1200; o Havaí; e a Nova Zelândia. Embaixo, as duas contas para o começo da Polinésia do leste."}
-    ]},
-    {"id": "o-que-ficou", "titulo": "O que ficou", "blocos": [
-      {"t": "texto", "id": "b9", "titulo": "Uma língua que se entende de longe", "texto": [
-        "Em outubro de 1769, na Nova Zelândia, Tupaia, o sacerdote de Raiatea que viajava com James Cook, falou com os maoris na língua dele. Para surpresa dos ingleses, eles o entenderam perfeitamente.",
-        "Cook já tinha anotado, ao deixar Raiatea, que aquela gente navegava centenas de léguas pelo sol e pelas estrelas, e que assim se poderia seguir o rastro dos ilhéus, de ilha em ilha, até as Índias Orientais."
-      ], "afirma": ["f9"]},
-      {"t": "texto", "id": "b10", "titulo": "A batata-doce", "texto": [
-        "O encontro de por volta de 1200 com indígenas da América do Sul pode explicar como a batata-doce, planta americana, se espalhou pela Polinésia. A ancestralidade que ficou se parece mais com a dos zenu, da Colômbia. O nome polinésio da batata-doce, kumala, lembra nomes do norte da América do Sul."
-      ], "afirma": ["f8"]},
-      {"t": "fios", "conexoes": ["c-v4-g15eb-povoamento-navegacao", "c-v4-g15eb-povoamento-batata-doce"]}
-    ]},
-    {"id": "quem-conta", "titulo": "Quem conta (cada lado)", "blocos": [
-      {"t": "texto", "id": "b11", "titulo": "A voz das canoas", "texto": [
-        "Na tradição maori que George Grey publicou em 1855, Ngahue chega a uma terra nova, cheia de moas e de pedra verde, e volta a Hawaiki para contar. Em Hawaiki há guerra, e muitos decidem partir. Constroem as canoas Arawa, Tainui, Mataatua, Takitumu, Kurahaupo, Tokomaru e Matawhaorua: são as canoas em que os antepassados deixaram Hawaiki e atravessaram até a Nova Zelândia.",
-        "Os arqueólogos contam a chegada à Nova Zelândia com datas de carbono: por volta de 1230 a 1282."
-      ], "afirma": ["f10", "f4"]},
-      {"t": "texto", "id": "b12", "titulo": "Do leste ou do oeste?", "texto": [
-        "Em meados do século 20, Thor Heyerdahl defendeu que os polinésios tinham vindo da América do Sul em jangadas de balsa. A tese não foi aceita.",
-        "Os genes contam outra história: os primeiros a chegar vinham do oeste, com parentes em Taiwan e nas Filipinas. Mas houve, sim, um encontro com a América, por volta de 1200, provavelmente numa só vez, antes de Rapa Nui ganhar gente."
-      ], "afirma": ["f11", "f1", "f8"]},
-      {"t": "texto", "id": "b13", "titulo": "Quando, exatamente?", "texto": [
-        "As datas brigam. A conta curta, de 2011, põe as ilhas da Sociedade por volta de 1025 a 1120 e tudo o resto em um século. A conta de 2020 põe gente em Atiu, nas ilhas Cook, por volta de 900, e uma chegada mais lenta, empurrada pela seca. As duas usam o carbono 14, mas em amostras diferentes: a de 2020 mede sinais químicos de fezes guardados no fundo de um lago."
-      ], "afirma": ["f5"]}
-    ]},
-    {"id": "onde-ver", "titulo": "Onde ver hoje", "blocos": [
-      {"t": "texto", "id": "b14", "titulo": "Cacos, moldes e canoas", "texto": [
-        "O Metropolitan Museum, em Nova York, guarda moldes de gesso de peças lapita das ilhas Santa Cruz, nas Salomão, feitos em meados do século 20. Um deles é o de um prato remontado de cacos; o original é de uns 1200 a 1100 a.C.",
-        "Na Nova Zelândia, a tradição arawa diz que a canoa Arawa ficou guardada em Maketu, coberta de junco e galhos secos."
-      ], "afirma": ["f12", "f10"]}
-    ]}
-  ],
-  "afirmacoes": [
-    {"id": "f1", "tipo": "fato", "texto": "Os primeiros a chegar à Oceania Remota são associados à cultura lapita, que vai de 3.450 a 3.250 anos atrás até 2.700 a 2.500 anos atrás. Três pessoas enterradas em Teouma, em Vanuatu (de uns 3.110 a 2.740 anos atrás), e uma em Talasiu, em Tonga (de uns 2.680 a 2.340 anos atrás), tinham pouca ou nenhuma ancestralidade papua e se parecem com povos indígenas de Taiwan, como os amis e os atayal; o grupo de fora mais próximo delas é das Filipinas. A ancestralidade papua chegou depois, por mistura de uns 2.300 a 1.500 anos atrás.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-09"},
-    {"id": "f2", "tipo": "fato", "texto": "Teouma, na costa sul da ilha de Efate, em Vanuatu, é o cemitério mais antigo achado no Pacífico, de uns 3.000 a 2.850 anos atrás, com 68 sepulturas e 112 vasos lapita remontados. A cultura lapita se define em parte pela cerâmica muito enfeitada.", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-09"},
-    {"id": "f3", "tipo": "fato", "texto": "Tonga foi o primeiro grupo de ilhas povoado na Polinésia. A data mais antiga de Nukuleka é de 2.838 anos antes de 1950, mais ou menos 8 anos, medida em areia de praia logo abaixo do sítio.", "fonte": "s3", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-09"},
-    {"id": "f4", "tipo": "fato", "texto": "Pela conta de Wilmshurst e colegas, a ida para a Polinésia do leste começou depois de uma pausa de uns 1.800 anos desde a primeira gente em Samoa, por volta de 800 a.C. As ilhas da Sociedade ganharam gente por volta de 1025 a 1120; depois de 70 a 265 anos, uma só leva levou gente a todas as outras ilhas, de 1190 a 1290: a Nova Zelândia por volta de 1230 a 1282, as Marquesas de 1200 a 1277, o Havaí de 1219 a 1266 e Rapa Nui de 1200 a 1253. Em cerca de um século, foram achadas quase todas as ilhas do Pacífico do leste.", "fonte": "s4", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-09"},
-    {"id": "f5", "tipo": "disputa", "texto": "Quando começou o povoamento da Polinésia do leste ainda se discute: a conta curta põe o começo no século 11; um estudo de 2020 o põe por volta de 900, nas ilhas Cook.", "fonte": "s5", "certeza": "alta", "ressalva": "", "de_quem": "Wilmshurst e colegas (2011) e Sear e colegas (2020)", "lados": [
-      {"texto": "Com datas de radiocarbono escolhidas com rigor, o começo é nas ilhas da Sociedade, por volta de 1025 a 1120, e o resto vem numa só leva, de 1190 a 1290.", "de_quem": "Janet Wilmshurst e colegas, PNAS (2011)", "fonte": "s4"},
-      {"texto": "No fundo do lago Te Roto, em Atiu, nas ilhas Cook, sinais químicos de fezes de porcos ou de gente aparecem por volta de 900 (de 800 a 1004), numa terra ainda intocada. Uma seca de 200 a 400 anos no oeste teria empurrado a exploração, e a volta da chuva depois de 1150 ajudou a povoar as ilhas do centro.", "de_quem": "David Sear e colegas, PNAS (2020)", "fonte": "s5"}
-    ], "conferido_em": "2026-12-09"},
-    {"id": "f6", "tipo": "leitura", "texto": "Wilmshurst e colegas não fecham uma causa para a grande leva final. Propõem causas culturais, como o crescimento da população, a exploração de propósito e canoas melhores, e também mudanças do ambiente ou desastres; e notam que a janela da leva coincide com um pico de El Niño, quando os ventos podem ter favorecido as viagens para ilhas longe.", "fonte": "s4", "certeza": "alta", "ressalva": "", "de_quem": "Janet Wilmshurst e colegas, PNAS (2011)", "conferido_em": "2026-12-09"},
-    {"id": "f7", "tipo": "leitura", "texto": "Para Goodwin e colegas, mudanças no anticiclone do Pacífico Sul abriram janelas de clima: rotas com vento de lado para a Nova Zelândia em 910 a 970 e em 1140 a 1260, e ventos de oeste que abriam caminho para Rapa Nui em vários momentos entre 800 e 1280. Por isso, concluem, saber navegar contra o vento não era essencial para essas viagens.", "fonte": "s6", "certeza": "alta", "ressalva": "", "de_quem": "Ian Goodwin, Steven Browning e Atholl Anderson, PNAS (2014)", "conferido_em": "2026-12-09"},
-    {"id": "f8", "tipo": "fato", "texto": "Genes de gente de hoje das Marquesas, das Tuamotu (Palliser), de Mangareva e de Rapa Nui guardam uma parte de ancestralidade indígena americana, que entrou por volta de 1150 a 1230, provavelmente num só contato, antes do povoamento de Rapa Nui. Ela se parece mais com a dos zenu, da Colômbia. Os autores dizem que um contato assim explicaria a batata-doce espalhada pela Polinésia levada por gente, e lembram que o nome polinésio dela, kumala, se parece com nomes do norte da América do Sul.", "fonte": "s7", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-09"},
-    {"id": "f9", "tipo": "fato", "texto": "Em agosto de 1769, ao deixar Raiatea, Cook anota que aquela gente navega de ilha em ilha por centenas de léguas, com o sol por bússola de dia e a lua e as estrelas de noite, e que assim se poderia seguir o rastro dos ilhéus de ilha em ilha até as Índias Orientais. Em outubro, na baía da Pobreza, na Nova Zelândia, Tupaia fala com os maoris na língua dele, e os ingleses se surpreendem ao ver que eles o entendem perfeitamente.", "fonte": "s8", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-09"},
-    {"id": "f10", "tipo": "tradicao", "texto": "Ngahue descobre uma terra nova, com moas e pedra verde em abundância, e volta a Hawaiki para contar. Em Hawaiki há guerra, e alguns decidem partir para a terra nova. São construídas as canoas Arawa, Tainui, Mataatua, Takitumu, Kurahaupo, Tokomaru e Matawhaorua, as canoas em que os antepassados deixaram Hawaiki e atravessaram para a Nova Zelândia. Depois da chegada, a canoa Arawa fica guardada em Maketu, coberta de junco e galhos secos.", "fonte": "s9", "certeza": "alta", "ressalva": "", "de_quem": "tradição maori, na versão publicada por George Grey em Polynesian Mythology (1855), páginas 131 a 158, na tradução inglesa dele", "conferido_em": "2026-12-09"},
-    {"id": "f11", "tipo": "fato", "texto": "Em meados do século 20, Thor Heyerdahl propôs que os polinésios tinham migrado da América do Sul em barcos de troncos de balsa. A teoria não ganhou aceitação geral.", "fonte": "s10", "certeza": "media", "ressalva": "Vem da Wikipedia em inglês; os livros de Heyerdahl e as críticas a eles não foram abertos.", "de_quem": "", "conferido_em": "2026-12-09"},
-    {"id": "f12", "tipo": "fato", "texto": "O Metropolitan Museum of Art, em Nova York, tem moldes de gesso de peças lapita das ilhas Santa Cruz, na província de Temotu, nas ilhas Salomão, feitos em meados do século 20, entre eles o molde de um prato; a ficha data o original de 1200 a 1100 a.C.", "fonte": "s11", "certeza": "alta", "ressalva": "", "de_quem": "", "conferido_em": "2026-12-09"}
-  ],
-  "cartoes": [
-    {"id": "v-povoamento-polinesia-c1", "tipo": "pergunta", "frente": "Quem foram os lapita, e como se reconhece um sítio lapita?", "verso": "Os primeiros a chegar às ilhas além das Salomão, há uns 3 mil anos. Um sítio lapita se reconhece pela cerâmica muito enfeitada.", "img": "i-v4-povoamento-polinesia-prato-lapita"},
-    {"id": "v-povoamento-polinesia-c2", "tipo": "pergunta", "frente": "Quanto durou a longa pausa, pela conta de Wilmshurst e colegas?", "verso": "Uns 1.800 anos: de Samoa, por volta de 800 a.C., até as ilhas da Sociedade, por volta de 1025 a 1120."},
-    {"id": "v-povoamento-polinesia-c3", "tipo": "pergunta", "frente": "Qual foi a última grande terra a ganhar gente na Polinésia?", "verso": "A Nova Zelândia, por volta de 1230 a 1282."},
-    {"id": "v-povoamento-polinesia-c4", "tipo": "pergunta", "frente": "Que sinal de um encontro com a América do Sul ficou nos genes dos polinésios?", "verso": "Uma parte de ancestralidade indígena americana, parecida com a dos zenu da Colômbia, que entrou por volta de 1200 nas Marquesas, nas Tuamotu, em Mangareva e em Rapa Nui."},
-    {"id": "v-povoamento-polinesia-c5", "tipo": "onde", "frente": "Onde fica Nukuleka, o primeiro lugar povoado da Polinésia?", "no": "povoamento-polinesia"},
-    {"id": "v-povoamento-polinesia-c6", "tipo": "conexao", "conexao": "c-v4-g15eb-povoamento-vikings"}
-  ],
-  "vozes": [],
-  "ver_e_ler": [
-    {"site": {"titulo": "J. M. Wilmshurst e outros, High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (PNAS, 2011), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/", "visto_em": "2026-12-09"}, "por_que": "O estudo que deu a conta curta: a longa pausa e a última grande leva em um século."},
-    {"site": {"titulo": "A. G. Ioannidis e outros, Native American gene flow into Polynesia predating Easter Island settlement (Nature, 2020), no PubMed Central", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939867/", "visto_em": "2026-12-09"}, "por_que": "Os genes do encontro com a América do Sul, por volta de 1200, e a pista da batata-doce."},
-    {"site": {"titulo": "George Grey, Polynesian Mythology (1855), no Internet Archive", "url": "https://archive.org/details/polynesianmythol00grey", "visto_em": "2026-12-09"}, "por_que": "A partida de Hawaiki e a viagem da canoa Arawa, na tradição maori."},
-    {"site": {"titulo": "The Met, Cast of a Dish (1980.153.3), molde de um prato lapita", "url": "https://www.metmuseum.org/art/collection/search/314216", "visto_em": "2026-12-09"}, "por_que": "A ficha do museu, com a foto do molde do prato remontado."}
-  ],
-  "perguntas": ["quem-sou-eu", "como-viver-junto"],
-  "revisao_externa": {"pendente": true, "texto": "Ainda não lida por um arqueólogo do Pacífico nem por quem guarda as genealogias das canoas."},
-  "fontes": [
-    {"id": "s1", "titulo": "P. Skoglund e outros, Genomic insights into the peopling of the Southwest Pacific (Nature, 2016), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515717/", "ano": 2016, "visto_em": "2026-12-09"},
-    {"id": "s2", "titulo": "F. Valentin, F. Détroit, M. J. T. Spriggs e S. Bedford, Early Lapita skeletons from Vanuatu show Polynesian craniofacial shape (PNAS, 2016), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720332/", "ano": 2016, "visto_em": "2026-12-09"},
-    {"id": "s3", "titulo": "D. Burley e outros, Bayesian modeling and chronological precision for Polynesian settlement of Tonga (PLoS One, 2015), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4370570/", "ano": 2015, "visto_em": "2026-12-09"},
-    {"id": "s4", "titulo": "J. M. Wilmshurst, T. L. Hunt, C. P. Lipo e A. J. Anderson, High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (PNAS, 2011), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/", "ano": 2011, "visto_em": "2026-12-09"},
-    {"id": "s5", "titulo": "D. A. Sear e outros, Human settlement of East Polynesia earlier, incremental, and coincident with prolonged South Pacific drought (PNAS, 2020), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7183181/", "ano": 2020, "visto_em": "2026-12-09"},
-    {"id": "s6", "titulo": "I. D. Goodwin, S. A. Browning e A. J. Anderson, Climate windows for Polynesian voyaging to New Zealand and Easter Island (PNAS, 2014), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4205595/", "ano": 2014, "visto_em": "2026-12-09"},
-    {"id": "s7", "titulo": "A. G. Ioannidis e outros, Native American gene flow into Polynesia predating Easter Island settlement (Nature, 2020), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939867/", "ano": 2020, "visto_em": "2026-12-09"},
-    {"id": "s8", "titulo": "James Cook, Captain Cook's Journal During His First Voyage Round the World, editado por W. J. L. Wharton (1893), agosto e outubro de 1769, no Project Gutenberg", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/8106", "autor": "James Cook", "visto_em": "2026-12-09"},
-    {"id": "s9", "titulo": "George Grey, Polynesian Mythology and Ancient Traditional History of the New Zealand Race (Londres, 1855), no Internet Archive", "tipo": "primaria", "url": "https://archive.org/details/polynesianmythol00grey", "autor": "George Grey", "ano": 1855, "visto_em": "2026-12-09"},
-    {"id": "s10", "titulo": "Wikipedia em inglês, verbete Polynesian navigation (seção sobre contato com as Américas)", "tipo": "secundaria", "url": "https://en.wikipedia.org/wiki/Polynesian_navigation", "visto_em": "2026-12-09"},
-    {"id": "s11", "titulo": "The Met, ficha do objeto 1980.153.3 (Cast of a Dish, Lapita people), pela API aberta do museu", "tipo": "museu", "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/314216", "visto_em": "2026-12-09"}
-  ],
-  "sobre": "Verbete do lote g15eb. Os artigos científicos foram abertos no PubMed Central; a conta curta e a de 2020 entram lado a lado. A imagem é o molde de gesso do Met (CC0) porque o Commons respondeu 429 aos pedidos desta sessão; a foto de um caco lapita de Fiji, de Patrick Nunn (CC BY-SA 4.0), e o mapa das migrações de David Eccles (CC BY 4.0) ficam como sugestão para a costura."
+       },
+       {
+        "titulo": "A conta mais longa (Sear e colegas, 2020)",
+        "afirma": [
+         "f5"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1450 a.C. a 1300 d.C., com dez marcos: a cerâmica lapita em Bismarck; Teouma, em Vanuatu; Nukuleka, em Tonga; Samoa e o começo da pausa; os sinais de Atiu, por volta de 900; as ilhas da Sociedade, por volta de 1025; a última grande leva, de 1190 a 1290; o encontro com indígenas da América do Sul, por volta de 1200; o Havaí; e a Nova Zelândia. Embaixo, as duas contas para o começo da Polinésia do leste."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Uma língua que se entende de longe",
+     "texto": [
+      "Em outubro de 1769, na Nova Zelândia, Tupaia, o sacerdote de Raiatea que viajava com James Cook, falou com os maoris na língua dele. Para surpresa dos ingleses, eles o entenderam perfeitamente.",
+      "Cook já tinha anotado, ao deixar Raiatea, que aquela gente navegava centenas de léguas pelo sol e pelas estrelas. Quando isso fosse provado, escreveu, se poderia seguir o rastro dos ilhéus, de ilha em ilha, até as Índias Orientais."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "A batata-doce",
+     "texto": [
+      "O encontro de por volta de 1200 com indígenas da América do Sul pode explicar como a batata-doce, planta americana, se espalhou pela Polinésia. A ancestralidade que ficou se parece mais com a dos zenu, da Colômbia. O nome polinésio da batata-doce, kumala, lembra nomes do norte da América do Sul."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g15eb-povoamento-navegacao",
+      "c-v4-g15eb-povoamento-batata-doce"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A voz das canoas",
+     "texto": [
+      "Na tradição maori que George Grey publicou em 1855, Ngahue chega a uma terra nova, cheia de moas e de pedra verde, e volta a Hawaiki para contar. Em Hawaiki há guerra, e muitos decidem partir. Constroem as canoas Arawa, Tainui, Mataatua, Takitumu, Kurahaupo, Tokomaru e Matawhaorua: são as canoas em que os antepassados deixaram Hawaiki e atravessaram até a Nova Zelândia.",
+      "Os arqueólogos contam a chegada à Nova Zelândia com datas de carbono: por volta de 1230 a 1282."
+     ],
+     "afirma": [
+      "f10",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Do leste ou do oeste?",
+     "texto": [
+      "Em meados do século 20, Thor Heyerdahl defendeu que os polinésios tinham vindo da América do Sul em jangadas de balsa. A tese não foi aceita.",
+      "Os genes contam outra história: os primeiros a chegar vinham do oeste, com parentes em Taiwan e nas Filipinas. Mas houve, sim, um encontro com a América, por volta de 1200, provavelmente numa só vez, antes de Rapa Nui ganhar gente."
+     ],
+     "afirma": [
+      "f11",
+      "f1",
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "Quando, exatamente?",
+     "texto": [
+      "As datas brigam. A conta curta, de 2011, põe as ilhas da Sociedade por volta de 1025 a 1120 e tudo o resto em um século. A conta de 2020 põe gente em Atiu, nas ilhas Cook, por volta de 900, e uma chegada mais lenta, empurrada pela seca. As duas usam o carbono 14, mas em amostras diferentes: a de 2020 mede sinais químicos de fezes guardados no fundo de um lago."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-ver",
+   "titulo": "Onde ver hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Cacos, moldes e canoas",
+     "texto": [
+      "O Metropolitan Museum, em Nova York, guarda o molde de gesso de um prato lapita das ilhas Santa Cruz, nas Salomão. A ficha do museu diz que o molde é de meados do século 20 e dá para a peça as datas de 1200 a 1100 a.C.",
+      "Na Nova Zelândia, a tradição que George Grey publicou põe em Maketu o lugar onde a canoa Arawa ficou guardada depois da viagem, num abrigo de junco e galhos secos. A mesma tradição conta que Raumati, um chefe dos que vieram na canoa Tainui, ateou fogo ao abrigo e a canoa queimou inteira."
+     ],
+     "afirma": [
+      "f12",
+      "f10"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Os primeiros a chegar à Oceania Remota são associados à cultura lapita, que vai de 3.450 a 3.250 anos atrás até 2.700 a 2.500 anos atrás. Três pessoas enterradas em Teouma, em Vanuatu (de uns 3.110 a 2.740 anos atrás), e uma em Talasiu, em Tonga (de uns 2.680 a 2.340 anos atrás), tinham pouca ou nenhuma ancestralidade papua e se parecem com povos indígenas de Taiwan, como os amis e os atayal; o grupo de fora mais próximo delas é das Filipinas. A ancestralidade papua chegou depois, por mistura de uns 2.300 a 1.500 anos atrás.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Teouma, na costa sul da ilha de Efate, em Vanuatu, é o cemitério mais antigo achado até agora no Pacífico, de uns 3.000 a 2.850 anos atrás, com 68 sepulturas; um estudo citado pelos autores examinou 112 vasos lapita remontados de lá. A cultura lapita se define por um conjunto de objetos, entre eles a cerâmica muito enfeitada.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Tonga foi o primeiro grupo de ilhas povoado na Polinésia, e o primeiro desembarque lapita foi em Nukuleka, na ilha de Tongatapu. A data mais antiga de Nukuleka é de 2.838 anos antes de 1950, mais ou menos 8 anos: foi medida pelo método do urânio e do tório num objeto de coral achado na areia de praia logo abaixo do sítio.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Pela conta de Wilmshurst e colegas, a ida para a Polinésia do leste começou depois de uma pausa de uns 1.800 anos desde a primeira gente em Samoa, por volta de 800 a.C. As ilhas da Sociedade ganharam gente por volta de 1025 a 1120; depois de 70 a 265 anos, uma só leva levou gente a todas as outras ilhas, de 1190 a 1290: a Nova Zelândia por volta de 1230 a 1282, as Marquesas de 1200 a 1277, o Havaí de 1219 a 1266 e Rapa Nui de 1200 a 1253. Em cerca de um século, foram achadas quase todas as ilhas do Pacífico do leste.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Quando começou o povoamento da Polinésia do leste ainda se discute: a conta curta põe o começo no século 11; um estudo de 2020 o põe por volta de 900, nas ilhas Cook.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Wilmshurst e colegas (2011) e Sear e colegas (2020)",
+   "lados": [
+    {
+     "texto": "Com datas de radiocarbono escolhidas com rigor, o começo é nas ilhas da Sociedade, por volta de 1025 a 1120, e o resto vem numa só leva, de 1190 a 1290.",
+     "de_quem": "Janet Wilmshurst e colegas, PNAS (2011)",
+     "fonte": "s4"
+    },
+    {
+     "texto": "No fundo do lago Te Roto, em Atiu, nas ilhas Cook, sinais químicos de fezes de porcos ou de gente aparecem por volta de 900 (de 800 a 1004), numa terra ainda intocada. Uma seca de 200 a 400 anos no oeste teria empurrado a exploração, e a volta da chuva depois de 1150 ajudou a povoar as ilhas do centro.",
+     "de_quem": "David Sear e colegas, PNAS (2020)",
+     "fonte": "s5"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Wilmshurst e colegas não fecham uma causa para a grande leva final. Propõem causas culturais, como o crescimento da população, a exploração de propósito e canoas melhores, e também mudanças do ambiente ou desastres; e notam que a janela da leva coincide com um pico de El Niño, quando os ventos podem ter favorecido as viagens para ilhas longe.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Janet Wilmshurst e colegas, PNAS (2011)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "leitura",
+   "texto": "Para Goodwin e colegas, mudanças no anticiclone do Pacífico Sul abriram janelas de clima: rotas com o vento a favor para a Nova Zelândia em 910 a 970 e em 1140 a 1260, e ventos de oeste que abriam caminho para Rapa Nui em vários momentos entre 800 e 1280. Por isso, concluem, saber navegar contra o vento não era essencial para essas viagens.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Ian Goodwin, Steven Browning e Atholl Anderson, PNAS (2014)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Genes de gente de hoje das Marquesas, das Tuamotu (Palliser) e de Mangareva guardam uma parte de ancestralidade indígena americana que entrou por volta de 1150 a 1230, provavelmente num só contato, antes do povoamento de Rapa Nui. Em Rapa Nui o mesmo sinal aparece, com uma data calculada mais tardia, por volta de 1380. Ela se parece mais com a dos zenu, da Colômbia. Os autores dizem que um contato assim explicaria a batata-doce espalhada pela Polinésia levada por gente, e lembram que o nome polinésio dela, kumala, foi ligado a nomes do norte da América do Sul.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Em agosto de 1769, ao deixar Raiatea, Cook anota que aquela gente navega de ilha em ilha por centenas de léguas, com o sol por bússola de dia e a lua e as estrelas de noite, e que assim se poderia seguir o rastro dos ilhéus de ilha em ilha até as Índias Orientais. Em outubro, na baía da Pobreza, na Nova Zelândia, Tupaia fala com os maoris na língua dele, e os ingleses se surpreendem ao ver que eles o entendem perfeitamente.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "tradicao",
+   "texto": "Ngahue descobre uma terra nova, com moas e pedra verde em abundância, e volta a Hawaiki para contar. Em Hawaiki há guerra, e alguns decidem partir para a terra nova. São construídas as canoas Arawa, Tainui, Mataatua, Takitumu, Kurahaupo, Tokomaru e Matawhaorua, as canoas em que os antepassados deixaram Hawaiki e atravessaram para a Nova Zelândia. Depois da chegada, a canoa Arawa fica guardada em Maketu, sob um abrigo coberto de junco e galhos secos; Raumati, um chefe dos que vieram na canoa Tainui, lança um dardo em chamas sobre o abrigo, e a canoa queima inteira.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "tradição maori, na versão publicada por George Grey em Polynesian Mythology (1855), páginas 131 a 158, na tradução inglesa dele",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Em meados do século 20, Thor Heyerdahl propôs que os polinésios tinham migrado da América do Sul em barcos de troncos de balsa. A teoria não ganhou aceitação geral.",
+   "fonte": "s10",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Heyerdahl e as críticas a eles não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "O Metropolitan Museum of Art, em Nova York, tem o molde de gesso de um prato lapita (Cast of a Dish, número 1980.153.3), das ilhas Santa Cruz, nas ilhas Salomão. A ficha diz que o molde é de meados do século 20 e dá para a peça as datas de 1200 a 1100 a.C.",
+   "fonte": "s11",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-povoamento-polinesia-c1",
+   "tipo": "pergunta",
+   "frente": "Quem foram os lapita, e como se reconhece um sítio lapita?",
+   "verso": "Os primeiros a chegar às ilhas além das Salomão, há uns 3 mil anos. Um sítio lapita se reconhece pela cerâmica muito enfeitada.",
+   "img": "i-v4-povoamento-polinesia-prato-lapita"
+  },
+  {
+   "id": "v-povoamento-polinesia-c2",
+   "tipo": "pergunta",
+   "frente": "Quanto durou a longa pausa, pela conta de Wilmshurst e colegas?",
+   "verso": "Uns 1.800 anos: de Samoa, por volta de 800 a.C., até as ilhas da Sociedade, por volta de 1025 a 1120."
+  },
+  {
+   "id": "v-povoamento-polinesia-c3",
+   "tipo": "pergunta",
+   "frente": "Qual foi a última grande terra a ganhar gente na Polinésia?",
+   "verso": "A Nova Zelândia, por volta de 1230 a 1282."
+  },
+  {
+   "id": "v-povoamento-polinesia-c4",
+   "tipo": "pergunta",
+   "frente": "Que sinal de um encontro com a América do Sul ficou nos genes dos polinésios?",
+   "verso": "Uma parte de ancestralidade indígena americana, parecida com a dos zenu da Colômbia, que entrou por volta de 1150 a 1230 nas Marquesas, nas Tuamotu e em Mangareva. Em Rapa Nui o sinal também aparece, com data mais tardia."
+  },
+  {
+   "id": "v-povoamento-polinesia-c5",
+   "tipo": "onde",
+   "frente": "Onde fica Nukuleka, o primeiro lugar povoado da Polinésia?",
+   "no": "povoamento-polinesia"
+  },
+  {
+   "id": "v-povoamento-polinesia-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g15eb-povoamento-vikings"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "J. M. Wilmshurst e outros, High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (PNAS, 2011), no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O estudo que deu a conta curta: a longa pausa e a última grande leva em um século."
+  },
+  {
+   "site": {
+    "titulo": "A. G. Ioannidis e outros, Native American gene flow into Polynesia predating Easter Island settlement (Nature, 2020), no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939867/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os genes do encontro com a América do Sul, por volta de 1200, e a pista da batata-doce."
+  },
+  {
+   "site": {
+    "titulo": "George Grey, Polynesian Mythology (1855), no Internet Archive",
+    "url": "https://archive.org/details/polynesianmythol00grey",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A partida de Hawaiki e a viagem da canoa Arawa, na tradição maori."
+  },
+  {
+   "site": {
+    "titulo": "The Met, Cast of a Dish (1980.153.3), molde de um prato lapita",
+    "url": "https://www.metmuseum.org/art/collection/search/314216",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A ficha do museu, com a foto do molde do prato remontado."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um arqueólogo do Pacífico nem por quem guarda as genealogias das canoas."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "P. Skoglund e outros, Genomic insights into the peopling of the Southwest Pacific (Nature, 2016), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515717/",
+   "ano": 2016,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "F. Valentin, F. Détroit, M. J. T. Spriggs e S. Bedford, Early Lapita skeletons from Vanuatu show Polynesian craniofacial shape (PNAS, 2016), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4720332/",
+   "ano": 2016,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "D. Burley e outros, Bayesian modeling and chronological precision for Polynesian settlement of Tonga (PLoS One, 2015), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4370570/",
+   "ano": 2015,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "J. M. Wilmshurst, T. L. Hunt, C. P. Lipo e A. J. Anderson, High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (PNAS, 2011), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/",
+   "ano": 2011,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "D. A. Sear e outros, Human settlement of East Polynesia earlier, incremental, and coincident with prolonged South Pacific drought (PNAS, 2020), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7183181/",
+   "ano": 2020,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "I. D. Goodwin, S. A. Browning e A. J. Anderson, Climate windows for Polynesian voyaging to New Zealand and Easter Island (PNAS, 2014), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4205595/",
+   "ano": 2014,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "A. G. Ioannidis e outros, Native American gene flow into Polynesia predating Easter Island settlement (Nature, 2020), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939867/",
+   "ano": 2020,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "James Cook, Captain Cook's Journal During His First Voyage Round the World, editado por W. J. L. Wharton (1893), agosto e outubro de 1769, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/8106",
+   "autor": "James Cook",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "George Grey, Polynesian Mythology and Ancient Traditional History of the New Zealand Race (Londres, 1855), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/polynesianmythol00grey",
+   "autor": "George Grey",
+   "ano": 1855,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s10",
+   "titulo": "Wikipedia em inglês, verbete Polynesian navigation (seção sobre contato com as Américas)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Polynesian_navigation",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s11",
+   "titulo": "The Met, ficha do objeto 1980.153.3 (Cast of a Dish, Lapita people), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/314216",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Verbete do lote g15eb. Os artigos científicos foram abertos no PubMed Central; a conta curta e a de 2020 entram lado a lado. A imagem é o molde de gesso do Met (CC0) porque o Commons respondeu 429 aos pedidos desta sessão; a foto de um caco lapita de Fiji, de Patrick Nunn (CC BY-SA 4.0), e o mapa das migrações de David Eccles (CC BY 4.0) ficam como sugestão para a costura. Conferência de 09/12/2026: reabertos Skoglund, Valentin (pela página do PubMed Central), Burley, Wilmshurst, Sear, Goodwin, Ioannidis, o diário de Cook, Grey e a ficha do Met. Corrigido: a data de Nukuleka é de um objeto de coral (urânio-tório); as rotas de Goodwin são com o vento a favor, não de lado; a data de Rapa Nui no estudo dos genes é mais tardia (c. 1380); na tradição de Grey, a canoa Arawa queimou em Maketu (antes o texto dava a entender que ela estava lá); o molde do Met não diz que o prato foi remontado de cacos."
 }

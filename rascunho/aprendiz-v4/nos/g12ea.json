@@ -1,13 +1,13 @@
 {
  "v": 1,
  "lote": "g12ea",
- "sobre": "Lote g12ea do G12 (Andes): a fé andina, Pachamama, Inti e Viracocha, os quatro com verbete completo.",
+ "sobre": "Lote g12ea do G12 (Andes): a fé andina, Pachamama, Inti e Viracocha, os quatro com verbete completo. Conferido em 09/12/2026 por um segundo agente, que reabriu as fontes.",
  "nos": [
   {
    "id": "religiao-andina",
    "quando_txt": "desde c. 900 a.C. (Chavín de Huántar) até hoje",
    "lugar": "Andes do Peru, da Bolívia e do Equador (o ponto fica em Cusco, Peru)",
-   "resumo": "Nos Andes, pacha é o mundo e o tempo, em três andares. Montanhas, fontes e pedras são sagradas, a terra recebe oferendas e os mortos seguem por perto. Vive hoje junto do catolicismo.",
+   "resumo": "Nos Andes, pacha é o mundo e o tempo. Montanhas, fontes e pedras são sagradas e a terra recebe oferendas. Os incas guardavam os mortos perto dos vivos. Vive hoje junto do catolicismo.",
    "perguntas": [
     "o-que-e-real",
     "o-que-acontece-quando-morro"
@@ -42,12 +42,12 @@
    "tipo": "divindade",
    "inicio": 1560,
    "fim": null,
-   "quando_txt": "nas fontes desde c. 1560 (os agostinianos de Huamachuco e Polo de Ondegardo); venerada hoje nos Andes",
+   "quando_txt": "nas fontes desde c. 1560 (a relação dos agostinianos de Huamachuco); venerada hoje nos Andes",
    "lugar": "Andes do Peru, da Bolívia, do Equador e do noroeste da Argentina (o ponto fica em Cusco)",
    "regiao": "america-sul",
    "lat": -13.523,
    "lon": -71.975,
-   "resumo": "A terra dos Andes, chamada de mãe. Recebe milho, folhas de coca e bebida nas oferendas, sobretudo em agosto. Na Constituição do Equador de 2008, a natureza ou Pachamama tem direitos.",
+   "resumo": "A terra dos Andes, chamada de mãe. Recebe milho, folhas de coca e bebida nas oferendas, no carnaval e em agosto. Na Constituição do Equador de 2008, a natureza ou Pachamama tem direitos.",
    "perguntas": [
     "como-viver-bem",
     "como-viver-junto"
@@ -72,7 +72,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "A data de c. 1560 é a que Gentile dá à Relação dos agostinianos de Huamachuco, que não foi aberta; Polo de Ondegardo, que também cita a Pachamama, era corregedor de Cusco em 1560. O pino fica em Cusco, mas o culto é de toda a cordilheira."
+   "ressalva": "A data de c. 1560 é a que Gentile dá à Relação dos agostinianos de Huamachuco, que não foi aberta; Markham, em 1873, a punha em 1555. Polo de Ondegardo, que também cita a Pachamama em notas sem data, foi corregedor de Cusco em 1560. O pino fica em Cusco, mas o culto é de toda a cordilheira."
   },
   {
    "novo": true,
@@ -146,10 +146,6 @@
   }
  ],
  "pedidos": [
-  {
-   "tipo": "outro",
-   "texto": "O conferidor (scripts/aprendiz-verbete.mjs, const LOTE = /^g(\\d{2})[a-z]?(-[a-z0-9]+)*$/) só aceita uma letra depois do número do grupo, e este lote se chama g12ea: com o nome como está, todos os arquivos do lote dão erro de formato e de dono. Numa cópia do conferidor com [a-z]{0,2}, o lote passa com zero erro e zero aviso no modo estrito."
-  },
   {
    "tipo": "host",
    "texto": "Fizeram falta, fora da rede da sessão: gob.pe e andina.pe (o Inti Raymi de 1944), constituteproject.org e asambleanacional.gob.ec (a Constituição do Equador, lida aqui na citação de Zaffaroni), whc.unesco.org (Chavín e Tiwanaku), www5.kb.dk (o manuscrito de Guaman Poma em boa resolução) e es.wikipedia.org."

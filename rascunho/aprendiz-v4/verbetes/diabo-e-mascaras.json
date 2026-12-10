@@ -1,0 +1,656 @@
+{
+ "v": 1,
+ "no": "diabo-e-mascaras",
+ "lote": "g18ee",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Diabo",
+  "Satanás",
+  "Satã",
+  "Lúcifer",
+  "Iblis",
+  "Mara",
+  "Angra Mainyu",
+  "Ahriman",
+  "Supay",
+  "Devil",
+  "Satan",
+  "Shaytan"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Muitas tradições dão ao mal um rosto e um nome. O satã de Jó, o espírito mau dos persas, o Diabo do Apocalipse, Iblis no Corão, Mara diante do Buda. Cada um é diferente do outro.",
+      "E há uma segunda história: quando um povo chegou a outro, muitas vezes chamou de diabo os deuses que encontrou. Esta página pergunta: o que cada tradição diz da figura do mal? E por que o diabo ganhou tantas máscaras?"
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Quem é a figura do mal, e o que ela quer, segundo cada tradição?",
+      "linhas": [
+       {
+        "povo": "Israel (o livro de Jó)",
+        "no": "livro-jo",
+        "afirma": "f1",
+        "parecido": "um ser que tenta e acusa os homens",
+        "diferente": "é do conselho de Deus e só age com a permissão dele",
+        "contato": "provado",
+        "conexao": "c-v4-g18ee-diabo-jo"
+       },
+       {
+        "povo": "Persas (os Gathas)",
+        "no": "zoroastrismo",
+        "afirma": "f3",
+        "parecido": "um espírito mau que escolheu o mal",
+        "diferente": "é o gêmeo do bom, desde o começo, e cada pessoa escolhe o seu lado",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ee-diabo-zoroastro"
+       },
+       {
+        "povo": "Cristãos (o Apocalipse)",
+        "no": "apocalipse-de-joao",
+        "afirma": "f4",
+        "parecido": "o inimigo de Deus, chefe de outros anjos",
+        "diferente": "é dragão e serpente, e perde a guerra no céu",
+        "contato": "provado",
+        "conexao": "c-v4-g18ee-serpente-diabo"
+       },
+       {
+        "povo": "Muçulmanos (o Corão)",
+        "no": "corao",
+        "afirma": "f5",
+        "parecido": "o que se recusa e jura desviar os homens",
+        "diferente": "Iblis é dos jinn, feito de fogo, e recusa por orgulho diante de Adão",
+        "contato": "provado",
+        "conexao": "c-v4-g18ee-diabo-corao"
+       },
+       {
+        "povo": "Budistas (o Sutta Nipata)",
+        "no": "vida-do-buda",
+        "afirma": "f6",
+        "parecido": "o tentador que fala com voz de pena",
+        "diferente": "os exércitos de Mara são o desejo e o medo, vencidos pelo entendimento",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ee-diabo-mara"
+       },
+       {
+        "povo": "Iorubás",
+        "no": "exu",
+        "afirma": "f7",
+        "parecido": "prega peças e causa brigas",
+        "diferente": "Edju não é mau: deu aos homens o oráculo de Ifá",
+        "contato": "provado",
+        "conexao": "c-v4-g11ea-exu-diabo-e-mascaras"
+       },
+       {
+        "povo": "Incas e povos dos Andes",
+        "no": "oruro",
+        "afirma": "f8",
+        "parecido": "um ser do mundo de baixo",
+        "diferente": "em 1560, çupay ainda podia ser anjo bom ou mau",
+        "contato": "provado",
+        "conexao": "c-v4-g18ee-diabo-oruro"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com sete linhas, uma por tradição: Israel, com o satã do livro de Jó; os persas, com os dois espíritos gêmeos dos Gathas; os cristãos, com o dragão do Apocalipse; os muçulmanos, com Iblis no Corão; os budistas, com Mara diante do Buda; os iorubás, com Edju, que os missionários chamaram de diabo; e os incas e povos dos Andes, com o Supay. Cada linha diz o que é parecido, o que é diferente e se houve contato: provado entre Israel, os cristãos e os muçulmanos, e onde os missionários chegaram; só semelhança ou influência discutida com os persas e os budistas."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Israel: o acusador do tribunal de Deus",
+     "texto": [
+      "Em Jó, os filhos de Deus vêm se apresentar ao Senhor, e o satã vem junto. Deus elogia Jó. O satã pergunta: será que ele te teme por nada? Tira o que ele tem, e ele te amaldiçoa.",
+      "Deus deixa: tudo o que Jó tem fica no poder do satã, mas ele não pode pôr a mão em Jó. Em hebraico, satan quer dizer adversário, o acusador do tribunal. Aqui ele não é inimigo de Deus."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-diabo-e-mascaras-blake-jo"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Persas: os dois espíritos gêmeos",
+     "texto": [
+      "Num hino dos Gathas, Zaratustra chama cada pessoa a escolher. No começo havia dois espíritos gêmeos, um melhor e um pior, em pensamento, palavra e ação.",
+      "O mau escolheu o mal, e o generoso escolheu a ordem justa. Os falsos deuses escolheram errado, porque o Pior Pensamento chegou perto deles. O nome Angra Mainyu, o espírito mau dos textos persas mais tardios, nem aparece nesse hino."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Cristãos: o dragão jogado do céu",
+     "texto": [
+      "No Apocalipse, há guerra no céu. Miguel e os seus anjos lutam contra o dragão, e o dragão perde.",
+      "Ele é jogado na terra com os seus anjos, e o texto diz quem é: a antiga serpente, chamada Diabo e Satanás, que engana o mundo inteiro."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Muçulmanos: Iblis, o que não se prostrou",
+     "texto": [
+      "No Corão, Deus manda os anjos se prostrarem diante de Adão, e só Iblis se recusa: sou melhor do que ele; tu me fizeste de fogo, e a ele de barro.",
+      "Expulso, Iblis pede um prazo até o dia em que os mortos se levantam, e jura desviar os homens por todos os lados. Logo depois, quem sussurra a Adão e à mulher dele no jardim é chamado Satã. Noutra sura, o Corão diz que Iblis era dos jinn."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Budistas: Mara e os seus exércitos",
+     "texto": [
+      "O Buda conta que, enquanto meditava, Mara veio com palavras de pena: você está magro, a morte está perto, viver é melhor.",
+      "O Buda dá nome aos exércitos de Mara: o desejo, o descontentamento, a fome e a sede, a cobiça, a preguiça, o medo, a dúvida, a hipocrisia, a fama. E diz que vai esmagá-los com o entendimento, como uma pedra quebra um pote de barro cru."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-diabo-e-mascaras-mara-elefante"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Iorubás: Edju não é mau",
+     "texto": [
+      "Na terra iorubá, onde o missionário pisou, o povo passou a falar do diabo Edju. Mas em casa, segundo Frobenius, contavam outra coisa.",
+      "Edju pregou peças, fez povos irem à guerra, levou o sol. Mas não é mau: deu aos homens o oráculo de Ifá. Sem ele, os campos seriam estéreis."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Andes: o Supay e a Diablada",
+     "texto": [
+      "Garcilaso escreveu em 1609 que os incas chamavam o diabo de Supay e cuspiam no chão ao dizer o nome. Mas o primeiro dicionário de quéchua, de 1560, ainda traduzia çupay por anjo bom ou mau.",
+      "Hoje, em Oruro, na Bolívia, os diabos dançam no carnaval. Na Diablada, Lúcifer, as China Supay e os sete pecados desfilam de máscara, e São Miguel vence o diabo no fim."
+     ],
+     "afirma": [
+      "f8",
+      "f9",
+      "f10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "texto": [
+      "Israel, os cristãos e os muçulmanos: contato provado. É a mesma família de livros. O satã de Jó vira o Satanás do Apocalipse, e no Corão quem tenta Adão também se chama Satã.",
+      "Persas e judeus: influência possível, discutida. A Jewish Encyclopedia acha possível que o satã que age por conta própria, no livro das Crônicas, deva algo ao zoroastrismo.",
+      "Budistas e os outros: só semelhança. Mara tenta o Buda com voz de pena, e o Buda o vence com o entendimento, sem contato provado com os livros de Israel."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f5",
+      "f2",
+      "f3",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "texto": [
+      "Iorubás e Andes: contato provado, e de outro tipo. Aqui não foi a história que viajou: foi a palavra diabo que chegou com os missionários e foi posta em cima do deus dos outros.",
+      "Na terra iorubá, Edju virou o diabo. Nos Andes, cronistas espanhóis chegaram a chamar de diabo até Pachacamac, o deus que dá vida ao mundo."
+     ],
+     "afirma": [
+      "f7",
+      "f8"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ee-diabo-jo",
+      "c-v4-g18ee-diabo-corao",
+      "c-v4-g11ea-exu-diabo-e-mascaras",
+      "c-v4-g13ec-jurupari-diabo",
+      "c-v4-g18ee-diabo-oruro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b11",
+     "texto": [
+      "Difusão: o diabo viajou com os livros e com as missões. Do satã de Jó ao Satanás do Apocalipse e ao Satã do Corão, a palavra passou de um livro ao outro. Depois, os missionários a levaram para a terra iorubá e para os Andes.",
+      "A objeção: a difusão explica a palavra, não a coisa. Edju e o çupay de 1560 não eram o mal, e só viraram diabo porque quem chegou os chamou assim."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4",
+      "f5",
+      "f7",
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "texto": [
+      "Herança comum: judeus, cristãos e muçulmanos herdaram a mesma figura e a contaram cada um do seu jeito. Para alguns estudiosos, a herança vem de mais longe, dos dois espíritos dos persas.",
+      "A objeção: a influência persa é só possível, diz a própria enciclopédia judaica. E a herança não explica Mara, que nasceu na Índia, longe dessa família."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "texto": [
+      "A mente: os pesquisadores da ciência cognitiva da religião falam num detector de agentes. Tendemos a ver alguém por trás de um barulho no escuro, mesmo quando não há ninguém. Por essa ideia, seria natural ver alguém também por trás da desgraça.",
+      "A objeção: o detector explica por que vemos alguém, não por que vemos sempre o mesmo inimigo. E a ideia ainda recebe críticas."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b14",
+     "texto": [
+      "A mesma pergunta: de onde vem o mal, se Deus é bom? Jó responde com um acusador que só age com permissão; o hino persa, com um espírito mau que escolheu o mal desde o começo. São respostas diferentes à mesma pergunta.",
+      "A objeção: chamar as duas de diabo é escolha de quem compara. Nos textos, uma é um funcionário do tribunal de Deus, e a outra, um gêmeo rival."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b15",
+     "texto": [
+      "Diabo é uma palavra cristã. Pôr debaixo dela o satã de Jó, o espírito mau dos persas, Iblis e Mara apaga o que cada tradição diz. O satã de Jó faz parte do conselho de Deus; os exércitos de Mara são o desejo e o medo; Iblis recusa por orgulho.",
+      "E a palavra serviu de arma. Edju, o çupay e Pachacamac viraram diabo na boca de quem chegou de fora. No Brasil de hoje, segundo Reginaldo Prandi, pastores neopentecostais ensinam a ver o diabo nos exus e pombagiras dos terreiros. Quem pratica conta outra coisa."
+     ],
+     "afirma": [
+      "f1",
+      "f6",
+      "f5",
+      "f7",
+      "f8",
+      "f9",
+      "f11"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No livro de Jó, num dia em que os filhos de Deus vêm se apresentar diante do Senhor, o satã vem junto. Diz que andava rodeando a terra. Deus elogia Jó, e o satã responde: será que Jó teme a Deus por nada? Tire o que ele tem, e ele vai amaldiçoar o Senhor na cara. Deus responde: tudo o que ele tem está no teu poder; só não ponha a mão nele. E o satã sai da presença do Senhor.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Jó 1:6 a 12, na versão inglesa King James",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "leitura",
+   "texto": "A Jewish Encyclopedia explica que satan, na Bíblia hebraica, quer dizer adversário: o inimigo na guerra, o acusador no tribunal. No prólogo de Jó, o satã é o membro do conselho celeste que vigia os homens e os acusa, mas não age sem a permissão de Deus e não é um adversário de Deus. No livro das Crônicas, do século 3 a.C., ele já age por conta própria, e é possível que o autor tenha sido influenciado pelo zoroastrismo. Mais tarde, no livro da Sabedoria, ele é o autor de todo mal, que trouxe a morte ao mundo.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "The Jewish Encyclopedia, verbete Satan (1905)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Num hino dos Gathas, o Yasna 30, Zaratustra chama a multidão para escolher, cada um por si. Houve no começo dois espíritos, um par de gêmeos: um melhor e um pior, em pensamento, palavra e ação. Quando se encontraram, fizeram a vida e a falta de vida. O mau escolheu o mal; o espírito generoso escolheu a ordem justa. Os falsos deuses, os daevas, escolheram errado, porque o Pior Pensamento se aproximou deles enquanto deliberavam. O tradutor nota que o nome Angra Mainyu, o espírito mau dos textos posteriores, não aparece neste hino.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Yasna 30, versos 2 a 6, na tradução inglesa de L. H. Mills (1887)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No Apocalipse de João, há uma guerra no céu: Miguel e os seus anjos lutam contra o dragão, e o dragão perde. O grande dragão é jogado na terra, com os seus anjos: é a antiga serpente, chamada Diabo e Satanás, que engana o mundo inteiro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apocalipse 12:7 a 9, na versão inglesa King James",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No Corão, Deus manda os anjos se prostrarem diante de Adão, e todos se prostram, menos Iblis. Perguntado por quê, Iblis diz: sou melhor do que ele; tu me fizeste de fogo e a ele de barro. Expulso, pede um prazo até o dia em que os mortos se levantam, e recebe. Promete então ficar à espreita no caminho reto, para desviar os homens pela frente, por trás, pela direita e pela esquerda. Logo depois, quem sussurra a Adão e à mulher dele no jardim é chamado Satã. Noutra sura, o Corão diz que Iblis era dos jinn.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Corão, sura 7, versos 11 a 22, e sura 18, na tradução inglesa de Marmaduke Pickthall (1930)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "No Sutta Nipata, o Buda conta que, quando meditava perto do rio Neranjara, veio Mara, também chamado Namuci, com palavras de pena: você está magro e feio, a morte está perto; viver é melhor. O Buda responde dando nome aos exércitos de Mara: o desejo é o primeiro, o descontentamento o segundo, a fome e a sede o terceiro, a cobiça o quarto, a preguiça o quinto, o medo o sexto, a dúvida o sétimo, a hipocrisia o oitavo, e ainda o ganho, a fama e quem se exalta e despreza os outros. Vendo Mara no seu elefante, diz que vai esmagar esse exército com o entendimento, como uma pedra quebra um pote de barro cru.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Padhanasutta, Sutta Nipata 3.2, na tradução inglesa de V. Fausbøll (1881)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "tradicao",
+   "texto": "Frobenius conta que, onde o missionário pisou na terra iorubá, o povo passou a falar do diabo Edju, como os missionários ensinavam. Mas nas casas, conversando com calma, diziam outra coisa: Edju pregou muitas peças, fez povos parentes irem à guerra, empenhou a lua e levou o sol, fez os deuses brigarem entre si. Mas Edju não é mau. Trouxe o melhor que existe, deu aos homens o oráculo de Ifá, trouxe o sol. Sem Edju, os campos seriam estéreis.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "iorubás ouvidos por Leo Frobenius, The Voice of Africa (1913)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "tradicao",
+   "texto": "Garcilaso de la Vega, filho de uma princesa inca e de um capitão espanhol, escreveu em 1609 que os incas não tinham outro nome para o diabo além de Supay, e que, ao dizê-lo, cuspiam no chão em sinal de maldição. Chamavam o lugar para onde iam os maus de supaypa huasin, a casa do Supay. E conta que cronistas espanhóis, sem saber o sentido da palavra, aplicaram ao diabo o nome de Pachacamac, que os índios davam ao Altíssimo que dá vida ao universo.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os incas segundo Garcilaso de la Vega, Comentários Reais (1609), na tradução inglesa de Clements R. Markham (1869)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "O primeiro dicionário de quéchua, do frade dominicano Domingo de Santo Tomás, de 1560, traduz çupay por anjo bom ou mau, e por demônio ou duende de casa; alliçupay é o anjo bom. No mesmo dicionário, o inferno, lugar dos condenados, é çupaypa huacin, a casa do çupay.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "O texto digitalizado do dicionário de 1560 tem muitos erros de leitura; os verbetes foram lidos na cópia do Internet Archive e a grafia foi acertada pelo contexto.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Na Diablada, a dança do Carnaval de Oruro, na Bolívia, os dançarinos usam máscaras e roupas de diabo. O cortejo traz Lúcifer, Satanás, as China Supay, que são diabas, e os sete pecados capitais, e é guiado por São Miguel, que no fim vence o diabo. Em 2001, a UNESCO proclamou o Carnaval de Oruro obra-prima do patrimônio oral e imaterial da humanidade. O texto da proclamação diz que os espanhóis proibiram os ritos dos urus no século 17, que eles continuaram por trás da liturgia cristã, e que a antiga dança ao deus uru Tiw virou a dança principal do carnaval.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita o texto da UNESCO de 2001; a página da UNESCO pediu verificação de robô e não foi aberta, e os livros sobre a dança não foram lidos.",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "Para o sociólogo Reginaldo Prandi, os exus e as pombagiras da umbanda foram identificados erroneamente como figuras do diabo, e isso era tudo de que um certo pentecostalismo precisava: o diabo estava ali, à mão, nos terreiros rivais. O neopentecostalismo ensina os fiéis a ver o diabo nos transes dos terreiros, e pastores da Igreja Universal do Reino de Deus fazem exorcismos, mostrados na televisão, em quem deixou a umbanda e o candomblé. Para ele, o ataque às religiões afro-brasileiras faz parte da identidade dessa igreja.",
+   "fonte": "s10",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Reginaldo Prandi, O Brasil com axé (2004)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "leitura",
+   "texto": "A ciência cognitiva da religião fala numa capacidade de detectar agentes: tendemos a ver intenção e alguém por trás das coisas, rostos nas nuvens. Isso ajudou nossos antepassados a fugir de predadores. Alguns pesquisadores, como Justin Barrett e Pascal Boyer, propõem um detector de agentes hipersensível, que lê sons e movimentos ambíguos como sinal de alguém, mesmo quando não há ninguém. A ideia recebe críticas, lembra a enciclopédia.",
+   "fonte": "s11",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Justin Barrett (2004) e Pascal Boyer (2001), segundo Jason Marsh na Stanford Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-diabo-e-mascaras-c1",
+   "tipo": "pergunta",
+   "frente": "No livro de Jó, o satã age por conta própria?",
+   "verso": "Não. Ele é do conselho de Deus e só toca no que Jó tem com a permissão de Deus. Em hebraico, satan quer dizer adversário, o acusador.",
+   "img": "i-v4-diabo-e-mascaras-blake-jo"
+  },
+  {
+   "id": "v-diabo-e-mascaras-c2",
+   "tipo": "pergunta",
+   "frente": "No Corão, por que Iblis não se prostra diante de Adão?",
+   "verso": "Porque se acha melhor: foi feito de fogo, e Adão, de barro."
+  },
+  {
+   "id": "v-diabo-e-mascaras-c3",
+   "tipo": "pergunta",
+   "frente": "No Sutta Nipata, que nomes o Buda dá aos exércitos de Mara?",
+   "verso": "O desejo, o descontentamento, a fome e a sede, a cobiça, a preguiça, o medo, a dúvida, a hipocrisia, o ganho e a fama.",
+   "img": "i-v4-diabo-e-mascaras-mara-elefante"
+  },
+  {
+   "id": "v-diabo-e-mascaras-c4",
+   "tipo": "pergunta",
+   "frente": "Segundo Frobenius, o que os iorubás diziam de Edju em casa, longe dos missionários?",
+   "verso": "Que Edju pregou muitas peças, mas não é mau: deu aos homens o oráculo de Ifá, e sem ele os campos seriam estéreis."
+  },
+  {
+   "id": "v-diabo-e-mascaras-c5",
+   "tipo": "pergunta",
+   "frente": "Como o dicionário de quéchua de 1560 traduz çupay?",
+   "verso": "Por anjo bom ou mau, e por demônio ou duende de casa. Alliçupay é o anjo bom."
+  },
+  {
+   "id": "v-diabo-e-mascaras-c6",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ee-diabo-jo"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "William Blake, Ilustrações do Livro de Jó (1826), no Metropolitan Museum",
+    "url": "https://www.metmuseum.org/art/collection/search/383457",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "As 21 gravuras em que Blake contou a história de Jó, com o satã saindo da presença do Senhor."
+  },
+  {
+   "site": {
+    "titulo": "The Meaning of the Glorious Koran, tradução de Pickthall (1930), no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.283503",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A sura 7, com Iblis, Adão e o jardim, numa tradução feita por um muçulmano."
+  },
+  {
+   "site": {
+    "titulo": "The Sutta-Nipâta, tradução de Fausbøll (1881), no Internet Archive",
+    "url": "https://archive.org/details/mlbd.dhammapadasuttni0000fmax",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O Padhanasutta: Mara tenta o Buda, e o Buda dá nome aos exércitos dele."
+  },
+  {
+   "site": {
+    "titulo": "Leo Frobenius, The Voice of Africa (1913), volume 1, no Internet Archive",
+    "url": "https://archive.org/details/voiceofafricabei01frobuoft",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "As páginas sobre Ifá e Edju, com a fala dos iorubás contra a troca de Edju pelo diabo. Leia sabendo que Frobenius também olhava de fora."
+  },
+  {
+   "site": {
+    "titulo": "Reginaldo Prandi, O Brasil com axé (2004), no SciELO",
+    "url": "https://www.scielo.br/j/ea/a/tFh5DWhR8wWVWNsXL4Z9yxv/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Como a troca de exu por diabo continua no Brasil de hoje."
+  },
+  {
+   "filme": "f-v4-xamanismo-ex-paje",
+   "por_que": "Um documentário brasileiro sobre a evangelização indígena, pelo olhar de um pajé que deixou de ser pajé. Repare em como a igreja nomeia o que ele fazia."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um judeu, um cristão, um muçulmano, um zoroastriano e um budista praticantes, por alguém de terreiro nem por um quéchua ou aimará."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "A Bíblia, versão King James, Jó 1:6 a 12 e Apocalipse 12:7 a 9, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "The Jewish Encyclopedia, volume 11 (Nova York, Funk and Wagnalls, 1905), verbete Satan, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/jewishencycloped11sing",
+   "ano": 1905,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "The Zend-Avesta, parte 3, tradução de L. H. Mills, Sacred Books of the East 31 (Oxford, 1887), Yasna 30, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.495279",
+   "autor": "L. H. Mills",
+   "ano": 1887,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "The Meaning of the Glorious Koran, tradução de Marmaduke Pickthall (Londres, Knopf, 1930), sura 7, versos 11 a 22, e sura 18, no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/in.ernet.dli.2015.283503",
+   "autor": "Marmaduke Pickthall",
+   "ano": 1930,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "The Sutta-Nipâta, tradução de V. Fausbøll, Sacred Books of the East 10, parte 2 (1881; reimpressão da Motilal Banarsidass), Padhanasutta, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/mlbd.dhammapadasuttni0000fmax",
+   "autor": "V. Fausbøll",
+   "ano": 1881,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "Leo Frobenius, The Voice of Africa, volume 1 (Londres, Hutchinson, 1913), capítulo sobre Ifá e Edju, páginas 228 e 229, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/voiceofafricabei01frobuoft",
+   "autor": "Leo Frobenius",
+   "ano": 1913,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "Garcilaso de la Vega, First Part of the Royal Commentaries of the Yncas, volume 1, tradução de Clements R. Markham (Londres, Hakluyt Society, 1869), livro 2, capítulos 2 e 7, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/firstpartofroyal01vega",
+   "autor": "Garcilaso de la Vega",
+   "ano": 1869,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Domingo de Santo Tomás, Lexicon, o Vocabulario de la lengua general del Peru (Valladolid, 1560), verbetes çupay, alliçupay, demonio e infierno, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lexiconovocabula00domi",
+   "autor": "Domingo de Santo Tomás",
+   "ano": 1560,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Diablada",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Diablada",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s10",
+   "titulo": "Reginaldo Prandi, O Brasil com axé: candomblé e umbanda no mercado religioso, Estudos Avançados 18 (52), 2004, no SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ea/a/tFh5DWhR8wWVWNsXL4Z9yxv/",
+   "autor": "Reginaldo Prandi",
+   "ano": 2004,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s11",
+   "titulo": "Jason Marsh, Evolutionary Approaches to Religion, Stanford Encyclopedia of Philosophy (2026), seção 1.1",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/religion-evolutionary/",
+   "autor": "Jason Marsh",
+   "ano": 2026,
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Convergência do G18, lote g18ee. Usa as conexões c-v4-g11ea-exu-diabo-e-mascaras (Crowther, 1852) e c-v4-g13ec-jurupari-diabo, de outros lotes, e a c-v4-g18ee-serpente-diabo, deste. Sem vozes conferidas. Nenhuma imagem do Profeta; o Corão é citado só pelo texto. A página da UNESCO sobre o Carnaval de Oruro pediu verificação de robô e não foi aberta; a Diablada ficou media, pela Wikipedia."
+}

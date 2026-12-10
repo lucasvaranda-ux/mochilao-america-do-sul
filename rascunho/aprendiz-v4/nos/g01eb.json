@@ -1,15 +1,11 @@
 {
  "v": 1,
  "lote": "g01eb",
- "sobre": "Lote g01eb do G1: Delfos (lugar, molde povo), Dioniso, Hermes e Afrodite (deuses, molde deus, fé refeita).",
+ "sobre": "Lote g01eb do G1: Delfos (lugar, molde povo), Dioniso, Hermes e Afrodite (deuses, molde deus, fé refeita). Conferido em 09/12/2026 por um segundo agente, que reabriu as fontes.",
  "pedidos": [
   {
-   "tipo": "outro",
-   "texto": "O nome do lote, g01eb, veio da orquestração, mas scripts/aprendiz-verbete.mjs e scripts/aprendiz-v4-junta.mjs só aceitam uma letra depois do número (LOTE = /^g(\\d{2})[a-z]?(-[a-z0-9]+)*$/). Com o nome assim, o conferidor dá 42 erros, todos de nome de lote, e a junta pularia o lote. Com [a-z]{0,2} no lugar de [a-z]?, nas duas regras, o lote passa com zero erros e zero avisos no modo estrito. O mesmo vale para os outros lotes de duas letras (g03eb já está no rascunho)."
-  },
-  {
    "tipo": "host",
-   "texto": "Hosts que fizeram falta e não abriram (proxy ou bloqueio do próprio site): www.cambridge.org (o livro de Stephanie Budin sobre a prostituição sagrada), odysseus.culture.gr e whc.unesco.org (Delfos hoje, na voz do Estado grego e da UNESCO), pubs.geoscienceworld.org e pubmed.ncbi.nlm.nih.gov, que pede verificação de robô (os artigos de De Boer, Hale e Spiller), www.britannica.com (403 do site), www.metmuseum.org (as páginas dos objetos; a API abriu), revistas.usp.br e repositorio.ufu.br (as Bacantes do Teatro Oficina), sites.utexas.edu, revistas.usal.es e riuma.uma.es (Dioniso nas tabuinhas micênicas: Palaima e Melena). Com eles, cinco afirmações media poderiam subir para alta."
+   "texto": "Hosts que fizeram falta e não abriram nesta pesquisa nem na conferência de 09/12/2026 (proxy ou bloqueio do próprio site): www.cambridge.org (o livro de Stephanie Budin sobre a prostituição sagrada), odysseus.culture.gr e whc.unesco.org (Delfos hoje, na voz do Estado grego e da UNESCO), pubs.geoscienceworld.org, pubmed.ncbi.nlm.nih.gov e europepmc.org (os artigos sobre o etileno; só o resumo de Foster e Lehoux abriu, pela API da Europe PMC em www.ebi.ac.uk), www.britannica.com e www.worldhistory.org (Afrodite e as deusas do Oriente), sites.utexas.edu e damos.hf.uio.no (Dioniso e Hermes nas tabuinhas micênicas), www.uffizi.it (O nascimento de Vênus), www.ysee.gr (uma voz de dentro do helenismo de hoje) e revistas.usp.br (As Bacantes do Teatro Oficina). Com eles, várias afirmações media poderiam subir para alta."
   }
  ],
  "nos": [
@@ -38,17 +34,17 @@
     {
      "titulo": "Estrabão, Geografia, livro 9, capítulo 3, seção 5, no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=9:chapter=3:section=5",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Pausânias, Descrição da Grécia, livro 10, capítulo 24, seção 1, tradução de W. H. S. Jones (1918), no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=10:chapter=24:section=1",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Delphi",
      "url": "https://en.wikipedia.org/wiki/Delphi",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -79,17 +75,17 @@
     {
      "titulo": "Hesíodo, Teogonia, versos 938 a 962, tradução de H. G. Evelyn-White (1914), no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=938",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Eurípides, As Bacantes, tradução de T. A. Buckley (1850), no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0092:card=1",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Dionysus",
      "url": "https://en.wikipedia.org/wiki/Dionysus",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -120,12 +116,12 @@
     {
      "titulo": "Hino homérico 4, a Hermes, tradução de H. G. Evelyn-White (1914), no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=4",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Hermes",
      "url": "https://en.wikipedia.org/wiki/Hermes",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",
@@ -156,12 +152,12 @@
     {
      "titulo": "Hesíodo, Teogonia, versos 173 a 206, tradução de H. G. Evelyn-White (1914), no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=173",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     },
     {
      "titulo": "Homero, Odisseia, canto 8, versos 343 a 366, tradução de A. T. Murray, no Perseus",
      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8:card=343",
-     "visto_em": "2026-12-08"
+     "visto_em": "2026-12-09"
     }
    ],
    "certeza": "media",

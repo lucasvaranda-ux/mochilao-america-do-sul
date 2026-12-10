@@ -25,14 +25,14 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Jesus de Nazaré foi um judeu da Galileia que falava aramaico. Foi batizado por João no rio Jordão, anunciou que o Reino de Deus estava perto e morreu crucificado por ordem de Pôncio Pilatos, o governador romano da Judeia, em 30 ou em 33.",
+      "Jesus de Nazaré foi um judeu da Galileia que falava aramaico. Foi batizado por João no rio Jordão e anunciou que o Reino de Deus estava perto. Morreu crucificado em 30 ou em 33, por ordem de Pôncio Pilatos, o governador romano da Judeia.",
       "Os historiadores discordam em muita coisa sobre ele, mas quase todos aceitam o batismo e a cruz. Os seguidores contaram que ele ressuscitou ao terceiro dia e o chamaram Cristo."
      ],
      "afirma": [
       "f1",
       "f2",
       "f3",
-      "f5"
+      "f4"
      ]
     }
    ]
@@ -54,7 +54,6 @@
      ],
      "afirma": [
       "f4",
-      "f5",
       "f6",
       "f1",
       "f2",
@@ -78,7 +77,7 @@
         "ano": 28,
         "data": "15º ano de Tibério",
         "titulo": "João batiza no Jordão",
-        "afirma": "f5"
+        "afirma": "f4"
        },
        {
         "ano": 29,
@@ -155,10 +154,10 @@
      "titulo": "João, o que batizava",
      "texto": [
       "O primeiro nome da história é João, o que batizava no Jordão. Os evangelhos contam que Jesus foi até ele.",
-      "Josefo, um historiador judeu, também fala de João: um homem bom, que mandava praticar a justiça e a piedade e vir ao batismo. Herodes, o tetrarca, teve medo da influência dele sobre o povo, prendeu-o na fortaleza de Maqueronte e o matou."
+      "Josefo, um historiador judeu, também fala de João: um homem bom, que mandava praticar a justiça e a piedade e vir ao batismo. Herodes, o tetrarca da Galileia, teve medo da influência dele sobre o povo, prendeu-o na fortaleza de Maqueronte e o matou."
      ],
      "afirma": [
-      "f5",
+      "f4",
       "f7"
      ]
     },
@@ -194,10 +193,22 @@
      "id": "b7",
      "titulo": "O que Paulo recebeu",
      "texto": [
-      "Numa carta aos coríntios, Paulo diz que passa adiante o que também recebeu: Cristo morreu, foi sepultado, ressuscitou ao terceiro dia e apareceu a Cefas, aos doze, a mais de quinhentos irmãos de uma vez, a Tiago e, por último, ao próprio Paulo."
+      "Numa carta aos coríntios, Paulo diz que passa adiante o que também recebeu. Cristo morreu, foi sepultado e ressuscitou ao terceiro dia. Apareceu a Cefas, aos doze, a mais de quinhentos irmãos de uma vez, a Tiago e, por último, ao próprio Paulo."
      ],
      "afirma": [
       "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O credo de Niceia",
+     "texto": [
+      "Quase três séculos depois da cruz, em 325, bispos reunidos em Niceia escreveram em poucas linhas o que a igreja passava a professar sobre Jesus.",
+      "Ele é o Filho de Deus, Deus de Deus, Luz de Luz, gerado, não feito, da mesma substância do Pai. Por nós, se fez homem, sofreu, ressuscitou ao terceiro dia, subiu aos céus e virá de novo para julgar os vivos e os mortos."
+     ],
+     "afirma": [
+      "f13"
      ]
     },
     {
@@ -280,7 +291,7 @@
    "certeza": "media",
    "ressalva": "Vem da Wikipedia em inglês; os estudos que ela resume não foram abertos nesta pesquisa.",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f2",
@@ -290,7 +301,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f3",
@@ -300,37 +311,27 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "Paulo, Primeira Carta aos Coríntios 15:3 a 8, na versão inglesa King James",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f4",
    "tipo": "tradicao",
-   "texto": "Mateus conta que Jesus nasceu em Belém da Judeia, nos dias do rei Herodes, e que magos do Oriente vieram adorá-lo. Lucas conta que José e Maria saíram de Nazaré, na Galileia, para Belém, por causa de um recenseamento mandado por César Augusto, e que o menino foi deitado numa manjedoura. Em Marcos, quando ele volta à sua terra, os de lá o chamam de carpinteiro, filho de Maria, irmão de Tiago, José, Judas e Simão, e lembram que as irmãs dele também moram ali.",
+   "texto": "Mateus conta que Jesus nasceu em Belém da Judeia, nos dias do rei Herodes, e que magos do Oriente vieram adorá-lo. Lucas conta que José e Maria saíram de Nazaré, na Galileia, para Belém, por causa de um recenseamento mandado por César Augusto, e que o menino foi deitado numa manjedoura. Marcos conta que Jesus veio de Nazaré da Galileia e foi batizado por João no rio Jordão. Lucas põe o começo da pregação de João no décimo quinto ano do imperador Tibério, quando Pôncio Pilatos governava a Judeia, Herodes era o tetrarca, o governante, da Galileia, e Anás e Caifás eram os sumos sacerdotes; e diz que Jesus tinha uns trinta anos quando começou. Em Marcos, quando ele volta à sua terra, os de lá o chamam de carpinteiro, filho de Maria, irmão de Tiago, José, Judas e Simão, e lembram que as irmãs dele também moram ali.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "Mateus 2:1 e 2, Lucas 2:1 a 7 e Marcos 6:3, na versão King James",
-   "conferido_em": "2026-12-08"
-  },
-  {
-   "id": "f5",
-   "tipo": "tradicao",
-   "texto": "Marcos conta que Jesus veio de Nazaré da Galileia e foi batizado por João no rio Jordão. Lucas põe o começo da pregação de João no décimo quinto ano do imperador Tibério, quando Pôncio Pilatos governava a Judeia e Anás e Caifás eram os sumos sacerdotes, e diz que Jesus tinha uns trinta anos quando começou.",
-   "fonte": "s1",
-   "certeza": "alta",
-   "ressalva": "",
-   "de_quem": "Marcos 1:9, Lucas 3:1 a 3 e 3:23, na versão King James",
-   "conferido_em": "2026-12-08"
+   "de_quem": "Mateus 2:1 e 2, Lucas 2:1 a 7, 3:1 a 3 e 3:23, e Marcos 1:9 e 6:3, na versão King James",
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f6",
    "tipo": "tradicao",
-   "texto": "Nos evangelhos, depois que João é preso, Jesus vai para a Galileia e anuncia: o tempo se cumpriu, e o Reino de Deus está perto; arrependei-vos e crede no evangelho. Ensina na sinagoga de Cafarnaum. Compara o Reino a um grão de mostarda, a menor das sementes, que cresce até as aves pousarem à sua sombra. Chama de felizes os pobres de espírito, os que choram, os mansos, os misericordiosos e os que promovem a paz. Ele anda por cidades e aldeias, e os doze vão com ele, e também mulheres que ele tinha curado, como Maria Madalena, Joana, mulher de Cuza, administrador de Herodes, e Susana, que o sustentavam com os seus bens. Por fim, numa Páscoa em Jerusalém, o conselho o entrega a Pilatos, que o manda crucificar; na cruz escrevem a acusação: o rei dos judeus.",
+   "texto": "Nos evangelhos, depois que João é preso, Jesus vai para a Galileia e anuncia: o tempo se cumpriu, e o Reino de Deus está perto; arrependei-vos e crede no evangelho. Ensina na sinagoga de Cafarnaum. Compara o Reino a um grão de mostarda, a menor das sementes, que cresce até as aves pousarem à sua sombra. Chama de felizes os pobres de espírito, os que choram, os mansos, os misericordiosos e os que promovem a paz. Ele anda por cidades e aldeias, e os doze vão com ele, e também mulheres que tinham sido curadas, como Maria Madalena, Joana, mulher de Cuza, administrador de Herodes, e Susana, que o sustentavam com os seus bens. Por fim, numa Páscoa em Jerusalém, o conselho o entrega a Pilatos, que o manda crucificar; na cruz escrevem a acusação: o rei dos judeus.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "Marcos 1:14 a 21, 4:30 a 32, 14:12 e 15:1 a 26, Mateus 5:1 a 9 e Lucas 8:1 a 3, na versão King James",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f7",
@@ -340,7 +341,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f8",
@@ -350,7 +351,7 @@
    "certeza": "media",
    "ressalva": "Josefo não dá o ano; o ano 62, que o texto usa, é a data que os manuais tiram da morte de Festo e não foi conferida numa fonte.",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f9",
@@ -360,7 +361,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f10",
@@ -370,7 +371,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "Joseph Klausner, Jesus of Nazareth (1925), página 368 da tradução inglesa de Herbert Danby",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f11",
@@ -392,7 +393,7 @@
      "fonte": "s8"
     }
    ],
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f12",
@@ -414,7 +415,17 @@
      "fonte": "s7"
     }
    ],
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f13",
+   "tipo": "tradicao",
+   "texto": "Em 325, no Concílio de Niceia, na Bitínia, os bispos escreveram um credo. Creem em um só Senhor, Jesus Cristo, o Filho de Deus, unigênito do Pai, da substância do Pai, Deus de Deus, Luz de Luz, Deus verdadeiro de Deus verdadeiro, gerado, não feito, da mesma substância do Pai. Por nós e pela nossa salvação ele desceu, encarnou e se fez homem; sofreu, ao terceiro dia ressuscitou, subiu aos céus e virá de novo para julgar os vivos e os mortos.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Credo do Concílio de Niceia (325), na tradução inglesa de The Seven Ecumenical Councils, editado por Henry R. Percival (Nicene and Post-Nicene Fathers, 2ª série, volume 14)",
+   "conferido_em": "2026-12-09"
   }
  ],
  "cartoes": [
@@ -465,7 +476,7 @@
    "site": {
     "titulo": "Tácito, Anais, livro 15, capítulo 44, em inglês, no Perseus",
     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=15:chapter=44",
-    "visto_em": "2026-12-08"
+    "visto_em": "2026-12-09"
    },
    "por_que": "O trecho romano mais famoso sobre Cristo e os cristãos de Roma."
   },
@@ -473,7 +484,7 @@
    "site": {
     "titulo": "Flávio Josefo, Antiguidades judaicas, em inglês, no Project Gutenberg",
     "url": "https://www.gutenberg.org/ebooks/2848",
-    "visto_em": "2026-12-08"
+    "visto_em": "2026-12-09"
    },
    "por_que": "Os livros 18 e 20: João Batista, o Testemunho de Josefo e a morte de Tiago."
   },
@@ -481,7 +492,7 @@
    "site": {
     "titulo": "Joseph Klausner, Jesus of Nazareth (1925), em inglês, no Internet Archive",
     "url": "https://archive.org/details/jesusofnazarethh0000klau",
-    "visto_em": "2026-12-08"
+    "visto_em": "2026-12-09"
    },
    "por_que": "Um historiador judeu lê Jesus como um judeu do seu tempo."
   },
@@ -489,7 +500,7 @@
    "site": {
     "titulo": "Albert Schweitzer, The Quest of the Historical Jesus, em inglês, no Internet Archive",
     "url": "https://archive.org/details/in.ernet.dli.2015.114136",
-    "visto_em": "2026-12-08"
+    "visto_em": "2026-12-09"
    },
    "por_que": "A história das vidas de Jesus escritas por estudiosos, de Reimarus a Wrede."
   }
@@ -500,7 +511,7 @@
  ],
  "revisao_externa": {
   "pendente": true,
-  "texto": "Ainda não lida por um historiador do judaísmo antigo nem por um teólogo cristão."
+  "texto": "Ainda não lida por um historiador do judaísmo antigo, por um teólogo cristão nem por um estudioso muçulmano."
  },
  "fontes": [
   {
@@ -508,7 +519,7 @@
    "titulo": "Bíblia, versão inglesa King James (1611), no Project Gutenberg: Mateus, Marcos, Lucas e a Primeira Carta aos Coríntios",
    "tipo": "primaria",
    "url": "https://www.gutenberg.org/ebooks/10",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s2",
@@ -516,7 +527,7 @@
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=15:chapter=44",
    "autor": "Tácito",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s3",
@@ -524,14 +535,14 @@
    "tipo": "primaria",
    "url": "https://www.gutenberg.org/ebooks/2848",
    "autor": "Flávio Josefo",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s4",
    "titulo": "O Corão, tradução inglesa de J. M. Rodwell (1861), no Project Gutenberg: suras 4 e 19",
    "tipo": "primaria",
    "url": "https://www.gutenberg.org/ebooks/2800",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s5",
@@ -540,7 +551,7 @@
    "url": "https://archive.org/details/jesusofnazarethh0000klau",
    "autor": "Joseph Klausner",
    "ano": 1925,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s6",
@@ -549,22 +560,31 @@
    "url": "https://archive.org/details/in.ernet.dli.2015.114136",
    "autor": "Albert Schweitzer",
    "ano": 1906,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s7",
    "titulo": "Wikipedia em inglês, verbete Historical Jesus",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Historical_Jesus",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s8",
    "titulo": "Wikipedia em inglês, verbete Josephus on Jesus",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Josephus_on_Jesus",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "The Seven Ecumenical Councils, editado por Henry R. Percival (Nicene and Post-Nicene Fathers, 2ª série, volume 14, edição de 1916): o Credo de Niceia, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/selectlibraryofn14scha",
+   "autor": "Concílio de Niceia",
+   "ano": 325,
+   "visto_em": "2026-12-09"
   }
  ],
- "sobre": "Lote g06ea, 08/12/2026. Fontes abertas: a Bíblia King James e Josefo no Project Gutenberg, Tácito no Perseus, Klausner e Schweitzer no Internet Archive, a Wikipedia em inglês. Britannica e os cursos de Yale (oyc.yale.edu) não abriram nesta sessão. Sem vozes: nenhum vídeo conferido."
+ "sobre": "Lote g06ea, 08/12/2026. Fontes abertas: a Bíblia King James e Josefo no Project Gutenberg, Tácito no Perseus, Klausner e Schweitzer no Internet Archive, a Wikipedia em inglês. Britannica e os cursos de Yale (oyc.yale.edu) não abriram nesta sessão. Sem vozes: nenhum vídeo conferido. Conferência de 09/12/2026: versículos, Tácito, Josefo, o Corão, Klausner e Schweitzer reabertos. A antiga f5 (o batismo e a data de Lucas 3) foi juntada à f4, e entrou a f13, o Credo de Niceia, para que o que as igrejas creem fique lado a lado com o que os historiadores dizem. f6 dizia que Jesus tinha curado as mulheres; Lucas 8:2 diz só que tinham sido curadas."
 }

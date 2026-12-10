@@ -1,0 +1,584 @@
+{
+ "v": 1,
+ "no": "plantas-que-ensinam",
+ "lote": "g18ee",
+ "molde": "convergencia",
+ "tamanho": "completo",
+ "nomes": [
+  "Plantas mestras",
+  "Plantas professoras",
+  "Plantas de poder",
+  "Enteógenos",
+  "Soma",
+  "Haoma",
+  "Peiote",
+  "Ayahuasca",
+  "Plant teachers",
+  "Hikuli"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em muitos lugares, certas plantas não são só remédio ou comida. Quem as toma diz que elas mostram, curam e ensinam. Os hinos da Índia louvam o Soma, que leva à luz. O Haoma aparece a Zaratustra em pessoa. Na Amazônia peruana, curandeiros contam que o espírito da planta lhes disse: você pode ser curandeiro.",
+      "Esta página pergunta: o que cada povo conta dessas plantas? São as mesmas? E será que todo povo que as usa diz que elas ensinam?"
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "O que cada povo diz da planta ou da bebida sagrada, e o que ela dá a quem a toma?",
+      "linhas": [
+       {
+        "povo": "Índia védica",
+        "no": "vedas",
+        "afirma": "f1",
+        "parecido": "quem bebe chega à luz e aos deuses",
+        "diferente": "o Soma é bebido nos sacrifícios e é ele mesmo um deus",
+        "contato": "provado",
+        "conexao": "c-v4-g18ee-plantas-haoma"
+       },
+       {
+        "povo": "Persas",
+        "no": "zoroastrismo",
+        "afirma": "f2",
+        "parecido": "a planta fala e ensina o seu preparo",
+        "diferente": "Haoma aparece como um homem belo que afasta a morte",
+        "contato": "provado",
+        "conexao": "c-v4-g18ee-plantas-haoma"
+       },
+       {
+        "povo": "Gregos (Elêusis)",
+        "no": "eleusis",
+        "afirma": "f3",
+        "parecido": "uma bebida de rito, dada por uma deusa",
+        "diferente": "o hino só fala de cevada, água e menta",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g18ee-plantas-eleusis"
+       },
+       {
+        "povo": "Nahuas e chichimecas",
+        "no": "fe-mesoamericana",
+        "afirma": "f4",
+        "parecido": "quem come vê visões",
+        "diferente": "o peiote dá coragem na guerra e guarda do perigo",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Wixárika (huicholes)",
+        "no": "wixarika",
+        "afirma": "f5",
+        "parecido": "buscar a planta é um caminho sagrado",
+        "diferente": "o peiote apareceu primeiro como um cervo",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Curandeiros da Amazônia peruana",
+        "no": "xamanismo-amazonico",
+        "afirma": "f6",
+        "parecido": "a planta ensina quem a toma",
+        "diferente": "o ensino vem na dieta, com retiro e sonhos",
+        "contato": "provado",
+        "conexao": "c-v4-g18ee-plantas-santo-daime"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com seis linhas, uma por povo: Índia védica, com o Soma; persas, com o Haoma; gregos, com a bebida de Deméter em Elêusis; nahuas e chichimecas, com o peiote e os cogumelos; wixárika, com o hikuli, o peiote que apareceu como cervo; e curandeiros da Amazônia peruana, com as plantas que ensinam na dieta. Cada linha diz o que é parecido, o que é diferente e se houve contato: provado entre o Soma e o Haoma, e entre a Amazônia e as igrejas da ayahuasca; nos outros casos, não se sabe."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Índia: bebemos o Soma",
+     "texto": [
+      "Num hino do Rigveda, quem bebeu o Soma canta: bebemos o Soma e ficamos imortais; chegamos à luz, achamos os deuses. Que mal pode nos fazer o inimigo?",
+      "O hino pede que o Soma seja doce no coração, como um pai para o filho, e que as gotas bebidas protejam da doença."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Persas: Haoma em pessoa",
+     "texto": [
+      "De manhã, enquanto Zaratustra cuida do fogo e canta, Haoma aparece para ele. Zaratustra pergunta: quem és tu, o mais belo que já vi?",
+      "Ele responde: sou Haoma, o santo, o que afasta a morte. Reza para mim, prepara-me para o gosto."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Gregos: a bebida de Deméter",
+     "texto": [
+      "No Hino a Deméter, a deusa chega a Elêusis de luto pela filha. Recusa o vinho tinto: não lhe é permitido.",
+      "Pede uma bebida de farinha de cevada, água e menta. A rainha a prepara, e Deméter a bebe para observar o rito."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-plantas-que-ensinam-relevo-eleusis"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Nahuas e chichimecas: as lágrimas que lavam",
+     "texto": [
+      "Os informantes de Sahagún contam que os chichimecas foram os primeiros a usar o peiotl e os cogumelos. Depois de bebê-los, dançavam e cantavam noite e dia. No dia seguinte choravam muito e diziam que lavavam os olhos e o rosto com as lágrimas.",
+      "Quem come o peiotl vê visões espantosas ou de riso. Ele tira o medo, a fome e a sede, e dizem que guarda de todo perigo."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Wixárika: o cervo que vira planta",
+     "texto": [
+      "Na busca do hikuli, o peiote, os huicholes que Lumholtz acompanhou davam um nó num cordão para cada falta e queimavam o cordão. Dali em diante eram deuses.",
+      "Na terra do hikuli, atiram flechas ao lado da planta, sem acertá-la, porque nos tempos antigos o hikuli apareceu como um cervo. O capitão aponta uma mesa alta e diz: lá está o cervo. Só ele o vê."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Amazônia: o espírito da planta",
+     "texto": [
+      "Na Amazônia peruana, curandeiros contam que aprenderam a curar durante a dieta: um tempo na floresta, tomando uma planta e quase nada de comida.",
+      "Um deles diz que o espírito da planta se mostra e fala: você pode ser curandeiro. Outro sonhava com o mestre e curava com ele nos sonhos. Essas plantas, diz, dão força e dão ensinamentos."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "Índia e Pérsia: o mesmo nome, de um passado comum. Para o tradutor do Avesta, Haoma é o mesmo nome e o mesmo deus que Soma, de antes de indianos e iranianos virarem dois povos.",
+      "Amazônia e Brasil: contato provado. A ayahuasca dos povos da floresta virou sacramento de duas igrejas brasileiras, a União do Vegetal e o Santo Daime.",
+      "Grécia, México e Amazônia: não se sabe. Não há prova de contato entre eles. O peiote já era colhido no Texas por volta de 3700 a.C., muito antes de qualquer viajante."
+     ],
+     "afirma": [
+      "f9",
+      "f7"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ee-plantas-haoma",
+      "c-v4-g18ee-plantas-santo-daime",
+      "c-v4-g18ee-plantas-eleusis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explicacoes",
+   "titulo": "As explicações",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "texto": [
+      "Difusão: dentro de uma região, a planta e o rito viajam. Soma e Haoma vêm de um mesmo passado; a ayahuasca saiu da Amazônia para as igrejas brasileiras e depois para o mundo.",
+      "A objeção: nada liga a Índia ao México ou à Amazônia. A difusão não explica as linhas que não se tocam."
+     ],
+     "afirma": [
+      "f9",
+      "f7",
+      "f11"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "texto": [
+      "Herança comum: R. Gordon Wasson foi mais longe. Propôs que o Soma era o cogumelo amanita e, com outros autores, que o kykeon de Elêusis tinha efeito alucinógeno.",
+      "A objeção: para Harry Falk, não há nada de visionário nos textos védicos e iranianos antigos, e o Soma talvez fosse a efedra, que desperta. E o Hino a Deméter só fala de cevada, água e menta."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "texto": [
+      "A mente: há consenso de que a psilocibina dos cogumelos, a mescalina do peiote e a DMT da ayahuasca agem num mesmo receptor da serotonina no cérebro, o 5-HT2A. A química seria a mesma por baixo de nomes diferentes.",
+      "A objeção: a química explica a mudança da percepção, não o que se aprende. Os curandeiros da Amazônia falam de um ensino que vem na dieta, nos sonhos e no corpo."
+     ],
+     "afirma": [
+      "f10",
+      "f7",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "texto": [
+      "O acaso: cada povo achou a planta que crescia perto. O cacto no norte do México, o cipó e as folhas na floresta, os cogumelos nos campos que Sahagún descreve.",
+      "A objeção: achar a planta não explica por que se diz que ela ensina. E o Soma, talvez a planta mais famosa da lista, pode nem ter sido de visão."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f7",
+      "f8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "texto": [
+      "Planta que ensina é uma expressão de um lugar: vem dos curandeiros mestiços da Amazônia peruana, o vegetalismo que Luis Eduardo Luna estudou. Pôr o Soma, o Haoma, a bebida de Deméter e o peiote debaixo dela apaga o que cada povo diz.",
+      "E a expressão viajou. Com a globalização, a ayahuasca correu o mundo, pelo turismo e por usos neoxamânicos. Nos Estados Unidos, a lei protege o peiote dos indígenas como sacramento de religiões tradicionais. Entre o que um povo guarda e o que o mundo compra, a mesma planta muda de sentido."
+     ],
+     "afirma": [
+      "f11",
+      "f8",
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Num hino do Rigveda ao Soma, quem bebeu canta: bebemos o Soma e ficamos imortais; chegamos à luz, achamos os deuses. Que mal pode nos fazer a maldade do inimigo? O hino pede que o Soma, no coração, seja doce como um pai para o filho, que alongue os dias da vida e que as gotas bebidas protejam da doença.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Rigveda 8.48, na tradução inglesa de Ralph T. H. Griffith",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "No Hom Yasht, o hino 9 do Yasna, Haoma vem a Zaratustra de manhã, enquanto ele cuida do fogo sagrado e canta os Gathas. Zaratustra pergunta: quem és tu, o mais belo que já vi? E ele responde: sou Haoma, o santo, o que afasta a morte. Reza para mim, prepara-me para o gosto. Depois conta quem foi o primeiro homem a prepará-lo para o mundo, e que bênção recebeu por isso.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Yasna 9, o Hom Yasht, na tradução inglesa de L. H. Mills (1887)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No Hino a Deméter, a deusa, de luto pela filha, senta em silêncio na casa do rei de Elêusis. Metaneira lhe oferece um copo de vinho doce, mas Deméter recusa: diz que não lhe é permitido beber vinho tinto. Manda misturar farinha de cevada e água com menta macia e lhe dar de beber. Metaneira prepara a bebida, e a deusa a recebe para observar o rito.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hino homérico a Deméter, a cena na casa de Celeu, na tradução inglesa de H. G. Evelyn-White (1914)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na obra de Sahagún, os informantes contam que os chichimecas foram os primeiros a descobrir e usar a raiz que chamam peiotl, e também os cogumelos nanacatl. Depois de bebê-los, juntavam-se numa planície e dançavam e cantavam de noite e de dia; no dia seguinte, choravam muito e diziam que se limpavam e lavavam os olhos e o rosto com as lágrimas. Quem come o peiotl vê visões espantosas ou de riso; ele dá ânimo para lutar, tira o medo, a fome e a sede, e dizem que guarda de todo perigo. Dos cogumelos teonanácatl, diz o texto, quem os come vê visões.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "informantes nahuas de Bernardino de Sahagún, Historia general (século 16), na edição de Bustamante (1829)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Carl Lumholtz viajou com os huicholes nos anos 1890 e contou a busca do hikuli, o peiote. No caminho, os que vão buscá-lo lembram as suas faltas e dão um nó num cordão para cada uma; o cordão é queimado. Dali em diante, os que buscam o hikuli são deuses, e os quatro capitães jejuam. Na terra do hikuli, atiram flechas ao lado das plantas, sem acertá-las, porque nos tempos antigos o hikuli apareceu pela primeira vez como um cervo. O capitão aponta uma mesa alta, o primeiro altar, e diz: lá está o cervo. Só ele o vê.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "huicholes (wixárika) da Sierra Madre, segundo Carl Lumholtz, Unknown Mexico (1902)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Curandeiros da Amazônia peruana entrevistados em 2021 contam que muitos aprenderam a curar durante a dieta, um tempo de retiro na floresta tomando uma planta e quase nada de comida. Um deles diz: enquanto a pessoa se trata de uma doença, o espírito da planta se mostra e lhe diz: você pode ser curandeiro, e vêm sonhos e sinais. Outro conta que, tomando as plantas, sonhava com o seu mestre e curava com ele nos sonhos: essas plantas reconstroem você, dão força, dão ensinamentos.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "curandeiros da Amazônia peruana, nas entrevistas publicadas por David M. O’Shaughnessy e Ilana Berlowitz (2021)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Duas amostras de peiote de uma caverna junto ao rio Grande, no Texas, analisadas e datadas por radiocarbono, têm mescalina e são de cerca de 3780 a 3660 a.C. O peiote é sacramento da Igreja Nativa Americana. A ayahuasca é feita de duas plantas: o cipó Banisteriopsis caapi e as folhas de Psychotria viridis, que têm DMT; o cipó impede o fígado de destruir a DMT, por isso a bebida faz efeito. Ela é sacramento de duas igrejas brasileiras, a União do Vegetal e o Santo Daime.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f8",
+   "tipo": "disputa",
+   "texto": "Discute-se o que eram o Soma dos hinos e o kykeon de Elêusis, e se eram mesmo plantas de visão.",
+   "fonte": "s8",
+   "certeza": "media",
+   "ressalva": "O lado de Falk e o de Wasson sobre o Soma vêm da Wikipedia em inglês; os livros deles não foram abertos. O hino a Deméter foi lido no Project Gutenberg, e a hipótese sobre Elêusis, no artigo de Nichols.",
+   "de_quem": "Wasson, Falk, Nichols e o Hino a Deméter",
+   "lados": [
+    {
+     "texto": "Em 1968, R. Gordon Wasson propôs que o Soma era o cogumelo amanita, o mata-moscas. Em 1978, com outros autores, propôs que o kykeon de Elêusis tinha um efeito alucinógeno; é isso que se acredita, diz Nichols.",
+     "de_quem": "R. Gordon Wasson e colegas, segundo a Wikipedia em inglês e David E. Nichols (2016)",
+     "fonte": "s7"
+    },
+    {
+     "texto": "Em 1989, Harry Falk notou que o Soma e o Haoma, nos textos, aumentam a atenção e a vigília, e que não há nada de xamânico nem de visionário nos textos védicos antigos nem nos iranianos. Para muitos estudiosos, a planta mais provável é a efedra, que os zoroastrianos de Yazd, no Irã, ainda usavam no século 19 com o nome de hum.",
+     "de_quem": "Harry Falk (1989) e outros, segundo a Wikipedia em inglês",
+     "fonte": "s8"
+    },
+    {
+     "texto": "O próprio Hino a Deméter só diz que a bebida da deusa era farinha de cevada, água e menta.",
+     "de_quem": "Hino homérico a Deméter, na tradução de Evelyn-White",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f9",
+   "tipo": "leitura",
+   "texto": "Para L. H. Mills, que traduziu o Avesta em 1887, Haoma é o mesmo que Soma: um deus que existia já nos tempos arianos, antes de iranianos e indianos virarem dois povos. Ele acha que, na época dos Gathas, o culto do Haoma tinha esfriado entre os iranianos e depois voltou, como mostra o Hom Yasht.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "L. H. Mills, introdução ao Yasna 9 (1887)",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Hoje há consenso de que os psicodélicos, como a psilocibina dos cogumelos, a mescalina do peiote e a DMT, agem como agonistas, ou agonistas parciais, de um receptor da serotonina no cérebro, o 5-HT2A, sobretudo em células do córtex.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "O’Shaughnessy e Berlowitz lembram que a ideia de plantas mestras ou professoras, que curam e transmitem conhecimento, vem dos estudos de Luis Eduardo Luna, de 1984 e 1986, sobre o vegetalismo, a medicina dos mestiços da Amazônia peruana. Contam também que, com a globalização, a ayahuasca ficou cada vez mais no centro dessa tradição e se espalhou pelo mundo, pelo turismo da ayahuasca, por usos religiosos e neoxamânicos e por usos escondidos.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-09"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "Nos Estados Unidos, a lei federal diz que o uso, a posse e o transporte de peiote por um indígena, para fins cerimoniais tradicionais ligados à prática de uma religião indígena tradicional, são legais e não podem ser proibidos pela União nem pelos estados. A mesma lei reconhece que, para muitos indígenas, o uso cerimonial do peiote como sacramento faz parte, há séculos, de um modo de vida.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-09"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-plantas-que-ensinam-c1",
+   "tipo": "pergunta",
+   "frente": "O que canta quem bebeu o Soma, no Rigveda 8.48?",
+   "verso": "Bebemos o Soma e ficamos imortais; chegamos à luz, achamos os deuses."
+  },
+  {
+   "id": "v-plantas-que-ensinam-c2",
+   "tipo": "pergunta",
+   "frente": "Como Haoma se apresenta a Zaratustra, no Hom Yasht?",
+   "verso": "Sou Haoma, o santo, o que afasta a morte. Reza para mim, prepara-me para o gosto."
+  },
+  {
+   "id": "v-plantas-que-ensinam-c3",
+   "tipo": "pergunta",
+   "frente": "No Hino a Deméter, o que a deusa pede no lugar do vinho?",
+   "verso": "Uma bebida de farinha de cevada, água e menta.",
+   "img": "i-v4-plantas-que-ensinam-relevo-eleusis"
+  },
+  {
+   "id": "v-plantas-que-ensinam-c4",
+   "tipo": "pergunta",
+   "frente": "Por que os huicholes atiram flechas ao lado do peiote, segundo Lumholtz?",
+   "verso": "Porque nos tempos antigos o hikuli, o peiote, apareceu pela primeira vez como um cervo."
+  },
+  {
+   "id": "v-plantas-que-ensinam-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ee-plantas-haoma"
+  },
+  {
+   "id": "v-plantas-que-ensinam-c6",
+   "tipo": "pergunta",
+   "frente": "O Soma era uma planta de visões? O que diz Harry Falk?",
+   "verso": "Para Falk (1989), os textos falam de atenção e vigília, sem nada de visionário; a planta mais provável é a efedra. Wasson propôs o cogumelo amanita."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "David M. O’Shaughnessy e Ilana Berlowitz, Amazonian Medicine and the Psychedelic Revival (2021), na PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8210416/",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Curandeiros da Amazônia peruana falam, com as próprias palavras, da dieta e das plantas que ensinam."
+  },
+  {
+   "site": {
+    "titulo": "Carl Lumholtz, Unknown Mexico, volume 2 (1902), no Internet Archive",
+    "url": "https://archive.org/details/unknownmexicore02lumh",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "A viagem dos huicholes à terra do hikuli, contada por quem foi junto. Leia sabendo que é o olhar de um viajante de fora."
+  },
+  {
+   "site": {
+    "titulo": "The Hymns of the Rigveda, tradução de Griffith, volume 3, no Internet Archive",
+    "url": "https://archive.org/details/india.history.resource.112168",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "O hino 48 do livro 8, um dos hinos ao Soma."
+  },
+  {
+   "site": {
+    "titulo": "Bernardino de Sahagún, Historia general, tomo 3 (1829), no Internet Archive",
+    "url": "https://archive.org/details/historiagenerald03saha",
+    "visto_em": "2026-12-09"
+   },
+   "por_que": "Os livros 10 e 11, com o peiotl, os cogumelos e as outras ervas que os informantes nahuas descreveram."
+  },
+  {
+   "filme": "f-u20-abraco-serpente",
+   "por_que": "Um xamã da Amazônia, dois viajantes estrangeiros e a busca de uma planta sagrada, contados do lado do xamã."
+  }
+ ],
+ "perguntas": [
+  "como-falar-do-indizivel",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um hindu, um zoroastriano, alguém do povo wixárika, um curandeiro da Amazônia nem por alguém das religiões da ayahuasca."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The Hymns of the Rigveda, tradução de Ralph T. H. Griffith, volume 3, livro 8, hino 48, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/india.history.resource.112168",
+   "autor": "Ralph T. H. Griffith",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s2",
+   "titulo": "The Zend-Avesta, parte 3, tradução de L. H. Mills, Sacred Books of the East 31 (Oxford, 1887), Yasna 9, o Hom Yasht, com a introdução do tradutor, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.495279",
+   "autor": "L. H. Mills",
+   "ano": 1887,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s3",
+   "titulo": "Hino homérico a Deméter, tradução de H. G. Evelyn-White (1914), em Hesiod, the Homeric Hymns and Homerica, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/348",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, tomo 3 (México, edição de Bustamante, 1829), livros 10 e 11, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historiagenerald03saha",
+   "autor": "Bernardino de Sahagún",
+   "ano": 1829,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s5",
+   "titulo": "Carl Lumholtz, Unknown Mexico, volume 2 (Nova York, Scribner, 1902), capítulos sobre os huicholes e a busca do hikuli, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/unknownmexicore02lumh",
+   "autor": "Carl Lumholtz",
+   "ano": 1902,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s6",
+   "titulo": "David M. O’Shaughnessy e Ilana Berlowitz, Amazonian Medicine and the Psychedelic Revival: Considering the Dieta, Frontiers in Pharmacology 12 (2021), na PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8210416/",
+   "autor": "David M. O’Shaughnessy e Ilana Berlowitz",
+   "ano": 2021,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s7",
+   "titulo": "David E. Nichols, Psychedelics, Pharmacological Reviews 68 (2), 2016, na PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4813425/",
+   "autor": "David E. Nichols",
+   "ano": 2016,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s8",
+   "titulo": "Wikipedia em inglês, verbete Soma (drink), seções sobre a identidade da planta",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Soma_(drink)",
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s9",
+   "titulo": "Estados Unidos, 42 U.S. Code, seção 1996a, Traditional Indian religious use of peyote, no Legal Information Institute da Universidade Cornell",
+   "tipo": "primaria",
+   "url": "https://www.law.cornell.edu/uscode/text/42/1996a",
+   "visto_em": "2026-12-09"
+  }
+ ],
+ "sobre": "Convergência do G18, lote g18ee. Nenhuma receita, dose ou modo de preparo: só o que as fontes contam. Hosts que fizeram falta e não abriram: os periódicos das universidades brasileiras sobre plantas professoras (periodicos.ufpa.br e outros), a Frontiers e as páginas do Santo Daime e da União do Vegetal; o artigo de 2021 foi lido na PubMed Central. Wikidata e a API do Commons responderam com limite de pedidos."
+}

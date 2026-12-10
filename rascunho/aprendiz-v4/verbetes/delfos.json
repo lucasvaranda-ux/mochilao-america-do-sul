@@ -28,6 +28,8 @@
      "afirma": [
       "f1",
       "f2",
+      "f5",
+      "f6",
       "f9"
      ]
     }
@@ -91,7 +93,7 @@
      "titulo": "Um sacerdote conta",
      "texto": [
       "Plutarco conhecia Delfos por dentro: ele mesmo lembra que serviu Apolo Pítio por muitas Pitíadas, os períodos de quatro anos entre os jogos píticos, sacrificando, andando nas procissões e dançando nos coros.",
-      "Num diálogo, um amigo dele conta um caso recente. A vítima do sacrifício não dava sinal, e os sacerdotes insistiram demais. A Pítia desceu ao oráculo contra a vontade. Desde as primeiras respostas, a voz dela saiu áspera, como a de um navio em apuros. No fim, ela correu gritando para a saída e caiu. Fugiram todos, até o intérprete Nicandro. Voltaram, a ergueram ainda consciente, e ela viveu só mais alguns dias."
+      "Num diálogo de Plutarco, um dos que conversam conta um caso recente. A vítima do sacrifício não dava sinal, e os sacerdotes insistiram demais. A Pítia desceu ao oráculo contra a vontade. Desde as primeiras respostas, a voz dela saiu áspera, e ela parecia um navio em apuros. No fim, ela correu gritando para a saída e caiu. Fugiram todos, até o intérprete Nicandro. Voltaram, a ergueram ainda consciente, e ela viveu só mais alguns dias."
      ],
      "afirma": [
       "f3",
@@ -118,6 +120,12 @@
      ],
      "afirma": [
       "f1"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g01eb-apolo-delfos"
      ]
     },
     {
@@ -169,7 +177,7 @@
      "titulo": "Persas, gauleses e Nero",
      "texto": [
       "Os délfios contavam um milagre. Quando uma parte do exército persa chegou perto do templo, raios caíram do céu, dois picos se soltaram do Parnaso e rolaram sobre os soldados, e um grito de vitória saiu do templo de Atena. Os persas fugiram, e os sobreviventes falaram de dois guerreiros gigantes que os perseguiam.",
-      "Pausânias faz a lista de quem atacou o santuário ao longo dos séculos: um pirata da Eubeia, os flégios, Pirro, filho de Aquiles, uma parte do exército de Xerxes, os chefes fócios e os gauleses. O último foi Nero, que levou de Apolo quinhentas estátuas de bronze, de deuses e de homens."
+      "Pausânias faz a lista de quem atacou o santuário ao longo dos séculos: um pirata da Eubeia, os flégios, Pirro, filho de Aquiles, uma parte do exército de Xerxes, os chefes fócios e os gauleses. E houve Nero, que levou de Apolo quinhentas estátuas de bronze, de deuses e de homens."
      ],
      "afirma": [
       "f7",
@@ -204,8 +212,8 @@
      "id": "b11",
      "titulo": "O que subia da terra?",
      "texto": [
-      "Estrabão fala de um sopro que sobe de uma caverna funda. Em 2002, três pesquisadores, Spiller, Hale e De Boer, propuseram que fosse etileno, um gás que sai de falhas na rocha sob o santuário.",
-      "Outros discordam. Para Daryn Lehoux, o etileno é impossível; há quem proponha metano, gás carbônico ou gás sulfídrico, e que a fenda tenha sido aberta por um terremoto."
+      "Estrabão fala de um sopro que sobe de uma caverna funda. Num artigo de 2002, três pesquisadores, Spiller, Hale e De Boer, defenderam que fosse etileno, um gás que sai de falhas na rocha sob o santuário.",
+      "Em 2007, John Foster e Daryn Lehoux responderam que a ideia não se sustenta: as provas da química e dos textos antigos não apontam para o etileno. Outros propõem metano, gás carbônico ou gás sulfídrico, e que a fenda tenha sido aberta por um terremoto."
      ],
      "afirma": [
       "f12"
@@ -223,7 +231,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "Hino homérico 3, a Apolo, versos 281 a 304, 356 a 374, 388 a 402 e 474 a 496, na tradução inglesa de H. G. Evelyn-White",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f2",
@@ -233,27 +241,27 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f3",
    "tipo": "fato",
-   "texto": "Plutarco, num diálogo, lembra a um amigo que ele mesmo serviu Apolo Pítio por muitas Pitíadas, sacrificando, andando nas procissões e dançando nos coros. Uma Pitíada era o período de quatro anos entre os jogos píticos.",
+   "texto": "Plutarco, num ensaio escrito a um amigo, lembra que ele mesmo serviu Apolo Pítio por muitas Pitíadas, sacrificando, andando nas procissões e dançando nos coros. Uma Pitíada era o período de quatro anos entre os jogos píticos.",
    "fonte": "s4",
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f4",
    "tipo": "fato",
-   "texto": "Em O declínio dos oráculos, de Plutarco, um dos amigos conta o caso de uma Pítia que morreu pouco antes: a vítima não dava sinal, os sacerdotes insistiram demais, e ela desceu ao oráculo contra a vontade. Desde as primeiras respostas a voz dela saiu áspera, como a de um navio em apuros; no fim, ela correu gritando para a saída e caiu, e todos fugiram, até o intérprete Nicandro. Voltaram, a ergueram ainda consciente, e ela viveu poucos dias.",
+   "texto": "Em O declínio dos oráculos, de Plutarco, um dos que conversam conta o caso de uma Pítia que morreu pouco antes: a vítima não dava sinal, os sacerdotes insistiram demais, e ela desceu ao oráculo contra a vontade. Desde as primeiras respostas a voz dela saiu áspera, e ela parecia um navio em apuros; no fim, ela correu gritando para a saída e caiu, e todos fugiram, até o intérprete Nicandro. Voltaram, a ergueram ainda consciente, e ela viveu poucos dias.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f5",
@@ -263,7 +271,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f6",
@@ -273,7 +281,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f7",
@@ -283,7 +291,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "os délfios e os persas que voltaram, segundo Heródoto, Histórias, livro 8, capítulos 37 e 38, na tradução inglesa de A. D. Godley",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f8",
@@ -293,7 +301,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f9",
@@ -303,7 +311,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f10",
@@ -313,17 +321,17 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f11",
    "tipo": "fato",
-   "texto": "O oráculo de Delfos foi consultado até o fim do século 4 d.C., e os jogos píticos duraram até pelo menos 424. A aldeia de Kastri ficou por cima das ruínas até as escavações da Escola Francesa de Atenas. Hoje o sítio arqueológico de Delfos é do Estado grego, cuidado pelo Ministério da Cultura, e patrimônio da humanidade pela UNESCO desde 1987. O museu guarda o Auriga de Delfos e a notação de melodia mais antiga que se conhece. No teatro houve os Festivais de Delfos, organizados por Angelos Sikelianos e Eva Palmer em 1927 e 1930.",
+   "texto": "O oráculo de Delfos foi consultado até o fim do século 4 d.C., e os jogos píticos duraram até pelo menos 424. A aldeia de Kastri ficou por cima das ruínas até as escavações da Escola Francesa de Atenas. Hoje o sítio arqueológico de Delfos é do Estado grego, cuidado pelo Ministério da Cultura, e patrimônio da humanidade pela UNESCO desde 1987. O museu guarda o Auriga de Delfos e a notação de melodia mais antiga que se conhece. No teatro houve os Festivais de Delfos, organizados pelo poeta Angelos Sikelianos e Eva Palmer em 1927 e 1930.",
    "fonte": "s8",
    "certeza": "media",
    "ressalva": "Vem da Wikipedia em inglês; a página do Ministério da Cultura grego e a da UNESCO não abriram nesta pesquisa, e as outras fontes dela não foram abertas. Ela também diz que Teodósio destruiu o lugar em 390, o que não combina com os jogos até 424.",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   },
   {
    "id": "f12",
@@ -331,8 +339,8 @@
    "texto": "Discute-se o que era o sopro de Delfos.",
    "fonte": "s2",
    "certeza": "media",
-   "ressalva": "O segundo lado vem de uma revisão de biologia que cita Spiller, Hale e De Boer (2002), e o terceiro, da Wikipedia em inglês; os artigos dos geólogos e de Lehoux não foram abertos, porque a revista de geologia ficou fora do alcance e o PubMed pediu verificação de robô.",
-   "de_quem": "Estrabão, os geólogos que estudaram Delfos e os críticos deles",
+   "ressalva": "O segundo lado vem de uma revisão de biologia que cita Spiller, Hale e De Boer (2002), e o terceiro, do resumo do artigo de Foster e Lehoux; os artigos inteiros não foram abertos. O quarto lado vem só da Wikipedia em inglês, cujas fontes não foram abertas.",
+   "de_quem": "Estrabão, os pesquisadores que estudaram Delfos e os críticos deles",
    "lados": [
     {
      "texto": "Os antigos falam de um sopro que sobe de uma caverna funda e inspira o transe da Pítia.",
@@ -345,12 +353,17 @@
      "fonte": "s10"
     },
     {
-     "texto": "Para Daryn Lehoux, o etileno é impossível; outros propõem metano, gás carbônico ou gás sulfídrico, e que a fenda fosse uma ruptura causada por terremoto.",
-     "de_quem": "Daryn Lehoux (2007) e outros, segundo a Wikipedia em inglês",
+     "texto": "A hipótese do etileno não se sustenta: ela se apoia em provas científicas e textuais fracas e num argumento errado.",
+     "de_quem": "John Foster e Daryn Lehoux (2007), no resumo do artigo",
+     "fonte": "s11"
+    },
+    {
+     "texto": "Outros propõem metano, gás carbônico ou gás sulfídrico, e que a fenda fosse uma ruptura causada por terremoto.",
+     "de_quem": "estudiosos resumidos pela Wikipedia em inglês",
      "fonte": "s9"
     }
    ],
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-09"
   }
  ],
  "cartoes": [
@@ -400,7 +413,7 @@
    "site": {
     "titulo": "Heródoto, Histórias, livro 7, capítulos 140 a 143, em inglês, no Perseus",
     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=140:section=1",
-    "visto_em": "2026-12-08"
+    "visto_em": "2026-12-09"
    },
    "por_que": "As duas respostas a Atenas e a leitura de Temístocles."
   },
@@ -408,7 +421,7 @@
    "site": {
     "titulo": "Platão, Apologia de Sócrates, 21a, em inglês, no Perseus",
     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=21a",
-    "visto_em": "2026-12-08"
+    "visto_em": "2026-12-09"
    },
    "por_que": "Sócrates conta a pergunta de Querefonte e o que ela mudou na vida dele."
   },
@@ -416,7 +429,7 @@
    "site": {
     "titulo": "Hino homérico 3, a Apolo, em inglês, no Perseus",
     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=3:card=277",
-    "visto_em": "2026-12-08"
+    "visto_em": "2026-12-09"
    },
    "por_que": "A fundação de Delfos: a serpente, o golfinho e os sacerdotes de Creta."
   }
@@ -435,7 +448,7 @@
    "titulo": "Hino homérico 3, a Apolo, versos 277 a 544, tradução de H. G. Evelyn-White (1914), no Perseus",
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=3:card=277",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s2",
@@ -443,7 +456,7 @@
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=9:chapter=3:section=5",
    "autor": "Estrabão",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s3",
@@ -451,7 +464,7 @@
    "tipo": "primaria",
    "url": "https://archive.org/details/moraliainfiftee05plut",
    "autor": "Plutarco",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s4",
@@ -459,7 +472,7 @@
    "tipo": "primaria",
    "url": "https://archive.org/details/plutarchsmoralia10plut_0",
    "autor": "Plutarco",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s5",
@@ -467,7 +480,7 @@
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=140:section=1",
    "autor": "Heródoto",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s6",
@@ -475,7 +488,7 @@
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=21a",
    "autor": "Platão",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s7",
@@ -483,28 +496,37 @@
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=10:chapter=24:section=1",
    "autor": "Pausânias",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s8",
    "titulo": "Wikipedia em inglês, verbete Delphi",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Delphi",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s9",
    "titulo": "Wikipedia em inglês, verbete Pythia (seção sobre explicações científicas)",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Pythia",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
   },
   {
    "id": "s10",
    "titulo": "Q&A: How do plants respond to ethylene and what is its importance?, BMC Biology (2016), na PubMed Central",
    "tipo": "secundaria",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4730734",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s11",
+   "titulo": "John Foster e Daryn Lehoux, The Delphic oracle and the ethylene-intoxication hypothesis, Clinical Toxicology (2007), resumo no registro da Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:17357391%20AND%20SRC:MED&resultType=core&format=json",
+   "autor": "John Foster e Daryn Lehoux",
+   "ano": 2007,
+   "visto_em": "2026-12-09"
   }
  ]
 }
