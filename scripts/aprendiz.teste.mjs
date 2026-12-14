@@ -877,21 +877,23 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   for (const p of PECAS_NOVAS) if (await existe('aprendiz/pecas/' + p + '.js')) novasArq.push(p);
   info('peças novas com arquivo: ' + (novasArq.join(', ') || 'nenhuma ainda'));
 
-  // os cartões nunca mudam: o que já foi publicado (git HEAD) continua com o mesmo tipo e a mesma frente
+  // os cartões nunca mudam: o que já foi publicado (origin/main) continua com o mesmo tipo e a mesma frente
   try {
     const { execFileSync } = await import('node:child_process');
     const git = a => execFileSync('git', a, { cwd: new URL('.', raiz).pathname, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
-    const antes = git(['ls-tree', '--name-only', 'HEAD', 'aprendiz/dados/v/']).split('\n').filter(x => x.endsWith('.json'));
+    // publicado = o que está no main (o que vai ao ar); a prévia no ramo de trabalho ainda pode mudar. Sem origin/main, vale o HEAD.
+    let REF = 'HEAD'; try { git(['rev-parse', '--verify', '-q', 'origin/main']); REF = 'origin/main'; } catch (e) { }
+    const antes = git(['ls-tree', '--name-only', REF, 'aprendiz/dados/v/']).split('\n').filter(x => x.endsWith('.json'));
     const mudou = [];
     for (const arq of antes) {
-      const velho = JSON.parse(git(['show', 'HEAD:' + arq]));
+      const velho = JSON.parse(git(['show', REF + ':' + arq]));
       const novo = VD.get(velho.no);
       for (const k of velho.cartoes || []) {
         const k2 = novo && novo.cartoes.find(x => x.id === k.id);
         if (k2 && (k2.tipo !== k.tipo || k2.frente !== k.frente || k2.conexao !== k.conexao || k2.no !== k.no || k2.principio !== k.principio)) mudou.push(k.id);
       }
     }
-    ok(mudou.length === 0, 'v4: os cartões já publicados (git HEAD) não mudaram de tipo nem de pergunta: mudou a pergunta, id novo (' + antes.length + ' verbete(s) no HEAD)' + (mudou.length ? ': ' + mudou.slice(0, 6).join(', ') : ''));
+    ok(mudou.length === 0, 'v4: os cartões já publicados (' + REF + ') não mudaram de tipo nem de pergunta: mudou a pergunta, id novo (' + antes.length + ' verbete(s) em ' + REF + ')' + (mudou.length ? ': ' + mudou.slice(0, 6).join(', ') : ''));
   } catch (e) { info('cartões publicados: sem git aqui (' + e.message.split('\n')[0] + ')'); }
 
   // previstos.json e o junta (os lotes já juntados estão em dia com o rascunho)
