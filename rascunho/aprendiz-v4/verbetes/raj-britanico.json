@@ -53,8 +53,7 @@
      ],
      "afirma": [
       "r2",
-      "r3",
-      "r4"
+      "r3"
      ]
     },
     {
@@ -83,12 +82,11 @@
      "titulo": "Por que uma companhia virou governo",
      "texto": [
       "Clive não conta só uma vitória militar. Conta um acordo secreto com Mir Jafar, que virou nababo depois da batalha.",
-      "Oito anos depois, o imperador mogol entregou à Companhia a cobrança dos impostos de três províncias, em troca de uma renda. Para Macaulay, em 1833, o rei de Délhi já era só um enfeite."
+      "Oito anos depois, o imperador mogol entregou à Companhia a cobrança dos impostos de três províncias, em troca de 26 lakhs (2,6 milhões) de rúpias por ano, pagos a ele. Para Macaulay, em 1833, o rei de Délhi já era só um enfeite."
      ],
      "afirma": [
       "r2",
-      "r3",
-      "r4"
+      "r3"
      ]
     },
     {
@@ -97,7 +95,7 @@
      "titulo": "Por que 1857 explodiu",
      "texto": [
       "Em 1857, correu entre os soldados indianos a história de que os cartuchos dos rifles novos vinham engraxados com gordura de porco e de vaca, para ofender ao mesmo tempo muçulmanos e hindus.",
-      "O historiador britânico John Kaye diz que foi um erro e que os inimigos espalharam o boato. Savarkar, em 1909, diz que os ingleses sabiam desde 1853."
+      "O historiador britânico John Kaye admite que havia gordura de vaca na graxa, por descuido, e diz que os inimigos dos ingleses espalharam a história como se fosse um plano. Savarkar, em 1909, diz que os ingleses sabiam desde 1853."
      ],
      "afirma": [
       "r5",
@@ -134,13 +132,20 @@
      "id": "b7",
      "titulo": "Meio: a revolta e a Coroa",
      "texto": [
-      "Em 1857, os sipaios se revoltaram. Em 1858, a rainha Vitória assumiu o governo da Índia, com uma proclamação de 1º de novembro de 1858 que prometia não impor a fé dela a ninguém."
+      "Em 10 de maio de 1857, a cavalaria indiana de Meerut se levantou e, segundo o telegrama que chegou a Calcutá, matou os europeus que encontrou. Os revoltosos foram para Délhi, os regimentos de lá se juntaram a eles, e o imperador mogol ficou do lado da revolta: a bandeira subiu no palácio.",
+      "Em 1858, a rainha Vitória assumiu o governo da Índia, com uma proclamação de 1º de novembro de 1858 que prometia não impor a fé dela a ninguém."
      ],
      "afirma": [
       "r5",
+      "r13",
       "r6",
       "r7"
-     ]
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08ef-mogol-raj"
+      ]
+     }
     },
     {
      "t": "texto",
@@ -183,12 +188,13 @@
        {
         "ano": 1833,
         "titulo": "Macaulay e o rei titular de Délhi",
-        "afirma": "r4"
+        "afirma": "r3"
        },
        {
         "ano": 1857,
-        "titulo": "A revolta dos sipaios",
-        "afirma": "r6"
+        "titulo": "A revolta começa em Meerut e chega a Délhi",
+        "afirma": "r13",
+        "data": "10 de maio"
        },
        {
         "ano": 1858,
@@ -230,7 +236,7 @@
        }
       ]
      },
-     "descricao": "Uma linha do tempo de 1600 a 1947. A carta de Elizabeth I cria a Companhia (1600); Clive vence em Plassey (1757); o imperador mogol dá à Companhia a diwani de Bengala (1765); Macaulay chama o rei de Délhi de titular (1833); revolta dos sipaios (1857); proclamação da rainha Vitória (1858); Naoroji e a drenagem da riqueza (1901); os tiros no Jallianwala Bagh (1919); independência e Partição (1947). Embaixo, dois lados: se 1857 foi motim ou guerra de independência, e quantos morreram em Amritsar."
+     "descricao": "Uma linha do tempo de 1600 a 1947. A carta de Elizabeth I cria a Companhia (1600); Clive vence em Plassey (1757); o imperador mogol dá à Companhia a diwani de Bengala (1765); Macaulay chama o rei de Délhi de titular (1833); a revolta começa em Meerut e chega a Délhi (1857); proclamação da rainha Vitória (1858); Naoroji e a drenagem da riqueza (1901); os tiros no Jallianwala Bagh (1919); independência e Partição (1947). Embaixo, dois lados: se 1857 foi motim ou guerra de independência, e quantos morreram em Amritsar."
     }
    ]
   },
@@ -285,7 +291,7 @@
      "id": "b11",
      "titulo": "Motim ou guerra de independência",
      "texto": [
-      "Para Kaye, 1857 foi uma guerra de sipaios, acesa por um boato. Para Savarkar, foi uma guerra de independência da Índia, planejada para acabar com o domínio britânico. O livro dele foi proibido pelo governo."
+      "Para Kaye, 1857 foi uma guerra de sipaios, acesa por uma história que os inimigos dos ingleses espalharam. Para V. D. Savarkar, um revolucionário indiano que escreveu em 1909, foi uma guerra de independência da Índia, planejada para acabar com o domínio britânico. O livro dele foi proibido pelo governo."
      ],
      "afirma": [
       "r6"
@@ -305,9 +311,9 @@
     },
     {
      "t": "citacao",
-     "texto": "não há, e nunca houve, uma Índia, ou mesmo um país da Índia, com qualquer espécie de unidade, física, política, social ou religiosa",
+     "texto": "não há, e nunca houve, uma Índia, nem mesmo um país da Índia, que tenha, segundo as ideias europeias, qualquer espécie de unidade, física, política, social ou religiosa; nenhuma nação indiana, nenhum povo da Índia",
      "obra": "India",
-     "onde": "no começo do livro",
+     "onde": "capítulo 1, página 5 da 3ª edição",
      "autor": "John Strachey",
      "tradutor": "tradução do Aprendiz a partir do inglês",
      "fonte": "s6"
@@ -337,7 +343,7 @@
      ],
      "afirma": [
       "r12",
-      "r4"
+      "r3"
      ]
     },
     {
@@ -354,9 +360,9 @@
    "texto": "Uma carta de Elizabeth I, datada de 31 de dezembro do 43º ano do reinado dela, fez dos mercadores de Londres que negociavam com as Índias Orientais um só corpo, com o nome de Governador e Companhia dos Mercadores de Londres que Negociam nas Índias Orientais.",
    "fonte": "s1",
    "certeza": "media",
-   "ressalva": "A edição de 1772 imprime o ano como 1601; a data de 1600, a dos manuais, não foi vista num documento nesta pesquisa. O texto foi lido numa cópia com reconhecimento de caracteres ruim.",
+   "ressalva": "A carta dá o dia e o ano do reinado: o 43º ano de Elizabeth I vai de novembro de 1600 a novembro de 1601, o que põe a data em 31 de dezembro de 1600, a dos manuais; essa conta é do Aprendiz, e a edição de 1772 imprime 1601 no título. O texto foi lido numa cópia com reconhecimento de caracteres ruim.",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r2",
@@ -366,37 +372,27 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r3",
    "tipo": "fato",
-   "texto": "Em 12 de agosto de 1765, um firman do imperador mogol Shah Alam deu à Companhia a diwani de Bengala, Bihar e Orissa: o direito de cobrar os impostos dessas províncias, em troca de uma renda anual de 26 lakhs. Com esse título, diz Keith, a Companhia podia controlar a cobrança e a justiça ligada a ela.",
+   "texto": "Em 12 de agosto de 1765, um firman do imperador mogol Shah Alam deu à Companhia a diwani de Bengala, Bihar e Orissa: o direito de cobrar os impostos dessas províncias. Em troca, a Companhia pagaria ao imperador 26 lakhs (2,6 milhões) de rúpias por ano. Com esse título, diz Keith, a Companhia podia controlar a cobrança e a justiça ligada a ela. Em 1833, no Parlamento, Thomas Babington Macaulay disse que a Índia pagava todo ano a um simples enfeite de Estado, como o nababo titular de Bengala ou o rei titular de Délhi.",
    "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
-  },
-  {
-   "id": "r4",
-   "tipo": "fato",
-   "texto": "Em 1833, no Parlamento, Thomas Babington Macaulay disse que a Índia pagava todo ano a um simples enfeite de Estado, como o nababo titular de Bengala ou o rei titular de Délhi.",
-   "fonte": "s2",
-   "certeza": "alta",
-   "ressalva": "",
-   "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r5",
    "tipo": "fato",
-   "texto": "O historiador britânico John Kaye conta que, em 1857, correu entre os sipaios a história de que os ingleses, de propósito e por ordem da rainha, tinham engraxado os cartuchos dos novos rifles com gordura de porco e de vaca, para sujar ao mesmo tempo muçulmanos e hindus. Para Kaye, a história foi espalhada pelos inimigos antes que se pudesse explicar que tinha sido um acidente, um descuido, um erro.",
+   "texto": "O historiador britânico John Kaye conta que, em 1857, correu entre os sipaios a história de que os ingleses, de propósito e por ordem da rainha, tinham engraxado os cartuchos dos novos rifles com gordura de porco e de vaca, para sujar ao mesmo tempo muçulmanos e hindus. Kaye admite que no sebo da graxa dos cartuchos do rifle Enfield foi usada gordura de vaca, por descuido, mas diz que banha de porco não houve. Para ele, a história foi espalhada pelos inimigos dos ingleses antes que se pudesse explicar que tinha sido um acidente, um descuido, um erro.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r6",
@@ -406,10 +402,10 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "John William Kaye e V. D. Savarkar",
-   "conferido_em": "2026-12-08",
+   "conferido_em": "2026-12-17",
    "lados": [
     {
-     "texto": "Para o historiador britânico John Kaye, foi a guerra dos sipaios, acesa por um boato sobre os cartuchos que os inimigos espalharam para assustar os soldados, quando tudo tinha sido um erro.",
+     "texto": "Para o historiador britânico John Kaye, foi a guerra dos sipaios. A graxa com gordura de vaca, diz ele, foi um descuido, e os inimigos dos ingleses espalharam a história como se fosse um plano, para assustar os soldados.",
      "de_quem": "John William Kaye, A History of the Sepoy War in India",
      "fonte": "s3"
     },
@@ -421,6 +417,16 @@
    ]
   },
   {
+   "id": "r13",
+   "tipo": "fato",
+   "texto": "Kaye conta que, em 12 de maio de 1857, chegou ao governador-geral, em Calcutá, um telegrama dizendo que a grande guarnição de Meerut estava em chamas, que a cavalaria indiana tinha se levantado inteira e que os revoltosos tinham matado todo europeu que encontraram; a revolta tinha começado em 10 de maio. Aos poucos se soube que os revoltosos de Meerut tinham ido em massa para Délhi, que os regimentos de lá se juntaram a eles e que o rei de Délhi, o imperador mogol, ficou do lado deles: a bandeira da revolta subiu no palácio do Mogol.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-17"
+  },
+  {
    "id": "r7",
    "tipo": "fato",
    "texto": "Na proclamação de 1º de novembro de 1858, com que a Coroa assumiu o governo da Índia, a rainha Vitória diz que não tem o direito nem o desejo de impor as próprias convicções a nenhum súdito; que ninguém será favorecido nem molestado por causa da fé; e que os súditos, de qualquer raça ou credo, serão admitidos aos cargos para os quais tiverem preparo.",
@@ -428,7 +434,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r8",
@@ -438,17 +444,17 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r9",
    "tipo": "fato",
-   "texto": "No livro India (3ª edição, 1903), o britânico John Strachey escreveu que a primeira coisa a aprender sobre a Índia é que não há e nunca houve uma Índia, com qualquer unidade física, política, social ou religiosa; nenhuma nação indiana, nenhum povo da Índia.",
+   "texto": "No livro India (3ª edição, 1903), o britânico John Strachey escreveu que a primeira coisa a aprender sobre a Índia é que não há e nunca houve uma Índia que tivesse, segundo as ideias europeias, qualquer unidade física, política, social ou religiosa; nenhuma nação indiana, nenhum povo da Índia.",
    "fonte": "s6",
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r10",
@@ -458,7 +464,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "o governo da Índia britânica e a comissão do Congresso Nacional Indiano",
-   "conferido_em": "2026-12-08",
+   "conferido_em": "2026-12-17",
    "lados": [
     {
      "texto": "As investigações oficiais estimaram 379 mortos e 192 feridos; o comitê Hunter estimou os feridos em três vezes o número de mortos e criticou Dyer por atirar sem aviso e continuar atirando quando a multidão já fugia.",
@@ -480,7 +486,7 @@
    "certeza": "media",
    "ressalva": "Vem da Wikipedia em inglês; o texto da lei e os estudos sobre os números (como Talbot e Singh, 2009) não foram abertos.",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-17"
   },
   {
    "id": "r12",
@@ -490,7 +496,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-08"
+   "conferido_em": "2026-12-17"
   }
  ],
  "cartoes": [
@@ -572,7 +578,7 @@
    "tipo": "primaria",
    "url": "https://archive.org/details/in.ernet.dli.2015.501596",
    "ano": 1772,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s2",
@@ -581,7 +587,7 @@
    "url": "https://archive.org/details/in.ernet.dli.2015.24658",
    "autor": "A. B. Keith",
    "ano": 1922,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s3",
@@ -590,16 +596,16 @@
    "url": "https://archive.org/details/dli.csl.8339",
    "autor": "John William Kaye",
    "ano": 1870,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s4",
-   "titulo": "V. D. Savarkar, The Indian War of Independence 1857 (1909; edição posterior com nota do editor), no Internet Archive",
+   "titulo": "V. D. Savarkar, The Indian War of Independence 1857 (1909; edição indiana autorizada depois de 1946, com nota dos editores), no Internet Archive",
    "tipo": "secundaria",
    "url": "https://archive.org/details/dli.venugopal.831",
    "autor": "V. D. Savarkar",
    "ano": 1909,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s5",
@@ -608,7 +614,7 @@
    "url": "https://archive.org/details/povertyunbritish00naoruoft",
    "autor": "Dadabhai Naoroji",
    "ano": 1901,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s6",
@@ -617,7 +623,7 @@
    "url": "https://archive.org/details/in.ernet.dli.2015.42783",
    "autor": "John Strachey",
    "ano": 1903,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s7",
@@ -625,7 +631,7 @@
    "tipo": "primaria",
    "url": "https://archive.org/details/disordersinquiry00unse",
    "ano": 1920,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s8",
@@ -633,22 +639,22 @@
    "tipo": "primaria",
    "url": "https://archive.org/details/dli.csl.3936",
    "ano": 1920,
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s9",
    "titulo": "Wikipedia em inglês, verbete Partition of India",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Partition_of_India",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-17"
   },
   {
    "id": "s10",
    "titulo": "The Met, ficha do objeto 2022.196 (Durbar do imperador Akbar Shah II), pela API aberta do museu",
    "tipo": "museu",
    "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/825637",
-   "visto_em": "2026-12-08"
+   "visto_em": "2026-12-17"
   }
  ],
- "sobre": "Lote g08ef. A busca na web desta sessão esgotou a cota no meio da pesquisa; as fontes vieram do Internet Archive (documentos e livros antigos), da Wikipedia (só média) e da API aberta do Met. Savarkar é fonte de um lado (escreveu como revolucionário e depois foi ideólogo do nacionalismo hindu); entra só como o livro que deu outro nome a 1857. Os números da fome de Bengala (1943) ficaram de fora: o relatório da comissão de 1945 não baixou."
+ "sobre": "Lote g08ef. Conferido em 17/12/2026: todas as fontes reabertas (Internet Archive pelo endereço de texto, Wikipedia, API do Met). Savarkar é fonte de um lado (escreveu como revolucionário e depois foi ideólogo do nacionalismo hindu); entra só como o livro que deu outro nome a 1857. Kaye (volume 1, página 519) admite gordura de vaca na graxa por descuido: isso entrou na afirmação r5. Os números da fome de Bengala (1943) ficaram de fora: o relatório da comissão de 1945 não baixou."
 }
