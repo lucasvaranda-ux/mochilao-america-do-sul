@@ -10,8 +10,7 @@
   "WWII",
   "2ª Guerra Mundial",
   "Grande Guerra Patriótica",
-  "Guerra do Pacífico",
-  "FEB"
+  "Guerra do Pacífico"
  ],
  "secoes": [
   {
@@ -42,7 +41,7 @@
      "id": "b2",
      "titulo": "O Eixo e os Aliados",
      "texto": [
-      "De um lado, o Eixo: a Alemanha de Hitler, que atacou a Polônia; a Itália, que entrou na guerra ao lado dela em 1940; e o Japão, que já lutava na China desde 1937 e atacou os Estados Unidos em 1941.",
+      "De um lado, o Eixo. A Alemanha de Hitler atacou a Polônia. A Itália entrou na guerra ao lado dela em 1940. O Japão já lutava na China desde 1937 e atacou os Estados Unidos em 1941.",
       "Do outro, os Aliados. Entre eles, a União Soviética, que em 1939 tinha assinado com a Alemanha um pacto de não agressão, e os Estados Unidos, que entraram depois de Pearl Harbor."
      ],
      "afirma": [
@@ -76,7 +75,7 @@
      "id": "b4",
      "titulo": "Uma conquista atrás da outra",
      "texto": [
-      "A Alemanha de Hitler se rearmou e foi tomando vizinhos, um de cada vez: a Renânia, a Áustria, a Tchecoslováquia, Memel. Quem resume assim é um livro do governo americano de 1943. A Polônia foi o passo seguinte."
+      "A Alemanha de Hitler se rearmou e foi avançando um passo de cada vez: ocupou a Renânia, absorveu a Áustria, tomou a Tchecoslováquia, anexou Memel. Quem resume assim é um livro do governo americano de 1943. A Polônia foi o passo seguinte."
      ],
      "afirma": [
       "w1"
@@ -87,7 +86,7 @@
      "id": "b5",
      "titulo": "O pacto de agosto de 1939",
      "texto": [
-      "Nove dias antes do ataque, Alemanha e União Soviética assinaram um pacto de não agressão. Um protocolo secreto dividia o leste da Europa entre as duas: na Polônia, a fronteira seria a linha dos rios Narew, Vístula e San, e se haveria uma Polônia independente se decidiria depois."
+      "Nove dias antes do ataque, Alemanha e União Soviética assinaram um pacto de não agressão. Um protocolo secreto dividia o leste da Europa entre as duas. Na Polônia, a fronteira seria a linha dos rios Narew, Vístula e San. Se haveria uma Polônia independente, isso se decidiria depois."
      ],
      "afirma": [
       "w2"
@@ -98,7 +97,7 @@
      "id": "b6",
      "titulo": "A Ásia antes de 1939",
      "texto": [
-      "Na Ásia, a guerra começou antes. Em 7 de julho de 1937, tropas chinesas e japonesas trocaram tiros perto de Pequim, na Ponte Marco Polo, e o Japão avançou sobre a China."
+      "Na Ásia, a guerra começou antes. Em 7 de julho de 1937, tropas chinesas e japonesas trocaram tiros perto de Pequim, na Ponte Marco Polo, e o Japão aumentou a ação militar na China."
      ],
      "afirma": [
       "w4"
@@ -124,12 +123,14 @@
     {
      "t": "texto",
      "id": "b8",
-     "titulo": "Meio: Pearl Harbor e Stalingrado",
+     "titulo": "Meio: a invasão da União Soviética, Pearl Harbor e Stalingrado",
      "texto": [
+      "Em 22 de junho de 1941, apesar do pacto de agosto de 1939, a Alemanha atacou a União Soviética, numa frente que ia do mar Báltico ao mar Negro.",
       "Em 7 de dezembro de 1941, aviões japoneses atacaram de surpresa a frota americana em Pearl Harbor, no Havaí. No dia seguinte, Roosevelt falou ao Congresso de uma data que viveria na infâmia.",
       "No leste, a batalha de Stalingrado acabou em 2 de fevereiro de 1943, com o fim da última resistência do 6º Exército alemão. Para a cronologia do Exército americano, ali a maré virou contra o Eixo."
      ],
      "afirma": [
+      "w1",
       "w4",
       "w5"
      ]
@@ -183,6 +184,12 @@
         "ano": 1939,
         "data": "1º de setembro",
         "titulo": "A Alemanha ataca a Polônia",
+        "afirma": "w1"
+       },
+       {
+        "ano": 1941,
+        "data": "22 de junho",
+        "titulo": "A Alemanha ataca a União Soviética",
         "afirma": "w1"
        },
        {
@@ -250,7 +257,7 @@
        }
       ]
      },
-     "descricao": "Uma linha do tempo de 1937 a 1945: o choque na Ponte Marco Polo, na China, em 7 de julho de 1937; o pacto entre Alemanha e União Soviética em 23 de agosto de 1939; o ataque alemão à Polônia em 1º de setembro de 1939; o ataque japonês a Pearl Harbor em 7 de dezembro de 1941; o fim da batalha de Stalingrado em 2 de fevereiro de 1943; o desembarque na Normandia em 6 de junho de 1944; os primeiros brasileiros em combate em 15 de setembro de 1944; o ataque da FEB ao Monte Castello em 21 de fevereiro de 1945; a rendição alemã em Reims em 7 de maio de 1945; e a rendição japonesa em 2 de setembro de 1945. Embaixo, três maneiras de contar: os vencedores que julgam, os vencidos que se explicam e depois pedem perdão, e o que um lado escondeu."
+     "descricao": "Uma linha do tempo de 1937 a 1945: o choque na Ponte Marco Polo, na China, em 7 de julho de 1937; o pacto entre Alemanha e União Soviética em 23 de agosto de 1939; o ataque alemão à Polônia em 1º de setembro de 1939; o ataque alemão à União Soviética em 22 de junho de 1941; o ataque japonês a Pearl Harbor em 7 de dezembro de 1941; o fim da batalha de Stalingrado em 2 de fevereiro de 1943; o desembarque na Normandia em 6 de junho de 1944; os primeiros brasileiros em combate em 15 de setembro de 1944; o ataque da FEB ao Monte Castello em 21 de fevereiro de 1945; a rendição alemã em Reims em 7 de maio de 1945; e a rendição japonesa em 2 de setembro de 1945. Embaixo, três maneiras de contar: os vencedores que julgam, os vencidos que se explicam e depois pedem perdão, e o que um lado escondeu."
     }
    ]
   },
@@ -263,8 +270,8 @@
      "id": "b10",
      "titulo": "Os mortos e um tribunal",
      "texto": [
-      "Ficaram os mortos: de 60 a 75 milhões, pelas estimativas, a maioria civis.",
-      "E ficou um julgamento. Em novembro de 1945, em Nuremberg, um tribunal internacional começou a julgar os chefes nazistas por planejar e começar uma guerra de agressão, por crimes de guerra e por crimes contra a humanidade."
+      "Ficaram os mortos: de 60 a 75 milhões, pelas estimativas dos historiadores, a maioria civis.",
+      "E ficou um julgamento. Em novembro de 1945, em Nuremberg, um tribunal internacional começou a julgar os chefes nazistas. As acusações: planejar e começar uma guerra de agressão, crimes de guerra e crimes contra a humanidade."
      ],
      "afirma": [
       "w10",
@@ -291,8 +298,8 @@
      "id": "b11",
      "titulo": "O Japão conta duas vezes",
      "texto": [
-      "Em agosto de 1945, o imperador Hirohito falou no rádio para aceitar a rendição. Disse que o Japão tinha entrado na guerra para sobreviver e trazer estabilidade à Ásia, que a guerra não tinha ido necessariamente a favor do Japão e que o inimigo usara uma bomba nova e muito cruel.",
-      "Cinquenta anos depois, em 15 de agosto de 1995, o primeiro-ministro Tomiichi Murayama contou de outro jeito: uma política nacional errada, o domínio colonial, a agressão, o sofrimento dos povos da Ásia. E pediu desculpas."
+      "Em agosto de 1945, o imperador Hirohito falou no rádio para aceitar a rendição. Disse que o Japão tinha entrado na guerra para sobreviver e trazer estabilidade à Ásia. Disse que a guerra não tinha ido necessariamente a favor do Japão. E disse que o inimigo usara uma bomba nova e muito cruel.",
+      "Cinquenta anos depois, em 15 de agosto de 1995, o primeiro-ministro Tomiichi Murayama contou de outro jeito. Falou numa política nacional errada, no domínio colonial, na agressão e no sofrimento dos povos da Ásia. E pediu desculpas."
      ],
      "afirma": [
       "w11"
@@ -303,7 +310,7 @@
      "id": "b12",
      "titulo": "O protocolo que não existia",
      "texto": [
-      "O protocolo secreto de 1939 foi publicado pelo governo americano em 1948, a partir dos arquivos alemães. A União Soviética negou por décadas que ele existisse. Só em dezembro de 1989 o próprio parlamento soviético reconheceu o protocolo e condenou o pacto."
+      "O protocolo secreto de 1939 foi publicado pelo governo americano em 1948, a partir dos arquivos alemães. A União Soviética negou por décadas que ele existisse. Só em dezembro de 1989 o próprio parlamento soviético reconheceu o protocolo secreto e o condenou."
      ],
      "afirma": [
       "w2",
@@ -333,12 +340,12 @@
   {
    "id": "w1",
    "tipo": "fato",
-   "texto": "Um livro do Departamento de Estado americano, de 1943, resume o caminho da Alemanha: rearmada desde que Hitler e seus aliados chegaram ao poder, em 1933, ela ocupou a Renânia em 1936, absorveu a Áustria, desmembrou e tomou a Tchecoslováquia, anexou Memel e, enfim, em 1º de setembro de 1939, atacou a Polônia, que foi devastada e partilhada. Depois vieram a invasão da Dinamarca, da Noruega, da Holanda, da Bélgica, de Luxemburgo e da França. No verão de 1940, a Itália entrou na guerra ao lado da Alemanha.",
+   "texto": "Um livro do Departamento de Estado americano, de 1943, resume o caminho da Alemanha: rearmada desde que Hitler e seus aliados chegaram ao poder, em 1933, ela ocupou a Renânia em 1936, absorveu a Áustria, desmembrou e tomou a Tchecoslováquia, anexou Memel e, enfim, em 1º de setembro de 1939, atacou a Polônia, que foi devastada e partilhada. Depois vieram a invasão da Dinamarca, da Noruega, da Holanda, da Bélgica, de Luxemburgo e da França. No verão de 1940, a Itália entrou na guerra ao lado da Alemanha. Em 22 de junho de 1941, apesar do pacto de não agressão, a Alemanha atacou a União Soviética, numa frente que ia do mar Báltico ao mar Negro.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w2",
@@ -348,17 +355,17 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w3",
    "tipo": "fato",
-   "texto": "Por décadas, a política oficial da União Soviética foi negar que o protocolo secreto existisse; Molotov, que o assinou, negou até morrer. Em dezembro de 1989, uma comissão criada a pedido de Gorbachev concluiu que o protocolo existiu, e o Congresso dos Deputados do Povo condenou o pacto. A cópia soviética do documento só foi liberada em 1992.",
+   "texto": "Por décadas, a política oficial da União Soviética foi negar que o protocolo secreto existisse. Em dezembro de 1989, uma comissão criada a pedido de Gorbachev concluiu que o protocolo existiu, e o Congresso dos Deputados do Povo confirmou o protocolo e o condenou. A cópia soviética do documento só foi liberada em 1992.",
    "fonte": "s9",
    "certeza": "media",
    "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita não foram abertas nesta pesquisa.",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w4",
@@ -368,7 +375,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w5",
@@ -378,7 +385,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w6",
@@ -388,7 +395,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w7",
@@ -398,7 +405,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w8",
@@ -408,7 +415,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w9",
@@ -418,17 +425,17 @@
    "certeza": "media",
    "ressalva": "Vem da Wikipedia em português, que cita Hernâni Donato; o livro não foi aberto nesta pesquisa.",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w10",
    "tipo": "fato",
-   "texto": "A Segunda Guerra Mundial, de 1º de setembro de 1939 a 2 de setembro de 1945, foi um conflito entre duas coalizões, os Aliados e o Eixo, que envolveu quase todos os países do mundo. No fim de setembro de 1940, o Pacto Tripartite uniu o Japão, a Itália e a Alemanha como as potências do Eixo. Foi a guerra que mais matou na história: as estimativas vão de 60 a 75 milhões de mortos, a maioria civis.",
+   "texto": "A Segunda Guerra Mundial, de 1º de setembro de 1939 a 2 de setembro de 1945, foi um conflito entre duas coalizões, os Aliados e o Eixo, que envolveu quase todos os países do mundo. No fim de setembro de 1940, o Pacto Tripartite uniu o Japão, a Itália e a Alemanha como as potências do Eixo. Foi a guerra que mais matou na história: as estimativas que os historiadores fazem, como a de Antony Beevor, vão de 60 a 75 milhões de mortos, a maioria civis, contando os que morreram de fome e de doença por causa da guerra.",
    "fonte": "s6",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita não foram abertas nesta pesquisa.",
+   "ressalva": "Vem da Wikipedia em inglês (verbetes World War II e World War II casualties, que citam o historiador Antony Beevor para a faixa de 60 a 75 milhões); as fontes que ela cita não foram abertas.",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w11",
@@ -450,7 +457,7 @@
      "fonte": "s11"
     }
    ],
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   },
   {
    "id": "w12",
@@ -460,7 +467,7 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-09"
+   "conferido_em": "2026-12-22"
   }
  ],
  "cartoes": [
@@ -512,7 +519,7 @@
    "site": {
     "titulo": "Peace and War: United States Foreign Policy, 1931 a 1941 (Departamento de Estado dos EUA, 1943), no Internet Archive",
     "url": "https://archive.org/details/peace-and-war-1943",
-    "visto_em": "2026-12-09"
+    "visto_em": "2026-12-22"
    },
    "por_que": "Os documentos americanos do caminho até a guerra, com a mensagem de Roosevelt depois de Pearl Harbor."
   },
@@ -520,7 +527,7 @@
    "site": {
     "titulo": "Nazi-Soviet Relations, 1939 a 1941 (Departamento de Estado dos EUA, 1948), no Internet Archive",
     "url": "https://archive.org/details/in.ernet.dli.2015.499061",
-    "visto_em": "2026-12-09"
+    "visto_em": "2026-12-22"
    },
    "por_que": "O pacto de 1939 e o protocolo secreto, como foram achados nos arquivos alemães."
   }
@@ -537,7 +544,7 @@
    "tipo": "primaria",
    "url": "https://archive.org/details/peace-and-war-1943",
    "ano": 1943,
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s2",
@@ -545,7 +552,7 @@
    "tipo": "primaria",
    "url": "https://archive.org/details/in.ernet.dli.2015.499061",
    "ano": 1948,
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s3",
@@ -553,7 +560,7 @@
    "tipo": "secundaria",
    "url": "https://archive.org/details/CMHPub11-1-nsia",
    "autor": "Mary H. Williams",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s4",
@@ -561,7 +568,7 @@
    "tipo": "secundaria",
    "url": "https://www.scielo.br/j/rlae/a/xgs4rJsrzSxVtvRYpY96JSj/?lang=pt",
    "ano": 2005,
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s5",
@@ -569,49 +576,49 @@
    "tipo": "primaria",
    "url": "https://www.gutenberg.org/ebooks/55368",
    "ano": 1946,
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s6",
    "titulo": "Wikipedia em inglês, verbete World War II",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/World_War_II",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s7",
    "titulo": "Wikipedia em inglês, verbete World War II casualties",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/World_War_II_casualties",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s8",
    "titulo": "Wikipedia em português, verbete Força Expedicionária Brasileira",
    "tipo": "secundaria",
    "url": "https://pt.wikipedia.org/wiki/For%C3%A7a_Expedicion%C3%A1ria_Brasileira",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s9",
    "titulo": "Wikipedia em inglês, verbete Molotov-Ribbentrop Pact",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Molotov%E2%80%93Ribbentrop_Pact",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s10",
    "titulo": "Wikipedia em inglês, verbete Hirohito surrender broadcast, com o texto do rescrito imperial de 14 de agosto de 1945",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Hirohito_surrender_broadcast",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   },
   {
    "id": "s11",
    "titulo": "Wikipedia em inglês, verbete Murayama Statement, com o texto da declaração de 15 de agosto de 1995",
    "tipo": "secundaria",
    "url": "https://en.wikipedia.org/wiki/Murayama_Statement",
-   "visto_em": "2026-12-09"
+   "visto_em": "2026-12-22"
   }
  ]
 }
