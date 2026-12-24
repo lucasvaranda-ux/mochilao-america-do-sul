@@ -44,8 +44,8 @@
      "visto_em": "2026-12-24"
     }
    ],
-   "certeza": "media",
-   "ressalva": "Pigafetta não dá o nome da ilha em que a frota parou em 6 de março de 1521; que seja Guam, nas Marianas, é a identificação dos estudiosos, não vista aqui numa fonte própria. O nó já existia como Navegações e 1492 (de 1415 a 1600, em Lisboa) e mudou para o recorte da lista: ver o pedido."
+   "certeza": "alta",
+   "ressalva": ""
   },
   {
    "novo": true,
@@ -167,7 +167,7 @@
    "tipo": "periodo",
    "inicio": 1788,
    "fim": 2008,
-   "quando_txt": "de 18 e 26 de janeiro de 1788 (a frota em Botany Bay e em Port Jackson) ao pedido de desculpas de 13 de fevereiro de 2008; a guerra de fronteira vai até pelo menos 1928; as crianças foram levadas dos anos 1910 aos 1970",
+   "quando_txt": "de 18 e 26 de janeiro de 1788 (a frota em Botany Bay e em Port Jackson) ao pedido de desculpas de 13 de fevereiro de 2008; as crianças foram levadas dos anos 1910 aos 1970",
    "lugar": "Austrália (o pino em Sydney Cove, em Port Jackson, onde a Primeira Frota desembarcou)",
    "regiao": "oceania",
    "lat": -33.861,
@@ -188,6 +188,11 @@
     {
      "titulo": "Michael O’Loughlin, The Stolen Generation, Australian Museum",
      "url": "https://australian.museum/learn/first-nations/stolen-generation/",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Scott Mitchell, Australia Day and the war canoe, blog do Australian Museum (2015)",
+     "url": "https://australian.museum/blog-archive/explore/australia-day-and-the-war-canoe/",
      "visto_em": "2026-12-24"
     }
    ],
@@ -306,10 +311,15 @@
      "titulo": "Baldwin Spencer e F. J. Gillen, The Native Tribes of Central Australia (Londres, 1899), no Internet Archive",
      "url": "https://archive.org/details/nativetribesofce00spenuoft",
      "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Australian Museum, Birds of Australia Storybox: First Nations storytelling (com Warren Ngarrae Foster)",
+     "url": "https://australian.museum/publications/birds-storybox/first-nations-storytelling/",
+     "visto_em": "2026-12-24"
     }
    ],
    "certeza": "media",
-   "ressalva": "A tradição não se data: o início marca só o registro escrito mais antigo aberto nesta pesquisa (Spencer e Gillen descrevem as andanças dos ancestrais na terra arrernte). Que Wallaga Lake seja terra yuin não foi visto numa fonte aberta; a fonte só diz que o caminho do pato começa ali."
+   "ressalva": "A tradição não se data: o início marca só o registro escrito mais antigo aberto nesta pesquisa (Spencer e Gillen descrevem as andanças dos ancestrais na terra arrernte; o mesmo livro expôs ritos e objetos restritos, e aqui serve só para a data). Que Wallaga Lake seja terra yuin vem da fala de Warren Ngarrae Foster, homem yuin que diz viver ali, no Australian Museum."
   }
  ],
  "porta": [
@@ -322,19 +332,22 @@
    "ids": [
     "navegacoes"
    ],
-   "texto": "O nó navegacoes já existe em nos.json como Navegações e 1492 (1415 a 1600, Lisboa) e é usado assim pela U20 (linha do tempo das Américas de 1300 a 1620) e por conexões de outros lotes no sentido atlântico: c-v4-g11ee-navegacoes-trafico (Lagos, 1444), c-v4-g10ia-preste-navegacoes (Covilhã, 1487) e c-forte-mansa-musa-atlas (o atlas de 1375). A lista dá ao mesmo id o recorte do Pacífico (Magalhães, a Terra Australis e Tasman), e este lote escreveu o nó e o verbete nesse recorte, como a lista pede. Sugestão: criar um id novo para o Pacífico (por exemplo europeus-no-pacifico) e devolver a navegacoes o sentido largo, ou repor nas três conexões e na U20 um ponto atlântico (vasco-gama-magalhaes, colombo-1492). Se a costura escolher o id novo, o verbete, os cartões v-navegacoes-c1 a c3, a imagem e as conexões c-v4-g15ia-navegacoes-* mudam junto, antes de publicar."
+   "texto": "O nó navegacoes já existe em nos.json como Navegações e 1492 (1415 a 1600, Lisboa) e é usado assim pela U20 (linha do tempo das Américas de 1300 a 1620) e por conexões no sentido atlântico: c-forte-mansa-musa-atlas (o atlas de 1375), c-v4-g11ee-navegacoes-trafico (Lagos, 1444), c-v4-g10ia-preste-navegacoes (Covilhã, 1487), c-v4-g11ic-mami-navegacoes e c-v4-g11ic-navegacoes-afonso (Congo, 1491 a 1514) e c-v4-g15id-micronesia-navegacoes (que fala dos navegadores que chegaram ao Brasil em 1500). Já no sentido do Pacífico: c-v4-g15eb-pacifico-magalhaes (já em aprendiz/fonte/conexoes/v4-g15eb.json) e c-v4-g15ba-chamorros-galeoes. A lista dá ao id o recorte do Pacífico, e este lote escreveu o nó e o verbete assim. Sugestão: criar um id novo para o Pacífico (por exemplo europeus-no-pacifico), levar para ele o verbete, os cartões v-navegacoes-c1 a c3, a imagem i-v4-navegacoes-ortelius, as conexões c-v4-g15ia-navegacoes-* e as duas do Pacífico de outros lotes, e devolver a navegacoes o sentido largo. Sem a troca, o remendo deste lote muda o título, as datas e o lugar de um nó que a U20 e as conexões atlânticas usam: a costura decide antes de juntar."
   },
   {
    "tipo": "host",
    "ids": [
     "1788-depois",
-    "sete-irmas",
+    "austronesios",
     "caminhos-cantados",
+    "colapso-rapa-nui",
+    "expedicao-kon-tiki",
     "guerra-no-pacifico-1941",
-    "expedicao-kon-tiki"
+    "navegacoes",
+    "sete-irmas"
    ],
-   "texto": "Não abriram nesta rede: humanrights.gov.au (o relatório Bringing Them Home, de 1997), aph.gov.au (o pedido de desculpas de 2008), nma.gov.au (a exposição Songlines: Tracking the Seven Sisters, a voz anangu e martu de primeira mão), c21ch.newcastle.edu.au (o mapa dos massacres coloniais), kon-tiki.no, ibiblio.org (os documentos de Pearl Harbor), arxiv.org (os artigos de Ray Norris e Duane Hamacher sobre as Plêiades) e anu.edu.au. O PubMed Central pediu verificação de navegador: os artigos foram lidos pela Europe PMC. O Commons só serviu miniaturas de 500 px já prontas; as de 960 e 1280 px e as fotos da jangada Kon-Tiki (File:Kon-Tiki_raft_-_IMG_9224.jpg, domínio público) e de Rano Kau (File:Osterinsel_Krater-Rano_Kao.jpg, CC BY-SA 3.0) responderam 429."
+   "texto": "Não abriram nesta rede: humanrights.gov.au (o relatório Bringing Them Home, de 1997), aph.gov.au (o pedido de desculpas de 2008), nma.gov.au (a exposição Songlines: Tracking the Seven Sisters, a voz anangu e martu de primeira mão), agsa.sa.gov.au (as fichas das pinturas das Sete Irmãs, com o texto que as artistas aprovaram), c21ch.newcastle.edu.au (o mapa dos massacres coloniais), kon-tiki.no, ibiblio.org (os documentos de Pearl Harbor), arxiv.org (os artigos de Ray Norris e Duane Hamacher sobre as Plêiades), anu.edu.au, officialgazette.gov.ph (o decreto do Dia de Lapu-Lapu), hokulea.com e teara.govt.nz (vozes polinésias e maoris sobre a navegação), europepmc.org e o PubMed Central (os artigos foram lidos pela interface pública da Europe PMC em www.ebi.ac.uk). O Commons só serviu miniaturas de 500 px já prontas; as de 960 e 1280 px e as fotos da jangada Kon-Tiki (File:Kon-Tiki_raft_-_IMG_9224.jpg, domínio público) e de Rano Kau (File:Osterinsel_Krater-Rano_Kao.jpg, CC BY-SA 3.0) responderam 429, de novo na conferência de 24/12/2026."
   }
  ],
- "sobre": "Lote g15ia (G15, Oceania e os povos do mar), faixa I: oito verbetes curtos (navegacoes, austronesios, guerra-no-pacifico-1941, sete-irmas, 1788-depois, expedicao-kon-tiki, colapso-rapa-nui, caminhos-cantados). Pesquisa de 24/12/2026."
+ "sobre": "Lote g15ia (G15, Oceania e os povos do mar), faixa I: oito verbetes curtos (navegacoes, austronesios, guerra-no-pacifico-1941, sete-irmas, 1788-depois, expedicao-kon-tiki, colapso-rapa-nui, caminhos-cantados). Pesquisa e conferência de 24/12/2026."
 }

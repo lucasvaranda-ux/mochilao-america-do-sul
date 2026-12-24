@@ -1,0 +1,237 @@
+{
+ "v": 1,
+ "no": "sarah-baartman",
+ "lote": "g10ie",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Saartjie Baartman",
+  "Saartje Baartman",
+  "Sara Baartman",
+  "Sarah Bartmann",
+  "Saartjie"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Sarah Baartman foi uma mulher khoekhoe do Cabo, na África do Sul, levada em 1810 para ser exibida em Londres e depois em Paris como espetáculo e como prova de uma ciência da raça; morreu em 1815, e o corpo dela só voltou para casa em 2002."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1789,
+      "ate": 2002,
+      "marcos": [
+       {
+        "ano": 1789,
+        "titulo": "Nasce perto do rio Gamtoos, no Cabo",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1810,
+        "titulo": "Levada a Londres e exibida em Piccadilly",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1814,
+        "titulo": "Levada a Paris e vendida a Jean Riaux",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1815,
+        "titulo": "Morre em Paris; o corpo vai para Cuvier",
+        "afirma": "f4"
+       },
+       {
+        "ano": 2002,
+        "titulo": "Volta e é enterrada em Hankey",
+        "afirma": "f5"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1789 a 2002: o nascimento perto do rio Gamtoos, no Cabo (c. 1789); a viagem a Londres e a exibição em Piccadilly (1810); a ida a Paris, onde foi vendida a Jean Riaux (1814); a morte em Paris e a entrega do corpo ao anatomista Georges Cuvier (1815); e a volta dos restos e o enterro em Hankey, na África do Sul (2002)."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Ela nasceu por volta de 1789 perto do rio Gamtoos, no atual Cabo Oriental. Saartjie é o diminutivo holandês de Sarah, um nome de criada de colono; o nome khoekhoe dela não se sabe. Trabalhou numa fazenda e depois em casas da Cidade do Cabo, como lavadeira, babá e ama de leite na casa de Hendrik Cesars.",
+      "Em 1810, Cesars e o cirurgião Alexander Dunlop a levaram para a Inglaterra, e em Londres ela foi exibida ao público em Piccadilly. Em 1811 foi batizada em Manchester. Por volta de setembro de 1814 foi levada a Paris e vendida a Jean Riaux. Em março de 1815, Georges Cuvier e outros naturalistas a examinaram. Morreu em Paris no fim daquele ano, de uma doença."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A voz que ficou nos papéis",
+     "texto": [
+      "Quase tudo o que se escreveu sobre ela foi escrito por quem a exibia ou a estudava. Em Londres e em Paris, ela era exibida como a “Vênus hotentote”. As imagens dela circularam em livros de medicina e de ciência como prova de diferença de raça, e os relatos europeus a pintaram como prostituta, vítima ou bêbada.",
+      "Uma das poucas vezes em que a voz dela aparece é num tribunal. Em novembro de 1810, a African Association, do abolicionista Zachary Macaulay, levou o caso dela à justiça de Londres. Ela depôs em holandês, com intérpretes, e disse que tinha aceitado vir por seis anos e que ninguém a prendia. O caso foi arquivado."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Depois da morte, Cuvier recebeu o corpo e o dissecou. O esqueleto e um molde do corpo ficaram expostos no Museu do Homem, em Paris, de 1816 até 1974; o molde só saiu de cena em 1976.",
+      "Em 1994, Nelson Mandela pediu formalmente à França que devolvesse os restos. Em 1998, a poeta Diana Ferrus escreveu Eu vim te levar para casa (I've come to take you home), e um senador francês usou o poema para defender a lei da devolução. Em 2002, Sarah Baartman foi enterrada em Hankey, no vale onde nasceu, hoje patrimônio nacional. O nome dela está num centro de apoio a mulheres e crianças na Cidade do Cabo (1999), num distrito do Cabo Oriental (2015) e num salão da Universidade da Cidade do Cabo (2018)."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Sarah Baartman nasceu por volta de 1789, perto do rio Gamtoos, no atual Cabo Oriental, de família khoekhoe. Saartje e Saartjie são diminutivos holandeses de Sarah, e o nome, segundo Crais e Scully, a marcava como criada de colono; o nome original dela não se sabe (Ssehura foi sugerido, sem confirmação). Por volta dos dez anos trabalhou na fazenda de Peter Cezar e depois em casas da Cidade do Cabo, como lavadeira, babá e ama de leite de Hendrik Cesars. Em 1810, Hendrik Cesars e o cirurgião Alexander Dunlop a levaram para a Inglaterra. Foi batizada na catedral de Manchester em 1º de dezembro de 1811. Por volta de setembro de 1814, Henry Taylor a levou para a França e a vendeu a S. Réaux, cujo nome verdadeiro era Jean Riaux. Em março de 1815, Georges Cuvier e outros naturalistas a examinaram no Jardin du Roi. Morreu em 29 de dezembro de 1815.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que se apoia sobretudo em Crais e Scully (2009); o livro não foi aberto. A própria Wikipedia dá a morte em 29 de dezembro de 1815 num lugar e em 1º de janeiro de 1816 em outro.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Sarah Baartman, mulher khoekhoe da África do Sul, foi levada para Londres em 1810 por Cezar, que o artigo chama de seu dono holandês, e exibida para divertir o público no número 225 de Piccadilly. As imagens dela, que circularam em contextos médicos e científicos, mostravam o corpo como prova de diferença racial e ficaram no centro do racismo científico. Os relatos europeus a retrataram como prostituta, vítima e bêbada.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "A African Association, liderada pelo abolicionista Zachary Macaulay, levou o caso à justiça; as audiências foram em 24 e 28 de novembro de 1810. Ela depôs em holandês, com intérpretes, e teria dito que concordou por vontade própria em ir à Inglaterra por seis anos e que não estava presa. O caso foi arquivado.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os autos e os jornais de 1810 não foram abertos. A fala dela chegou por intérpretes, e o verbete não diz em que condições ela depôs.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Saartjie Baartman, mulher khoikhoi exibida na Inglaterra e na França como a “Vênus hotentote”, morreu de doença em 1815, e o corpo foi mandado ao anatomista Georges Cuvier para ser dissecado, como um espécime singular de mulher africana. O governo francês só devolveu os restos em 2002.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O esqueleto e o molde do corpo de Sarah Baartman ficaram expostos no Museu do Homem, em Paris, de 1816 a 1974; o esqueleto saiu em 1974 e o molde em 1976. Depois que o Congresso Nacional Africano venceu a eleição de 1994, o presidente Nelson Mandela pediu formalmente à França a devolução. Diana Ferrus escreveu em 1998 o poema I've come to take you home, que teve papel central na campanha; o senador francês Nicolas About usou uma tradução dele para defender o projeto de lei. Os restos foram enterrados em Hankey, onde ela nasceu, em 2002, e o túmulo é patrimônio nacional. Levam o nome dela o Saartjie Baartman Centre for Women and Children, na Cidade do Cabo (1999), o distrito municipal Sarah Baartman, antes Cacadu (2015), e o Sarah Baartman Hall da Universidade da Cidade do Cabo (2018).",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a lei francesa de 2002 e o discurso do enterro não foram abertos.",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-sarah-baartman-c1",
+   "tipo": "pergunta",
+   "frente": "Quem levou o caso de Sarah Baartman à justiça de Londres em 1810?",
+   "verso": "A African Association, do abolicionista Zachary Macaulay. O caso foi arquivado."
+  },
+  {
+   "id": "v-sarah-baartman-c2",
+   "tipo": "pergunta",
+   "frente": "Que poema ajudou a trazer os restos de Sarah Baartman de volta à África do Sul?",
+   "verso": "Eu vim te levar para casa, de Diana Ferrus, escrito em 1998."
+  },
+  {
+   "id": "v-sarah-baartman-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10ie-baartman-mandela"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Reproductive coercion, medical mistrust, and Black women's health from the antebellum period to the 21st century, International Journal for Equity in Health (2025), na Europe PMC",
+    "url": "https://europepmc.org/article/PMC/PMC12587519",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Um artigo aberto que põe a história de Sarah Baartman ao lado de outras histórias de mulheres negras e da medicina."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém khoekhoe nem por uma historiadora da África do Sul."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Wikipedia em inglês, verbete Sarah Baartman",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Sarah_Baartman",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Medical specimens and the erasure of racial violence: the case of Harriet Cole, Medical Humanities (2023), na Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://europepmc.org/article/PMC/PMC10511999",
+   "ano": 2023,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Reproductive coercion, medical mistrust, and Black women's health from the antebellum period to the 21st century, International Journal for Equity in Health (2025), na Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://europepmc.org/article/PMC/PMC12587519",
+   "ano": 2025,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Nenhuma imagem, de propósito: as gravuras e os cartazes da época mostram o corpo dela como espetáculo. O livro de Crais e Scully (2009) e o de Rachel Holmes (2007) só existem como empréstimo no Internet Archive. O artigo da Medical History (2025) sobre Carl Gustav Carus confirma que os restos dela estavam numa sala de exposição privada da galeria de anatomia de Cuvier em 1835."
+}
