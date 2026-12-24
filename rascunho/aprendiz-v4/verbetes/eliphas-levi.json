@@ -1,0 +1,642 @@
+{
+ "v": 1,
+ "no": "eliphas-levi",
+ "lote": "g04ec",
+ "molde": "pessoa",
+ "tamanho": "completo",
+ "nomes": [
+  "Alphonse Louis Constant",
+  "Abbé Constant",
+  "Abade Constant",
+  "Éliphas Lévi Zahed"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Éliphas Lévi é o nome com que Alphonse Louis Constant, filho de um sapateiro de Paris e ex-seminarista, assinou os livros de magia. O Dogma e ritual da alta magia, de 1855 e 1856, juntou cabala, tarô e magia cerimonial, com 22 capítulos em cada parte, um para cada trunfo do tarô.",
+      "Desse livro bebeu muito do ocultismo que veio depois, da Golden Dawn à teosofia."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f5",
+      "f7",
+      "f11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "1810, Paris",
+     "texto": [
+      "Alphonse Louis Constant nasceu em Paris, em 1810, filho de um sapateiro pobre. Um padre da paróquia notou o menino, e ele estudou de graça no seminário de Saint-Sulpice, para ser padre.",
+      "Chegou a diácono, mas não a padre. Uma versão diz que foi expulso por ideias estranhas sobre a doutrina; outra, que saiu por dúvidas."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "1839, um sótão em Paris",
+     "texto": [
+      "Em 1839, o amigo Alphonse Esquiros o levou a ver o Mapah, um profeta chamado Ganneau. Num sótão pobre, com um manto velho de mulher por cima da roupa, o Mapah dizia ser Luís XVII de volta à terra. Os dois foram rir dele e saíram vencidos pela eloquência.",
+      "Daí saíram, conta Lévi, o Evangelho do povo e a Bíblia da liberdade, de 1841. Segundo Waite, um livro dessa leva rendeu ao autor seis meses de prisão."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "1854, Londres",
+     "texto": [
+      "Na primavera de 1854, Constant foi a Londres. Ali, conta ele, uma senhora de véu, que nunca nomeou, quis lhe mostrar um gabinete de magia. Em 24 de julho, numa sala de torre, vestido de branco, com espada e coroa de verbena, ele chamou o fantasma de Apolônio de Tiana.",
+      "Viu uma figura magra numa mortalha, sentiu o braço dormente e desmaiou. Para ele, ter visto e tocado bastava para provar a força das cerimônias. Mas escreveu que não era tão alucinado para afirmar, nem tão leviano para crer, que tinha visto o próprio Apolônio."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "1855 e 1856, o Dogma e o Ritual",
+     "texto": [
+      "Em 1851, Constant ainda escrevia como homem da Igreja: publicou um Dicionário de literatura cristã, sem nenhum sinal de ciência oculta.",
+      "O Dogma da alta magia saiu em 1855 e o Ritual em 1856. Daí em diante ele foi Éliphas Lévi, nome que seria a forma hebraica do seu. Vieram depois a História da magia, em 1860, e A chave dos grandes mistérios, em 1861."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "1875, Paris",
+     "texto": [
+      "Lévi viveu das aulas e das cartas a alunos; um deles, o barão Spedalieri, guardou nove volumes delas. Sobreviveu à guerra de 1870 com a Prússia e morreu em 1875, recebendo os últimos ritos da Igreja."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1810,
+      "ate": 1877,
+      "marcos": [
+       {
+        "ano": 1810,
+        "titulo": "Nasce em Paris, filho de um sapateiro",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1839,
+        "titulo": "Com Esquiros, conhece o profeta Ganneau",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1841,
+        "titulo": "A Bíblia da liberdade; depois, a prisão",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1851,
+        "titulo": "O Dicionário de literatura cristã",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1854,
+        "data": "24 de julho",
+        "titulo": "Em Londres, chama Apolônio de Tiana",
+        "afirma": "f5"
+       },
+       {
+        "ano": 1855,
+        "titulo": "Sai o Dogma da alta magia",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1856,
+        "titulo": "Sai o Ritual, com o Baphomet",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1860,
+        "titulo": "A História da magia",
+        "afirma": "f9"
+       },
+       {
+        "ano": 1875,
+        "titulo": "Morre em Paris",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1877,
+        "titulo": "Blavatsky cita Lévi em Ísis sem véu",
+        "afirma": "f10",
+        "no": "teosofia"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1810 a 1877: o nascimento em Paris (1810); a visita ao profeta Ganneau com Esquiros (1839); a Bíblia da liberdade (1841) e a prisão; o Dicionário de literatura cristã (1851); o chamado de Apolônio em Londres, em 24 de julho de 1854; o Dogma (1855) e o Ritual, com o Baphomet (1856); a História da magia (1860); a morte em Paris (1875); e Blavatsky citando Lévi em Ísis sem véu (1877)."
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A luz astral",
+     "texto": [
+      "Quando conta o que viu em Londres, Lévi explica o que, para ele, se chama numa evocação. Não há prova, diz, de que os espíritos desçam até nós; o mais provável é o contrário. O que se chama são as lembranças que eles deixaram na luz astral, o reservatório comum do magnetismo universal.",
+      "Os perfumes, os espelhos e os sinais, diz ele, embriagam a imaginação de quem é nervoso e impressionável. Por isso chama a prática de destrutiva e perigosa."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Vinte e dois capítulos, vinte e duas letras",
+     "texto": [
+      "O Dogma e o Ritual têm 22 capítulos cada, o número dos trunfos maiores do tarô. No esquema de Lévi, cada trunfo responde a uma letra do alfabeto hebraico, e uma letra hebraica abre cada capítulo.",
+      "Waite, que traduziu o livro para o inglês, achou as correspondências confusas: para ele, o Mago do tarô nada tem a ver com o candidato à iniciação."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "As dez sefirot e os vinte e dois tarôs formam o que os cabalistas chamam de os trinta e dois caminhos da ciência absoluta.",
+     "obra": "Dogma e ritual da alta magia",
+     "onde": "Dogma, capítulo 10, A cabala",
+     "autor": "Éliphas Lévi",
+     "tradutor": "tradução do Aprendiz a partir da versão inglesa de A. E. Waite",
+     "fonte": "s1"
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "O Baphomet",
+     "texto": [
+      "Para o frontispício do Ritual, Lévi desenhou um bode sentado num cubo, com os pés sobre uma bola, uma tocha entre os chifres e um pentagrama na testa. Chamou-o de Baphomet de Mendes e disse estar convencido de que os templários o adoravam. Mas, para quem adora esse sinal, escreveu, ele não é o diabo: é o deus Pã.",
+      "Depois explicou cada parte. A tocha é a inteligência que equilibra; o pentagrama com uma ponta para cima faz dele um símbolo da luz. As mãos apontam para duas luas, a branca de Chesed, em cima, e a negra de Geburah, embaixo: a misericórdia e a justiça em acordo. O temido Baphomet, concluiu, é só um hieróglifo inocente, e até piedoso."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-eliphas-levi-baphomet"
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Os amigos de Paris e as mesas que giram",
+     "texto": [
+      "Em Paris, Constant andou com o escritor Alphonse Esquiros e com o profeta Ganneau, que se dizia Luís XVII de volta.",
+      "As mesas girantes não o convenceram: em 1860 ele escreveu que as almas dos mortos não estão à nossa volta, como supõem os que fazem girar mesas, e que as mesas só escrevem incoerências e injúrias."
+     ],
+     "afirma": [
+      "f2",
+      "f9"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Os leitores de longe",
+     "texto": [
+      "Em Nova York, em 1877, Helena Blavatsky citou Lévi muitas vezes em Ísis sem véu. Aproximou a luz astral dele da Akasa, que, segundo ela, os sábios da Índia conheciam havia milhares de anos.",
+      "No glossário do livro, ela diz que a palavra ocultista é usada pelos cabalistas franceses, e manda ler as obras de Éliphas Lévi."
+     ],
+     "afirma": [
+      "f10"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Alphonse Esquiros",
+        "linha": "Escritor e amigo. Levou Constant ao profeta Ganneau em 1839.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Ganneau",
+        "outros_nomes": [
+         "o Mapah"
+        ],
+        "linha": "Profeta de um sótão de Paris que se dizia Luís XVII de volta à terra.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Senhora de véu de Londres",
+        "linha": "Quis mostrar a Lévi um gabinete de magia em 1854. Ele prometeu nunca dizer o nome dela.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Barão Spedalieri",
+        "linha": "Amigo e aluno de Lévi. Guardou nove volumes das cartas que o mestre mandava aos alunos.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Arthur Edward Waite",
+        "outros_nomes": [
+         "A. E. Waite"
+        ],
+        "linha": "Tradutor de Lévi para o inglês e crítico dele: achava a magia uma região de ilusão.",
+        "afirma": "f8"
+       },
+       {
+        "nome": "Helena Blavatsky",
+        "linha": "Citou Lévi em Ísis sem véu, em 1877, e ligou a luz astral dele à Akasa.",
+        "no": "teosofia",
+        "afirma": "f10"
+       },
+       {
+        "nome": "Józef Maria Hoene-Wroński",
+        "linha": "Pensador polonês. Para Papus, iniciou Lévi no ocultismo; para Strube, a influência foi breve.",
+        "afirma": "f12"
+       },
+       {
+        "nome": "Papus",
+        "outros_nomes": [
+         "Gérard Encausse"
+        ],
+        "linha": "Ocultista francês que contou a virada de Lévi como uma iniciação por Wroński.",
+        "afirma": "f12"
+       }
+      ]
+     },
+     "descricao": "Quem é quem na vida de Lévi. Alphonse Esquiros: o amigo que o levou ao profeta, em 1839. Ganneau, o Mapah: o profeta que se dizia Luís XVII. Senhora de véu de Londres: a que quis lhe mostrar um gabinete de magia em 1854. Barão Spedalieri: amigo e aluno, que guardou as cartas. Arthur Edward Waite: tradutor e crítico. Helena Blavatsky: citou Lévi em 1877. Józef Maria Hoene-Wroński: o pensador polonês. Papus: o ocultista que contou a virada de Lévi como iniciação."
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g04ec-levi-espiritismo",
+      "c-v4-g04ec-levi-teosofia",
+      "c-v4-g04ec-levi-cabala-crista"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Do tarô à Golden Dawn",
+     "texto": [
+      "Lévi pôs as cartas do tarô dentro do seu sistema de magia, e desde então o tarô faz parte das ferramentas dos magos do Ocidente.",
+      "A Ordem Hermética da Aurora Dourada, a Golden Dawn, deve muito a ele, e Aleister Crowley, que passou por ela, também. A teosofia de Blavatsky bebeu na mesma fonte."
+     ],
+     "afirma": [
+      "f11",
+      "f7"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g04ec-levi-taro",
+       "c-v4-g04ec-levi-golden-dawn"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O mago visto pelo tradutor",
+     "texto": [
+      "Waite, que traduziu Lévi para o inglês, o chamou de grande expositor das supostas ciências ocultas: foi ele quem as pôs de novo diante do público, em meados do século 19, com roupa nova.",
+      "Mas, para Waite, o próprio exame de Lévi mostra, com uma só ressalva, que a magia não tem fundamento na verdade das coisas. E as ciências ocultas, dizia, são caminhos de perigo, quando não são de faz de conta."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g04ec-levi-taro",
+      "c-v4-g04ec-levi-golden-dawn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Socialista arrependido, iniciado ou socialista até o fim?",
+     "texto": [
+      "Waite contava que Constant trocou o socialismo por uma espécie de imperialismo e, depois do Dogma e ritual, recuou do que tinha ensinado, num acordo pouco sincero com a Igreja.",
+      "O ocultista Papus e o biógrafo Paul Chacornac contaram a virada como uma iniciação pelo polonês Hoene-Wroński. O historiador Julian Strube acha essa influência breve e superficial: para ele, o ocultismo de Constant saiu direto das ideias socialistas, que ele defendeu a vida inteira."
+     ],
+     "afirma": [
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Alphonse Louis Constant nasceu em Paris em 1810, filho de um sapateiro, ao que parece muito pobre. Um padre da paróquia notou o menino, e ele estudou de graça no seminário de Saint-Sulpice, para ser padre. Recebeu as ordens menores e chegou a diácono, mas saiu do seminário antes do sacerdócio. Uma versão diz que foi expulso por ideias estranhas sobre a doutrina; outra, que deixou o caminho de padre por dúvidas e escrúpulos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Na História da magia (livro 7, capítulo 5), Lévi conta que, numa manhã de 1839, o amigo Alphonse Esquiros o levou a visitar o Mapah, um profeta chamado Ganneau. Num sótão pobre, um homem barbado, com um manto velho de mulher por cima da roupa, falava com uma eloquência contagiosa e dizia, em confidência, ser Luís XVII de volta à terra. Os dois foram para se divertir e saíram vencidos pela eloquência dele. Dali nasceram, diz Lévi, o Evangelho do povo e a Bíblia da liberdade, loucuras que Esquiros e o amigo pagaram caro.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Segundo Waite, o que saiu da visita ao profeta foi um livro, que ele chama de Evangelho da liberdade, e que rendeu ao autor seis meses de prisão. Na lista de obras do mesmo prefácio, a Bíblia da liberdade é de 1841 e teria sido apreendida e condenada. Solto, Constant fez uma espécie de missão pelo interior, falando ao povo do campo. Waite registra também outra versão: o folheto seria A voz da fome, de 1846, com um ano de prisão e multa de mil francos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Éliphas Lévi Zahed é um pseudônimo que, se diz, é a forma hebraica de Alphonse Louis Constant. Em 1851, ele publicou um grande Dicionário de literatura cristã numa coleção do abade Migne, sem nenhum sinal de ciência oculta. O Dogma da alta magia saiu em 1855 e o Ritual em 1856, seguidos da História da magia, em 1860, e de A chave dos grandes mistérios, em 1861. Lévi vivia das aulas e das cartas a alunos; o barão Spedalieri guardou nove volumes delas. Sobreviveu à guerra de 1870 com a Prússia e morreu em 1875, recebendo os últimos ritos da Igreja.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "No Dogma (capítulo 13, A necromancia), Lévi conta que foi a Londres na primavera de 1854. Uma senhora vestida de preto, de véu espesso, que ele promete nunca nomear, quis lhe mostrar um gabinete de magia completo. Em 24 de julho, depois de 21 dias de preparo, numa sala de torre, vestido de branco, com uma espada e uma coroa de verbena, ele chamou o fantasma de Apolônio de Tiana. Viu uma figura magra, envolta numa espécie de mortalha, sentiu o braço dormente até o cotovelo e caiu numa espécie de desmaio. Afirma só que viu e tocou, e diz que isso basta para provar a força real das cerimônias mágicas. Mas diz também que não é tão alucinado para afirmar, nem tão leviano para crer, que viu o próprio Apolônio: os perfumes, os espelhos e os sinais embriagam a imaginação. Não há prova nenhuma, escreve, de que os espíritos deixem as esferas altas para falar conosco; o mais provável é o contrário. O que se evoca são as lembranças que eles deixam na luz astral, o reservatório comum do magnetismo universal. Chama a prática de destrutiva e perigosa.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Na explicação das figuras do livro e no Ritual (capítulo 15, O sabá dos feiticeiros), Lévi explica o bode do frontispício: o bode do sabá, o Baphomet de Mendes. Diz estar convencido de que os grão-mestres templários adoravam o Baphomet, mas que, para quem adora esse sinal, ele não é o diabo, e sim o deus Pã. É uma figura panteísta e mágica do absoluto, sentada num cubo, com os pés sobre uma bola. A tocha entre os chifres é a inteligência que equilibra. O pentagrama com uma ponta para cima, na testa, basta para fazer dele um símbolo da luz. As duas mãos fazem o sinal do ocultismo: uma aponta para a lua branca de Chesed, em cima, e a outra para a lua negra de Geburah, embaixo, e o sinal diz a concordância entre a misericórdia e a justiça. Um braço é de mulher e o outro de homem, como no andrógino de Khunrath. E Lévi conclui que o temido Baphomet, como todos os ídolos monstruosos, é só um hieróglifo inocente, e até piedoso.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Lévi divide o Dogma e o Ritual em 22 capítulos cada, o número dos trunfos maiores do tarô. No esquema dele, cada trunfo responde a uma letra do alfabeto hebraico, e cada capítulo, aos dois: por isso uma letra hebraica abre cada capítulo. Ele escreve que as dez sefirot e os vinte e dois tarôs formam o que os cabalistas chamam de os 32 caminhos da ciência absoluta. Waite, o tradutor, acha as correspondências confusas: para ele, o Mago do tarô nada tem a ver com o candidato à iniciação.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "tipo": "leitura",
+   "texto": "Para Waite, Lévi é o grande expositor de todas as supostas ciências ocultas, e foi ele quem, em meados do século 19, as pôs de novo diante do público, com uma roupa nova e mais atraente. Mas Waite conclui que, pelo longo exame do próprio Lévi, e com uma única ressalva que ele explica depois, a magia não tem fundamento na verdade das coisas e pertence só à região da ilusão. E diz que as ciências ocultas são caminhos de perigo, quando não são caminhos de faz de conta e de impostura.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A. E. Waite, prefácio à tradução inglesa da História da magia (2ª edição, 1922)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "Na História da magia, de 1860, Lévi escreve que as almas dos mortos não estão à nossa volta, como supõem os que fazem girar mesas: os que amamos ainda podem nos ver e aparecer, mas só por miragem e reflexo, no espelho comum que é a luz. E diz que as mesas girantes só escrevem incoerências e injúrias.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Em Ísis sem véu (Nova York, 1877), Helena Blavatsky cita Lévi muitas vezes. No glossário, diz que a palavra ocultista é usada pelos cabalistas franceses e manda ver as obras de Éliphas Lévi. E aproxima a luz astral, como Lévi a explica no Dogma e ritual, da Akasa: a força que, segundo ela, os sábios e mágicos da Índia e os adeptos de todos os países conheciam havia milhares de anos.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "tipo": "fato",
+   "texto": "Lévi pôs as cartas do tarô no sistema mágico dele, e por isso o tarô virou parte das ferramentas dos magos do Ocidente. Teve um impacto profundo na magia da Ordem Hermética da Aurora Dourada, a Golden Dawn, e depois em Aleister Crowley, que tinha sido membro dela. E influenciou Helena Blavatsky e a Sociedade Teosófica.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos que ela cita (Josephson-Storm, entre outros) não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "tipo": "disputa",
+   "texto": "Discute-se de onde veio a virada de Constant para o ocultismo, e o que ela fez com o socialismo dele.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "O lado de Waite foi lido no prefácio dele; os de Papus, Chacornac e Strube vêm da Wikipedia em inglês, e os livros e artigos que ela resume não foram abertos.",
+   "de_quem": "A. E. Waite; Papus e Paul Chacornac; Julian Strube, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Waite conta que Constant trocou o socialismo por uma espécie de imperialismo transcendental, e que nos livros posteriores ao Dogma e ritual recuou do que tinha ensinado, num acordo pouco sincero com a Igreja.",
+     "de_quem": "A. E. Waite, prefácio biográfico a Transcendental Magic",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para o ocultista Papus e para o biógrafo Paul Chacornac, a virada para o ocultismo veio de uma iniciação pelo polonês Józef Maria Hoene-Wroński.",
+     "de_quem": "Papus e Paul Chacornac, segundo a Wikipedia em inglês",
+     "fonte": "s5"
+    },
+    {
+     "texto": "O historiador Julian Strube acha que a influência de Wroński foi breve, entre 1852 e 1853, e superficial. Para ele, o ocultismo de Constant nasceu direto das ideias socialistas dele, que ele continuou a defender a vida inteira.",
+     "de_quem": "Julian Strube (2016), segundo a Wikipedia em inglês",
+     "fonte": "s5"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-eliphas-levi-c1",
+   "tipo": "pergunta",
+   "frente": "Qual era o nome de batismo de Éliphas Lévi?",
+   "verso": "Alphonse Louis Constant. Éliphas Lévi seria a forma hebraica desse nome."
+  },
+  {
+   "id": "v-eliphas-levi-c2",
+   "tipo": "pergunta",
+   "frente": "Por que o Dogma e ritual da alta magia tem 22 capítulos em cada parte?",
+   "verso": "Por causa dos 22 trunfos maiores do tarô, que Lévi liga às 22 letras do alfabeto hebraico."
+  },
+  {
+   "id": "v-eliphas-levi-c3",
+   "tipo": "pergunta",
+   "frente": "O que o pentagrama com uma ponta para cima, na testa do Baphomet, quer dizer para Lévi?",
+   "verso": "Que a figura é um símbolo da luz. A tocha entre os chifres é a inteligência que equilibra.",
+   "img": "i-v4-eliphas-levi-baphomet"
+  },
+  {
+   "id": "v-eliphas-levi-c4",
+   "tipo": "pergunta",
+   "frente": "Depois de chamar Apolônio de Tiana em Londres, em 1854, Lévi diz que viu o próprio Apolônio?",
+   "verso": "Não. Diz que viu e tocou alguma coisa, e que isso bastava para provar a força das cerimônias. Mas não é tão alucinado para crer que era Apolônio: a cerimônia embriaga a imaginação. E chama a prática de perigosa."
+  },
+  {
+   "id": "v-eliphas-levi-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g04ec-levi-teosofia"
+  },
+  {
+   "id": "v-eliphas-levi-c6",
+   "tipo": "onde",
+   "frente": "Em que cidade Lévi nasceu, estudou para padre e morreu?",
+   "no": "eliphas-levi"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-eliphas-levi-historia-da-magia",
+   "por_que": "A história da magia contada por Lévi, com as lembranças dele do profeta Ganneau e das mesas girantes, na edição brasileira."
+  },
+  {
+   "site": {
+    "titulo": "Éliphas Lévi, Transcendental Magic, tradução de A. E. Waite, no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.219124",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O Dogma e o Ritual inteiros em inglês, com o prefácio biográfico de Waite, a noite de Londres e a explicação do Baphomet."
+  },
+  {
+   "site": {
+    "titulo": "Éliphas Lévi, The History of Magic, tradução de A. E. Waite, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/70033",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A História da magia em inglês, com o prefácio em que Waite diz o que pensa do mestre."
+  },
+  {
+   "site": {
+    "titulo": "H. P. Blavatsky, Isis Unveiled, volume 1 (1877), no Internet Archive",
+    "url": "https://archive.org/details/cu31924092304579",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Para ver como a teosofia leu Lévi: a luz astral, a Akasa e a palavra ocultista no glossário."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso do esoterismo ocidental."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Éliphas Lévi, Transcendental Magic: its Doctrine and Ritual, tradução, notas e prefácio biográfico de A. E. Waite, edição nova e revista (Londres, Rider), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.219124",
+   "autor": "Éliphas Lévi",
+   "ano": 1896,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Éliphas Lévi, The History of Magic, tradução, prefácio e notas de A. E. Waite, 2ª edição (Londres, William Rider and Son, 1922), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/70033",
+   "autor": "Éliphas Lévi",
+   "ano": 1922,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Éliphas Lévi, Histoire de la magie (Paris, 1860), texto francês no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/21013",
+   "autor": "Éliphas Lévi",
+   "ano": 1860,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "H. P. Blavatsky, Isis Unveiled, volume 1 (Nova York, J. W. Bouton, 1877), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cu31924092304579",
+   "autor": "Helena Petrovna Blavatsky",
+   "ano": 1877,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Éliphas Lévi",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/%C3%89liphas_L%C3%A9vi",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g04ec, pesquisa e conferência em 24/12/2026. Na conferência, o Dogma e ritual foi relido na tradução de Waite (Internet Archive), a História da magia em francês e em inglês (Project Gutenberg) e Ísis sem véu (Internet Archive). Corrigido: o livro da prisão (Waite o chama de Evangelho da liberdade; a Bíblia da liberdade é de 1841), a noite de Londres (Lévi diz que ver e tocar bastava para provar a força das cerimônias) e o Baphomet (para quem o adora, é o deus Pã). Os estudos de Julian Strube (a revista Correspondences e o repositório da Universidade de Amsterdã) não abriram pelo proxy: o que ele diz vem da Wikipedia, em grau médio. A edição brasileira da História da magia foi vista só no Google Books, sem o nome do tradutor. Sem vozes: nenhum vídeo ou texto de dentro e de fora conferido em par. Nomes: tirados os títulos de obras e o Baphomet, que não são outros nomes da pessoa."
+}
