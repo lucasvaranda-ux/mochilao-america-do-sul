@@ -1,0 +1,252 @@
+{
+ "v": 1,
+ "no": "virgens-e-deusas",
+ "lote": "g18ie",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Guadalupe e Tonantzin",
+  "Virgem do Cerro e Pachamama",
+  "Pachamama e Maria",
+  "Tonantzin",
+  "Virgen-Cerro",
+  "Marias indígenas"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "No México e nos Andes, a Virgem Maria apareceu em lugares que já eram sagrados para os povos de antes, e alguns a leram como uma mãe indígena disfarçada.",
+      "A pergunta é quem vestiu quem: a Igreja pôs Maria por cima das deusas, o povo pôs as deusas dentro de Maria, ou é só uma semelhança que os estudiosos enxergam?"
+     ],
+     "afirma": [
+      "f2",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "No México: Tonantzin, nossa mãe",
+     "texto": [
+      "Os nahuas contaram a Bernardino de Sahagún que uma das deusas principais se chamava Cihuacoatl, mulher da serpente, e que também a chamavam de Tonantzin, nossa mãe. Ela aparecia vestida de branco, com o cabelo preso de modo a formar dois chifrinhos cruzados na testa, e trazia às costas um berço, como quem leva o filho.",
+      "No morrinho de Tepeyac, escreve Sahagún, havia um templo dessa mãe dos deuses, aonde vinha gente de mais de vinte léguas. Agora que ali está a igreja de Guadalupe, também a chamam Tonantzin, porque os pregadores chamavam Nossa Senhora de Tonantzin."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Nos Andes: a terra que é mãe e o Cerro Rico",
+     "texto": [
+      "Os agostinianos anotaram que os índios de Huamachuco adoram a terra, que chamam pachamama e chucomama, porque ao nascer caem nela; pedem a ela força e milho, e que não se quebrem os arados quando a lavram.",
+      "Mais tarde, uma tela da Casa de Moneda do Potosí pinta Maria revestida pelo Cerro Rico, com o rosto e as mãos brilhando, enquanto o Pai e o Filho seguram uma coroa para coroá-la. Uma cópia simplificada, em La Paz, é de 1720."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Aqui houve contato: a Igreja e os povos de antes estavam no mesmo chão. O que se discute é o sentido. No México, o próprio Sahagún via a coisa de dentro da Igreja: o nome da Mãe de Deus não é Tonantzin, e aquilo lhe parecia uma invenção do demônio para encobrir a idolatria.",
+      "Nos Andes, Teresa Gisbert concluiu, em 1980, que algumas Virgens da colônia eram a transfiguração da Pachamama."
+     ],
+     "afirma": [
+      "f2",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-virgens-guadalupe",
+      "c-v4-g18ea-cerro-guadalupe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Ver uma deusa escondida em cada Maria é também um olhar de fora. Margarita Gentile, que estudou as telas, diz que a Virgem do Cerro não remete a nenhum mito andino: vem de crenças espanholas que ligavam Virgens a montanhas, como Montserrat e a Peña de Francia, cujas imagens apareciam escondidas em morros e matas. O ponto comum a todos, cristãos ou não, era rezar pela vida.",
+      "E o próprio Sahagún, que denunciava o disfarce, conta que o povo continuava vindo de longe a Tepeyac, como antes: o gesto antigo seguiu com o nome novo."
+     ],
+     "afirma": [
+      "f6",
+      "f2"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-virgens-aparicoes",
+      "c-v4-g18ie-virgens-pachamama"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Uma das deusas principais se chamava Cihuacoatl, que quer dizer mulher da serpente, e também a chamavam de Tonantzin, que quer dizer nossa mãe. Os trajes com que aparecia eram brancos, e ela prendia o cabelo de modo a ter como uns chifrinhos cruzados sobre a testa. Diziam também que trazia às costas um berço, como quem traz nele o filho. Sahagún compara a deusa a Eva, enganada pela serpente; a comparação é dele.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o que os nahuas contaram a Bernardino de Sahagún, Historia general, livro 1, capítulo 6, na edição de Bustamante (1829)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Sahagún escreve que, num morrinho do México chamado Tepeacac, que os espanhóis chamam Tepeaquilla e agora se chama Nossa Senhora de Guadalupe, havia um templo dedicado à mãe dos deuses, que chamavam Tonantzin, nossa mãe, com muitos sacrifícios e gente que vinha de mais de vinte léguas. Agora que ali está edificada a igreja de Guadalupe, também a chamam Tonantzin, porque os pregadores chamavam Nossa Senhora, a Mãe de Deus, de Tonantzin. Para ele, o nome próprio da Mãe de Deus não é Tonantzin, e isso parece uma invenção satânica para encobrir a idolatria; a devoção também lhe parece suspeita, porque o povo vem de muito longe a essa Tonantzin, como antigamente, embora haja igrejas de Nossa Senhora em toda parte.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Os índios da região também adoram e reverenciam a terra, que chamam pachamama e chucomama, porque ao nascer caem nela, já que não usam parteiras; e a reverenciam para que lhes dê forças e milho, para que não se canse e para que, quando a lavram, não se quebrem os paus e os arados.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "A relação dos agostinianos não foi aberta; vem citada por Gentile, que diz que ela se crê escrita na Espanha entre 1560 e 1561.",
+   "de_quem": "o que os agostinianos anotaram dos índios de Huamachuco, numa relação citada por Margarita Gentile (2012)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Conhecem-se quatro telas com o tema da Virgem do Cerro, três na Bolívia e uma em Buenos Aires. Na da Casa de Moneda do Potosí, no plano do alto, o Pai e o Filho seguram uma coroa real para coroar Maria, que, no plano do meio, está revestida pelo Cerro Rico e pelo Huayna Potosí, vistos da cidade, com o rosto e as mãos brilhando; sobre o vestido, isto é, os morros, há cenas do trabalho da mina, gente e lhamas carregadas. A tela do Museu de Arte de La Paz, de autor desconhecido, foi pintada em 1720.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "leitura",
+   "texto": "No capítulo A Virgem Maria e a Pachamama, ilustrado com a tela do Potosí, Teresa Gisbert concluiu que algumas Virgens da colônia eram a transfiguração da Pachamama, a Mãe Terra andina, e derivou a imagem da Virgem do Cerro da Virgem da Candelária.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "O livro de Gisbert (1980) não foi aberto; a leitura vem resumida por Gentile, que a contesta.",
+   "de_quem": "Teresa Gisbert, Iconografía y mitos indígenas en el arte (1980), segundo Margarita Gentile",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Para Gentile, a figura da Virgem do Cerro não remete a nenhum mito andino: é a passagem para os Andes de crenças espanholas que ligavam Virgens a montanhas, como Montserrat, a Peña de Francia e a Soterraña, cujas imagens, depois de alguma guerra, muitas vezes eram achadas escondidas em recantos de morros e matas. As culturas de antes do cristianismo também viam esses lugares como moradas de quem dá a água e a fertilidade, como as andinas; o ponto comum a todas, cristãs ou não, era rezar pela subsistência.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Margarita E. Gentile Lafaille (2012)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-virgens-e-deusas-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo Sahagún, por que o povo do México chamava a Virgem de Guadalupe de Tonantzin?",
+   "verso": "Porque os pregadores chamavam Nossa Senhora de Tonantzin, nossa mãe, o nome da deusa que tinha templo no mesmo morro de Tepeyac."
+  },
+  {
+   "id": "v-virgens-e-deusas-c2",
+   "tipo": "pergunta",
+   "frente": "Para Margarita Gentile, de onde vem a imagem da Virgem do Cerro?",
+   "verso": "De crenças espanholas que ligavam Virgens a montanhas, como Montserrat e a Peña de Francia, e não de um mito andino."
+  },
+  {
+   "id": "v-virgens-e-deusas-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ie-virgens-pachamama"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, tomo 3 (1829), no Internet Archive",
+    "url": "https://archive.org/details/historiagenerald13bern_1",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro 11, com Tepeyac, Tonantzin e a desconfiança do frade."
+  },
+  {
+   "site": {
+    "titulo": "Margarita E. Gentile Lafaille, Pachamama y la coronación de la Virgen-Cerro (2012), no Internet Archive",
+    "url": "https://archive.org/details/2.-dialnet-pachamama-yla-coronacion-de-la-virgen-cerro-iconologia-sig-4100946",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "As quatro telas da Virgem do Cerro e a crítica à leitura de Gisbert."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um devoto de Guadalupe, por um nahua nem por alguém quéchua ou aimará."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, tomo 1, livro 1, capítulo 6, edição de Carlos María de Bustamante (México, 1829), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historiagenerald01saha",
+   "autor": "Bernardino de Sahagún",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, livro 11, capítulo 12 e a continuação do autor, tomo 3, edição de Carlos María de Bustamante (México, 1829), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historiagenerald13bern_1",
+   "autor": "Bernardino de Sahagún",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Margarita E. Gentile Lafaille, Pachamama y la coronación de la Virgen-Cerro: iconología, siglos XVI a XX, em Advocaciones marianas de gloria (San Lorenzo del Escorial, 2012), páginas 1141 a 1164, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/2.-dialnet-pachamama-yla-coronacion-de-la-virgen-cerro-iconologia-sig-4100946",
+   "autor": "Margarita E. Gentile Lafaille",
+   "ano": 2012,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

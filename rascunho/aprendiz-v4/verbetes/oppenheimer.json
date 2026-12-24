@@ -1,0 +1,266 @@
+{
+ "v": 1,
+ "no": "oppenheimer",
+ "lote": "g18ie",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "J. Robert Oppenheimer",
+  "Robert Oppenheimer",
+  "Now I am become Death",
+  "Agora me tornei a Morte",
+  "Destruidor de mundos",
+  "Oppenheimer e a Bhagavad Gita"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Um físico que dirigia o laboratório da primeira bomba atômica lembrou, diante dela, um verso de um poema sagrado da Índia.",
+      "A pergunta é o que um texto de outro povo fez na cabeça de um cientista, e o que ele fez com o texto."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A Gita: Krishna mostra quem é",
+     "texto": [
+      "No campo de batalha, Arjuna pede a Krishna que lhe mostre a sua forma divina. Krishna mostra um só corpo que contém o universo inteiro. Se de repente se erguesse no céu o clarão de mil sóis, diz o poema, talvez se pudesse sonhar com aquele brilho.",
+      "Arjuna, com medo, pergunta quem ele é. Krishna responde: tu me vês como o Tempo que mata, o Tempo que leva tudo ao fim. Daquelas fileiras de inimigos, fora tu, nenhum sairá vivo; é por mim que caem, não por ti, e tu és só o meu instrumento. Levanta-te e luta."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Oppenheimer: o verso diante da bomba",
+     "texto": [
+      "Robert Oppenheimer aprendeu sânscrito com Arthur Ryder, em Berkeley, em 1933, e leu a Gita no original. Mais tarde, disse que ela estava entre os livros que mais formaram a sua filosofia de vida.",
+      "Em 1965, lembrando o primeiro teste, ele contou: Vishnu tenta convencer o príncipe a cumprir o seu dever, e diz: agora me tornei a Morte, a destruidora dos mundos. No mesmo ano, um documentário da rede NBC sobre a decisão de lançar a bomba o mostra falando logo depois das imagens da nuvem do teste."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Aqui não há semelhança a explicar: há contato provado. Oppenheimer estudou a língua e leu o poema; o verso que disse é o 32 do capítulo 11, e a tradução é dele.",
+      "Muitos livros trazem a palavra despedaçador no lugar de destruidora, porque assim saiu a primeira versão impressa da história, numa revista Time de 1948."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-oppenheimer-trinity"
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-oppenheimer-gita",
+      "c-v4-g18ie-oppenheimer-hiroshima"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Ler a Gita como uma ordem para cumprir o dever, mesmo que o dever seja destruir, é uma leitura, não a única. Para Gandhi, o poema não é história: sob a forma de uma guerra, ele descreve o duelo que não para no coração de cada pessoa, e o Mahabharata mostra que a guerra é inútil, porque deixa os vencedores chorando.",
+      "E a palavra também muda a cena. Na tradução de Edwin Arnold, Krishna é o Tempo que mata; na de Oppenheimer, é a Morte. O Tempo leva tudo ao fim por si mesmo; a Morte soa como um ato."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-oppenheimer-gandhi"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Arjuna pede a Krishna: se eu puder suportar a visão, mostra-te a mim, Deus eterno. Krishna mostra as suas formas, e o universo inteiro aparece num só corpo. Se de repente se erguesse no céu o clarão de mil sóis, diz o poema, talvez se pudesse sonhar com a majestade e o brilho daquele ser. Arjuna pergunta quem é aquele de rosto tão terrível. Krishna responde: tu me vês como o Tempo que mata, o Tempo que leva tudo ao fim; fora tu, daquelas fileiras de chefes inimigos nenhum sairá vivo do campo; é por mim que eles caem, não por ti; tu és o meu instrumento. Levanta-te, vence os inimigos, luta.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Bhagavad Gita, capítulo 11, na tradução inglesa em verso de Edwin Arnold, The Song Celestial (1885)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Robert Oppenheimer aprendeu sânscrito com Arthur W. Ryder, em Berkeley, em 1933, e chegou a ler no sânscrito original obras como a Bhagavad Gita e o Meghaduta. Mais tarde, citou a Gita como um dos livros que mais moldaram a sua filosofia de vida.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes dela, como as cartas de Oppenheimer, não foram abertas aqui.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Em 1965, lembrando o primeiro teste da bomba, Oppenheimer disse que se lembrou de um verso da escritura hindu, a Bhagavad Gita: Vishnu tenta convencer o príncipe a cumprir o seu dever e diz: agora me tornei a Morte, a destruidora dos mundos. O verso é o 32 do capítulo 11; ele leu a Gita em sânscrito, e a tradução é dele. A palavra despedaçador costuma aparecer no lugar de destruidor porque estava na primeira versão impressa da história, na revista Time de 8 de novembro de 1948.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que não diz nesse trecho em que programa ele falou; a gravação não foi ouvida, e a revista de 1948 não foi aberta.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O documentário The Decision to Drop the Bomb, de 1965, produzido por Fred Freed para a rede NBC e narrado por Chet Huntley, conta como os Estados Unidos decidiram usar a bomba atômica contra o Japão. Perto do fim, depois das imagens da nuvem do primeiro teste em Alamogordo, no Novo México, Robert Oppenheimer fala diante da câmera.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "leitura",
+   "texto": "Desde 1888 e 1889, quando conheceu a Gita, Gandhi sentiu que ela não era uma obra de história: sob a forma de uma guerra física, descreve o duelo que se trava sem parar no coração dos homens, e a guerra física entra só para tornar mais viva a descrição do duelo de dentro. Para ele, o autor do Mahabharata não provou que a guerra é necessária; provou que é inútil, porque fez os vencedores derramar lágrimas de tristeza e de arrependimento e lhes deixou só uma herança de misérias.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "M. K. Gandhi, introdução à sua tradução da Gita em guzerate, na edição inglesa de Mahadev Desai (1946)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Na tradução de Edwin Arnold, de 1885, Krishna diz que é o Tempo que mata, o Tempo que leva tudo ao fim. Na de Oppenheimer, traduzindo ele mesmo o verso, é a Morte, destruidora dos mundos. O parecido é a destruição; o diferente é quem destrói: o Tempo leva tudo ao fim por si; a Morte soa como o ato de alguém.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Comparação nossa entre duas traduções inglesas; o verso não foi lido em sânscrito aqui, e o sentido da palavra no original fica para quem lê sânscrito.",
+   "de_quem": "Leitura do Aprendiz, a partir da tradução de Edwin Arnold e da fala de Oppenheimer como a Wikipedia a registra",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-oppenheimer-c1",
+   "tipo": "pergunta",
+   "frente": "Que verso Oppenheimer disse ter lembrado ao recordar o primeiro teste da bomba?",
+   "verso": "Agora me tornei a Morte, a destruidora dos mundos: o verso 32 do capítulo 11 da Bhagavad Gita, na tradução dele mesmo."
+  },
+  {
+   "id": "v-oppenheimer-c2",
+   "tipo": "pergunta",
+   "frente": "Como Gandhi lia a guerra da Bhagavad Gita?",
+   "verso": "Como a roupa do duelo que se trava sem parar no coração de cada pessoa; para ele, o Mahabharata mostra que a guerra é inútil."
+  },
+  {
+   "id": "v-oppenheimer-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ie-oppenheimer-gita"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "The Decision to Drop the Bomb (NBC, 1965), no Internet Archive",
+    "url": "https://archive.org/details/90984-the-decision-to-drop-the-bomb-vwr",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O documentário de 1965; segundo a descrição, Oppenheimer fala depois das imagens do primeiro teste, perto dos 28 minutos."
+  },
+  {
+   "site": {
+    "titulo": "The Song Celestial, a Bhagavad Gita na tradução de Edwin Arnold, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2388",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 11, em que Krishna mostra a sua forma e diz quem é."
+  },
+  {
+   "filme": "f-v4-oppenheimer-nolan",
+   "por_que": "O filme de 2023 sobre a vida de Oppenheimer, com a cena da Gita que foi criticada na Índia."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um hindu que estude a Gita."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The Song Celestial, or Bhagavad-Gita, tradução inglesa em verso de Edwin Arnold (1885), capítulo 11, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2388",
+   "autor": "Edwin Arnold (tradutor)",
+   "ano": 1885,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete J. Robert Oppenheimer",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "The Decision to Drop the Bomb (NBC, 1965), produção de Fred Freed, narração de Chet Huntley, ficha e descrição no Internet Archive",
+   "tipo": "dados",
+   "url": "https://archive.org/details/90984-the-decision-to-drop-the-bomb-vwr",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Mahadev Desai, The Gospel of Selfless Action, or The Gita According to Gandhi (Ahmedabad, Navajivan, 1946), introdução de Gandhi, parágrafos 7 a 10, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.59236",
+   "autor": "M. K. Gandhi; tradução de Mahadev Desai",
+   "ano": 1946,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

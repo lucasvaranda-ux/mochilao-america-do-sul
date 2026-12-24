@@ -1,0 +1,345 @@
+{
+ "v": 1,
+ "no": "palavra-que-cria",
+ "lote": "g18ig",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Logos",
+  "Verbo",
+  "Fiat lux",
+  "Haja luz",
+  "Ayvu Rapyta",
+  "Teologia de Mênfis",
+  "Pedra de Shabaka",
+  "Creatio per verbum"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Muitos povos contam que o mundo começou por uma palavra. Em Mênfis, Ptah pensa com o coração e manda com a língua. No Gênesis, Deus diz: Haja luz. No Popol Vuh, os criadores dizem Terra!, e a terra se faz. E os mbya-guarani contam que, antes de existir a terra, Nosso Pai criou o fundamento da fala humana.",
+      "A pergunta é se é a mesma ideia, ou se palavra quer dizer, em cada povo, uma coisa diferente: pensamento, ordem, conversa, alma."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Que palavra cria o mundo em cada povo?",
+      "linhas": [
+       {
+        "povo": "Egípcios de Mênfis",
+        "no": "ra-amon-criacao",
+        "afirma": "f1",
+        "parecido": "o deus cria pelo que pensa e diz",
+        "diferente": "a palavra é o coração e a língua de Ptah, e o mundo é o vale do Nilo",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Hebreus (Gênesis)",
+        "no": "genesis",
+        "afirma": "f2",
+        "parecido": "Deus diz, e acontece",
+        "diferente": "um Deus só, que manda, separa e dá nome",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Cristãos (João)",
+        "no": "evangelhos",
+        "afirma": "f3",
+        "parecido": "no princípio, a palavra",
+        "diferente": "o Verbo é alguém, e se fez carne",
+        "contato": "provado",
+        "conexao": "c-v4-g18ig-palavra-joao"
+       },
+       {
+        "povo": "Maias k'iche' (Popol Vuh)",
+        "no": "popol-vuh",
+        "afirma": "f4",
+        "parecido": "dizem Terra!, e a terra se faz",
+        "diferente": "os criadores conversam entre si e querem quem diga o nome deles",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Mbya-guarani",
+        "no": "guaranis",
+        "afirma": "f5",
+        "parecido": "a palavra vem antes da terra",
+        "diferente": "é a fala humana, que o deus faz parte da sua divindade",
+        "contato": "leitura"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com cinco linhas. Egípcios de Mênfis: Ptah cria pelo coração, que pensa, e pela língua, que repete o que o coração pensou. Hebreus, no Gênesis: Deus diz Haja luz, e houve luz. Cristãos, em João: no princípio era o Verbo, que se fez carne. Maias k'iche', no Popol Vuh: os criadores dizem Terra!, e a terra se faz. Mbya-guarani: antes da terra, Nosso Pai cria o fundamento da fala humana. Contato provado só entre o Gênesis e João; nas outras linhas, só semelhança, e na de Mênfis não se sabe."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Egípcios de Mênfis: o coração e a língua",
+     "texto": [
+      "Os escribas do templo de Ptah, em Mênfis, copiaram no século 8 a.C. um papiro já carcomido. Nele, Ptah é o coração e a língua dos deuses. Quando os olhos veem, os ouvidos ouvem e o nariz respira, tudo chega ao coração. O coração produz cada coisa, e a língua repete o que o coração pensou.",
+      "Assim nasceram os deuses, as cidades, os alimentos, o que é amado e o que é odiado. Depois de ter feito todas as coisas, Ptah ficou satisfeito."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Hebreus: Haja luz",
+     "texto": [
+      "No princípio criou Deus os céus e a terra. A terra era sem forma e vazia, e havia trevas sobre o abismo. E disse Deus: Haja luz, e houve luz. Deus viu que a luz era boa, separou a luz das trevas e deu nome a cada uma: Dia e Noite."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Cristãos: o Verbo",
+     "texto": [
+      "O Evangelho de João começa com as palavras do Gênesis: No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Todas as coisas foram feitas por ele. E o Verbo se fez carne e habitou entre nós."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Maias k'iche': Terra!",
+     "texto": [
+      "No começo do Popol Vuh, Tepeu e Cucumatz, com o Coração do Céu, consultam e pensam juntos no escuro. Dizem Terra!, e num instante a terra se faz, como neblina e como nuvem, e os montes saem da água.",
+      "Depois fazem os bichos e mandam: falem, digam o nosso nome. Os bichos só chiam e gritam. Por não saberem dizer o nome dos criadores, são condenados a ser comidos, e os criadores tentam de novo."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Mbya-guarani: o fundamento da fala",
+     "texto": [
+      "Antes de existir a terra, no meio das trevas primeiras, o verdadeiro Pai Ñamandu, o Primeiro, cria da sua própria sabedoria o fundamento da fala humana e faz que ele seja parte da sua divindade. Só depois cria o fundamento do amor ao próximo.",
+      "Cadogan, que publicou os textos, explica que, para os dirigentes mbya, esse fundamento da fala é também o germe da parte divina da alma. Ressuscitar, em mbya, se diz resgatar o dizer."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Contato provado, um: João abre o Evangelho com o começo do Gênesis. Entre os outros, sem contato provado nestes textos: Mênfis, os hebreus, os maias k'iche' e os mbya-guarani contaram, cada um, um mundo que começa por uma palavra.",
+      "Breasted, que traduziu a pedra de Mênfis, lembrou do E disse Deus do Gênesis e perguntou se ali não estaria o germe do Logos que Alexandria ensinou muito depois. Deixou a pergunta em aberto."
+     ],
+     "afirma": [
+      "f3",
+      "f2",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ig-palavra-joao",
+      "c-v4-g13ea-guaranis-palavra-que-cria"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "Palavra não quer dizer a mesma coisa nas cinco linhas. Em Mênfis, é o pensamento do coração e a ordem da língua. No Gênesis, é uma ordem que separa e dá nome. No Popol Vuh, é uma conversa que pede resposta. Entre os mbya, é a fala humana, que é parte do próprio deus.",
+      "E o mundo criado também muda de tamanho. Breasted avisa que o mundo de Ptah era só o vale do Nilo: a ideia de um mundo inteiro ainda não tinha nascido."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4",
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Uma pedra que os escribas do templo de Ptah, em Mênfis, copiaram no século 8 a.C. de um papiro carcomido guarda a teologia deles: Ptah é o coração e a língua dos deuses. Quando os olhos veem, os ouvidos ouvem e o nariz respira, tudo chega ao coração; o coração produz cada coisa, e a língua repete o que o coração pensou. Toda palavra divina veio do pensamento do coração e da ordem da língua; assim Ptah fez os deuses, as cidades, os alimentos, o que é amado e o que é odiado. Depois de ter feito todas as coisas, Ptah ficou satisfeito.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a teologia dos sacerdotes de Ptah, em Mênfis, na pedra hoje no Museu Britânico, na tradução inglesa de James Henry Breasted (1912)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "No princípio criou Deus os céus e a terra. A terra era sem forma e vazia, havia trevas sobre a face do abismo, e o Espírito de Deus se movia sobre as águas. E disse Deus: Haja luz, e houve luz. Deus viu que a luz era boa, separou a luz das trevas e chamou à luz Dia e às trevas Noite.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 1, 1 a 5, na tradução de João Ferreira de Almeida",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus. Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez. E o Verbo se fez carne e habitou entre nós.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Evangelho de João 1, 1 a 3 e 14, na tradução de João Ferreira de Almeida",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No começo do Popol Vuh, Tepeu e Cucumatz, com o Coração do Céu, consultam, pensam e fazem conselho no escuro. Dizem Terra!, e logo, num instante, a terra se faz, como neblina e como nuvem; os montes saem da água. Depois fazem os bichos e mandam: falem, gritem, digam o nosso nome, louvem-nos. Os bichos não conseguem falar como gente: só chiam e gritam, cada um de um jeito. Por não terem dito o nome dos criadores, são condenados a ser comidos, e os criadores tentam de novo.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Popol Vuh, o livro dos k'iche' da Guatemala, na tradução de Francisco Ximénez, edição de Scherzer (1857)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Nos textos que os mbya-guarani do Guairá deram a León Cadogan, o verdadeiro Pai Ñamandu, o Primeiro, antes de existir a terra, no meio das trevas primeiras, antes de se conhecerem as coisas, cria da sabedoria contida na sua própria divindade o fundamento da fala humana, e faz que ele seja parte da sua divindade. Depois cria o fundamento do amor ao próximo. Cadogan explica que, para os dirigentes mbya, ayvu rapyta, o fundamento da fala, quer dizer também o germe da parte divina da alma, e que ressuscitar se diz resgatar o dizer.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os mbya-guarani do Guairá, no Ayvu Rapyta publicado por León Cadogan (São Paulo, 1959), capítulo 2 e notas, na tradução dele para o espanhol",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Breasted, depois de traduzir a pedra de Mênfis, lembra as palavras do Gênesis, E disse Deus, e pergunta se não estaria ali o germe da doutrina do Logos que Alexandria ensinou muito depois. Ele também avisa que o mundo que Ptah faz é só o vale do Nilo: a ideia de um mundo inteiro ainda não tinha nascido.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "James Henry Breasted, Development of Religion and Thought in Ancient Egypt (Nova York, 1912), capítulo 2",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-palavra-que-cria-c1",
+   "tipo": "pergunta",
+   "frente": "Na teologia de Mênfis, com que Ptah cria as coisas?",
+   "verso": "Com o coração, que pensa, e a língua, que repete o que o coração pensou."
+  },
+  {
+   "id": "v-palavra-que-cria-c2",
+   "tipo": "pergunta",
+   "frente": "No Popol Vuh, por que os primeiros bichos foram condenados a ser comidos?",
+   "verso": "Porque não souberam falar nem dizer o nome dos criadores: só chiavam e gritavam."
+  },
+  {
+   "id": "v-palavra-que-cria-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ig-palavra-joao"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "León Cadogan, Ayvu Rapyta (1959), no Internet Archive",
+    "url": "https://archive.org/details/dyvu-rapyti-textos-miticos-de-los-mbya-guarani-dei-guaira-leon-cadogan-sao-paulo-brasil-1959",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os textos mbya em guarani e em espanhol, com o capítulo do fundamento da fala humana."
+  },
+  {
+   "site": {
+    "titulo": "James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912), no Internet Archive",
+    "url": "https://archive.org/details/developmentreli00breagoog",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 2, com a teologia de Mênfis traduzida e comentada."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um judeu, um cristão, um k'iche' e um mbya-guarani."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "James Henry Breasted, Development of Religion and Thought in Ancient Egypt (Nova York, Scribner, 1912), capítulo 2, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/developmentreli00breagoog",
+   "autor": "James Henry Breasted",
+   "ano": 1912,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "A Bíblia Sagrada, tradução de João Ferreira de Almeida, edição revista e corrigida (Lisboa, 1911), Gênesis 1 e João 1, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Francisco Ximénez, Las historias del origen de los indios de esta provincia de Guatemala, edição de Karl Scherzer (Viena, 1857), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lashistoriasdelo00xim",
+   "autor": "autores k'iche' anônimos; tradução de Francisco Ximénez",
+   "ano": 1857,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "León Cadogan, Ayvu Rapyta: textos míticos de los Mbyá-Guaraní del Guairá (São Paulo, Universidade de São Paulo, 1959), no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/dyvu-rapyti-textos-miticos-de-los-mbya-guarani-dei-guaira-leon-cadogan-sao-paulo-brasil-1959",
+   "autor": "León Cadogan",
+   "ano": 1959,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

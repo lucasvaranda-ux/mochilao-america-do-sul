@@ -1,0 +1,288 @@
+{
+ "v": 1,
+ "no": "fisicos",
+ "lote": "g18ie",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "O Tao da Física",
+  "The Tao of Physics",
+  "Misticismo quântico",
+  "Einstein e Espinosa",
+  "Schrödinger e os Upanishads",
+  "Bohr e o yin-yang",
+  "Contraria sunt complementa"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Alguns dos grandes físicos do século 20 foram buscar palavras em textos antigos da Índia e da China.",
+      "A pergunta é se a física nova encontrou as velhas sabedorias, ou se os físicos acharam nelas um jeito de dizer o que sentiam diante do mundo."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os textos antigos: os contrários que se fazem",
+     "texto": [
+      "O Tao Te Ching, atribuído a Laozi, diz no capítulo 2: todos conhecem a beleza do belo, e por isso têm a ideia do feio. O ser e o não ser fazem nascer um a ideia do outro; o difícil e o fácil, o comprido e o curto, o alto e o baixo nascem do contraste de um com o outro, e as notas se harmonizam pela relação entre elas."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O que os físicos escreveram",
+     "texto": [
+      "Einstein escreveu que há um sentimento religioso cósmico, sem dogma e sem um Deus feito à imagem do homem: quem o tem sente o nada dos desejos humanos e a ordem maravilhosa da natureza. Para ele, o budismo, como se aprende nos escritos de Schopenhauer, tem muito mais desse sentimento.",
+      "Schrödinger fechou O que é a vida?, de 1944, com os Upanishads: Atman igual a Brahman, o eu de cada um é o eu eterno. E Bohr, em 1947, pôs o yin-yang no brasão, com o lema os contrários se completam."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "O contato aqui é de leitura, e está escrito: Einstein diz de onde tirou o budismo, Schrödinger cita os Upanishads e os mestres da Vedanta, Bohr escolhe um símbolo da China.",
+      "É um encontro entre livros e símbolos, contado pelos próprios físicos, que dizem o que leram."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-fisicos-vedanta",
+      "c-v4-g18ie-fisicos-espinosa",
+      "c-v4-g18ie-fisicos-yinyang",
+      "c-v4-g08ia-tagore-fisicos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Em 1975, Fritjof Capra fez disso um livro inteiro, O Tao da Física, que mostra o paralelo entre as descobertas recentes da física e o misticismo. A crítica respondeu. Para Sérgio Boeira, que comparou Capra a Guerreiro Ramos em 2002, falta em Capra uma leitura mais filosófica e menos impressionista do misticismo.",
+      "Para dois autores de um estudo de 2022 sobre a divulgação da física quântica, O Tao da Física está entre os livros que usam a palavra quântico e passam uma imagem torta da ciência: levar a teoria para fora do seu lugar distorce o que ela diz."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g08ea-shiva-fisicos"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Todos no mundo conhecem a beleza do belo, e por isso têm a ideia do que é o feio; todos conhecem a habilidade do hábil, e por isso têm a ideia da falta de habilidade. Assim, o ser e o não ser fazem nascer um a ideia do outro; o difícil e o fácil produzem um a ideia do outro; o comprido e o curto dão forma um ao outro; o alto e o baixo nascem do contraste de um com o outro; as notas e os tons se harmonizam pela relação entre eles; e o antes e o depois dão a ideia de um que segue o outro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Tao Te Ching, capítulo 2, atribuído a Laozi, na tradução inglesa de James Legge",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Num ensaio sobre religião e ciência, Einstein descreve um terceiro tipo de experiência religiosa, que chama de sentimento religioso cósmico, que não conhece dogma nem Deus feito à imagem do homem: o indivíduo sente o nada dos desejos humanos e a sublimidade e a ordem maravilhosa que se revelam na natureza e no pensamento. Os começos desse sentimento aparecem em muitos salmos de Davi e em alguns profetas; o budismo, como se aprendeu sobretudo nos escritos maravilhosos de Schopenhauer, tem muito mais dele. Homens como Demócrito, Francisco de Assis e Espinosa, escreve, são parentes próximos nisso, e a função mais importante da arte e da ciência é despertar esse sentimento e mantê-lo vivo.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "No epílogo de O que é a vida?, Schrödinger conclui que eu, no sentido mais largo, toda mente que já disse eu, sou quem controla o movimento dos átomos segundo as leis da natureza. Dizer isso em termos cristãos, escreve, soa como blasfêmia: então eu sou Deus todo-poderoso. Mas a ideia não é nova: desde os primeiros grandes Upanishads, há uns 2.500 anos, a igualdade Atman igual a Brahman, o eu pessoal igual ao eu eterno que está em toda parte, era tida na Índia como o núcleo do saber mais fundo, longe de ser blasfêmia; e os místicos de muitos séculos, cada um por si, disseram a mesma coisa com a frase deus factus sum, eu me tornei Deus.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O brasão de Niels Bohr, de 1947, traz sobre fundo de prata um taijitu, o símbolo do yin-yang, em vermelho e preto, e o lema Contraria sunt complementa, os contrários se completam.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da legenda da Wikipedia em inglês; o diploma do brasão e as palavras do próprio Bohr sobre a escolha não foram abertos aqui.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "leitura",
+   "texto": "Para Sérgio Luís Boeira, em O Tao da Física, de 1975, Capra mostra o paralelo que há entre as descobertas recentes da ciência e o misticismo. E, em Capra especialmente, nota-se a ausência de uma leitura mais filosófica e menos impressionista do misticismo ou da espiritualidade.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sérgio Luís Boeira, Ambiente & Sociedade (2002)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Rafaelle da Silva Souza e Styves Barros Miranda, num estudo sobre a divulgação da física quântica, põem O Tao da Física, de Fritjof Capra, entre as obras que usam a palavra quântico e apresentam uma imagem distorcida da ciência. Citando Machado e Cruz (2016), escrevem que levar a teoria para a divulgação fora do contexto provoca distorções nas interpretações da teoria científica.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Rafaelle da Silva Souza e Styves Barros Miranda, Revista Brasileira de Ensino de Física (2022)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-fisicos-c1",
+   "tipo": "pergunta",
+   "frente": "Que fórmula dos Upanishads Schrödinger pôs no fim de O que é a vida?, em 1944?",
+   "verso": "Atman igual a Brahman: o eu de cada um é o eu eterno, que está em toda parte."
+  },
+  {
+   "id": "v-fisicos-c2",
+   "tipo": "pergunta",
+   "frente": "Que símbolo Niels Bohr pôs no brasão em 1947, e com que lema?",
+   "verso": "O taijitu, o símbolo do yin-yang, com o lema em latim Contraria sunt complementa: os contrários se completam."
+  },
+  {
+   "id": "v-fisicos-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ie-fisicos-vedanta"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Albert Einstein, The World As I See It (Londres, 1935), no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.127962",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O ensaio Religion and Science, com o sentimento religioso cósmico."
+  },
+  {
+   "site": {
+    "titulo": "Erwin Schrödinger, What Is Life? (1944), no Internet Archive",
+    "url": "https://archive.org/details/WhatIsLife-EdwardSchrodinger",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O epílogo, Sobre o determinismo e o livre-arbítrio, com os Upanishads."
+  },
+  {
+   "site": {
+    "titulo": "Laozi, Tao Te Ching, tradução de James Legge, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/216",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 2, sobre os contrários que nascem um do outro."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um físico, um hindu e um taoista praticantes."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Laozi, The Tao Teh King, tradução inglesa de James Legge, capítulo 2, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/216",
+   "autor": "Laozi; James Legge (tradutor)",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Albert Einstein, The World As I See It, tradução inglesa de Alan Harris (Londres, John Lane, 1935), ensaio Religion and Science, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.127962",
+   "autor": "Albert Einstein",
+   "ano": 1935,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Erwin Schrödinger, What Is Life? (Cambridge, 1944), epílogo, Sobre o determinismo e o livre-arbítrio, numa cópia digital no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/WhatIsLife-EdwardSchrodinger",
+   "autor": "Erwin Schrödinger",
+   "ano": 1944,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Niels Bohr (legenda do brasão de 1947)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Niels_Bohr",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Sérgio Luís Boeira, Ecologia política: Guerreiro Ramos e Fritjof Capra, Ambiente & Sociedade, volume 10, 2002, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/asoc/a/ChCw6NR9LTWz3yCKxkBnTgx/?format=html&lang=pt",
+   "autor": "Sérgio Luís Boeira",
+   "ano": 2002,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Rafaelle da Silva Souza e Styves Barros Miranda, Investigações sobre as possibilidades de reconhecer apropriações indevidas da Mecânica Quântica, Revista Brasileira de Ensino de Física, volume 44, 2022, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rbef/a/pVqnSwFKybCndTXSFQQQffF/?format=html&lang=pt&ilang=en",
+   "autor": "Rafaelle da Silva Souza e Styves Barros Miranda",
+   "ano": 2022,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

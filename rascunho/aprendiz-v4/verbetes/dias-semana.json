@@ -1,0 +1,293 @@
+{
+ "v": 1,
+ "no": "dias-semana",
+ "lote": "g18ie",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Semana planetária",
+  "Dias planetários",
+  "Days of the week",
+  "Dies Saturni",
+  "Segunda-feira",
+  "Feiras da semana"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Por que a semana tem sete dias? E por que, em quase toda a Europa e na Índia, os dias levam nomes de planetas e de deuses, enquanto o português conta segunda-feira, terça-feira?",
+      "Os povos respondem de dois jeitos. Uns contam os dias, a partir de um dia santo. Outros dão a cada dia um astro e o deus dele."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os que contam: hebreus, muçulmanos e persas",
+     "texto": [
+      "No Gênesis, Deus termina a obra no sétimo dia e descansa; depois abençoa esse dia. Os mandamentos do Êxodo mandam trabalhar seis dias: o sétimo é o sábado do Senhor, em que ninguém trabalha, nem o servo, nem o animal, nem o estrangeiro.",
+      "No Corão, os que creem são chamados à oração no dia da Assembleia, a sexta-feira, e largam o comércio. E al-Biruni anota, no século 11, que os persas também contam os dias por número."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os que dão nome: Roma, a Índia e os germanos",
+     "texto": [
+      "Dião Cássio, historiador romano, conta que o costume de dar cada dia a um dos sete planetas veio dos egípcios, é recente e já pegou em todos os povos, até nos romanos. A conta é a das horas: a primeira hora é de Saturno, depois Júpiter, Marte, o Sol, Vênus, Mercúrio e a Lua; depois de 24 horas, a primeira hora do dia seguinte cai no Sol, a do outro na Lua.",
+      "Na Índia, diz al-Biruni, os dias também são dos planetas: Aditya hara, o domingo do Sol; Soma hara, a segunda da Lua. E Jacob Grimm mostra que os germanos trocaram os deuses latinos pelos seus: o dia de Marte virou, provavelmente, o de Ziu; o de Júpiter, o de Donar; o de Vênus, o de Fria."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O português: um bispo contra os planetas",
+     "texto": [
+      "Martinho, bispo de Braga, escreve aos camponeses que eles ainda chamam os dias pelos nomes dos demônios: dia de Marte, de Mercúrio, de Júpiter, de Vênus e de Saturno, homens maus da Grécia que não fizeram dia nenhum. Para ele, a semana é a luz que Deus criou no primeiro dia, girando sete vezes.",
+      "Um sermão atribuído a Agostinho pede o que o português acabou fazendo: nunca dizer dia de Marte, dia de Mercúrio, mas primeira, segunda, terceira feira."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06ib-shabat-semana",
+      "c-v4-g03ea-odin-dias-semana",
+      "c-v4-g18ie-semana-caminha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Aqui o contato é provado. Grimm conta o caminho: a semana de sete dias passou do Egito, pelos alexandrinos, aos romanos; os nomes dos planetas vieram depois, e chegaram à Gália e à Germânia antes do cristianismo. O cristianismo trouxe dos judeus a semana e não conseguiu tirar os nomes dos deuses.",
+      "As línguas latinas guardaram os planetas, menos no domingo, o dia do Senhor, e no sábado, que veio do Shabat. O português, que diz segunda-feira e terça-feira, foi mais longe e contou também os outros cinco. Na Índia, os mesmos sete astros, na mesma ordem, ganharam nomes em sânscrito."
+     ],
+     "afirma": [
+      "f5",
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-semana-biruni"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Uma semana igual em tanta parte parece coisa da natureza. Não é: antes dela, os romanos tinham uma semana de nove dias, e os eslavos e os lituanos nunca usaram os planetas; contam os dias, como os gregos, e começam pela segunda. Um bispo da Islândia, em 1107, tirou os deuses e pôs números.",
+      "E nem toda história sobre os nomes se sustenta no texto: no sermão de Martinho de Braga, a palavra feira não aparece; quem a pede é o sermão atribuído a Agostinho."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-semana-tonalpohualli"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No Gênesis, Deus termina no sétimo dia a obra que fez e descansa nesse dia; depois abençoa o sétimo dia e o santifica, porque nele descansou. Nos mandamentos do Êxodo, o povo trabalha seis dias; o sétimo é o sábado do Senhor, em que ninguém faz trabalho nenhum, nem o filho, nem a filha, nem o servo, nem o animal, nem o estrangeiro, porque em seis dias o Senhor fez o céu, a terra e o mar e descansou no sétimo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 2, 2 e 3, e Êxodo 20, 8 a 11, na versão inglesa do rei Jaime",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "No Corão, os que creem são chamados à oração no dia da Assembleia: devem correr para a lembrança de Deus e largar o comércio; acabada a oração, podem se espalhar pela terra e buscar os bens de Deus. Numa nota, o tradutor explica que esse dia é a sexta-feira.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "O Corão, sura 62 (A Assembleia), na tradução inglesa de J. M. Rodwell, com a nota dele",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Dião Cássio conta que os judeus dedicam ao seu Deus o dia chamado de Saturno e que nele não fazem nenhum trabalho sério. Diz que o costume de referir os dias aos sete astros chamados planetas foi criado pelos egípcios, é relativamente recente e já se espalhou por todos os povos, até pelos romanos. Das duas explicações que ouviu, a segunda é a das horas: dá-se a primeira hora a Saturno, a seguinte a Júpiter, depois a Marte, ao Sol, a Vênus, a Mercúrio e à Lua, e repete-se a roda; depois de 24 horas, a primeira hora do dia seguinte cai no Sol, a do terceiro dia na Lua, e cada dia recebe o seu deus.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Al-Biruni, num livro sobre a Índia escrito por volta de 1030, anota que os nomes mais conhecidos dos planetas são os dos dias da semana, seguidos da palavra hara: Aditya hara, o domingo; Soma hara, a segunda; Mangala, Budha, Brihaspati e Shukra hara; e Shanaishchara hara, o sábado. Em persa, escreve, a palavra shambih vem depois do número do dia. E os astrônomos muçulmanos chamam os planetas de senhores dos dias.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Jacob Grimm explica que a semana de sete dias passou do Egito, pelos alexandrinos, aos romanos, que antes tinham uma semana de nove dias, e que os nomes dos planetas vieram depois; com a semana, esses nomes chegaram à Gália e à Germânia antes do cristianismo, que trouxe dos judeus a semana e não conseguiu afastar os nomes dos deuses. No alto-alemão antigo, o dia de Marte foi provavelmente o de Ziu, o de Júpiter o de Donar e o de Vênus o de Fria. As línguas latinas guardaram os nomes dos planetas, menos o domingo, dia do Senhor, e o sábado, do sabbatum judeu. Os eslavos e os lituanos não têm os nomes planetários: contam como os gregos e começam pela segunda, e por isso o quinto dia deles é a sexta-feira. Um bispo da Islândia, em 1107, tirou os nomes dos deuses e pôs números.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Martinho, bispo de Braga, escreve num sermão aos camponeses que eles ainda dão aos dias os nomes dos demônios e dizem dia de Marte, de Mercúrio, de Júpiter, de Vênus e de Saturno, que não fizeram dia nenhum e foram homens muito maus do povo dos gregos. Diz que Deus, ao fazer o céu e a terra, criou a luz, que girou sete vezes pela distinção das obras, e que por isso se chama semana. O editor, Caspari, põe ao lado um sermão atribuído a Agostinho que pede: nunca digamos dia de Marte, dia de Mercúrio, dia de Júpiter, mas primeira, segunda ou terceira feira, como está escrito.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-dias-semana-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo Dião Cássio, como cada dia da semana ganhou o seu planeta?",
+   "verso": "Pela conta das horas: a primeira é de Saturno, depois Júpiter, Marte, o Sol, Vênus, Mercúrio e a Lua. Depois de 24 horas, a primeira hora do dia seguinte cai no Sol, e assim por diante."
+  },
+  {
+   "id": "v-dias-semana-c2",
+   "tipo": "pergunta",
+   "frente": "Que povos contam os dias por número, em vez de dar a eles nomes de planetas?",
+   "verso": "O português, o grego e os eslavos, segundo Grimm; o persa, segundo al-Biruni. E a Islândia, desde que um bispo trocou os deuses por números, em 1107."
+  },
+  {
+   "id": "v-dias-semana-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ie-semana-caminha"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Dião Cássio, Dio's Rome, volume 2, tradução de H. B. Foster, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/11607",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro 37, capítulos 17 a 19: os judeus, o dia de Saturno e a conta das horas."
+  },
+  {
+   "site": {
+    "titulo": "Jacob Grimm, Teutonic Mythology, volume 1, no Internet Archive",
+    "url": "https://archive.org/details/teutonicmythol01grimuoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo sobre os deuses da semana, com os nomes dos dias em todas as línguas germânicas."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "A Bíblia na versão inglesa do rei Jaime (King James), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "O Corão, tradução inglesa de J. M. Rodwell, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2800",
+   "autor": "J. M. Rodwell (tradutor)",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Dião Cássio, História romana, livro 37, capítulos 17 a 19, em Dio's Rome, volume 2, tradução inglesa de Herbert Baldwin Foster, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/11607",
+   "autor": "Dião Cássio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Alberuni's India, volume 1, capítulo 19, tradução inglesa de Edward C. Sachau, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/alberunisindiaac01biru",
+   "autor": "al-Biruni",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Jacob Grimm, Teutonic Mythology, volume 1, capítulo 7 (Gods of the week), tradução inglesa de James Steven Stallybrass (Londres, 1882), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/teutonicmythol01grimuoft",
+   "autor": "Jacob Grimm",
+   "ano": 1882,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Martinho de Braga, De correctione rusticorum, parágrafos 8 e 9, com as notas de C. P. Caspari, Martin von Bracara's Schrift De correctione rusticorum (Christiania, 1883), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/martinvonbracar00martgoog",
+   "autor": "Martinho de Braga; edição de C. P. Caspari",
+   "ano": 1883,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

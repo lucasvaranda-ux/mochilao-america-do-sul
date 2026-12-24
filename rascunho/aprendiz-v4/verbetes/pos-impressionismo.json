@@ -79,6 +79,29 @@
    ]
   },
   {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Gauguin, escreve Fry, teve de ir até o Taiti para achar o que pintar. Quando Renoir soube disso, perguntou: por quê? Pinta-se tão bem em Batignolles, um bairro de Paris."
+     ],
+     "afirma": [
+      "p3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ic-mascaras-gauguin",
+      "c-v4-g18if-gauguin-taiti"
+     ]
+    }
+   ]
+  },
+  {
    "id": "quem-conta",
    "titulo": "Quem conta (cada lado)",
    "blocos": [
@@ -111,29 +134,6 @@
      ]
     }
    ]
-  },
-  {
-   "id": "o-que-ficou",
-   "titulo": "O que ficou",
-   "blocos": [
-    {
-     "t": "texto",
-     "id": "b7",
-     "texto": [
-      "Gauguin, escreve Fry, teve de ir até o Taiti para achar o que pintar. Quando Renoir soube disso, perguntou: por quê? Pinta-se tão bem em Batignolles, um bairro de Paris."
-     ],
-     "afirma": [
-      "p3"
-     ]
-    },
-    {
-     "t": "fios",
-     "conexoes": [
-      "c-v4-g18ic-mascaras-gauguin",
-      "c-v4-g18if-gauguin-taiti"
-     ]
-    }
-   ]
   }
  ],
  "afirmacoes": [
@@ -149,7 +149,7 @@
   {
    "id": "p2",
    "tipo": "fato",
-   "texto": "Fry conta que, para dar um nome aos artistas da exposição, escolheu o de pós-impressionistas, por ser o mais vago e o menos comprometido: só dizia a posição deles no tempo em relação ao impressionismo. Pela imprensa, o público culto que antes o ouvia passou a vê-lo como leviano ou, na versão mais caridosa, um pouco louco, acusou o movimento de anarquia e decidiu ver Cézanne como um desajeitado incompetente.",
+   "texto": "Fry conta que, para dar um nome aos artistas da exposição, entre eles Cézanne, Gauguin e Van Gogh, escolheu o de pós-impressionistas, por ser o mais vago e o menos comprometido: só dizia a posição deles no tempo em relação ao impressionismo. Pela imprensa, o público culto que antes o ouvia passou a vê-lo como leviano ou, na versão mais caridosa, um pouco louco, acusou o movimento de anarquia e decidiu ver Cézanne como um desajeitado incompetente.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
@@ -177,7 +177,7 @@
   {
    "id": "p5",
    "tipo": "fato",
-   "texto": "O Art Institute de Chicago guarda dois quadros de Gauguin: Te raau rahi, A grande árvore, de 1891, pintado nos primeiros meses no Taiti (tudo na paisagem me cegava e me deslumbrava, escreveu ele), e Mahana no atua, O dia do deus, de 1894. Este, diferente das outras paisagens taitianas dele, foi pintado em Paris, pouco depois da primeira viagem à ilha, a partir da fantasia e da memória do pintor; o museu o tem por uma das obras mais abstratas e de vanguarda da carreira dele.",
+   "texto": "O Art Institute de Chicago guarda dois quadros de Gauguin: Te raau rahi, A grande árvore, de 1891, que o museu apresenta com o que Gauguin escreveu dos primeiros meses no Taiti (tudo na paisagem me cegava e me deslumbrava), e Mahana no atua, O dia do deus, de 1894. Este, diferente das outras paisagens taitianas dele, foi pintado em Paris, pouco depois da primeira viagem à ilha, a partir da fantasia e da memória do pintor; o museu o tem por uma das obras mais abstratas e de vanguarda da carreira dele.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
