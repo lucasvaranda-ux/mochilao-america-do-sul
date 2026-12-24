@@ -129,7 +129,7 @@
    "regiao": "mundo",
    "lat": 43.0637,
    "lon": -77.2333,
-   "resumo": "Entre 1830 e 1960 nascem fés novas em quatro continentes. Quase todas dizem ter recebido uma revelação nova, e quase todas dizem que ela não é nova: é a volta de uma verdade antiga.",
+   "resumo": "Entre 1830 e 1960 nascem fés novas na América, na Europa e na Ásia. Quase todas dizem ter recebido uma revelação nova, e quase todas dizem que ela não é nova: é a volta de uma verdade antiga.",
    "perguntas": [
     "como-viver-junto",
     "como-sei-que-sei"
@@ -175,7 +175,7 @@
    "regiao": "america-norte",
    "lat": 40.7704,
    "lon": -111.8919,
-   "resumo": "A Igreja de Jesus Cristo dos Santos dos Últimos Dias diz ser a volta da igreja de Cristo, a partir das visões de Joseph Smith e do Livro de Mórmon. Hoje informa ter quase 18 milhões de membros.",
+   "resumo": "A Igreja de Jesus Cristo dos Santos dos Últimos Dias diz ser a volta da igreja de Cristo, a partir das visões de Joseph Smith e do Livro de Mórmon. Tinha mais de 17,8 milhões de membros em 2025.",
    "perguntas": [
     "o-que-acontece-quando-morro",
     "como-viver-junto"
@@ -312,22 +312,15 @@
  "pedidos": [
   {
    "tipo": "host",
-   "texto": "Hosts que recusaram a conexão no proxy e fariam falta neste lote: churchofjesuschrist.org (os textos oficiais dos santos dos últimos dias, como o ensaio sobre o Livro de Mórmon e o DNA e a Declaração Oficial 2), vatican.va (a Laudato si' foi lida na cópia do Internet Archive), nobelprize.org (o comunicado do Nobel de 2022, de Svante Pääbo), academie-sciences.fr (a notícia biográfica de Teilhard), scielo.pt e os portais de revistas da UFRGS e da PUC Minas (estudos sobre o Vale do Amanhecer). A nature.com respondeu 503 e a SciELO do Brasil passou a pedir verificação de robô; nada disso foi contornado.",
-   "ids": [
-    "santos-ultimos-dias",
-    "teilhard-chardin",
-    "especie-contada-pelo-dna",
-    "vale-amanhecer"
-   ]
-  },
-  {
-   "tipo": "outro",
-   "texto": "A astrologia moderna ficou com três conexões (teosofia, astrologia babilônica e Jung). Uma quarta, com astrologia-a-prova (o teste de Carlson testou justamente a astrologia do caráter), seria útil: a costura decide se entra, de preferência com o artigo da Nature aberto.",
+   "texto": "Hosts que recusaram a conexão no proxy e fariam falta neste lote: churchofjesuschrist.org (os textos oficiais dos santos dos últimos dias, como o ensaio sobre o Livro de Mórmon e o DNA e a Declaração Oficial 2), vatican.va (a Laudato si' foi lida na cópia do Internet Archive), nobelprize.org (o comunicado do Nobel de 2022, de Svante Pääbo), academie-sciences.fr (a notícia biográfica de Teilhard), scielo.pt e os portais de revistas da UFRGS e da PUC Minas (estudos sobre o Vale do Amanhecer), valedoamanhecer.net.br (o portal dos templos, que seria a voz de dentro do Vale) e muller.lbl.gov (uma cópia do artigo de Carlson de 1985). A nature.com respondeu 503 e a SciELO do Brasil passou a pedir verificação de robô; nada disso foi contornado.",
    "ids": [
     "astrologia-moderna",
-    "astrologia-a-prova"
+    "especie-contada-pelo-dna",
+    "santos-ultimos-dias",
+    "teilhard-chardin",
+    "vale-amanhecer"
    ]
   }
  ],
- "sobre": "Conferência de 24/12/2026: fontes reabertas (Europe PMC pela API da EBI, Stanford, Project Gutenberg, Internet Archive, SciELO, Commons). Hosts recusados nesta passagem, além dos do primeiro pedido: religiondispatches.org, commonwealmagazine.org, caodai.org, wrldrels.org, dornsife.usc.edu e o servidor de arquivos do Internet Archive (o PDF de Gobron)."
+ "sobre": "Conferência de 24/12/2026: fontes reabertas (Europe PMC pela API da EBI, Stanford, Project Gutenberg, Internet Archive, SciELO, Commons). Hosts recusados nesta passagem, além dos do primeiro pedido: religiondispatches.org, commonwealmagazine.org, caodai.org, wrldrels.org, dornsife.usc.edu e o servidor de arquivos do Internet Archive (o PDF de Gobron). Segunda conferência (24/12/2026): todas as fontes reabertas de novo. A resenha da SciELO abriu sem verificação de robô; o livro de Gobron no Internet Archive traz as páginas das origens do Cao Dai (os nomes vietnamitas vêm mal lidos no texto óptico); o livro de Alan Leo traz Manas e Kama-Manas. A conexão astrologia-moderna e astrologia-a-prova foi escrita neste lote, e o pedido dela saiu."
 }
