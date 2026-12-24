@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g02ic",
- "sobre": "Lote g02ic (G2, faixa I): quatro verbetes curtos, atlantida, paraiso-perdido, decameron e cinderela-pelo-mundo, todos pontos novos.",
+ "sobre": "Lote g02ic (G2, faixa I): quatro verbetes curtos, atlantida, paraiso-perdido, decameron e cinderela-pelo-mundo, todos pontos novos. Conferido em 24/12/2026 por outro agente, que reabriu as fontes.",
  "porta": [
   "cinderela-pelo-mundo",
   "atlantida"
@@ -132,9 +132,9 @@
    "curto": "Cinderela",
    "dominio": "letras",
    "tipo": "historia",
-   "inicio": 860,
+   "inicio": 850,
    "fim": 1697,
-   "quando_txt": "da Ye Xian, escrita na China por volta de 860, à Cendrillon de Charles Perrault (Paris, 1697)",
+   "quando_txt": "da Ye Xian, escrita na China em meados do século 9 (c. 850 a 860), à Cendrillon de Charles Perrault (Paris, 1697)",
    "lugar": "Chang'an (hoje Xi'an), China, onde Duan Chengshi publicou a história de Ye Xian; depois a França, a Alemanha e o Brasil",
    "regiao": "mundo",
    "lat": 34.2658,
@@ -164,7 +164,24 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "A data da Ye Xian, por volta de 860, e o lugar, Chang'an, vêm da Wikipedia em inglês: a Miscelânea de Youyang, de Duan Chengshi, teria saído logo depois de ele voltar à capital. O texto chinês não foi aberto nesta pesquisa."
+   "ressalva": "A data da Ye Xian e o lugar, Chang'an, vêm da Wikipedia em inglês, que dá c. 850, 853 ou c. 860 conforme a página; a Miscelânea de Youyang, de Duan Chengshi, teria saído logo depois de ele voltar à capital. O texto chinês não foi aberto nesta pesquisa."
+  }
+ ],
+ "pedidos": [
+  {
+   "tipo": "host",
+   "texto": "O Decameron ficou sem imagem: a bolsa francesa do século 14 com cenas de Griselda (Met, objeto 466693, 27.48.2, domínio público) tem a ficha aberta na API, mas images.metmuseum.org é recusado pelo proxy; a pintura de Waterhouse A Tale from the Decameron (1916, domínio público, Commons) deu 429 em upload.wikimedia.org, e thumb.wikimedia.org, para onde o Commons agora manda as miniaturas, é recusado pelo proxy. Com um desses hosts liberado, a imagem entra.",
+   "ids": [
+    "decameron"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "texto": "A conexão c-v4-g02ic-cinderela-cascudo cita Contos tradicionais do Brasil pelo exemplar do Internet Archive (contos-tradicionais-do-brasil). O texto ali é de uma edição posterior a 1946 (a nota cita livros de 1984 e 1985 e traz a indicação da edição da Global, de 2005), e a obra de Câmara Cascudo ainda não está em domínio público. A costura decide se mantém o link ou troca por uma ficha de biblioteca.",
+   "ids": [
+    "cinderela-pelo-mundo",
+    "camara-cascudo"
+   ]
   }
  ]
 }
