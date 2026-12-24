@@ -61,7 +61,7 @@
       "Em 1876, o inglês Henry Wickham levou alguns milhares de sementes de seringueira da Amazônia para o jardim botânico de Kew, na Inglaterra. Delas nasceram as plantações das colônias inglesas e holandesas no Sudeste Asiático."
      ],
      "afirma": [
-      "k2"
+      "k1"
      ]
     },
     {
@@ -70,12 +70,13 @@
      "titulo": "Meio: o Putumayo e o relatório de Casement",
      "texto": [
       "No rio Putumayo, a Peruvian Amazon Company e os agentes de Arana tiravam borracha com o trabalho de indígenas endividados e escravizados. Em julho de 1910, o cônsul britânico Roger Casement, que já tinha investigado as atrocidades do Congo, foi mandado ao Putumayo.",
-      "O relatório dele mostrou que, de 1900 a 1911, as 4 mil toneladas de borracha do Putumayo custaram 30 mil vidas, segundo o editor do livro de Hardenburg, que o resume."
+      "O relatório dele mostrou que, de 1900 a 1911, as 4 mil toneladas de borracha do Putumayo custaram 30 mil vidas, segundo o editor do livro de Hardenburg, que o resume. Outras contas vão de 32 mil a mais de 40 mil mortos."
      ],
      "afirma": [
       "k4",
       "k5",
-      "k6"
+      "k6",
+      "k2"
      ],
      "margem": {
       "fios": [
@@ -91,7 +92,7 @@
       "Em 1908, o preço da borracha caiu 40% em poucos meses; entre 1910 e 1911, caiu quase pela metade. De 1910 a 1912, a parte da Amazônia na borracha do mundo caiu de 44% para 35%. A partir dos anos 1910, a borracha plantada na Ásia passou a da Amazônia, que em 1919 já era só 8,5% da oferta do mundo."
      ],
      "afirma": [
-      "k2"
+      "k1"
      ]
     }
    ]
@@ -135,7 +136,7 @@
   {
    "id": "k1",
    "tipo": "fato",
-   "texto": "Andrada conta que a borracha se tornou o segundo produto da pauta de exportação do Brasil no fim do século 19 e que, em 1892, a borracha da Amazônia brasileira respondia por quase 62% de toda a oferta do mundo. Durante a Belle Époque, de 1870 a 1914, Belém e Manaus prosperaram: estima-se que a renda por pessoa na região, muito concentrada, cresceu 800% entre 1860 e 1910, e a receita do governo do Pará passou de 2,5 milhões para 59,5 milhões de francos.",
+   "texto": "Andrada conta que a borracha se tornou o segundo produto da pauta de exportação do Brasil no fim do século 19 e que, em 1892, a borracha da Amazônia brasileira respondia por quase 62% de toda a oferta do mundo. Durante a Belle Époque, de 1870 a 1914, Belém e Manaus prosperaram: estima-se que a renda por pessoa na região, muito concentrada, cresceu 800% entre 1860 e 1910, e a receita do governo do Pará passou de 2,5 milhões para 59,5 milhões de francos. Conta também que, em 1876, Henry Wickham levou alguns milhares de sementes de seringueira brasileira para o jardim botânico de Kew, na Inglaterra, origem das plantações nas colônias inglesas e holandesas do Sudeste Asiático. Em 1908, o preço internacional da borracha caiu 40% em poucos meses; entre 1910 e 1911, o preço máximo da borracha fina caiu quase pela metade, e a parte da Amazônia na oferta do mundo caiu de 44% para 35% entre 1910 e 1912. A partir dos anos 1910, a produção da Ásia passou a do Brasil, e a parte da Amazônia na oferta do mundo caiu de quase 62%, em 1892, para 8,5%, em 1919.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
@@ -144,12 +145,24 @@
   },
   {
    "id": "k2",
-   "tipo": "fato",
-   "texto": "Andrada conta que, em 1876, Henry Wickham levou alguns milhares de sementes de seringueira brasileira para o jardim botânico de Kew, na Inglaterra, origem das plantações nas colônias inglesas e holandesas do Sudeste Asiático. Em 1908, o preço internacional da borracha caiu 40% em poucos meses; entre 1910 e 1911, o preço máximo da borracha fina caiu quase pela metade, e a parte da Amazônia na oferta do mundo caiu de 44% para 35% entre 1910 e 1912. A partir dos anos 1910, a produção da Ásia passou a do Brasil, e a parte da Amazônia na oferta do mundo caiu de quase 62%, em 1892, para 8,5%, em 1919.",
-   "fonte": "s1",
-   "certeza": "alta",
-   "ressalva": "",
-   "de_quem": "",
+   "tipo": "disputa",
+   "texto": "Quantos morreram no Putumayo? Os números não batem, e nenhum é uma contagem.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "O número de Casement vem do resumo de Enock, não do relatório de 1912, que não foi aberto. A faixa de 32 mil a mais de 40 mil vem da Wikipedia em inglês, cujas fontes (Tully, 2011, e um relatório do governo dos Estados Unidos de 1913) não foram abertas; o painel do Museu Nacional da Irlanda que fala em cerca de 40 mil ficou fora da rede da sessão.",
+   "de_quem": "o relatório de Roger Casement, segundo C. Reginald Enock (1912), e as estimativas citadas pela Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "De 1900 a 1911, as 4 mil toneladas de borracha do Putumayo custaram 30 mil vidas.",
+     "de_quem": "o relatório de Roger Casement, segundo C. Reginald Enock, na introdução ao livro de Hardenburg (1912)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "As mortes do Putumayo vão de 32 mil a mais de 40 mil.",
+     "de_quem": "as estimativas reunidas pela Wikipedia em inglês, verbete Putumayo genocide",
+     "fonte": "s4"
+    }
+   ],
    "conferido_em": "2026-12-24"
   },
   {
@@ -287,7 +300,14 @@
    "autor": "CNMH (Colômbia)",
    "ano": 2014,
    "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Putumayo genocide",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Putumayo_genocide",
+   "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Verbete curto do G17, lote g17ic, 24/12/2026. O Congo de Leopoldo II tem ponto próprio (congo-leopoldo-ii, do G11), ligado por c-v4-g11if-congo-borracha. A introdução de Enock ao livro de Hardenburg tem juízos preconceituosos sobre os latino-americanos; deles não se usou nada. O relatório de Casement (Blue Book de 1912) não foi aberto: o número de vidas vem do resumo de Enock. Ficaram de fora o Teatro Amazonas e a migração nordestina, sem fonte aberta nesta rodada."
+ "sobre": "Verbete curto do G17, lote g17ic, 24/12/2026. O Congo de Leopoldo II tem ponto próprio (congo-leopoldo-ii, do G11), ligado por c-v4-g11if-congo-borracha. A introdução de Enock ao livro de Hardenburg tem juízos preconceituosos sobre os latino-americanos; deles não se usou nada. O relatório de Casement (Blue Book de 1912) não foi aberto: o número de vidas vem do resumo de Enock. Ficaram de fora o Teatro Amazonas e a migração nordestina, sem fonte aberta nesta rodada. Conferência (lote g17ic, 24/12/2026): Andrada relido na SciELO, Enock no Project Gutenberg e o livro do CNMH no Internet Archive (Aquileo Tovar, de mãe murui do Cará-Paraná e pai branco, pela apresentação de Horacio Calle Restrepo). Os mortos agora vão em faixa (k2), com quem estima."
 }
