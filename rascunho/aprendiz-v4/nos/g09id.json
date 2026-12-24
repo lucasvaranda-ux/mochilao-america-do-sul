@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g09id",
- "sobre": "Lote g09id (G9, faixa I): oito verbetes curtos, todos de pontos novos. Pesquisa de 24/12/2026 em textos abertos: Giles, Doolittle, de Visser, Werner, os textos chineses do Kanseki Repository e do Project Gutenberg, as fichas da UNESCO e do Art Institute de Chicago.",
+ "sobre": "Lote g09id (G9, faixa I): oito verbetes curtos, todos de pontos novos. Pesquisa de 24/12/2026 em textos abertos: Giles, Doolittle, de Visser, Werner, os textos chineses do Kanseki Repository e do Project Gutenberg, as fichas da UNESCO e do Art Institute de Chicago. Conferência no mesmo dia: cada fonte reaberta (Gutenberg, Internet Archive, Kanseki, UNESCO pelo WebFetch, Art Institute pela API, os resumos científicos pela Europe PMC).",
  "porta": [
   "dragao-chines",
   "mazu"
@@ -16,7 +16,7 @@
   },
   {
    "tipo": "host",
-   "texto": "Faltaram nesta pesquisa: www.britannica.com, ctext.org, afe.easia.columbia.edu, sourcebooks.fordham.edu, www.marxists.org, www.worldhistory.org e whc.unesco.org (o proxy recusa), e ich.unesco.org pelo curl (desafio de navegador; a página foi lida pelo WebFetch). A Wikipedia respondeu com erro por excesso de pedidos várias vezes. O Met (collectionapi) respondeu 403."
+   "texto": "Faltaram nesta pesquisa: www.britannica.com, ctext.org, afe.easia.columbia.edu, sourcebooks.fordham.edu, www.marxists.org, www.worldhistory.org e whc.unesco.org (o proxy recusa), e ich.unesco.org pelo curl (desafio de navegador; a página foi lida pelo WebFetch). A Wikipedia respondeu com erro por excesso de pedidos várias vezes. O Met (collectionapi) respondeu 403. Na conferência, também não abriram: theme.npm.edu.tw (o Museu do Palácio de Taipé, que daria a data do templo de Jehol), www.nber.org, europepmc.org (a API da Europe PMC em www.ebi.ac.uk abriu) e o PubMed (verificação de navegador)."
   }
  ],
  "nos": [
@@ -83,8 +83,8 @@
      "visto_em": "2026-12-24"
     }
    ],
-   "certeza": "alta",
-   "ressalva": "O pino é aproximado: fica no velho bairro sudoeste de Pequim, onde ficava a Casa de Shaoxing em que ele morou de 1912 a 1918."
+   "certeza": "media",
+   "ressalva": "O pino é aproximado: fica no velho bairro sudoeste de Pequim, onde ficava a Casa de Shaoxing, em que ele copiava inscrições antigas antes de escrever o Diário de um louco."
   },
   {
    "novo": true,
@@ -100,7 +100,7 @@
    "regiao": "china",
    "lat": 32.57,
    "lon": 116.78,
-   "resumo": "A tradição conta que o arqueiro Yi derrubou os sóis que queimavam a terra e que a mulher dele, Chang'e, tomou o remédio de não morrer e fugiu para a Lua. A festa da Lua a lembra.",
+   "resumo": "A tradição conta que o arqueiro Yi atirou nos sóis que queimavam a terra e que a mulher dele, Chang'e, tomou o remédio de não morrer e fugiu para a Lua. A festa da Lua a lembra.",
    "perguntas": [
     "o-que-acontece-quando-morro"
    ],
@@ -128,9 +128,9 @@
    "curto": "Calendário chinês",
    "dominio": "fe",
    "tipo": "tradicao",
-   "inicio": -1200,
+   "inicio": -1100,
    "fim": null,
-   "quando_txt": "o ciclo de 60 dias aparece nos ossos de oráculo dos Shang, c. 1200 a.C.; conta anos desde c. 250 a.C.; usado até hoje",
+   "quando_txt": "o ciclo de 60 dias aparece nos ossos de oráculo dos Shang, no fim do segundo milênio a.C. (c. 1100 a.C.); conta os anos desde c. 250 a.C.; usado até hoje",
    "lugar": "Anyang (Henan), a última capital dos Shang, e toda a China",
    "regiao": "china",
    "lat": 36.12,
@@ -155,7 +155,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "A data dos ossos de oráculo e a do começo da conta dos anos vêm da Wikipedia em inglês; as fontes dela não foram abertas. O pino é o de Anyang, onde estão os ossos de oráculo."
+   "ressalva": "A data dos ossos de oráculo (c. 1100 a.C., no fim do segundo milênio a.C.) e a do começo da conta dos anos vêm da Wikipedia em inglês; as fontes dela não foram abertas. O pino é o de Anyang, onde estão os ossos de oráculo."
   },
   {
    "novo": true,
@@ -200,9 +200,9 @@
    "curto": "Dragão chinês",
    "dominio": "fe",
    "tipo": "divindade",
-   "inicio": -4000,
+   "inicio": -4500,
    "fim": null,
-   "quando_txt": "figuras desde o quinto milênio a.C. (Xishuipo, c. 4000 a.C.); no Livro das Mutações, c. 1000 a 750 a.C.; reis-dragões e festas até hoje",
+   "quando_txt": "figuras desde o quinto milênio a.C. (o dragão de conchas de Xishuipo); no Livro das Mutações, o texto mais antigo que fala dele; reis-dragões e festas até hoje",
    "lugar": "Xishuipo, em Puyang (Henan, China), onde está o dragão de conchas; o dragão está em toda a China",
    "regiao": "china",
    "lat": 35.76,
@@ -227,7 +227,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "A data do dragão de conchas de Xishuipo vem da Wikipedia em inglês, que fala do quinto milênio a.C. sem dar o ano; as fontes dela não foram abertas."
+   "ressalva": "A data do dragão de conchas de Xishuipo vem da Wikipedia em inglês, que fala do quinto milênio a.C. sem dar o ano; o ano de início é só o meio desse milênio. As fontes da Wikipedia não foram abertas."
   },
   {
    "novo": true,
@@ -236,9 +236,9 @@
    "curto": "Mulan e as lendas",
    "dominio": "letras",
    "tipo": "historia",
-   "inicio": 568,
-   "fim": 568,
-   "quando_txt": "a balada de Mulan, registrada no século 6 (Gujin yuelu, c. 568); as quatro lendas, de raízes mais antigas, contadas até hoje",
+   "inicio": 557,
+   "fim": 589,
+   "quando_txt": "a balada de Mulan, registrada no século 6 no Gujin yuelu, do monge Zhijiang, na dinastia Chen (557 a 589); as quatro lendas, de raízes mais antigas, contadas até hoje",
    "lugar": "o norte da China, entre o rio Amarelo e os montes Yan, onde a balada se passa",
    "regiao": "china",
    "lat": 40.08,
@@ -263,7 +263,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "O registro no Gujin yuelu, do monge Zhijiang, no século 6, e a ligação com os Wei do Norte vêm da Wikipedia em inglês; o ano de 568 é aproximado. O pino fica em Pingcheng (hoje Datong), capital dos Wei do Norte até 494, e é só indicativo."
+   "ressalva": "O registro no Gujin yuelu, do monge Zhijiang, na dinastia Chen, e a ligação da balada com os Wei do Norte vêm da Wikipedia em inglês, cujas fontes não foram abertas; o início e o fim marcam só os anos da dinastia Chen. O pino fica em Datong, no norte da China, e é só indicativo."
   },
   {
    "novo": true,
@@ -274,12 +274,12 @@
    "tipo": "obra",
    "inicio": 1750,
    "fim": 1792,
-   "quando_txt": "escrito por Cao Xueqin em Pequim, c. 1750 a 1763; impresso com 120 capítulos em 1791 e 1792",
+   "quando_txt": "escrito por Cao Xueqin nos arredores de Pequim, antes de 1763; circulou em cópias à mão desde c. 1765 e saiu impresso com 120 capítulos em 1792",
    "lugar": "Pequim, nos arredores do oeste, onde Cao Xueqin viveu pobre",
    "regiao": "china",
    "lat": 39.99,
    "lon": 116.19,
-   "resumo": "Romance de Cao Xueqin sobre a queda de uma grande família de Pequim e o amor de Baoyu e Daiyu. Ficou com 80 capítulos; a versão de 120 saiu impressa em 1791 e 1792.",
+   "resumo": "Romance de Cao Xueqin sobre a queda de uma grande família de Pequim e o amor de Baoyu e Daiyu. Ficou com 80 capítulos; a versão de 120 saiu impressa em 1792.",
    "perguntas": [
     "o-que-e-real",
     "quem-sou-eu"
@@ -294,7 +294,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "O começo da escrita, por volta de 1750, é aproximado: Lu Xun diz só que o livro apareceu em Pequim no meio do reinado de Qianlong e que Cao Xueqin morreu por volta de 1763. O pino é aproximado."
+   "ressalva": "O começo da escrita, por volta de 1750, é aproximado: Lu Xun diz só que Cao Xueqin escreveu o livro na meia-idade, pobre, nos arredores de Pequim, que morreu por volta de 1763 e que o livro apareceu em Pequim por volta de 1765. O pino é aproximado."
   }
  ]
 }
