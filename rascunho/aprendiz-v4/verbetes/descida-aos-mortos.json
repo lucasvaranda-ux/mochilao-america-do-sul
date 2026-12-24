@@ -59,7 +59,7 @@
      "titulo": "Orfeu e Eneias, entre gregos e romanos",
      "texto": [
       "Orfeu desce para buscar Eurídice, morta por uma serpente. Canta para Perséfone e Plutão, e até as Eumênides choram. Eles a devolvem com uma condição: não olhar para trás antes de chegar à luz. Perto da saída, com medo de perdê-la, Orfeu olha, e ela escorrega de volta para os mortos.",
-      "Eneias, na Eneida, desce guiado pela Sibila, com um ramo de ouro para Prosérpina. Descer é fácil, diz a Sibila; voltar é que é difícil. Lá embaixo ele encontra Dido, que se matou por ele, e o pai, Anquises, que lhe mostra os romanos que ainda vão nascer."
+      "Eneias, na Eneida, desce guiado pela Sibila, com um ramo de ouro para Prosérpina. Descer é fácil, diz a Sibila; voltar é que é difícil. Lá embaixo ele encontra Dido, morta depois que ele a deixou. Ele diz que partiu contra a vontade, e ela vira o rosto. O pai, Anquises, lhe mostra os romanos que ainda vão nascer."
      ],
      "afirma": [
       "f3",
@@ -193,7 +193,7 @@
   {
    "id": "f2",
    "tipo": "tradicao",
-   "texto": "A Sibila diz a Eneias que descer ao inferno é fácil, porque a porta de Dis fica aberta noite e dia, mas que voltar ao ar de cima é a tarefa e o trabalho. Para entrar, ele precisa arrancar um ramo de ouro, presente para Prosérpina. Lá embaixo, Eneias vê Dido, morta pela própria espada, e lhe diz que a deixou contra a vontade; ela vira o rosto. O pai, Anquises, lhe mostra as almas dos romanos que ainda vão nascer, e o despede pela porta de marfim.",
+   "texto": "A Sibila diz a Eneias que descer ao inferno é fácil, porque a porta de Dis fica aberta noite e dia, mas que voltar ao ar de cima é a tarefa e o trabalho. Para entrar, ele precisa arrancar um ramo de ouro, presente para Prosérpina. Lá embaixo, Eneias vê Dido, com a ferida de morte ainda fresca, e lhe diz que a deixou contra a vontade; ela vira o rosto. O pai, Anquises, lhe mostra as almas dos romanos que ainda vão nascer, e o despede pela porta de marfim.",
    "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
@@ -213,11 +213,11 @@
   {
    "id": "f4",
    "tipo": "tradicao",
-   "texto": "Izanagi vai ao mundo dos mortos buscar Izanami e pede que ela volte, porque as terras que fizeram não estão prontas. Ela diz que já comeu da comida de lá, mas que vai falar com os deuses do lugar, e pede: não olhe para mim. Ele quebra um dente do pente, acende uma luz e olha: ela está apodrecendo, cheia de vermes, com oito deuses do trovão no corpo. Ele foge, perseguido, joga para trás a coroa e o pente, que viram uvas e brotos de bambu, e no fim fecha a passagem com uma rocha que mil homens mal puxariam. Ela diz que matará mil pessoas da terra dele por dia; ele responde que fará nascer mil e quinhentas.",
+   "texto": "Izanagi vai ao mundo dos mortos buscar Izanami e pede que ela volte, porque as terras que fizeram não estão prontas. Ela diz que já comeu da comida de lá, mas que vai falar com os deuses do lugar, e pede: não olhe para mim. Ele quebra um dente do pente, acende uma luz e olha: ela está apodrecendo, cheia de vermes, com oito deuses do trovão no corpo. Ele foge, perseguido, joga para trás o enfeite de cabeça e o pente, que viram uvas e brotos de bambu, e no fim fecha a passagem com uma rocha tão pesada que só mil homens a puxariam. Ela diz que matará mil pessoas da terra dele por dia; ele responde que fará nascer mil e quinhentas.",
    "fonte": "s4",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "Kojiki, livro 1, seção 9, na tradução inglesa de Basil Hall Chamberlain (1882)",
+   "de_quem": "Kojiki, livro 1, a terra de Yomi, na tradução inglesa de Basil Hall Chamberlain (1882), reproduzida por Charles F. Horne em 1917",
    "conferido_em": "2026-12-24"
   },
   {
@@ -282,7 +282,10 @@
  "perguntas": [
   "o-que-acontece-quando-morro"
  ],
- "revisao_externa": null,
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um maia quiché nem por quem pratica o xintoísmo."
+ },
  "fontes": [
   {
    "id": "s1",
@@ -311,10 +314,12 @@
   },
   {
    "id": "s4",
-   "titulo": "Ko-ji-ki, or Records of Ancient Matters, tradução de Basil Hall Chamberlain (Transactions of the Asiatic Society of Japan, volume 10, suplemento, 1882), seção 9, no Internet Archive",
+   "titulo": "Charles F. Horne (org.), The Sacred Books and Early Literature of the East, volume 13, Japan (Nova York, Parke, Austin and Lipscomb, 1917), com o Kojiki na tradução de Basil Hall Chamberlain (1882), parte 2, The Land of Hades, no Internet Archive",
    "tipo": "primaria",
-   "url": "https://archive.org/details/in.ernet.dli.2015.70896",
-   "visto_em": "2026-12-24"
+   "url": "https://archive.org/details/sacredbooksearly13hornuoft",
+   "visto_em": "2026-12-24",
+   "autor": "Charles F. Horne (org.); tradução de Basil Hall Chamberlain",
+   "ano": 1917
   },
   {
    "id": "s5",
@@ -325,5 +330,6 @@
    "ano": 1857,
    "visto_em": "2026-12-24"
   }
- ]
+ ],
+ "sobre": "Conferência de 24/12/2026: o volume que estava citado para o Kojiki (Transactions of the Asiatic Society of Japan, volume 10, no Internet Archive) não traz a tradução de Chamberlain; ela foi lida na reprodução de Horne (1917), que passou a ser a fonte s4."
 }
