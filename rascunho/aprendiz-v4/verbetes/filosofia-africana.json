@@ -5,74 +5,310 @@
  "molde": "cosmovisao",
  "tamanho": "curto",
  "fe_hoje": "viva",
- "nomes": ["etnofilosofia", "ethnophilosophy", "filosofia banta", "La philosophie bantoue", "Bantu Philosophy", "filosofia da sagacidade", "sage philosophy", "African philosophy", "onipa"],
+ "nomes": [
+  "etnofilosofia",
+  "ethnophilosophy",
+  "filosofia banta",
+  "La philosophie bantoue",
+  "Bantu Philosophy",
+  "filosofia da sagacidade",
+  "sage philosophy",
+  "African philosophy",
+  "onipa"
+ ],
  "secoes": [
-  {"id": "em-uma-frase", "titulo": "Em uma frase", "blocos": [
-   {"t": "texto", "id": "b1", "texto": [
-    "A filosofia africana pergunta, entre outras coisas, o que é ser pessoa, e muitas línguas da África respondem que se é pessoa vivendo com os outros. Desde 1945, quando um missionário belga escreveu uma filosofia dos bantos, há uma briga sobre quem pode dizer o que é essa filosofia."
-   ], "afirma": ["f1", "f2", "f4"]}
-  ]},
-  {"id": "como-ve", "titulo": "Como vê o mundo", "blocos": [
-   {"t": "texto", "id": "b2", "titulo": "Na língua akan", "texto": [
-    "Em akan, a língua mais falada de Gana, a palavra onipa quer dizer pessoa e também ser humano. Mas de alguém cruel, mau, egoísta ou sem compaixão se diz onnye onipa: ele não é uma pessoa. Ser pessoa, ali, não vem só de nascer.",
-    "Uma máxima akan diz: onipa nua ne onipa, o irmão de um ser humano é um ser humano. O filósofo ganês Kwame Gyekye lê nela a ideia de que todas as pessoas são irmãs, de qualquer raça ou povo."
-   ], "afirma": ["f1"]},
-   {"t": "texto", "id": "b3", "titulo": "A força vital, segundo Tempels", "texto": [
-    "Placide Tempels era um padre franciscano belga, missionário no Congo. Para pregar melhor, quis entender os princípios por baixo das crenças, das leis e dos costumes dos bantos, e foi além da descrição: propôs uma filosofia do ser.",
-    "O livro saiu em francês em 1945, como La philosophie bantoue. Foi uma das primeiras vezes que se associou um povo africano à filosofia. A tese, no resumo de Aimé Césaire: o pensamento banto é ontológico e se apoia na força vital e numa hierarquia de forças vitais."
-   ], "afirma": ["f2"]},
-   {"t": "texto", "id": "b4", "titulo": "Eu sou porque nós somos", "texto": [
-    "Em 1969, o teólogo queniano John Mbiti publicou African Religions and Philosophy. Para ele, a identidade africana é da comunidade, não do indivíduo, e ele a resumiu numa frase muito citada: eu sou porque nós somos, e, como nós somos, então eu sou."
-   ], "afirma": ["f3"]}
-  ]},
-  {"id": "hoje", "titulo": "Hoje", "blocos": [
-   {"t": "texto", "id": "b5", "texto": [
-    "Para o filósofo nigeriano Jonathan Chimakonam, mais de três décadas de debate terminaram com uma resposta: a filosofia africana existe. A pergunta de hoje é outra: o que faz uma filosofia ser africana?",
-    "Desde os anos 1990, diz ele, uma escola nova, a conversacional, quer juntar as duas pontas da briga: o debate crítico de cada filósofo e o pensamento dos povos africanos."
-   ], "afirma": ["f6"]},
-   {"t": "fios", "conexoes": ["c-v4-g11ef-apartheid-ubuntu", "c-v4-g11ef-mandela-ubuntu"]}
-  ]},
-  {"id": "discute", "titulo": "O que se discute", "blocos": [
-   {"t": "texto", "id": "b6", "titulo": "Mostraram ou inventaram?", "texto": [
-    "Senghor recebeu o livro de Tempels como prova do que ele mesmo dizia: as artes africanas falam uma ontologia de forças vitais. Césaire aceitou o resumo da tese, mas zombou do uso dela: com ela, o deus banto passava a responder pela ordem colonial belga.",
-    "Em 1970, e de novo em 1983, Paulin Hountondji, do Benim, deu um nome de crítica a esse jeito de fazer filosofia: etnofilosofia. Tempels, Marcel Griaule, Alexis Kagame e Mbiti, disse ele, apresentavam a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela."
-   ], "afirma": ["f4"], "margem": {"fios": ["c-v4-g11ib-negritude-tempels", "c-v4-g11ee-dogon-filosofia"]}},
-   {"t": "texto", "id": "b7", "titulo": "Os sábios com nome", "texto": [
-    "O queniano Henry Odera Oruka respondeu indo conversar com os sábios do povo, cada um com o seu nome. Paul Mbuya Akoko, dos luo, explicou assim a vida em comum do seu povo, que era de cooperação: quando alguém tinha gado, todos tinham gado, porque o dono repartia os animais com quem não tinha, para cuidarem deles, sem dar de vez. Todos tinham vacas para cuidar e leite para beber.",
-    "Oruka contou quatro correntes na filosofia africana: a etnofilosofia, a filosofia nacionalista e ideológica, a profissional e a dos sábios. Para ele, a filosofia africana não cabe só nas universidades."
-   ], "afirma": ["f5"], "margem": {"fios": ["c-v4-g11ib-socrates-sagacidade"]}}
-  ]}
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A filosofia africana pergunta, entre outras coisas, o que é ser pessoa. Em akan, uma língua de Gana, de quem é cruel se diz que não é uma pessoa: ser pessoa também depende de como se age com os outros. Desde 1945, quando um missionário belga escreveu uma filosofia dos bantos, há uma briga sobre quem pode dizer o que é essa filosofia."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-ve",
+   "titulo": "Como vê o mundo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Na língua akan",
+     "texto": [
+      "Em akan, a língua mais falada de Gana, a palavra onipa quer dizer pessoa e também ser humano. Mas de alguém cruel, mau, egoísta ou sem compaixão se diz onnye onipa: ele não é uma pessoa. Para o filósofo Kwame Gyekye, que tem o akan como língua materna, a ideia de pessoa já traz uma ética dentro dela.",
+      "Uma máxima akan diz: onipa nua ne onipa, o irmão de um ser humano é um ser humano. Gyekye lê nela a ideia de que todas as pessoas são irmãs, de qualquer raça ou povo."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A força vital, segundo Tempels",
+     "texto": [
+      "Placide Tempels era um padre franciscano belga, missionário no Congo. Para pregar melhor, quis entender os princípios por baixo das crenças, das leis e dos costumes dos bantos, e foi além da descrição: propôs uma filosofia do ser.",
+      "O livro saiu em francês em 1945, como La philosophie bantoue. Foi uma das primeiras vezes que se associou um povo africano à filosofia. A tese, no resumo de Aimé Césaire: o pensamento banto é ontológico e se apoia na força vital e numa hierarquia de forças vitais."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Eu sou porque nós somos",
+     "texto": [
+      "Em 1969, o teólogo queniano John Mbiti publicou African Religions and Philosophy. Para ele, a identidade africana é da comunidade, não do indivíduo, e ele a resumiu numa frase muito citada: eu sou porque nós somos, e, como nós somos, então eu sou."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Para o filósofo nigeriano Jonathan Chimakonam, mais de três décadas de debate terminaram com uma resposta: a filosofia africana existe. A pergunta de hoje é outra: o que faz uma filosofia ser africana?",
+      "Desde os anos 1990, diz ele, uma escola nova, a conversacional, quer juntar as duas pontas da briga: o debate crítico de cada filósofo e o pensamento dos povos africanos."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g11ef-apartheid-ubuntu",
+      "c-v4-g11ef-mandela-ubuntu"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Mostraram ou inventaram?",
+     "texto": [
+      "Senghor recebeu o livro de Tempels como prova do que ele mesmo dizia: as artes africanas falam uma ontologia de forças vitais. Césaire aceitou o resumo da tese, mas zombou do uso dela: com ela, o deus banto passava a responder pela ordem colonial belga.",
+      "Em 1970, e de novo em 1983, Paulin Hountondji, do Benim, tornou famoso um nome de crítica para esse jeito de fazer filosofia: etnofilosofia. A palavra já tinha sido usada antes. Tempels, Marcel Griaule, Alexis Kagame e Mbiti, disse ele, apresentavam a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela."
+     ],
+     "afirma": [
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g11ib-negritude-tempels",
+       "c-v4-g11ee-dogon-filosofia"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Os sábios com nome",
+     "texto": [
+      "O queniano Henry Odera Oruka respondeu indo conversar com os sábios do povo, cada um com o seu nome. Paul Mbuya Akoko, dos luo, explicou assim a vida em comum do seu povo, que era de cooperação: quando alguém tinha gado, todos tinham gado, porque o dono repartia os animais com quem não tinha, para cuidarem deles, sem dar de vez. Todos tinham vacas para cuidar e leite para beber.",
+      "Oruka contou quatro correntes na filosofia africana: a etnofilosofia, a filosofia nacionalista e ideológica, a profissional e a dos sábios. Para ele, a filosofia africana não cabe só nas universidades."
+     ],
+     "afirma": [
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g11ib-socrates-sagacidade"
+      ]
+     }
+    }
+   ]
+  }
  ],
  "afirmacoes": [
-  {"id": "f1", "tipo": "tradicao", "texto": "Em akan, a língua mais falada de Gana, onipa quer dizer pessoa e também ser humano. Quando alguém age de modo cruel, mau, egoísta, avarento ou sem compaixão, diz-se dele onnye onipa, ele não é uma pessoa. Uma máxima akan diz onipa nua ne onipa, o irmão de um ser humano é um ser humano; Gyekye lê nela o reconhecimento de todas as pessoas como irmãs, de qualquer raça ou povo.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "a língua e as máximas akan, como o filósofo ganês Kwame Gyekye as apresenta na Stanford Encyclopedia of Philosophy (verbete African Ethics)", "conferido_em": "2026-12-24"},
-  {"id": "f2", "tipo": "leitura", "texto": "Placide Tempels, padre franciscano belga e missionário no Congo, achou que para pregar melhor aos bantos precisava entender os princípios das suas crenças, leis e costumes, e propôs que por baixo deles havia uma filosofia banta do ser. O livro, escrito primeiro em flamengo, saiu em francês em 1945 como La philosophie bantoue, e foi uma das primeiras vezes que um povo africano foi associado à filosofia. No resumo de Césaire, a tese é que o pensamento banto é ontológico e se apoia nas noções de força vital e de hierarquia das forças vitais.", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "Placide Tempels, em La philosophie bantoue (1945), como Souleymane Bachir Diagne resume na Stanford Encyclopedia of Philosophy (verbete Négritude)", "conferido_em": "2026-12-24"},
-  {"id": "f3", "tipo": "leitura", "texto": "Em African Religions and Philosophy (1969), John Mbiti apresenta a identidade africana como comunitária, não individual, e escreve: eu sou porque nós somos, e, como nós somos, então eu sou.", "fonte": "s3", "certeza": "alta", "ressalva": "", "de_quem": "John Mbiti (1969, página 108), citado por Jonathan O. Chimakonam na Internet Encyclopedia of Philosophy (verbete History of African Philosophy)", "conferido_em": "2026-12-24"},
-  {"id": "f4", "tipo": "disputa", "texto": "Tempels, Mbiti e os que vieram com eles mostraram a filosofia da África ou a fizeram falar com a voz de fora? Quem estuda conta de jeitos diferentes.", "fonte": "s4", "certeza": "alta", "ressalva": "", "de_quem": "Senghor, Césaire e Hountondji, segundo Souleymane Bachir Diagne e Dismas Masolo na Stanford Encyclopedia of Philosophy", "lados": [
-    {"texto": "Senghor recebeu o livro de Tempels como confirmação do que dizia desde 1939: as artes africanas são a linguagem de uma ontologia de forças vitais.", "de_quem": "Léopold Sédar Senghor, segundo Souleymane Bachir Diagne", "fonte": "s2"},
-    {"texto": "Césaire aceitou o resumo da tese, mas zombou do uso dela: se o pensamento banto é ontológico, os bantos só pediriam satisfações ontológicas, e não salário, casa e comida; e o deus banto passaria a responder pela ordem colonial belga.", "de_quem": "Aimé Césaire, Discurso sobre o colonialismo, segundo Souleymane Bachir Diagne", "fonte": "s2"},
-    {"texto": "Paulin Hountondji, do Benim, chamou isso de etnofilosofia e criticou Tempels e os seus discípulos, entre eles Marcel Griaule, Alexis Kagame e John Mbiti, por apresentar a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela.", "de_quem": "Paulin Hountondji (1970 e 1983), segundo Dismas Masolo", "fonte": "s4"}
-   ], "conferido_em": "2026-12-24"},
-  {"id": "f5", "tipo": "fato", "texto": "Henry Odera Oruka entrevistou sábios de povos do Quênia. Paul Mbuya Akoko, dos luo, explicou que a vida em comum (communalism) do seu povo era de cooperação: quem tinha gado repartia os animais com quem não tinha, para cuidarem deles, sem dar de vez, e assim todos tinham vacas para cuidar e leite para beber. Oruka contou quatro correntes na filosofia africana: a etnofilosofia, a nacionalista e ideológica, a profissional e a dos sábios, e mostrou que ela não se limita às universidades.", "fonte": "s4", "certeza": "alta", "ressalva": "", "conferido_em": "2026-12-24"},
-  {"id": "f6", "tipo": "leitura", "texto": "Mais de três décadas de debate terminaram com a afirmação de que a filosofia africana existe; a pergunta passou a ser o que faz uma filosofia ser africana. No período contemporâneo, desde os anos 1990, a escola conversacional quer atender às duas partes: o discurso crítico de cada filósofo, que os profissionais pediam, e a convicção dos tradicionalistas de que a filosofia africana se ergue sobre o pensamento dos povos africanos.", "fonte": "s3", "certeza": "alta", "ressalva": "", "de_quem": "Jonathan O. Chimakonam, da Universidade de Calabar, na Nigéria, na Internet Encyclopedia of Philosophy", "conferido_em": "2026-12-24"}
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Em akan, a língua mais falada de Gana, onipa quer dizer pessoa e também ser humano. Quando alguém age de modo cruel, mau, egoísta, avarento ou sem compaixão, diz-se dele onnye onipa, ele não é uma pessoa; para Gyekye, a ideia de pessoa no pensamento africano traz pressupostos éticos. Uma máxima akan diz onipa nua ne onipa, o irmão de um ser humano é um ser humano; Gyekye lê nela o reconhecimento de todas as pessoas como irmãs, de qualquer raça ou povo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a língua e as máximas akan, como o filósofo ganês Kwame Gyekye as apresenta na Stanford Encyclopedia of Philosophy (verbete African Ethics)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "leitura",
+   "texto": "Placide Tempels, padre franciscano belga e missionário no Congo, achou que para pregar melhor aos bantos precisava entender os princípios das suas crenças, leis e costumes, e propôs que por baixo deles havia uma filosofia banta do ser. O livro, escrito primeiro em flamengo, saiu em francês em 1945 como La philosophie bantoue, e foi uma das primeiras vezes que um povo africano foi associado à filosofia. No resumo de Césaire, a tese é que o pensamento banto é ontológico e se apoia nas noções de força vital e de hierarquia das forças vitais.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Placide Tempels, em La philosophie bantoue (1945), como Souleymane Bachir Diagne resume na Stanford Encyclopedia of Philosophy (verbete Négritude)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "leitura",
+   "texto": "Em African Religions and Philosophy (1969), John Mbiti apresenta a identidade africana como comunitária, não individual, e escreve: eu sou porque nós somos, e, como nós somos, então eu sou.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "John Mbiti (1969, página 108), citado por Jonathan O. Chimakonam na Internet Encyclopedia of Philosophy (verbete History of African Philosophy)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "disputa",
+   "texto": "Tempels, Mbiti e os que vieram com eles mostraram a filosofia da África ou a fizeram falar com a voz de fora? Quem estuda conta de jeitos diferentes.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Senghor, Césaire e Hountondji, segundo Souleymane Bachir Diagne e Dismas Masolo na Stanford Encyclopedia of Philosophy",
+   "lados": [
+    {
+     "texto": "Senghor recebeu o livro de Tempels como confirmação do que dizia desde 1939: as artes africanas são a linguagem de uma ontologia de forças vitais.",
+     "de_quem": "Léopold Sédar Senghor, segundo Souleymane Bachir Diagne",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Césaire aceitou o resumo da tese, mas zombou do uso dela: se o pensamento banto é ontológico, os bantos só pediriam satisfações ontológicas, e não salário, casa e comida; e o deus banto passaria a responder pela ordem colonial belga.",
+     "de_quem": "Aimé Césaire, Discurso sobre o colonialismo, segundo Souleymane Bachir Diagne",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Paulin Hountondji, do Benim, tornou famoso o nome etnofilosofia, que outros já tinham usado, e criticou Tempels e os seus discípulos, entre eles Marcel Griaule, Alexis Kagame e John Mbiti, por apresentar a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela.",
+     "de_quem": "Paulin Hountondji (1970 e 1983), segundo Dismas Masolo",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Henry Odera Oruka entrevistou sábios de povos do Quênia. Paul Mbuya Akoko, dos luo, explicou que a vida em comum (communalism) do seu povo era de cooperação: quem tinha gado repartia os animais com quem não tinha, para cuidarem deles, sem dar de vez, e assim todos tinham vacas para cuidar e leite para beber. Oruka contou quatro correntes na filosofia africana: a etnofilosofia, a nacionalista e ideológica, a profissional e a dos sábios, e mostrou que ela não se limita às universidades.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Mais de três décadas de debate terminaram com a afirmação de que a filosofia africana existe; a pergunta passou a ser o que faz uma filosofia ser africana. No período contemporâneo, desde os anos 1990, a escola conversacional quer atender às duas partes: o discurso crítico de cada filósofo, que os profissionais pediam, e a convicção dos tradicionalistas de que a filosofia africana se ergue sobre o pensamento dos povos africanos.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Jonathan O. Chimakonam, da Universidade de Calabar, na Nigéria, na Internet Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-24"
+  }
  ],
  "cartoes": [
-  {"id": "v-filosofia-africana-c1", "tipo": "pergunta", "frente": "Em akan, o que se diz de alguém cruel ou egoísta?", "verso": "Onnye onipa: ele não é uma pessoa."},
-  {"id": "v-filosofia-africana-c2", "tipo": "pergunta", "frente": "Que nome Hountondji deu à filosofia de Tempels e de Mbiti, e o que criticava nela?", "verso": "Etnofilosofia: ela apresentava a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela."},
-  {"id": "v-filosofia-africana-c3", "tipo": "conexao", "conexao": "c-v4-g11ib-socrates-sagacidade"}
+  {
+   "id": "v-filosofia-africana-c1",
+   "tipo": "pergunta",
+   "frente": "Em akan, o que se diz de alguém cruel ou egoísta?",
+   "verso": "Onnye onipa: ele não é uma pessoa."
+  },
+  {
+   "id": "v-filosofia-africana-c2",
+   "tipo": "pergunta",
+   "frente": "Que nome Hountondji tornou famoso para a filosofia de Tempels e de Mbiti, e o que criticava nela?",
+   "verso": "Etnofilosofia: ela apresentava a filosofia africana como um sistema anônimo, sem pensadores que respondam por ela."
+  },
+  {
+   "id": "v-filosofia-africana-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g11ib-socrates-sagacidade"
+  }
  ],
  "vozes": [],
  "ver_e_ler": [
-  {"site": {"titulo": "Stanford Encyclopedia of Philosophy, African Sage Philosophy, de Dismas Masolo", "url": "https://plato.stanford.edu/entries/african-sage/", "visto_em": "2026-12-24"}, "por_que": "Os sábios de Oruka, a crítica à etnofilosofia e as quatro correntes, em inglês."},
-  {"site": {"titulo": "Stanford Encyclopedia of Philosophy, African Ethics, de Kwame Gyekye", "url": "https://plato.stanford.edu/entries/african-ethics/", "visto_em": "2026-12-24"}, "por_que": "A ética da pessoa e da comunidade, explicada por um filósofo akan, em inglês."},
-  {"site": {"titulo": "Internet Encyclopedia of Philosophy, History of African Philosophy, de Jonathan O. Chimakonam", "url": "https://iep.utm.edu/history-of-african-philosophy/", "visto_em": "2026-12-24"}, "por_que": "A história da filosofia africana em períodos e escolas, de Tempels e Mbiti aos conversacionalistas, em inglês."}
+  {
+   "site": {
+    "titulo": "Stanford Encyclopedia of Philosophy, African Sage Philosophy, de Dismas Masolo",
+    "url": "https://plato.stanford.edu/entries/african-sage/",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os sábios de Oruka, a crítica à etnofilosofia e as quatro correntes, em inglês."
+  },
+  {
+   "site": {
+    "titulo": "Stanford Encyclopedia of Philosophy, African Ethics, de Kwame Gyekye",
+    "url": "https://plato.stanford.edu/entries/african-ethics/",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A ética da pessoa e da comunidade, explicada por um filósofo akan, em inglês."
+  },
+  {
+   "site": {
+    "titulo": "Internet Encyclopedia of Philosophy, History of African Philosophy, de Jonathan O. Chimakonam",
+    "url": "https://iep.utm.edu/history-of-african-philosophy/",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A história da filosofia africana em períodos e escolas, de Tempels e Mbiti aos conversacionalistas, em inglês."
+  }
  ],
- "perguntas": ["quem-sou-eu", "como-viver-junto", "como-sei-que-sei"],
- "revisao_externa": {"pendente": true, "texto": "Ainda não lida por um filósofo africano."},
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um filósofo africano."
+ },
  "fontes": [
-  {"id": "s1", "titulo": "Kwame Gyekye, African Ethics, Stanford Encyclopedia of Philosophy (2010; revisões posteriores)", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/african-ethics/", "autor": "Kwame Gyekye", "visto_em": "2026-12-24"},
-  {"id": "s2", "titulo": "Souleymane Bachir Diagne, Négritude, Stanford Encyclopedia of Philosophy, seção 5", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/negritude/", "autor": "Souleymane Bachir Diagne", "visto_em": "2026-12-24"},
-  {"id": "s3", "titulo": "Jonathan O. Chimakonam, History of African Philosophy, Internet Encyclopedia of Philosophy", "tipo": "secundaria", "url": "https://iep.utm.edu/history-of-african-philosophy/", "autor": "Jonathan O. Chimakonam", "visto_em": "2026-12-24"},
-  {"id": "s4", "titulo": "Dismas Masolo, African Sage Philosophy, Stanford Encyclopedia of Philosophy (2006; revisão de 2016), seções 1, 3 e 4", "tipo": "secundaria", "url": "https://plato.stanford.edu/entries/african-sage/", "autor": "Dismas Masolo", "ano": 2016, "visto_em": "2026-12-24"}
+  {
+   "id": "s1",
+   "titulo": "Kwame Gyekye, African Ethics, Stanford Encyclopedia of Philosophy (2010; revisões posteriores)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/african-ethics/",
+   "autor": "Kwame Gyekye",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Souleymane Bachir Diagne, Négritude, Stanford Encyclopedia of Philosophy, seção 5",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/negritude/",
+   "autor": "Souleymane Bachir Diagne",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Jonathan O. Chimakonam, History of African Philosophy, Internet Encyclopedia of Philosophy",
+   "tipo": "secundaria",
+   "url": "https://iep.utm.edu/history-of-african-philosophy/",
+   "autor": "Jonathan O. Chimakonam",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Dismas Masolo, African Sage Philosophy, Stanford Encyclopedia of Philosophy (2006; revisão de 2016), seções 1, 3 e 4",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/african-sage/",
+   "autor": "Dismas Masolo",
+   "ano": 2016,
+   "visto_em": "2026-12-24"
+  }
  ],
  "sobre": "O nó já existia (unidade u10); o verbete fica no recorte da lista: Tempels, Mbiti e a briga. Os livros de Tempels (1945) e de Mbiti (1969) não foram abertos: no Internet Archive eles só se emprestam. O ubuntu da África do Sul aparece pelas conexões que o g11ef já escreveu."
 }
