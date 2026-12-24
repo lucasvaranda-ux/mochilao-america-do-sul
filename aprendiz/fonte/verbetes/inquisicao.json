@@ -1,0 +1,356 @@
+{
+ "v": 1,
+ "no": "inquisicao",
+ "lote": "g16ia",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Santo Ofício",
+  "Tribunal do Santo Ofício",
+  "Inquisição espanhola",
+  "Inquisição portuguesa",
+  "Spanish Inquisition",
+  "Inquisición española"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em 1478, a pedido dos reis Fernando e Isabel, o papa autoriza na Espanha um tribunal para caçar falsos cristãos, a maioria deles de família judia. Em 1536 ele chega a Portugal, depois a Goa, ao México e, em visitas, à Bahia. Só acaba em 1821 em Portugal e em 1834 na Espanha."
+     ],
+     "afirma": [
+      "i1",
+      "i2",
+      "i5",
+      "i3",
+      "i6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "A bula de 1478 fala de falsos cristãos na Espanha: gente batizada que, para os reis, não era cristã de verdade. Nos primeiros cinquenta anos, a maioria dos executados era de cristãos-novos de origem judia.",
+      "Em Portugal, o próprio papa primeiro recusou o tribunal: dizia que os judeus batizados à força não podiam ser tidos como cristãos. Cedeu em 1536."
+     ],
+     "afirma": [
+      "i1",
+      "i5",
+      "i2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Começo: Sevilha (1478 e 1481)",
+     "texto": [
+      "Em 1º de novembro de 1478, o papa Sisto 4 deixa os reis nomearem e trocarem os inquisidores como quiserem. Em 6 de fevereiro de 1481, em Sevilha, vem o primeiro auto de fé: seis homens e mulheres queimados, com sermão do frei Alonso de Hojeda."
+     ],
+     "afirma": [
+      "i1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Meio: Lisboa, Goa e a Bahia",
+     "texto": [
+      "Em 1536, a Inquisição chega a Portugal e de lá vai às colônias, com sede em Goa; os acusados achados no Brasil eram mandados a Portugal. Em 9 de junho de 1591, o visitador Heitor Furtado de Mendonça desembarca em Salvador. Em 28 de julho, dá trinta dias de graça para quem quisesse confessar; no dia seguinte, recebe a primeira confissão. Fica na Bahia até 1593 e segue para Pernambuco."
+     ],
+     "afirma": [
+      "i2",
+      "i3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: 1821 e 1834",
+     "texto": [
+      "A Inquisição portuguesa é abolida de vez em 31 de março de 1821. A espanhola, em 15 de julho de 1834: o decreto diz que os bispos e as leis do reino bastam para proteger a religião."
+     ],
+     "afirma": [
+      "i2",
+      "i6"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1478,
+      "ate": 1834,
+      "marcos": [
+       {
+        "ano": 1478,
+        "data": "1º de novembro",
+        "titulo": "A bula de Sisto 4 autoriza os inquisidores",
+        "afirma": "i1"
+       },
+       {
+        "ano": 1481,
+        "data": "6 de fevereiro",
+        "titulo": "Primeiro auto de fé, em Sevilha",
+        "afirma": "i1"
+       },
+       {
+        "ano": 1536,
+        "data": "23 de maio",
+        "titulo": "A bula que funda a Inquisição em Portugal",
+        "afirma": "i2"
+       },
+       {
+        "ano": 1591,
+        "data": "9 de junho",
+        "titulo": "O visitador chega a Salvador",
+        "afirma": "i3"
+       },
+       {
+        "ano": 1821,
+        "data": "31 de março",
+        "titulo": "Portugal abole a Inquisição",
+        "afirma": "i2"
+       },
+       {
+        "ano": 1834,
+        "data": "15 de julho",
+        "titulo": "A Espanha abole a Inquisição",
+        "afirma": "i6"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Quantos morreram, conforme quem conta",
+        "afirma": [
+         "i4"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha de 1478 a 1834: a bula de 1478, o primeiro auto de fé em Sevilha em 1481, a bula de 1536 para Portugal, o visitador em Salvador em 1591, a abolição em Portugal em 1821 e na Espanha em 1834. Embaixo, as contas de mortos de cada autor."
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O tribunal e os acusados",
+     "texto": [
+      "Do lado do tribunal, o auto de fé era uma cerimônia pública, com sermão: o primeiro, em Sevilha, teve sermão do frade Alonso de Hojeda. Do lado de quem era perseguido, os representantes da nação judaica escreveram ao papa, depois da bula de 1536: se não fossem ouvidos, iriam todos embora das velhas casas buscar abrigo entre povos menos cruéis."
+     ],
+     "afirma": [
+      "i1",
+      "i2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Quantos",
+     "texto": [
+      "Até a conta dos mortos tem lados. Hernando de Pulgar, secretário da rainha, fala em 2.000 queimados até 1490. Llorente, num livro de 1822, somou quase 32.000 até 1808, e Lea chamou isso de palpites extravagantes. Outros falaram em menos de 400. Hoje se estima que, de cerca de 150.000 processados, de 3.000 a 5.000 foram entregues para morrer, a maioria queimada."
+     ],
+     "afirma": [
+      "i4",
+      "i5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ia-inquisicao-vieira",
+      "c-v4-g06ia-judeus-inquisicao"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "i1",
+   "tipo": "fato",
+   "texto": "Lea conta que a bula do papa Sisto 4, de 1º de novembro de 1478, depois de falar da existência na Espanha de falsos cristãos e do pedido de Fernando e Isabel por um remédio, autoriza os reis a nomear três bispos ou outros homens adequados como inquisidores, e a tirá-los e trocá-los quando quiserem. O primeiro auto de fé foi celebrado em Sevilha em 6 de fevereiro de 1481: seis homens e mulheres foram queimados, e o sermão foi do frei Alonso de Hojeda.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "i2",
+   "tipo": "fato",
+   "texto": "A Jewish Encyclopedia conta que o papa Paulo 3 primeiro recusou a Inquisição em Portugal, dizendo que os judeus de Portugal batizados à força não podiam ser tidos como cristãos, e depois, em 23 de maio de 1536, publicou a bula que a estabeleceu. Os representantes da nação judaica, como eles se chamam nos documentos da época, escreveram ao papa que, se não os ouvisse, iriam todos embora das velhas casas buscar abrigo entre povos menos cruéis. A Inquisição portuguesa foi levada às colônias, com sede em Goa; os cristãos-novos achados nas colônias eram mandados de volta a Portugal, e no Brasil, diz o verbete, ela foi mais feroz que a fome ou a peste. Foi abolida de vez em 31 de março de 1821. O verbete conta ainda que, no México, o tribunal espanhol foi instalado em 1571 e o primeiro auto de fé veio três anos depois.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "i3",
+   "tipo": "fato",
+   "texto": "No prefácio de 1922 às confissões da Bahia, Capistrano de Abreu conta que Heitor Furtado de Mendonça, nomeado em 2 de março de 1591 visitador de Cabo Verde, São Tomé e do Brasil, chegou a Salvador com o governador D. Francisco de Sousa em 9 de junho de 1591; publicou os seus papéis em 28 de julho, dando trinta dias de graça à cidade e a uma légua em volta; recebeu a primeira confissão em 29 de julho; e partiu para Pernambuco em 2 de setembro de 1593. Diz também que, na Torre do Tombo, os processos do Santo Ofício passam de dezenas de milhares.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "i4",
+   "tipo": "disputa",
+   "texto": "Quantos a Inquisição espanhola queimou é conta que muda conforme quem conta. Lea, em 1907, escreve que os autores modernos discordam sem conciliação, mais por razões pessoais do que pelos números imperfeitos que têm.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os cronistas e historiadores que Lea reúne em 1907",
+   "lados": [
+    {
+     "texto": "Hernando de Pulgar, secretário da rainha Isabel e o único contemporâneo que dá números para a Espanha toda, fala em 2.000 queimados até por volta de 1490.",
+     "de_quem": "Hernando de Pulgar, Crônica, citado por Lea",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Juan Antonio Llorente, na história crítica que publicou em 1822, somou 31.912 queimados em pessoa da fundação até 1808; Lea chama a conta dele de palpites extravagantes.",
+     "de_quem": "Juan Antonio Llorente (1822), citado e criticado por Lea",
+     "fonte": "s2"
+    },
+    {
+     "texto": "O padre Gams conta 2.000 até a morte de Isabel, em 1504, e outros tantos até 1758; Rodrigo afirma que não chegaram a 400, e que todos se recusaram a negar os seus erros.",
+     "de_quem": "Pius Gams e Rodrigo, citados por Lea",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "i5",
+   "tipo": "fato",
+   "texto": "Segundo a Wikipedia em inglês, a Inquisição espanhola processou cerca de 150.000 pessoas, e de 3.000 a 5.000 foram entregues ao Estado para morrer, sobretudo nos primeiros cinquenta anos; Henry Kamen estima umas 2.000 execuções entre 1480 e 1530, a maioria de cristãos-novos de origem judia.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Levack e de Kamen que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "i6",
+   "tipo": "fato",
+   "texto": "Lea conta que o decreto que extinguiu a Inquisição espanhola foi publicado em 15 de julho de 1834, pela Regência, depois de uma reunião do conselho de governo de 9 de julho; o preâmbulo dizia que a jurisdição dos bispos e as leis do reino bastavam para proteger a religião.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-inquisicao-c1",
+   "tipo": "pergunta",
+   "frente": "Em que anos a Inquisição espanhola começou e acabou?",
+   "verso": "A bula é de 1478; o primeiro auto de fé, de 1481, em Sevilha; a extinção, de 15 de julho de 1834."
+  },
+  {
+   "id": "v-inquisicao-c2",
+   "tipo": "pergunta",
+   "frente": "Quem desembarcou em Salvador em 9 de junho de 1591, e para quê?",
+   "verso": "O visitador Heitor Furtado de Mendonça, da Inquisição portuguesa, para ouvir confissões e denúncias."
+  },
+  {
+   "id": "v-inquisicao-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ia-inquisicao-vieira"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Henry Charles Lea, A History of the Inquisition of Spain, volume 1 (1906), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/43296",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A fundação, a bula de 1478 e os primeiros autos de fé, contados com os documentos."
+  },
+  {
+   "site": {
+    "titulo": "Primeira visitação do Santo Ofício às partes do Brasil: confissões da Bahia (1922), no Internet Archive",
+    "url": "https://archive.org/details/primeiravisita00sociuoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "As confissões ouvidas em Salvador em 1591 e 1592, com o prefácio de Capistrano de Abreu."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Henry Charles Lea, A History of the Inquisition of Spain, volume 1 (Nova York, Macmillan, 1906), livro 1, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/43296",
+   "autor": "Henry Charles Lea",
+   "ano": 1906,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Henry Charles Lea, A History of the Inquisition of Spain, volume 4 (Nova York, Macmillan, 1907), com a extinção de 1834 e as estatísticas, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/44209",
+   "autor": "Henry Charles Lea",
+   "ano": 1907,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "The Jewish Encyclopedia, volume 6 (Nova York, Funk and Wagnalls, 1904), verbete Inquisition, parte sobre Portugal e as colônias, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/jewishencycloped06sing",
+   "ano": 1904,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Capistrano de Abreu, prefácio a Primeira visitação do Santo Ofício às partes do Brasil pelo licenciado Heitor Furtado de Mendonça: confissões da Bahia, 1591 a 1592 (São Paulo, 1922), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/primeiravisita00sociuoft",
+   "autor": "J. Capistrano de Abreu",
+   "ano": 1922,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Spanish Inquisition",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G16, lote g16ia. Lea (1906 e 1907) e a Jewish Encyclopedia (1904) são velhos, mas abertos e com os documentos citados; as estimativas de hoje (Levack, Kamen) vêm pela Wikipedia, com grau médio. Goa já tem conexão com o ponto goa (g08ef). As vozes dos processados no Brasil (as confissões de 1591) estão no livro da visitação; o verbete não as resume, para não tirar falas do contexto. Conferência (24/12/2026): Lea, a Jewish Encyclopedia e o prefácio de Capistrano reabertos; tirado que Llorente foi secretário da Inquisição (Lea não diz isso nas passagens citadas) e \"mais cruel\" virou \"mais feroz\", como no verbete da Jewish Encyclopedia."
+}

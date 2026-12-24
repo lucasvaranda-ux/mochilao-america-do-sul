@@ -35,6 +35,13 @@
     if (ab === tot) return tot === 1 ? 'A volta está aberta.' : 'As ' + (EXTENSO[tot] || tot) + ' voltas estão abertas.';
     return (ab === 1 ? 'Uma volta está aberta' : (EXTENSO[ab] || ab).replace(/^./, function (c) { return c.toUpperCase(); }) + ' voltas estão abertas') + ', de ' + tot + '.';
   }
+  /** a primeira e a última unidade de uma volta, pelos dados: "A U35, "…", é a porta, e a U48, "…", fecha a volta." */
+  function portaEFim(v, atlas) {
+    var us = (atlas.unidades || []).filter(function (u) { return u && (v.unidades || []).indexOf(u.id) >= 0; });
+    var pri = us[0], ult = us.length > 1 ? us[us.length - 1] : null;
+    if (!pri) return '';
+    return ' A U' + pri.n + ', "' + txt(pri.titulo) + '", é a porta' + (ult ? ', e a U' + ult.n + ', "' + txt(ult.titulo) + '", fecha a volta.' : '.');
+  }
   function texto(atlas) {
     var graus = atlas.graus || {};
     var tipos = atlas.tipos_afirmacao || {};
@@ -53,7 +60,8 @@
         var nU = (v.unidades || []).length, nP = (v.previstas || []).length;
         return h('span', null, h('strong', null, 'Volta ' + v.n + ', "' + txt(v.titulo) + '"'), (v.pergunta ? ': ' + txt(v.pergunta) : '') + ' ' + nU + (nU === 1 ? ' unidade' : ' unidades') + (nP ? ' no ar' : '') + '.' +
           (v.n === 3 ? ' Sete teorias do porquê, uma por unidade (Marx, Weber, Durkheim, Otto e Eliade, Geertz, Harris, Boyer), olham os mesmos quatro casos: o terreiro de Umbanda, a Reforma, a vaca sagrada e John Frum, em Tanna. A voz de quem pratica vem primeiro, e nenhuma teoria ganha. A U34, a última desta volta, leva de novo à primeira unidade.' : '') +
-          (nP ? ' É um caminho sugerido entre os verbetes, as páginas de estudo de cada ponto do atlas, que também abrem sozinhas, pela busca ou pela Estante. Mais ' + nP + ' unidades estão previstas: ' + v.previstas.map(txt).join('; ') + '.' : ''));
+          (v.n === 4 ? ' É um caminho sugerido entre os verbetes, as páginas de estudo de cada ponto do atlas, que também abrem sozinhas, pela busca ou pela Estante.' + portaEFim(v, atlas) : '') +
+          (nP ? ' Mais ' + nP + ' unidades estão previstas: ' + v.previstas.map(txt).join('; ') + '.' : ''));
       })) : null,
       h('p', null, 'Cada unidade tem de 5 a 7 sessões de até 30 minutos: a porta (com uma aposta), o chão (onde e quando), as ideias, a lição de casa (um filme, um trecho de livro), o debate, a mão na massa e os fios. Nada fica trancado.')
     ]));

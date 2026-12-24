@@ -1,0 +1,1150 @@
+{
+ "v": 1,
+ "id": "u36-olimpo",
+ "lote": "g01-u36",
+ "n": 36,
+ "volta": 4,
+ "estado": "pronta",
+ "titulo": "Os deuses do Olimpo e o fim deles",
+ "curto": "O Olimpo",
+ "pergunta": "Do que vive um deus: de um livro, de um templo ou de quem conta a história dele?",
+ "resumo": "Dos nomes no barro de Pilos aos últimos Jogos de Olímpia, em 393, uma fé sem livro sagrado: os poetas que contaram os deuses, os ritos que os alimentavam, o oráculo que falava por enigma e as leis que acabaram com o culto público.",
+ "dominio": "fe",
+ "dominios2": [
+  "letras",
+  "historia"
+ ],
+ "ancora": {
+  "no": "zeus",
+  "lugar": "Olímpia, Grécia",
+  "ano": 393,
+  "quando_txt": "393, os últimos Jogos Olímpicos da Antiguidade, na casa de Zeus"
+ },
+ "nos": [
+  "zeus",
+  "religiao-grega",
+  "prometeu",
+  "atena",
+  "hermes",
+  "delfos",
+  "apolo",
+  "socrates",
+  "dioniso",
+  "afrodite",
+  "hades-persefone",
+  "nero",
+  "cristianismo-imperial",
+  "hecate"
+ ],
+ "enquanto_isso": [
+  {
+   "no": "etiopia-crista",
+   "texto": "No século 4, enquanto as leis do império cristão fecham os templos gregos, o reino de Axum, na Etiópia, tem um bispo consagrado em Alexandria, Frumêncio. Mil anos depois, nas terras altas da Etiópia, ainda se copiam e pintam Evangelhos."
+  },
+  {
+   "no": "hunos-atila",
+   "texto": "Por volta de 370, cavaleiros vindos de além do mar de Azov caem sobre os alanos e os godos, ao norte do mar Negro. São os hunos, que empurram os godos para dentro do Império Romano poucos anos antes das leis de Teodósio."
+  }
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma estudiosa da religião grega antiga nem por quem cultua os deuses gregos hoje."
+ },
+ "sessoes": [
+  {
+   "id": "s1",
+   "tipo": "porta",
+   "titulo": "Uma fé sem livro",
+   "minutos": 20,
+   "blocos": [
+    {
+     "t": "aposta",
+     "id": "ap1",
+     "pergunta": "Os gregos antigos tinham um livro sagrado, como a Torá ou o Corão? De onde tiravam o que sabiam dos deuses?",
+     "dica": "Escreva o seu palpite antes de abrir os verbetes. A sua aposta volta daqui a 21 dias e daqui a um ano."
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-religiao-grega-relevo-ninfas"
+    },
+    {
+     "t": "citacao",
+     "texto": "Um dia elas ensinaram a Hesíodo um canto glorioso, quando ele pastoreava os seus cordeiros ao pé do Hélicon sagrado. E as deusas, as Musas do Olimpo, filhas de Zeus que leva a égide, me disseram primeiro estas palavras: pastores do campo, coisas vis e vergonhosas, nada mais que barrigas, sabemos dizer muitas mentiras parecidas com a verdade, mas sabemos, quando queremos, dizer coisas verdadeiras.",
+     "obra": "Teogonia",
+     "onde": "versos 22 a 28",
+     "autor": "Hesíodo",
+     "tradutor": "tradução do Aprendiz a partir da inglesa de H. G. Evelyn-White (1914)",
+     "fonte": "s4"
+    },
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Um pastor e as Musas",
+     "texto": [
+      "Quem fala nesse poema não é um profeta com um livro. É um pastor a quem as Musas, filhas de Zeus, ensinaram a cantar. E elas mesmas avisam que sabem dizer mentiras parecidas com a verdade.",
+      "Os gregos não tinham textos tidos como escrituras reveladas, nem uma classe única de sacerdotes: quem cuidava do culto era, em geral, um magistrado da cidade ou da aldeia, ou alguém com a autoridade de um santuário. Sem escritura, era a tradição que dava força ao rito. Então, de onde vinha o que se contava dos deuses?"
+     ],
+     "afirma": [
+      "f4",
+      "f1"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j1",
+     "conexao": "c-v4-g01ea-religiao-grega-homero"
+    },
+    {
+     "t": "verbete",
+     "no": "religiao-grega",
+     "secao": "como-ve"
+    },
+    {
+     "t": "verbete",
+     "no": "zeus",
+     "secao": "quem-e"
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O nome e a história",
+     "texto": [
+      "Heródoto achava que os gregos tinham aprendido havia pouco de onde vinha cada deus, e que foram Homero e Hesíodo que deram aos deuses os nomes, as honras e as formas.",
+      "O barro conta outra coisa sobre o nome. Na Linear B, lida em 1952, os nomes de Zeus, Hera, Hermes e Poseidon já aparecem, numa forma antiga do grego, recebendo oferendas. As tabuinhas de Pilos que trazem o nome de Dioniso, por exemplo, são dos séculos 13 ou 12 a.C. Compare as duas datas: o que é mais velho, o nome do deus ou o poema que conta a vida dele?"
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f9"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01ea-religiao-grega-homero"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tipo": "chao",
+   "titulo": "Do Caos ao trono",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "enquanto"
+    },
+    {
+     "t": "peca",
+     "peca": "linha-local",
+     "args": {
+      "nos": [
+       "zeus",
+       "delfos",
+       "prometeu",
+       "socrates",
+       "nero",
+       "cristianismo-imperial"
+      ],
+      "titulo": "Do barro de Pilos às leis de Teodósio"
+     },
+     "descricao": "Linha do tempo com seis paradas: Zeus, cujo nome já está nas tabuinhas de Linear B; o santuário de Delfos, de por volta de 800 a.C.; Prometeu, na Teogonia de Hesíodo, de por volta de 700 a.C.; Sócrates, em Atenas, no século 5 a.C.; Nero e o incêndio de Roma, em 64; e a igreja do império, de 313 em diante, que acabou com o culto público aos deuses antigos."
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-prometeu-espelho-etrusco"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Um poeta conta o trono",
+     "texto": [
+      "O verbete de Zeus, logo abaixo, conta pela Teogonia como ele chegou ao trono: a pedra no lugar do filho, a guerra contra os Titãs, as honras repartidas. Leia atento a um detalhe: no fim da guerra, quem pede a Zeus que reine?",
+      "O mesmo poema conta que Prometeu enganou Zeus duas vezes, a favor dos homens. Antes de ler como, aposte no que o primeiro truque explica."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j2",
+     "conexao": "c-v4-g01-u36-prometeu-religiao-grega"
+    },
+    {
+     "t": "verbete",
+     "no": "zeus",
+     "secao": "historias"
+    },
+    {
+     "t": "verbete",
+     "no": "prometeu",
+     "secao": "cinco-cenas"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Quem deu os deuses aos gregos",
+     "texto": [
+      "Repare que as duas histórias vêm do mesmo poeta. Para Heródoto, eram os poetas que tinham dado aos gregos os nomes, as honras e as formas dos deuses.",
+      "Sem um livro que feche a conta, cada poeta podia contar de novo. A Teogonia é a versão de Hesíodo, não a única: a peça Prometeu Acorrentado, do verbete acima, já conta o castigo de outro jeito."
+     ],
+     "afirma": [
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tipo": "ideia",
+   "titulo": "O que se dá aos deuses",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Do mito ao gesto",
+     "texto": [
+      "Você acabou de ler o truque de Mecona. O verbete abaixo põe esse mito ao lado de um sacrifício inteiro, contado passo a passo na Odisseia: o de Nestor, em Pilos, para Atena.",
+      "Leia procurando duas coisas: o que sobe em fumaça para a deusa e o que fica com quem oferece. E o ouro posto nos chifres da novilha, para quem é?"
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01-u36-prometeu-religiao-grega"
+      ]
+     }
+    },
+    {
+     "t": "verbete",
+     "no": "religiao-grega",
+     "secao": "ritos-e-festas"
+    },
+    {
+     "t": "jogo",
+     "jogo": "imagine",
+     "id": "j3",
+     "texto": "Atenas, dia de festa. Você leva um animal ao altar, do lado de fora do templo. A fumaça da gordura e dos ossos sobe para os deuses, e a carne vai ser assada e repartida entre os vizinhos.",
+     "decisao": "Por que os deuses ficam com os ossos, e o que você pede em troca?"
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Um templo no alto, uma pedra na porta",
+     "texto": [
+      "Cada deus tinha o seu lugar, e o lugar diz o que se esperava dele. Uma deusa pode morar num templo enorme, no alto da cidade. Um deus pode ficar na porta de cada casa: em Atenas, as hermas, pilares quadrados de pedra com o rosto de Hermes, ficavam na entrada das casas e dos templos.",
+      "Veja os dois lugares, um depois do outro."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "verbete",
+     "no": "atena",
+     "secao": "culto"
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-hermes-herma"
+    },
+    {
+     "t": "verbete",
+     "no": "hermes",
+     "secao": "culto"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Sem credo para trair",
+     "texto": [
+      "Ninguém quebra o rosto de uma pedra que não importa. Numa fé sem credo escrito, o que se atacou foi a pedra da porta, e Atenas tomou o golpe como mau agouro para a expedição contra a Sicília e como parte de uma conspiração contra a democracia.",
+      "Culto, aqui, é o que se faz e onde se faz: o altar ao ar livre, a novilha de chifres dourados, a herma na porta."
+     ],
+     "afirma": [
+      "f6",
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01-u36-hermes-geo-atenas"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tipo": "ideia",
+   "titulo": "Um deus que fala por enigma",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-delfos-pennell"
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Perguntar a Apolo",
+     "texto": [
+      "Em Delfos se perguntava a Apolo, e quem respondia era a Pítia, a sacerdotisa. Um amigo de Sócrates foi lá perguntar se havia alguém mais sábio do que ele.",
+      "Antes de ver como a Pítia respondia, aposte numa das respostas mais famosas do oráculo."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j4",
+     "conexao": "c-v4-g01eb-persas-delfos"
+    },
+    {
+     "t": "verbete",
+     "no": "delfos",
+     "secao": "como-vive"
+    },
+    {
+     "t": "verbete",
+     "no": "apolo",
+     "secao": "culto"
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Quem lê a resposta",
+     "texto": [
+      "Quando soube da resposta da Pítia, Sócrates não a aceitou nem a jogou fora. Perguntou a si mesmo que enigma o deus propunha, já que o deus não pode mentir. E foi interrogar quem tinha fama de sábio.",
+      "Na entrada do templo estava escrito conhece-te a ti mesmo. A resposta só ganhou sentido quando Sócrates fez dela uma pergunta sobre o que ele sabia e o que não sabia. O deus dá o sinal; quem pergunta é que tem de ler."
+     ],
+     "afirma": [
+      "f7",
+      "f8"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01ea-apolo-socrates"
+      ]
+     }
+    },
+    {
+     "t": "jogo",
+     "jogo": "cartas",
+     "id": "j5",
+     "de": "delfos",
+     "para": "socrates",
+     "texto": "Escreva o bilhete que a Pítia mandaria a Sócrates, em duas linhas: ninguém é mais sábio do que você. Depois escreva a resposta dele, também em duas linhas, dizendo o que vai fazer para entender o enigma."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tipo": "ideia",
+   "titulo": "Os de fora e os de baixo",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Um deus que chega como estrangeiro",
+     "texto": [
+      "Em As Bacantes, de Eurípides, Dioniso chega a Tebas dizendo que vem da Ásia, onde já tinha posto outros povos a dançar. O rei Penteu o chama de deus novo e de estrangeiro vindo da Lídia.",
+      "Antes de abrir os verbetes, aposte sobre outra deusa que os gregos diziam ter vindo de fora."
+     ],
+     "afirma": [
+      "f9"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j6",
+     "conexao": "c-v4-g01eb-inanna-afrodite"
+    },
+    {
+     "t": "verbete",
+     "no": "dioniso",
+     "secao": "discute"
+    },
+    {
+     "t": "verbete",
+     "no": "afrodite",
+     "secao": "culto"
+    },
+    {
+     "t": "peca",
+     "peca": "dois-lados",
+     "args": {
+      "titulo": "Deus de fora?",
+      "esquerda": {
+       "titulo": "O que os gregos contavam",
+       "itens": [
+        {
+         "rotulo": "Dioniso",
+         "texto": "Em As Bacantes, o deus chega a Tebas vindo da Ásia, e o rei Penteu o chama de deus novo, um estrangeiro da Lídia."
+        },
+        {
+         "rotulo": "Afrodite",
+         "texto": "Para Heródoto, o templo mais antigo de Afrodite Urânia fica em Ascalon, na Síria; o de Chipre saiu dele, contam os cipriotas, e o de Citera foi fundado por fenícios."
+        }
+       ]
+      },
+      "direita": {
+       "titulo": "O que o barro mostra",
+       "itens": [
+        {
+         "rotulo": "Dioniso",
+         "texto": "O nome di-wo-nu-so já está em duas tabuinhas de Pilos, dos séculos 13 ou 12 a.C., e uma inscrição achada em Chania, em Creta, é tida como confirmação do culto nessa época."
+        }
+       ]
+      },
+      "pontes": [
+       "Vir de fora pode ser um papel que o mito dá ao deus, e não a data em que ele chegou."
+      ],
+      "fonte": "s9"
+     },
+     "descricao": "Duas colunas. À esquerda, o que os gregos contavam: em As Bacantes, Dioniso chega a Tebas vindo da Ásia, e o rei Penteu o chama de deus novo e de estrangeiro da Lídia; para Heródoto, o templo mais antigo de Afrodite Urânia fica em Ascalon, na Síria, e dali, contam os cipriotas, saiu o de Chipre; o de Citera foi fundado por fenícios. À direita, o que o barro mostra: o nome de Dioniso já está em duas tabuinhas de Pilos, dos séculos 13 ou 12 a.C., e uma inscrição de Chania, em Creta, é tida como confirmação do culto. Embaixo, a ponte: vir de fora pode ser um papel no mito, e não uma data."
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-demeter-cratera"
+    },
+    {
+     "t": "verbete",
+     "no": "hades-persefone",
+     "secao": "historias"
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Casa, não castigo",
+     "texto": [
+      "No hino, o reino de baixo é uma casa com rainha. Hades promete a Perséfone que ela vai reinar sobre tudo o que vive e se move, e que quem não a honrar com oferendas será punido.",
+      "A semente de romã prende a filha a um ritmo: uma parte do ano embaixo, o resto em cima, com a volta das flores. Repare em quem faz o acordo e em quem só fica sabendo dele."
+     ],
+     "afirma": [
+      "f11"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "j7",
+     "texto": "A semente de romã, contada duas vezes. Escreva três linhas como Deméter contaria o que aconteceu com a filha, e três linhas como Hades contaria a mesma coisa."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tipo": "ideia",
+   "titulo": "O fim do culto público",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Quem atacou Delfos",
+     "texto": [
+      "Delfos teve muitos inimigos, e Pausânias fez a lista de quem atacou o santuário. Nela há gente das histórias dos heróis, persas e gauleses.",
+      "E há um nome que veio de Roma. Antes de vê-lo no verbete, aposte."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j8",
+     "conexao": "c-v4-g01eb-delfos-nero"
+    },
+    {
+     "t": "verbete",
+     "no": "delfos",
+     "secao": "encontro"
+    },
+    {
+     "t": "verbete",
+     "no": "nero",
+     "secao": "quem-conta"
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-nero-aureo"
+    },
+    {
+     "t": "verbete",
+     "no": "religiao-grega",
+     "secao": "encontros"
+    },
+    {
+     "t": "peca",
+     "peca": "dois-lados",
+     "args": {
+      "titulo": "Quem perseguia quem",
+      "esquerda": {
+       "titulo": "Roma, 64",
+       "itens": [
+        {
+         "rotulo": "Quem manda",
+         "texto": "Nero, imperador, que segundo Tácito queria calar o boato de que tinha mandado pôr fogo na cidade."
+        },
+        {
+         "rotulo": "Quem sofre",
+         "texto": "Os cristãos, um grupo que o povo odiava: primeiro os que confessavam, depois uma multidão, condenada mais pelo ódio ao gênero humano do que pelo incêndio."
+        },
+        {
+         "rotulo": "Como",
+         "texto": "Mortes em espetáculos: cobertos de peles e despedaçados por cães, pregados em cruzes, queimados."
+        },
+        {
+         "rotulo": "Quem conta",
+         "texto": "Tácito, que chama a fé dos cristãos de superstição perniciosa."
+        }
+       ]
+      },
+      "direita": {
+       "titulo": "O império cristão, 381 a 393",
+       "itens": [
+        {
+         "rotulo": "Quem manda",
+         "texto": "Teodósio I, imperador, que aplicou com rigor as leis contra os cultos antigos."
+        },
+        {
+         "rotulo": "Quem sofre",
+         "texto": "Os que cultuavam os deuses antigos: sacerdócios dissolvidos, templos destruídos, ações de cristãos contra os santuários."
+        },
+        {
+         "rotulo": "Como",
+         "texto": "Leis que proíbem o culto aos deuses antigos em público e também dentro de casa. Os últimos Jogos Olímpicos da Antiguidade são de 393."
+        },
+        {
+         "rotulo": "Quem conta",
+         "texto": "Os historiadores de hoje, pelas leis do próprio império, resumidos aqui pela Wikipedia em inglês."
+        }
+       ]
+      },
+      "pontes": [
+       "Nos dois lados, um imperador volta o poder contra quem cultua de outro jeito. Muda quem está no trono e quem está no altar."
+      ],
+      "fonte": "s13"
+     },
+     "descricao": "Duas colunas. À esquerda, Roma em 64: Nero, segundo Tácito, culpa os cristãos pelo incêndio para calar o boato contra ele; os cristãos são presos e mortos em espetáculos; Tácito chama a fé deles de superstição perniciosa. À direita, o império cristão de 381 a 393: Teodósio I aplica as leis contra os cultos antigos, sacerdócios são dissolvidos e templos destruídos, o culto aos deuses antigos é proibido em público e em casa, e os últimos Jogos Olímpicos da Antiguidade são de 393. A ponte: nos dois lados, um imperador volta o poder contra quem cultua de outro jeito."
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O mesmo peso",
+     "texto": [
+      "Em 64, um imperador que não era cristão pôs a culpa nos cristãos. A partir de 381, um imperador cristão proibiu o culto aos deuses antigos, e em 393 houve os últimos Jogos Olímpicos da Antiguidade. Contados lado a lado, os dois casos pedem a mesma pergunta: quem conta, e de que lado está?",
+      "Delfos tinha passado por persas, gauleses e Nero. Com as leis de Teodósio, o culto público aos deuses antigos ficou proibido; quando o oráculo parou de vez ainda se discute, como mostra a ligação ao lado."
+     ],
+     "afirma": [
+      "f13",
+      "f12",
+      "f8"
+     ],
+     "margem": {
+      "ao_mesmo_tempo": [
+       "etiopia-crista",
+       "hunos-atila"
+      ],
+      "fios": [
+       "c-v4-g01-u36-cristianismo-imperial-delfos",
+       "c-v4-g01ea-religiao-grega-cristianismo-imperial"
+      ]
+     }
+    },
+    {
+     "t": "jogo",
+     "jogo": "imagine",
+     "id": "j9",
+     "texto": "Olímpia, 393. Você está à beira do rio Alfeu, perto do templo de Zeus, nos Jogos Olímpicos. As leis do imperador já proíbem o culto aos deuses antigos, mas as provas continuam. Ninguém ao seu redor sabe que estes serão os últimos Jogos da Antiguidade.",
+     "decisao": "O que você guarda deste dia, e como contaria a um neto o que acabou ali?"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tipo": "casa",
+   "titulo": "O que voltou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Duas pontas",
+     "texto": [
+      "Os gregos não esperaram o império cristão para discutir os seus deuses. Xenófanes já reclamava que Homero e Hesíodo deram aos deuses roubo, adultério e engano.",
+      "E os deuses não esperaram para sempre: hoje há quem os cultue de novo. Veja as duas pontas, a briga antiga e a volta de agora."
+     ],
+     "afirma": [
+      "f14",
+      "f15"
+     ]
+    },
+    {
+     "t": "verbete",
+     "no": "religiao-grega",
+     "secao": "discute"
+    },
+    {
+     "t": "verbete",
+     "no": "zeus",
+     "secao": "hoje"
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Continuação ou reconstrução?",
+     "texto": [
+      "Quem pratica o helenismo fala em continuação, ou renascimento, de uma tradição que dura. A maioria dos historiadores vê nele uma reconstrução moderna. As leis do fim do século 4 tinham proibido o culto em público e dentro de casa.",
+      "Se a religião grega vivia de poetas, de ritos e de lugares, o que é preciso para ela voltar? Os poemas e os lugares ficaram; os ritos públicos foram proibidos, e no templo de Zeus Olímpico, em Atenas, o primeiro rito depois disso foi em 2007. E há outro jeito de um deus durar: virar personagem de quem conta histórias, como Hécate."
+     ],
+     "afirma": [
+      "f15",
+      "f12"
+     ]
+    },
+    {
+     "t": "verbete",
+     "no": "hecate",
+     "secao": "outros-povos"
+    },
+    {
+     "t": "lentes",
+     "ordem": [
+      "tradicao",
+      "historia",
+      "cognitiva"
+     ]
+    },
+    {
+     "t": "exercicio",
+     "id": "x1",
+     "titulo": "Cinco deuses, três colunas",
+     "texto": "Monte uma tabela com cinco deuses desta unidade, um por linha, e três colunas: de onde vem o nome (o barro de Pilos, os poetas, o Oriente), onde era cultuado (um templo, um oráculo, a porta de casa) e o que sobrou hoje (um rito, uma ruína, um personagem). Ao lado de cada linha, anote o verbete de onde tirou a resposta. Termine com uma linha só: qual dos cinco está mais vivo hoje, e por quê."
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-heracles-disney"
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-nero-quo-vadis"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-religiao-grega-teogonia"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-dioniso-bacantes"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-delfos-plutarco"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-nero-anais"
+    },
+    {
+     "t": "video",
+     "video": "v-v4-religiao-grega-prometeu-pandora"
+    },
+    {
+     "t": "video",
+     "video": "v-v4-apolo-maximas-delficas"
+    },
+    {
+     "t": "debate",
+     "debate": "d1"
+    },
+    {
+     "t": "debate",
+     "debate": "d2"
+    },
+    {
+     "t": "fios"
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "jo",
+     "texto": "Do que vive um deus: de um livro, de um templo ou de quem conta a história dele? Responda com um deus desta unidade."
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Os gregos não tinham textos religiosos tidos como escrituras reveladas. Poemas muito antigos, como a Ilíada, a Odisseia, os hinos homéricos, a Teogonia e Os trabalhos e os dias, tinham autoridade. Não havia uma classe única de sacerdotes: em geral, os sacerdotes eram magistrados da cidade ou da aldeia, ou tiravam a autoridade de um santuário. Sem escrituras, as práticas religiosas tiravam a autoridade da tradição. Os altares nunca ficavam dentro dos templos, mas fora deles.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, verbete Ancient Greek religion (seções Sacred texts e Ceremonies); os livros que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "leitura",
+   "texto": "Heródoto escreve que os gregos só souberam ontem ou anteontem, por assim dizer, de onde vinha cada deus. Para ele, Hesíodo e Homero viveram no máximo quatrocentos anos antes dele, e foram os dois que ensinaram aos gregos a genealogia dos deuses, deram a eles os nomes, repartiram as honras e os ofícios de cada um e descreveram as suas formas.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Heródoto, Histórias, livro 2, capítulo 53, na tradução inglesa de A. D. Godley",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Em junho de 1952, Michael Ventris concluiu que a Linear B, a escrita das tabuinhas de barro dos palácios de Cnossos, em Creta, e de Pilos, no sul da Grécia, anotava uma forma antiga do grego. No livro que escreveu com John Chadwick, os dois leem nessas tabuinhas nomes de deuses que recebem oferendas: Zeus e Hera aparecem juntos numa tabuinha de Pilos, a Tn 316, na qual Hermes também aparece, e Zeus recebe ali uma tigela de ouro; Poseidon aparece em Cnossos e em Pilos; Atena aparece com clareza uma vez, em Cnossos, chamada Senhora (Potnia).",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na abertura da Teogonia, o poeta conta que as Musas, filhas de Zeus, lhe ensinaram um canto glorioso quando ele pastoreava cordeiros ao pé do Hélicon, e lhe disseram que sabem dizer muitas mentiras parecidas com a verdade e, quando querem, coisas verdadeiras. O poema conta que Cronos engolia os filhos, porque soube que um deles o venceria; Reia foi para Creta, a Terra escondeu Zeus recém-nascido numa caverna, e Cronos engoliu no lugar dele uma pedra enrolada em panos. Depois da guerra contra os Titãs, os deuses pediram a Zeus que reinasse, e ele repartiu as honras entre eles. Em Mecona, Prometeu escondeu a carne de um boi no couro e cobriu os ossos brancos com gordura brilhante para enganar Zeus, que pegou a gordura e se irou com os ossos; por isso, diz o poema, os homens queimam ossos brancos para os deuses nos altares. Depois Prometeu roubou o fogo num talo oco de funcho.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 22 a 35, 453 a 506, 535 a 569 e 881 a 885, na tradução inglesa de H. G. Evelyn-White (1914)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Na Odisseia, Nestor sacrifica uma novilha a Atena, em Pilos, e o poema descreve o rito passo a passo. Um ourives cobre de ouro os chifres do animal, para alegrar a deusa. Trazem água para lavar as mãos e grãos de cevada num cesto. Nestor começa o rito, reza a Atena e joga no fogo pelos cortados da cabeça da novilha. Um filho dele dá o golpe de machado, e as mulheres da casa soltam o grito sagrado. Cortam as coxas, cobrem com duas camadas de gordura e as queimam, derramando vinho por cima. Depois provam as vísceras, assam o resto em espetos e comem juntos.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Tucídides conta que, enquanto Atenas preparava a expedição contra a Sicília, a maioria das hermas de pedra da cidade, as figuras quadradas comuns na entrada das casas e dos templos, teve o rosto quebrado numa só noite. Ninguém sabia quem tinha feito aquilo, e grandes recompensas foram oferecidas a quem achasse os autores. A cidade tomou o caso como mau agouro para a expedição e como parte de uma conspiração para derrubar a democracia.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Na Apologia de Platão, Sócrates conta que o amigo Querefonte foi a Delfos e perguntou ao oráculo se havia alguém mais sábio do que ele, e a Pítia respondeu que não havia ninguém. Sócrates se perguntou o que o deus queria dizer e que enigma propunha, porque ele não se achava sábio e o deus não podia estar mentindo. Por muito tempo ficou sem entender e depois foi procurar um homem com fama de sábio.",
+   "fonte": "s7",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "tipo": "fato",
+   "texto": "Pausânias conta que os sete sábios foram a Delfos e dedicaram a Apolo as máximas famosas: conhece-te a ti mesmo e nada em excesso. Também diz que o santuário foi atacado por um pirata da Eubeia, pelos flégios, por Pirro, filho de Aquiles, por uma parte do exército de Xerxes, pelos chefes fócios e pelos gauleses, e que Nero levou de Apolo quinhentas estátuas de bronze, de deuses e de homens.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f9",
+   "tipo": "disputa",
+   "texto": "Dioniso é um deus que chegou tarde, vindo de fora, ou um deus grego da Idade do Bronze? Os textos e o barro respondem de jeitos diferentes.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "O segundo e o terceiro lados vêm da Wikipedia em inglês; os textos de Chadwick e das escavações de Chania que ela cita não foram abertos. O primeiro lado foi lido em As Bacantes, no Perseus.",
+   "de_quem": "Eurípides, e os estudiosos resumidos pela Wikipedia em inglês",
+   "conferido_em": "2026-12-24",
+   "lados": [
+    {
+     "texto": "Em As Bacantes, o próprio deus diz que chega a Tebas vindo da Ásia, onde já tinha posto outros povos a dançar, e o rei Penteu o chama de deus novo e de estrangeiro vindo da Lídia.",
+     "de_quem": "Eurípides, As Bacantes, versos 13 a 22 e 215 a 235",
+     "fonte": "s10"
+    },
+    {
+     "texto": "Por muito tempo se disse que o culto de Dioniso nasceu na Ásia Menor e chegou aos gregos pela Trácia.",
+     "de_quem": "a tradição de estudos resumida pela Wikipedia em inglês",
+     "fonte": "s9"
+    },
+    {
+     "texto": "O nome di-wo-nu-so aparece em duas tabuinhas de Pilos, dos séculos 13 ou 12 a.C. Na época não se podia ter certeza de que fosse nome de deus, mas uma inscrição achada em Chania, em Creta, nas escavações de 1989 e 1990, é tida como confirmação do culto já nesse tempo.",
+     "de_quem": "John Chadwick e os estudos das escavações de Chania, resumidos pela Wikipedia em inglês",
+     "fonte": "s9"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Heródoto diz que o templo de Afrodite Urânia, a celeste, em Ascalon, na Síria, é o mais antigo de todos os templos da deusa: o de Chipre foi fundado a partir dele, contam os próprios cipriotas, e o de Citera foi fundado por fenícios da mesma terra da Síria.",
+   "fonte": "s11",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "tipo": "tradicao",
+   "texto": "No Hino homérico a Deméter, Zeus manda Hermes buscar Perséfone embaixo da terra. Hades obedece e diz a ela que, enquanto estiver ali, reinará sobre tudo o que vive e se move, e que quem não a honrar com oferendas será punido para sempre. Às escondidas, dá a ela uma semente de romã para comer, para que ela não fique sempre com a mãe. Deméter explica à filha que quem comeu embaixo da terra tem de voltar e morar lá uma terça parte do ano, e as outras duas partes com a mãe e os deuses, subindo de novo quando a terra florir na primavera.",
+   "fonte": "s12",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hino homérico a Deméter, versos 334 a 413, na tradução inglesa de H. G. Evelyn-White",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "tipo": "fato",
+   "texto": "A perseguição oficial aos cultos antigos no Império do Oriente começou com Teodósio I, em 381. Ele aplicou com rigor as leis contra esses cultos, dissolveu sacerdócios, mandou destruir templos e tomou parte em ações de cristãos contra os lugares santos antigos. Fez leis que proibiam o culto aos deuses antigos em público e também dentro de casa. Os últimos Jogos Olímpicos da Antiguidade foram em 393.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, verbete Ancient Greek religion (seção Decline); as leis do Código Teodosiano e os estudos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "tipo": "fato",
+   "texto": "Tácito conta que, para acabar com o boato de que o incêndio de Roma tinha sido ordenado, Nero pôs a culpa e aplicou castigos cruéis a um grupo odiado, que o povo chamava de cristãos, cujo nome vinha de Cristo, executado no reinado de Tibério pelo procurador Pôncio Pilatos. Tácito chama a fé deles de superstição perniciosa. Primeiro foram presos os que confessavam; depois, pelas informações deles, uma multidão enorme foi condenada, menos pelo incêndio do que pelo ódio ao gênero humano. Na morte, cobertos com peles de animais, eram despedaçados por cães, ou pregados em cruzes, ou queimados.",
+   "fonte": "s13",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f14",
+   "tipo": "leitura",
+   "texto": "Xenófanes de Cólofon criticou as histórias de Homero e Hesíodo: eles atribuíram aos deuses tudo o que entre os homens é vergonha e censura, como roubo, adultério e engano. Os mortais, escreveu, supõem que os deuses nascem e têm roupa, voz e corpo como os deles. Os etíopes dizem que os seus deuses têm nariz chato e pele negra; os trácios, que os seus têm olhos azuis e cabelo ruivo. E outro fragmento diz, provavelmente com ironia, que, se cavalos e bois tivessem mãos e desenhassem, os deuses deles seriam parecidos com cavalos e bois.",
+   "fonte": "s14",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Xenófanes, fragmentos B11, B14, B15 e B16, como James Lesher os apresenta na Stanford Encyclopedia of Philosophy",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f15",
+   "tipo": "disputa",
+   "texto": "Hoje há quem cultue de novo os deuses gregos, no helenismo, praticado em vários países por organizações e comunidades independentes. Em 22 de janeiro de 2007, o grupo helenista Ellinais fez uma cerimônia no templo de Zeus Olímpico, em Atenas, o primeiro rito ali desde que a religião antiga foi proibida pelo governo romano, no fim do século 4. Em 2017, a Grécia reconheceu o helenismo como religião conhecida, o que lhe permite ter lugares de culto e sacerdotes que celebram casamentos. Quem pratica e quem estuda contam essa volta de jeitos diferentes.",
+   "fonte": "s15",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as notícias de 2007 e 2017 e os livros e artigos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "praticantes do helenismo e historiadores, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24",
+   "lados": [
+    {
+     "texto": "Muitos praticantes descrevem o helenismo como a continuação ou o renascimento de uma tradição religiosa que dura.",
+     "de_quem": "praticantes do helenismo, segundo a Wikipedia em inglês",
+     "fonte": "s15"
+    },
+    {
+     "texto": "A maioria dos historiadores vê nele uma reconstrução moderna da religião grega antiga.",
+     "de_quem": "historiadores, segundo a Wikipedia em inglês",
+     "fonte": "s15"
+    }
+   ]
+  }
+ ],
+ "lentes": [
+  {
+   "id": "tradicao",
+   "diz": "Para quem fala de dentro, os deuses se conhecem cantando o que eles fizeram. A Teogonia começa com as Musas, que ensinam o canto a um pastor; depois conta como Zeus escapou do pai, venceu os Titãs e repartiu as honras. O Hino a Deméter conta por que a filha some embaixo da terra e volta com as flores. E quem pratica o helenismo hoje diz que continua uma tradição que dura.",
+   "quem": "a Teogonia de Hesíodo, o Hino homérico a Deméter e os praticantes do helenismo de hoje",
+   "objecao": "Os poetas não falavam por uma igreja, e as versões discordam entre si. E a voz dos helenistas de hoje chega aqui por um resumo, não pelos textos deles.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "A Teogonia e o Hino a Deméter foram abertos; a frase sobre os helenistas vem da Wikipedia em inglês. Juntar as três vozes numa lente é escolha do Aprendiz."
+  },
+  {
+   "id": "historia",
+   "diz": "A religião grega tem camadas que se podem datar. Os nomes de Zeus, Hera, Hermes e Poseidon já estão nas tabuinhas de barro de Pilos e de Cnossos, lidas por Ventris e Chadwick. Heródoto achava que os nomes de quase todos os deuses vinham do Egito e que os poetas deram aos deuses as suas formas. E as leis de Teodósio, a partir de 381, proibiram o culto aos deuses antigos em público e dentro de casa.",
+   "quem": "Ventris e Chadwick (1956), Heródoto e o resumo das leis do fim do século 4",
+   "objecao": "O barro dá nomes e oferendas, não o que as pessoas sentiam. E as próprias tabuinhas mostram nomes de deuses séculos antes de Homero e Hesíodo, a quem Heródoto dava o papel de nomeá-los.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "O que vem das tabuinhas está em Ventris e Chadwick, aberto na pesquisa dos verbetes; o que diz de Heródoto vem das Histórias, livro 2, capítulos 50 e 53, e o das leis de 381, da Wikipedia em inglês. Ler os três como camadas é escolha do Aprendiz."
+  },
+  {
+   "id": "cognitiva",
+   "diz": "Deuses com cara de gente seriam o jeito comum de a mente imaginar quem age no mundo. Xenófanes já notava que os mortais dão aos deuses nascimento, roupa, voz e corpo como os seus: os etíopes os pintam de nariz chato e pele negra; os trácios, de olhos azuis e cabelo ruivo. Se os bois desenhassem, diz ele, fariam deuses parecidos com bois.",
+   "quem": "Xenófanes de Cólofon, na leitura de James Lesher, e a ciência cognitiva da religião da unidade 34",
+   "objecao": "Explica por que os deuses parecem gente, não por que Atenas ergueu um templo para uma deusa e Pilos deu uma tigela de ouro a outro. E Xenófanes não explicava pela mente: criticava os poetas.",
+   "fonte": "s14",
+   "certeza": "media",
+   "ressalva": "Os fragmentos de Xenófanes vêm da Stanford Encyclopedia of Philosophy; ligá-los à ciência cognitiva da religião é leitura do Aprendiz."
+  }
+ ],
+ "principios": [
+  {
+   "id": "p1",
+   "texto": "Um deus vive enquanto alguém conta a história dele.",
+   "origem": "Heródoto, para quem Homero e Hesíodo deram aos gregos os nomes e as formas dos deuses; e a Hécate que chega a Macbeth.",
+   "objecao": "Para quem cultuava, o deus vivia no rito e no santuário, não só no poema. E o nome de Zeus já estava no barro de Pilos, recebendo oferendas."
+  },
+  {
+   "id": "p2",
+   "texto": "Numa fé sem livro, o que se faz pesa mais do que aquilo em que se crê.",
+   "origem": "O resumo da religião grega antiga: sem escrituras, o rito tirava a força da tradição.",
+   "objecao": "Xenófanes e Platão já brigavam sobre o que se devia dizer dos deuses: havia ideias em disputa, e não só gestos."
+  },
+  {
+   "id": "p3",
+   "texto": "A resposta de um oráculo só serve a quem a interpreta.",
+   "origem": "Heráclito, para quem o senhor de Delfos nem revela nem esconde, mas dá um sinal; e Sócrates, que fez da resposta da Pítia uma pergunta.",
+   "objecao": "Nem toda resposta era enigma: a primeira que Atenas recebeu contra Xerxes mandava fugir até os confins da terra."
+  }
+ ],
+ "debates": [
+  {
+   "id": "d1",
+   "filme": "f-v4-heracles-disney",
+   "antes": "Hades vilão: traição ao mito ou o mito mudando de roupa?",
+   "depois": [
+    "No filme, o que Hades quer? E o que ele faz no Hino a Deméter?",
+    "Por que um filme de 1997 faria do senhor dos mortos o vilão, se o hino grego não faz?",
+    "Que história da sua família mudou de roupa ao ser recontada, e quem ganhou com a mudança?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Traição",
+     "argumento": "No Hino a Deméter, Hades leva Perséfone com o consentimento de Zeus e, no fim, obedece a Zeus e deixa que ela volte à mãe. O mundo de baixo é uma casa com rainha. Fazer dele o vilão que quer tomar o Olimpo apaga o que os gregos contavam."
+    },
+    {
+     "titulo": "Roupa nova",
+     "argumento": "Os gregos contavam os deuses de muitos jeitos, e Heródoto dizia que foram os poetas que lhes deram nome e forma. Um filme é mais um poeta, e uma história que nunca muda deixa de ser contada."
+    }
+   ],
+   "principio": "p1"
+  },
+  {
+   "id": "d2",
+   "livro": "l-v4-dioniso-bacantes",
+   "antes": "Penteu tinha razão de proibir o deus de fora?",
+   "depois": [
+    "Como Penteu chama o deus que chega a Tebas, e o que ele promete fazer com as mulheres que o seguem?",
+    "Se o nome de Dioniso já estava no barro de Pilos, por que a peça o faz chegar como estrangeiro?",
+    "Quando você recusou uma ideia só porque ela vinha de fora?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "A ordem da cidade",
+     "argumento": "Penteu é o rei e responde por Tebas. As mulheres deixaram as casas para dançar nas montanhas por um deus novo, e ele promete prendê-las para acabar com a festa. Para quem guarda a cidade, desconfiar do que chega é dever."
+    },
+    {
+     "titulo": "O de fora era da família",
+     "argumento": "Dioniso diz ser filho de Zeus e de Sêmele, irmã da mãe de Penteu: o deus estrangeiro é primo do rei. Na peça, quem o recusa acaba atacado no monte pela própria mãe e pelas bacantes."
+    }
+   ]
+  }
+ ],
+ "eixos": {
+  "divino": "Deuses que nascem, têm família e repartem honras: Zeus, que sobe ao trono na Teogonia; Apolo, que fala por enigma em Delfos; Dioniso e Afrodite, contados como deuses de fora.",
+  "morte": "O reino de Hades e Perséfone, casa com rainha, que pune quem não a honra, e a semente de romã que marca a volta das estações.",
+  "poder": "Um rei dos deuses que reparte honras, cidades que perguntam ao oráculo, um imperador que culpa os cristãos e outro que proíbe o culto aos deuses antigos.",
+  "beleza": "A novilha de chifres dourados de Nestor, as hermas na porta das casas, o santuário na encosta do Parnaso.",
+  "palavra": "Teogonia, oráculo, herma, Pítia: palavras de uma fé sem livro, que vivia de poemas, de ritos e de lugares."
+ },
+ "cartoes": [
+  {
+   "id": "k1",
+   "tipo": "pergunta",
+   "frente": "Em que escrita, lida em 1952, o nome de Zeus já aparece?",
+   "verso": "Na Linear B, das tabuinhas de barro de Cnossos e de Pilos, lida por Michael Ventris. Numa tabuinha de Pilos, Zeus recebe uma tigela de ouro, e Hera aparece ao lado dele."
+  },
+  {
+   "id": "k2",
+   "tipo": "pergunta",
+   "frente": "Os gregos antigos tinham escrituras reveladas? De onde o rito tirava a sua força?",
+   "verso": "Não tinham. Tinham poemas com autoridade, como a Ilíada e a Teogonia, e, sem escrituras, o rito tirava a força da tradição. Os altares ficavam fora dos templos."
+  },
+  {
+   "id": "k3",
+   "tipo": "pergunta",
+   "frente": "Que duas frases os sete sábios dedicaram a Apolo em Delfos, segundo Pausânias?",
+   "verso": "Conhece-te a ti mesmo e nada em excesso."
+  },
+  {
+   "id": "k4",
+   "tipo": "pergunta",
+   "frente": "Em As Bacantes, de onde Dioniso diz que vem? E o que o barro de Pilos mostra?",
+   "verso": "Da Ásia. Mas o nome di-wo-nu-so já está em duas tabuinhas de Pilos, dos séculos 13 ou 12 a.C."
+  },
+  {
+   "id": "k5",
+   "tipo": "pergunta",
+   "frente": "No Hino a Deméter, por que Perséfone passa parte do ano embaixo da terra?",
+   "verso": "Porque comeu a semente de romã que Hades lhe deu. Fica uma terça parte do ano com ele e sobe quando a terra floresce."
+  },
+  {
+   "id": "k6",
+   "tipo": "pergunta",
+   "frente": "Em que ano foram os últimos Jogos Olímpicos da Antiguidade, e o que tinha começado em 381?",
+   "verso": "Em 393. Em 381 começou a perseguição oficial aos cultos antigos, com Teodósio I, cujas leis proibiram o culto aos deuses antigos em público e dentro de casa."
+  },
+  {
+   "id": "k7",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ea-apolo-socrates"
+  },
+  {
+   "id": "k8",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01eb-delfos-nero"
+  },
+  {
+   "id": "k9",
+   "tipo": "onde",
+   "frente": "Onde ficava o oráculo em que a Pítia respondia por Apolo?",
+   "no": "delfos"
+  },
+  {
+   "id": "k10",
+   "tipo": "sua-resposta",
+   "aposta": "ap1",
+   "dias": [
+    21,
+    365
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Wikipedia em inglês, verbete Ancient Greek religion (seções Sacred texts, Ceremonies e Decline)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Greek_religion",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Heródoto, Histórias, livro 2, capítulo 53, tradução inglesa de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=53:section=2",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Michael Ventris e John Chadwick, Documents in Mycenaean Greek (Cambridge University Press, 1956; reimpressão de 1959 no Internet Archive): o prefácio, a seção sobre junho de 1952 do capítulo 1 e as páginas 125 a 127, 286 a 289 e 305 a 306",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.gov.ignca.17617",
+   "autor": "Michael Ventris e John Chadwick",
+   "ano": 1956,
+   "visto_em": "2026-12-09"
+  },
+  {
+   "id": "s4",
+   "titulo": "Hesíodo, Teogonia, tradução inglesa de H. G. Evelyn-White (1914), no Project Gutenberg (Hesiod, the Homeric Hymns and Homerica)",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/348",
+   "autor": "Hesíodo",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Homero, Odisseia, canto 3, versos 430 a 473, tradução inglesa de A. T. Murray (1919), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=3:card=430",
+   "autor": "Homero",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Tucídides, História da Guerra do Peloponeso, livro 6, capítulo 27, edição inglesa da J. M. Dent (1910), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=6:chapter=27:section=1",
+   "autor": "Tucídides",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s7",
+   "titulo": "Platão, Apologia de Sócrates, 21a e 21b, tradução inglesa de Harold North Fowler, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=21a",
+   "autor": "Platão",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s8",
+   "titulo": "Pausânias, Descrição da Grécia, livro 10, capítulos 7 e 24, tradução de W. H. S. Jones (1918), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=10:chapter=24:section=1",
+   "autor": "Pausânias",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Dionysus (abertura e seção sobre o nome)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Dionysus",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s10",
+   "titulo": "Eurípides, As Bacantes, tradução de T. A. Buckley (Londres, Henry G. Bohn, 1850), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0092:card=1",
+   "autor": "Eurípides",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s11",
+   "titulo": "Heródoto, Histórias, livro 1, capítulo 105, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=105:section=2",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s12",
+   "titulo": "Hino homérico a Deméter, tradução de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0138:hymn=2",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s13",
+   "titulo": "Tácito, Anais, livro 15, capítulo 44, tradução de A. J. Church e W. J. Brodribb, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0078:book=15:chapter=44",
+   "autor": "Tácito",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s14",
+   "titulo": "James Lesher, verbete Xenophanes, Stanford Encyclopedia of Philosophy",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/xenophanes/",
+   "autor": "James Lesher",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s15",
+   "titulo": "Wikipedia em inglês, verbete Hellenism (modern religion)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Hellenism_(modern_religion)",
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

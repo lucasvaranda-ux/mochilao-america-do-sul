@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "sobre": "A trilha: quatro voltas, cada uma com uma pergunta. Cada unidade listada aqui vale pelo seu arquivo em fonte/u/ quando ele existe; sem o arquivo, aparece como planejada, com os dados abaixo. Uma volta aberta pode ter \"previstas\": os títulos provisórios das unidades que ainda vão chegar, na ordem.",
+  "sobre": "A trilha: quatro voltas, cada uma com uma pergunta. Cada unidade listada aqui vale pelo seu arquivo em fonte/u/ quando ele existe; sem o arquivo, aparece como planejada, com os dados abaixo. Uma volta aberta pode ter \"previstas\": os títulos provisórios das unidades que ainda vão chegar, na ordem. Hoje nenhuma volta tem previstas: a volta 4 chegou com as suas 14.",
   "voltas": [
     {
       "id": "v1", "n": 1, "titulo": "O mapa", "aberta": true,
@@ -48,9 +48,8 @@
     {
       "id": "v4", "n": 4, "titulo": "As cosmovisões e as grandes histórias", "aberta": true,
       "pergunta": "Como cada povo contou o mundo, e o que essas contas têm em comum?",
-      "nota": "Esta volta é um caminho sugerido entre os verbetes: cada ponto também abre sozinho, pela busca ou pela Estante. A porta é a U35, sobre quem leva o sagrado ao público e o que se ganha e se perde ao dizer que todas as tradições dizem o mesmo; as outras unidades vêm depois.",
-      "unidades": ["u35-muitos-nomes"],
-      "previstas": ["Os deuses do Olimpo e o fim deles", "Troia, a volta e a fundação", "O Norte que sabe que vai acabar", "Os deuses do rio e das estrelas", "Um Deus, três livros", "Muitos deuses, um mundo que gira", "Um céu de funcionários", "O mar de capim", "Os orixás, os voduns e os inquices, dos dois lados do mar", "Pachamama, Tupã e a serpente emplumada", "O Sonhar e os navegadores", "O que está em cima", "As convergências: o que se repete, e por quê"]
+      "nota": "Esta volta é um caminho sugerido entre os verbetes: cada ponto também abre sozinho, pela busca ou pela Estante. As 14 unidades estão no ar. A porta é a U35, sobre quem leva o sagrado ao público e o que se ganha e se perde ao dizer que todas as tradições dizem o mesmo. Da U36 à U46, cada unidade visita uma tradição ou um povo, do Olimpo à Oceania; a U47 olha os saberes do que está em cima, que dizem vir de um passado remoto. A ordem não é a das datas, e o ano de cada âncora vai ao lado. A U48 fecha a volta com as convergências: o que se repete entre povos que nunca se encontraram, e por quê.",
+      "unidades": ["u35-muitos-nomes", "u36-olimpo", "u37-troia", "u38-norte", "u39-rio-estrelas", "u40-tres-livros", "u41-india", "u42-ceu-funcionarios", "u43-estepe", "u44-orixas", "u45-americas", "u46-oceania", "u47-em-cima", "u48-convergencias"]
     }
   ],
   "unidades": [
@@ -88,6 +87,19 @@
     {"id": "u32-geertz", "n": 32, "volta": 3, "titulo": "Com Geertz: ler por cima do ombro", "curto": "Com Geertz", "pergunta": "Dá para entender uma fé sem crer nela e sem desmontá-la?", "dominio": "lente", "dominios2": ["fe", "letras"], "ancora": "lente-geertz"},
     {"id": "u33-harris", "n": 33, "volta": 3, "titulo": "Com Harris: a conta do sagrado", "curto": "Com Harris", "pergunta": "Por trás de todo tabu existe uma conta?", "dominio": "lente", "dominios2": ["fe", "terra"], "ancora": "lente-harris"},
     {"id": "u34-boyer", "n": 34, "volta": 3, "titulo": "Com Boyer: a mente que crê", "curto": "Com Boyer", "pergunta": "Por que deuses e espíritos são tão fáceis de pensar?", "dominio": "lente", "dominios2": ["fe", "arte"], "ancora": "lente-cognitiva"},
-    {"id": "u35-muitos-nomes", "n": 35, "volta": 4, "titulo": "Uma verdade, muitos nomes?", "curto": "Muitos nomes", "pergunta": "Quando alguém diz que todas as tradições dizem o mesmo, o que se ganha e o que se perde?", "dominio": "filosofia", "dominios2": ["fe", "lente"], "ancora": "nova-acropole"}
+    {"id": "u35-muitos-nomes", "n": 35, "volta": 4, "titulo": "Uma verdade, muitos nomes?", "curto": "Muitos nomes", "pergunta": "Quando alguém diz que todas as tradições dizem o mesmo, o que se ganha e o que se perde?", "dominio": "filosofia", "dominios2": ["fe", "lente"], "ancora": "nova-acropole"},
+    {"id": "u36-olimpo", "n": 36, "volta": 4, "titulo": "Os deuses do Olimpo e o fim deles", "curto": "O Olimpo", "pergunta": "Do que vive um deus: de um livro, de um templo ou de quem conta a história dele?", "dominio": "fe", "dominios2": ["letras", "historia"], "ancora": "zeus"},
+    {"id": "u37-troia", "n": 37, "volta": 4, "titulo": "Troia, a volta e a fundação", "curto": "Troia", "pergunta": "Por que tantos povos quiseram descender de uma cidade que perdeu a guerra?", "dominio": "letras", "dominios2": ["historia", "arte"], "ancora": "iliada"},
+    {"id": "u38-norte", "n": 38, "volta": 4, "titulo": "O Norte que sabe que vai acabar", "curto": "O Norte", "pergunta": "O que muda quando os próprios deuses sabem que vão morrer?", "dominio": "fe", "dominios2": ["letras", "historia"], "ancora": "eddas"},
+    {"id": "u39-rio-estrelas", "n": 39, "volta": 4, "titulo": "Os deuses do rio e das estrelas", "curto": "Rio e estrelas", "pergunta": "Do céu e do rio vinha a ordem do mundo: quem a lia, e para quem?", "dominio": "fe", "dominios2": ["letras", "terra"], "ancora": "hammurabi"},
+    {"id": "u40-tres-livros", "n": 40, "volta": 4, "titulo": "Um Deus, três livros", "curto": "Três livros", "pergunta": "Três livros contam as mesmas histórias: o que cada comunidade faz com elas, e o que diz das outras?", "dominio": "fe", "dominios2": ["letras", "historia"], "ancora": "segundo-templo"},
+    {"id": "u41-india", "n": 41, "volta": 4, "titulo": "Muitos deuses, um mundo que gira", "curto": "A Índia", "pergunta": "Se o mundo gira e tudo volta, o que um deus vem fazer aqui embaixo?", "dominio": "fe", "dominios2": ["letras", "filosofia"], "ancora": "mahabharata"},
+    {"id": "u42-ceu-funcionarios", "n": 42, "volta": 4, "titulo": "Um céu de funcionários", "curto": "Céu de funcionários", "pergunta": "O que acontece com os deuses quando o céu funciona como um governo, ou como uma família?", "dominio": "fe", "dominios2": ["historia", "letras"], "ancora": "mandato-do-ceu"},
+    {"id": "u43-estepe", "n": 43, "volta": 4, "titulo": "O mar de capim", "curto": "O mar de capim", "pergunta": "O que os povos que andam deram ao mundo, e por que quem os conta quase sempre é quem mora parado?", "dominio": "historia", "dominios2": ["fe", "terra"], "ancora": "gengis-khan"},
+    {"id": "u44-orixas", "n": 44, "volta": 4, "titulo": "Os orixás, os voduns e os inquices, dos dois lados do mar", "curto": "Os orixás", "pergunta": "Quando um deus atravessa o mar, ele continua o mesmo?", "dominio": "fe", "dominios2": ["historia", "letras"], "ancora": "exu"},
+    {"id": "u45-americas", "n": 45, "volta": 4, "titulo": "Pachamama, Tupã e a serpente emplumada", "curto": "As Américas", "pergunta": "Se quem anotou os deuses das Américas queria acabar com eles, como chegar à voz de quem crê?", "dominio": "fe", "dominios2": ["letras", "terra"], "ancora": "popol-vuh"},
+    {"id": "u46-oceania", "n": 46, "volta": 4, "titulo": "O Sonhar e os navegadores", "curto": "Sonhar e navegar", "pergunta": "O que um povo guarda quando conta o mundo pela terra, e outro, pelo mar?", "dominio": "fe", "dominios2": ["historia", "terra", "letras"], "ancora": "navegacao-pelas-estrelas"},
+    {"id": "u47-em-cima", "n": 47, "volta": 4, "titulo": "O que está em cima", "curto": "O que está em cima", "pergunta": "Por que tantos saberes do que está em cima dizem vir de um passado remoto, e o que muda quando se descobre a data deles?", "dominio": "fe", "dominios2": ["historia", "lente"], "ancora": "hermetismo"},
+    {"id": "u48-convergencias", "n": 48, "volta": 4, "titulo": "As convergências: o que se repete, e por quê", "curto": "As convergências", "pergunta": "Quando povos que nunca se encontraram contam quase a mesma história, o que isso prova?", "dominio": "lente", "dominios2": ["fe", "letras", "historia"], "ancora": "como-o-mundo-comecou"}
   ]
 }

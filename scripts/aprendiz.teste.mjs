@@ -528,7 +528,20 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
       if (i === f.passos.length - 1 && ps.ponte) probFiE1.push(id + ': o último passo sem ponte');
     });
   }
-  ok(probFiE1.length === 0 && fios.length === 14 + FIOS_E1.length, 'etapa 1: os 17 fios dos temas essenciais (31 no atlas), de 5 a 8 passos, cada ponte dizendo se há contato provado' + (probFiE1.length ? ': ' + probFiE1.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
+  ok(probFiE1.length === 0 && fios.length >= 14 + FIOS_E1.length, 'etapa 1: os 17 fios dos temas essenciais (31 ou mais no atlas), de 5 a 8 passos, cada ponte dizendo se há contato provado' + (probFiE1.length ? ': ' + probFiE1.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
+  // todo fio que não é um dos 14 primeiros (os 5 do plano, os 6 da volta 2 e os 3 da volta 3): os 17 da etapa 1 e os que
+  // vierem depois (etapa 2 em diante), com a mesma regra: 5 a 8 passos, o último sem ponte, cada ponte dizendo se há contato provado
+  const FIOS_14 = new Set([...Object.keys(FIOS).map(t => (fios.find(x => x.titulo === t) || {}).id), ...Object.keys(FIOS_V2), ...Object.keys(FIOS_V3)].filter(Boolean));
+  const novosFios = fios.filter(f => !FIOS_14.has(f.id)), probFiN = [];
+  for (const f of novosFios) {
+    const ps = f.passos || [];
+    if (ps.length < 5 || ps.length > 8) probFiN.push(f.id + ': 5 a 8 passos (' + ps.length + ')');
+    ps.forEach((p, i) => {
+      if (i < ps.length - 1 && !/contato (é )?provado/i.test(p.ponte || '')) probFiN.push(f.id + ' passo ' + (i + 1) + ': a ponte diz se há contato provado');
+      if (i === ps.length - 1 && p.ponte) probFiN.push(f.id + ': o último passo sem ponte');
+    });
+  }
+  ok(FIOS_14.size === 14 && probFiN.length === 0 && novosFios.length >= FIOS_E1.length, 'os fios novos (todos fora dos 14 primeiros: ' + novosFios.length + ', de ' + [...new Set(novosFios.map(f => f.grupo))].join(', ') + '), de 5 a 8 passos, o último sem ponte, cada ponte dizendo se há contato provado' + (FIOS_14.size !== 14 ? ': os 14 primeiros não foram achados (' + FIOS_14.size + ')' : '') + (probFiN.length ? ': ' + probFiN.slice(0, 4).join('; ') + (probFiN.length > 4 ? ' (e mais ' + (probFiN.length - 4) + ')' : '') : ''));
 
   // os nós novos (seção 4): abertos, com fonte; os que saem de esqueleto, abertos
   const NOS_V3 = ['vaca-sagrada', 'john-frum', 'tabu-do-porco', 'hinduismo-bali', 'taiping', 'canudos', 'teologia-libertacao', 'guerra-camponeses', 'azande-oraculo', 'lente-geertz', 'lente-harris', 'lente-tylor-frazer', 'sonho-aborigine', 'hinduismo-bhakti', 'revolucao-industrial'];
@@ -664,7 +677,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     const semArq = [];
     for (const it of Object.values(fo.itens)) if (it.cartaz && !(await existe(it.cartaz.slice(1)))) semArq.push(it.filme);
     ok(ruins.length === 0 && semArq.length === 0 && Object.keys(fo.itens).length === usados.size, 'filmes-onde: só os filmes das unidades, cartaz que existe no site, link só do TMDB (' + Object.values(fo.itens).filter(i => i.cartaz).length + ' com cartaz)');
-    ok(!!SEM_CARTAZ && SEM_CARTAZ.has('f-u30-dez-canoas') && !Object.values(fo.itens).some(i => SEM_CARTAZ.has(i.filme) && i.cartaz), 'filmes-onde: Dez Canoas nunca ganha o cartaz do Whatch (foto de atores yolŋu; a volta 3 não mostra povos aborígenes)');
+    ok(!!SEM_CARTAZ && SEM_CARTAZ.has('f-u30-dez-canoas') && SEM_CARTAZ.has('f-v4-povos-aborigines-geracao-roubada') && !Object.values(fo.itens).some(i => SEM_CARTAZ.has(i.filme) && i.cartaz), 'filmes-onde: Dez Canoas e Geração Roubada nunca ganham o cartaz do Whatch (fotos de atores aborígines; o Aprendiz não mostra povos aborígenes)');
   }
 
   // --- texto, de novo sobre tudo o que vai para a página ---
@@ -701,49 +714,60 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   ok(piorMix >= 4.5, 'a tinta passa de 4,5 sobre toda mistura opaca de cor dos CSS das frentes, nos dois temas e com o acento de cada domínio (pior ' + piorMix.toFixed(2) + (piorMix < 4.5 ? ': ' + ondeMix : '') + ')');
 }
 
-// ---------- volta 4 na trilha (24/12/2026): as cosmovisões e as grandes histórias, com a U35 de porta ----------
-// A volta 4 é um caminho entre os verbetes: a U35 tem 5 a 7 sessões, só peças genéricas, blocos "verbete" que apontam
-// para verbetes e seções que existem, o selo de leitura externa (é de fé, pelos domínios) e o jogo "escreva" no fim.
-// E nada no código, no CSS ou em trilha.json diz mais "três voltas" nem que a trilha termina na U34.
+// ---------- volta 4 na trilha (24/12/2026): as cosmovisões e as grandes histórias, da U35 (a porta) à U48 (as convergências) ----------
+// A volta 4 é um caminho entre os verbetes, aberta com as 14 unidades e sem "previstas". Cada unidade dela tem 5 a 7
+// sessões, só peças genéricas, blocos "verbete" que apontam para verbetes e seções que existem, o jogo "escreva" no fim e,
+// se é de fé (pelos domínios), o selo de leitura externa e 3 lentes ou mais, a da tradição primeiro. A entrada de
+// trilha.json é igual ao arquivo da unidade, e o atlas a mostra pronta. E nada no código, no CSS ou em trilha.json diz
+// mais "três voltas" nem que a trilha termina na U34.
 if (DADOS.atlas) {
   const prob4 = [];
-  const V4T = F.trilha.voltas[3], U35 = 'u35-muitos-nomes';
+  const V4T = F.trilha.voltas[3], U35 = 'u35-muitos-nomes', U48 = 'u48-convergencias';
+  const IDS4 = (V4T && V4T.unidades) || [];
   if (F.trilha.voltas.length !== 4) prob4.push('trilha.json com quatro voltas (' + F.trilha.voltas.length + ')');
   if (!V4T || V4T.id !== 'v4' || V4T.n !== 4 || V4T.aberta !== true || V4T.titulo !== 'As cosmovisões e as grandes histórias' || !(V4T.pergunta || '').trim() || !(V4T.nota || '').trim()) prob4.push('a volta 4 aberta, "As cosmovisões e as grandes histórias", com pergunta e nota');
-  if (!V4T || JSON.stringify(V4T.unidades) !== JSON.stringify([U35])) prob4.push('a volta 4 tem a U35, e só ela, entre as unidades');
-  if (!V4T || !Array.isArray(V4T.previstas) || V4T.previstas.length !== 13 || !V4T.previstas.every(x => typeof x === 'string' && x.trim()) || V4T.previstas[V4T.previstas.length - 1] !== 'As convergências: o que se repete, e por quê') prob4.push('as 13 previstas da volta 4, na ordem, terminando nas convergências');
-  const tr35 = (F.trilha.unidades || []).find(u => u.id === U35);
-  const u35 = JSON.parse(await le('aprendiz/dados/u/' + U35 + '.json').catch(() => 'null'));
-  if (!tr35 || tr35.n !== 35 || tr35.volta !== 4 || !u35 || tr35.titulo !== u35.titulo || tr35.curto !== u35.curto || tr35.pergunta !== u35.pergunta || tr35.dominio !== u35.dominio || JSON.stringify(tr35.dominios2) !== JSON.stringify(u35.dominios2) || tr35.ancora !== (u35.ancora || {}).no) prob4.push('a entrada da U35 em trilha.json (n 35, volta 4) igual ao arquivo da unidade');
-  const r35 = DADOS.atlas.unidades.find(u => u.id === U35);
-  if (!r35 || r35.volta !== 4 || r35.estado !== 'pronta' || !(DADOS.atlas.trilha.voltas[3] || {}).aberta) prob4.push('a U35 pronta no atlas, na volta 4 aberta');
-  if (u35) {
-    const ss = u35.sessoes || [], blocos = ss.flatMap(s => s.blocos || []);
-    if (ss.length < 5 || ss.length > 7) prob4.push('U35: 5 a 7 sessões (' + ss.length + ')');
-    const fontes = new Set((u35.fontes || []).map(f => f.id));
-    const afs = u35.afirmacoes || [];
-    if (afs.length < 10 || afs.some(a => !fontes.has(a.fonte) || !['alta', 'media', 'baixa'].includes(a.certeza) || (a.certeza !== 'alta' && !(a.ressalva || '').trim()))) prob4.push('U35: 10 afirmações ou mais, cada uma com fonte da unidade e grau (ressalva fora do "alta")');
+  if (IDS4.length !== 14 || IDS4[0] !== U35 || IDS4[IDS4.length - 1] !== U48 || new Set(IDS4).size !== IDS4.length) prob4.push('a volta 4 tem as 14 unidades, da U35 (a porta) à U48 (as convergências) (' + IDS4.length + ')');
+  if (V4T && 'previstas' in V4T && !(Array.isArray(V4T.previstas) && V4T.previstas.length === 0)) prob4.push('a volta 4 sem "previstas" (as 14 estão no ar)');
+  if (V4T && /vêm depois|vão chegar|previstas?/i.test(V4T.nota || '')) prob4.push('a nota da volta 4 ainda diz que há unidades por vir');
+  if (V4T && !(/U35/.test(V4T.nota || '') && /U48/.test(V4T.nota || ''))) prob4.push('a nota da volta 4 diz qual é a porta (U35) e qual fecha a volta (U48)');
+  if (!(DADOS.atlas.trilha.voltas[3] || {}).aberta || ((DADOS.atlas.trilha.voltas[3] || {}).previstas || []).length) prob4.push('no atlas, a volta 4 aberta e sem previstas');
+  let nSess4 = 0;
+  for (const [i, id] of IDS4.entries()) {
+    const tr = (F.trilha.unidades || []).find(u => u.id === id);
+    const u = await lerJ('aprendiz/dados/u/' + id + '.json').catch(() => null);
+    const nome = 'U' + (tr ? tr.n : '?') + ' (' + id + ')';
+    if (!tr || tr.n !== 35 + i || tr.volta !== 4) prob4.push(nome + ': em trilha.json com n ' + (35 + i) + ' e volta 4');
+    if (!u) { prob4.push(nome + ': sem dados/u/' + id + '.json'); continue; }
+    if (tr && (tr.titulo !== u.titulo || tr.curto !== u.curto || tr.pergunta !== u.pergunta || tr.dominio !== u.dominio || JSON.stringify(tr.dominios2) !== JSON.stringify(u.dominios2) || tr.ancora !== (u.ancora || {}).no)) prob4.push(nome + ': a entrada de trilha.json igual ao arquivo da unidade');
+    const r = DADOS.atlas.unidades.find(x => x.id === id);
+    if (!r || r.volta !== 4 || r.estado !== 'pronta') prob4.push(nome + ': pronta no atlas, na volta 4');
+    const ss = u.sessoes || [], blocos = ss.flatMap(s => s.blocos || []);
+    nSess4 += ss.length;
+    if (ss.length < 5 || ss.length > 7) prob4.push(nome + ': 5 a 7 sessões (' + ss.length + ')');
+    const fontes = new Set((u.fontes || []).map(f => f.id));
+    const afs = u.afirmacoes || [];
+    if (afs.length < 10 || afs.some(a => !fontes.has(a.fonte) || !['alta', 'media', 'baixa'].includes(a.certeza) || (a.certeza !== 'alta' && !(a.ressalva || '').trim()))) prob4.push(nome + ': 10 afirmações ou mais, cada uma com fonte da unidade e grau (ressalva fora do "alta")');
     const vbs = blocos.filter(b => b.t === 'verbete');
-    if (vbs.length < 2) prob4.push('U35: dois blocos "verbete" ou mais (' + vbs.length + ')');
+    if (vbs.length < 2) prob4.push(nome + ': dois blocos "verbete" ou mais (' + vbs.length + ')');
     for (const b of vbs) {
       const v = await lerJ('aprendiz/dados/v/' + b.no + '.json').catch(() => null);
-      if (!v || !(v.secoes || []).some(s => s.id === b.secao)) prob4.push('U35: o bloco "verbete" ' + b.no + ' › ' + b.secao + ' aponta para verbete e seção que existem');
-      if (!(u35.nos || []).includes(b.no)) prob4.push('U35: ' + b.no + ' (de um bloco "verbete") na lista de nós');
+      if (!v || !(v.secoes || []).some(s => s.id === b.secao)) prob4.push(nome + ': o bloco "verbete" ' + b.no + ' › ' + b.secao + ' aponta para verbete e seção que existem');
+      if (!(u.nos || []).includes(b.no)) prob4.push(nome + ': ' + b.no + ' (de um bloco "verbete") na lista de nós');
     }
-    if (JSON.stringify((r35 || {}).verbetes || []) !== JSON.stringify([...new Set(vbs.map(b => b.no))])) prob4.push('atlas.json: a U35 lista os verbetes dos blocos (o "Guardar" leva estes)');
+    if (JSON.stringify((r || {}).verbetes || []) !== JSON.stringify([...new Set(vbs.map(b => b.no))])) prob4.push('atlas.json: a ' + nome + ' lista os verbetes dos blocos (o "Guardar" leva estes)');
     const pecas = [...new Set(blocos.filter(b => b.t === 'peca').map(b => b.peca))];
-    if (!pecas.length || pecas.some(pc => !(F.base.pecas_genericas || []).includes(pc))) prob4.push('U35: só peças genéricas (' + pecas.join(', ') + ')');
-    const ult = (ss[ss.length - 1] || {}).blocos || [], fim = ult[ult.length - 1] || {};
-    if (!(fim.t === 'jogo' && fim.jogo === 'escreva' && (fim.texto || '').trim())) prob4.push('U35: a última sessão termina no jogo "escreva"');
-    const deFe = u35.dominio === 'fe' || (u35.dominios2 || []).includes('fe');
-    if (deFe && !(u35.revisao_externa && u35.revisao_externa.pendente === true && /^Ainda não lida por /.test(u35.revisao_externa.texto || ''))) prob4.push('U35 (de fé pelos domínios): o selo "Ainda não lida por…"');
-    if (deFe && !((u35.lentes || []).length >= 3 && u35.lentes[0].id === 'tradicao')) prob4.push('U35 (de fé pelos domínios): 3 lentes ou mais, a da tradição primeiro');
+    if (!pecas.length || pecas.some(pc => !(F.base.pecas_genericas || []).includes(pc))) prob4.push(nome + ': só peças genéricas (' + pecas.join(', ') + ')');
+    const ult = (ss[ss.length - 1] || {}).blocos || [], fimB = ult[ult.length - 1] || {};
+    if (!(fimB.t === 'jogo' && fimB.jogo === 'escreva' && (fimB.texto || '').trim())) prob4.push(nome + ': a última sessão termina no jogo "escreva"');
+    const deFe = u.dominio === 'fe' || (u.dominios2 || []).includes('fe');
+    if (deFe && !(u.revisao_externa && u.revisao_externa.pendente === true && /^Ainda não lida por /.test(u.revisao_externa.texto || ''))) prob4.push(nome + ' (de fé pelos domínios): o selo "Ainda não lida por…"');
+    if (deFe && !((u.lentes || []).length >= 3 && u.lentes[0].id === 'tradicao')) prob4.push(nome + ' (de fé pelos domínios): 3 lentes ou mais, a da tradição primeiro');
   }
   // nada diz "três voltas" (código, CSS, casca, trilha.json); o fecho da U34 não diz mais que a trilha termina ali
   const arqs = [...(await arvore('aprendiz/modos/')), ...(await arvore('aprendiz/css/')), ...(await arvore('aprendiz/pecas/')), 'aprendiz/app.js', 'aprendiz/base.js', 'aprendiz/guarda.js', 'aprendiz/sw.js', 'aprendiz/aprendiz.css', 'aprendiz.html', 'aprendiz/fonte/trilha.json'].filter(p => /\.(js|css|html|json)$/.test(p));
   for (const a of arqs) { const x = await le(a).catch(() => ''); if (/tr[eê]s voltas|3 voltas|trilha termina/i.test(x)) prob4.push(a + ': ainda diz "três voltas" ou "a trilha termina"'); }
   if (/^A trilha termina/.test((F.trilha.voltas[2].fecho || {}).texto || '')) prob4.push('o fecho da U34 ainda diz que a trilha termina ali');
-  ok(prob4.length === 0, 'volta 4 na trilha: aberta, com a U35 e as 13 previstas; a U35 com 5 a 7 sessões, afirmações com fonte e grau, blocos "verbete" em verbetes e seções que existem, só peças genéricas, o selo de leitura externa e o "escreva" no fim; nada diz "três voltas"' + (prob4.length ? '\n        ' + prob4.slice(0, 10).join('\n        ') : ''));
+  ok(prob4.length === 0, 'volta 4 na trilha: aberta, com as 14 unidades (U35 a U48) e sem previstas; cada uma com 5 a 7 sessões, afirmações com fonte e grau, blocos "verbete" em verbetes e seções que existem, só peças genéricas, o "escreva" no fim e, se de fé, o selo e as lentes; nada diz "três voltas"' + (prob4.length ? '\n        ' + prob4.slice(0, 10).join('\n        ') + (prob4.length > 10 ? '\n        (e mais ' + (prob4.length - 10) + ')' : '') : ' (' + IDS4.length + ' unidades, ' + nSess4 + ' sessões)'));
 }
 
 // ---------- volta 4 e verbetes (expansão v4; aprendiz/CONTRATO.md, seção 13, e rascunho/aprendiz-v4/CONTRATO.md) ----------
@@ -955,8 +979,16 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   } catch (e) { info('cartões publicados: sem git aqui (' + e.message.split('\n')[0] + ')'); }
 
   // previstos.json e o junta (os lotes já juntados estão em dia com o rascunho)
+  // Lote juntado = algum arquivo dele está na fonte (nos-abertos/<lote>.json, conexoes/ ou midias/v4-<lote>.json, um verbete
+  // ou uma unidade com "lote": <lote>); esse tem de estar em dia com o rascunho. Lote que só está no rascunho (nenhum arquivo
+  // dele na fonte) fica esperando a próxima publicação: só aparece aqui como informação.
   const PV = await lerOuNada('aprendiz/fonte/previstos.json');
-  const lotesFonte = (await arvore('aprendiz/fonte/nos-abertos/')).map(p => p.slice('aprendiz/fonte/nos-abertos/'.length, -5));
+  const LOTE_RE = /^g\d{2}[a-z]{0,3}(-[a-z0-9]+)*$/;
+  const naFonte = new Set();
+  for (const p of await arvore('aprendiz/fonte/nos-abertos/')) if (p.endsWith('.json')) naFonte.add(p.slice('aprendiz/fonte/nos-abertos/'.length, -5));
+  for (const sub of ['conexoes', 'midias']) for (const p of await arvore('aprendiz/fonte/' + sub + '/')) { const n = p.slice(('aprendiz/fonte/' + sub + '/').length); if (/^v4-.+\.json$/.test(n)) naFonte.add(n.slice(3, -5)); }
+  for (const sub of ['verbetes', 'u']) for (const p of await arvore('aprendiz/fonte/' + sub + '/')) if (p.endsWith('.json')) { const d = await lerOuNada(p); if (d && typeof d.lote === 'string') naFonte.add(d.lote); }
+  const lotesFonte = [...naFonte].filter(l => LOTE_RE.test(l)).sort();
   const probJ = [];
   if (lotesFonte.length || VS.length) {
     if (!PV || PV.v !== 1 || !Array.isArray(PV.itens) || new Set(PV.itens.map(i => i.id)).size !== PV.itens.length) probJ.push('previstos.json com v 1 e ids únicos');
@@ -967,11 +999,17 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
     }
   }
   if (await existe('rascunho/aprendiz-v4/lista.json')) {
-    const { passos } = await planoJunta({ raiz: new URL('.', raiz).pathname.replace(/\/$/, ''), lotes: lotesFonte });
+    const R = new URL('.', raiz).pathname.replace(/\/$/, '');
+    const { lotes: lotesRasc } = await planoJunta({ raiz: R });
+    const esperando = lotesRasc.filter(l => !naFonte.has(l)), semRasc = lotesFonte.filter(l => !lotesRasc.includes(l));
+    if (esperando.length) info('esperando a próxima publicação: ' + esperando.length + ' lote(s) do rascunho ainda não juntados, sem nenhum arquivo na fonte (' + esperando.join(', ') + ')');
+    if (semRasc.length) info('lote(s) na fonte que não estão mais no rascunho (o junta não confere): ' + semRasc.join(', '));
+    const conferidos = lotesFonte.filter(l => lotesRasc.includes(l));
+    const { passos } = await planoJunta({ raiz: R, lotes: conferidos });
     const muda = await aplicaJunta(passos, { conferir: true });
-    if (muda.length) probJ.push('o junta mudaria ' + muda.length + ' arquivo(s) dos lotes já juntados (' + lotesFonte.join(', ') + '): rode node scripts/aprendiz-v4-junta.mjs --lote ' + lotesFonte.join(','));
+    if (muda.length) probJ.push('o junta mudaria ' + muda.length + ' arquivo(s) dos lotes já juntados (' + muda.slice(0, 4).map(m => m.para.replace(R + '/', '')).join(', ') + (muda.length > 4 ? '…' : '') + '): rode node scripts/aprendiz-v4-junta.mjs --lote ' + conferidos.join(','));
   } else info('sem rascunho/aprendiz-v4: o junta não foi conferido');
-  ok(probJ.length === 0, 'v4: previstos.json com os pontos da expansão, os arquivos v4 de cada lote juntado, e o junta em dia (lotes na fonte: ' + (lotesFonte.join(', ') || 'nenhum') + ')' + (probJ.length ? ': ' + probJ.slice(0, 4).join('; ') : ''));
+  ok(probJ.length === 0, 'v4: previstos.json com os pontos da expansão, os arquivos v4 de cada lote juntado, e o junta em dia (' + lotesFonte.length + ' lote(s) na fonte: ' + (lotesFonte.join(', ') || 'nenhum') + ')' + (probJ.length ? ': ' + probJ.slice(0, 4).join('; ') : ''));
 }
 
 // ---------- revisao.js (datas fixas) e guarda.js (estado estragado, chaves perigosas) ----------
@@ -1104,8 +1142,9 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   // volta 4: o cache dos verbetes, o modo ponto, as 4 peças, os CSS novos, a Estante e a busca no texto; "Guardar" leva só os pontos abertos
   {
     const probSw = [];
-    // v5 desde a volta 4 na trilha (24/12/2026): a U35, o bloco "verbete" na unidade e os verbetes dela no "Guardar"
-    if (!/var VERSAO = 'v5'/.test(sw)) probSw.push("VERSAO 'v5'");
+    // v5 desde a volta 4 na trilha (24/12/2026): a U35, o bloco "verbete" na unidade e os verbetes dela no "Guardar";
+    // v6 com as 14 unidades da volta 4 (o Sobre diz qual é a porta e qual fecha a volta)
+    if (!/var VERSAO = 'v6'/.test(sw)) probSw.push("VERSAO 'v6'");
     if (!/var VERBETES = 'aprendiz-verbetes'/.test(sw) || !/function ehVerbete\(p\) \{ return p\.indexOf\(R \+ 'dados\/v\/'\) === 0; \}/.test(sw)) probSw.push('cache aprendiz-verbetes para dados/v/');
     if (!/ehVerbete\(p\) \? VERBETES : DADOS/.test(sw)) probSw.push('o verbete vai para o cache próprio (rede primeiro, cópia sem rede)');
     if (!/caches\.delete\(VERBETES\)/.test(sw)) probSw.push('"esquece" apaga os verbetes também');

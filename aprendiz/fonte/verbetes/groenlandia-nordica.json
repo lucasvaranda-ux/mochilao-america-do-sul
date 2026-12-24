@@ -1,0 +1,347 @@
+{
+ "v": 1,
+ "no": "groenlandia-nordica",
+ "lote": "g03ia",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Groenlândia viking",
+  "Norse Greenland",
+  "Grænland",
+  "Colônia do Leste",
+  "Colônia do Oeste",
+  "Eystribyggð",
+  "Vestribyggð",
+  "Brattahlíð",
+  "Gardar",
+  "Ivar Bardsson"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Por volta de 985, catorze navios com colonos da Islândia chegaram ao sul da Groenlândia. Os nórdicos viveram ali mais de quatro séculos, com fazendas de gado e a casa de um bispo. Depois, as notícias pararam: a última viagem de que se tem notícia certa é a de islandeses que passaram lá quatro invernos e partiram em 1410. Ninguém escreveu como as colônias acabaram."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Por que as colônias acabaram?",
+     "texto": [
+      "Em 1911, o explorador norueguês Fridtjof Nansen achou que não houve guerra de extermínio. Deixados sozinhos pela Noruega, os groenlandeses nórdicos teriam passado a viver como os inuítes e se misturado a eles, primeiro na colônia do Oeste, depois na do Leste.",
+      "Em 2022, um estudo da lama de um lago perto de uma fazenda nórdica não achou grande queda de temperatura, mas uma seca longa, que teria tirado o capim de que o gado precisava no inverno. Os autores lembram outras causas já propostas: mudança do clima, falhas de gestão, crise econômica e desigualdade."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g03ia-groenlandia-rapanui"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Começo: a terra verde",
+     "texto": [
+      "A Saga de Erik, o Vermelho, conta que Eirik foi banido da Islândia depois de brigas com mortes. Navegou para o oeste, explorou a costa por três verões e voltou para buscar gente. Chamou a terra de Groenlândia, a terra verde, porque, disse, as pessoas iriam mais depressa para lá se ela tivesse um bom nome.",
+      "O historiador islandês Ari conta que, naquele verão, vinte e cinco navios partiram e só catorze chegaram, uns quinze anos antes de a Islândia aceitar o cristianismo. A narrativa do Livro de Flatey fala em trinta e cinco navios, também com catorze chegados."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Meio: a colônia vazia",
+     "texto": [
+      "Em 1341, o bispo de Bergen mandou o padre Ivar Bardsson à Groenlândia, e ele cuidou por anos da casa do bispo em Gardar. Um relato tirado da fala dele conta que foi com outros à colônia do Oeste para expulsar os skrælingar. Não acharam ninguém, cristão ou não: só gado, ovelhas, cavalos e cabras soltos. Comeram do gado, encheram os barcos e voltaram."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: a última notícia",
+     "texto": [
+      "Em 1406, um navio de islandeses que ia da Noruega para a Islândia foi desviado para a Groenlândia, e eles ficaram lá quatro invernos. Em 1408, um deles se casou na Groenlândia, e os papéis desse casamento sobreviveram. Em 1410, partiram para a Noruega. Segundo Nansen, é a última notícia certa de uma viagem às velhas colônias."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 985,
+      "ate": 1410,
+      "marcos": [
+       {
+        "ano": 985,
+        "data": "c. 985",
+        "titulo": "Catorze navios chegam da Islândia",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1341,
+        "titulo": "O padre Ivar Bardsson parte para a Groenlândia",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1406,
+        "titulo": "Islandeses desviados chegam e ficam quatro invernos",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1408,
+        "titulo": "Um casamento com papéis que sobreviveram",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1410,
+        "titulo": "Partem para a Noruega: a última viagem certa",
+        "afirma": "f4"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "O que contam os nórdicos",
+        "afirma": [
+         "f1",
+         "f3"
+        ]
+       },
+       {
+        "titulo": "O que contam os kalaallit",
+        "afirma": [
+         "f5"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 985 a 1410: os catorze navios que chegam com Eirik, por volta de 985; o padre Ivar Bardsson, que parte em 1341 e acha a colônia do Oeste vazia; os islandeses desviados em 1406; o casamento de 1408, de que sobraram documentos; a partida para a Noruega em 1410, a última viagem de que se tem notícia certa. Embaixo, o que contam os nórdicos e o que contam os kalaallit."
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Os nórdicos: um relato em terceira mão",
+     "texto": [
+      "Do lado nórdico, o relato mais importante sobre a colônia do Oeste é o de Ivar Bardsson. Chegou numa descrição em dinamarquês, tirada da fala dele. Nansen avisou que essa versão de terceira mão tem erros e uma coisa impossível: gado solto não aguentaria nem um inverno sozinho na Groenlândia, e então a colônia teria acabado naquele mesmo verão."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Os kalaallit: Ungortok e Kaisape",
+     "texto": [
+      "Do lado dos groenlandeses, os kalaallit, ficaram histórias de boca. Hinrich Rink as juntou de manuscritos escritos em parte pelos próprios groenlandeses e as publicou em 1875. Numa delas, um caçador de caiaque mata um nórdico que pede para ser alvo da lança, e o chefe nórdico, Ungortok, não o culpa. Depois o caçador mata outro, e os nórdicos atacam uma casa. Só dois irmãos escapam, e Ungortok alcança o mais novo e lhe corta o braço.",
+      "O mais velho, Kaisape, se vinga. Disfarça um barco de iceberg, com peles brancas no lugar das velas, chega à casa de Ungortok e põe fogo nela. Ungortok foge com o filho pequeno, e Kaisape o persegue de fiorde em fiorde até matá-lo com uma flecha encantada. Noutra história da mesma coleção, o primeiro encontro é de paz: os de fora aprendem a língua dos kalaallit, e um nórdico e um groenlandês ficam tão amigos que não se separam."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g10ed-inuites-nordicos"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na Saga de Erik, o Vermelho, Eirik é banido da Islândia depois de brigas em que morrem homens, navega para o oeste em busca da terra que Gunnbjörn tinha visto, explora a costa por três verões e volta à Islândia. Depois parte para colonizar a terra e a chama de Groenlândia, porque, diz, as pessoas iriam mais depressa para lá se a terra tivesse um bom nome.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Saga de Erik, o Vermelho, na tradução inglesa de Arthur M. Reeves, em The Northmen, Columbus and Cabot (1906)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Ari, filho de Thorgils, o historiador islandês, diz que naquele verão vinte e cinco navios partiram para a Groenlândia, de Borgarfjörður e Breiðafjörður, e que só catorze chegaram; foi quinze ou dezesseis invernos antes de o cristianismo ser aceito por lei na Islândia, isto é, por volta de 985. A narrativa de Vinland do Livro de Flatey diz trinta e cinco navios, dos quais catorze chegaram.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Em 1341, o bispo Hákon de Bergen mandou o padre Ivar Bardsson à Groenlândia, onde ele foi por anos administrador da casa do bispo em Gardar; em 1364 aparece de novo na Noruega. Uma descrição em dinamarquês, tirada da fala dele, diz que ele foi com outros à colônia do Oeste para expulsar os skrælingar e não achou ninguém, cristão ou não, só gado, ovelhas, cavalos e cabras soltos. Nansen avisa que essa versão é de terceira mão e tem erros, e que ela traz uma coisa impossível: o gado solto não aguentaria um inverno sozinho na Groenlândia, e então a colônia teria de ter acabado naquele mesmo verão.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Em 1406, três islandeses, num navio que ia da Noruega para a Islândia, foram desviados para a Groenlândia e ficaram lá quatro invernos. Em 1408, um deles se casou na Groenlândia, e há vários documentos desse casamento. Em 1410, partiram para a Noruega. Segundo Nansen, é a última informação certa de uma viagem às antigas colônias.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Numa história dos groenlandeses do sudoeste, um caçador de caiaque mata, a pedido dele mesmo, um nórdico em Kakortok, e o chefe nórdico, Ungortok, não o culpa; mais tarde mata outro, os nórdicos atacam uma casa e matam quase todos; escapam dois irmãos, e Ungortok alcança o mais novo e lhe corta o braço. O mais velho, Kaisape, disfarça um barco de iceberg com peles brancas, chega à casa de Ungortok e a queima; Ungortok foge, e Kaisape o persegue por vários fiordes até matá-lo com uma flecha encantada. Noutra história, o primeiro encontro é de paz: os de fora aprendem a língua dos kalaallit, e um deles e um groenlandês ficam amigos inseparáveis. Rink diz que essas histórias são o único rastro dos antigos colonos que achou perguntando no país, que foram juntadas de seis manuscritos e que a coleção inteira foi escrita em parte pelos próprios groenlandeses, em parte por europeus que os ouviram.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "histórias dos kalaallit do sudoeste da Groenlândia, Ungortok, o chefe de Kakortok, e O primeiro encontro dos kalaallit com os antigos nórdicos, anotadas e publicadas por Hinrich Rink em Tales and Traditions of the Eskimo (1875)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Discute-se por que as colônias nórdicas da Groenlândia acabaram.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Fridtjof Nansen e a equipe de Boyang Zhao",
+   "conferido_em": "2026-12-24",
+   "lados": [
+    {
+     "texto": "Não se prova nenhuma guerra de extermínio com os inuítes, e as lendas deles falam dos nórdicos com simpatia. Deixados à própria sorte, os groenlandeses nórdicos passaram a viver como os inuítes e foram absorvidos por eles, primeiro na colônia do Oeste, depois na do Leste.",
+     "de_quem": "Fridtjof Nansen, In Northern Mists, volume 2 (1911)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Na lama de um lago perto de uma fazenda nórdica, não há grande mudança de temperatura no tempo da colônia, mas uma seca que cresce e que deve ter minado a vida na colônia do Leste; outras causas propostas são a mudança do clima, a falha no manejo, a crise econômica e a desigualdade.",
+     "de_quem": "Boyang Zhao e outros, Science Advances (2022)",
+     "fonte": "s4"
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-groenlandia-nordica-c1",
+   "tipo": "pergunta",
+   "frente": "Por que Eirik chamou a terra de Groenlândia, segundo a saga?",
+   "verso": "Porque as pessoas iriam mais depressa para uma terra que tivesse um bom nome."
+  },
+  {
+   "id": "v-groenlandia-nordica-c2",
+   "tipo": "pergunta",
+   "frente": "O que Ivar Bardsson achou na colônia do Oeste?",
+   "verso": "Ninguém: só gado, ovelhas, cavalos e cabras soltos."
+  },
+  {
+   "id": "v-groenlandia-nordica-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10ed-inuites-nordicos"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Hinrich Rink, Tales and Traditions of the Eskimo (1875), histórias sobre os antigos nórdicos, no Internet Archive",
+    "url": "https://archive.org/details/talestraditionso01rink",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "As histórias dos kalaallit sobre os nórdicos, como Rink as anotou."
+  },
+  {
+   "site": {
+    "titulo": "Zhao e outros, Prolonged drying trend coincident with the demise of Norse settlement in southern Greenland, no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8942370/",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O estudo de 2022 sobre a seca no fim da colônia do Leste."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém dos kalaallit nem por um arqueólogo da Groenlândia nórdica."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Julius E. Olson e Edward G. Bourne (org.), The Northmen, Columbus and Cabot, 985 a 1503 (1906), Saga de Erik, o Vermelho, e nota 17-3, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/18571",
+   "autor": "tradução de Arthur M. Reeves; notas de Julius E. Olson",
+   "ano": 1906,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Fridtjof Nansen, In Northern Mists: Arctic Exploration in Early Times, volume 2, tradução de Arthur G. Chater (1911), capítulo 11, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/40634",
+   "autor": "Fridtjof Nansen",
+   "ano": 1911,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Hinrich Rink, Tales and Traditions of the Eskimo (Londres, 1875), história 54, Stories about the Ancient Kavdlunait, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/talestraditionso01rink",
+   "autor": "Hinrich Rink",
+   "ano": 1875,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Boyang Zhao e outros, Prolonged drying trend coincident with the demise of Norse settlement in southern Greenland, Science Advances 8 (2022), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8942370/",
+   "autor": "Boyang Zhao e outros",
+   "ano": 2022,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do lote g03ia. A história de Ungortok é violenta e vai contada como Rink a anotou, sem detalhes além do necessário; nenhuma imagem de corpo. Conferido em 24/12/2026: The Northmen (saga de Erik, nota 17-3 e a narrativa do Livro de Flatey), Nansen (volume 2, capítulo 11), Rink (história 54 e a introdução) e Zhao e outros reabertos. Correções: o argumento de Nansen sobre o gado, o fim da história de Ungortok (Kaisape o mata) e a última notícia certa (a viagem de 1406 a 1410)."
+}
