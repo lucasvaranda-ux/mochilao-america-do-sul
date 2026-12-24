@@ -1,0 +1,322 @@
+{
+ "v": 1,
+ "no": "uraguai-sepe",
+ "lote": "g13ia",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "O Uraguay",
+  "Uraguai",
+  "José Basílio da Gama",
+  "Termindo Sipílio",
+  "Lindoia",
+  "Cacambo"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Uraguai é um poema em cinco cantos, publicado em Lisboa em 1769, sobre a guerra de Portugal e Espanha contra as missões guaranis do Uruguai. O poeta diz louvar o general português, mas os heróis que ficaram na memória são os guaranis Sepé, Cacambo e Lindoia, e o vilão é um jesuíta."
+     ],
+     "afirma": [
+      "f1",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Canto 1: o campo de sangue",
+     "texto": [
+      "O poema abre depois de uma batalha: nas praias desertas ainda fumegam lagos de sangue, com corpos nus que os corvos comem. O poeta chama a Musa para honrar o herói que submeteu o povo do Uraguai e lavou no sangue dele a afronta aos decretos do rei: o general Gomes Freire de Andrade. O espanhol Catâneo chega com as ordens do rei e avisa que a ajuda está pronta."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Canto 2: Sepé diante do general",
+     "texto": [
+      "Os chefes guaranis Cacambo e Sepé vêm falar com o general. Sepé diz que aquelas terras o céu deu livres aos avós deles, que eles as receberam livres e que livres os filhos as herdarão. O general dá a Cacambo uma espada e a Sepé um arco, e a conversa acaba em guerra. Na batalha, Sepé cai do cavalo, solta uma flecha contra o governador espanhol e erra; o espanhol o mata com um tiro de pistola no peito."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Canto 3: o sonho e o fogo",
+     "texto": [
+      "Cacambo dorme, e a sombra de Sepé, ensanguentada, aparece no sonho e manda que ele envolva em fogo o acampamento inimigo. Cacambo põe fogo no campo e volta à sua aldeia. Lá, o jesuíta Balda o prende, longe da mulher, Lindoia. Cacambo morre de um licor desconhecido que lhe dá o santo padre, como diz o poema. Na nota do pé da página, o poeta acusa os jesuítas de usarem o veneno nos casos mais apertados."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Canto 4: a morte de Lindoia",
+     "texto": [
+      "Balda quer dar Lindoia por esposa ao seu Baldetta e passar a ele o lugar de Cacambo. Lindoia entra sozinha num bosque escuro: cansada de viver, tinha escolhido aquele lugar para morrer. Quando a encontram, uma serpente verde está enrolada no seu corpo. O irmão dela, Caitutu, fere a serpente na cabeça com uma flecha, mas é tarde: Lindoia está morta do veneno, e tem ainda no rosto um ar magoado. Balda olha a cena sem se comover."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Tanto era bela no seu rosto a morte!",
+     "obra": "O Uraguay",
+     "onde": "canto 4, a morte de Lindoia",
+     "autor": "José Basílio da Gama",
+     "fonte": "s1"
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Canto 5: a igreja pintada",
+     "texto": [
+      "No teto da igreja da aldeia, um pintor tinha posto a Companhia de Jesus dando leis ao mundo inteiro, com cetros, coroas e tiaras de papas espalhados pelo chão. A república dos padres cai, e os guaranis depõem as armas aos pés do general e adoram a imagem do rei. O poeta se despede do livro: Serás lido, Uraguai."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Gomes Freire de Andrade",
+        "linha": "General português, o herói que o poema diz louvar.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Catâneo",
+        "linha": "General espanhol. Traz as ordens do rei e avisa que a ajuda está pronta.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Sepé",
+        "linha": "Chefe guarani. Diz que a terra foi dada livre aos avós e não aceita outro jugo além do céu.",
+        "no": "missoes-guaranis",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Cacambo",
+        "linha": "Chefe guarani, marido de Lindoia. Fala primeiro com o general e depois vinga Sepé com o fogo.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Lindoia",
+        "linha": "Mulher de Cacambo, que Balda quer dar a outro.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Balda",
+        "linha": "Jesuíta da aldeia de Cacambo. Quer o posto de Cacambo para Baldetta.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Baldetta",
+        "linha": "O rapaz que Balda quer casar com Lindoia e pôr no lugar de Cacambo.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Caitutu",
+        "linha": "Irmão de Lindoia. Tenta salvar a irmã com uma flecha.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Tanajura",
+        "linha": "Velha que criou a avó de Lindoia e lê a história do futuro.",
+        "afirma": "f3"
+       }
+      ]
+     },
+     "descricao": "Os personagens de O Uraguai: Gomes Freire de Andrade, o general português; Catâneo, o general espanhol; Sepé, chefe guarani que defende a terra dos avós; Cacambo, chefe guarani e marido de Lindoia; Lindoia, que Balda quer dar a outro; Balda, o jesuíta da aldeia; Baldetta, o rapaz que Balda quer pôr no lugar de Cacambo; Caitutu, irmão de Lindoia; e Tanajura, a velha que lê a história do futuro."
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A visão de Tanajura",
+     "texto": [
+      "Tanajura leva Lindoia a uma gruta e mostra a ela, numa água, Lisboa destruída pelo terremoto e depois renascendo das cinzas, glória do grande Conde."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "O poema segue o governo de Pombal: é dedicado a Francisco Xavier de Mendonça Furtado, secretário de Estado, traz um soneto ao Conde de Oeiras e notas contra a Companhia de Jesus. A historiadora Beatriz Helena Domingues lê nele Pombal como o enviado das luzes, que leva a civilização a povos que os padres manteriam no escuro.",
+      "Mas os heróis de verdade do poema, diz ela, não são índios domesticados pelos missionários: são Cacambo e Lindoia, cujo amor acaba em tragédia pela perfídia de Balda. Basílio da Gama seria típico no seu pombalismo e fora do comum no seu indigenismo. E Cacambo também é o nome do criado do Cândido, de Voltaire. Para Richard Burton, que ela cita, a coincidência deve vir de notícias de um índio real com esse nome, que os dois autores conheciam."
+     ],
+     "afirma": [
+      "f6",
+      "f1"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g13ea-missoes-uraguai",
+      "c-v4-g13ia-uraguai-jesuitas",
+      "c-v4-g13ia-uraguai-iluminismo"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "O Uraguay saiu em Lisboa, na Régia Oficina Tipográfica, em 1769, com o nome do autor na Arcádia de Roma, Termindo Sipílio, dedicado a Francisco Xavier de Mendonça Furtado, secretário de Estado, e com um soneto ao Conde de Oeiras. O canto 1 começa: fumam ainda nas desertas praias lagos de sangue, em que boiam cadáveres despidos, pasto de corvos; e o poeta pede à Musa que honre o herói que subjugou o povo do Uraguai, o general Gomes Freire de Andrade, segundo a nota. Catâneo chega como núncio da vontade do rei e avisa Andrade de que tem prontos os socorros. As notas acusam os jesuítas de terem feito na corte de Madri o último esforço para impedir o Tratado de Limites.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "No canto 2, Sepé interrompe Cacambo e diz ao general que todos sabem que estas terras que ele pisa o céu deu livres aos avós deles, que eles também as receberam livres dos antepassados e que livres as hão de herdar os seus filhos; que não conhecem outro jugo senão o do céu, pela mão dos padres. Uma nota cita uma carta sediciosa: estas terras no-las deu Deus e a nossos avós. O general manda dar a Cacambo uma rica espada e a Sepé um arco. Na batalha, o governador fere Sepé, o cavalo o derruba, Sepé solta uma flecha que só raspa o rosto do inimigo, e o espanhol o mata com um tiro de pistola no peito.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "No canto 3, a sombra de Sepé aparece em sonho a Cacambo e manda que ele envolva em fogo e fumo o campo inimigo; Cacambo põe fogo nas tendas e volta à sua aldeia. O jesuíta Balda manda prendê-lo numa escura prisão, longe da esposa, Lindoia, e Cacambo morre por meio de um licor desconhecido que lhe deu, compassivo, o santo padre; a nota do poeta diz que só ignora o uso desse expediente pelos jesuítas quem nunca leu a história. No mesmo canto, a velha Tanajura, que criou a mãe da mãe de Lindoia e lê a história do futuro, mostra a ela numas águas Lisboa em ruínas e depois Lisboa nascendo das cinzas, glória do grande Conde.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "No canto 4, Balda quer dar Lindoia por esposa ao seu Baldetta e assegurar-lhe o posto e a autoridade de Cacambo. Lindoia entra sozinha no jardim, triste e chorosa, e vai até a parte mais escura de um bosque antigo, lugar que, cansada de viver, tinha escolhido para morrer. Quando a acham, uma serpente verde está enrolada no seu corpo. O irmão, Caitutu, solta uma flecha que fere a serpente na cabeça, mas Lindoia já tem no rosto os sinais do veneno, e ele lê, gravados pela mão dela na gruta, o crime alheio e a morte voluntária. O poeta escreve: Tanto era bela no seu rosto a morte! O duro Balda admira o caso, indiferente.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "No canto 5, a abóbada da igreja mostra, pintada, a Companhia dando leis ao mundo inteiro, com cetros, coroas, tiaras e púrpuras semeadas pelo chão. Cai a infame república, e o americano depõe as armas aos pés do general e adora a imagem do seu rei. O poeta termina: Serás lido, Uraguai. Um soneto ao autor, no fim do livro, chora Cacambo e Sepé valente e diz que a guerra do Uraguai será lida como a de Troia.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Em O Uraguai, é Pombal quem aparece como enviado das luzes, trazendo a civilização a povos até então mantidos na escuridão. Os verdadeiros heróis indígenas de Basílio não são índios catequizados e domesticados pelos missionários, mas o casal Cacambo e Lindoia, cujo romance termina de forma trágica pela perfídia do jesuíta Balda. O autor é típico no seu pombalismo e atípico no seu indigenismo, e acentua as qualidades do índio e da natureza tropical. Numa nota, Domingues lembra Richard Burton, para quem é mais provável que o nome Cacambo, no Uraguai e no Cândido de Voltaire, venha de notícias de um índio com esse nome na região do Paraguai, que os dois autores tinham, do que de um empréstimo de Basílio a Voltaire.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Beatriz Helena Domingues, As missões jesuíticas entre os guaranis no contexto da Ilustração, História (São Paulo), 2006",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-uraguai-sepe-c1",
+   "tipo": "pergunta",
+   "frente": "Como morre Lindoia, no canto 4 de O Uraguai?",
+   "verso": "Cansada de viver, escolhe morrer num bosque escuro, e uma serpente verde a pica, enquanto Balda quer dá-la a Baldetta. O poeta diz: Tanto era bela no seu rosto a morte!"
+  },
+  {
+   "id": "v-uraguai-sepe-c2",
+   "tipo": "pergunta",
+   "frente": "O que Sepé diz ao general no canto 2?",
+   "verso": "Que o céu deu aquelas terras livres aos avós deles, que eles as receberam livres e que livres os filhos as herdarão."
+  },
+  {
+   "id": "v-uraguai-sepe-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g13ia-uraguai-jesuitas"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "O Uraguay, edição de 1769, no Internet Archive",
+    "url": "https://archive.org/details/ouraguaypoema00gama",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O poema inteiro, com as notas do autor contra os jesuítas."
+  },
+  {
+   "filme": "f-u20-missao",
+   "por_que": "Ficção sobre as missões e a guerra que veio do Tratado de Madri, contada pelo lado dos padres."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "José Basílio da Gama, O Uraguay (Lisboa, Régia Oficina Tipográfica, 1769), edição digitalizada no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/ouraguaypoema00gama",
+   "autor": "José Basílio da Gama",
+   "ano": 1769,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Beatriz Helena Domingues, As missões jesuíticas entre os guaranis no contexto da Ilustração, História (São Paulo), v. 25, n. 1, 2006, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/his/a/znv4fFBMQX6r7jYqxZbpPYR/?format=html&lang=pt&ilang=en",
+   "autor": "Beatriz Helena Domingues",
+   "ano": 2006,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G13. A conexão das missões com o poema já existe no lote g13ea (c-v4-g13ea-missoes-uraguai) e é citada aqui. O texto de 1769 foi lido no OCR do Internet Archive, com o s longo. Conferência de 24/12/2026: o poema relido canto a canto; a morte de Lindoia é escolhida (canto 4, a morte voluntária gravada na gruta); a hipótese sobre o nome Cacambo é de Richard Burton, citado por Domingues, e não dela."
+}

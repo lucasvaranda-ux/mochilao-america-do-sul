@@ -1,0 +1,270 @@
+{
+ "v": 1,
+ "no": "tore",
+ "lote": "g13ia",
+ "molde": "cosmovisao",
+ "tamanho": "curto",
+ "fe_hoje": "viva",
+ "nomes": [
+  "Ajucá",
+  "Jurema-preta",
+  "Ciência do índio",
+  "Jurema sagrada"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O toré é a dança em roda dos povos indígenas do Nordeste, com maracá e canto, que quem dança chama de tradição e de religião. A jurema, nome de plantas e das bebidas feitas com elas, é o outro grande emblema desses povos."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-ve",
+   "titulo": "Como vê o mundo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Na voz de quem dança",
+     "texto": [
+      "Entre os xucurus da serra do Ororubá, em Pesqueira, Pernambuco, quem dança explica com poucas palavras. Dançar o toré é a tradição da gente. O toré é uma religião indígena, diz o pajé, é a nossa religião, e todo mundo pode pedir.",
+      "Homens e mulheres dançam, desde pequenininhos. E o toré chama os caboclos e os poderes deles."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A roda e o maracá, entre os xucurus",
+     "texto": [
+      "Para quem olha de fora, o toré é ao mesmo tempo ritual religioso e divertimento. Entre os xucurus, a roda que se forma não é fechada. Na frente vão seis homens; um deles, o bacurau, começa cada canção e leva o maracá, o chocalho que marca o ritmo. Atrás vêm, em fila, homens, mulheres e crianças, e à parte tocam os zabumbeiros e o mestre da gaita.",
+      "No dia de São João, conta o pajé, todo mundo vem dançar: faz a fogueira, paga promessas dançando o toré, dá três voltas na igreja e fica rodeando a fogueira."
+     ],
+     "afirma": [
+      "f2",
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A jurema",
+     "texto": [
+      "Jurema é o nome de várias plantas e das bebidas feitas com elas. As cidades da jurema são as moradas dos mestres juremeiros, e quem conhece esses rituais guarda a ciência do índio. O maracá, por sua vez, é um chocalho indígena de cabaça, com sementes dentro.",
+      "O toré tem um lado público, com ou sem jurema. Há também rituais mais reservados, em que a jurema é bebida sagrada; este ponto não os descreve."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "O toré passa de um povo a outro pelas visitas dos pajés e de quem os acompanha, e se espalhou por todas as terras indígenas do Nordeste, como uma instituição comum. É também um ritual político: os povos o dançam sempre que é preciso marcar a fronteira entre índios e brancos.",
+      "A lista dos povos indígenas do Nordeste tinha dez nomes nos anos 1950 e 23 em 1994. Entre os xucurus, todo mundo dança, desde pequenininhos."
+     ],
+     "afirma": [
+      "f5",
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontros",
+   "titulo": "Encontros com outras visões",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O Santo Ofício, o SPI e Mário de Andrade",
+     "texto": [
+      "A jurema aparece nos papéis dos de fora desde o século 18: em 1720, um índio tabajara depôs na Mesa do Santo Ofício, em Lisboa, e há notícia de índios que usavam a jurema em Pernambuco em 1739.",
+      "No século 20, o Serviço de Proteção ao Índio pedia que os povos dançassem o toré como atestado de que eram índios. Os atikuns foram reconhecidos depois que um funcionário os viu dançar um toré arroxado. Em 1938, a Missão de Pesquisas Folclóricas, feita por iniciativa de Mário de Andrade, começou a registrar o toré de forma sistemática, entre os pankararus. No mesmo ano, Carlos Estevão de Oliveira registrou a festa do Ajucá, com jurema, também entre os pankararus de Itaparica."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Jurema, catimbó e Umbanda",
+     "texto": [
+      "Nas cidades do litoral, a jurema está no catimbó, que a polícia reprimiu dos anos 1930 aos 1960. Para o antropólogo Rodrigo Grünewald, a umbandização do catimbó foi um jeito de a jurema encontrar legitimidade."
+     ],
+     "afirma": [
+      "f4",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g13ia-tore-jurema",
+      "c-v4-g13ia-tore-mario"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Dançar o toré é a tradição da gente. O toré é uma religião indígena; é a nossa religião, então todo mundo pode pedir, diz o pajé. Homens e mulheres, desde pequenininhos, todo mundo dança, todo mundo vem dançar o toré. Segundo os entrevistados, o toré invoca os caboclos e seus poderes.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "indígenas xucurus de Pesqueira, Pernambuco, entre eles um pajé, nas falas registradas por J. F. de Farias Júnior (DELTA, 2022)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Farias Júnior descreve o toré dos xucurus como um ritual ao mesmo tempo religioso e de divertimento: seis homens se põem à frente do círculo que se forma, que não é fechado; o bacurau, um deles, inicia cada canção do toré e fica com o maracá, que ajuda a ritmar as músicas; os outros, homens, mulheres e crianças, vêm atrás em fila indiana, e à parte ficam os zabumbeiros e o mestre da gaita. O pajé conta que no dia de São João todo mundo vem dançar o toré, faz a fogueira, paga promessas dançando, arrodeia a igreja três vezes e fica arrodeando a fogueira. Os xucurus habitam a serra do Ororubá, no município de Pesqueira, em Pernambuco.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "No Brasil, algumas espécies de plantas são chamadas de jurema, e o mesmo nome se aplica a bebidas feitas com elas. As cidades da jurema são as moradas dos mestres juremeiros. O uso da jurema passou a ser emblemático das etnicidades dos índios do Nordeste, e os especialistas nesses rituais são os detentores da ciência do índio. O toré, a performance mais corriqueira entre os indígenas do interior do Nordeste, tem uma dimensão pública, com ou sem jurema; é nos rituais mais discretos que a jurema ganha centralidade como bebida sacramental. O maracá é um chocalho indígena de cabaça, com sementes dentro.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "As primeiras referências à jurema datam do século 18: em 1720, um índio tabajara levou um depoimento pessoalmente à Mesa do Santo Ofício, em Lisboa; em 1739, a Junta das Missões se reuniu em Pernambuco, e há notícia de índios que faziam uso da jurema nesse ano. A partir da década de 1930, a prática do toré se difundiu entre os índios do Nordeste, e o Serviço de Proteção ao Índio requeria a realização de torés como atestado de indianidade. Só a partir de 1938, com a Missão de Pesquisas Folclóricas, levada a efeito por iniciativa de Mário de Andrade, o toré começou a ser registrado de forma sistemática, entre os pankararus; no mesmo ano, Carlos Estevão de Oliveira registrou a festa do Ajucá, com jurema, também entre os pankararus de Itaparica, em Pernambuco. A repressão policial aos juremeiros se firmou nos anos 1930 e durou até os anos 1960.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Grünewald cita os documentos de 1720 e 1739 por outros autores; eles não foram abertos aqui, e o que o índio tabajara disse ao Santo Ofício não foi visto.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Transmitido de um grupo para outro pelas visitas dos pajés e de outros coadjuvantes, o toré se difundiu por todas as áreas indígenas do Nordeste e se tornou uma instituição unificadora e comum. É um ritual político, protagonizado sempre que é necessário demarcar as fronteiras entre índios e brancos. Os atikuns foram considerados índios pelo SPI depois que o representante oficial, ao ver que dançavam um toré arroxado, se deu por convencido. Nos anos 1950, a lista de povos indígenas do Nordeste tinha dez etnias; em 1994, 23.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "A umbandização do catimbó foi uma forma de a jurema encontrar legitimidade, num tempo em que os juremeiros eram reprimidos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Rodrigo de Azeredo Grünewald, Nas trilhas da jurema (Religião e Sociedade, 2018)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-tore-c1",
+   "tipo": "pergunta",
+   "frente": "Que instrumento marca o ritmo do toré?",
+   "verso": "O maracá, um chocalho de cabaça. Entre os xucurus, fica com o bacurau, o homem que começa cada canção."
+  },
+  {
+   "id": "v-tore-c2",
+   "tipo": "pergunta",
+   "frente": "Por que o SPI pedia que os povos do Nordeste dançassem o toré?",
+   "verso": "Como atestado de que eram índios: os atikuns foram reconhecidos depois que um funcionário os viu dançar um toré."
+  },
+  {
+   "id": "v-tore-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g13ia-tore-mario"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Rodrigo de Azeredo Grünewald, Nas trilhas da jurema (Religião e Sociedade, 2018), na SciELO",
+    "url": "https://www.scielo.br/j/rs/a/KrgjrVgjDtR4yRQWnDJBfvk/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A história da jurema e do toré, dos papéis do século 18 até hoje, sem contar o que é reservado."
+  },
+  {
+   "site": {
+    "titulo": "João Pacheco de Oliveira, Uma etnologia dos índios misturados? (Mana, 1998), na SciELO",
+    "url": "https://www.scielo.br/j/mana/a/LXbFMZgsrbyVpZfdbdjy6zm/?format=html&lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Por que o toré virou ritual político dos povos do Nordeste."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém dos povos indígenas do Nordeste que dançam o toré."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "J. F. de Farias Júnior, Subalternidade nas práticas discursivas da cultura popular: um estudo da comunidade indígena Xucuru, DELTA, v. 38, n. 2, 2022, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/delta/a/t59bQwbPKZrrMDphmfJ8qvn/?format=html&lang=pt",
+   "autor": "J. F. de Farias Júnior",
+   "ano": 2022,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Rodrigo de Azeredo Grünewald, Nas trilhas da jurema, Religião e Sociedade, v. 38, n. 1, 2018, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rs/a/KrgjrVgjDtR4yRQWnDJBfvk/?lang=pt",
+   "autor": "Rodrigo de Azeredo Grünewald",
+   "ano": 2018,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "João Pacheco de Oliveira, Uma etnologia dos índios misturados? Situação colonial, territorialização e fluxos culturais, Mana, v. 4, n. 1, 1998, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/mana/a/LXbFMZgsrbyVpZfdbdjy6zm/?format=html&lang=pt",
+   "autor": "João Pacheco de Oliveira",
+   "ano": 1998,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G13, cosmovisão viva. A voz de dentro vem das falas xucurus de 2002 publicadas num artigo; não há aqui texto escrito pelos próprios povos (as páginas da APOINME e as de USP e UFPE não abriram pelo proxy). Nenhum rito reservado, nenhum segredo da jurema e nenhuma imagem de ritual entram. Conferência de 24/12/2026: a descrição do puxador, do coro e da roda que gira para a esquerda saiu, porque Grünewald a dá para o ritual da jurema na casa ritual dos atikuns, o mais reservado; entrou a do toré público dos xucurus, por Farias Júnior. O registro do Ajucá em 1938 é de Carlos Estevão de Oliveira, não da Missão de Pesquisas Folclóricas."
+}

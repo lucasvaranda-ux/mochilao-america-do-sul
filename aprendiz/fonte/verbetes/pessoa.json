@@ -1,0 +1,274 @@
+{
+ "v": 1,
+ "no": "pessoa",
+ "lote": "g13ia",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Alberto Caeiro",
+  "Ricardo Reis",
+  "Álvaro de Campos",
+  "Bernardo Soares",
+  "Fernando António Nogueira Pessoa"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Fernando Pessoa foi o poeta de Lisboa que escreveu também como outras pessoas, os heterônimos, cada um com vida e estilo próprios: Alberto Caeiro, Ricardo Reis e Álvaro de Campos. Entre o que publicou em vida estão a revista Orpheu, de 1915, e a Mensagem, de 1934."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "1888: nasce em Lisboa, em 13 de junho. 1896: em janeiro, vai com a mãe para Durban, na África do Sul, onde estuda numa escola inglesa; só volta a Lisboa, sozinho, em 1905.",
+      "1915: sai Orpheu, a revista em que aparece Álvaro de Campos. 1934: sai a Mensagem, que ganha um prêmio do Secretariado de Propaganda Nacional.",
+      "1935: morre em Lisboa, em 30 de novembro. Deixa uma arca com mais de 25 mil páginas."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os outros que ele era",
+     "texto": [
+      "Pessoa escreveu também em nome de outros poetas, os heterônimos. Os três mais conhecidos são Alberto Caeiro, Ricardo Reis e Álvaro de Campos. Bernardo Soares, a quem ele deu o Livro do Desassossego, publicado só em 1982, é chamado de semi-heterônimo. Quantos são, ninguém concorda: as contas dos estudiosos vão de 18 nomes a 136 autores fictícios.",
+      "Em 1935, numa carta, ele explicou longamente de onde vieram os heterônimos."
+     ],
+     "afirma": [
+      "f3",
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A Mensagem",
+     "texto": [
+      "A Mensagem conta Portugal em três partes: Brasão, Mar Português e O Encoberto. A segunda canta o mar das navegações; a terceira traz D. Sebastião, o rei que diz que há de regressar, e o Quinto Império. O último poema, Nevoeiro, termina: Ó Portugal, hoje és nevoeiro... É a Hora!"
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Valeu a pena? Tudo vale a pena / Se a alma não é pequena. / Quem quer passar além do Bojador / Tem que passar além da dor.",
+     "obra": "Mensagem",
+     "onde": "segunda parte, poema Mar Português (Lisboa, 1934)",
+     "autor": "Fernando Pessoa",
+     "fonte": "s2"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Também em inglês",
+     "texto": [
+      "Pessoa escrevia também em inglês. Os 35 Sonnets abrem assim: Whether we write or speak or do but look / We are ever unapparent, isto é, quando escrevemos, falamos ou só olhamos, nunca aparecemos de verdade."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O grupo de Orpheu",
+     "texto": [
+      "Orpheu, de 1915, juntou um grupo: Mário de Sá-Carneiro, José de Almada Negreiros, Luiz de Montalvôr e outros, com capa de José Pacheco. Pessoa publicou ali O Marinheiro, um drama estático, e com o nome de Álvaro de Campos, o Opiário e a Ode Triunfal.",
+      "A revista se dizia de Portugal e do Brasil: tinha um diretor em Lisboa, Montalvôr, e outro no Rio de Janeiro, o poeta Ronald de Carvalho."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g13ia-pessoa-sebastianismo"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Fernando António Nogueira Pessoa nasceu em Lisboa em 13 de junho de 1888 e morreu em Lisboa em 30 de novembro de 1935. Mudou-se para Durban, na África do Sul, onde estudou numa escola de língua inglesa. Os heterônimos dele somam, na conta que o artigo usa, 136 autores fictícios, e têm um papel em conjunto na obra de Pessoa.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Orpheu, revista trimestral de literatura, Portugal e Brasil, ano 1, 1915, número 1, janeiro a março, editada por António Ferro, tinha na direção Luiz de Montalvôr, em Lisboa, e Ronald de Carvalho, no Rio de Janeiro. O sumário traz poemas de Mário de Sá-Carneiro e de Ronald de Carvalho, O Marinheiro, drama estático, de Fernando Pessoa, prosas de José de Almada Negreiros, e o Opiário e a Ode Triunfal de Álvaro de Campos. A capa é de José Pacheco.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Os três heterônimos mais conhecidos de Pessoa são Álvaro de Campos, Ricardo Reis e Alberto Caeiro; Bernardo Soares, a quem é atribuído o Livro do Desassossego, publicado em 1982, muitas vezes é considerado um semi-heterônimo. As contas dos estudiosos variam: 18 nomes para Teresa Rita Lopes em 1966, 72 para a mesma estudiosa em 1990, 83 para Michaël Stoker em 2009, 127 para José Paulo Cavalcanti Filho. Pessoa falou extensamente da origem dos heterônimos numa carta de 1935 a Adolfo Casais Monteiro, e deixou a célebre arca com mais de 25 mil páginas. Em janeiro de 1896 partiu com a mãe para Durban e voltou definitivamente a Lisboa, sozinho, em 1905. A Mensagem, de 1934, ganhou o Prêmio Antero de Quental, na categoria poema ou poesia solta, do Secretariado de Propaganda Nacional.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português; a carta de 1935 a Adolfo Casais Monteiro não foi aberta (o Arquivo Pessoa não abriu pelo proxy), e as contagens de heterônimos, as datas da viagem e o prêmio não foram conferidos nos livros e documentos que ela cita.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Mensagem saiu em Lisboa em 1934, pela Parceria António Maria Pereira. Tem três partes: Brasão, Mar Português e O Encoberto. A segunda parte inclui o poema Mar Português: Ó mar salgado, quanto do teu sal são lágrimas de Portugal!, com os versos Valeu a pena? Tudo vale a pena se a alma não é pequena. A terceira parte começa pelos símbolos D. Sebastião e O Quinto Império; no primeiro, o rei diz: É Esse que regressarei. O livro termina com Nevoeiro: Ó Portugal, hoje és nevoeiro... É a Hora!",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Pessoa escreveu poemas em inglês. Os 35 Sonnets começam com os versos: Whether we write or speak or do but look / We are ever unapparent. What we are / Cannot be transfused into word or book.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-pessoa-c1",
+   "tipo": "pergunta",
+   "frente": "Quais são os três heterônimos principais de Fernando Pessoa?",
+   "verso": "Alberto Caeiro, Ricardo Reis e Álvaro de Campos. Bernardo Soares, do Livro do Desassossego, é chamado de semi-heterônimo."
+  },
+  {
+   "id": "v-pessoa-c2",
+   "tipo": "pergunta",
+   "frente": "Que revista de 1915 se dizia de Portugal e do Brasil?",
+   "verso": "Orpheu, com um diretor em Lisboa, Luiz de Montalvôr, e outro no Rio, Ronald de Carvalho."
+  },
+  {
+   "id": "v-pessoa-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g13ia-pessoa-sebastianismo"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Mensagem, primeira edição (Lisboa, 1934), no Internet Archive",
+    "url": "https://archive.org/details/a-mensagem",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro como saiu em 1934, de Ulisses ao Nevoeiro."
+  },
+  {
+   "site": {
+    "titulo": "Orpheu número 1 (1915), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/23620",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A revista inteira, com O Marinheiro e a Ode Triunfal de Álvaro de Campos."
+  },
+  {
+   "site": {
+    "titulo": "35 Sonnets, de Fernando Pessoa, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/19978",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os sonetos em inglês."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Orpheu, revista trimestral de literatura, número 1 (Lisboa, 1915), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/23620",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Fernando Pessoa, Mensagem (Lisboa, Parceria António Maria Pereira, 1934), primeira edição digitalizada no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/a-mensagem",
+   "autor": "Fernando Pessoa",
+   "ano": 1934,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em português, verbete Fernando Pessoa",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Fernando_Pessoa",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Fernando Pessoa, 35 Sonnets, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/19978",
+   "autor": "Fernando Pessoa",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Taiguara Villela Aldabalde, Arquivos de Pessoa(s): um estudo sobre entendimentos e representações dos arquivos manuscritos na Casa Fernando Pessoa, Anais do Museu Paulista, 2018, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/anaismp/a/HdsQrGtrthZSB744TR7HkfN/?lang=pt",
+   "autor": "Taiguara Villela Aldabalde",
+   "ano": 2018,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G13 (o ponto está no G13 pela lista). Arquivo Pessoa, Casa Fernando Pessoa, Brown e Estranhar Pessoa não abriram pelo proxy. Conferência de 24/12/2026: o nascimento, a morte, Durban e a conta de 136 autores fictícios agora vêm de um artigo na SciELO (Aldabalde, 2018), em alta; as datas da viagem, o prêmio, o Livro do Desassossego e as outras contas seguem em media, pela Wikipedia. O Commons respondeu 429 e o verbete saiu sem imagem; a capa de Orpheu, de José Pacheco (morto em 1934), é candidata. Pedido de host para a costura: arquivopessoa.net."
+}
