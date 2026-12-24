@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g10if",
- "sobre": "Lote g10if (G10, faixa I, verbetes curtos), 24/12/2026. Na rede da sessão não abriram: sefaria.org, newadvent.org, ccel.org, sunnah.com, quran.com, encyclopedia.ushmm.org, auschwitz.org, europarl.europa.eu, stiftung-denkmal.de, bundestag.de, sintiundroma.org, coe.int, seer.ufu.br, fr.wikipedia.org, journals.openedition.org, scielo.cl, encyclopedia.com, folkways-media.si.edu, par.nsf.gov, memoriachilena.gob.cl, images2.metmuseum.org e os servidores de texto do Internet Archive (ia*.us.archive.org). Por isso o Porajmos, Santa Sara e o Hain se apoiam mais na Wikipedia (grau media). Conferência de 24/12/2026: fontes reabertas uma a uma; Bridges (1948) e Lenthéric (1879) abriram pelo Internet Archive (archive.org/stream), e entraram no Hain e em Santa Sara.",
+ "sobre": "Lote g10if (G10, faixa I, verbetes curtos), 24/12/2026. Na rede da sessão não abriram: sefaria.org, newadvent.org, ccel.org, sunnah.com, quran.com, encyclopedia.ushmm.org, auschwitz.org, europarl.europa.eu, stiftung-denkmal.de, bundestag.de, sintiundroma.org, coe.int, seer.ufu.br, fr.wikipedia.org, journals.openedition.org, scielo.cl, encyclopedia.com, folkways-media.si.edu, par.nsf.gov, memoriachilena.gob.cl, images2.metmuseum.org e os servidores de texto do Internet Archive (ia*.us.archive.org). Por isso o Porajmos, Santa Sara e o Hain se apoiam mais na Wikipedia (grau media). Conferência de 24/12/2026: fontes reabertas uma a uma; Bridges (1948) e Lenthéric (1879) abriram pelo Internet Archive (archive.org/stream), e entraram no Hain e em Santa Sara. Segunda conferência de 24/12/2026: as fontes foram reabertas uma a uma (Gutenberg, Perseus, Internet Archive pelo archive.org/stream, a API do Art Institute, a OpenAlex e a Europe PMC, e a Wikipedia pelo texto-fonte). Também não abriram nesta passagem: www.memoriachilena.gob.cl, www.redalyc.org, www.theguardian.com, www.catholicsandcultures.org, europepmc.org (o texto completo; a API da Europe PMC abre), www.precolombino.cl, chileprecolombino.cl e britannica.com (403). A Budge (1889) da lenda siríaca de Alexandre abriu e entrou em Gog e Magog.",
  "nos": [
   {
    "novo": true,
@@ -32,6 +32,11 @@
     {
      "titulo": "O Corão em três traduções inglesas (Yusuf Ali, Pickthall e Shakir), suras 18 e 21, no Project Gutenberg",
      "url": "https://www.gutenberg.org/ebooks/16955",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "E. A. Wallis Budge, The History of Alexander the Great, being the Syriac version of the Pseudo-Callisthenes (1889), A Christian Legend concerning Alexander, no Internet Archive",
+     "url": "https://archive.org/details/bub_gb__14LmFqhc8QC",
      "visto_em": "2026-12-24"
     }
    ],
@@ -194,8 +199,8 @@
    "dominio": "fe",
    "tipo": "tradicao",
    "inicio": 1919,
-   "fim": 1923,
-   "quando_txt": "descrito por Martin Gusinde, que escreveu sobre os selk'nam em 1919 e viu um dos últimos Hain em 1923, e por E. Lucas Bridges (1948)",
+   "fim": 1933,
+   "quando_txt": "descrito por E. Lucas Bridges (1948), iniciado na cabana dos homens, e por Martin Gusinde, que escreveu sobre os selk'nam em 1919 e participou de um dos últimos Hain em 1923; o último foi em 1933",
    "lugar": "Karokynka, a Isla Grande da Terra do Fogo, entre Chile e Argentina (o pino fica perto do lago Fagnano, em Tolhuin)",
    "regiao": "america-sul",
    "lat": -54.51,
@@ -225,7 +230,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "O ano de 1923 vem de resultados de busca (as fichas das fotos de Gusinde na Memoria Chilena, que não abriu na rede da sessão); a Wikipedia diz só que o último Hain foi no começo do século 20, numa missão. O Hain é muito mais antigo que 1919: as datas marcam só os relatos com fonte."
+   "ressalva": "O Hain é muito mais antigo que 1919: as datas marcam só os relatos com fonte. O ano de 1923 e o último Hain em 1933 vêm de Anne Chapman, El fin de un mundo (2002), lido numa cópia do Internet Archive que não é da editora; a Wikipedia diz só que o último Hain foi no começo do século 20, e a Memoria Chilena não abriu na rede da sessão."
   },
   {
    "novo": true,
@@ -297,6 +302,24 @@
    ],
    "certeza": "media",
    "ressalva": "Pigafetta não dá nome ao povo que vivia em barcos: a identificação com os bajau é de David Barrows, citado na nota de Robertson. A extensão do grupo (quem conta como nômade do mar) é discutida."
+  }
+ ],
+ "pedidos": [
+  {
+   "tipo": "outro",
+   "ids": [
+    "porajmos"
+   ],
+   "texto": "O título O Porajmos usa uma palavra que parte dos roma recusa: em vários dialetos ela é sinônimo de poravipe, violação, e organizadores húngaros dizem que ela é impronunciável na comunidade (Wikipedia em inglês, Romani Holocaust, seção sobre os nomes). O verbete agora diz isso. Sugestão para a costura decidir: mostrar o título como O genocídio dos roma e sinti, com Porajmos e Samudaripen em nomes, sem trocar o id."
+  },
+  {
+   "tipo": "host",
+   "ids": [
+    "hain-selk-nam",
+    "porajmos",
+    "santa-sara-kali"
+   ],
+   "texto": "Fariam subir para alta afirmações que hoje são media: www.memoriachilena.gob.cl (as fichas de Gusinde e do Hain de 1923), folkways-media.si.edu (as notas de Anne Chapman aos cantos selk'nam), encyclopedia.ushmm.org (o genocídio dos roma), www.romarchive.eu (Karola Fings sobre o número de vítimas) e www.catholicsandcultures.org (a romaria de Saintes-Maries)."
   }
  ]
 }
