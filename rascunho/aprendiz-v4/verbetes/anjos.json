@@ -1,0 +1,308 @@
+{
+ "v": 1,
+ "no": "anjos",
+ "lote": "g07ia",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Anjos",
+  "Demônios",
+  "Jinn",
+  "Djinn",
+  "Gênios",
+  "Angels",
+  "Iblis",
+  "Jibril",
+  "Arcanjo Miguel",
+  "Amesha Spenta",
+  "Daeva"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Existem seres entre Deus e os homens? Quatro tradições, da Pérsia à Arábia, dizem que sim, e dão nome a eles.",
+      "Nos hinos de Zaratustra, dois espíritos escolhem entre o bem e o mal, e os daevas escolhem errado. No livro de Daniel, Gabriel explica as visões e Miguel luta pelo povo. No Apocalipse, Miguel e os seus anjos expulsam o dragão do céu. No Corão, os anjos se prostram diante de Adão, menos Iblis, que é dos jinn, criados de fogo; num dito do Profeta, os anjos são feitos de luz."
+     ],
+     "afirma": [
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Quem são os seres entre Deus e os homens?",
+      "linhas": [
+       {
+        "povo": "Zoroastrismo, nos Gathas",
+        "no": "zoroastrismo",
+        "afirma": "a1",
+        "parecido": "Um espírito bom e um mau, e os daevas, que escolhem o mal.",
+        "diferente": "São princípios que escolhem, mais do que mensageiros com nome.",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Israel antigo, no livro de Daniel",
+        "no": "judaismo-antigo",
+        "afirma": "a2",
+        "parecido": "Anjos com nome: Gabriel explica a visão, Miguel é um dos príncipes principais.",
+        "diferente": "Os povos também têm os seus príncipes no céu, como o da Pérsia.",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g07ia-anjos-zoroastrismo"
+       },
+       {
+        "povo": "Cristãos, no Apocalipse de João",
+        "no": "apocalipse-de-joao",
+        "afirma": "a3",
+        "parecido": "Miguel e os seus anjos lutam contra o dragão.",
+        "diferente": "O inimigo tem nome: o Diabo, Satanás, expulso do céu com os seus anjos.",
+        "contato": "provado",
+        "conexao": "c-v4-g07ia-anjos-apocalipse"
+       },
+       {
+        "povo": "Islã, no Corão",
+        "no": "corao",
+        "afirma": "a4",
+        "parecido": "Gabriel e Miguel de novo, e um ser que se recusa: Iblis, que não se curva diante de Adão.",
+        "diferente": "Iblis é dos jinn, criados de fogo sem fumaça.",
+        "contato": "provado",
+        "conexao": "c-v4-g07ia-anjos-corao"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com quatro linhas. Zoroastrismo, nos Gathas: dois espíritos, um bom e um mau, e os daevas que escolhem o mal; contato com os outros, não se sabe. Israel antigo, no livro de Daniel: Gabriel e Miguel, anjos com nome; se veio da Pérsia, não se sabe. Cristãos, no Apocalipse: Miguel contra o dragão, o Diabo; contato provado, pelo nome de Miguel, que vem de Daniel. Islã, no Corão: Gabriel e Miguel e Iblis, que é dos jinn; contato provado, pelos nomes que o Corão repete."
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Do livro de Daniel ao Apocalipse e ao Corão, o contato está nos próprios textos: o Miguel de Daniel volta no Apocalipse, e o Corão nomeia Gabriel e Miguel e diz que Gabriel trouxe a revelação confirmando o que veio antes.",
+      "Da Pérsia para Israel, não há prova. A Enciclopédia Judaica de 1901 diz que, durante e depois do exílio, as crenças da Babilônia e da Pérsia mudaram muito o que os judeus contavam dos anjos, e cita uma tradição rabínica: os nomes dos anjos vieram com os judeus da Babilônia. Outros estudiosos acham essa influência pequena, ou que ela passou pelos gregos."
+     ],
+     "afirma": [
+      "a2",
+      "a3",
+      "a4",
+      "a6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g07ia-anjos-zoroastrismo",
+      "c-v4-g07ia-anjos-corao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "texto": [
+      "Contar essa história como uma ideia que viajou da Pérsia ao Corão é olhar de fora. Para quem crê, Gabriel aparece nos livros porque é o mesmo anjo, e a revelação é uma só: o Corão diz que Gabriel o trouxe confirmando o que tinha sido revelado antes.",
+      "E mesmo a influência persa, que muitos estudiosos acham provável, não tem consenso: para uns, os nomes vieram da Babilônia; para outros, a ponte foi grega. A semelhança, sozinha, não prova a viagem."
+     ],
+     "afirma": [
+      "a4",
+      "a6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "a1",
+   "tipo": "tradicao",
+   "texto": "No hino 30 do Yasna, um dos Gathas, o poeta anuncia que no começo houve dois espíritos, um melhor e um mau, que se juntaram para fazer a vida e a ausência de vida. O mau escolheu o mal; o espírito mais generoso escolheu a Retidão. Os daevas, os deuses-demônios, não souberam escolher direito: enquanto debatiam, a Pior Mente chegou até eles, e eles a escolheram.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Yasna 30, versículos 3 a 6, um dos Gathas atribuídos a Zaratustra, na tradução inglesa de L. H. Mills, Sacred Books of the East, volume 31 (1887)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "a2",
+   "tipo": "tradicao",
+   "texto": "No livro de Daniel, uma voz diz: Gabriel, faz este homem entender a visão; depois, o homem Gabriel vem voando até Daniel na hora da oferta da tarde. Um anjo conta que o príncipe do reino da Pérsia o enfrentou por 21 dias, até que Miguel, um dos príncipes principais, veio ajudá-lo; e no tempo da angústia se levantará Miguel, o grande príncipe que protege o povo de Daniel.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Daniel 8.16, 9.21, 10.13 e 12.1, na tradução inglesa King James",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "a3",
+   "tipo": "tradicao",
+   "texto": "No Apocalipse de João, houve guerra no céu: Miguel e os seus anjos lutaram contra o dragão, e o grande dragão, a antiga serpente chamada Diabo e Satanás, foi lançado à terra com os seus anjos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apocalipse 12.7 a 9, na tradução inglesa King James",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "a4",
+   "tipo": "tradicao",
+   "texto": "No Corão, Deus manda os anjos se prostrarem diante de Adão, e todos se prostram, menos Iblis, que diz: sou melhor do que ele; tu me criaste de fogo, e a ele de barro. Iblis era dos jinn, e os jinn foram criados de fogo sem fumaça. O Corão nomeia Gabriel e Miguel e diz que foi Gabriel quem trouxe a revelação ao coração do Profeta, confirmando o que veio antes dela.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Corão 7.11 e 12, 18.50, 55.15 e 2.97 e 98, na tradução inglesa de Marmaduke Pickthall (1930)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "a5",
+   "tipo": "tradicao",
+   "texto": "Num dito do Profeta que Aisha conta, registrado no Sahih Muslim, os anjos foram criados de luz, os jinn de chama sem fumaça, e Adão daquilo que já foi descrito.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sahih Muslim, hadith 2996, na tradução inglesa da Darussalam, volume 7",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "a6",
+   "tipo": "disputa",
+   "texto": "Se a Pérsia mudou o que os judeus contavam dos anjos é discutido.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "O segundo lado vem da Wikipedia em inglês; os estudos que ela cita não foram abertos. A Enciclopédia Judaica é de 1901 e dá mais peso ao contato com a Babilônia do que ao contato com a Pérsia.",
+   "de_quem": "The Jewish Encyclopedia (1901) e estudiosos citados pela Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Durante e depois do exílio, sob a influência das crenças da Babilônia e da Pérsia, mudou muito o que os judeus contavam dos anjos, e a tradição rabínica diz que os nomes dos anjos vieram com os judeus da Babilônia. O livro de Daniel é o primeiro a dar nome a eles.",
+     "de_quem": "The Jewish Encyclopedia, volume 1 (1901), verbete Angelology",
+     "fonte": "s5"
+    },
+    {
+     "texto": "A influência do zoroastrismo foi bem mais limitada, e não se acha a ligação nos textos judeus e cristãos; há também quem proponha que os gregos fizeram a ponte, e não um contato direto.",
+     "de_quem": "estudiosos citados pela Wikipedia em inglês, verbete Zoroastrianism",
+     "fonte": "s6"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-anjos-c1",
+   "tipo": "pergunta",
+   "frente": "No Corão, por que Iblis não se prostra diante de Adão?",
+   "verso": "Diz que é melhor do que ele: foi criado de fogo, e Adão de barro."
+  },
+  {
+   "id": "v-anjos-c2",
+   "tipo": "pergunta",
+   "frente": "Que anjos o livro de Daniel chama pelo nome?",
+   "verso": "Gabriel, que explica a visão, e Miguel, um dos príncipes principais."
+  },
+  {
+   "id": "v-anjos-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g07ia-anjos-corao"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "The Zend-Avesta, parte 3, tradução de L. H. Mills (1887), no Internet Archive",
+    "url": "https://archive.org/details/the-zend-avesta-the-yasna-visparad-afrinagan-gahs-and-miscellaneous-fragments-part-iii",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os Gathas em inglês, com o hino 30, dos dois espíritos, e os comentários do tradutor."
+  },
+  {
+   "site": {
+    "titulo": "O Corão, tradução inglesa de Marmaduke Pickthall (1930), no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.283503",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "As suras 2, 7, 18 e 55, com os anjos, Iblis e os jinn, e a sura 72, chamada Os Jinn."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um zoroastriano, um judeu, um cristão e um muçulmano praticantes."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The Zend-Avesta, parte 3: o Yasna, os Gathas, tradução de L. H. Mills, Sacred Books of the East, volume 31 (Oxford, 1887): Yasna 30, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/the-zend-avesta-the-yasna-visparad-afrinagan-gahs-and-miscellaneous-fragments-part-iii",
+   "autor": "L. H. Mills (tradutor)",
+   "ano": 1887,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "A Bíblia, tradução inglesa King James: Daniel 8 a 12 e Apocalipse 12, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Marmaduke Pickthall, The Meaning of the Glorious Koran (1930): suras 2, 7, 18 e 55, no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/in.ernet.dli.2015.283503",
+   "autor": "Marmaduke Pickthall",
+   "ano": 1930,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Sahih Muslim, volume 7, tradução inglesa da Darussalam, hadith 2996, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/en_The_Translation_of_the_Meanings_of_Sahih_Muslim",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "The Jewish Encyclopedia, volume 1 (Nova York, 1901), verbete Angelology, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/b29000488_0001",
+   "ano": 1901,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Zoroastrianism, seção Abrahamic religions",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Zoroastrianism",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "O G10 tem o ponto jinn (os jinn antes do Islã); este ponto fica com a linha que vai de Zoroastro ao Corão e cita os jinn só pelo Corão e pelo hadith. Nenhuma imagem: o ponto está na lista sem_figura, e uma folha de Corão ou de manuscrito sem figuras ainda não foi baixada (o Commons respondeu 429 e o servidor de imagens do Met não abre nesta sessão)."
+}
