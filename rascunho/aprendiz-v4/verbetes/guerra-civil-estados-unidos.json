@@ -1,0 +1,401 @@
+{
+ "v": 1,
+ "no": "guerra-civil-estados-unidos",
+ "lote": "g17ic",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "American Civil War",
+  "Guerra de Secessão",
+  "Guerra da Secessão",
+  "Confederação",
+  "Confederate States of America",
+  "Proclamação de Emancipação",
+  "Emancipation Proclamation",
+  "Fort Sumter",
+  "Appomattox",
+  "Juneteenth",
+  "13ª Emenda",
+  "Thirteenth Amendment"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "De 1861 a 1865, os estados do Norte dos Estados Unidos lutaram contra onze estados do Sul que tinham saído da União para defender a escravidão. Foi a guerra mais mortal da história do país. O Norte venceu, e quatro milhões de pessoas escravizadas ficaram livres."
+     ],
+     "afirma": [
+      "w1",
+      "w3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o forte Sumter",
+     "texto": [
+      "Em 1860, Abraham Lincoln, de um partido contra a expansão da escravidão para o oeste, ganhou a eleição. Sete estados escravistas do Sul saíram da União e formaram os Estados Confederados da América. Em 21 de março de 1861, em Savannah, o vice-presidente da Confederação, Alexander Stephens, explicou num discurso sobre o que o novo país se apoiava.",
+      "Às 4h30 de 12 de abril de 1861, os confederados abriram fogo contra o forte Sumter, na baía de Charleston, na Carolina do Sul. O forte caiu no dia seguinte, e Lincoln chamou 75 mil milicianos."
+     ],
+     "afirma": [
+      "w1",
+      "w4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: livres para sempre",
+     "texto": [
+      "Em 22 de setembro de 1862, Lincoln anunciou, e em 1º de janeiro de 1863 assinou, a Proclamação de Emancipação: todas as pessoas mantidas como escravas nos estados em rebelião ficavam, dali em diante, livres para sempre. A mesma proclamação abria o exército e a marinha da União aos libertos.",
+      "Cerca de 190 mil negros, livres e fugidos, se alistaram nas tropas de cor dos Estados Unidos, e isso ajudou o Norte a ter mais homens que o Sul."
+     ],
+     "afirma": [
+      "w2",
+      "w3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: Appomattox, Juneteenth e a 13ª Emenda",
+     "texto": [
+      "Em 9 de abril de 1865, em Appomattox, na Virgínia, o general confederado Lee se rendeu ao general Grant. Cinco dias depois, Lincoln levou um tiro e morreu no dia seguinte. Em 19 de junho, no Texas, um general da União anunciou a liberdade dos últimos escravizados da Confederação; a data é festejada hoje como Juneteenth. Em 6 de dezembro de 1865, a 13ª Emenda à Constituição acabou com a escravidão em todo o país."
+     ],
+     "afirma": [
+      "w1"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1860,
+      "ate": 1865,
+      "marcos": [
+       {
+        "ano": 1860,
+        "titulo": "Lincoln é eleito; sete estados do Sul saem da União",
+        "afirma": "w1"
+       },
+       {
+        "ano": 1861,
+        "data": "21 de março",
+        "titulo": "Stephens fala da pedra fundamental",
+        "afirma": "w4"
+       },
+       {
+        "ano": 1861,
+        "data": "12 de abril",
+        "titulo": "Os confederados atacam o forte Sumter",
+        "afirma": "w1"
+       },
+       {
+        "ano": 1863,
+        "data": "1º de janeiro",
+        "titulo": "Proclamação de Emancipação",
+        "afirma": "w2"
+       },
+       {
+        "ano": 1865,
+        "data": "4 de março",
+        "titulo": "Lincoln, no segundo discurso de posse",
+        "afirma": "w5"
+       },
+       {
+        "ano": 1865,
+        "data": "9 de abril",
+        "titulo": "Lee se rende a Grant em Appomattox",
+        "afirma": "w1"
+       },
+       {
+        "ano": 1865,
+        "data": "15 de abril",
+        "titulo": "Lincoln morre, baleado na véspera",
+        "afirma": "w1"
+       },
+       {
+        "ano": 1865,
+        "data": "19 de junho",
+        "titulo": "Juneteenth: livres os últimos escravizados",
+        "afirma": "w1"
+       },
+       {
+        "ano": 1865,
+        "data": "6 de dezembro",
+        "titulo": "A 13ª Emenda abole a escravidão",
+        "afirma": "w1"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Conta a Confederação, por Stephens",
+        "afirma": [
+         "w4"
+        ]
+       },
+       {
+        "titulo": "Conta a União, por Lincoln",
+        "afirma": [
+         "w5"
+        ]
+       },
+       {
+        "titulo": "Contam os historiadores e a Causa Perdida",
+        "afirma": [
+         "w6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1860 a 1865: a eleição de Lincoln e a saída de sete estados do Sul (1860); o discurso da pedra fundamental de Stephens (21 de março de 1861); o ataque ao forte Sumter (12 de abril de 1861); a Proclamação de Emancipação (1º de janeiro de 1863); o segundo discurso de posse de Lincoln (4 de março de 1865); a rendição de Lee em Appomattox (9 de abril de 1865); a morte de Lincoln (15 de abril de 1865); o Juneteenth, a liberdade dos últimos escravizados no Texas (19 de junho de 1865); e a 13ª Emenda (6 de dezembro de 1865). Embaixo, três lados: o que conta a Confederação, o que conta a União e o que discutem os historiadores e os defensores da Causa Perdida."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "No século 19 calcularam 620 mil soldados mortos. Em 2011, um novo cálculo com o censo chegou a uns 750 mil, e em 2024, com os registros completos, a 698 mil; os civis mortos nunca foram contados. A guerra foi das primeiras a usar trens, telégrafo, navios a vapor e encouraçados e armas feitas em série."
+     ],
+     "afirma": [
+      "w3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g17ic-guerra-civil-industrial",
+       "c-v4-g17ec-direitos-civis-guerra-civil"
+      ]
+     }
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17ic-guerra-civil-exodo",
+      "c-v4-g17ea-eua-abolicao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A Confederação, por Stephens",
+     "texto": [
+      "Em março de 1861, Stephens disse com todas as letras o que movia a Confederação. A Constituição nova, explicou, tinha resolvido para sempre a questão da escravidão africana, que era a causa imediata da ruptura. Os fundadores do país achavam que a escravidão era errada e que um dia passaria. A Confederação, disse ele, se apoiava na ideia oposta: a pedra fundamental dela era a grande verdade, segundo ele, de que o negro não é igual ao branco e de que a escravidão é a condição natural dele."
+     ],
+     "afirma": [
+      "w4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A União, por Lincoln",
+     "texto": [
+      "Quatro anos depois, no segundo discurso de posse, Lincoln contou a guerra assim: um oitavo da população era de escravos de cor, quase todos no Sul. Todos sabiam que esse interesse era, de algum modo, a causa da guerra. Para fortalecê-lo e estendê-lo, os rebeldes rasgariam a União; o governo só queria impedir que ele crescesse. E terminou pedindo um país sem rancor contra ninguém, com caridade para todos."
+     ],
+     "afirma": [
+      "w5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Depois: a Causa Perdida",
+     "texto": [
+      "Depois da guerra, no Sul branco, nasceu o mito da Causa Perdida: a Confederação teria sido justa e heroica, a separação, legal, e a escravidão, uma causa menor. Os historiadores de hoje concordam, quase todos, que a escravidão esteve no centro do conflito, ao menos para o Sul, e os próprios documentos dos estados que se separaram mostram isso."
+     ],
+     "afirma": [
+      "w6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "w1",
+   "tipo": "fato",
+   "texto": "A Guerra Civil dos Estados Unidos, de 12 de abril de 1861 a 26 de maio de 1865, foi travada entre a União e a Confederação, formada em 1861 por estados do Sul que se separaram para preservar a escravidão. Depois da eleição de Abraham Lincoln, republicano contra a expansão da escravidão para os territórios do oeste, em 1860, sete estados escravistas saíram da União; mais quatro saíram depois do começo da guerra, e a Confederação chegou a onze estados. A guerra começou às 4h30 de 12 de abril de 1861, quando forças confederadas atacaram o forte Sumter, na baía de Charleston; o forte caiu no dia seguinte, e Lincoln pediu 75 mil milicianos. Em 9 de abril de 1865, Lee se rendeu a Grant em Appomattox; Lincoln foi baleado em 14 de abril e morreu no dia seguinte. Em 19 de junho de 1865, a Ordem Geral nº 3, do general Gordon Granger, libertou os últimos escravizados da Confederação, no Texas, data festejada hoje como Juneteenth. Em 6 de dezembro de 1865, a 13ª Emenda libertou os que restavam, e quatro milhões de negros escravizados ficaram livres.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros que ela cita (McPherson, Hacker e outros) não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "tipo": "fato",
+   "texto": "A Proclamação de Emancipação lembra que, em 22 de setembro de 1862, o presidente anunciou que em 1º de janeiro de 1863 todas as pessoas mantidas como escravas em qualquer estado em rebelião contra os Estados Unidos seriam então, dali em diante e para sempre, livres; e declara que as pessoas assim libertadas, em condições de servir, seriam recebidas nas forças armadas dos Estados Unidos, para guarnecer fortes e tripular navios.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Abraham Lincoln, Proclamação de Emancipação, 1º de janeiro de 1863",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "tipo": "fato",
+   "texto": "Cerca de 190 mil negros, livres e fugidos da escravidão, se alistaram nas tropas de cor dos Estados Unidos, o que aumentou a vantagem de homens da União. A guerra foi das primeiras a usar a guerra industrial: trens, telégrafo, navios a vapor, encouraçados e armas feitas em série. No século 19, os mortos foram estimados em 620 mil; em 2011, um recálculo com uma amostra do censo chegou a cerca de 750 mil soldados mortos, e em 2024, com os registros completos do censo, a 698 mil. Ninguém contou os civis mortos. Foi a guerra mais mortal da história dos Estados Unidos.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos de J. David Hacker (2011) e de 2024 não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w4",
+   "tipo": "fato",
+   "texto": "Em 21 de março de 1861, em Savannah, o vice-presidente da Confederação, Alexander Stephens, disse que a nova Constituição tinha posto fim, para sempre, à questão da escravidão africana, que tinha sido a causa imediata da ruptura e da revolução; que Jefferson e os homens da Constituição antiga achavam a escravidão errada e passageira, ideias que ele chamou de erradas; e que o novo governo se fundava na ideia oposta: a sua pedra fundamental era a grande verdade de que o negro não é igual ao branco, e de que a escravidão, a subordinação à raça superior, é a sua condição natural e normal.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Alexander H. Stephens, discurso de 21 de março de 1861 em Savannah, conhecido como discurso da pedra fundamental, publicado em Henry Cleveland, Alexander H. Stephens in Public and Private (1866)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w5",
+   "tipo": "fato",
+   "texto": "No segundo discurso de posse, Lincoln disse que um oitavo da população era de escravos de cor, localizados no Sul; que esses escravos formavam um interesse peculiar e poderoso, e que todos sabiam que esse interesse era, de algum modo, a causa da guerra; que fortalecer, perpetuar e estender esse interesse era o objetivo pelo qual os rebeldes rasgariam a União, enquanto o governo só pretendia limitar a sua expansão; e terminou pedindo que seguissem sem malícia contra ninguém, com caridade para todos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Abraham Lincoln, segundo discurso de posse, 4 de março de 1865",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w6",
+   "tipo": "disputa",
+   "texto": "Depois da guerra, a memória do Sul branco e a dos historiadores contam a causa de jeitos diferentes.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Alan T. Nolan e dos outros historiadores citados não foram abertos nesta pesquisa.",
+   "de_quem": "os defensores da Causa Perdida e os historiadores, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "A causa da Confederação foi justa e heroica; a escravidão teve pouca importância; havia diferenças de cultura entre o Norte e o Sul; e a separação era legal.",
+     "de_quem": "o mito da Causa Perdida, como o descreve o historiador Alan T. Nolan, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Os historiadores do século 21 concordam, quase todos, que a escravidão esteve no centro do conflito, ao menos para os estados do Sul; a Causa Perdida é desmentida pelas provas, entre elas os documentos de separação dos próprios estados, como a declaração do Mississippi: a nossa posição está totalmente identificada com a instituição da escravidão.",
+     "de_quem": "os historiadores de hoje, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-guerra-civil-estados-unidos-c1",
+   "tipo": "pergunta",
+   "frente": "A partir de que data a Proclamação de Emancipação declarava livres os escravizados dos estados rebeldes?",
+   "verso": "1º de janeiro de 1863. A mesma proclamação abriu o exército da União aos libertos."
+  },
+  {
+   "id": "v-guerra-civil-estados-unidos-c2",
+   "tipo": "pergunta",
+   "frente": "O que Alexander Stephens chamou de pedra fundamental da Confederação, em março de 1861?",
+   "verso": "A ideia de que o negro não é igual ao branco e de que a escravidão é a condição natural dele."
+  },
+  {
+   "id": "v-guerra-civil-estados-unidos-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17ic-guerra-civil-exodo"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Abraham Lincoln, Proclamação de Emancipação (1863), em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/22082",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O texto inteiro, curto, que mudou o sentido da guerra."
+  },
+  {
+   "site": {
+    "titulo": "Abraham Lincoln, segundo discurso de posse (1865), em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/8",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Setecentas palavras sobre a causa da guerra e o perdão."
+  },
+  {
+   "site": {
+    "titulo": "Alexander H. Stephens, discurso da pedra fundamental (1861), em Henry Cleveland (1866), no Internet Archive",
+    "url": "https://archive.org/details/cu31924024833828",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O lado confederado dito pelo seu vice-presidente."
+  },
+  {
+   "filme": "f-v4-guerra-civil-estados-unidos-lincoln",
+   "por_que": "Os últimos meses da guerra e a luta para aprovar a 13ª Emenda."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Henry Cleveland, Alexander H. Stephens in Public and Private, with Letters and Speeches (Filadélfia, National Publishing Company, 1866), páginas 717 a 729, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cu31924024833828",
+   "autor": "Alexander H. Stephens",
+   "ano": 1866,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Abraham Lincoln, Second Inaugural Address (4 de março de 1865), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/8",
+   "autor": "Abraham Lincoln",
+   "ano": 1865,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Abraham Lincoln, The Emancipation Proclamation (1º de janeiro de 1863), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/22082",
+   "autor": "Abraham Lincoln",
+   "ano": 1863,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete American Civil War",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G17, lote g17ic. Os três discursos e a proclamação foram lidos no Project Gutenberg e no Internet Archive; as datas e os números de mortos vêm da Wikipedia em inglês (media). Os sites do National Park Service, dos Arquivos Nacionais e da Biblioteca do Congresso não foram tentados ou não abrem daqui (loc.gov foi recusado). Sem imagem: o Commons respondeu 429, e as fotos de campo de batalha foram evitadas por mostrarem corpos."
+}

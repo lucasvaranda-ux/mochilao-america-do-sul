@@ -1,0 +1,216 @@
+{
+ "v": 1,
+ "no": "chang-an-muitas-fes",
+ "lote": "g18ic",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Chang'an",
+  "Xi'an",
+  "Hsi-an Fu",
+  "Estela nestoriana",
+  "Estela de Xi'an",
+  "Jingjiao",
+  "Religião Luminosa",
+  "Religião Ilustre",
+  "Olopun",
+  "Alopen"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Uma capital que recebia doutrinas de longe",
+     "texto": [
+      "Em 635, chegou a Chang'an, a capital da dinastia Tang, um homem de grande virtude vindo do reino de Ta Ts'in, no oeste. Chamava-se Olopun e trazia escrituras e imagens. O imperador mandou traduzi-las e, três anos depois, deixou a doutrina correr livre.",
+      "Duzentos anos depois, em 845, outro imperador fechou os mosteiros budistas e mandou os mestres das religiões de fora voltarem à vida comum. A pergunta é esta: como tantas fés viveram juntas na mesma cidade, e como foi que cada uma falou de si para os chineses?"
+     ],
+     "afirma": [
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os cristãos se apresentam",
+     "texto": [
+      "Em 781, cristãos de Chang'an ergueram uma pedra com inscrição em chinês e em siríaco. Nela, dizem que a verdadeira doutrina é misteriosa e difícil de nomear, e que, para mostrar o que ela faz, a chamam de Religião Ilustre.",
+      "Contam como vivem os seus sacerdotes: deixam a barba e raspam o alto da cabeça, não têm escravos, não fazem diferença entre nobres e humildes, não juntam riqueza e dão tudo à comunidade. Rezam sete vezes por dia pelos vivos e pelos mortos e têm um culto a cada sete dias."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O imperador responde",
+     "texto": [
+      "A pedra copia o édito do imperador T'ai Tsung, de 638. Ele diz que os sistemas nem sempre têm o mesmo nome e que os sábios nem sempre são a mesma pessoa. Cada região tem as doutrinas que lhe cabem, e elas fazem bem aos seus moradores sem que se perceba.",
+      "Por isso, diz o édito, Olopun, que trouxe de longe as suas escrituras e imagens, pode ensinar a sua doutrina."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Palavras emprestadas",
+     "texto": [
+      "Aqui o contato é provado, e se vê no próprio texto. Para o sinólogo James Legge, que traduziu a pedra em 1888, a linguagem da inscrição é moldada no Tao Te King. Como Lao-tsé se esforça e chama o seu sistema de Grande Tao, o autor da pedra se esforça e chama o seu de Ensino Ilustre. Ilustre, ali, quer dizer cristão."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g09eb-changan-cristaos",
+      "c-v4-g18ic-changan-laozi",
+      "c-v4-g18ic-changan-maniqueus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O fim em 845",
+     "texto": [
+      "A convivência teve fim. Em 845, o imperador Wu Tsung, criado entre taoístas, mandou destruir os mosteiros budistas e devolver os monges e as monjas à vida comum: antes, contaram-se 44.600 mosteiros e mais de 265 mil monges e monjas. O mesmo édito mandou os mestres das religiões estrangeiras, os de Ta Ts'in e os de Mu-hu-pi, mais de 3.000 pessoas, voltarem à vida comum.",
+      "Legge supõe que os próprios cristãos enterraram a pedra para salvá-la, e que ela ficou escondida até ser achada em 1625. Diz que havia seguidores de Mani na China, e que os de Mu-hu-pi talvez fossem sacerdotes do fogo, os zoroastristas. Para ele, o cristianismo de Chang'an não se recuperou."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na pedra que os cristãos ergueram em Chang'an em 781, com texto em chinês e em siríaco, a inscrição diz que a verdadeira doutrina é misteriosa e difícil de nomear, e que, para mostrar a sua ação, a chamam de Religião Ilustre. Diz que os seus sacerdotes deixam a barba e raspam o alto da cabeça, não têm nem maltratam escravos, não fazem diferença entre nobres e humildes, não juntam riqueza e dão tudo à comunidade, rezam sete vezes por dia pelos vivos e pelos mortos e têm um culto público a cada sete dias.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a inscrição dos cristãos de Chang'an (781), na tradução inglesa de James Legge (1888)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Segundo a inscrição, no tempo do imperador T'ai Tsung chegou do reino de Ta Ts'in um homem de grande virtude, Olopun, com as verdadeiras escrituras. No nono ano Chang-kwan, 635, ele chegou a Chang'an; o imperador mandou recebê-lo, fez traduzir as escrituras na biblioteca, interrogou-o e ordenou que a doutrina fosse propagada. Em 638, um édito diz que os sistemas nem sempre têm o mesmo nome, que os sábios nem sempre são a mesma pessoa, que cada região tem as doutrinas que lhe cabem e beneficiam os moradores sem que se perceba, e que Olopun trouxe de longe as suas escrituras e imagens.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "leitura",
+   "texto": "A linguagem da inscrição é moldada no Tao Te King: assim como Lao-tsé se esforça e chama o seu sistema de Grande Tao, o autor da inscrição chama o seu de Ensino Ilustre; Ilustre, na inscrição, equivale a cristão.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "James Legge, nota à sua tradução (1888)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Em 845, o imperador Wu Tsung, criado sob influência taoísta, mandou destruir os mosteiros budistas do império e devolver monges e monjas à vida comum; antes, contaram-se 44.600 mosteiros e mais de 265 mil monges e monjas. O édito, que se conserva numa coleção imperial publicada em 1685, diz no fim que os mestres das religiões das nações estrangeiras, tanto os de Ta Ts'in quanto os de Mu-hu-pi, mais de 3.000 pessoas, devem voltar à vida comum.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "leitura",
+   "texto": "Legge supõe que a pedra foi enterrada pelos próprios cristãos quando saiu o édito de 845, para salvá-la, e que ficou assim até ser achada em 1625; o longo silêncio sobre ela tinha sido usado como argumento contra a sua autenticidade. Diz que havia então seguidores de Mani na China e que os de Mu-hu-pi talvez fossem os adoradores do fogo da antiga Pérsia. Para ele, o cristianismo de Chang'an nunca se recuperou do golpe de 845.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "James Legge, conferência sobre o monumento (1888)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-chang-an-muitas-fes-c1",
+   "tipo": "pergunta",
+   "frente": "Com que nome a pedra cristã de Chang'an, de 781, chama o cristianismo?",
+   "verso": "Religião Ilustre: o autor diz que a doutrina é difícil de nomear e lhe dá esse nome."
+  },
+  {
+   "id": "v-chang-an-muitas-fes-c2",
+   "tipo": "pergunta",
+   "frente": "O que o édito de 845 mandou fazer com os mestres das religiões estrangeiras?",
+   "verso": "Que os de Ta Ts'in e os de Mu-hu-pi, mais de 3.000 pessoas, voltassem à vida comum."
+  },
+  {
+   "id": "v-chang-an-muitas-fes-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ic-changan-budismo"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "James Legge, The Nestorian Monument of Hsî-an Fû (1888), no Internet Archive",
+    "url": "https://archive.org/details/nestorianmonumen00legg",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A inscrição inteira em inglês, com o texto chinês e a conferência que conta o fim em 845."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso da Igreja do Oriente nem por um historiador da China dos Tang."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "James Legge, The Nestorian Monument of Hsî-an Fû in Shen-hsî, China (Londres, 1888), tradução da inscrição e conferência, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/nestorianmonumen00legg",
+   "autor": "James Legge",
+   "ano": 1888,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G18 (faixa I). O título da lista falava em muçulmanos; nenhuma fonte aberta trata dos muçulmanos na Chang'an dos Tang, por isso o título do nó fala da pedra e do édito de 845 (pedido em nos/g18ic.json). A ligação de Olopun com a capital já existe (c-v4-g09eb-changan-cristaos)."
+}

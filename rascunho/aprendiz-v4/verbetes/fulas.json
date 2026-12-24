@@ -1,0 +1,256 @@
+{
+ "v": 1,
+ "no": "fulas",
+ "lote": "g10id",
+ "molde": "povo",
+ "tamanho": "curto",
+ "nomes": [
+  "Fulani",
+  "Peul",
+  "Peuls",
+  "Fulbe",
+  "Pullo",
+  "Fula",
+  "Haalpulaar",
+  "Fulfulde",
+  "Pular",
+  "Tucolor"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os fulas, também chamados peul, que se chamam a si mesmos fulbe, são um dos grandes povos pastores da África: falam o pular ou fulfulde e vivem do Atlântico ao lago Chade. Do Futa Toro, no vale do rio Senegal, foram se espalhando por mais de mil anos e fundaram reinos."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-e-quando",
+   "titulo": "Onde e quando",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Um berço procurado longe",
+     "texto": [
+      "De onde vêm os fulas? No tempo colonial, estudiosos procuraram o berço deles longe: na Índia, no Irã antigo, entre judeus e sírios, na Núbia. Por trás estava a ideia de que os reinos africanos teriam sido obra de pastores vindos de fora. Os estudos de hoje não aceitam nenhuma dessas teorias e põem os fulas dentro da história da África ocidental, com raízes no sul da Mauritânia."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Do Futa Toro ao lago Chade",
+     "texto": [
+      "No século 11, os fulas já estavam no Futa Toro. Dali se espalharam aos poucos, por contatos e não por invasões: para o Macina, para o planalto do Futa Jalon, na Guiné, e depois para o leste, até o lago Chade. No fim do século 15, sob Tengella e o filho, Koly, fundaram o reino do Futa Toro e enfrentaram o Mali. A tradição do Futa Toro diz que Koly era filho de Sundiata."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10id-fulas-sundiata"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "como-vive",
+   "titulo": "Como vive e crê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O código e a calma",
+     "texto": [
+      "No Ferlo, no Senegal, ser um homem fula é ser pastor, quase por natureza. A vida segue um código, o pulaagu: como se vestir, comer, andar e falar, como receber o estrangeiro, como não envergonhar o vizinho. E segue um ideal, o ndimaagu, a calma de quem é sereno e contente com o pouco que tem. O excesso é proibido: o homem livre se controla em tudo."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje, na voz deles",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O gado no centro",
+     "texto": [
+      "Hoje os fulas vivem espalhados pelo Sahel e pela savana, do Atlântico ao lago Chade. No Ferlo, metade da gente mora em aldeias com poço artesiano, metade em acampamentos. Os poços encurtaram as viagens com o gado na seca, e muitos pastores ganham também com imóveis, comércio e transporte. Mas o gado segue no centro. Um pastor disse aos pesquisadores: \"o nosso esporte é andar atrás das nossas boiadas\"."
+     ],
+     "afirma": [
+      "f3",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Os fulas, também chamados peul, se chamam a si mesmos pullo, no singular, e fulbe, no plural, e todos os que falam a língua deles, o pular ou fulfulde, se chamam hal-pularen. Vivem numa área muito grande da savana da África ocidental, do Senegal ao Camarões. No tempo colonial, os estudiosos chamaram de fulas só os pastores e deram aos que viviam fixos, com a mesma língua, o nome de tucolor, como se fossem outro povo; a diferença vem do modo de vida, não da origem nem da língua. A presença dos fulas no Futa Toro, no vale do rio Senegal, é clara no século 11, embora as fontes árabes só os citem a partir de al-Maqrizi e da Crônica de Kano.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "disputa",
+   "texto": "A origem dos fulas foi assunto de muitas teorias.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os estudiosos resumidos por F. de Medeiros",
+   "lados": [
+    {
+     "texto": "Teorias do tempo colonial buscaram o berço dos fulas fora da África ocidental: na Índia, entre iranianos antigos, entre judeus e sírios, como queria Maurice Delafosse, na Núbia ou na Etiópia. Todas partiam da ideia de que os grandes reinos da África ocidental teriam nascido de povos pastores vindos de fora.",
+     "de_quem": "autores do tempo colonial, resumidos por F. de Medeiros",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Nenhuma dessas teorias convence. Os estudos de hoje põem os fulas dentro da história da África ocidental: o fulfulde tem uma base africana parecida com a do wolof e a do serer, os sinais apontam para o sul da Mauritânia, onde havia criadores de gado no 3º e no 2º milênios a.C., e, do Futa Toro, os fulas se espalharam para o leste e o sul por contatos lentos, não por invasões.",
+     "de_quem": "F. de Medeiros e os estudos que ele resume",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Os fulas, um dos grandes povos pastores da África ao sul do Saara, falam o fulfulde ou pular, uma língua do tronco nígero-congolês, e vivem espalhados pelo Sahel e pela savana, do Atlântico ao lago Chade. Pelos registros históricos, os antepassados deles se espalharam do Futa Toro, no médio vale do rio Senegal, para o Futa Jalon, na Guiné, e depois para o leste, nos últimos 1.500 anos. Num estudo com o DNA de 460 pessoas de 18 grupos fulas, os autores acharam um componente comum a todos, talvez ligado ao começo do pastoreio no Saara verde, e sinais de uma expansão do oeste para o leste do Sahel, com mistura com outros povos.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Desde o século 13, os fulas que viviam como nômades no Termes foram descendo para o sul: primeiro o Futa Toro, depois o Macina e o planalto do Futa Jalon. Começaram como dependentes dos chefes locais e acabaram fundando reinos fortes, como o do Futa Toro, sob Tengella e o filho, Koly Tengella. As tradições do Futa Toro fazem de Koly um filho de Sundiata, o herói do Mali, o que M. Ly-Tall lê como lenda. Sob os dois, os fulas denianke invadiram a Senegâmbia e enfrentaram o Mali entre 1481 e 1514.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "No Ferlo, no nordeste do Senegal, ser um homem fula é ser pastor, quase por natureza, dizem Chevé e colegas, que entrevistaram 22 pastores na língua deles, o pular. O pulaagu, ou pulaaku, é o código do que se deve e do que não se deve fazer entre os fulas: como se vestir, comer, andar e falar, como tratar o estrangeiro, como evitar uma situação que envergonhe o vizinho. O ndimaagu vem de dimo, quem é calmo, sereno e contente com o pouco que tem: o homem livre se controla em tudo e não se deixa levar ao excesso, que é proibido.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "No Ferlo, os fulas são sobretudo pastores e, na estação seca, partem por meses com o gado atrás de pasto, a transumância. Os homens cuidam dos rebanhos; as mulheres, dos animais pequenos e das tarefas da casa. Metade da gente vive nas aldeias com poço artesiano, metade em acampamentos a até 15 quilômetros. Os poços e o desenvolvimento encurtaram a transumância, e os pastores passaram a ganhar também com imóveis, comércio e transporte, mas o gado segue no centro da vida. Um pastor resumiu: \"o nosso esporte é andar atrás das nossas boiadas\".",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-fulas-c1",
+   "tipo": "pergunta",
+   "frente": "Como os fulas se chamam a si mesmos?",
+   "verso": "Pullo, no singular, e fulbe, no plural. Quem fala a língua deles, o pular ou fulfulde, é hal-pularen."
+  },
+  {
+   "id": "v-fulas-c2",
+   "tipo": "pergunta",
+   "frente": "O que é o pulaagu (ou pulaaku)?",
+   "verso": "O código do que se deve e do que não se deve fazer entre os fulas: no vestir, no comer, no falar, no receber o estrangeiro."
+  },
+  {
+   "id": "v-fulas-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10id-saara-fulas"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "D. Chevé e outros, Nothing in excess (2023), texto aberto no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10650956/",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Um estudo com pastores fulas do Ferlo, com as falas deles sobre o gado, o corpo e a vida sem excesso."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém do povo fula."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "F. de Medeiros, The peoples of the Sudan: population movements, capítulo 5 da General History of Africa, volume 3 (UNESCO, 1988), páginas 126 a 128, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/unesco_general_history_africa_iii",
+   "autor": "F. de Medeiros",
+   "ano": 1988,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "M. Ly-Tall, The decline of the Mali empire, capítulo 7 da General History of Africa, volume 4 (UNESCO, 1984), páginas 179 e 180, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/unesco_general_history_africa_iv",
+   "autor": "M. Ly-Tall",
+   "ano": 1984,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "C. A. Fortes-Lima e outros, Population history and admixture of the Fulani people from the Sahel, American Journal of Human Genetics (2025), resumo lido na Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11866953/",
+   "autor": "C. A. Fortes-Lima e outros",
+   "ano": 2025,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "D. Chevé e outros, Nothing in excess: physical activity, health, and life world in Senegalese Fulani male pastoralists, a mixed method approach, International Journal of Environmental Research and Public Health 20 (2023), texto inteiro no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10650956/",
+   "autor": "D. Chevé e outros",
+   "ano": 2023,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g10id. Os textos de Amadou Hampâté Bâ, a grande voz fula publicada, ficam para o ponto dele (amadou-hampate-ba); a edição brasileira de Amkoullel, o menino fula não teve a ficha conferida. O volume 6 da História Geral da África (as guerras santas fulas do século 19) não foi achado aberto."
+}

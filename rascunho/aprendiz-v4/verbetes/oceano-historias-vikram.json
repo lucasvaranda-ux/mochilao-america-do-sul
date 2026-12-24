@@ -1,0 +1,381 @@
+{
+ "v": 1,
+ "no": "oceano-historias-vikram",
+ "lote": "g08id",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Kathasaritsagara",
+  "Kathā Sarit Sāgara",
+  "Ocean of Story",
+  "Somadeva",
+  "Vetala Panchavimshati",
+  "Baital Pachisi",
+  "Vikram e o Vampiro",
+  "Vikram aur Betaal",
+  "Brihat Katha",
+  "Trivikramasena",
+  "Vikramaditya"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Oceano das histórias é uma coleção de contos em sânscrito que Somadeva escreveu na Caxemira, por volta de 1070, para distrair uma rainha. Dentro dele está a história de Vikram e o Vetala: um rei carrega de noite um morto pelo cemitério, e o espírito que mora no corpo lhe conta histórias com perguntas que ele não pode calar."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O fruto e a joia"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O morto na árvore"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A primeira pergunta"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A pergunta sem resposta"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O mendicante e o rei"
+       }
+      ]
+     },
+     "descricao": "Vikram e o Vetala em cinco quadros: um mendicante dá ao rei frutos com joias dentro e o chama ao cemitério; o rei desce um morto de uma árvore, e o vetala que mora nele ri; o vetala conta uma história, faz uma pergunta, o rei responde e o morto volta para a árvore; na última pergunta, sobre os filhos de dois casamentos trocados, o rei fica calado; e o vetala revela o plano do mendicante, que o rei vence."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Em Pratishthana, na margem do rio Godavari, reina Trivikramasena. Todo dia, durante dez anos, um mendicante lhe dá um fruto, e o rei o passa ao tesoureiro.",
+      "Um dia, um macaquinho morde o fruto, e dele sai uma joia. Os frutos guardados tinham apodrecido em volta de um monte de joias. O mendicante, Kshantishila, pede ajuda para um rito e marca encontro no grande cemitério, de noite, na quinzena escura."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "texto": [
+      "No cemitério, debaixo de uma figueira-de-bengala, o mendicante manda o rei ao sul, buscar um morto pendurado numa árvore. O rei corta a corda, e o morto cai gritando. O rei o esfrega, por pena, e o corpo solta uma gargalhada: mora nele um vetala.",
+      "O corpo volta para a árvore. O rei sobe de novo, desce o morto, joga-o nas costas e segue calado."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "No caminho, o vetala conta uma história e termina com uma pergunta. Se o rei souber a resposta e ficar calado, a cabeça dele se parte em cem pedaços.",
+      "O rei responde. Mas, ao falar, quebra o silêncio, e o vetala some com o corpo e volta para a árvore. O rei vai buscá-lo de novo, e assim por diante, história após história."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Na última história, um pai e um filho acham na floresta as pegadas de duas mulheres e combinam: o filho casa com a dos pés pequenos, o pai com a dos pés grandes. Mas os pés pequenos são da mãe, e os grandes, da filha.",
+      "O pai casa com a filha, o filho com a mãe, e os dois casais têm filhos. Que parentesco esses filhos têm entre si? O rei pensa, não acha a resposta e segue calado."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Contente com a coragem do rei, o vetala conta o segredo: o mendicante quer sacrificá-lo. Vai mandar o rei se prostrar no chão. O rei deve pedir que ele mostre primeiro.",
+      "Assim acontece: o mendicante se deita para mostrar, e o rei lhe corta a cabeça. O rei pede que as 25 histórias fiquem famosas na terra. Shiva aparece e diz que, no passado, o tinha criado de uma parte de si mesmo como Vikramaditya."
+     ],
+     "afirma": [
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08id-vetala-vampiro"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Trivikramasena",
+        "outros_nomes": [
+         "Vikram",
+         "Vikramaditya"
+        ],
+        "linha": "Rei de Pratishthana. Prometeu ajudar o mendicante e não volta atrás, nem no cemitério.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Kshantishila",
+        "linha": "Mendicante que dá ao rei, por dez anos, um fruto com uma joia dentro, e lhe pede ajuda num rito noturno.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "O vetala",
+        "outros_nomes": [
+         "baital"
+        ],
+        "linha": "Espírito que mora no corpo de um morto pendurado numa árvore e conta histórias que terminam em perguntas.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Gunadhya",
+        "linha": "Poeta que, pela tradição, escreveu a Grande História com o próprio sangue, numa língua desprezada.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Satavahana",
+        "linha": "Rei orgulhoso do saber, que manda embora o livro de Gunadhya.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Somadeva",
+        "linha": "Poeta da corte da Caxemira que reconta tudo em sânscrito, por volta de 1070.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Suryavati",
+        "linha": "Rainha da Caxemira, mulher do rei Ananta, para quem Somadeva escreve.",
+        "afirma": "f1"
+       }
+      ]
+     },
+     "descricao": "Os personagens. Trivikramasena é o rei, que em outras versões se chama Vikram ou Vikramaditya, e Kshantishila, o mendicante. O vetala é o espírito que mora no morto. Por trás do livro estão Gunadhya, o poeta da Grande História; Satavahana, o rei que despreza o livro dele; Somadeva, o poeta da Caxemira; e Suryavati, a rainha para quem ele escreve."
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Trivikramasena é o rei que prometeu ajudar e não volta atrás. Kshantishila é o mendicante dos frutos com joias. O vetala é o espírito que mora no morto e conta histórias que terminam em perguntas. Em outras versões, o rei se chama Vikram ou Vikramaditya, e por isso a história é conhecida como Vikram e o Vetala.",
+      "Por trás do livro há mais três: Gunadhya, o poeta que, pela tradição, escreveu a primeira Grande História; Somadeva, que a recontou; e Suryavati, a rainha para quem ele escreveu."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f5",
+      "f2",
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O livro escrito com sangue",
+     "texto": [
+      "O próprio livro conta de onde veio. Gunadhya escreveu a Grande História em setecentos mil dísticos, numa língua desprezada, a paishachi, e com o próprio sangue, por falta de tinta. O rei Satavahana mandou o livro embora.",
+      "Gunadhya, então, leu as folhas uma a uma para os bichos da floresta, que choravam em volta dele, e as queimou. Guardou só uma das sete histórias, a de Naravahanadatta. Na abertura do Oceano das histórias, Somadeva diz que o livro guarda o miolo dessa Grande História."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Do vetala ao vampiro",
+     "texto": [
+      "As histórias do vetala correram a Índia em várias línguas. Há uma versão em híndi, o Baital Pachisi, e uma forma mongol muito diferente, com sete irmãos feiticeiros.",
+      "Em 1870, Richard Burton as publicou em inglês como Vikram e o Vampiro. Para ele, o baital, forma moderna da palavra vetala, é um vampiro, um espírito mau que anima os corpos dos mortos."
+     ],
+     "afirma": [
+      "f6",
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08id-vetala-panchatantra"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "O autor do Oceano das histórias foi Soma, ou Somadeva, filho de um brâmane chamado Rama. Escreveu para distrair Suryavati, mulher do rei Ananta da Caxemira, em cuja corte era poeta. Penzer data a obra pela história da Caxemira: Ananta deixou o trono ao filho Kalasha em 1063, voltou a ele e depois se retirou de novo; Kalasha atacou o pai e tomou a riqueza dele, e em 1081 Ananta se matou, e Suryavati se lançou na pira. Somadeva teria escrito entre as duas renúncias de Ananta, talvez por volta de 1070.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "No livro 1 do Oceano das histórias, Gunadhya põe a grande história, que ouviu do espírito Kanabhuti, em setecentos mil dísticos na língua paishachi, em sete anos, e a escreve com o próprio sangue na floresta, por falta de tinta. O rei Satavahana despreza o livro: a língua é bárbara e as letras, de sangue. Gunadhya lê as folhas uma a uma para os bichos da floresta, que choram em volta dele, e as joga no fogo. Guarda só uma história, a de Naravahanadatta, com cem mil dísticos, que o rei arrependido leva: a Brihat Katha, a Grande História. Na abertura, Somadeva diz que compõe uma coleção com o miolo dessa Grande História, em dezoito livros.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Somadeva, Oceano das histórias, livro 1, capítulo 8, na tradução inglesa de C. H. Tawney",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Em Pratishthana, na margem do Godavari, reina Trivikramasena. Todo dia, durante dez anos, um mendicante, Kshantishila, lhe dá um fruto. Um dia, um macaquinho morde o fruto, e de dentro sai uma joia; os frutos guardados no tesouro tinham apodrecido em volta de um monte de joias. O mendicante pede ajuda para um rito e marca encontro, de noite, na quinzena escura, no grande cemitério, debaixo de uma figueira-de-bengala. Manda o rei ao sul, buscar um morto pendurado numa árvore shinshapa. O rei corta a corda; o morto grita e, quando o rei o esfrega por pena, dá uma gargalhada: mora nele um vetala. O corpo volta para a árvore, o rei o desce de novo e o carrega nas costas, calado. O vetala conta uma história e faz uma pergunta: se o rei souber a resposta e não disser, a cabeça dele se parte em cem pedaços. O rei responde, quebra o silêncio, e o vetala some e volta para a árvore. A cena se repete a cada história, até a vigésima quinta.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Somadeva, Oceano das histórias, livro 12, capítulos 75 e 76 (as 25 histórias do vetala), na tradução inglesa de C. H. Tawney",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na última história, um pai e um filho, Chandasinha e Sinhaparakrama, acham na floresta pegadas de duas mulheres e combinam: o filho casa com a dona dos pés pequenos, o pai com a dos pés grandes. Os pés pequenos são da mãe, Chandravati, e os grandes, da filha, Lavanyavati; os dois casais têm filhos. O vetala pergunta que parentesco esses filhos têm entre si. O rei não sabe e segue calado. O vetala, contente com a coragem dele, revela que o mendicante quer sacrificá-lo e ensina o que fazer: quando o mendicante mandar o rei se prostrar, o rei deve pedir que ele mostre primeiro, e então cortar-lhe a cabeça. Assim acontece. O rei pede que as 25 histórias fiquem famosas na terra, e Shiva lhe aparece e diz que, no passado, o tinha criado de uma parte de si mesmo como Vikramaditya.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Somadeva, Oceano das histórias, livro 12, capítulos 98 e 99, na tradução inglesa de C. H. Tawney",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Em 1870, Richard Burton publicou em inglês Vikram and the Vampire. No prefácio, chama o Baital Pachisi, as Vinte e cinco histórias de um baital, de repertório antigo e bem hindu, traduzido do sânscrito para todas as línguas e dialetos da Índia, e diz que o baital é um vampiro, um espírito mau que anima os corpos dos mortos; baital é a forma moderna da palavra vetala. Para Burton, o livro é o começo rude da ficção que amadureceu nas Mil e uma noites e, com Boccaccio, chegou ao romance moderno.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Numa nota ao primeiro dos 25 contos, Tawney diz que a introdução das histórias do vetala tem várias formas. A versão em híndi traz outra história. A forma mongol é muito diferente da de Somadeva: sete irmãos feiticeiros vivem na Índia, e o filho mais velho de um khan estuda magia com eles por sete anos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-oceano-historias-vikram-c1",
+   "tipo": "pergunta",
+   "frente": "Nas histórias do vetala, o que acontece se o rei souber a resposta e ficar calado?",
+   "verso": "A cabeça dele se parte em cem pedaços. Mas, se responde, quebra o silêncio, e o vetala volta para a árvore."
+  },
+  {
+   "id": "v-oceano-historias-vikram-c2",
+   "tipo": "pergunta",
+   "frente": "Na última história do vetala, por que o rei fica calado?",
+   "verso": "Porque não sabe a resposta: que parentesco têm os filhos de um pai casado com a filha e de um filho casado com a mãe."
+  },
+  {
+   "id": "v-oceano-historias-vikram-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g08id-vetala-vampiro"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Somadeva, Oceano das histórias, tradução de C. H. Tawney (1880 a 1884), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/40588",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro inteiro em inglês; as 25 histórias do vetala estão nos capítulos 75 a 99."
+  },
+  {
+   "site": {
+    "titulo": "Arthur W. Ryder, Twenty-Two Goblins (1917), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2290",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "As histórias do vetala numa tradução leve, direto do sânscrito."
+  },
+  {
+   "site": {
+    "titulo": "Richard F. Burton, Vikram and the Vampire (1870), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2400",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O reconto vitoriano que fez do vetala um vampiro."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Somadeva, The Kathá Sarit Ságara; or, Ocean of the Streams of Story, tradução de C. H. Tawney (Calcutá, 1880 a 1884), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/40588",
+   "autor": "Somadeva",
+   "ano": 1880,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "N. M. Penzer, The Ocean of Story, volume 1 (Londres, 1924), introdução, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.94967",
+   "autor": "N. M. Penzer",
+   "ano": 1924,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Richard F. Burton, Vikram and the Vampire (1870), prefácio da primeira edição, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2400",
+   "autor": "Richard F. Burton",
+   "ano": 1870,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g08id, 24/12/2026. Em Somadeva o rei se chama Trivikramasena; Vikram e Vikramaditya são os nomes das outras versões, e o próprio Shiva, no fim, liga os dois. As cinco cenas seguem Tawney. A série de TV indiana Vikram aur Betaal (1985) não entrou em Ver e ler: a ficha não foi conferida."
+}

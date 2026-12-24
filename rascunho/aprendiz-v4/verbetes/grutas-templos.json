@@ -1,0 +1,358 @@
+{
+ "v": 1,
+ "no": "grutas-templos",
+ "lote": "g08id",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Ajanta",
+  "Ellora",
+  "Elura",
+  "Kailasa",
+  "Kailasanatha",
+  "Khajuraho",
+  "Konark",
+  "Konarak",
+  "Templo do Sol"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Por mais de mil anos, monges e reis da Índia cortaram templos na rocha e ergueram templos de pedra. Em Ajanta, grutas budistas pintadas; em Ellora, grutas budistas, hindus e jainistas lado a lado e o Kailasa, um templo inteiro tirado da montanha; em Khajuraho, os templos dos reis chandelas; em Konark, um templo ao Sol que espantava até os mais críticos."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 400,
+      "ate": 1300,
+      "marcos": [
+       {
+        "ano": 500,
+        "data": "500 a 650, para Fergusson e Burgess",
+        "titulo": "As grutas mahayana de Ajanta",
+        "afirma": "f1"
+       },
+       {
+        "ano": 756,
+        "data": "c. 730 a 773",
+        "titulo": "O Kailasa é cortado na rocha, em Ellora",
+        "afirma": "f4"
+       },
+       {
+        "ano": 930,
+        "data": "a partir de c. 930",
+        "titulo": "Os chandelas no auge, em Khajuraho",
+        "afirma": "f5"
+       },
+       {
+        "ano": 1250,
+        "data": "c. 1250",
+        "titulo": "O templo do Sol de Konark"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Quem fez o Kailasa?",
+        "afirma": [
+         "f4"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 400 a 1300: as grutas mahayana de Ajanta, entre 500 e 650 segundo Fergusson e Burgess; o Kailasa de Ellora, cortado entre cerca de 730 e 773; o auge dos chandelas em Khajuraho, a partir de cerca de 930; e o templo do Sol de Konark, por volta de 1250. Embaixo, a pergunta sobre quem mandou fazer o Kailasa."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Ajanta: as grutas pintadas",
+     "texto": [
+      "Em Ajanta, os budistas cavaram grutas na rocha. Para Fergusson e Burgess, que as estudaram no século 19, cinco ou seis são antigas, e as outras, mais novas, foram escavadas quase todas entre 500 e 650.",
+      "As paredes eram pintadas. Num dos fragmentos mais antigos, eles viram talvez o rei Sibi, que deu os próprios olhos a Indra disfarçado de mendigo."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08id-ajanta-jatakas"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Ellora: três fés e um templo tirado da rocha",
+     "texto": [
+      "Em Ellora há grutas de três fés: primeiro budistas, depois hindus, depois jainistas. E há o Kailasa, que não é uma gruta: é um templo inteiro, cortado da rocha de cima para baixo.",
+      "Burgess o chamou, em 1883, de o mais magnífico templo cortado na rocha da Índia."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08id-kailasa-ramayana"
+      ]
+     }
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-grutas-templos-kailasa"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Khajuraho: os templos dos chandelas",
+     "texto": [
+      "Khajuraho foi a capital dos reis chandelas, entre os séculos 9 e 13. O auge veio com Harsha, Yasovarman, que subiu ao trono por volta de 930, e Dhanga. Os reis eram devotos de Shiva, mas o culto de Vishnu e o jainismo também prosperaram."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Konark: o templo do Sol",
+     "texto": [
+      "Perto de Jagannath fica o templo do Sol de Konark. No Ain-i-Akbari, o livro que descreve o império mogol de Akbar, Abul Fazl escreveu que ele custou a renda de doze anos da província e que até os mais críticos ficavam espantados ao vê-lo.",
+      "Ele descreve muros altos, três portais com elefantes e cavaleiros esculpidos e um arco de pedra com o Sol e os planetas, cercados de devotos."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "Em Khajuraho, dizia a tradição, houve oitenta e cinco templos; em 1927 sobravam uns vinte. Os templos não perderam a santidade: a feira de Shivaratri ainda acontecia todo ano, com poucos peregrinos."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Dantidurga ou Krishna I?",
+     "texto": [
+      "Quem mandou cortar o Kailasa? Em 1883, James Burgess respondeu: Dantidurga, rei rashtrakuta de cerca de 730 a 755, porque o templo se parece demais com outro, em Pattadakal, de cerca de 730. Mas ele mesmo lembrou uma inscrição do sucessor, Krishnaraja, que fala de um esplêndido templo de Shiva em Elapura, e perguntou se Elapura não seria Ellora.",
+      "Hoje a maior parte da obra é creditada a esse Krishna I, que reinou de cerca de 756 a 773, por causa de uma placa de cobre de Baroda, de cerca de 812."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Os olhos de fora",
+     "texto": [
+      "Os templos também foram contados pelos de fora. Abul Fazl, escrevendo sobre o império de Akbar, conta que se dizia que o raja Narsing Deo terminou Konark, e se espanta com a riqueza da obra. Fergusson e Burgess, no século 19, mediram e dataram as grutas, e as datas deles nem sempre são as de hoje."
+     ],
+     "afirma": [
+      "f6",
+      "f1"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Para James Fergusson e James Burgess (1880), cinco ou seis das grutas de Ajanta são das mais antigas, do budismo hinayana, e as outras, mais novas, do mahayana; quase todas estas teriam sido escavadas entre 500 e 650 d.C. Na gruta 10, restavam então fragmentos de pintura muito antigos, que eles achavam difícil pôr depois da segunda metade do século 2 d.C.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Numa das grutas antigas de Ajanta, sob uma camada de pintura que caiu, Fergusson e Burgess viram um dos fragmentos mais antigos que restam: talvez uma versão do jataka de Sibi, o rei que deu os próprios olhos a Indra, que lhe apareceu disfarçado de mendigo para testá-lo.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Os autores dizem talvez; a identificação da cena não foi achada num estudo mais novo.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Em Ellora, para James Burgess (1883), há grutas budistas, depois bramânicas e depois jainistas, um retrato variado da mitologia da Índia. E o conjunto culmina no Kailasa, que ele chama de o mais magnífico templo cortado na rocha da Índia: não é uma gruta, mas um templo de rocha propriamente dito.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "disputa",
+   "texto": "Quem mandou cortar o Kailasa? A resposta mudou desde o século 19.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "O segundo lado vem da Wikipedia; a placa de cobre de Baroda e os estudos que ela cita não foram abertos.",
+   "de_quem": "James Burgess (1883) e os estudiosos resumidos pela Wikipedia",
+   "lados": [
+    {
+     "texto": "O templo foi feito no reinado de Dantidurga, o rei rashtrakuta de cerca de 730 a 755, por ser muito parecido com o templo de Virupaksha, em Pattadakal, de cerca de 730. Burgess lembra, porém, que uma inscrição de Krishnaraja, tio e sucessor de Dantidurga, fala de um templo esplêndido de Shiva em Elapura, e pergunta se Elapura não seria Ellora.",
+     "de_quem": "James Burgess, Report on the Elura Cave Temples (1883)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Hoje a maior parte da escavação é creditada a Krishna I, que reinou de cerca de 756 a 773, pela placa de cobre de Baroda, de cerca de 812 e 813, que nomeia Krishnaraja como patrono de um templo de Shiva em Elapura. Os escultores começaram no alto da rocha e cavaram para baixo.",
+     "de_quem": "estudiosos citados pela Wikipedia em inglês",
+     "fonte": "s5"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O guia de Khajuraho de 1927 diz que a cidade foi a capital dos chandelas, cuja dinastia durou do século 9 ao 13, e que o seu esplendor chegou ao auge com os reis Harsha, Yasovarman, que subiu ao trono por volta de 930, e Dhanga. Os chandelas eram xivaístas, mas toleravam o vishnuísmo e o jainismo, que também prosperavam. Dos oitenta e cinco templos que, pela tradição, existiram ali, sobravam uns vinte, e a feira religiosa de Shivaratri ainda acontecia todo ano, com poucos peregrinos.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "No Ain-i-Akbari, o livro que descreve o império mogol de Akbar, Abul Fazl escreveu que perto de Jagannath há um templo dedicado ao Sol, em Konarak, que custou a renda de doze anos da província: até os mais críticos e difíceis de agradar ficam espantados ao vê-lo. Descreve muros altos, três portais, elefantes e cavaleiros esculpidos, e um arco de pedra com o Sol e os planetas, cercados de devotos de todo tipo. Diz que se conta que o raja Narsing Deo terminou a obra pouco mais de 730 anos antes.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-grutas-templos-c1",
+   "tipo": "pergunta",
+   "frente": "Em que o Kailasa, de Ellora, é diferente das outras grutas?",
+   "verso": "Não é uma gruta: é um templo inteiro cortado na rocha, escavado de cima para baixo.",
+   "img": "i-v4-grutas-templos-kailasa"
+  },
+  {
+   "id": "v-grutas-templos-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo Abul Fazl, quanto custou o templo do Sol de Konark?",
+   "verso": "A renda de doze anos da província."
+  },
+  {
+   "id": "v-grutas-templos-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g08id-ajanta-jatakas"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "James Fergusson e James Burgess, The Cave Temples of India (1880), no Internet Archive",
+    "url": "https://archive.org/details/the-cave-temples-of-india_202609",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O grande levantamento das grutas da Índia, com plantas e desenhos de Ajanta e Ellora."
+  },
+  {
+   "site": {
+    "titulo": "B. L. Dhama, A Guide to Khajuraho (1927), no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.208008",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O guia antigo dos templos, um por um."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-belo",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da arte indiana."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "James Fergusson e James Burgess, The Cave Temples of India (Londres, 1880), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/the-cave-temples-of-india_202609",
+   "autor": "James Fergusson e James Burgess",
+   "ano": 1880,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "James Burgess, Report on the Elura Cave Temples and the Brahmanical and Jaina Caves in Western India, Archaeological Survey of Western India, volume 5 (Londres, 1883), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/csbn_archeological-survey-of-western-india-vol-v-elura-cave-temples-and-brahmanical-j",
+   "autor": "James Burgess",
+   "ano": 1883,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "B. L. Dhama, A Guide to Khajuraho, editado por Daya Ram Sahni (Bombaim, 1927), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.208008",
+   "autor": "B. L. Dhama",
+   "ano": 1927,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Abul Fazl, Ain-i-Akbari, volume 2, tradução de H. S. Jarrett, revista por Jadunath Sarkar (Calcutá, 1949), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.116008",
+   "autor": "Abul Fazl",
+   "ano": 1949,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Kailasa temple, Ellora",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g08id, 24/12/2026. Molde episódio, para contar os mil anos das grutas aos templos. As fontes principais são do século 19 e de 1927; onde as datas mudaram, o verbete diz de quem é cada uma. A UNESCO (whc.unesco.org) não abre desta sessão. As esculturas eróticas de Khajuraho não entram: nenhuma fonte aberta aqui trata delas."
+}

@@ -1,0 +1,332 @@
+{
+ "v": 1,
+ "no": "classicos-chineses",
+ "lote": "g09ic",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Livro das Odes",
+  "Shijing",
+  "詩經",
+  "Book of Songs",
+  "Trezentos Poemas Tang",
+  "唐詩三百首",
+  "Li Bai",
+  "Li Po",
+  "Du Fu",
+  "Tu Fu",
+  "Cinco Clássicos",
+  "poesia Tang"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Livro das Odes, um dos cinco clássicos confucianos, guarda os poemas da dinastia Zhou; os Trezentos Poemas Tang guardam os de Li Bai, Du Fu e outros poetas da dinastia Tang. Essa antologia virou o livro de poemas mais popular da China."
+     ],
+     "afirma": [
+      "c1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "As águias-pescadoras"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Por que estudar as Odes"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A lua no pé da cama"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Três para beber"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O país partido"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, do mais antigo ao mais novo: o príncipe que procura a moça, no primeiro poema das Odes; Confúcio pergunta aos discípulos por que não estudam as Odes; Li Bai confunde a luz da lua com geada e lembra de casa; Li Bai bebe com a lua e a própria sombra; Du Fu vê o país partido e os montes e rios que ficam."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "As águias-pescadoras",
+     "texto": [
+      "O primeiro poema do Livro das Odes começa num rio. Na ilhota, as águias-pescadoras gritam sobre o ninho, e o poema pensa numa moça modesta e virtuosa, digna do príncipe. Ele a procura dia e noite e não acha. De noite, se vira na cama sem dormir. Como as plantas da água, que balançam com a correnteza e enfim se colhem, a moça é achada. Então os alaúdes e os sinos tocam para recebê-la. Os comentadores leram ali a noiva do rei Wen."
+     ],
+     "afirma": [
+      "c2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Por que estudar as Odes",
+     "texto": [
+      "Séculos depois, Confúcio ensina com esses poemas. São trezentos, diz ele, e todos cabem numa frase: não ter pensamentos desviados. Um dia pergunta aos discípulos: por que vocês não estudam as Odes? Elas despertam a mente, ajudam a olhar para si, ensinam a conviver e a controlar o ressentimento. Ensinam a servir ao pai e ao príncipe. E ensinam os nomes de muitos pássaros, bichos e plantas."
+     ],
+     "afirma": [
+      "c3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A lua no pé da cama",
+     "texto": [
+      "Mais de mil anos depois, na dinastia Tang, Li Bai acorda de noite e vê um brilho no pé da cama. Terá caído a geada? Ergue a cabeça e vê que é a luz da lua. Baixa a cabeça de novo, e de repente pensa em casa. O poema inteiro tem quatro versos."
+     ],
+     "afirma": [
+      "c4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Três para beber",
+     "texto": [
+      "Em outro poema, Li Bai está entre as flores com um jarro de vinho e ninguém por perto. Ergue a taça e pede à lua brilhante que traga a sua sombra: agora são três. A lua não sabe beber, e a sombra só o imita, mas por um tempo os dois são companhia até o fim da primavera. Ele canta, e a lua o anima. Dança, e a sombra tropeça atrás. Depois, bêbado, os três se perdem."
+     ],
+     "afirma": [
+      "c4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O país partido",
+     "texto": [
+      "Du Fu escreve durante uma guerra. O país está partido, mas os montes e os rios ficam, e a primavera volta a cobrir de verde as árvores e a grama. As pétalas caem como lágrimas, e os pássaros solitários cantam a sua dor. Depois de três meses de fogos de guerra, uma carta de casa vale uma tonelada de ouro. Ele passa a mão nos cabelos brancos: estão tão ralos que já não seguram os grampos."
+     ],
+     "afirma": [
+      "c4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g16ib-anlushan-poesia"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Bashō lê Du Fu",
+     "texto": [
+      "No Japão, Matsuo Bashō, o mestre do haicai, venerava Du Fu, e o seu diário de viagem pelo norte, o Oku no Hosomichi, está cheio de referências a ele, a Confúcio e à poesia chinesa antiga."
+     ],
+     "afirma": [
+      "c5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g09ic-classicos-basho",
+       "c-v4-g09eg-genji-poesia-tang"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Confúcio escolheu os poemas?",
+     "texto": [
+      "Sima Qian conta que havia mais de 3 mil poemas antigos e que Confúcio escolheu 305, os que serviam para ensinar o que é certo. Em 1929, Kiang Kang-hu ainda repetia que a seleção era dele.",
+      "James Legge, o grande tradutor dos clássicos, não acreditava nisso. Para ele, Confúcio só estudou e ensinou uma coleção que já existia, de 305 ou no máximo 311 poemas, com odes sobre bons e maus governos e até sobre libertinagem."
+     ],
+     "afirma": [
+      "c6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "c1",
+   "tipo": "fato",
+   "texto": "Kiang Kang-hu, na introdução de The Jade Mountain (1929), explica que o Livro da Poesia, ou das Odes, é um dos cinco clássicos confucianos: poemas da dinastia Zhou, quase todos em versos de quatro caracteres. A poesia Tang que sobreviveu soma 48.900 poemas de 2.200 poetas. A antologia Trezentos Poemas Tang, de um editor anônimo que assinou Um Erudito Retirado no Lago dos Lótus, saiu no reinado de Qianlong (1735 a 1795), tem o mesmo número de poemas que o clássico, 311 pela conta de Kiang, e é o livro de poemas mais popular da China. Dizia-se: quem lê bem trezentos poemas Tang escreve versos sem aprender.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "tipo": "fato",
+   "texto": "O primeiro poema do Livro das Odes é o Guan ju. Na ilhota do rio, as águias-pescadoras gritam no ninho; o poema pensa numa moça modesta e virtuosa, digna do príncipe. Ele a procura dia e noite, sem achar, e se vira na cama sem dormir. Como as plantas da água que se colhem enfim, ela é achada, e os alaúdes tocam para recebê-la. James Legge segue a leitura de Zhu Xi: o poema fala da noiva do rei Wen. O clássico tem hoje 305 poemas e os títulos de outros 6.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "tipo": "fato",
+   "texto": "Nos Analectos, Confúcio diz que o Livro da Poesia tem trezentos poemas e que todos cabem numa frase: não ter pensamentos desviados. Em outro livro dos Analectos, pergunta aos discípulos por que não estudam as Odes: elas despertam a mente, ajudam a olhar para si, ensinam a conviver, a controlar o ressentimento, a servir ao pai e ao príncipe, e ensinam os nomes de muitos pássaros, bichos e plantas.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "tipo": "fato",
+   "texto": "Na antologia Trezentos Poemas Tang, traduzida por Bynner e Kiang, Li Bai vê um brilho no pé da cama e pensa que já caiu a geada; ergue a cabeça, vê que é a luz da lua e, ao baixar de novo, lembra de casa. Em outro poema, bebe sozinho entre as flores, ergue a taça e pede à lua que traga a sua sombra, para serem três; canta, a lua o anima; dança, a sombra o segue. Du Fu, em Paisagem de primavera, escreve que o país está partido, mas os montes e os rios ficam; depois de três meses de fogos de guerra, uma carta de casa vale uma tonelada de ouro, e os cabelos brancos, ralos, já não seguram os grampos.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "tipo": "fato",
+   "texto": "Matsuo Bashō, o mestre do haicai, venerava Du Fu. O seu diário de viagem Oku no Hosomichi, o Caminho estreito para o norte profundo, foi influenciado pela obra de Du Fu e está cheio de referências a ele, a Confúcio e à poesia chinesa antiga.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita Amy Vladeck Heinrich (1997); o livro dela e o texto de Bashō não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "tipo": "disputa",
+   "texto": "Foi Confúcio quem escolheu os poemas do Livro das Odes?",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sima Qian, citado por Legge; Kiang Kang-hu (1929); James Legge (1876)",
+   "conferido_em": "2026-12-24",
+   "lados": [
+    {
+     "texto": "Sima Qian escreve que havia mais de 3 mil poemas antigos e que Confúcio tirou os repetidos e escolheu 305, os que serviam para ensinar o que é certo, e os cantou ao alaúde.",
+     "de_quem": "Sima Qian, na biografia de Confúcio, citado por Legge",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Kiang Kang-hu, em 1929, ainda repete que a seleção foi feita por Confúcio, a partir das coleções de governo de muitos reinos.",
+     "de_quem": "Kiang Kang-hu, introdução de The Jade Mountain",
+     "fonte": "s3"
+    },
+    {
+     "texto": "James Legge acha que Confúcio não compilou nada: só estudou e ensinou uma coleção que já existia, de 305 ou no máximo 311 poemas, com odes sobre governos bons e maus, sobre moral pura e sobre libertinagem.",
+     "de_quem": "James Legge, prolegômenos de The She King (1876)",
+     "fonte": "s1"
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-classicos-chineses-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo Confúcio, em que frase cabem todos os poemas do Livro das Odes?",
+   "verso": "Não ter pensamentos desviados."
+  },
+  {
+   "id": "v-classicos-chineses-c2",
+   "tipo": "pergunta",
+   "frente": "No poema Paisagem de primavera, de Du Fu, o que fica quando o país se parte?",
+   "verso": "Os montes e os rios. E uma carta de casa passa a valer uma tonelada de ouro."
+  },
+  {
+   "id": "v-classicos-chineses-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g09ic-classicos-basho"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "The Jade Mountain, os Trezentos Poemas Tang na tradução de Witter Bynner e Kiang Kang-hu (1929), no Internet Archive",
+    "url": "https://archive.org/details/jademountainchin00heng",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A antologia inteira, com Li Bai, Du Fu e a introdução de Kiang sobre a poesia chinesa."
+  },
+  {
+   "site": {
+    "titulo": "The She King, o Livro das Odes na tradução em versos de James Legge (1876), no Internet Archive",
+    "url": "https://archive.org/details/india.history.resource.78208",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os 305 poemas, com a discussão de Legge sobre o papel de Confúcio."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-belo",
+  "como-viver-bem"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "James Legge, The She King, or The Book of Ancient Poetry (Chinese Classics, volume 3; Londres, Trübner, 1876), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/india.history.resource.78208",
+   "autor": "James Legge",
+   "ano": 1876,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Confúcio, Analectos, livros 2 e 17, tradução de James Legge (The Chinese Classics, volume 1), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/4094",
+   "autor": "Confúcio; tradução de James Legge",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Witter Bynner e Kiang Kang-hu, The Jade Mountain: A Chinese Anthology, being Three Hundred Poems of the T'ang Dynasty, 618-906 (Nova York, Knopf, 1929), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/jademountainchin00heng",
+   "autor": "Witter Bynner e Kiang Kang-hu",
+   "ano": 1929,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Oku no Hosomichi",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Oku_no_Hosomichi",
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

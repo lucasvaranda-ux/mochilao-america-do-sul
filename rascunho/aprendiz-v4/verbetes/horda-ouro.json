@@ -1,0 +1,265 @@
+{
+ "v": 1,
+ "no": "horda-ouro",
+ "lote": "g10id",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Golden Horde",
+  "Ulus de Jochi",
+  "Canato de Quipchaque",
+  "Khanate of Qipchaq",
+  "Zolotaia Orda",
+  "Золотая Орда"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A Horda de Ouro foi o canato mongol do baixo Volga, o mais ocidental dos quatro grandes canatos mongóis do século 13. Mandou em terras que iam de Kiev ao mar de Aral, cobrou tributo dos príncipes russos e se tornou muçulmana com o cã Özbeg, até que Moscou deixou de obedecer, em 1480."
+     ],
+     "afirma": [
+      "f4",
+      "f2",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Quem mandava e quem morava",
+     "texto": [
+      "O cã mais lembrado é Özbeg, que reinou de 1312 a 1340 e que o viajante Ibn Battuta pôs entre os sete grandes reis do mundo. Os mongóis eram os donos da terra, mas a capital, Sarai, no Volga, juntava muitos povos, cada um no seu bairro: muçulmanos, como os ases, cristãos, como os gregos, e mercadores de longe, atrás de um muro."
+     ],
+     "afirma": [
+      "f4",
+      "f3",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Começo: um décimo de tudo",
+     "texto": [
+      "A Crônica de Novgorod conta o começo. Os tártaros chegam à terra de Riazan como gafanhotos e pedem um décimo de tudo: de homens, de príncipes e de cavalos. Os príncipes respondem que tudo será deles só quando nenhum restar. Riazan cai em dezembro, Vladimir arde em seguida, e Kiev é saqueada no inverno de 1240 para 1241."
+     ],
+     "afirma": [
+      "f1",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Meio: contados para o tributo",
+     "texto": [
+      "Depois da guerra vem o imposto. Em 1257, os tártaros pedem a Novgorod a tamga, um imposto sobre mercadorias, e o dízimo. Em 1259 chegam os cobradores para contar o povo. A cidade se divide: os grandes mandam os pequenos se deixar contar, o povo diz que prefere morrer com honra por Santa Sofia, e no fim todos se deixam contar. Mais tarde, com Özbeg, a Horda se torna muçulmana."
+     ],
+     "afirma": [
+      "f2",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: do Don ao Ugra",
+     "texto": [
+      "Em 1380, o grão-príncipe Dmitri, de Moscou, passa o Don e enfrenta o exército de Mamai na foz do rio Nepriádva. Dois anos depois, o cã Tokhtamysh toma Moscou e a queima. Só em 1480, no rio Ugra, Moscou deixa de vez de obedecer, e em 1502 a Horda se desfaz."
+     ],
+     "afirma": [
+      "f2",
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10id-horda-moscou"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O cronista russo: pelos nossos pecados",
+     "texto": [
+      "Para o cronista de Novgorod, os tártaros são castigo: Deus tirou a força dos russos \"pelos nossos pecados\". Ele os chama de ismaelitas sem lei e conta as cidades tomadas, o príncipe e o bispo de Vladimir mortos no fogo da igreja, o choro de quem ficou vivo."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O viajante muçulmano: um dos sete reis",
+     "texto": [
+      "Ibn Battuta, que chega como visitante muçulmano, vê outra Horda. Para ele, Özbeg é um dos sete grandes reis do mundo e vencedor dos inimigos de Deus. Ele descreve uma cidade inteira que anda sobre carros, com mesquitas e bazares, e as esposas do cã sentadas no trono ao lado dele, diante de todo o povo. A primeira delas lhe serve, com a própria mão, um copo de kumis."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "A Crônica de Novgorod, no ano que ela marca como 1238, conta que estrangeiros chamados tártaros entraram na terra de Riazan em número sem conta, como gafanhotos, e mandaram aos príncipes uma feiticeira e dois homens pedindo um décimo de tudo: de homens, de príncipes e de cavalos. Os príncipes responderam que tudo seria deles só quando nenhum deles restasse. Os tártaros tomaram Riazan em 21 de dezembro; depois tomaram Vladimir, onde o príncipe, o bispo e quem se refugiou na igreja morreram no fogo. O cronista diz que Deus tirou a força dos russos \"pelos nossos pecados\" e chama os invasores de ismaelitas sem lei.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Em 1257, diz a crônica, os tártaros quiseram cobrar de Novgorod a tamga, um imposto sobre mercadorias, e o dízimo. Em 1259 vieram os cobradores para contar o povo, e a cidade se dividiu: os maiores mandaram os menores se deixar contar, e o povo dizia preferir morrer com honra por Santa Sofia; no fim, Novgorod se deixou contar. Em 1380, o grão-príncipe Dmitri Ivanovich passou o Don e enfrentou na foz do rio Nepriádva o exército de Mamai, que mandava na Horda no lugar de um cã fraco. Em 1382, o cã Tokhtamysh tomou Moscou e a queimou, e Dmitri se retirou para Kostroma.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Ibn Battuta descreve o acampamento do sultão Muhammad Özbeg como uma cidade enorme em movimento, com mesquitas e bazares, a fumaça das cozinhas no ar e as casas levadas em carros puxados por cavalos. Chama Özbeg de um dos sete grandes reis do mundo e vencedor dos inimigos de Deus. Às sextas, depois da oração, o sultão recebe num pavilhão dourado, sentado num trono com as esposas, as khatuns, ao lado dele, tudo à vista do povo, sem nada que as esconda. A primeira das khatuns serviu ao viajante, com a própria mão, um copo de kumis, o leite de égua fermentado, a maior honra entre eles.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Segundo H. A. R. Gibb, o canato de Quipchaque, ou Horda de Ouro, foi o mais ocidental dos quatro grandes canatos mongóis criados no século 13, e as terras dele iam de Kiev e do Cáucaso ao mar de Aral e a Khiva. O sultão Muhammad Özbeg, que reinou de 1312 a 1340, foi um dos maiores cãs. Duas cidades chamadas Sarai foram, uma depois da outra, a capital: Sarai Velha, perto da aldeia de Selitrennoe, e Sarai Nova, perto de Tsarev, no Volga.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Ibn Battuta conta que Sarai, a capital, era uma das melhores cidades, enorme e cheia de gente, com bons bazares e ruas largas: saindo de manhã de uma ponta, chegou à outra depois do meio-dia. Moravam ali muitos povos, cada um no seu bairro: os mongóis, donos da terra, em parte muçulmanos; os ases, muçulmanos; e povos cristãos, entre eles os gregos. Os mercadores de fora viviam num bairro murado, para proteger os seus bens.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "A página digitalizada da tradução de Gibb tem linhas ilegíveis no trecho sobre os povos de Sarai; a lista está incompleta.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "A Wikipedia em inglês conta que os mongóis saquearam Kiev no inverno de 1240 para 1241; que o poder da Horda chegou ao auge com Özbeg, que adotou o Islã; que em 1480, no rio Ugra, Moscou se livrou do \"jugo tártaro\", data que a tradição tem como o fim do domínio mongol sobre a Rússia; e que a Horda se desfez de vez em 1502.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem só da Wikipedia em inglês; as fontes dela não foram abertas nesta pesquisa.",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-horda-ouro-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo a Crônica de Novgorod, o que os tártaros pediram aos príncipes de Riazan antes do ataque?",
+   "verso": "Um décimo de tudo: de homens, de príncipes e de cavalos."
+  },
+  {
+   "id": "v-horda-ouro-c2",
+   "tipo": "pergunta",
+   "frente": "Que viajante muçulmano descreveu o acampamento do cã Özbeg como uma cidade que anda?",
+   "verso": "Ibn Battuta, que também visitou Sarai, a capital no Volga."
+  },
+  {
+   "id": "v-horda-ouro-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10id-horda-peste"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-horda-ouro-novgorod",
+   "por_que": "O ano de 1238 conta a chegada dos tártaros a Riazan e a Vladimir pelo olhar de um cronista russo."
+  },
+  {
+   "site": {
+    "titulo": "Ibn Battuta, Travels in Asia and Africa 1325-1354, tradução de H. A. R. Gibb, no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.62617",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo sobre a terra dos quipchaques mostra a corte de Özbeg e a cidade de Sarai pelo olhar de um visitante muçulmano."
+  },
+  {
+   "filme": "f-andrei-rublev",
+   "por_que": "Na parte do ataque, em 1408, o irmão mais novo do grão-príncipe se junta a um grupo de tártaros e saqueia Vladimir: o tempo da Horda visto pelo cinema russo. Tem violência forte."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The Chronicle of Novgorod, 1016-1471, tradução inglesa de Robert Michell e Nevill Forbes (Londres, Royal Historical Society, 1914), anos de 1238, 1257, 1259, 1380 e 1382, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/chronicleofnovgo00michrich",
+   "autor": "Crônica de Novgorod (tradução de Robert Michell e Nevill Forbes)",
+   "ano": 1914,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Ibn Battuta, Travels in Asia and Africa 1325-1354, tradução inglesa de H. A. R. Gibb (Londres, 1929), capítulo sobre a terra dos quipchaques e Sarai, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.62617",
+   "autor": "Ibn Battuta",
+   "ano": 1929,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "H. A. R. Gibb, notas à tradução de Ibn Battuta, Travels in Asia and Africa 1325-1354 (Londres, 1929), nota sobre o canato de Quipchaque e as duas Sarai, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.62617",
+   "autor": "H. A. R. Gibb",
+   "ano": 1929,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Golden Horde",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Golden_Horde",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g10id. O resumo do filme vem da Wikipedia em inglês (Andrei Rublev, film), lida em 24/12/2026. O capacete da Horda no Met (objeto 32641, domínio público) ficou de fora: images2.metmuseum.org não abre nesta rede."
+}

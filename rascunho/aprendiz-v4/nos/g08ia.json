@@ -8,7 +8,7 @@
    "titulo": "O Índico das monções",
    "inicio": -116,
    "fim": 1498,
-   "quando_txt": "da viagem de Eudoxo, antes de 116 a.C., à chegada de Vasco da Gama a Calicute, em 1498",
+   "quando_txt": "da viagem de Eudoxo, no século 2 a.C., à chegada de Vasco da Gama a Calicute, em 1498",
    "lugar": "Oceano Índico, do mar Vermelho a Muziris, na Índia, e ao Ceilão (o pino fica no mar da Arábia)",
    "lat": 12.0,
    "lon": 62.0,
@@ -44,7 +44,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "As datas de começo e de fim são as das fontes deste ponto, não as do uso das monções: árabes e indianos já cruzavam esse mar antes, como diz o tradutor Schoff. O pino no mar da Arábia é só para situar a rota."
+   "ressalva": "As datas de começo e de fim são as das fontes deste ponto, não as do uso das monções: árabes e indianos já cruzavam esse mar antes, como diz o tradutor Schoff. O ano de 116 a.C. é o da morte de Ptolomeu VIII Evérgeta II, em cujo reinado Estrabão põe a viagem de Eudoxo, e vem dos manuais: a tradução de Estrabão aberta só diz que o reinado começou em 170 a.C. O pino no mar da Arábia é só para situar a rota."
   },
   {
    "id": "alexandre-helenismo",
@@ -118,7 +118,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "Datas e números vêm da Wikipedia em inglês, lida com uma ferramenta que resume a página; os livros e documentos que ela cita não foram abertos."
+   "ressalva": "Datas e números vêm da Wikipedia em inglês, relida no texto da página; os livros e documentos que ela cita não foram abertos."
   },
   {
    "novo": true,
@@ -313,5 +313,16 @@
   "geo-indico-moncoes",
   "alexandre-helenismo",
   "manila"
+ ],
+ "pedidos": [
+  {
+   "tipo": "outro",
+   "texto": "O ponto alexandre-helenismo mudou de recorte: agora é o dos gregos na Índia (Alexandre no Indo, os gimnosofistas, Menandro e Milinda), com o pino em Taxila. A conexão c-v4-g09ea-terracota-alexandre, já em aprendiz/fonte, liga esse ponto ao exército de terracota pela ideia de escultores gregos na China; com o recorte novo, talvez caiba melhor no ponto alexandre (G16). As conexões de Ashoka e de Krishna com os gregos continuam no lugar.",
+   "ids": [
+    "alexandre-helenismo",
+    "alexandre",
+    "exercito-de-terracota"
+   ]
+  }
  ]
 }

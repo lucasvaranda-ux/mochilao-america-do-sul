@@ -1,0 +1,260 @@
+{
+ "v": 1,
+ "no": "oruro",
+ "lote": "g18ic",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Carnaval de Oruro",
+  "Diablada",
+  "El Tío",
+  "Tío Supay",
+  "Ekeko",
+  "Iqiqu",
+  "Alasita",
+  "Virgen de la Candelaria"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Diabos que dançam para a Virgem",
+     "texto": [
+      "Oruro fica a 3.700 metros de altitude, no oeste da Bolívia, e foi um grande centro de minas nos séculos 19 e 20. Todo ano, no carnaval, mais de 28 mil dançarinos e 10 mil músicos, em uns 50 grupos, percorrem quatro quilômetros por vinte horas seguidas. A dança principal é a Diablada, a dança dos diabos.",
+      "A pergunta é esta: por que os diabos dançam na festa da Virgem da Candelária? E o que eles têm a ver com o Tío, o diabo a quem os mineiros dão coca dentro da mina?"
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Quem protege quem trabalha e quem pede fartura?",
+      "linhas": [
+       {
+        "povo": "Os mineiros do altiplano boliviano: o Tío",
+        "no": "potosi",
+        "afirma": "f1",
+        "parecido": "Um senhor do mundo de baixo que protege quem o honra.",
+        "diferente": "Tem chifres de diabo e às vezes cobra vidas.",
+        "contato": "provado",
+        "conexao": "c-v4-g18ic-oruro-potosi"
+       },
+       {
+        "povo": "La Paz, na Alasita: o Ekeko",
+        "afirma": "f2",
+        "parecido": "Um deus a quem se pede fartura, com coisas pequenas.",
+        "diferente": "É um deus bom da fertilidade, e as miniaturas também são benzidas pela Igreja.",
+        "contato": "nao-se-sabe"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com duas linhas. Primeira, os mineiros do altiplano boliviano: o Tío é o senhor do mundo de baixo e o protetor da mina, recebe fumo, aguardente e folhas de coca, recompensa quem o honra e às vezes cobra vidas; contato provado entre as minas de Oruro e do Potosí. Segunda, La Paz, na Alasita: o Ekeko é o deus bom da fertilidade da cidade, e as miniaturas da boa sorte são consagradas por ritualistas andinos ou benzidas pela Igreja; contato com Oruro não se sabe."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Debaixo da terra, o Tío; na cidade, o Ekeko",
+     "texto": [
+      "Nas minas da Bolívia, sobretudo no Cerro Rico do Potosí, mas em todo o altiplano, o Tío é o senhor do mundo de baixo e o protetor da mina. Os mineiros põem estátuas dele, de chifres, na entrada das galerias. Deixam fumo, aguardente e folhas de coca, esperando que ele lhes poupe a vida. Ele recompensa quem o honra e castiga quem zomba dele.",
+      "Em La Paz, a festa da Alasita começa em 24 de janeiro. As pessoas compram miniaturas da boa sorte ligadas ao Ekeko, o deus bom da fertilidade da cidade, e as levam para consagrar com ritualistas andinos ou para benzer na Igreja católica."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Como os diabos entraram na festa",
+     "texto": [
+      "A origem da Diablada se conta de dois jeitos. Para o texto da UNESCO, Oruro era um lugar sagrado dos urus antes dos espanhóis. Quando a Espanha proibiu os ritos deles no século 17, eles continuaram por trás da liturgia cristã: a festa do Ito virou a da Candelária, e a dança ao deus uru Tiw virou a Diablada.",
+      "Outra versão diz que os indígenas foram admitidos no carnaval católico em 1781 e que, quando a Virgem da Candelária foi feita padroeira, em 1789, puseram o Supay na festa. A Igreja, que não o queria ali, o chamou de Lúcifer e o fez dançar num auto dos sete pecados capitais."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ee-diabo-oruro",
+      "c-v4-g18ic-oruro-potosi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Uma festa que pode mudar de dono",
+     "texto": [
+      "A objeção é de hoje. A UNESCO diz que o fim das minas e da agricultura, a seca do altiplano e a saída de gente para as cidades ameaçam a população de Oruro. Diz também que há exploração do carnaval por dinheiro, sem controle, e que a urbanização afasta as gerações."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Nas minas da Bolívia, sobretudo no Cerro Rico do Potosí, mas em todo o altiplano, o Tío é o senhor do mundo de baixo e o protetor da mina, um misto de demônio e de guardião. Os mineiros põem estátuas dele, de chifres, diante das galerias, fazem oferendas e o saúdam antes de entrar; deixam fumo, aguardente e folhas de coca, esperando que ele poupe a vida deles. Ele recompensa quem o honra e castiga quem zomba da sua figura, e às vezes cobra vidas, nos desabamentos.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, verbete El Tío, que resume livros e artigos como os de June Nash e de Claure Covarrubias e Montoya; nenhum deles foi aberto.",
+   "de_quem": "os mineiros da Bolívia, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Na Alasita de La Paz, que começa em 24 de janeiro e dura duas ou três semanas, as pessoas procuram miniaturas da boa sorte ligadas ao Ekeko, o deus bom da fertilidade da cidade, e as consagram com ritualistas andinos ou as levam para benzer na Igreja católica. As miniaturas ganham sentido novo porque quem as compra põe nelas a sua fé, para que os desejos se cumpram; elas também são trocadas para pagar dívidas de forma simbólica. A UNESCO inscreveu a Alasita em 2017.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os moradores de La Paz, na descrição da UNESCO (2017), feita a partir da candidatura da Bolívia",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Oruro, a 3.700 metros de altitude nas montanhas do oeste da Bolívia, foi um lugar cerimonial antes dos espanhóis e uma importante área de minas nos séculos 19 e 20; os espanhóis a refundaram em 1606. O carnaval dura dez dias. No desfile principal, a entrada, mais de 28 mil dançarinos e 10 mil músicos, em uns 50 grupos, percorrem quatro quilômetros e repetem o caminho por vinte horas sem parar. A UNESCO o proclamou em 2001 e o inscreveu na lista em 2008.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "disputa",
+   "texto": "A origem da Diablada de Oruro se conta de jeitos diferentes.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O lado da UNESCO foi lido na página dela; o outro lado vem da Wikipedia em inglês, que cita um livro de Francine Birbragher-Rozencwaig (2022), não aberto.",
+   "de_quem": "a UNESCO e outra versão, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Oruro continuou sendo um lugar sagrado dos urus, que viajavam de longe para os seus ritos, sobretudo a festa do Ito. Os espanhóis proibiram essas cerimônias no século 17, mas elas continuaram por trás da liturgia cristã: os deuses andinos se esconderam atrás dos ícones cristãos, a festa do Ito virou a da Candelária, em 2 de fevereiro, e a llama llama, ou diablada, em honra do deus uru Tiw, virou a dança principal do carnaval.",
+     "de_quem": "a UNESCO, a partir da candidatura da Bolívia",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Os indígenas admitidos no carnaval católico em 1781 reagiram à escolha da Virgem da Candelária como padroeira do carnaval, em 1789, e, temendo o ciúme do Tío, puseram o Supay na festa; a Igreja, que não o queria, o chamou de Lúcifer e o fez dançar num auto dos sete pecados capitais.",
+     "de_quem": "Francine Birbragher-Rozencwaig (2022), segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "A UNESCO diz que o declínio das minas e da agricultura tradicionais e a desertificação do altiplano ameaçam a população de Oruro e levam a uma grande emigração; a urbanização trouxe aculturação e distância entre as gerações; e há exploração financeira sem controle do carnaval.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-oruro-c1",
+   "tipo": "pergunta",
+   "frente": "O que os mineiros da Bolívia deixam para o Tío na entrada da galeria?",
+   "verso": "Fumo, aguardente e folhas de coca, para que ele poupe a vida deles."
+  },
+  {
+   "id": "v-oruro-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo a UNESCO, em que festa cristã se transformou a antiga festa do Ito, em Oruro?",
+   "verso": "Na Candelária, em 2 de fevereiro."
+  },
+  {
+   "id": "v-oruro-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ic-oruro-potosi"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "UNESCO, Patrimônio Cultural Imaterial: Carnival of Oruro",
+    "url": "https://ich.unesco.org/en/RL/carnival-of-oruro-00003",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O carnaval descrito pela candidatura da Bolívia, com fotos das máscaras."
+  },
+  {
+   "site": {
+    "titulo": "UNESCO, Patrimônio Cultural Imaterial: Ritual journeys in La Paz during Alasita",
+    "url": "https://ich.unesco.org/en/RL/ritual-journeys-in-la-paz-during-alasita-01182",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A Alasita e as miniaturas do Ekeko."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um mineiro de Oruro nem por um dançarino da Diablada."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial: Carnival of Oruro (Bolívia; proclamado em 2001, inscrito em 2008)",
+   "tipo": "secundaria",
+   "url": "https://ich.unesco.org/en/RL/carnival-of-oruro-00003",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial: Ritual journeys in La Paz during Alasita (Bolívia, inscrito em 2017)",
+   "tipo": "secundaria",
+   "url": "https://ich.unesco.org/en/RL/ritual-journeys-in-la-paz-during-alasita-01182",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete El Tío",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/El_T%C3%ADo",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G18 (faixa I). O Ekeko é de La Paz, não de Oruro: entra como a outra linha andina do pedido de fartura. A ligação com a Diablada já existe (c-v4-g18ee-diabo-oruro). O livro de June Nash (1979) e o de Taussig (1980) estão no Internet Archive só para empréstimo; o artigo de Bonilla (2006, BioOne) não abriu."
+}

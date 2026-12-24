@@ -1,0 +1,266 @@
+{
+ "v": 1,
+ "no": "casa-minas-sao-luis",
+ "lote": "g18ic",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Casa Grande das Minas",
+  "Casa das Minas Jeje",
+  "Querebentã de Zomadônu",
+  "Querebentan de Zomadonu",
+  "Querebetan"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Reis que viraram voduns, do outro lado do mar",
+     "texto": [
+      "Na rua de São Pantaleão, no centro de São Luís do Maranhão, fica a Casa Grande das Minas, ou Casa das Minas Jeje. O nome africano dela é Querebentã de Zomadônu, a casa de Zomadônu. Foi criada por africanos vindos do antigo Daomé, que hoje é o Benim.",
+      "Nos anos 1940, o pesquisador Octávio da Costa Eduardo notou que muitos voduns cultuados ali tinham nomes parecidos, ou iguais, aos de reis do Daomé. A pergunta é esta: como a família real de um reino africano foi parar nos altares de uma casa do Maranhão? E o que a própria casa diz disso?"
+     ],
+     "afirma": [
+      "f5",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Como os voduns do Daomé chegaram a São Luís?",
+      "linhas": [
+       {
+        "povo": "A Casa das Minas, na voz de Mãe Andresa (registrada em 1947)",
+        "no": "casa-minas-sao-luis",
+        "afirma": "f1",
+        "parecido": "Os fundadores vieram da África, eram jeje e trouxeram os seus voduns.",
+        "diferente": "A casa não fala de rainha nem de reis.",
+        "contato": "provado",
+        "conexao": "c-v4-g11ia-vodum-casa-minas"
+       },
+       {
+        "povo": "Abomé, na voz do sacerdote de Zomadônu (segundo Verger, 1953)",
+        "no": "daome",
+        "afirma": "f2",
+        "parecido": "Os nomes ditados em São Luís são de voduns da família real.",
+        "diferente": "Em São Luís, ninguém sabia que eram reis.",
+        "contato": "provado",
+        "conexao": "c-v4-g11ic-daome-casa-minas"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com duas linhas. Primeira linha, a Casa das Minas, na voz de Mãe Andresa, registrada por Nunes Pereira em 1947: quem assentou a casa foi gente vinda da África, mina-jeje, que trouxe o altar dos seus voduns; contato provado. Segunda linha, Abomé, na voz de Mivede, sacerdote de Zomadônu, segundo Pierre Verger: os nomes que Mãe Andresa ditou são de voduns da família real do Daomé; contato provado."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A voz de dentro: nós é que estamos zelando",
+     "texto": [
+      "Mãe Andresa Maria chefiou a Casa de 1914 a 1954. Ela contou ao etnógrafo Nunes Pereira que quem assentou a casa foi gente trazida por contrabando, vinda direto da África. A madrinha dele, Almerinda, também da casa, dizia que eram mina-jeje e que trouxeram consigo o pegi, o altar das divindades. A dona da Casa repetia: nós é que estamos zelando."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A voz de lá: o sacerdote de Abomé",
+     "texto": [
+      "Mãe Andresa também deu a Pierre Verger a lista dos voduns da casa. Em 1953, Verger publicou essa lista ao lado das equivalências feitas em Abomé por Mivede, sacerdote de Zomadônu, que tinha autoridade sobre todos os sacerdotes do lugar. Para Mivede, aqueles nomes eram de voduns da família real do Daomé."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O que os nomes mostram",
+     "texto": [
+      "O contato é provado: os fundadores eram africanos do Daomé, trazidos pelo tráfico. Costa Eduardo escreveu em 1948 que um dos voduns se chama Agongono, quase o nome do rei Agongolo, que governou o Daomé a partir de 1789. Nenhum vodum da lista é de um rei posterior a ele.",
+      "O grande rei Ghezo, que reinou de 1818 a 1858, era um nome desconhecido na casa. Para Eduardo, isso sugere que a maior parte dos daomeanos chegou ao Maranhão antes de 1818. E ele notou outra coisa: o grupo não sabia que os seus voduns tinham nomes de reis."
+     ],
+     "afirma": [
+      "f3",
+      "f5",
+      "f1"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g11ia-vodum-casa-minas",
+      "c-v4-g11ic-daome-casa-minas",
+      "c-v4-g18ic-casa-minas-portos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A rainha que talvez não veio",
+     "texto": [
+      "Em 1953, Pierre Verger propôs que a casa foi fundada por Nã Agontimé, rainha do Daomé e mãe do rei Ghezo, vendida como escrava no reinado de Adandozan. A história ficou famosa e, em 1970, virou um romance nos Estados Unidos.",
+      "A antropóloga Maria Laura Cavalcanti chama essa ideia de hipótese especulativa, uma saga. Pesquisas mais novas sobre o tráfico permitem relativizá-la. E, segundo Sérgio Ferretti, as filhas da casa não conheciam o nome de Nã Agontimé e quase nada diziam de Maria Jesuína, a fundadora que os membros da casa nomearam nos anos 1970."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Uma casa que guarda",
+     "texto": [
+      "Desde Mãe Andresa, a iniciação que completaria as novas vodunsis não foi feita. Em 2015 morreu a última chefe, Dona Deni Prata Jardim. Em 2019, os ritos aos voduns tinham cessado na casa, que segue aberta à visitação, com a festa do Divino e as festas juninas. O culto aos voduns continua em outros terreiros de tambor de mina."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Mãe Andresa Maria, que chefiou a Casa das Minas de 1914 a 1954, disse ao etnógrafo Nunes Pereira que quem assentou a casa foi gente trazida por contrabando. Segundo Almerinda, madrinha dele e também da casa, eram gente vinda direto da África, mina-jeje, que trouxe consigo o pegi das divindades. A dona da Casa sempre dizia: nós é que estamos zelando.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O livro de Nunes Pereira (1947) não foi aberto: as palavras vêm da citação de Maria Laura Cavalcanti (2019). Os anos em que Mãe Andresa chefiou a casa são de Sérgio Ferretti (1985), citado pela mesma autora.",
+   "de_quem": "Mãe Andresa Maria e Almerinda, vodunsis da Casa das Minas, no relato de Nunes Pereira (1947), citado por Maria Laura Cavalcanti (2019)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Pierre Verger publicou em 1953 a lista dos nomes de voduns que Mãe Andresa lhe deu e as equivalências feitas por Mivede, sacerdote de Zomadônu em Abomé, que tinha autoridade sobre todos os sacerdotes do lugar. Para ele, eram voduns da família real do Daomé.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O artigo de Verger (1953) não foi aberto: vem do resumo de Cavalcanti (2019). Não se sabe por este texto quantos nomes eram nem quais o sacerdote reconheceu.",
+   "de_quem": "Mivede, sacerdote de Zomadônu em Abomé, segundo Pierre Verger (1953), citado por Maria Laura Cavalcanti (2019)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Octávio da Costa Eduardo escreveu em 1948 que os nomes das divindades da casa são muito parecidos, quando não idênticos, aos dos reis do Daomé. Um deles, Agongono, é o nome um pouco mudado do rei Agongolo, que governou a partir de 1789. Nenhum vodum da lista é de rei posterior a ele, e o nome do rei Ghezo, que reinou de 1818 a 1858, era desconhecido do grupo; para Eduardo, a maior parte dos daomeanos deve ter chegado antes de 1818. Ele notou também que o grupo não sabia que os voduns tinham nomes de reis.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O livro de Costa Eduardo (1948) não foi aberto: as frases vêm das citações de Cavalcanti (2019). As fontes que Eduardo usa dão fins diferentes para o reinado de Agongolo, 1797 ou 1818.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "disputa",
+   "texto": "A fundação da casa por uma rainha do Daomé é hipótese, e quem estuda a casa conta isso de jeitos diferentes.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Pierre Verger e os estudiosos que vieram depois dele, segundo Maria Laura Cavalcanti (2019)",
+   "lados": [
+    {
+     "texto": "Em 1953, Pierre Verger propôs que a Casa das Minas foi fundada por Nã Agontimé, rainha do Daomé e mãe do rei Ghezo, vendida como escrava ao tráfico pelo rei Adandozan, que reinou de 1797 a 1818, junto com parte da família real de Abomé. Em 1970, a romancista norte-americana Judith Gleason fez dessa história o romance Agõtime: her legend.",
+     "de_quem": "Pierre Verger (1953), segundo Cavalcanti (2019)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Cavalcanti chama a ideia de hipótese especulativa, uma saga, e diz que as pesquisas mais novas sobre o tráfico permitem relativizá-la. Segundo Sérgio Ferretti (1985), as filhas da casa não conheciam o nome de Nã Agontimé e quase nada diziam de Maria Jesuína, a fundadora que os membros da casa nomearam nos anos 1970.",
+     "de_quem": "Maria Laura Cavalcanti (2019) e Sérgio Ferretti (1985)",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "A Casa Grande das Minas, ou Casa das Minas Jeje, cujo nome africano é Querebentã de Zomadônu, fica na rua de São Pantaleão, no centro histórico de São Luís, e foi criada por africanos do antigo Daomé. Está entre os terreiros tombados pelo Iphan desde 2005. Desde Mãe Andresa, o rito que completaria a iniciação de novas vodunsis não foi feito. A última chefe, Dona Deni Prata Jardim, morreu em 8 de fevereiro de 2015, aos 89 anos. A casa segue aberta à visitação, com a festa do Divino Espírito Santo e as festas juninas, mas os ritos aos voduns cessaram; o culto aos voduns se mantém em outros terreiros de tambor de mina.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-casa-minas-sao-luis-c1",
+   "tipo": "pergunta",
+   "frente": "Qual é o nome africano da Casa das Minas de São Luís?",
+   "verso": "Querebentã de Zomadônu, a casa de Zomadônu."
+  },
+  {
+   "id": "v-casa-minas-sao-luis-c2",
+   "tipo": "pergunta",
+   "frente": "Que rainha do Daomé Pierre Verger achou que tinha fundado a Casa das Minas?",
+   "verso": "Nã Agontimé, mãe do rei Ghezo. É uma hipótese, e hoje se discute."
+  },
+  {
+   "id": "v-casa-minas-sao-luis-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ic-casa-minas-portos"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Maria Laura Cavalcanti, A Casa das Minas de São Luís do Maranhão e a saga de Nã Agontimé (2019), na SciELO",
+    "url": "https://www.scielo.br/j/sant/a/6k43brLBj9VmSx5Qypqjt6n/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A história da casa e de quem a contou, de Nunes Pereira a Ferretti, com a hipótese de Verger discutida."
+  },
+  {
+   "livro": "l-v4-casa-minas-sao-luis-tambores",
+   "por_que": "O romance que abre com os tambores da Casa das Minas ressoando nas ruas de São Luís."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém de terreiro de tambor de mina."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Maria Laura Viveiros de Castro Cavalcanti, A Casa das Minas de São Luís do Maranhão e a saga de Nã Agontimé, Sociologia & Antropologia 9 (2), 2019, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/sant/a/6k43brLBj9VmSx5Qypqjt6n/?lang=pt",
+   "autor": "Maria Laura Viveiros de Castro Cavalcanti",
+   "ano": 2019,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G18 (faixa I). As outras ligações da casa ao Daomé e aos voduns já existem (g11ia, g11ic, g13ic) e são citadas no bloco fios."
+}
