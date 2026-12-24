@@ -1,0 +1,327 @@
+{
+ "v": 1,
+ "no": "legenda-aurea",
+ "lote": "g05ia",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Golden Legend",
+  "Legenda Sanctorum",
+  "Lombardica historia",
+  "Legenda Dourada",
+  "Jacopo de Varazze",
+  "Jacobus de Voragine",
+  "Jacques de Voragine",
+  "Dragão de Silene"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A Legenda Áurea é um livro de vidas de santos, posto na ordem do ano da Igreja pelo frade dominicano Jacopo de Varazze, que depois foi arcebispo de Gênova. Foi um dos livros mais populares do fim da Idade Média. É nele que São Jorge, cavaleiro da Capadócia, mata o dragão de Silene e salva a filha do rei."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A lei do sorteio",
+     "texto": [
+      "Perto de Silene, uma cidade da Líbia, há um lago grande como um mar. Nele vive um dragão que envenena a região com o hálito. Para que ele não ataque, o povo lhe dá duas ovelhas por dia. Quando as ovelhas faltam, dá um homem e uma ovelha. Depois a cidade faz uma lei: os moços e as crianças serão entregues por sorteio, ricos ou pobres, conforme a sorte cair."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A filha do rei",
+     "texto": [
+      "Um dia a sorte cai na filha do rei. Ele oferece ao povo o seu ouro e a sua prata para salvá-la. O povo responde que a lei é dele, que os filhos dos outros já morreram, e ameaça queimá-lo com a casa. O rei chora, pede oito dias e os ganha. Passado o prazo, veste a filha como se ela fosse casar, dá a bênção a ela e a leva até o lugar do dragão."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O cinto da princesa",
+     "texto": [
+      "Jorge passa a cavalo e pergunta por que a moça chora. Ela pede que ele fuja, para não morrer também. Ele promete ajudá-la em nome de Jesus Cristo. O dragão aparece correndo. Jorge faz o sinal da cruz, avança, fere o bicho com a lança e o joga no chão. Depois pede à moça o cinto e manda amarrá-lo no pescoço do dragão. Manso, o dragão passa a segui-la."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Quinze mil batismos",
+     "texto": [
+      "A moça entra na cidade puxando o dragão, e o povo foge para os montes. Jorge diz: creiam em Deus, sejam batizados, e eu mato o dragão. O rei e o povo se batizam, Jorge corta a cabeça do bicho, e quatro carros de bois o arrastam para fora. Quinze mil homens são batizados, sem contar mulheres e crianças. Na igreja que o rei manda fazer brota uma fonte que cura os doentes. Jorge recusa o dinheiro do rei e manda dá-lo aos pobres."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O fogo do céu",
+     "texto": [
+      "No tempo dos imperadores Diocleciano e Maximiano, muitos cristãos renegam a fé por medo. Jorge deixa as roupas de cavaleiro, dá aos pobres o que tem e grita que os deuses dos que adoram ídolos são demônios. O governador Daciano o manda torturar. O veneno não lhe faz mal, a roda de espadas se quebra, o chumbo derretido parece um banho. Quando todos esperam que ele sacrifique aos ídolos, Jorge reza, e um fogo do céu queima o templo. Ele é degolado. Na volta para casa, outro fogo do céu queima Daciano."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "A lei do sorteio"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "A filha do rei"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O cinto da princesa",
+        "img": "i-v4-legenda-aurea-gravura"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Quinze mil batismos"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O fogo do céu"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem da Legenda Áurea: o sorteio de Silene, a filha do rei levada ao lago, Jorge que fere o dragão e o amarra com o cinto da moça, o batismo da cidade e o martírio de Jorge sob o governador Daciano. O terceiro quadro traz uma gravura alemã do século 15 com a cena do dragão."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "De Gênova para as prensas",
+     "texto": [
+      "Jacopo chamou o livro de Legenda Sanctorum, as leituras dos santos. O povo do tempo achou que ele valia o seu peso em ouro, e o nome que ficou foi Legenda Áurea. São 177 capítulos (há quem conte 182), divididos em cinco partes, do Advento ao Advento.",
+      "A primeira edição impressa saiu em latim, em Basileia, em 1470. Em 1500 já havia 74 edições latinas, fora as traduções: três inglesas, cinco francesas, oito italianas, catorze em baixo-alemão e três em tcheco. Muitas acrescentavam santos mais novos."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-legenda-aurea-gravura"
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O Jorge inglês de Caxton",
+     "texto": [
+      "Em inglês, William Caxton imprimiu o livro em Westminster, em 1483, a partir de uma versão feita por volta de 1450. Na edição dele, o capítulo de São Jorge não termina na morte do santo. Conta ainda que, no cerco de Jerusalém, os cruzados viram Jorge subir os muros na frente deles, com armas brancas e uma cruz vermelha.",
+      "E fecha falando da Inglaterra: São Jorge é o padroeiro deste reino e o grito dos homens de guerra, e em honra dele foi fundada a Ordem da Jarreteira."
+     ],
+     "afirma": [
+      "f1",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "História ou devoção?",
+     "texto": [
+      "Luis Vives e Melchior Cano, entre outros, atacaram a Legenda Áurea com dureza. Os bolandistas, que publicaram as Acta Sanctorum, as atas dos santos, e muitos estudiosos de vidas de santos depois deles, a elogiaram.",
+      "Em 1910, a Enciclopédia Católica resumiu as duas posições assim: como livro de história, ele não tem crítica e vale pouco; como livro de devoção, escrito para gente simples, é um sucesso completo."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06ec-sao-jorge-legenda-aurea",
+      "c-v4-g05ia-legenda-barlaam"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Jacopo de Varazze nasceu em Varazze, perto de Gênova, por volta de 1230, e entrou na Ordem de São Domingos em 1244. Foi pregador famoso na Lombardia e arcebispo de Gênova de 1292 até morrer, por volta de 1298. Escreveu uma coleção de vidas lendárias de santos que chamou de Legenda Sanctorum, mas que ficou conhecida como Legenda Áurea porque o povo daquele tempo a achava valer o seu peso em ouro. A obra teve imensa popularidade e grande influência na prosa e na poesia de muitos povos. A obra tem 177 capítulos (outros contam 182), em cinco partes que seguem o ano da Igreja, do Advento ao Advento. A primeira edição impressa, em latim, saiu em Basileia em 1470, e em 1500 já havia 74 edições latinas, sem contar três traduções inglesas, cinco francesas, oito italianas, catorze em baixo-alemão e três em tcheco. Muitas edições acrescentaram santos mais novos. A primeira edição inglesa foi impressa por William Caxton em 1483, a partir de uma versão de por volta de 1450.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Na Legenda Áurea, Jorge é um cavaleiro nascido na Capadócia. Perto de Silene, cidade da Líbia, há um lago grande como um mar, onde vive um dragão que envenena a região com o hálito. O povo lhe dá duas ovelhas por dia e, quando elas faltam, um homem e uma ovelha. Depois se faz a lei de entregar os moços e as crianças da cidade por sorteio, ricos ou pobres. A sorte cai na filha do rei. O rei oferece ouro e prata e tudo o que tem; o povo lembra que a lei é dele e ameaça queimá-lo com a casa. Ele chora, pede oito dias de prazo e, passado o prazo, veste a filha como noiva, a abençoa e a leva ao lugar do dragão.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Jacopo de Varazze, Legenda Áurea, vida de São Jorge, na tradução inglesa de William Caxton (1483), edição de F. S. Ellis (1900)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Jorge passa a cavalo, pergunta à moça por que chora e promete ajudá-la em nome de Jesus Cristo, embora ela peça que ele fuja. O dragão aparece; Jorge faz o sinal da cruz, avança, fere o dragão com a lança e o joga no chão. Pede à moça o cinto, manda amarrá-lo no pescoço do bicho, e o dragão a segue manso até a cidade. O povo foge para os montes. Jorge promete matar o dragão se todos crerem e se batizarem; o rei e o povo se batizam, Jorge corta a cabeça do dragão, e quatro carros de bois o arrastam para fora da cidade. Quinze mil homens são batizados, sem contar mulheres e crianças, e o rei faz uma igreja de Nossa Senhora e de São Jorge, onde brota uma fonte de água viva que cura os doentes. Jorge recusa o dinheiro do rei e manda dá-lo aos pobres.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Jacopo de Varazze, Legenda Áurea, vida de São Jorge, na tradução inglesa de William Caxton (1483), edição de F. S. Ellis (1900)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No tempo de Diocleciano e Maximiano, a perseguição aos cristãos é tão grande que alguns renegam a fé e sacrificam aos ídolos. Jorge deixa as roupas de cavaleiro, vende o que tem, dá aos pobres e grita no meio dos que adoram os ídolos que os deuses deles são demônios. O governador Daciano o manda torturar. Um feiticeiro lhe dá veneno duas vezes, sem efeito, e pede para ser cristão. Uma roda cheia de espadas se quebra, e o caldeirão de chumbo derretido parece um banho. Quando todos esperam que Jorge sacrifique aos ídolos, ele reza, e um fogo do céu queima o templo, os ídolos e os sacerdotes. Jorge é degolado, por volta do ano 287, diz o livro, e na volta para casa um fogo do céu queima Daciano e os criados.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Jacopo de Varazze, Legenda Áurea, vida de São Jorge, na tradução inglesa de William Caxton (1483), edição de F. S. Ellis (1900)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Na tradução de Caxton, o capítulo de São Jorge continua depois do martírio. Conta que, quando os cristãos cercavam Jerusalém e não ousavam subir os muros, viram São Jorge, com armas brancas e uma cruz vermelha, subir na frente deles, e assim a cidade foi tomada. E termina dizendo que São Jorge é o padroeiro do reino da Inglaterra e o grito dos homens de guerra, e que em honra dele foi fundada a nobre Ordem da Jarreteira.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Discute-se o valor da Legenda Áurea: como história ou como livro de devoção.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Luis Vives, Melchior Cano, os bolandistas e a Enciclopédia Católica de 1910",
+   "lados": [
+    {
+     "texto": "Luis Vives, em De causis corruptarum artium, e Melchior Cano, em De locis theologicis, entre outros, denunciaram o livro com dureza. A Enciclopédia Católica concorda que, julgado como história, ele não tem crítica e quase não tem valor.",
+     "de_quem": "Luis Vives e Melchior Cano, segundo Michael Ott na Catholic Encyclopedia (1910)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Os bolandistas, nas Acta Sanctorum, e muitos estudiosos de vidas de santos depois deles elogiaram o livro. Para a Enciclopédia Católica, Jacopo não queria escrever biografias seguras, e sim livros de devoção para gente simples, e nisso o livro é um sucesso completo.",
+     "de_quem": "os bolandistas e Michael Ott, na Catholic Encyclopedia (1910)",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-legenda-aurea-c1",
+   "tipo": "pergunta",
+   "frente": "Por que o livro de Jacopo de Varazze ficou conhecido como Legenda Áurea?",
+   "verso": "Porque o povo do tempo achava que ele valia o seu peso em ouro. O autor o tinha chamado de Legenda Sanctorum."
+  },
+  {
+   "id": "v-legenda-aurea-c2",
+   "tipo": "pergunta",
+   "frente": "Na Legenda Áurea, com o que Jorge doma o dragão de Silene?",
+   "verso": "Fere o dragão com a lança e manda a princesa amarrar o cinto dela no pescoço do bicho. Manso, o dragão a segue até a cidade.",
+   "img": "i-v4-legenda-aurea-gravura"
+  },
+  {
+   "id": "v-legenda-aurea-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g05ia-legenda-barlaam"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "A vida de São Jorge na tradução de Caxton, edição de 1900, no Internet Archive",
+    "url": "https://archive.org/details/thegoldenlegendv3stgeorge",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo inteiro, do dragão de Silene à Ordem da Jarreteira, em inglês antigo e fácil de seguir."
+  },
+  {
+   "site": {
+    "titulo": "Barlaão e Josafá na Legenda Áurea de Caxton, volume 7, no Internet Archive",
+    "url": "https://archive.org/details/TheGoldenLegendV7",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A vida de santo que conta, sem dizer, a história do Buda: o príncipe guardado da velhice, da doença e da morte."
+  }
+ ],
+ "perguntas": [
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso da literatura latina medieval."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Jacopo de Varazze, The Golden Legend, na tradução inglesa de William Caxton (1483), edição de F. S. Ellis (Londres, Dent, 1900), volume 3, vida de São Jorge, páginas 125 a 134, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/thegoldenlegendv3stgeorge",
+   "autor": "Jacopo de Varazze",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Michael Ott, Jacopo de Voragine, na Catholic Encyclopedia, volume 8 (Nova York, Robert Appleton, 1910), páginas 262 e 263, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/catholicencyclop08herbuoft",
+   "autor": "Michael Ott",
+   "ano": 1910,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G5. O verbete do São Jorge (g06ec) já conta o dragão em resumo; aqui ele vem em cinco cenas, junto com o livro. A gravura é do Art Institute of Chicago, baixada na largura máxima que o servidor oferece (843 px)."
+}
