@@ -1,0 +1,69 @@
+{
+ "v": 1,
+ "no": "verger",
+ "lote": "g11ib",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": ["Pierre Fatumbi Verger", "Fatumbi", "Pierre Édouard Léopold Verger"],
+ "secoes": [
+  {"id": "em-uma-frase", "titulo": "Em uma frase", "blocos": [
+   {"t": "texto", "id": "b1", "texto": [
+    "Pierre Verger foi um fotógrafo francês que se fixou em Salvador e passou a vida indo e voltando entre a Bahia e o golfo do Benim. Foi iniciado no Ifá, com o nome Fatumbi, e estudou o tráfico de escravos entre as duas margens do Atlântico."
+   ], "afirma": ["f1", "f2"]}
+  ]},
+  {"id": "cinco-datas", "titulo": "A vida em cinco datas", "blocos": [
+   {"t": "texto", "id": "b2", "texto": [
+    "1902: nasce em Paris, em 4 de novembro.",
+    "1932: aos trinta anos, começa a fotografar e a viajar com uma câmera Rolleiflex. 1946: depois de passar pelo Rio de Janeiro, se fixa em Salvador.",
+    "1966: defende na Sorbonne a tese sobre o tráfico entre o golfo do Benim e a Bahia, publicada na França em 1968. 1996: morre em Salvador, em 11 de fevereiro."
+   ], "afirma": ["f3", "f1", "f2"]}
+  ]},
+  {"id": "o-que-fez", "titulo": "O que fez ou pensou", "blocos": [
+   {"t": "texto", "id": "b3", "titulo": "Fotógrafo, babalaô e historiador", "texto": [
+    "Em 1948, Verger foi ao Daomé, então colônia francesa, com o apoio do Instituto Francês da África Negra. Lá comparou os cultos de orixá das duas margens do Atlântico e conheceu os agudás, os que, depois do cativeiro no Brasil, voltaram para as terras iorubás. Segundo ele, os agudás se viam como diferentes e superiores aos africanos da terra, e isso despertava hostilidade.",
+    "Foi iniciado no Ifá na vila iorubá de Ketu, no Benim de hoje, e recebeu o nome Fatumbi. Entre 1949 e 1960, fez treze travessias entre o Rio de Janeiro e Dacar, em alguns anos cruzando o Atlântico duas vezes. Da pesquisa saiu a tese da Sorbonne, Fluxo e refluxo."
+   ], "afirma": ["f4", "f2"]},
+   {"t": "livro", "livro": "l-v4-verger-fluxo-refluxo"},
+   {"t": "texto", "id": "b4", "titulo": "Dois olhares", "texto": [
+    "Para Maurício Barros de Castro e Myrian Sepúlveda dos Santos, as fotos que Verger fez no Rio, como as da festa de São Jorge, também mostram a presença africana na cidade. Uma reportagem de 2013 sobre uma exposição apagou essa presença, ao chamar as pessoas das fotos de tipos urbanos."
+   ], "afirma": ["f6"]}
+  ]},
+  {"id": "com-quem", "titulo": "Com quem conversou", "blocos": [
+   {"t": "texto", "id": "b5", "titulo": "Mãe Senhora e Oió", "texto": [
+    "Em 1948, Verger conheceu Maria Bibiana do Espírito Santo, Mãe Senhora, a ialorixá do Ilê Axé Opô Afonjá, em Salvador. Esse encontro, dizem Castro e Santos, foi determinante na vida dele.",
+    "Em 1952, segundo um artigo sobre a Bahia e a África, Verger teria sido o portador do título de Iyá Nassô, dado pelo Alafin, o rei de Oió."
+   ], "afirma": ["f1", "f5"], "margem": {"fios": ["c-v4-g11ib-candomble-verger"]}},
+   {"t": "texto", "id": "b6", "titulo": "Na universidade e no museu", "texto": [
+    "Em Salvador, Verger foi professor da Universidade Federal da Bahia a partir de 1973 e ajudou a criar o Museu Afro-Brasileiro. Criou também uma fundação com o nome dele, que guarda o seu trabalho."
+   ], "afirma": ["f3"]},
+   {"t": "fios", "conexoes": ["c-v4-g11ib-verger-retornados", "c-v4-g11ib-verger-egungun"]}
+  ]}
+ ],
+ "afirmacoes": [
+  {"id": "f1", "tipo": "fato", "texto": "Verger começou a fotografar aos trinta anos, em 1932, quando passou a viajar com uma Rolleiflex. Depois de passar pelo Rio de Janeiro, fixou residência em Salvador em 1946. Em 1948 conheceu Maria Bibiana do Espírito Santo, Mãe Senhora, ialorixá do Ilê Axé Opô Afonjá, encontro que foi determinante na vida dele.", "fonte": "s1", "certeza": "alta", "ressalva": "", "conferido_em": "2026-12-24"},
+  {"id": "f2", "tipo": "fato", "texto": "Verger foi iniciado no Ifá na vila iorubá de Ketu, no território do Benim de hoje, onde recebeu o nome Fatumbi. Entre 1949 e 1960, fez treze travessias entre o Rio de Janeiro e Dacar, em alguns anos cruzando o Atlântico duas vezes. Defendeu a tese na Sorbonne em 1966, e ela foi publicada na França em 1968, sobre o tráfico entre o golfo do Benim e a Bahia.", "fonte": "s1", "certeza": "alta", "ressalva": "", "conferido_em": "2026-12-24"},
+  {"id": "f3", "tipo": "fato", "texto": "Pierre Verger nasceu em Paris em 4 de novembro de 1902 e morreu em Salvador em 11 de fevereiro de 1996. Foi professor da Universidade Federal da Bahia a partir de 1973, foi responsável pela criação do Museu Afro-Brasileiro, em Salvador, e criou a Fundação Pierre Verger para continuar o seu trabalho.", "fonte": "s2", "certeza": "media", "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita não foram abertas, e o site da Fundação Pierre Verger não abriu nesta sessão.", "conferido_em": "2026-12-24"},
+  {"id": "f4", "tipo": "fato", "texto": "Em 1948 Verger foi ao Daomé, então colônia francesa, com o apoio do Institut Français d'Afrique Noire, e fez estudos comparados dos cultos de orixá nas duas costas do Atlântico. Lá conheceu os agudás, os que, depois do cativeiro no Brasil, foram para as terras iorubás; segundo Verger, eles provocavam sentimentos hostis na população local, porque se viam como diferentes e superiores aos africanos.", "fonte": "s3", "certeza": "alta", "ressalva": "", "conferido_em": "2026-12-24"},
+  {"id": "f5", "tipo": "fato", "texto": "Em 1952, Verger teria sido o portador do título de Iyá Nassô, outorgado pelo Alafin de Oió.", "fonte": "s3", "certeza": "media", "ressalva": "O próprio artigo diz que ele seria o portador, sem dar a fonte; a quem o título foi dado na Bahia não foi conferido nesta pesquisa.", "conferido_em": "2026-12-24"},
+  {"id": "f6", "tipo": "leitura", "texto": "As fotos que Verger fez no Rio de Janeiro, como as da festa de São Jorge, também registram a presença afrodescendente e africana; uma reportagem de 2013 sobre uma exposição tornou essa negritude invisível ao chamar as pessoas de tipos urbanos.", "fonte": "s1", "certeza": "alta", "ressalva": "", "de_quem": "Maurício Barros de Castro e Myrian Sepúlveda dos Santos, Caderno CRH (2016)", "conferido_em": "2026-12-24"}
+ ],
+ "cartoes": [
+  {"id": "v-verger-c1", "tipo": "pergunta", "frente": "Que nome Verger recebeu ao ser iniciado no Ifá, e onde?", "verso": "Fatumbi, na vila iorubá de Ketu, no Benim de hoje."},
+  {"id": "v-verger-c2", "tipo": "pergunta", "frente": "Quantas travessias Verger fez entre o Rio e Dacar, de 1949 a 1960?", "verso": "Treze, em alguns anos cruzando o Atlântico duas vezes."},
+  {"id": "v-verger-c3", "tipo": "conexao", "conexao": "c-v4-g11ib-verger-retornados"}
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {"filme": "f-v4-verger-mensageiro", "por_que": "O documentário sobre a vida de Verger entre a Bahia e a África, narrado por Gilberto Gil."},
+  {"livro": "l-v4-verger-fluxo-refluxo", "por_que": "A tese de Verger, sobre o tráfico e as voltas entre o golfo do Benim e a Bahia."},
+  {"site": {"titulo": "Maurício Barros de Castro e Myrian Sepúlveda dos Santos, Um Verger, dois olhares, Caderno CRH (2016), na SciELO", "url": "https://www.scielo.br/j/ccrh/a/yFTCfjCQzTQrBYkBhgnnwVG/", "visto_em": "2026-12-24"}, "por_que": "Um artigo sobre a vida de Verger e sobre como as fotos dele do Rio foram lidas."}
+ ],
+ "perguntas": ["quem-sou-eu", "como-viver-junto"],
+ "revisao_externa": {"pendente": true, "texto": "Ainda não lida por alguém de terreiro nem por quem estuda a obra de Verger."},
+ "fontes": [
+  {"id": "s1", "titulo": "Maurício Barros de Castro e Myrian Sepúlveda dos Santos, Um Verger, dois olhares: a construção da africanidade brasileira por um estrangeiro, Caderno CRH 29 (76), 2016, na SciELO", "tipo": "secundaria", "url": "https://www.scielo.br/j/ccrh/a/yFTCfjCQzTQrBYkBhgnnwVG/", "autor": "Maurício Barros de Castro e Myrian Sepúlveda dos Santos", "ano": 2016, "visto_em": "2026-12-24"},
+  {"id": "s2", "titulo": "Wikipedia em inglês, verbete Pierre Verger", "tipo": "secundaria", "url": "https://en.wikipedia.org/wiki/Pierre_Verger", "visto_em": "2026-12-24"},
+  {"id": "s3", "titulo": "André Luis Nascimento dos Santos, Marcos Fábio Rezende Correia e Paulo Victor de Oliveira, A Bahia e os seus fluxos e refluxos rumo à mítica Mama África: um possível campo de exercício da cooperação Sul-Sul?, Caderno CRH 29 (76), 2016, na SciELO", "tipo": "secundaria", "url": "https://www.scielo.br/j/ccrh/a/rssHCxsRh9ZSVLMmGbGSZvF/?lang=pt", "autor": "André Luis Nascimento dos Santos, Marcos Fábio Rezende Correia e Paulo Victor de Oliveira", "ano": 2016, "visto_em": "2026-12-24"}
+ ],
+ "sobre": "Sem imagem: as fotos de Verger têm direitos (Fundação Pierre Verger), e não se achou retrato dele com licença livre. O site da Fundação (pierreverger.org) não abriu nesta sessão; se abrir, vale conferir as datas e trocar a Wikipedia por ele."
+}
