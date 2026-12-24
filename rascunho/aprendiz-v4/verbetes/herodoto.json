@@ -1,0 +1,336 @@
+{
+ "v": 1,
+ "no": "herodoto",
+ "lote": "g02ia",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Herodotus",
+  "Ἡρόδοτος",
+  "Histórias de Heródoto",
+  "Historiai",
+  "Heródoto de Halicarnasso",
+  "pai da história"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "As Histórias de Heródoto são uma investigação: ele quer saber por que gregos e persas entraram em guerra, e no caminho conta os reis, os povos e os costumes que encontra, dizendo de quem ouviu cada coisa."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Esta é a exposição da investigação de Heródoto de Halicarnasso, para que o que os homens fizeram não se apague com o tempo, e para que os feitos grandes e maravilhosos, uns mostrados pelos gregos, outros pelos bárbaros, não percam a sua glória; entre outras coisas, a causa pela qual guerrearam uns contra os outros.",
+     "obra": "Histórias",
+     "onde": "livro 1, abertura",
+     "autor": "Heródoto",
+     "tradutor": "tradução do Aprendiz a partir da tradução inglesa de A. D. Godley (1920)",
+     "fonte": "s1"
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Sólon na corte de Creso",
+     "texto": [
+      "Creso, rei da Lídia, recebe em Sardes o ateniense Sólon e manda mostrar a ele todos os seus tesouros. Depois pergunta quem é o homem mais feliz que Sólon já viu, certo de que é ele mesmo. Sólon responde: Telo, um ateniense que teve filhos bons, viu os netos nascerem e morreu lutando pela cidade. Creso se irrita. Sólon explica que o homem é todo acaso, e que ninguém deve ser chamado de feliz antes de morrer: até lá, diga que tem sorte."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Creso na fogueira",
+     "texto": [
+      "Anos depois, os persas tomam Sardes. Ciro põe Creso acorrentado no alto de uma fogueira, com catorze rapazes lídios. Lá em cima, Creso lembra de Sólon e chama o nome dele três vezes. Ciro manda perguntar quem é, ouve a história e muda de ideia: ele, um homem, está queimando vivo outro homem. O fogo já não se apaga. Os lídios contam que Creso pediu ajuda a Apolo e que de um céu limpo veio uma chuva forte. Creso diz a Ciro: na paz os filhos enterram os pais; na guerra, os pais enterram os filhos."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "As crianças que disseram pão",
+     "texto": [
+      "No Egito, o faraó Psamético quer saber qual é o povo mais antigo. Entrega dois recém-nascidos a um pastor, que os cria com leite de cabra numa cabana isolada, sem que ninguém diga uma palavra perto deles. Dois anos depois, as crianças correm até o pastor gritando bekos. A palavra é frígia e quer dizer pão. Os egípcios aceitam então que os frígios são mais antigos. Heródoto diz que ouviu isso dos sacerdotes de Mênfis, e que os gregos contam bobagens, como a de mulheres de língua cortada."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O corredor e a batalha",
+     "texto": [
+      "Contra os persas, Atenas manda pedir ajuda a Esparta pelo corredor Filípides, que chega no dia seguinte e conta que o deus Pã falou com ele no caminho. Os espartanos só podem sair com a lua cheia. Em Maratona, os atenienses atacam correndo, sem cavalaria nem arqueiros, e os persas os acham loucos. Segundo Heródoto, são os primeiros gregos a correr contra o inimigo, e na batalha caem cerca de 6.400 estrangeiros e 192 atenienses."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O mar chicoteado e as Termópilas",
+     "texto": [
+      "Depois vem Xerxes, rei dos persas. Uma tempestade desfaz as pontes sobre o Helesponto, e ele manda dar trezentas chicotadas no mar e jogar nele um par de grilhões. Nas Termópilas, um espartano, Dieneces, ouve que as flechas persas escondem o sol e responde que então lutarão à sombra. Sobre os que morreram ali ficou escrito: estrangeiro, vai dizer aos espartanos que aqui jazemos, obedientes às suas ordens."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Creso",
+        "linha": "Rei da Lídia, o mais rico do seu tempo; quer ouvir que é o mais feliz dos homens.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Sólon",
+        "outros_nomes": [
+         "Solon"
+        ],
+        "linha": "Sábio de Atenas que viaja para ver o mundo; não bajula reis.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Ciro",
+        "outros_nomes": [
+         "Ciro, o Grande"
+        ],
+        "linha": "Rei dos persas, que toma Sardes e decide o destino de Creso.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Psamético",
+        "linha": "Faraó do Egito que quer saber qual povo é o mais antigo.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Filípides",
+        "outros_nomes": [
+         "Fidípides"
+        ],
+        "linha": "Corredor de Atenas mandado a Esparta para pedir ajuda.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "Xerxes",
+        "linha": "Rei dos persas, que manda chicotear o mar.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Dieneces",
+        "linha": "Espartano das Termópilas que não se assusta com o número de flechas.",
+        "afirma": "f5"
+       }
+      ]
+     },
+     "descricao": "Sete pessoas das Histórias: Creso, rei da Lídia; Sólon, o sábio de Atenas; Ciro, rei dos persas; Psamético, faraó do Egito; Filípides, o corredor de Atenas; Xerxes, rei dos persas; e Dieneces, o espartano das Termópilas."
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Pai da história, pai das fábulas?",
+     "texto": [
+      "Cícero chamou Heródoto de pai da história e, na mesma frase, disse que nele há fábulas sem conta. Para Cícero, a história segue a verdade e a poesia, o prazer.",
+      "Heródoto mesmo separa o que viu do que ouviu. A história das crianças ele diz ter ouvido dos sacerdotes de Mênfis e recusa a versão dos gregos. A de Epizelo, o ateniense que ficou cego em Maratona sem ter sido ferido, ele diz que soube perguntando: é o que o próprio Epizelo conta."
+     ],
+     "afirma": [
+      "f6",
+      "f3",
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g02ia-herodoto-tucidides"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "As Histórias abrem dizendo que são a exposição da investigação de Heródoto de Halicarnasso, para que o que os homens fizeram não se apague com o tempo, e para que os feitos grandes e maravilhosos, uns dos gregos, outros dos bárbaros, não percam a glória; entre outras coisas, a causa pela qual guerrearam uns contra os outros.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Heródoto conta que o ateniense Sólon visitou Creso, rei da Lídia, em Sardes, viu os tesouros e, perguntado por Creso, que se achava o mais feliz dos homens, sobre quem era o mais feliz, respondeu Telo de Atenas, que teve filhos bons, viu os netos e morreu lutando pela cidade. Sólon diz que o homem é todo acaso e que não se deve chamar ninguém de feliz antes de morrer; até lá, de afortunado. Tomada Sardes pelos persas, o rei persa Ciro põe Creso acorrentado numa fogueira com catorze rapazes lídios; Creso chama três vezes o nome de Sólon, Ciro ouve a história pelos intérpretes e muda de ideia, pensando que ele, um homem, queimava vivo outro homem; mas o fogo não se apaga. Os lídios contam que Creso invocou Apolo e que de um céu limpo veio uma chuva forte. Creso diz a Ciro que ninguém é tão tolo que prefira a guerra à paz: na paz os filhos enterram os pais, na guerra os pais enterram os filhos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Heródoto conta que o faraó Psamético, para saber qual povo era o mais antigo, entregou dois recém-nascidos a um pastor, que os criou com leite de cabra numa cabana isolada, sem que ninguém falasse perto deles; dois anos depois, as crianças disseram bekos, palavra frígia que quer dizer pão, e os egípcios aceitaram que os frígios eram mais antigos. Heródoto diz que ouviu isso dos sacerdotes de Hefesto em Mênfis e que os gregos contam, entre muitas bobagens, que as crianças foram criadas por mulheres de língua cortada. No mesmo livro, chama o Egito de presente do rio.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Heródoto conta que os generais de Atenas mandaram a Esparta o corredor Filípides, que chegou no dia seguinte e disse que Pã lhe apareceu no caminho; os espartanos não podiam sair à guerra antes da lua cheia. Em Maratona, os atenienses atacaram correndo, sem cavalaria nem arqueiros, e os persas os acharam loucos; foram, diz ele, os primeiros gregos a correr contra o inimigo. Segundo Heródoto, caíram cerca de 6.400 estrangeiros e 192 atenienses. O ateniense Epizelo ficou cego na batalha sem ter sido ferido, e Heródoto diz que soube, perguntando, que é essa a história que o próprio Epizelo conta.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Heródoto conta que, quando uma tempestade desfez as pontes sobre o Helesponto, o rei persa Xerxes mandou dar trezentas chicotadas no mar e jogar nele um par de grilhões, e degolar os encarregados da ponte. Nas Termópilas, o espartano Dieneces, ao ouvir que as flechas dos persas escondiam o sol, disse que então lutariam à sombra. Sobre os espartanos mortos ali, uma inscrição diz: estrangeiro, vai dizer aos espartanos que aqui jazemos, obedientes às suas ordens.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Em Das Leis, Cícero diz que na história as regras buscam a verdade e na poesia, em geral, o prazer; e acrescenta que, mesmo assim, em Heródoto, pai da história, e em Teopompo há fábulas sem conta.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-herodoto-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo o Sólon de Heródoto, quando se pode dizer que alguém foi feliz?",
+   "verso": "Só depois que morre. Antes disso, diga que teve sorte."
+  },
+  {
+   "id": "v-herodoto-c2",
+   "tipo": "pergunta",
+   "frente": "Que palavra as crianças do faraó Psamético disseram primeiro, e o que ela queria dizer?",
+   "verso": "Bekos: pão, na língua dos frígios."
+  },
+  {
+   "id": "v-herodoto-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g02ia-herodoto-sima-qian"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Heródoto, Histórias, na tradução inglesa de A. D. Godley, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=1",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro inteiro, capítulo por capítulo, com o grego ao lado."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "como-viver-bem"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Heródoto, Histórias, livro 1, capítulo 1, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=1",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Heródoto, Histórias, livro 1, capítulos 30 a 32 e 86 a 87, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=1:chapter=30",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Heródoto, Histórias, livro 2, capítulos 2 e 5, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=2",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Heródoto, Histórias, livro 6, capítulos 105, 106, 112 e 117, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=6:chapter=105",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Heródoto, Histórias, livro 7, capítulos 34, 35, 226 e 228, tradução de A. D. Godley (1920), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=35",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Cícero, Das Leis, livro 1, parágrafo 5, edição latina de Georges de Plinval (1959), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Cic.+Leg.+1.5",
+   "autor": "Cícero",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Molde historia com o nó do tipo obra: as cenas são fatos sobre o que o livro conta, com a própria obra como fonte primária. Sem imagem: a API do Commons respondeu 429 (o busto de Heródoto do Met está lá) e o servidor de imagens do Met recusa a conexão daqui."
+}

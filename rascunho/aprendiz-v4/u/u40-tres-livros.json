@@ -1,0 +1,1057 @@
+{
+ "v": 1,
+ "id": "u40-tres-livros",
+ "lote": "g06-u40",
+ "n": 40,
+ "volta": 4,
+ "estado": "pronta",
+ "titulo": "Um Deus, três livros",
+ "curto": "Três livros",
+ "pergunta": "Três livros contam as mesmas histórias: o que cada comunidade faz com elas, e o que diz das outras?",
+ "resumo": "A Torá, os evangelhos e o Corão contam Adão, Noé, Moisés, Maria e Jesus, cada um do seu jeito: como cada livro foi passado adiante, recitado e posto por escrito, e o que cada comunidade diz das outras.",
+ "dominio": "fe",
+ "dominios2": [
+  "letras",
+  "historia"
+ ],
+ "ancora": {
+  "no": "segundo-templo",
+  "lugar": "Jerusalém",
+  "ano": 70,
+  "quando_txt": "70, quando os romanos queimam o Templo. Marcos, o Evangelho mais antigo para a maioria dos estudiosos, é de por volta de 70."
+ },
+ "nos": [
+  "segundo-templo",
+  "genesis",
+  "biblia-hebraica",
+  "exodo-moises",
+  "diaspora-judaica",
+  "qumran",
+  "yeshua",
+  "evangelhos",
+  "maria",
+  "muhammad",
+  "isla",
+  "corao",
+  "sunitas-xiitas",
+  "cinco-pilares",
+  "males"
+ ],
+ "enquanto_isso": [
+  {
+   "no": "axum",
+   "texto": "No século 1, um guia grego de navegação, o Périplo do Mar Eritreu, descreve Adúlis, um porto do mar Vermelho, e a cidade dos axumitas, para onde ia o marfim de além do Nilo. Séculos depois, Axum entra nesta história outra vez: foi para a Abissínia que, perseguidos em Meca, os primeiros seguidores do Profeta fugiram, e o rei os deixou viver em paz."
+  },
+  {
+   "no": "epicteto",
+   "texto": "Por esses anos, em Roma, um jovem escravizado vindo de Hierápolis, Epicteto, estudava com o estoico Musônio Rufo. Mais tarde, liberto e obrigado a deixar Roma, ensinou em Nicópolis a separar o que depende de nós do que não depende. Outra resposta ao mundo que cai: não um livro revelado, mas um exercício da vontade."
+  }
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um judeu praticante, por um cristão, por um muçulmano nem por um estudioso dos três livros."
+ },
+ "sessoes": [
+  {
+   "id": "s1",
+   "tipo": "porta",
+   "titulo": "Uma história, três leitores",
+   "minutos": 20,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-genesis-arca"
+    },
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Três livros, um começo",
+     "texto": [
+      "A Torá dos judeus, a Bíblia dos cristãos e o Corão dos muçulmanos contam muitas das mesmas histórias. No Gênesis, Noé entra na arca com a família e os bichos, e o próprio Senhor fecha a porta por fora.",
+      "O Corão também conhece Noé: a sura 71 começa com Deus mandando Noé avisar o seu povo. E diz que Deus já tinha enviado a Torá e o Evangelho. Esta unidade lê os três livros lado a lado, para ver o que cada comunidade faz com as mesmas histórias e o que diz das outras."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "aposta",
+     "id": "ap1",
+     "pergunta": "Adão, Noé, Abraão, Moisés, Maria e Jesus: em quantos dos três livros cada um aparece?",
+     "dica": "Faça uma conta para cada nome: a Bíblia hebraica, a Bíblia dos cristãos e o Corão. As respostas aparecem ao longo das sessões, e a sua aposta volta daqui a 21 dias e daqui a um ano."
+    },
+    {
+     "t": "verbete",
+     "no": "genesis",
+     "secao": "cinco-cenas"
+    },
+    {
+     "t": "video",
+     "video": "v-v4-genesis-gleiser"
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O mesmo jardim, outra conversa",
+     "texto": [
+      "Agora leia o começo pelo outro livro. No Corão, Deus anuncia aos anjos que vai pôr alguém em seu lugar na terra e ensina a Adão o nome de todas as coisas. Todos os anjos se prostram diante de Adão, menos Iblis.",
+      "Repare no que muda de lugar. No Gênesis, quem puxa a conversa no jardim é a serpente: certamente não morrereis. No Corão, a cena que pesa é a recusa de Iblis diante do homem. A história é a mesma; a pergunta que ela responde já não é."
+     ],
+     "afirma": [
+      "f3",
+      "f1"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g06-u40-genesis-corao"
+      ]
+     }
+    },
+    {
+     "t": "verbete",
+     "no": "genesis",
+     "secao": "versoes"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j1",
+     "conexao": "c-v4-g07ea-isla-genesis"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "tipo": "chao",
+   "titulo": "Um livro numa corrente",
+   "minutos": 25,
+   "blocos": [
+    {
+     "t": "enquanto"
+    },
+    {
+     "t": "peca",
+     "peca": "linha-local",
+     "args": {
+      "nos": [
+       "biblia-hebraica",
+       "exodo-moises",
+       "segundo-templo",
+       "qumran",
+       "yeshua",
+       "evangelhos",
+       "muhammad",
+       "corao",
+       "males"
+      ],
+      "titulo": "Três livros, do rolo à Bahia"
+     },
+     "descricao": "Linha do tempo com nove paradas: a Bíblia hebraica, escrita e reunida de cerca de 900 a 200 a.C.; as histórias do Êxodo, escritas entre os séculos 7 e 5 a.C.; o tempo do Segundo Templo, de 516 a.C. a 70; os rolos de Qumran, copiados de cerca de 250 a.C. a 68; Jesus de Nazaré, crucificado em 30 ou em 33; os evangelhos, de 70 a 100; Muhammad, de cerca de 570 a 632; o Corão, recitado de cerca de 610 a 632; e o levante dos malês, na Bahia, em 1835."
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-biblia-hebraica-espanha"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Como um livro passa adiante?",
+     "texto": [
+      "Antes de ler, uma pergunta: como um livro sagrado atravessa as gerações sem se perder? As seções a seguir dão três respostas: uma corrente de mestres, uma leitura em voz alta diante do povo e uma mesa de festa."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "verbete",
+     "no": "biblia-hebraica",
+     "secao": "quem-contava"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j2",
+     "conexao": "c-v4-g06eb-biblia-alexandria"
+    },
+    {
+     "t": "verbete",
+     "no": "biblia-hebraica",
+     "secao": "versoes"
+    },
+    {
+     "t": "verbete",
+     "no": "exodo-moises",
+     "secao": "quem-contava"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Quem fala em cada jeito",
+     "texto": [
+      "Repare em quem tem a voz. Na corrente da Ética dos Pais, o mestre passa a Torá ao discípulo. No livro de Neemias, os levitas leem e explicam o sentido, para que o povo entenda. Na ceia do Pessach, quem conduz levanta o pão da aflição, e o mais novo da mesa pergunta.",
+      "Três jeitos de um livro viver: na boca do mestre, no ouvido do povo, na pergunta de uma criança. Guarde os três, porque o Corão vai mostrar um quarto."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g06-u40-exodo-diaspora"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "tipo": "ideia",
+   "titulo": "Sair do Egito, morar no exílio",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-exodo-moises-tabuas"
+    },
+    {
+     "t": "verbete",
+     "no": "exodo-moises",
+     "secao": "cinco-cenas"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Musa, no outro livro",
+     "texto": [
+      "O Corão conta o mesmo menino. Deus lembra que mandou a mãe de Moisés pô-lo numa arca e lançá-lo ao rio. Já adulto, Musa vê um fogo no monte e ouve: tira as sandálias, porque estás no vale santo de Tuwa.",
+      "Repare em quem fala. No Corão, é Deus quem lembra a Musa o que fez por ele, como quem conversa com alguém que já conhece a história."
+     ],
+     "afirma": [
+      "f3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g06-u40-exodo-corao"
+      ]
+     }
+    },
+    {
+     "t": "verbete",
+     "no": "exodo-moises",
+     "secao": "versoes"
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Quem escreveu os cinco livros?",
+     "texto": [
+      "No século 1, Josefo dizia que os cinco livros são de Moisés. Em 1670, Espinosa duvidou: o texto fala de Moisés na terceira pessoa, conta a morte dele e o que veio depois, e chama lugares por nomes que eles não tinham no tempo dele.",
+      "Em 1878, Julius Wellhausen leu na Torá três camadas de tempos diferentes. Cada resposta muda a idade das histórias que você acabou de ler, a do menino das águas e a da sarça."
+     ],
+     "afirma": [
+      "f8"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j3",
+     "conexao": "c-v4-g05ea-babilonia-judaismo"
+    },
+    {
+     "t": "verbete",
+     "no": "diaspora-judaica",
+     "secao": "comeco-meio-fim"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Chorar ou construir casas",
+     "texto": [
+      "O Salmo 137 chora junto aos rios de Babilônia: como cantar a canção do Senhor em terra estranha? A carta de Jeremias aos levados para Babilônia responde de outro jeito: edificai casas, plantai jardins e procurai a paz da cidade para onde fostes levados.",
+      "Os dois textos estão no mesmo livro. Um povo longe da sua terra guardou as duas vozes, a da saudade e a de quem fica e constrói."
+     ],
+     "afirma": [
+      "f7"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "j4",
+     "texto": "Escolha um povo, de qualquer tempo e lugar, que contou a própria história como uma saída do Egito. Quem é o faraó, o que é o mar, e onde fica a terra que se vê de longe? Escreva em cinco linhas."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "tipo": "ideia",
+   "titulo": "Um judeu do Segundo Templo",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-segundo-templo-arco-tito"
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O ano 70",
+     "texto": [
+      "O Templo que os exilados reconstruíram ficou de pé por quase seis séculos. No ano 70, as tropas romanas venceram os defensores de Jerusalém e puseram fogo nele.",
+      "Esta unidade se ancora nesse ano. Antes dele, Jesus viveu e morreu com o Templo de pé. Depois dele, os judeus seguiram sem Templo. E, entre 70 e 100, os seguidores de Jesus escreveram os quatro evangelhos."
+     ],
+     "afirma": [
+      "f9",
+      "f13"
+     ],
+     "margem": {
+      "ao_mesmo_tempo": [
+       "axum",
+       "epicteto"
+      ]
+     }
+    },
+    {
+     "t": "verbete",
+     "no": "segundo-templo",
+     "secao": "quem"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j5",
+     "conexao": "c-v4-g06ea-qumran-biblia-hebraica"
+    },
+    {
+     "t": "verbete",
+     "no": "qumran",
+     "secao": "o-que-ficou"
+    },
+    {
+     "t": "verbete",
+     "no": "yeshua",
+     "secao": "o-que-fez"
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "De que voz ele estava perto?",
+     "texto": [
+      "Junte as três seções. Josefo conta quatro filosofias entre os judeus: os fariseus esperavam prêmio ou castigo depois da vida; os saduceus achavam que a alma morre com o corpo; os essênios atribuíam tudo a Deus; e a quarta filosofia, de Judas, o Galileu, só aceitava Deus como senhor. Os rolos do mar Morto mostram ainda outras vozes.",
+      "Klausner escreveu que Jesus foi judeu e continuou judeu até o último suspiro. Antes de abrir os evangelhos, escolha: de qual dessas vozes as falas de Jesus parecem mais perto, e onde elas não cabem em nenhuma?"
+     ],
+     "afirma": [
+      "f10",
+      "f11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "tipo": "ideia",
+   "titulo": "Quatro vezes a mesma vida",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "verbete",
+     "no": "evangelhos",
+     "secao": "versoes"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j6",
+     "conexao": "c-v4-g06ea-evangelhos-biblia-hebraica"
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Isaías, de novo",
+     "texto": [
+      "Você viu Isaías inteiro entre os rolos de Qumran. Ele volta na primeira página de Marcos: princípio do evangelho de Jesus Cristo, Filho de Deus; como está escrito nos profetas, a voz do que clama no deserto: preparai o caminho do Senhor.",
+      "O Evangelho mais antigo, para a maioria dos estudiosos, começa citando a Bíblia hebraica. E, no capítulo 13, um discípulo admira as pedras do Templo, e Jesus responde que não ficará pedra sobre pedra. Quem leu Marcos depois do ano 70 sabia o que tinha acontecido com aquelas pedras."
+     ],
+     "afirma": [
+      "f12",
+      "f13",
+      "f9"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g06-u40-templo-evangelhos"
+      ]
+     }
+    },
+    {
+     "t": "verbete",
+     "no": "evangelhos",
+     "secao": "discute"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j7",
+     "conexao": "c-v4-g06ea-yeshua-corao"
+    },
+    {
+     "t": "verbete",
+     "no": "maria",
+     "secao": "outros-povos"
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "A mesma moça, dois livros",
+     "texto": [
+      "Na sura que leva o nome dela, Maria tem cenas que os evangelhos não contam: as dores do parto junto ao tronco de uma palmeira, que sacudida dá tâmaras, e o bebê que fala do berço.",
+      "E o bebê diz quem é: sou servo de Deus; Ele me deu o Livro e me fez profeta. O Evangelho de Marcos, na versão King James, abre chamando Jesus de Filho de Deus. É a mesma pessoa, lida por duas comunidades: Filho de Deus para uns, servo e profeta de Deus para outros."
+     ],
+     "afirma": [
+      "f14",
+      "f12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "tipo": "ideia",
+   "titulo": "Lê!",
+   "minutos": 30,
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-corao-tashkent"
+    },
+    {
+     "t": "verbete",
+     "no": "muhammad",
+     "secao": "cinco-datas"
+    },
+    {
+     "t": "verbete",
+     "no": "isla",
+     "secao": "como-ve"
+    },
+    {
+     "t": "video",
+     "video": "v-u13-alcorao-cibp"
+    },
+    {
+     "t": "verbete",
+     "no": "corao",
+     "secao": "quem-contava"
+    },
+    {
+     "t": "verbete",
+     "no": "isla",
+     "secao": "discute"
+    },
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "Três livros, a mesma pergunta",
+     "texto": [
+      "Agora você viu a mesma pergunta três vezes: como o livro virou livro. Para a Torá, Josefo diz que os cinco livros são de Moisés, e Espinosa duvida. Para os evangelhos, Irineu dá um autor a cada um, e a maioria dos estudiosos de hoje os lê como anônimos, escritos entre 70 e 100.",
+      "Para o Corão, a tradição sunita conta que Abu Bakr o reuniu e Uthman fixou o texto; o carbono 14 datou o pergaminho de duas folhas de Birmingham entre 568 e 645. Em cada caso, quem fala de dentro conta uma corrente que não se quebra, e quem estuda de fora procura as emendas."
+     ],
+     "afirma": [
+      "f8",
+      "f13",
+      "f15"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "j8",
+     "texto": "Uma tradução não é o Corão: Pickthall avisou isso no prefácio da sua, em 1930. Leia um mesmo verso em duas traduções diferentes e escreva o que se perde quando o Corão sai do árabe. Depois, o que se perde quando qualquer livro sai da língua em que foi dito pela primeira vez."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "tipo": "casa",
+   "titulo": "Depois do Profeta, e longe de Meca",
+   "blocos": [
+    {
+     "t": "verbete",
+     "no": "sunitas-xiitas",
+     "secao": "historias"
+    },
+    {
+     "t": "verbete",
+     "no": "cinco-pilares",
+     "secao": "encontros"
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-males-corao-magrebino"
+    },
+    {
+     "t": "jogo",
+     "jogo": "aposta",
+     "id": "j9",
+     "conexao": "c-v4-g07eb-corao-males"
+    },
+    {
+     "t": "verbete",
+     "no": "males",
+     "secao": "quem-conta"
+    },
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O que cada um diz dos outros",
+     "texto": [
+      "Falta a última parte da pergunta da unidade: o que cada comunidade diz das outras. O Corão manda não discutir com a Gente do Livro, os judeus e os cristãos, a não ser do melhor jeito, e dizer: cremos no que foi revelado a nós e a vós; o nosso Deus e o vosso Deus é um só.",
+      "E o Evangelho de Marcos abre com Isaías: como está escrito nos profetas. Cada comunidade lê as outras de dentro do seu próprio livro. As três lentes a seguir olham para isso de três lugares."
+     ],
+     "afirma": [
+      "f2",
+      "f12"
+     ]
+    },
+    {
+     "t": "lentes",
+     "ordem": [
+      "tradicao",
+      "historia",
+      "antropologia"
+     ]
+    },
+    {
+     "t": "exercicio",
+     "id": "x1",
+     "titulo": "Uma história em três colunas",
+     "texto": "Escolha uma história que está nos três livros, ou em dois deles: a de Adão, a de Noé, a de Abraão, a de Moisés, a de Maria ou a de Jesus. Faça três colunas: o que conta a Bíblia hebraica, o que contam os evangelhos e o que conta o Corão. Use os verbetes desta unidade e marque, em cada linha, o que só um livro tem. Termine com uma frase: o que essa diferença ensina sobre a comunidade que conta?"
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-muhammad-a-mensagem"
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-segundo-templo-ben-hur"
+    },
+    {
+     "t": "filme",
+     "filme": "f-u03-principe-egito"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-biblia-hebraica-u40-almeida"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-maria-u40-corao"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-males-reis"
+    },
+    {
+     "t": "debate",
+     "debate": "d1"
+    },
+    {
+     "t": "debate",
+     "debate": "d2"
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g06-u40-genesis-corao",
+      "c-v4-g06-u40-exodo-corao",
+      "c-v4-g06-u40-exodo-diaspora",
+      "c-v4-g06-u40-templo-evangelhos",
+      "c-v4-g06eb-biblia-corao",
+      "c-v4-g06ea-evangelhos-yeshua"
+     ]
+    },
+    {
+     "t": "jogo",
+     "jogo": "escreva",
+     "id": "jo",
+     "texto": "Três livros contam as mesmas histórias: o que cada comunidade faz com elas, e o que diz das outras?"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No Gênesis, a serpente diz à mulher, no jardim: certamente não morrereis. Mais adiante, o Senhor vê que a maldade dos homens se multiplicou e se arrepende de tê-los feito, mas Noé acha graça aos seus olhos. Noé entra na arca com a família e os animais, e o Senhor fecha a porta por fora. Depois das águas, Deus põe o arco nas nuvens como sinal da aliança.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Gênesis 3 e 6 a 9, na tradução de João Ferreira de Almeida (edição de Lisboa, 1911)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "O Corão manda dizer: cremos em Deus, no que nos foi revelado e no que foi revelado a Abraão, Ismael, Isaac, Jacó e às linhagens que vieram dele, e no que Moisés e Jesus receberam; não fazemos diferença entre eles. Diz que Deus enviou antes a Torá e o Evangelho, como guia. A sura 71 começa com Deus mandando Noé avisar o seu povo. E o Corão manda não discutir com a Gente do Livro a não ser do melhor jeito, e dizer: o nosso Deus e o vosso Deus é um só.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Corão, sura 2, verso 136; sura 3, verso 3; sura 29, verso 46; sura 71, verso 1; nas traduções inglesas de Abdullah Yusuf Ali, Marmaduke Pickthall e M. H. Shakir",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No Corão, Deus diz aos anjos que vai pôr na terra alguém em seu lugar, ensina a Adão o nome de todas as coisas e manda os anjos se prostrarem diante dele; todos se prostram, menos Iblis. Moisés se chama Musa: Deus lembra que mandou a mãe dele pô-lo numa arca e lançá-lo ao rio; adulto, ele vê um fogo no monte e ouve: eu sou o teu Senhor; tira as sandálias, porque estás no vale santo de Tuwa.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "O Corão, suras 2 e 20, na tradução inglesa de J. M. Rodwell",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "O tratado Avot, a Ética dos Pais, abre assim: Moisés recebeu a Torá do Sinai e a passou a Josué, Josué aos anciãos, os anciãos aos profetas, e os profetas a entregaram aos homens da Grande Assembleia, que disseram três coisas: sede ponderados no julgamento, fazei muitos discípulos e fazei uma cerca em volta da Torá.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Pirkê Avot, capítulo 1, dito 1, na tradução inglesa de Joseph I. Gorfinkle (1913)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No livro de Neemias, o livro da lei é lido diante do povo, e os levitas leem no livro, na lei de Deus, declarando e explicando o sentido, para que se entenda a leitura.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Neemias 8.1 a 8, na tradução de Almeida",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Na Hagadá da União, publicada pela Conferência Central dos Rabinos Americanos para a ceia do Pessach, quem conduz levanta os pães ázimos e diz: este é o pão da aflição que nossos pais comeram na terra do Egito; venha comer quem tem fome. Depois, o mais novo da mesa pergunta por que esta noite é diferente de todas as outras.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "Os exilados deixaram dois jeitos de viver longe. O Salmo 137 chora junto aos rios de Babilônia: como cantar a canção do Senhor em terra estranha? Na carta do profeta Jeremias aos levados para Babilônia, o Senhor diz: edificai casas e habitai nelas, plantai jardins, e procurai a paz da cidade para onde vos fiz transportar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f8",
+   "tipo": "disputa",
+   "texto": "Quem escreveu os cinco livros de Moisés, e quando, é discutido há séculos.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Flávio Josefo, Espinosa e Julius Wellhausen",
+   "conferido_em": "2026-12-24",
+   "lados": [
+    {
+     "texto": "No século 1, os judeus têm 22 livros sagrados, e cinco são de Moisés: contam as leis e as tradições da origem dos homens até a morte dele.",
+     "de_quem": "Flávio Josefo, Contra Apião 1.8",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Em 1670, Espinosa nega que Moisés tenha escrito toda a Torá, ou a maior parte dela: o texto fala dele na terceira pessoa, conta a sua morte e o que veio depois, e chama lugares por nomes que eles não tinham no tempo dele.",
+     "de_quem": "Espinosa, Tratado teológico-político, segundo a Stanford Encyclopedia of Philosophy",
+     "fonte": "s7"
+    },
+    {
+     "texto": "Em 1878, Julius Wellhausen lê na Torá três camadas: o Deuteronômio, o Código Sacerdotal e um texto antigo, que ele chama de jeovista.",
+     "de_quem": "Julius Wellhausen, Prolegomena (1878)",
+     "fonte": "s8"
+    }
+   ]
+  },
+  {
+   "id": "f9",
+   "tipo": "fato",
+   "texto": "O período do Segundo Templo vai de cerca de 516 a.C. a 70 d.C. No ano 70, no dia de Tisha b'Av, as tropas romanas venceram os defensores de Jerusalém e puseram fogo no Templo.",
+   "fonte": "s9",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, verbete Second Temple period; os estudos e as fontes antigas que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f10",
+   "tipo": "fato",
+   "texto": "Josefo conta que os judeus tinham havia muito tempo três escolas de filosofia, a dos essênios, a dos saduceus e a dos fariseus, e uma quarta, de Judas, o Galileu. Os fariseus acham que a alma não morre e que debaixo da terra há prêmio ou castigo conforme a vida de cada um; os saduceus, que a alma morre com o corpo; os essênios atribuem tudo a Deus; e os da quarta filosofia têm Deus como único senhor.",
+   "fonte": "s10",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f11",
+   "tipo": "leitura",
+   "texto": "Para Joseph Klausner, historiador judeu de Jerusalém, Jesus foi judeu e continuou judeu até o último suspiro.",
+   "fonte": "s11",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Joseph Klausner, Jesus of Nazareth (1925), na tradução inglesa de Herbert Danby",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f12",
+   "tipo": "tradicao",
+   "texto": "O Evangelho de Marcos abre assim: princípio do evangelho de Jesus Cristo, Filho de Deus; como está escrito nos profetas: eis que envio o meu mensageiro; a voz do que clama no deserto: preparai o caminho do Senhor. No capítulo 13, um discípulo admira as pedras e os edifícios do Templo, e Jesus responde que não ficará pedra sobre pedra.",
+   "fonte": "s12",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcos 1.1 a 3 e 13.1 a 2, na versão inglesa King James",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f13",
+   "tipo": "disputa",
+   "texto": "Quem escreveu os evangelhos, e quando, é contado de jeitos diferentes.",
+   "fonte": "s13",
+   "certeza": "media",
+   "ressalva": "O lado dos estudiosos vem da Wikipedia em inglês, verbete Gospel; os estudos que ela cita não foram abertos nesta pesquisa. Irineu foi lido na tradução inglesa de The Ante-Nicene Fathers.",
+   "de_quem": "Irineu de Lyon e os estudiosos de hoje, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24",
+   "lados": [
+    {
+     "texto": "Mateus escreveu entre os hebreus; Marcos, intérprete de Pedro, pôs por escrito o que Pedro pregava; Lucas, companheiro de Paulo, registrou o que Paulo pregava; e João publicou o seu em Éfeso. E os evangelhos não podem ser mais nem menos do que quatro, porque são quatro as regiões do mundo e quatro os ventos principais.",
+     "de_quem": "Irineu de Lyon, Contra as heresias 3.1.1 e 3.11.8",
+     "fonte": "s13"
+    },
+    {
+     "texto": "Os quatro foram escritos entre 70 e 100: Marcos por volta de 70, Mateus e Lucas de 80 a 90, João de 90 a 100. Apesar dos nomes que a tradição lhes deu, os quatro são anônimos, como as biografias da época.",
+     "de_quem": "os estudiosos resumidos pela Wikipedia em inglês, verbete Gospel",
+     "fonte": "s14"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "tipo": "tradicao",
+   "texto": "A sura 19 do Corão se chama Maryam, Maria. As dores do parto a levam ao tronco de uma palmeira, e uma voz diz para ela sacudir o tronco, que deixará cair tâmaras maduras. Quando o povo a acusa, o bebê fala do berço: sou servo de Deus; Ele me deu o Livro e me fez profeta.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Corão, sura 19, versos 16 a 30, nas traduções inglesas de Abdullah Yusuf Ali, Marmaduke Pickthall e M. H. Shakir",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f15",
+   "tipo": "disputa",
+   "texto": "Como e quando o Corão virou um livro é contado de jeitos diferentes.",
+   "fonte": "s15",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, verbete Birmingham Quran manuscript; o anúncio da universidade, o laudo do laboratório e os estudos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "a tradição sunita e o laboratório de Oxford, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24",
+   "lados": [
+    {
+     "texto": "O primeiro califa, Abu Bakr, reuniu o Corão, e o terceiro, Uthman, fixou o texto que se aceita desde então e mandou queimar as outras versões.",
+     "de_quem": "a tradição sunita, segundo a Wikipedia em inglês",
+     "fonte": "s15"
+    },
+    {
+     "texto": "Em 2015, a Universidade de Birmingham mandou datar pelo carbono 14, num laboratório da Universidade de Oxford, duas folhas de um Corão antigo: com 95,4% de confiança, o pergaminho é de entre 568 e 645. A data é a do pergaminho, não a da escrita.",
+     "de_quem": "o laboratório de Oxford, segundo a Wikipedia em inglês",
+     "fonte": "s15"
+    }
+   ]
+  }
+ ],
+ "lentes": [
+  {
+   "id": "tradicao",
+   "diz": "Cada comunidade conta que o seu livro chegou por um caminho que não se quebra. A Ética dos Pais diz que Moisés recebeu a Torá no Sinai e a passou a Josué, aos anciãos, aos profetas e aos homens da Grande Assembleia. Irineu diz que os evangelhos são quatro, nem mais nem menos. A tradição sunita conta que Abu Bakr reuniu o Corão e Uthman fixou o texto. E o Corão manda dizer à Gente do Livro: o nosso Deus e o vosso Deus é um só.",
+   "quem": "a Ética dos Pais, Irineu de Lyon, a tradição sunita e o próprio Corão",
+   "objecao": "Cada corrente garante o próprio livro, não o dos outros: o que o Corão diz da Gente do Livro não é o que judeus e cristãos dizem de si. Juntar as três vozes numa lente só já é um gesto de quem olha de fora.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Cada frase vem de uma fonte de dentro aberta nesta pesquisa (a Ética dos Pais, Irineu, o Corão nas traduções inglesas); a da tradição sunita vem da Wikipedia em inglês. Juntar as vozes numa lente é escolha do Aprendiz."
+  },
+  {
+   "id": "historia",
+   "diz": "Quem estuda os textos de fora pergunta quem escreveu, quando e como. Em 1670, Espinosa duvidou que Moisés tivesse escrito a Torá, que conta a morte dele; em 1878, Wellhausen leu nela três camadas de tempos diferentes. Os quatro evangelhos, para a maioria dos estudiosos, são anônimos e foram escritos entre 70 e 100. E o carbono 14 datou entre 568 e 645 o pergaminho de duas folhas de um Corão de Birmingham.",
+   "quem": "Espinosa (1670), Julius Wellhausen (1878), os estudiosos dos evangelhos e o laboratório de Oxford (2015)",
+   "objecao": "Datar um pergaminho ou separar camadas não diz o que o texto quer dizer a quem o lê como revelação. E as datas também se discutem: a de Birmingham é a do pergaminho, não a da escrita.",
+   "fonte": "s14",
+   "certeza": "media",
+   "ressalva": "Espinosa vem da Stanford Encyclopedia of Philosophy e Wellhausen, do livro dele; as datas dos evangelhos e a de Birmingham vêm da Wikipedia em inglês, cujos estudos não foram abertos. Juntar os três livros numa lente é escolha do Aprendiz."
+  },
+  {
+   "id": "antropologia",
+   "diz": "Um livro sagrado não vive só no papel: vive em gestos. O Corão é recitado e guardado de cor, e a primeira palavra revelada é uma ordem, Lê. A Torá é lida em voz alta diante do povo, como no livro de Neemias, e passada de mestre a discípulo. O Êxodo é contado à mesa, uma vez por ano, com pão sem fermento e a pergunta do mais novo. Olhar os gestos mostra como cada comunidade faz o livro ser seu.",
+   "quem": "leitura do Aprendiz, a partir de Neemias, da Hagadá da União e do Corão recitado",
+   "objecao": "Reduz a revelação a costume. Para quem crê, o gesto nasce do livro, e não o contrário; olhar só o rito deixa de fora a pergunta que a própria comunidade faz, a de saber se o livro é verdade.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Juntar os três gestos numa lente é escolha do Aprendiz. A Hagadá e Neemias foram lidos nesta pesquisa; a recitação do Corão vem dos verbetes do Corão e do Islã."
+  }
+ ],
+ "principios": [
+  {
+   "id": "p1",
+   "texto": "Cada livro lê os outros a partir de si.",
+   "origem": "O Corão diz confirmar a Torá e o Evangelho; o Evangelho de Marcos abre citando Isaías.",
+   "objecao": "Quem é lido nem sempre se reconhece: os judeus não chamam a sua Bíblia de Antigo Testamento, e cristãos e muçulmanos não dizem de Jesus a mesma coisa."
+  },
+  {
+   "id": "p2",
+   "texto": "Um livro sagrado vive mais na voz e na mesa do que no papel.",
+   "origem": "A corrente da Ética dos Pais, a leitura de Neemias, a ceia do Pessach e o Corão recitado de cor.",
+   "objecao": "Sem o texto escrito, fixado e copiado, não haveria o que recitar: a mesa também depende do livro."
+  }
+ ],
+ "debates": [
+  {
+   "id": "d1",
+   "filme": "f-v4-muhammad-a-mensagem",
+   "antes": "Contar a vida do Profeta sem mostrá-lo: o filme perde alguma coisa, ou ganha?",
+   "depois": [
+    "Como o filme faz quem assiste sentir que Muhammad está na cena, sem mostrá-lo?",
+    "Por que um filme feito em 1976 para o grande público escolheria nunca mostrar o rosto nem a voz dele?",
+    "O que é tão importante para você que, posto numa imagem, ficaria menor?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "A ausência ensina",
+     "argumento": "Não mostrar o Profeta respeita quem crê e obriga o filme a contar pela palavra e pelos outros. Quem assiste presta atenção no que ele disse e no que fizeram por causa dele."
+    },
+    {
+     "titulo": "A ausência pesa",
+     "argumento": "Um filme vive de rostos. Sem o rosto de quem está no centro, a história fica com um vazio no meio, e o público de fora pode sair sem saber quem ele era."
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "livro": "l-v4-males-reis",
+   "antes": "Rebelião escrava no Brasil: guerra santa ou levante africano?",
+   "depois": [
+    "Para que dia do calendário muçulmano o levante de 1835 foi marcado?",
+    "Por que João José Reis diz que a conspiração foi malê e o levante foi africano?",
+    "Quando você conta a luta de outra pessoa, que nome dá a ela, e quem escolheu esse nome antes de você?"
+   ],
+   "posicoes": [
+    {
+     "titulo": "Guerra santa",
+     "argumento": "Os chefes eram muçulmanos, levavam papéis com versos do Corão e marcaram o levante para o fim do Ramadã. Uma tradição de estudiosos, de Nina Rodrigues a Pierre Verger, viu ali uma jihad."
+    },
+    {
+     "titulo": "Levante africano",
+     "argumento": "Para João José Reis, o levante teve um lado religioso, mas os malês lutaram ao lado de africanos que cultuavam orixás e voduns. A conspiração foi malê; o levante foi africano."
+    }
+   ]
+  }
+ ],
+ "eixos": {
+  "divino": "Um Deus só, contado por três comunidades: o que fala na sarça e diz serei o que serei, o Deus cujo Reino Jesus anuncia, o Único que não gerou nem foi gerado.",
+  "morte": "Moisés morre vendo de longe a terra em que não vai entrar; os exilados choram junto aos rios; Marcos termina, nos manuscritos mais antigos, com mulheres que fogem do túmulo com medo.",
+  "poder": "Quem fixa o texto tem poder: um concílio que lista livros, um califa que manda queimar as outras cópias, um escrivão da Bahia de 1835 que abre um amuleto e acha um papel em letras árabes.",
+  "beleza": "O Corão que se divide pelo ritmo do árabe, uma Bíblia copiada à mão na Espanha com ouro, o pão da aflição levantado à mesa.",
+  "palavra": "Torá quer dizer ensino; Corão, a Leitura; evangelho, boa notícia. Três nomes que já dizem como cada livro quer ser recebido."
+ },
+ "cartoes": [
+  {
+   "id": "k1",
+   "tipo": "pergunta",
+   "frente": "Que dois livros de antes o Corão diz que Deus enviou, na sura 3?",
+   "verso": "A Torá e o Evangelho. Na sura 2, o Corão manda crer no que foi revelado a Abraão, a Moisés, a Jesus e aos outros profetas, sem fazer diferença entre eles."
+  },
+  {
+   "id": "k2",
+   "tipo": "pergunta",
+   "frente": "Na Ética dos Pais, por que mãos a Torá passa, do Sinai até a Grande Assembleia?",
+   "verso": "Moisés a recebeu no Sinai e a passou a Josué; Josué, aos anciãos; os anciãos, aos profetas; e os profetas, aos homens da Grande Assembleia."
+  },
+  {
+   "id": "k3",
+   "tipo": "pergunta",
+   "frente": "Na ceia do Pessach, o que diz quem levanta os pães ázimos, e o que pergunta o mais novo?",
+   "verso": "Este é o pão da aflição que nossos pais comeram na terra do Egito; venha comer quem tem fome. O mais novo pergunta: por que esta noite é diferente de todas as outras?"
+  },
+  {
+   "id": "k4",
+   "tipo": "pergunta",
+   "frente": "Que dois jeitos de viver longe os exilados em Babilônia deixaram na Bíblia?",
+   "verso": "O Salmo 137 chora junto aos rios de Babilônia; a carta de Jeremias manda construir casas, plantar jardins e procurar a paz da cidade onde estão."
+  },
+  {
+   "id": "k5",
+   "tipo": "pergunta",
+   "frente": "Por que Espinosa duvidou, em 1670, que Moisés tivesse escrito a Torá?",
+   "verso": "Porque o texto fala de Moisés na terceira pessoa, conta a morte dele e o que veio depois, e chama lugares por nomes que eles ainda não tinham."
+  },
+  {
+   "id": "k6",
+   "tipo": "pergunta",
+   "frente": "Para Irineu, por que os evangelhos são quatro, nem mais nem menos?",
+   "verso": "Porque são quatro as regiões do mundo e quatro os ventos principais. Para a maioria dos estudiosos de hoje, os quatro são anônimos e foram escritos entre 70 e 100."
+  },
+  {
+   "id": "k7",
+   "tipo": "conexao",
+   "conexao": "c-v4-g06ec-maria-corao"
+  },
+  {
+   "id": "k8",
+   "tipo": "conexao",
+   "conexao": "c-v4-g06eb-exodo-libertacao"
+  },
+  {
+   "id": "k9",
+   "tipo": "conexao",
+   "conexao": "c-v4-g06-u40-exodo-diaspora"
+  },
+  {
+   "id": "k10",
+   "tipo": "sua-resposta",
+   "aposta": "ap1",
+   "dias": [
+    21,
+    365
+   ]
+  }
+ ],
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "A Bíblia Sagrada, contendo o Velho e o Novo Testamento, tradução de João Ferreira de Almeida, edição revista e corrigida (Lisboa, 1911), no Project Gutenberg, eBook 62383",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/62383",
+   "autor": "João Ferreira de Almeida (tradutor)",
+   "ano": 1911,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "O Corão em três traduções inglesas lado a lado: Abdullah Yusuf Ali, Marmaduke Pickthall e M. H. Shakir, Project Gutenberg, eBook 16955",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/16955",
+   "autor": "tradução de Abdullah Yusuf Ali, Marmaduke Pickthall e M. H. Shakir",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "The Koran, tradução inglesa de J. M. Rodwell, no Project Gutenberg, eBook 2800",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2800",
+   "autor": "tradução de J. M. Rodwell",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Pirkê Avot, The Sayings of the Jewish Fathers, tradução de Joseph I. Gorfinkle (1913), no Project Gutenberg, eBook 8547",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/8547",
+   "autor": "tradução de Joseph I. Gorfinkle",
+   "ano": 1913,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "The Union Haggadah: Home Service for the Passover, Central Conference of American Rabbis (1923), no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/unionhaggadah0000vari",
+   "autor": "Central Conference of American Rabbis",
+   "ano": 1923,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Flávio Josefo, Contra Apião, livro 1, capítulo 8, tradução de William Whiston, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=J.+Ap.+1.8",
+   "autor": "Flávio Josefo",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s7",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Baruch Spinoza",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/spinoza/",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s8",
+   "titulo": "Julius Wellhausen, Prolegomena to the History of Israel (1878), tradução inglesa de J. S. Black e A. Menzies (1885), no Project Gutenberg, eBook 4732",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/4732",
+   "autor": "Julius Wellhausen",
+   "ano": 1878,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s9",
+   "titulo": "Wikipedia em inglês, verbete Second Temple period",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Second_Temple_period",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s10",
+   "titulo": "Flávio Josefo, Antiguidades judaicas, livro 18, capítulo 1, tradução inglesa de William Whiston, no Project Gutenberg, eBook 2848",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2848",
+   "autor": "Flávio Josefo",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s11",
+   "titulo": "Joseph Klausner, Jesus of Nazareth: His Life, Times, and Teaching, tradução inglesa de Herbert Danby (Nova York, Macmillan, 1925), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/jesusofnazarethh0000klau",
+   "autor": "Joseph Klausner",
+   "ano": 1925,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s12",
+   "titulo": "Bíblia, versão inglesa King James (1611), no Project Gutenberg, eBook 10: Evangelho de Marcos",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s13",
+   "titulo": "Irineu de Lyon, Contra as heresias, livro 3, capítulos 1 e 11, em The Ante-Nicene Fathers, volume 1 (1885), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/antenicenefather01robe",
+   "autor": "Irineu de Lyon",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s14",
+   "titulo": "Wikipedia em inglês, verbete Gospel",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Gospel",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s15",
+   "titulo": "Wikipedia em inglês, verbete Birmingham Quran manuscript",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Birmingham_Quran_manuscript",
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

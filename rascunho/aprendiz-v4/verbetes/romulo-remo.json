@@ -1,0 +1,348 @@
+{
+ "v": 1,
+ "no": "romulo-remo",
+ "lote": "g02ia",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Romulus and Remus",
+  "Romulus",
+  "Remus",
+  "Rômulo",
+  "Remo",
+  "a loba de Roma",
+  "fundação de Roma",
+  "Ab Urbe Condita",
+  "Quirino"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Rômulo e Remo são os gêmeos que a tradição romana põe na fundação de Roma: filhos de uma vestal que aponta Marte como pai, jogados no Tibre, amamentados por uma loba e criados por um pastor, eles voltam para destronar o tio, brigam pela cidade nova, e Rômulo fica sozinho com ela."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-romulo-remo-moeda-ilion"
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O tio e a vestal",
+     "texto": [
+      "Em Alba Longa, Amúlio expulsa do trono o irmão mais velho, Numitor, mata os filhos dele e faz da sobrinha, Reia Sílvia, uma vestal, para que ela nunca tenha filhos. Mesmo assim ela dá à luz gêmeos e diz que o pai é o deus Marte. O rei manda prender a sacerdotisa e jogar os meninos no rio."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A loba",
+     "texto": [
+      "O Tibre tinha transbordado. Os homens do rei deixam o cesto na beira da água parada, onde hoje fica a figueira Ruminal. Quando a água baixa, uma loba com sede, atraída pelo choro, desce dos morros e dá de mamar aos meninos, tão mansa que os lambe. O pastor do rei, Fáustulo, a encontra assim. Leva os gêmeos para casa e os dá para a mulher, Larência, criar."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O reconhecimento",
+     "texto": [
+      "Os gêmeos crescem caçando e atacando bandidos, e dividem o que tomam com os pastores. Numa festa, a Lupercália, os bandidos os emboscam. Remo é levado preso a Numitor. Fáustulo, que sempre desconfiou de quem eram aqueles meninos, conta tudo a Rômulo, e Numitor também reconhece o neto. Os dois atacam o palácio por caminhos diferentes, e Amúlio é morto. Numitor volta a ser rei."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Os abutres e o muro",
+     "texto": [
+      "Os gêmeos querem fundar uma cidade onde foram deixados. Como nenhum é mais velho, pedem aos deuses um sinal: Rômulo olha do Palatino, Remo do Aventino. Remo vê primeiro seis abutres; Rômulo, depois, doze. Cada lado o aclama rei, e na briga Remo morre. A versão mais contada é outra: Remo pula por zombaria o muro novo, e Rômulo o mata dizendo assim será com quem pular os meus muros. A cidade leva o nome dele."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O rei que sumiu na tempestade",
+     "texto": [
+      "Um dia, Rômulo passa o exército em revista no Campo de Marte. Uma tempestade o cobre com uma nuvem tão densa que ninguém o vê, e quando o sol volta o trono está vazio. Os senadores dizem que um redemoinho o levou ao céu, e o povo o aclama deus, filho de um deus. Próculo Júlio jura que Rômulo desceu do céu e lhe disse: vai e diz aos romanos que os deuses querem a minha Roma como cabeça do mundo."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Numitor",
+        "linha": "O irmão mais velho, rei de Alba Longa por herança, tirado do trono.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Amúlio",
+        "outros_nomes": [
+         "Amulius"
+        ],
+        "linha": "O irmão mais novo, que toma o trono e quer que a sobrinha nunca tenha filhos.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Reia Sílvia",
+        "outros_nomes": [
+         "Rea Silvia",
+         "Ília"
+        ],
+        "linha": "Filha de Numitor, feita vestal à força; mãe dos gêmeos.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Marte",
+        "outros_nomes": [
+         "Mars"
+        ],
+        "linha": "O deus que Reia Sílvia diz ser o pai dos meninos.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Fáustulo",
+        "outros_nomes": [
+         "Faustulus"
+        ],
+        "linha": "Pastor do rei, que acha os meninos com a loba e os leva para casa.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Larência",
+        "outros_nomes": [
+         "Acca Larentia"
+        ],
+        "linha": "Mulher de Fáustulo, que cria os gêmeos.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Rômulo",
+        "outros_nomes": [
+         "Romulus",
+         "Quirino"
+        ],
+        "linha": "Um dos gêmeos; olha os pássaros do monte Palatino. Como deus, será Quirino.",
+        "afirma": "f6"
+       },
+       {
+        "nome": "Remo",
+        "outros_nomes": [
+         "Remus"
+        ],
+        "linha": "O outro gêmeo; olha os pássaros do monte Aventino.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Próculo Júlio",
+        "outros_nomes": [
+         "Proculus Iulius"
+        ],
+        "linha": "Romano respeitado que diz ter visto Rômulo depois de sumido.",
+        "afirma": "f5"
+       }
+      ]
+     },
+     "descricao": "Nove nomes da história: Numitor, o rei tirado do trono; Amúlio, o irmão que o tira; Reia Sílvia, a mãe dos gêmeos; Marte, o pai que ela aponta; Fáustulo, o pastor; Larência, a mulher dele; Rômulo e Remo, os gêmeos; e Próculo Júlio, que diz ter visto Rômulo depois de sumido."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Lívio duvida, Plutarco conta as fontes",
+     "texto": [
+      "O próprio Lívio conta mais de uma versão. Da loba, lembra que alguns escritores acham que Larência era chamada de loba pelos pastores por causa da vida que levava, e que daí teria vindo o milagre. Da morte de Remo, dá duas. Do fim de Rômulo, diz que alguns sussurravam que os senadores o tinham despedaçado; ele segue a versão mais comum, a do céu.",
+      "Plutarco diz que a versão mais aceita foi publicada primeiro entre os gregos por Díocles de Pepareto, e que Fábio Pictor o segue na maior parte. Conta também que Roma faz aniversário em 21 de abril, dia de uma festa antiga de pastores, a Parília, e que um amigo de Varrão, Tarúcio, calculou pelos astros o dia em que Rômulo foi concebido, nasceu e fundou a cidade."
+     ],
+     "afirma": [
+      "f2",
+      "f4",
+      "f5",
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g02ia-romulo-eneida"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Proca deixou o trono de Alba a Numitor, o filho mais velho, mas Amúlio expulsou o irmão e tomou a coroa; matou os filhos de Numitor e fez da filha dele, Rea Sílvia, uma vestal, para tirar dela, com a desculpa de honrá-la, toda esperança de ter filhos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lívio, História de Roma, livro 1, capítulo 3, na tradução inglesa de Canon Roberts (1912)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "A vestal foi violada e teve gêmeos; disse que o pai era Marte, ou porque acreditava nisso, ou para que a falta parecesse menor se a causa fosse um deus. O rei mandou prendê-la e jogar os meninos no rio. O Tibre tinha transbordado, e os homens deixaram o cesto na beira da água parada, onde hoje fica a figueira Ruminal. Quando a água baixou, uma loba com sede, vinda dos morros em volta e atraída pelo choro, deu de mamar aos meninos e os lambia quando o pastor do rei, Fáustulo, a encontrou. Ele os levou para casa e os deu para a mulher, Larência, criar. Alguns escritores acham que Larência era chamada de loba pelos pastores por causa da vida que levava, e que daí veio a história maravilhosa.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lívio, História de Roma, livro 1, capítulo 4, na tradução inglesa de Canon Roberts (1912)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Crescidos, os gêmeos caçavam, atacavam bandidos carregados de presa e dividiam o que tomavam com os pastores. Durante a festa da Lupercália, no Palatino, bandidos emboscaram os gêmeos; Remo foi preso e entregue a Numitor. Fáustulo, que desconfiava que criava filhos de rei, contou tudo a Rômulo, e Numitor também reconheceu o neto. Os dois atacaram o palácio por caminhos diferentes, e o rei Amúlio foi morto; Numitor voltou ao trono. Os gêmeos quiseram fundar uma cidade onde tinham sido deixados e, como eram gêmeos e nenhum podia se dizer mais velho, pediram aos deuses do lugar, pelo voo dos pássaros, quem lhe daria o nome: Rômulo escolheu o Palatino, Remo o Aventino.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lívio, História de Roma, livro 1, capítulos 5 e 6, na tradução inglesa de Canon Roberts (1912)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Remo foi o primeiro a receber um sinal: seis abutres. Depois apareceram doze a Rômulo. Cada lado aclamou o seu como rei, uns pela prioridade, outros pelo número de aves; na briga, Remo foi morto. A versão mais comum é que Remo pulou, por desprezo, os muros novos, e Rômulo o matou dizendo: assim será com todo aquele que pular os meus muros. Rômulo ficou sozinho no poder, e a cidade recebeu o nome do fundador.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lívio, História de Roma, livro 1, capítulo 7, na tradução inglesa de Canon Roberts (1912)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Rômulo passava o exército em revista no Campo de Marte quando uma tempestade o cobriu com uma nuvem tão densa que ele sumiu da vista de todos e não foi mais visto na terra. Os senadores disseram que um redemoinho o levou ao céu, e todos o aclamaram deus, filho de um deus, rei e pai de Roma. Alguns, diz Lívio, insinuavam em segredo que os senadores o tinham despedaçado; ele segue a outra versão. Próculo Júlio contou à assembleia que Rômulo desceu do céu ao amanhecer e lhe disse: vai e diz aos romanos que é vontade do céu que a minha Roma seja a cabeça do mundo.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lívio, História de Roma, livro 1, capítulo 16, na tradução inglesa de Canon Roberts (1912)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Plutarco diz que a versão mais aceita da história foi publicada primeiro entre os gregos, no essencial, por Díocles de Pepareto, e que Fábio Pictor o segue na maior parte, com variações. Diz também que todos concordam que a cidade foi fundada em 21 de abril, dia que os romanos festejam como aniversário da pátria, e em que antes já havia uma festa de pastores, a Parília; e que Tarúcio, companheiro de Varrão, calculou pelos astros o dia e a hora em que Rômulo foi concebido, nasceu e fundou Roma. No relato de Plutarco, Rômulo aparece depois de sumido e diz que será, para os romanos, o deus Quirino.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-romulo-remo-c1",
+   "tipo": "pergunta",
+   "frente": "Em Lívio, quantos abutres vê Remo, e quantos vê Rômulo?",
+   "verso": "Remo vê seis, primeiro. Rômulo vê doze, depois."
+  },
+  {
+   "id": "v-romulo-remo-c2",
+   "tipo": "pergunta",
+   "frente": "Em que dia os romanos festejavam o aniversário da fundação de Roma, segundo Plutarco?",
+   "verso": "Em 21 de abril, dia da Parília, uma festa de pastores mais antiga que a cidade."
+  },
+  {
+   "id": "v-romulo-remo-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g02ia-romulo-heroi"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Lívio, História de Roma, livro 1, capítulo 4, na tradução inglesa de Canon Roberts, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=1:chapter=4",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A história contada por Lívio, capítulo por capítulo, do tio usurpador ao rei que some."
+  },
+  {
+   "site": {
+    "titulo": "Plutarco, Vida de Rômulo, na tradução inglesa de Bernadotte Perrin, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Rom.+3",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A outra grande versão antiga, que compara as fontes."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Lívio, História de Roma, livro 1, capítulos 3 a 7, tradução de Canon Roberts (1912), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=1:chapter=3",
+   "autor": "Tito Lívio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Lívio, História de Roma, livro 1, capítulo 16, tradução de Canon Roberts (1912), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0026:book=1:chapter=16",
+   "autor": "Tito Lívio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Plutarco, Vida de Rômulo, capítulos 3, 12 e 28, tradução de Bernadotte Perrin (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Rom.+12",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

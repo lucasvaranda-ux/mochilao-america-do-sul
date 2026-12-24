@@ -1,0 +1,303 @@
+{
+ "v": 1,
+ "no": "geo-rota-seda",
+ "lote": "g10ia",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Silk Road",
+  "Seidenstraße",
+  "Rota da Seda vista da sela",
+  "Rotas da Seda",
+  "Caminho de Tana a Catai"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Rota da Seda é o nome que um geógrafo alemão popularizou em 1877 para os caminhos entre a China e o Mediterrâneo. Vista da sela, ela sempre dependeu de quem mandava nas estepes: os xiongnu que prendiam os enviados chineses, os mongóis armados que andavam pela estrada."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Os caminhos passavam por terras de outros povos. O primeiro enviado chinês, Zhang Qian, levava como companheiro um homem chamado Kan Fu, um hu, palavra que o tradutor Friedrich Hirth verte por tártaro, que antes fora escravo. Os xiongnu o prenderam duas vezes. Em Dayuan, no vale de Fergana, deram-lhe guias pelas estradas de posta até a Sogdiana.",
+      "Quase 1.500 anos depois, um manual de comércio de Florença avisava que o mercador ia encontrar mongóis armados pelo caminho e que a estrada era segura de dia e de noite. O perigo vinha quando um senhor morria e ainda não havia outro."
+     ],
+     "afirma": [
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": -140,
+      "ate": 2014,
+      "marcos": [
+       {
+        "ano": -140,
+        "titulo": "Zhang Qian sai, entre 140 e 134 a.C.",
+        "afirma": "f2"
+       },
+       {
+        "ano": -126,
+        "titulo": "Zhang Qian volta à China",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1340,
+        "titulo": "O manual de Pegolotti, de Tana a Catai",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1877,
+        "titulo": "Richthofen populariza o nome Rota da Seda",
+        "afirma": "f1"
+       },
+       {
+        "ano": 2012,
+        "titulo": "Valerie Hansen revê a história da Rota",
+        "afirma": "f5"
+       },
+       {
+        "ano": 2014,
+        "titulo": "O corredor Chang'an a Tianshan na Unesco",
+        "afirma": "f1"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Da corte chinesa",
+        "afirma": [
+         "f2",
+         "f3"
+        ]
+       },
+       {
+        "titulo": "De quem estuda a Rota hoje",
+        "afirma": [
+         "f1",
+         "f5"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de c. 140 a.C. a 2014: a saída de Zhang Qian para achar os yuezhi (entre 140 e 134 a.C.), a volta dele (126 a.C.), o manual de comércio de Pegolotti (c. 1340), o nome Rota da Seda popularizado por Richthofen (1877), o livro de Valerie Hansen (2012) e a entrada de um trecho dos caminhos na lista do Patrimônio Mundial (2014). Embaixo, o que diz a corte chinesa e o que dizem os estudiosos de hoje."
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O enviado",
+     "texto": [
+      "Entre 140 e 134 a.C., o imperador da China quis se aliar aos yuezhi, que os xiongnu tinham expulsado, para atacar os xiongnu. Zhang Qian se ofereceu. Os xiongnu o prenderam, e o chefe deles disse: se eu mandasse enviados ao sul, a China deixaria? Zhang Qian ficou preso mais de dez anos e ganhou uma esposa e um filho.",
+      "Fugiu para o oeste e chegou aos yuezhi, que já viviam em paz na Báctria e não queriam mais vingança. Na volta foi preso outra vez, fugiu com a esposa e com Kan Fu e chegou em 126 a.C. Mais tarde voltou ao oeste com trezentos homens, ouro e seda."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O manual do mercador",
+     "texto": [
+      "Por volta de 1340, Francesco Pegolotti, agente da companhia dos Bardi, de Florença, escreveu um manual para mercadores. Ensina o caminho de Tana, no mar de Azov, a Astracã, Sarai, Urgench, Otrar, Almalik e Ganzhou, até Hangzhou e Cambalec, a Pequim de hoje. Manda deixar a barba crescer, levar um bom intérprete e comida para vinte e cinco dias. Diz que em Catai o dinheiro é de papel."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A corte e a estepe",
+     "texto": [
+      "Os textos chineses contam a Rota do lado da corte. Para Zhang Qian, aliar-se aos wusun era cortar o braço direito dos xiongnu, e os povos do oeste podiam virar súditos. O chefe dos xiongnu, que o prendeu, aparece na mesma crônica fazendo a pergunta de volta: os yuezhi ficam ao norte de nós, como a China pode mandar enviados até eles? Se eu quisesse mandar enviados ao sul, a China deixaria?"
+     ],
+     "afirma": [
+      "f3",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Rota de seda ou de vizinhos?",
+     "texto": [
+      "O próprio nome é discutido. A historiadora Valerie Hansen, lendo contratos, cartas e recibos achados nos desertos, diz que o comércio de longa distância foi pequeno, que o grande motor foi o Estado chinês pagando os soldados da fronteira em seda, e que o mais importante que viajou foram religiões, línguas e o papel. Outros historiadores acham que ela subestima o pequeno comércio somado, as rotas da estepe e do mar e o papel dos nômades."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "O nome vem do alemão Seidenstraße, popularizado em 1877 pelo geógrafo Ferdinand von Richthofen, embora o termo já fosse usado algumas décadas antes; o primeiro livro chamado A Rota da Seda é do sueco Sven Hedin, de 1938. Em 2014, a Unesco pôs o corredor Chang'an a Tianshan na lista do Patrimônio Mundial.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o mapa de Richthofen e os artigos que discutem quem cunhou o termo não foram abertos.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "No período Kien-yuan (140 a 134 a.C.), Zhang Qian partiu como enviado aos yuezhi, levando Kan Fu, um hu que fora escravo. Os xiongnu o prenderam; o chefe deles perguntou se a China deixaria ele mandar enviados ao sul, e o reteve mais de dez anos, dando-lhe esposa e um filho. Zhang Qian fugiu para Dayuan, que lhe deu escolta pelas estradas de posta até a Sogdiana e daí aos yuezhi, que viviam em paz na Báctria e não queriam mais vingança. Na volta foi preso de novo, fugiu com a esposa e Kan Fu e voltou em 126 a.C.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Zhang Qian propôs ao imperador uma aliança com os wusun, o que seria como cortar o braço direito, o lado oeste, dos xiongnu, e convidar os países do oeste a se tornarem súditos. O imperador o mandou com 300 homens, dois cavalos para cada, bois e ovelhas aos milhares e presentes de ouro e seda no valor de milhões.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O manual de Pegolotti, agente da companhia dos Bardi, de Florença, escrito por volta de 1340, dá o caminho de Tana a Astracã, Sarai, Saraichik, Urgench, Otrar, Almalik e Ganzhou até um rio que desce a Hangzhou e, dali, trinta dias até Cambalec. Manda deixar a barba crescer, levar um bom intérprete em Tana e comida para vinte e cinco dias; diz que se acham mongóis armados na estrada, todos os dias no trecho de Otrar a Almalik, que o caminho de Tana a Catai é perfeitamente seguro de dia e de noite, segundo os mercadores que o fizeram, salvo quando um senhor morre e o novo ainda não foi proclamado, e que em Catai o dinheiro é de papel.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Valerie Hansen e outros historiadores discordam sobre o que foi a Rota da Seda.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que resume o livro de Hansen (2012) e as resenhas; nem o livro nem as resenhas foram abertos.",
+   "de_quem": "Valerie Hansen, The Silk Road: A New History (2012), e as resenhas de Johan Elverskog, Charles Holcombe e Xinru Liu, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Pelos documentos do dia a dia achados nos desertos, como contratos, cartas e recibos, o comércio de longa distância foi pequeno e quase todo local, feito por mascates; o grande estímulo foi o Estado chinês, que pagava as guarnições da fronteira em rolos de seda; o que mais importou foi a passagem de religiões, línguas e técnicas, sobretudo o papel.",
+     "de_quem": "Valerie Hansen, The Silk Road: A New History (2012), segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Elverskog duvida da tese do comércio pequeno; Holcombe lembra que o pequeno comércio somado pode ter pesado mais e que as rotas da estepe e do mar podem ter rivalizado com a dos oásis; Xinru Liu nota que o papel dos nômades da estepe quase não aparece no livro.",
+     "de_quem": "Johan Elverskog (2015), Charles Holcombe e Xinru Liu, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-geo-rota-seda-c1",
+   "tipo": "pergunta",
+   "frente": "Quem popularizou o nome Rota da Seda, e quando?",
+   "verso": "O geógrafo alemão Ferdinand von Richthofen, em 1877. O termo já existia algumas décadas antes."
+  },
+  {
+   "id": "v-geo-rota-seda-c2",
+   "tipo": "pergunta",
+   "frente": "O que o manual de Pegolotti, de cerca de 1340, diz da estrada de Tana a Catai?",
+   "verso": "Que era perfeitamente segura, de dia e de noite, segundo os mercadores, salvo quando um senhor morria e o novo ainda não tinha sido proclamado."
+  },
+  {
+   "id": "v-geo-rota-seda-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10ia-rota-zhang"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Friedrich Hirth, The Story of Chang K'ién (1917), no Internet Archive",
+    "url": "https://archive.org/details/jstor-592911",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 123 de Sima Qian em inglês, com a viagem de Zhang Qian contada pela corte."
+  },
+  {
+   "site": {
+    "titulo": "Henry Yule, Cathay and the Way Thither, volume 3 (1914), no Internet Archive",
+    "url": "https://archive.org/details/cathaywaythither03yule",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O manual de Pegolotti traduzido, com o caminho de Tana a Pequim e os conselhos ao mercador."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Wikipedia em inglês, verbete Silk Road",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Silk_Road",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Sima Qian, Shiji, capítulo 123, na tradução de Friedrich Hirth, The Story of Chang K'ién, China's Pioneer in Western Asia, Journal of the American Oriental Society 37 (1917), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/jstor-592911",
+   "autor": "Sima Qian",
+   "ano": 1917,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Francesco Balducci Pegolotti, Pratica della mercatura (c. 1340), capítulos 1 e 2, em Henry Yule, Cathay and the Way Thither, volume 3 (Hakluyt Society, 1914), páginas 146 a 155, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cathaywaythither03yule",
+   "autor": "Francesco Balducci Pegolotti",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete The Silk Road: A New History",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/The_Silk_Road:_A_New_History",
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

@@ -1,0 +1,291 @@
+{
+ "v": 1,
+ "no": "casas-da-lua",
+ "lote": "g04ib",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Nakshatras",
+  "Manazil al-qamar",
+  "Mansões lunares",
+  "Lunar mansions",
+  "Xiu",
+  "28 mansões",
+  "Estações da Lua",
+  "Moradas da Lua"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A Lua leva pouco mais de 27 dias para dar a volta no céu, passando pelas mesmas estrelas. Por isso, diz al-Biruni no século 11, os hindus dividem o caminho dela em 27 partes, uma para cada dia, como dividem o do Sol em doze signos.",
+      "Índia, Arábia e China fizeram casas assim, de 27 ou 28. Foi o mesmo céu que deu a mesma ideia, ou uma ideia que viajou?"
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Como cada povo dividiu o caminho da Lua?",
+      "linhas": [
+       {
+        "povo": "Índia",
+        "no": "jyotish",
+        "afirma": "f1",
+        "parecido": "o caminho da Lua dividido em casas, cada uma com as suas estrelas",
+        "diferente": "27 casas iguais, e às vezes uma a mais, Abhijit; as casas são filhas de Prajapati",
+        "contato": "provado",
+        "conexao": "c-v4-g04ib-casas-jyotish"
+       },
+       {
+        "povo": "Árabes",
+        "no": "corao",
+        "afirma": "f2",
+        "parecido": "28 moradas, uma para cada noite em que a Lua se vê",
+        "diferente": "contam a partir da primeira vez que a Lua aparece no oeste, pelas estrelas por onde ela passa",
+        "contato": "provado",
+        "conexao": "c-v4-g04ib-casas-jyotish"
+       },
+       {
+        "povo": "China",
+        "no": "calendario-chines",
+        "afirma": "f3",
+        "parecido": "28 casas no caminho da Lua",
+        "diferente": "agrupadas em quatro quartos de sete, cada quarto com um animal",
+        "contato": "nao-se-sabe"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com três linhas. Índia: as casas da Lua são 27, filhas de Prajapati casadas com a Lua, e às vezes viram 28. Árabes: o Corão diz que Deus marcou para a Lua as suas moradas; são 28. China: o Livro dos Documentos marca as estações pelas estrelas de casas como Niao e Mao; são 28, em quatro quartos de sete. Índia e Arábia: contato provado por al-Biruni. China: não se sabe."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Índia: as filhas de Prajapati",
+     "texto": [
+      "Al-Biruni ouviu dos hindus que as casas da Lua são filhas de Prajapati, casadas com a Lua. A Lua gostava mais de Rohini e a preferia às outras. As irmãs, com ciúme, foram se queixar ao pai, que tentou pôr paz e não conseguiu. Então amaldiçoou a Lua, e o rosto dela ficou leproso.",
+      "A Lua se arrependeu. Prajapati disse que a sua palavra não podia ser desfeita, mas que cobriria a vergonha dela durante metade de cada mês."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Árabes: as moradas da Lua",
+     "texto": [
+      "No Corão, Deus fez do Sol um esplendor e da Lua uma luz, e mediu as etapas dela, para que se saiba o número dos anos e a conta do tempo. Para a Lua, Deus marcou as suas moradas, até ela voltar fina como uma folha velha de palmeira.",
+      "Os árabes, conta al-Biruni, contam as moradas a partir da primeira vez que a Lua aparece no oeste até deixar de ser vista no leste, e usam as estrelas fixas por onde ela passa ou de que chega perto."
+     ],
+     "afirma": [
+      "f2",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "China: as estrelas das estações",
+     "texto": [
+      "No Livro dos Documentos, o imperador Yao manda um dos irmãos Hsi receber o Sol nascente no Vale Brilhante, e outros irmãos marcarem as outras estações. O dia tem a duração média, e a estrela está em Niao: é o meio da primavera. O dia é o mais longo, e a estrela está em Hwo: é o meio do verão. A noite tem a duração média, e a estrela está em Hsu: é o meio do outono. O dia é o mais curto, e a estrela está em Mao: é o meio do inverno.",
+      "Para o tradutor James Legge, esses nomes são de casas da Lua: Hwo é a casa Fang, e Mao são as Plêiades."
+     ],
+     "afirma": [
+      "f3",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Índia e Arábia: contato provado. Por volta de 1030, al-Biruni pôs as duas listas lado a lado, em árabe. Os hindus contam 27 casas iguais e às vezes acrescentam uma; os árabes contam 28. Ele diz que os astrônomos e os autores árabes dos livros de anwa se enganavam quando contavam que os hindus tinham 28 e deixavam uma de fora.",
+      "China e as outras duas: não se sabe. As fontes abertas aqui descrevem as 28 casas chinesas e lembram que a Índia tem um sistema parecido, mas não mostram contato entre elas."
+     ],
+     "afirma": [
+      "f4",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "A semelhança pode vir só da Lua. Quem olha o céu por algumas semanas vê a Lua passar pelas mesmas estrelas em pouco mais de 27 dias; daí sai o número 27 ou 28, sem ninguém precisar copiar ninguém.",
+      "E as diferenças são grandes. A Índia faz 27 partes iguais; os árabes contam pelas noites em que a Lua se vê; a China junta as 28 casas em quatro quartos de sete, com quatro animais: o Dragão azul no leste, a Tartaruga negra no norte, o Tigre branco no oeste e o Pássaro vermelho no sul. Parecido não é prova."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "As casas da Lua são as filhas de Prajapati, com quem a Lua é casada. A Lua gostava mais de Rohini e a preferia às outras; as irmãs, com ciúme, se queixaram ao pai, que tentou manter a paz e não conseguiu. Então ele amaldiçoou a Lua, cujo rosto ficou leproso. A Lua se arrependeu, e Prajapati respondeu: a minha palavra é uma só e não pode ser desfeita, mas cobrirei a tua vergonha durante metade de cada mês.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os hindus, como al-Biruni ouviu e anotou por volta de 1030, em Alberuni's India, capítulo 58, na tradução inglesa de Edward C. Sachau (1888)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Ele é quem fez do Sol um esplendor e da Lua uma luz, e mediu as etapas dela, para que saibais o número dos anos e a conta do tempo. E para a Lua marcamos moradas, até ela voltar como uma folha velha e seca de palmeira.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o Corão, surata 10, versículo 5, e surata 36, versículo 39, nas traduções inglesas de Pickthall e Yusuf Ali",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Yao manda Hsi receber o Sol nascente no Vale Brilhante: o dia tem a duração média, e a estrela está em Niao; assim se fixa o meio da primavera. O dia mais longo, com a estrela em Hwo, marca o meio do verão; a noite média, com a estrela em Hsu, o meio do outono; o dia mais curto, com a estrela em Mao, o meio do inverno.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o Livro dos Documentos (Shu jing), Cânone de Yao, capítulo 2, na tradução inglesa de James Legge (1879)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Al-Biruni escreve que os hindus usam as casas da Lua como os signos: dividem o caminho do Sol em 27 partes iguais, de 13 graus e um terço cada, porque a Lua percorre todo o caminho em 27 dias e um terço. Os árabes determinam as suas casas desde a primeira vez que a Lua se vê no oeste até ela deixar de ser vista no leste, numa conta que dá 27 e pouco mais de um terço, em que a fração vale um dia inteiro, o que dá 28; eles ficam perto do caminho da Lua e usam só as estrelas fixas com que ela se junta ou de que passa perto. Os hindus contam também a Águia que cai, e assim chegam a 28. Os astrônomos e os autores dos livros de anwa erravam ao dizer que os hindus têm 28 casas e deixam uma de fora: eles têm 27 e às vezes acrescentam uma.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "James Legge escreve que a divisão mais comum e mais antiga do caminho do Sol na China é a das 28 casas da Lua, agrupadas em quatro classes de sete, dadas aos quatro quartos do céu. Dos espaços que Yao cita, Niao é o nome geral das sete casas do sul, Hwo é um nome antigo de Fang, a casa do meio do leste, e Mao corresponde às Plêiades.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Os astrônomos chineses dividiram o céu em quatro regiões, os Quatro Símbolos, cada uma com sete casas: o Dragão azul no leste, a Tartaruga negra no norte, o Tigre branco no oeste e o Pássaro vermelho no sul. O sistema das casas da Lua também foi usado no Japão antigo. Na Índia há um sistema parecido, os nakshatras.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que não discute se os sistemas da China e da Índia têm a mesma origem; os estudos sobre essa origem não foram abertos.",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-casas-da-lua-c1",
+   "tipo": "pergunta",
+   "frente": "Por que tantas listas de casas da Lua têm 27 ou 28 casas?",
+   "verso": "Porque a Lua leva pouco mais de 27 dias para dar a volta no céu, passando pelas mesmas estrelas."
+  },
+  {
+   "id": "v-casas-da-lua-c2",
+   "tipo": "pergunta",
+   "frente": "Pela história que al-Biruni ouviu na Índia, quem são as casas da Lua?",
+   "verso": "As filhas de Prajapati, casadas com a Lua, que preferia Rohini."
+  },
+  {
+   "id": "v-casas-da-lua-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g04ib-casas-jyotish"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Alberuni's India, volume 2, tradução de Edward C. Sachau (1888), no Internet Archive",
+    "url": "https://archive.org/details/alberunisindiaac02biruuoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 56, sobre as casas da Lua, em que al-Biruni compara a Índia e a Arábia."
+  },
+  {
+   "site": {
+    "titulo": "James Legge, The Sacred Books of China, parte 1, o Shu King (1879), no Internet Archive",
+    "url": "https://archive.org/details/sacredbooksofpt100confuoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O Cânone de Yao e a explicação de Legge sobre as 28 casas chinesas."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por quem pratica o jyotish, por um estudioso muçulmano dos manazil nem por uma historiadora da astronomia chinesa."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Alberuni's India, volume 2, capítulos 56 e 58, tradução de Edward C. Sachau (Londres, 1888), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/alberunisindiaac02biruuoft",
+   "autor": "al-Biruni",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Three translations of the Koran side by side (Yusuf Ali, Pickthall e Shakir), suratas 10.5 e 36.39, no Project Gutenberg",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/16955",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "James Legge, The Sacred Books of China: The Texts of Confucianism, parte 1, The Shu King (Oxford, 1879), introdução e Cânone de Yao, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/sacredbooksofpt100confuoft",
+   "autor": "James Legge (tradutor)",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Twenty-Eight Mansions",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Twenty-Eight_Mansions",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do lote g04ib, no molde convergência. A lista védica das casas, com os deuses de cada uma, está no verbete jyotish (G8); aqui a Índia entra pela história de Rohini que al-Biruni ouviu. O caixão laqueado do marquês Yi de Zeng (433 a.C.), com os 28 nomes, ficou de fora: as páginas que o descrevem (museu de Hubei, Universidade de Washington) não estão em hosts liberados."
+}

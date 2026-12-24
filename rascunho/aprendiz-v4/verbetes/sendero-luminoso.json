@@ -1,0 +1,261 @@
+{
+ "v": 1,
+ "no": "sendero-luminoso",
+ "lote": "g12ie",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Shining Path",
+  "PCP-SL",
+  "Partido Comunista del Perú",
+  "Comisión de la Verdad y Reconciliación",
+  "Hatun Willakuy",
+  "Abimael Guzmán",
+  "conflicto armado interno"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em 1980, o Sendero Luminoso, um partido maoísta, declarou guerra ao Estado peruano. Até 2000, a guerra e a repressão mataram cerca de 69 mil pessoas, numa estimativa da Comissão da Verdade que vai de 61 mil a 77 mil. A maioria dos mortos era gente do campo que falava quíchua."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: as urnas de Chuschi",
+     "texto": [
+      "Em 17 de maio de 1980, véspera das eleições que fechavam doze anos de ditadura militar, cinco homens armados e encapuzados entraram no lugar onde se guardavam as urnas em Chuschi, em Ayacucho, e queimaram onze. Os jornais de Lima mal noticiaram. O Partido Comunista do Peru, Sendero Luminoso, chamou o ato de começo da luta armada."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: Lucanamarca, Putis, Accomarca",
+     "texto": [
+      "Em 3 de abril de 1983, uns oitenta senderistas desceram sobre a comunidade de Lucanamarca e mataram 69 pessoas, homens, mulheres, crianças e velhos. Do outro lado, em setembro de 1984, 117 pessoas foram mortas em Putis, provavelmente por militares, que as fizeram cavar as próprias covas; em 1985, patrulhas do exército mataram 69 pessoas em Accomarca.",
+      "Em setembro de 1992, Abimael Guzmán, o chefe do Sendero, foi preso. Para a Comissão, a captura foi catastrófica para o partido."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: o relatório",
+     "texto": [
+      "Em 28 de agosto de 2003, a Comissão da Verdade e Reconciliação entregou ao país o relatório final. A versão resumida se chama Hatun Willakuy, grande relato, em quíchua."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "A Comissão mostrou que a violência não bateu igual em todos. Três em cada quatro mortos falavam quíchua ou outra língua nativa como língua materna, num país em que só 16% falavam assim; quatro em cada cinco viviam no campo. Mais de 40% dos mortos eram de Ayacucho."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-sendero-luminoso-teta-assustada"
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g12ie-sendero-quichua",
+      "c-v4-g12ie-sendero-mao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Guzmán contou Lucanamarca, numa entrevista de 1988, como um golpe planejado pela direção do partido contra os camponeses que se rebelavam: houve excesso, disse, mas o principal foi o golpe.",
+      "A Comissão da Verdade conta outra guerra: o Sendero foi o principal responsável pelas mortes, 54% das que foram contadas a ela, com terror sistemático; e os agentes do Estado também cometeram violações graves, muitas vezes impunes, sob governos civis eleitos. Muitos no Peru acharam o relatório parcial contra os militares, e muitos não aceitam chamar de vítimas os senderistas mortos."
+     ],
+     "afirma": [
+      "f4",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "O relatório da CVR conta que, em 17 de maio de 1980, na localidade de Chuschi, em Ayacucho, cinco sujeitos armados e encapuzados entraram no local onde se guardavam as urnas e os cadernos para as eleições do dia seguinte e queimaram onze urnas; o fato mereceu pouca atenção nos jornais de Lima, mas foi reivindicado pelo PCP-SL como o início da luta armada. A decisão de iniciar a guerra popular foi tomada quando, depois de doze anos de ditadura militar, o Peru começava uma transição democrática.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "A CVR estima em 69.280 o número de vítimas fatais do conflito, num intervalo de confiança de 95% cujos limites são 61.007 e 77.552 pessoas. Pelos testemunhos recebidos, 54% das vítimas fatais relatadas à Comissão foram causadas pelo PCP-SL; sobre a estimativa total, a responsabilidade atribuída ao PCP-SL é de 46%.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "A CVR constatou que 75% das vítimas fatais tinham o quíchua ou outra língua nativa como idioma materno, contra 16% da população peruana no censo de 1993; que 79% das vítimas relatadas viviam em zonas rurais; e que o departamento de Ayacucho concentra mais de 40% dos mortos e desaparecidos relatados à Comissão.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Em 3 de abril de 1983, uns oitenta senderistas atacaram Lucanamarca, matando camponeses, mulheres e homens, crianças e velhos: 69 pessoas morreram. Em 1988, na chamada Entrevista do Século, Abimael Guzmán reivindicou o massacre como decisão da direção central do partido, uma resposta contundente às milícias camponesas, e disse que houve excesso, mas que o principal foi o golpe. Em setembro de 1984, 117 pessoas foram mortas em Putis, presumivelmente por militares, que as fizeram cavar as próprias covas; em 1985 descobriram-se as fossas das matanças feitas por patrulhas do exército em Pucayacu e Accomarca, onde morreram 7 e 69 pessoas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Abimael Guzmán foi capturado em setembro de 1992, junto com Elena Iparraguirre e Laura Zambrano, e a captura foi catastrófica para o PCP-SL. Em 28 de agosto de 2003, a Comissão da Verdade e Reconciliação entregou ao país o relatório final sobre a violência de 1980 a 2000; a versão resumida, de grande circulação, chama-se Hatun Willakuy, grande relato.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Quem fez o quê na guerra é contado de jeitos diferentes pelo Sendero, pela Comissão da Verdade e pelos críticos do relatório.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O lado dos críticos vem da Wikipedia em inglês, e os textos deles não foram abertos. A versão longa do relatório não foi lida, só a resumida.",
+   "de_quem": "Abimael Guzmán (1988), a Comissão da Verdade e Reconciliação (2003) e os críticos do relatório",
+   "lados": [
+    {
+     "texto": "Para Guzmán, Lucanamarca foi uma resposta planejada pela direção central contra as milícias camponesas; houve excesso, que é o aspecto negativo, mas o principal foi dar um golpe contundente.",
+     "de_quem": "Abimael Guzmán, na Entrevista do Século (1988), citado pela CVR",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para a CVR, a causa imediata do conflito foi a decisão do PCP-SL de iniciar a guerra popular, com métodos de terror sistemático; e os agentes do Estado cometeram muitas violações dos direitos humanos, sobretudo nos períodos de governos civis eleitos, que deixaram a luta nas mãos das forças armadas.",
+     "de_quem": "Comissão da Verdade e Reconciliação, Hatun Willakuy",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Muitos dizem que o relatório é parcial contra os militares peruanos, e muitos defendem que os membros do Sendero eram terroristas e não deveriam ser contados como vítimas.",
+     "de_quem": "críticos do relatório no Peru, segundo a Wikipedia em inglês",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-sendero-luminoso-c1",
+   "tipo": "pergunta",
+   "frente": "Que ato o Sendero Luminoso chamou de início da luta armada?",
+   "verso": "A queima de onze urnas em Chuschi, Ayacucho, em 17 de maio de 1980, véspera das eleições."
+  },
+  {
+   "id": "v-sendero-luminoso-c2",
+   "tipo": "pergunta",
+   "frente": "Que língua materna tinham três em cada quatro mortos da guerra, segundo a Comissão da Verdade?",
+   "verso": "O quíchua ou outra língua nativa, num país em que só 16% falavam assim."
+  },
+  {
+   "id": "v-sendero-luminoso-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ie-sendero-quichua"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-v4-sendero-luminoso-teta-assustada",
+   "por_que": "Ficção de 2009 sobre uma filha que herda o medo do que a mãe viveu na guerra."
+  },
+  {
+   "site": {
+    "titulo": "Hatun Willakuy, a versão resumida do relatório da Comissão da Verdade, no Internet Archive",
+    "url": "https://archive.org/details/hatun_willakuy_CVR",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O relatório, de domínio público, com os testemunhos e os números."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém das famílias de vítimas de Ayacucho."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Comisión de la Verdad y Reconciliación, Hatun Willakuy: versión abreviada del Informe Final (Lima, Comisión de Entrega de la CVR, 2004, reimpressão de 2008), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/hatun_willakuy_CVR",
+   "autor": "Comisión de la Verdad y Reconciliación",
+   "ano": 2004,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Truth and Reconciliation Commission (Peru)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(Peru)",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G12, lote g12ie. O Hatun Willakuy é de domínio público pelas leis peruanas 27806 e 27927, como diz a própria publicação. O site cverdad.org.pe e a imprensa peruana não foram abertos; o lado dos críticos do relatório entra pela Wikipedia, com grau médio. Nenhuma imagem: as fotos da exposição Yuyanapaq mostram a violência."
+}

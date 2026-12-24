@@ -1,0 +1,262 @@
+{
+ "v": 1,
+ "no": "kepler",
+ "lote": "g04ib",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Johannes Kepler",
+  "Joannes Keplerus",
+  "Leis de Kepler",
+  "Tertius interveniens",
+  "Harmonices mundi",
+  "Astronomia nova",
+  "Mysterium cosmographicum"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Johannes Kepler achou as três leis com que os planetas andam em volta do Sol. No mesmo céu, ganhava a vida fazendo calendários com previsões, e escreveu livros para salvar da astrologia o que achava verdadeiro.",
+      "Um deles avisa, já no título, que não se deve jogar fora a criança com a água do banho."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "1571: nasce em 27 de dezembro, em Weil der Stadt, perto de Stuttgart. Em Tübingen, o professor Michael Maestlin lhe mostra o sistema de Copérnico.",
+      "1594: vai ensinar matemática em Graz, onde fica até 1600 e faz muitos calendários e prognósticos oficiais.",
+      "1600 e 1601: muda-se para Praga para trabalhar com o astrônomo dinamarquês Tycho Brahe. Com a morte de Tycho, em outubro de 1601, vira o matemático do imperador.",
+      "1609 e 1619: publica a Astronomia nova, com as duas primeiras leis, e a Harmonia do mundo, com a terceira.",
+      "1630: morre em 15 de novembro, em Regensburg, aonde tinha ido cobrar do império o que lhe deviam."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "As três leis",
+     "texto": [
+      "Na Astronomia nova, de 1609, Kepler mostrou que a órbita de um planeta é uma elipse, com o Sol num dos focos, e que a linha do Sol ao planeta varre áreas iguais em tempos iguais. Na Harmonia do mundo, de 1619, veio a terceira lei: o quadrado do tempo de uma volta acompanha o cubo do tamanho da órbita. Por isso Saturno leva quase 30 anos para dar a volta no Sol, e Mercúrio, menos de 88 dias."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A astrologia que ele quis salvar",
+     "texto": [
+      "Kepler atacou duro a astrologia antiga. Para ele, o céu não empurra nada na Terra, e os signos e as constelações não contam. Mas guardou os aspectos, os ângulos entre o Sol, a Lua e os planetas: eles desenham formas da geometria que a alma reconhece. Quando um aspecto se forma no céu, nasce uma simetria que mexe com a alma da Terra e com a das pessoas.",
+      "Para testar a ideia, anotou o tempo por muitos anos e usou essas anotações como confirmação. Não deixava de reclamar: para pagar as suas tabelas dos planetas, teve de escrever o que chamou de um almanaque de profecias vil, pouco mais digno do que pedir esmola."
+     ],
+     "afirma": [
+      "f4",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Entre Roeslin e Feselius",
+     "texto": [
+      "Em Praga, Kepler entrou na briga sobre a astrologia. Respondeu primeiro a um discurso de Helisaeus Roeslin. Depois, em 1610, publicou o Tertius interveniens, o terceiro que intervém: um aviso a teólogos, médicos e filósofos, em especial ao doutor Philipp Feselius, para que, ao rejeitar com razão a superstição dos astrólogos, não jogassem fora a criança com a água do banho."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O filho defende a mãe",
+     "texto": [
+      "No fim de 1617, a mãe dele, Catarina, estava acusada de bruxaria, e Kepler a defendeu com sucesso. Pelo relato de David Brewster, ela foi presa em 1620 e só saiu em novembro de 1621; morreu em abril de 1622."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g04ib-kepler-bruxas",
+      "c-v4-g04ea-astro-kepler"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Kepler nasceu em 27 de dezembro de 1571, em Weil der Stadt, perto de Stuttgart. Em Tübingen, onde virou Magister Artium em 1591, conheceu Michael Maestlin, que lhe apresentou o sistema de Copérnico. Em março ou abril de 1594 aceitou ensinar matemática em Graz, sucedendo a Georg Stadius, e lá, até 1600, compôs muitos calendários e prognósticos oficiais.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Em 1600, Kepler mudou-se para Praga para trabalhar sob a direção do astrônomo dinamarquês Tycho Brahe; com a morte inesperada de Tycho, em outubro de 1601, sucedeu-o como matemático imperial. Em 1612 mudou-se para Linz. Em julho de 1628 foi para Sagan, a serviço de Albrecht von Wallenstein. Morreu em 15 de novembro de 1630, em Regensburg, onde ia apresentar às autoridades imperiais as suas cobranças.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "A Astronomia nova, de 1609, traz as duas primeiras leis: a órbita do planeta é uma elipse com o Sol num dos focos, e o raio do Sol ao planeta varre áreas iguais em tempos iguais. A terceira lei, a harmônica, aparece pela primeira vez na Harmonia do mundo, de 1619: relaciona o quadrado da razão dos períodos ao cubo da razão dos semieixos maiores. Assim, o período de Saturno é de quase 30 anos, e Mercúrio precisa de menos de 88 dias.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Em Praga, Kepler publicou vários tratados de astrologia, entre eles Sobre os fundamentos mais certos da astrologia, a Resposta ao discurso de Roeslin e o Tertius interveniens. Ele critica duramente a astrologia antiga: não há influência mecânica do céu, e as estrelas e constelações não contam. Mas mantém que a configuração dos planetas influi nos acontecimentos da Terra e na vida humana: os aspectos se reduzem a formas geométricas, arquétipos, que a alma reconhece, e um aspecto formado no céu produz uma simetria que estimula a alma da Terra ou das pessoas. Como prova, usou dados do tempo que anotou por muitos anos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O livro de 1610 se chama Tertius interveniens, isto é, Aviso a alguns teólogos, médicos e filósofos, em especial ao doutor Philipp Feselius, para que, ao rejeitar com razão a superstição dos astrólogos, não joguem fora a criança com a água do banho e não ajam, sem saber, contra a sua própria profissão.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "No fim de 1617, Kepler defendeu com sucesso a mãe, acusada de bruxaria. Brewster conta que ela foi presa em julho de 1620 e só foi solta em 4 de novembro de 1621, e que morreu em abril de 1622. Conta também que, para pagar as suas efemérides, Kepler disse ter sido obrigado a compor um vil almanaque de profecias, pouco mais respeitável do que mendigar.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "O fim de 1617 e o sucesso da defesa vêm da Stanford Encyclopedia of Philosophy; o resto vem de David Brewster (1841), que não usa a palavra bruxaria e erra a data do nascimento de Kepler. As cartas de Kepler e o processo não foram abertos.",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-kepler-c1",
+   "tipo": "pergunta",
+   "frente": "Que aviso Kepler pôs no título do Tertius interveniens, de 1610?",
+   "verso": "Que, ao rejeitar a superstição dos astrólogos, não se jogasse fora a criança com a água do banho."
+  },
+  {
+   "id": "v-kepler-c2",
+   "tipo": "pergunta",
+   "frente": "O que Kepler guardou da astrologia antiga?",
+   "verso": "Só os aspectos, os ângulos entre o Sol, a Lua e os planetas, que desenham formas que a alma reconhece. Os signos e as constelações, não."
+  },
+  {
+   "id": "v-kepler-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g04ib-platao-kepler"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Daniel A. Di Liscia, Johannes Kepler, Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/kepler/",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A vida, as leis e a astrologia de Kepler, numa enciclopédia de universidade."
+  },
+  {
+   "site": {
+    "titulo": "Kepler, Tertius interveniens (1610), no Internet Archive",
+    "url": "https://archive.org/details/10874358bsb",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro de 1610 em alemão, com o título inteiro na primeira página."
+  },
+  {
+   "site": {
+    "titulo": "David Brewster, The Martyrs of Science (1841), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/25992",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Uma vida de Kepler do século 19, com cartas dele; vale como documento do que se contava, com cuidado nas datas."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "o-que-e-real"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Daniel A. Di Liscia, Johannes Kepler, Stanford Encyclopedia of Philosophy (revisão de 2025)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/kepler/",
+   "autor": "Daniel A. Di Liscia",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Johannes Kepler, Tertius interveniens (1610), exemplar digitalizado pela Biblioteca Estatal da Baviera, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/10874358bsb",
+   "autor": "Johannes Kepler",
+   "ano": 1610,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "David Brewster, The Martyrs of Science, or the Lives of Galileo, Tycho Brahe, and Kepler (1841), livro 3, capítulos 2 e 3, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/25992",
+   "autor": "David Brewster",
+   "ano": 1841,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do lote g04ib. O título do Tertius interveniens foi lido nos dados do registro do Internet Archive, sem abrir o livro escaneado. A biografia de Kepler na MacTutor (St Andrews) teria ajudado, mas o host não está liberado."
+}

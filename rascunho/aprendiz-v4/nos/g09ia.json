@@ -1,0 +1,332 @@
+{
+ "v": 1,
+ "lote": "g09ia",
+ "sobre": "Lote g09ia (G9, faixa I): oito verbetes curtos. Dois pontos que já existiam ganharam título novo e um ponto mantém o título de antes; ver os pedidos.",
+ "porta": [
+  "livro-tibetano-mortos",
+  "religiao-shang",
+  "xintoismo-estado"
+ ],
+ "pedidos": [
+  {
+   "tipo": "trocar-dono",
+   "texto": "O Romance de Alexandre está no G9 (China, Coreia e Japão) com a região japao-coreia, mas o livro nasceu em grego, em Alexandria, e viajou pelo siríaco, pelo árabe, pelo persa e pelo latim. O lote escreveu o verbete e pôs a região em africa-norte, com o pino em Alexandria; sugere que a costura passe o ponto ao G2 (histórias gregas) ou ao G16 (Alexandre).",
+   "ids": [
+    "romance-de-alexandre",
+    "alexandre",
+    "shahnameh"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "texto": "A lista dá ao ponto budismo-mahayana-zen o título O Zen no Japão: Eisai, Dōgen, zazen e koan, mas a unidade u14 ancora nele o Mahayana na China (Chang'an, 645) e o pino fica em Luoyang. O lote manteve o título, a região e o pino, escreveu o verbete com o caminho até o Zen japonês e só mudou resumo, data em palavras e fontes. Se a costura quiser, pode criar um ponto próprio para o Zen no Japão.",
+   "ids": [
+    "budismo-mahayana-zen"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "texto": "Os pontos taoismo e religiao-shang são usados nas unidades u04 e u02 com o sentido de antes (o taoismo como filosofia; os ossos de oráculo). O lote mudou os títulos para cobrir também o que a lista pede (os Mestres Celestiais e os imortais; os bronzes, Fu Hao e Sanxingdui) e manteve id, pino e datas.",
+   "ids": [
+    "taoismo",
+    "religiao-shang"
+   ]
+  },
+  {
+   "tipo": "host",
+   "texto": "Faltaram nesta pesquisa: www.metmuseum.org e images.metmuseum.org (não resolvem; a API collectionapi responde), inari.jp (o santuário de Fushimi Inari), depts.washington.edu (o túmulo de Fu Hao), archaeology.org e www.smithsonianmag.com (Sanxingdui), pmc.ncbi.nlm.nih.gov e www.nature.com (pedem verificação ou dão 503), iep.utm.edu/dogen (503 no dia) e os servidores de download do Internet Archive (dn*.archive.org, ia*.us.archive.org); os textos do Archive foram lidos pela página stream. A Wikipedia respondeu 429 várias vezes.",
+   "ids": [
+    "inari",
+    "religiao-shang",
+    "budismo-mahayana-zen"
+   ]
+  }
+ ],
+ "nos": [
+  {
+   "id": "taoismo",
+   "titulo": "Taoismo: o caminho, os Mestres Celestiais e os imortais",
+   "quando_txt": "dos textos clássicos (entre os séculos 5 e 3 a.C.) aos Mestres Celestiais (desde 142, pela data da tradição); vivo hoje",
+   "resumo": "O caminho do dao, que não se pode nomear. Desde os Mestres Celestiais, no século 2, é também uma fé com sacerdotes, deuses, imortais e uma alquimia que busca o elixir dentro do corpo.",
+   "perguntas": [
+    "como-falar-do-indizivel",
+    "o-que-acontece-quando-morro",
+    "como-viver-bem"
+   ],
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Fabrizio Pregadio, Religious Daoism, Stanford Encyclopedia of Philosophy (2016, revisão de 2020)",
+     "url": "https://plato.stanford.edu/entries/daoism-religion/",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Stanford Encyclopedia of Philosophy, verbete Daoism",
+     "url": "https://plato.stanford.edu/entries/daoism/",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Laozi, The Tao Teh King, tradução de James Legge (1891), no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/216",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O começo em 400 a.C. é uma aproximação: a fonte põe os textos clássicos entre os séculos 5 e 3 a.C. O ano de 142 é a data da tradição para a revelação a Zhang Daoling. O pino, perto de Xi'an, ficou o do ponto de antes: o taoismo não tem um lugar só."
+  },
+  {
+   "id": "religiao-shang",
+   "titulo": "Os Shang e Sanxingdui: ossos, bronzes e máscaras",
+   "curto": "Shang e Sanxingdui",
+   "quando_txt": "c. 1300 a 1046 a.C. em Anyang; Sanxingdui, em Sichuan, no mesmo tempo",
+   "resumo": "Os reis Shang perguntavam aos ancestrais pelo fogo no osso e os honravam com banquetes em vasos de bronze. No mesmo tempo, em Sanxingdui, outro povo fez rostos de bronze de olhos saltados.",
+   "perguntas": [
+    "o-que-acontece-quando-morro",
+    "como-sei-que-sei"
+   ],
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Art Institute of Chicago, vaso para vinho da dinastia Shang, 1938.17",
+     "url": "https://www.artic.edu/artworks/26647",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Museu do ISAC, Universidade de Chicago: Visible Language, parte II (Google Arts & Culture)",
+     "url": "https://artsandculture.google.com/story/visible-language-part-ii-isac-museum/4AXR09XM5lg0hw",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Museu de Sanxingdui: The Faces of Sanxingdui (Google Arts & Culture)",
+     "url": "https://artsandculture.google.com/story/the-faces-of-sanxingdui-mysterious-masks-of-the-ancient-shu-kingdom-sanxingdui-museum/lwUhw8Sb3A4A8A",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Fu Hao",
+     "url": "https://en.wikipedia.org/wiki/Fu_Hao",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O início em 1300 a.C. vem das datas dos ossos de oráculo expostos; o fim, da data da dinastia. O Museu de Sanxingdui só diz que as peças são do tempo da dinastia Shang; a data das fossas não foi conferida aqui. O que se diz de Fu Hao vem em parte da Wikipedia em inglês, cujas fontes não foram abertas."
+  },
+  {
+   "novo": true,
+   "id": "livro-tibetano-mortos",
+   "titulo": "O Livro Tibetano dos Mortos",
+   "curto": "Bardo Thödol",
+   "dominio": "letras",
+   "tipo": "historia",
+   "inicio": 1350,
+   "fim": 1350,
+   "quando_txt": "revelado no século 14 por Karma Lingpa; a tradição o faz remontar a Padmasambhava, no século 8; traduzido para o inglês em 1927",
+   "lugar": "Tibete; o pino fica em Dakpo, no sudeste, onde a tradição põe o monte Gampodar",
+   "regiao": "china",
+   "lat": 29.1,
+   "lon": 92.6,
+   "resumo": "O Bardo Thödol, a Libertação pela Escuta no estado intermediário, é lido em voz alta para quem morre: guia a consciência pelos 49 dias entre a morte e o novo nascimento.",
+   "perguntas": [
+    "o-que-acontece-quando-morro"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "W. Y. Evans-Wentz (ed.), The Tibetan Book of the Dead, versão de Lama Kazi Dawa-Samdup (Oxford University Press, 1927), no Internet Archive",
+     "url": "https://archive.org/details/the-tibetan-book-of-the-dead_202401",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Ficha da edição de 1995 de The Psychedelic Experience, que cataloga o texto como de Karma Lingpa, século 14, no Internet Archive",
+     "url": "https://archive.org/details/psychedelicexper00leary",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O ano de 1350 marca o meio do século 14, quando viveu Karma Lingpa, que o catálogo da biblioteca põe no século 14; o ano exato da revelação não foi conferido. O pino é aproximado: o monte Gampodar não foi localizado com precisão."
+  },
+  {
+   "novo": true,
+   "id": "inari",
+   "titulo": "Inari, as raposas e os yokai",
+   "curto": "Inari",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": 711,
+   "fim": null,
+   "quando_txt": "o santuário de Fushimi desde 711, pela data da tradição; o Espírito do Alimento já está no Kojiki (712); cultuado hoje",
+   "lugar": "Fushimi, Quioto, Japão (o grande santuário Fushimi Inari)",
+   "regiao": "japao-coreia",
+   "lat": 34.967,
+   "lon": 135.773,
+   "resumo": "Kami do arroz e da prosperidade, com milhares de santuários no Japão. As raposas são as suas mensageiras, e o povo contou delas muitas histórias de encanto e de engano.",
+   "perguntas": [
+    "o-que-e-real",
+    "como-viver-bem"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "W. G. Aston, Shinto (the Way of the Gods) (1905), no Internet Archive",
+     "url": "https://archive.org/details/shintothewayofth00astouoft",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Lafcadio Hearn, Glimpses of Unfamiliar Japan, primeira série (1894), capítulo Kitsune, no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/8130",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Ko-ji-ki, tradução de Basil Hall Chamberlain (Transactions of the Asiatic Society of Japan, volume 10, reimpressão de 1906), no Internet Archive",
+     "url": "https://archive.org/details/in.ernet.dli.2015.70896",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O ano de 711 é o da fundação do santuário de Fushimi segundo Aston e a tradição do santuário; os documentos antigos não foram abertos. O site do santuário não abriu daqui."
+  },
+  {
+   "novo": true,
+   "id": "romance-de-alexandre",
+   "titulo": "Alexandre e o Romance de Alexandre",
+   "curto": "Romance de Alexandre",
+   "dominio": "letras",
+   "tipo": "historia",
+   "inicio": 200,
+   "fim": 300,
+   "quando_txt": "composto em grego em Alexandria, c. 200 a 300 d.C. (data discutida); traduzido para o latim nos séculos 3 e 4",
+   "lugar": "Alexandria, Egito",
+   "regiao": "africa-norte",
+   "lat": 31.2,
+   "lon": 29.92,
+   "resumo": "A vida de Alexandre, o Grande, contada como história de maravilhas: filho de um mago egípcio, ele conquista o mundo, vê árvores que falam e morre envenenado. Viajou do grego a dezenas de línguas.",
+   "perguntas": [
+    "o-que-acontece-quando-morro",
+    "quem-sou-eu"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "E. A. Wallis Budge, The History of Alexander the Great, being the Syriac version of the Pseudo-Callisthenes (1889), no Internet Archive",
+     "url": "https://archive.org/details/BudgeSyriacAlexander",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data vem de Budge (1889): o coronel Yule punha a composição por volta de 200 d.C., e Paul Meyer achava possível reconstituir a forma do século 3. Estudos mais novos não foram abertos. A região é a de Alexandria, onde Budge põe o nascimento do livro."
+  },
+  {
+   "id": "budismo-mahayana-zen",
+   "quando_txt": "desde c. 100 na China; no Japão, desde a volta de Eisai, em 1191",
+   "resumo": "O budismo que entrou na China pela Rota da Seda e virou Chan. No Japão, com Eisai e Dōgen, virou Zen, a meditação sentada das escolas Rinzai e Sōtō, vivas hoje.",
+   "perguntas": [
+    "o-que-e-real",
+    "como-falar-do-indizivel"
+   ],
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Internet Encyclopedia of Philosophy, verbete Chinese Philosophy: Overview of History",
+     "url": "https://iep.utm.edu/chinese-philosophy-overview-of-history/",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Stanford Encyclopedia of Philosophy, verbete Chan Buddhism (Peter Hershock)",
+     "url": "https://plato.stanford.edu/entries/buddhism-chan/",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Shigenori Nagatomo, Japanese Zen Buddhist Philosophy, Stanford Encyclopedia of Philosophy",
+     "url": "https://plato.stanford.edu/entries/japanese-zen/",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Kakuzo Okakura, The Book of Tea (1906), no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/769",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O começo do nó, em 100, é uma aproximação do século 1, quando o budismo entrou na China. O ano de 1191 é o que Okakura dá para a volta de Eisai. O pino continua em Luoyang, porque o ponto é também o do Mahayana na China."
+  },
+  {
+   "novo": true,
+   "id": "xintoismo-estado",
+   "titulo": "Xintoísmo de Estado e a guerra no Pacífico",
+   "curto": "Xintoísmo de Estado",
+   "dominio": "historia",
+   "tipo": "periodo",
+   "inicio": 1868,
+   "fim": 1946,
+   "quando_txt": "1868 a 1946: da Restauração Meiji à Diretiva do Xintoísmo (dezembro de 1945) e à declaração do imperador (1º de janeiro de 1946)",
+   "lugar": "Japão; o pino fica no santuário Yasukuni, em Tóquio",
+   "regiao": "japao-coreia",
+   "lat": 35.694,
+   "lon": 139.744,
+   "resumo": "De 1868 a 1945, o governo do Japão fez dos santuários xintoístas um culto da nação e do imperador, ensinado nas escolas, e dizia que isso não era religião. Os Aliados o desmontaram em 1945.",
+   "perguntas": [
+    "como-viver-junto",
+    "quem-sou-eu"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "D. C. Holtom, The Political Philosophy of Modern Shinto (1922), no Internet Archive",
+     "url": "https://archive.org/details/politicalphiloso00holtuoft",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Basil Hall Chamberlain, The Invention of a New Religion (1912), no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/2510",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Shinto Directive",
+     "url": "https://en.wikipedia.org/wiki/Shinto_Directive",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "As datas de 1868 e 1900 vêm de Holtom (1922); a da Diretiva, de 15 de dezembro de 1945, vem da Wikipedia em inglês, cujas fontes não foram abertas. O nome Xintoísmo de Estado é discutido: os Aliados o usaram em 1945."
+  },
+  {
+   "novo": true,
+   "id": "sima-qian",
+   "titulo": "Sima Qian e os Registros do Historiador",
+   "curto": "Sima Qian",
+   "dominio": "historia",
+   "tipo": "pessoa",
+   "inicio": -145,
+   "fim": -86,
+   "quando_txt": "c. 145 a c. 86 a.C. (as duas datas são discutidas)",
+   "lugar": "nasceu em Longmen, perto de Hancheng (Shaanxi, China); trabalhou na corte de Chang'an",
+   "regiao": "china",
+   "lat": 35.48,
+   "lon": 110.44,
+   "resumo": "Grande astrólogo da corte dos Han, escreveu os Registros do Historiador, a primeira história geral da China. Castrado por defender um general, aceitou viver para terminar a obra.",
+   "perguntas": [
+    "como-sei-que-sei",
+    "quem-sou-eu"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Édouard Chavannes, Les Mémoires historiques de Se-ma Ts'ien, volume 1 (1895), introdução, no Internet Archive",
+     "url": "https://archive.org/details/lesmemoireshisto0001edou",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Herbert A. Giles, Gems of Chinese Literature: Prose (1923), no Internet Archive",
+     "url": "https://archive.org/details/gemsofchineselit00gileuoft",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data do nascimento não é conhecida: Chavannes acha mais plausível 145 a.C., pelo comentarista Zhang Shoujie (737). A morte, ele põe no começo do reinado do imperador Zhao (86 a 74 a.C.). O pino é aproximado, em Hancheng."
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "v": 1,
+ "no": "teseu",
+ "lote": "g02ib",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Theseus",
+  "Θησεύς",
+  "Minotauro",
+  "Minotaur",
+  "Labirinto",
+  "Fio de Ariadne",
+  "Navio de Teseu"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Teseu é o herói de Atenas que vai a Creta entre os jovens entregues ao Minotauro. Com a ajuda do fio de Ariadne, mata o monstro no Labirinto. Na volta, esquece de trocar a vela do navio, e isso custa a vida do pai."
+     ],
+     "afirma": [
+      "f3",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A pedra de Trezena",
+     "texto": [
+      "Em Trezena, a mãe, Etra, esconde de Teseu quem é o pai dele. Quando ele fica moço, forte e esperto, ela o leva até uma pedra e conta a verdade. Teseu ergue a pedra com o ombro e pega os sinais que o pai deixou ali, e a mãe manda que ele vá a Atenas. Podia ir de barco, mas escolhe a estrada, cheia de bandidos que matavam viajantes. Havia muito tempo ele ouvia, encantado, as histórias de Héracles e queria ser como ele."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Sete moças e sete rapazes",
+     "texto": [
+      "Atenas paga um tributo ao rei Minos, de Creta: a cada nove anos, sete rapazes e sete moças. Na versão mais dramática, eles são mortos no Labirinto pelo Minotauro, metade homem, metade touro, ou se perdem lá dentro sem achar a saída. Na terceira vez, Teseu se oferece para ir. O navio sempre partia com vela preta. Desta vez, Egeu dá ao piloto também uma vela branca: se o filho voltar vivo, que ela seja içada."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O fio de Ariadne",
+     "texto": [
+      "Em Creta, Ariadne, filha de Minos, se apaixona por Teseu. Dá a ele o famoso fio e ensina como andar pelas voltas do Labirinto. Teseu entra, mata o Minotauro e sai. Depois foge de navio com Ariadne e com os jovens de Atenas."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Ariadne fica para trás",
+     "texto": [
+      "Aqui as versões brigam, e Plutarco avisa que elas não combinam. Numa, Teseu abandona Ariadne, e ela se enforca. Noutra, marinheiros a levam para Naxos, onde ela vive com o sacerdote de Dioniso, e Teseu a deixa porque ama outra mulher. Numa terceira, Teseu a deixa em Chipre, grávida e doente, e o mar leva o navio embora antes que ele volte."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A vela esquecida",
+     "texto": [
+      "Perto da costa da Ática, na alegria da volta, Teseu e o piloto esquecem de içar a vela branca. Egeu vê a vela preta, se desespera e se joga do rochedo. Teseu só sabe da morte do pai depois de fazer os sacrifícios que prometeu aos deuses. O navio de trinta remos da viagem fica guardado em Atenas por séculos. Os atenienses trocam as tábuas velhas por novas, e os filósofos discutem: ainda é o mesmo navio?"
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "A pedra de Trezena"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Sete moças e sete rapazes"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O fio de Ariadne"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Ariadne fica para trás"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "A vela esquecida"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, em ordem: Teseu erguendo a pedra em Trezena, o tributo de jovens a Creta, o fio de Ariadne no Labirinto, Ariadne deixada para trás e a vela preta que mata Egeu."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Teseu",
+        "outros_nomes": [
+         "Theseus"
+        ],
+        "linha": "Filho de Egeu e de Etra; quer provar o valor e livrar Atenas do tributo.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Etra",
+        "outros_nomes": [
+         "Aethra"
+        ],
+        "linha": "Mãe de Teseu, em Trezena; guarda o segredo do pai dele até a hora certa.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Egeu",
+        "outros_nomes": [
+         "Aegeus"
+        ],
+        "linha": "Rei de Atenas e pai de Teseu; espera a vela branca.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Héracles",
+        "linha": "O herói que Teseu admira e quer igualar.",
+        "no": "heracles",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Minos",
+        "linha": "Rei de Creta; cobra de Atenas sete rapazes e sete moças a cada nove anos.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "O Minotauro",
+        "outros_nomes": [
+         "Astérion"
+        ],
+        "linha": "Metade homem, metade touro, no Labirinto de Creta.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Ariadne",
+        "linha": "Filha de Minos; apaixonada por Teseu, dá a ele o fio.",
+        "afirma": "f3"
+       }
+      ]
+     },
+     "descricao": "Os personagens, um por linha: Teseu, a mãe Etra, o pai Egeu, Héracles, o rei Minos, O Minotauro (que Borges chama de Astérion) e Ariadne."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A casa de Astérion",
+     "texto": [
+      "Em 1947, numa revista de Buenos Aires, Jorge Luis Borges contou a história pelo outro lado. Em A casa de Astérion, quem fala é o Minotauro. Ele se apresenta como um solitário injustiçado, que corre pelos corredores e espera um redentor. O conto termina com Teseu dizendo a Ariadne que o Minotauro quase não se defendeu. O conto entrou no livro O Aleph, em 1949."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g02ib-teseu-borges"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Etra esconde de Teseu quem é o pai dele; quando ele fica moço, forte e sensato, ela o leva até a pedra, conta a verdade e manda que pegue os sinais do pai e vá a Atenas por mar. Teseu ergue a pedra com o ombro, mas recusa o mar, embora a estrada fosse cheia de bandidos que matavam viajantes. Ele tinha sido inflamado em segredo pelo valor de Héracles, e ouvia com gosto quem contava como era esse herói.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Plutarco, Vida de Teseu, capítulo 6, na tradução inglesa de Bernadotte Perrin (1914)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "A maioria dos escritores concorda que Atenas aceitou mandar a Minos, a cada nove anos, um tributo de sete rapazes e sete moças, depois da morte de Androgeu, filho dele. Na versão mais dramática, eles eram mortos pelo Minotauro no Labirinto ou se perdiam lá dentro sem achar a saída; Eurípides descreve o Minotauro como duas naturezas, homem e touro, juntas num só. Na terceira vez, Teseu se ofereceu sem sorteio. O navio ia com vela preta, mas o pai, Egeu, deu ao piloto uma vela branca, para içar se Teseu voltasse vivo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Plutarco, Vida de Teseu, capítulos 15 e 17, na tradução inglesa de Bernadotte Perrin (1914)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Quando Teseu chegou a Creta, dizem a maioria dos historiadores e poetas, Ariadne, apaixonada por ele, lhe deu o famoso fio e ensinou como atravessar as voltas do Labirinto; ele matou o Minotauro e partiu com Ariadne e os jovens. Numa outra versão, de Clidemo, Teseu chega a Cnossos e luta na porta do Labirinto.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Plutarco, Vida de Teseu, capítulo 19, na tradução inglesa de Bernadotte Perrin (1914)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Há muitas histórias sobre Ariadne, e elas não combinam. Uns dizem que ela se enforcou, abandonada por Teseu; outros, que marinheiros a levaram a Naxos, onde viveu com Enaro, sacerdote de Dioniso, e que Teseu a deixou porque amava outra mulher, Egle. Péon de Amatunte conta que Teseu a deixou em Chipre, grávida e doente do mar, e que, quando tentava salvar o navio, foi levado de novo para o mar; as mulheres da ilha cuidaram dela, e ela morreu antes de dar à luz.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Plutarco, Vida de Teseu, capítulo 20, na tradução inglesa de Bernadotte Perrin (1914)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Perto da costa da Ática, na alegria da volta, Teseu e o piloto esqueceram de içar a vela que seria o sinal de salvação, e Egeu, desesperado, se jogou do rochedo. Teseu soube da morte só depois dos sacrifícios em Falero. O navio de trinta remos em que ele foi e voltou foi guardado pelos atenienses até o tempo de Demétrio de Falero; tiravam as tábuas velhas e punham novas, e o navio virou exemplo, para os filósofos, da questão do crescimento: uns diziam que era o mesmo navio, outros que não.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Plutarco, Vida de Teseu, capítulos 22 e 23, na tradução inglesa de Bernadotte Perrin (1914)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "A casa de Astérion, conto de Jorge Luis Borges, saiu em 1947 na revista Los Anales de Buenos Aires e entrou no livro O Aleph, de 1949. É contado por Astérion, o Minotauro, que se apresenta como um solitário evitado pelos outros, sem saber da própria aparência, e espera o redentor que lhe foi anunciado. O conto acaba com uma fala de Teseu a Ariadne: o Minotauro quase não se defendeu.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete The House of Asterion); o conto, protegido por direito autoral, não foi aberto nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-teseu-c1",
+   "tipo": "pergunta",
+   "frente": "Por que Egeu se joga do rochedo?",
+   "verso": "Porque vê o navio do filho voltar com a vela preta. Teseu esqueceu de içar a vela branca, o sinal de que estava vivo."
+  },
+  {
+   "id": "v-teseu-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo Plutarco, que pergunta dos filósofos nasceu do navio de Teseu?",
+   "verso": "Se um navio cujas tábuas foram todas trocadas, uma a uma, ainda é o mesmo navio."
+  },
+  {
+   "id": "v-teseu-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g02ib-teseu-cnossos"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Plutarco, Vida de Teseu, em inglês, na tradução de Bernadotte Perrin, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.%20Thes.%201",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A vida inteira de Teseu, com as versões que brigam lado a lado."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Plutarco, Vida de Teseu, capítulos 6, 15 e 17, tradução de Bernadotte Perrin (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.%20Thes.%206",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Plutarco, Vida de Teseu, capítulos 19 e 20, tradução de Bernadotte Perrin (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.%20Thes.%2019",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Plutarco, Vida de Teseu, capítulos 22 e 23, tradução de Bernadotte Perrin (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.%20Thes.%2022",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete The House of Asterion",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/The_House_of_Asterion",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G2. Teseu também aparece como quem acolhe Édipo em Colono (verbete edipo-tebas) e na fundação do tribunal das Eumênides; a lista não tem ponto próprio para Ariadne nem para o Minotauro."
+}

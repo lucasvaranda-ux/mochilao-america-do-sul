@@ -1,0 +1,329 @@
+{
+ "v": 1,
+ "no": "edipo-tebas",
+ "lote": "g02ib",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Oedipus",
+  "Oidipous",
+  "Οἰδίπους",
+  "Édipo Rei",
+  "Oedipus Rex",
+  "Antígona",
+  "Ciclo tebano"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Édipo é o menino abandonado que cresce longe de casa, mata o pai sem saber, casa com a mãe e vira rei de Tebas. Quando a verdade aparece, ele se cega e sai pelo mundo guiado pela filha Antígona."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O menino dos pés furados",
+     "texto": [
+      "Laio, rei de Tebas, ouviu de um oráculo que não devia ter filho, porque o filho o mataria. Um dia, bêbado, deitou-se com a mulher, e nasceu um menino. Laio furou os tornozelos do bebê e o deu a um pastor para abandonar no monte Citerão. Pastores de Políbo, rei de Corinto, acharam o menino. A rainha o criou como filho e o chamou de Édipo, por causa dos pés inchados."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A encruzilhada",
+     "texto": [
+      "Já moço e forte, Édipo ouvia dos outros que não era filho de verdade. Foi a Delfos perguntar quem eram os pais. O deus disse que não voltasse à terra natal, porque mataria o pai e se deitaria com a mãe. Achando que os pais eram os de Corinto, ele foi embora de lá. Numa estrada estreita da Fócida, encontrou Laio num carro. O arauto mandou que abrisse caminho e matou um dos cavalos dele. Com raiva, Édipo matou o arauto e Laio."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-edipo-tebas-esfinge"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O enigma da Esfinge",
+     "texto": [
+      "Em Tebas, Hera mandou a Esfinge, com rosto de mulher, corpo de leão e asas de ave. Sentada num monte, ela propunha um enigma que aprendera com as Musas: o que tem uma só voz e fica de quatro pés, de dois pés e de três pés? Quem não acertava, ela levava e devorava. O rei Creonte prometeu o reino e a viúva de Laio a quem respondesse. Édipo disse: o homem, que engatinha quando bebê, anda em dois pés quando adulto e usa um bastão na velhice. A Esfinge se jogou da cidadela. Édipo virou rei, casou com a mãe sem saber e teve com ela quatro filhos."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A verdade e Colono",
+     "texto": [
+      "Quando o segredo veio à luz, Jocasta se enforcou. Édipo furou os próprios olhos, amaldiçoou os filhos e foi expulso de Tebas, sem que eles levantassem a mão para ajudá-lo. Com Antígona, chegou a Colono, perto de Atenas, e sentou-se como suplicante no santuário das Eumênides. Teseu o recebeu bem, e ele morreu pouco depois."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Antígona",
+     "texto": [
+      "Os dois filhos homens de Édipo morreram no mesmo dia, um pela mão do outro. Creonte, que agora manda na cidade, mandou enterrar Etéocles com honra e deixar o corpo de Polinice para os cães e as aves. Antígona enterrou o irmão mesmo assim. Disse a Creonte que o decreto dele não valia mais que as leis não escritas dos deuses, que não são de hoje nem de ontem. Creonte a fechou viva numa câmara de pedra. Lá ela se enforcou, e o noivo, Hêmon, filho de Creonte, se matou com a espada ao lado dela."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O menino dos pés furados"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "A encruzilhada"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O enigma da Esfinge",
+        "img": "i-v4-edipo-tebas-esfinge"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A verdade e Colono"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Antígona"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, em ordem: o bebê abandonado no Citerão, a morte de Laio na encruzilhada, o enigma da Esfinge, a verdade e a chegada a Colono, e Antígona enterrando o irmão."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Na Odisseia, Édipo continua rei",
+     "texto": [
+      "A versão mais antiga que ficou é curta e está na Odisseia, quando Ulisses vê as mortas no mundo dos mortos. Lá a mãe se chama Epicasta, não Jocasta. Ela casa com o filho sem saber, e os deuses logo fazem tudo ser sabido. Epicasta se enforca. Mas Édipo não se cega nem vai embora: continua rei em Tebas, sofrendo as dores que os deuses lhe mandam.",
+      "A cegueira, o exílio e Colono são da versão que Sófocles levou ao teatro de Atenas, a mesma que Apolodoro resume."
+     ],
+     "afirma": [
+      "f5",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Freud lê Sófocles",
+     "texto": [
+      "Sigmund Freud escreveu A interpretação dos sonhos em 1899. Ali ele conta a história de Édipo e diz que a peça de Sófocles avança como uma psicanálise, revelando aos poucos o que estava escondido.",
+      "Para Freud, o destino de Édipo nos comove porque podia ter sido o nosso. Talvez todos estejamos destinados a dirigir à mãe o primeiro desejo e ao pai o primeiro ódio, e os sonhos o mostrariam. Daí veio o nome complexo de Édipo."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g02ib-edipo-freud"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Laio, rei de Tebas, casou com uma filha de Meneceu, Jocasta ou Epicasta. O oráculo o avisou para não gerar filho, porque o filho o mataria; mesmo assim, bêbado, deitou-se com a mulher. Quando o bebê nasceu, Laio furou os tornozelos dele com broches e o deu a um pastor, que o abandonou no Citerão. Pastores de Políbo, rei de Corinto, o acharam, e a rainha, Peribeia, o adotou e o chamou de Édipo por causa dos pés inchados. Moço, provocado pelos colegas, foi a Delfos saber quem eram os pais; o deus disse que não fosse à terra natal, porque mataria o pai e se deitaria com a mãe. Achando que eram os de Corinto, partiu; numa estrada estreita da Fócida, o arauto de Laio, Polifonte, mandou que abrisse caminho e matou um dos cavalos dele, e Édipo, com raiva, matou Polifonte e Laio.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolodoro, Biblioteca 3.5.7, na tradução inglesa de J. G. Frazer (1921); Frazer anota que a versão de Apolodoro segue de perto a de Sófocles",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "No reinado de Creonte, Hera mandou a Tebas a Esfinge, com rosto de mulher, peito, patas e cauda de leão e asas de ave. Sentada no monte Fício, ela propunha um enigma aprendido com as Musas: o que tem uma só voz e fica de quatro pés, de dois pés e de três pés? Quem não acertava, ela levava e devorava. Creonte prometeu o reino e a viúva de Laio a quem decifrasse. Édipo respondeu que era o homem: de quatro quando bebê, de dois quando adulto e, na velhice, com um bastão por terceiro apoio. A Esfinge se jogou da cidadela, e Édipo ficou com o reino e casou, sem saber, com a mãe; teve com ela Polinice, Etéocles, Ismênia e Antígona.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolodoro, Biblioteca 3.5.8, na tradução inglesa de J. G. Frazer (1921)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Quando o segredo veio à luz, Jocasta se enforcou, e Édipo furou os olhos, amaldiçoou os filhos, que o viram ser posto para fora sem levantar a mão por ele, e foi expulso de Tebas. Com Antígona, chegou a Colono, na Ática, onde fica o santuário das Eumênides, sentou-se ali como suplicante, foi bem recebido por Teseu e morreu pouco depois. Frazer anota que a vinda a Colono e a morte misteriosa de Édipo são o tema do Édipo em Colono, de Sófocles.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolodoro, Biblioteca 3.5.9, com a nota de J. G. Frazer (1921)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na Antígona de Sófocles, os dois irmãos de Antígona morreram no mesmo dia, um pela mão do outro. Creonte manda enterrar Etéocles com honra e proíbe que alguém enterre ou chore Polinice, deixado para as aves. Antígona o enterra e diz a Creonte que não foi Zeus quem fez o decreto, e que nenhum mortal passa por cima das leis não escritas dos deuses, que não são de hoje nem de ontem. Creonte manda fechá-la viva numa câmara de pedra. O mensageiro conta que a encontraram enforcada com um laço de linho, e que Hêmon, filho de Creonte, que a abraçava, se feriu com a própria espada e morreu ao lado dela.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sófocles, Antígona, versos 1 a 36, 441 a 470, 773 a 776 e 1192 a 1243, na tradução inglesa de R. C. Jebb",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Na Odisseia, Ulisses vê no mundo dos mortos a mãe de Édipo, Epicasta, que sem saber casou com o filho; ele tinha matado o pai. Os deuses logo fizeram isso ser sabido entre os homens. Ele continuou senhor dos cadmeus na amável Tebas, sofrendo as dores que os deuses mandaram; ela atou um laço numa viga alta e desceu à casa de Hades.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Homero, Odisseia, canto 11, versos 271 a 280, na tradução inglesa de A. T. Murray",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Em A interpretação dos sonhos, Freud resume a lenda de Édipo e diz que a ação da peça de Sófocles é uma revelação que se completa aos poucos, parecida com o trabalho de uma psicanálise. Para ele, o destino de Édipo só nos comove porque podia ter sido o nosso: talvez todos estejamos destinados a dirigir à mãe os primeiros impulsos sexuais e ao pai o primeiro ódio, e os sonhos nos convencem disso. No prefácio, Freud diz que escreveu o livro em 1899.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sigmund Freud, A interpretação dos sonhos, na tradução inglesa de A. A. Brill da terceira edição (1913)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-edipo-tebas-c1",
+   "tipo": "pergunta",
+   "frente": "Qual é o enigma da Esfinge, e qual a resposta de Édipo?",
+   "verso": "O que tem uma só voz e fica de quatro pés, de dois e de três? O homem: engatinha quando bebê, anda em dois pés adulto e usa bastão na velhice."
+  },
+  {
+   "id": "v-edipo-tebas-c2",
+   "tipo": "pergunta",
+   "frente": "Na Odisseia, o que acontece com Édipo depois que a verdade aparece?",
+   "verso": "Continua rei em Tebas, sofrendo. A mãe, ali chamada Epicasta, se enforca. A cegueira e o exílio são da versão do teatro."
+  },
+  {
+   "id": "v-edipo-tebas-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g02ib-edipo-freud"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Sófocles, Antígona, em inglês, na tradução de R. C. Jebb, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0186:card=1",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A peça inteira, com o decreto de Creonte e a resposta de Antígona sobre as leis não escritas."
+  },
+  {
+   "site": {
+    "titulo": "Apolodoro, Biblioteca 3.5.7 a 3.5.9, com as notas de J. G. Frazer, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=3:chapter=5:section=7",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A história de Édipo resumida por um autor antigo, com as notas de Frazer sobre as outras versões."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Apolodoro, Biblioteca 3.5.7, tradução de J. G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=3:chapter=5:section=7",
+   "autor": "Apolodoro",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Apolodoro, Biblioteca 3.5.8, tradução de J. G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=3:chapter=5:section=8",
+   "autor": "Apolodoro",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Apolodoro, Biblioteca 3.5.9, tradução de J. G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=3:chapter=5:section=9",
+   "autor": "Apolodoro",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Sófocles, Antígona, tradução de R. C. Jebb (1891), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0186:card=1",
+   "autor": "Sófocles",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Homero, Odisseia, canto 11, versos 271 a 280, tradução de A. T. Murray (1919), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=11:card=271",
+   "autor": "Homero",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Sigmund Freud, The Interpretation of Dreams, tradução de A. A. Brill, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/66048",
+   "autor": "Sigmund Freud",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G2. O enredo segue Apolodoro, que Frazer diz seguir de perto Sófocles; o Édipo Rei e o Édipo em Colono não foram lidos por inteiro nesta pesquisa. A imagem é a gravura de Gaillard a partir de Ingres, do Art Institute, recortada para tirar a margem e os restos humanos aos pés da Esfinge."
+}

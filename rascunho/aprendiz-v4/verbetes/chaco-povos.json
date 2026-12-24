@@ -1,0 +1,264 @@
+{
+ "v": 1,
+ "no": "chaco-povos",
+ "lote": "g12ie",
+ "molde": "povo",
+ "tamanho": "curto",
+ "nomes": [
+  "Gran Chaco",
+  "qom",
+  "tobas",
+  "wichí",
+  "weenhayek",
+  "ayoreo",
+  "pilagá",
+  "moqoit"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "No Gran Chaco, a grande planície seca entre a Argentina, o Paraguai e a Bolívia, vivem os qom, os wichí, os ayoreo, os pilagá e outros povos. Viveram de caçar, pescar e coletar até o fim do século 19; depois perderam terra, foram levados a trabalhar nos engenhos e chegaram as missões; hoje são mais de cem mil só os que se dizem qom."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-vive",
+   "titulo": "Como vive e crê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Caçar, pescar, colher",
+     "texto": [
+      "Os qom e os pilagá viveram da caça, da pesca e da coleta até o fim do século 19. Então vieram a perda da terra, o assentamento forçado e o trabalho por temporada nos engenhos de açúcar. A máquina, nos anos 1960 e 1970, reduziu esse trabalho."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os cantos de cura dos ayoreo",
+     "texto": [
+      "Os ayoreo vivem dos dois lados da fronteira entre o Paraguai e a Bolívia; são de 4 a 5 mil pessoas. O antropólogo John Renshaw recolheu os sarode, os cantos de cura deles: curtos, repetidos, para infecção nos olhos, dor de cabeça, dor de barriga, queimaduras, feridas e parto demorado.",
+      "Para Renshaw, a força do canto vem do mundo dos jnani bajade, os seres das origens, que eram ayoreo e são os antepassados e os donos dos bichos, das plantas e das pedras de hoje."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontro",
+   "titulo": "O encontro com os de fora",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Os missionários anglicanos da Sociedade Missionária Sul-Americana proibiram o hóquei chaquenho, um jogo de bola dos wichí, por ser violento e ter apostas. No lugar dele entrou o futebol, que a revista da missão registra desde 1911. A missão de El Carmen foi deixada nos anos 1970; os wichí seguiram jogando, e voltaram as apostas.",
+      "Os ayoreo foram contatados por missionários protestantes da New Tribes Mission, na Bolívia, nos anos 1950, e por missionários salesianos, no Paraguai, em 1962."
+     ],
+     "afirma": [
+      "f3",
+      "f2"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g12ie-chaco-napalpi",
+      "c-v4-g12ie-chaco-guerra"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje, na voz deles",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Mais de cem mil pessoas se reconhecem qom na Argentina. Entre as mulheres qom, a língua é o que se mantém firme. Os qom do oeste conseguiram, depois de uma lei provincial de 1984, os títulos de boa parte da terra que pediam. Os pilagá se organizam na Federação de Comunidades Indígenas do Povo Pilagá, e uma líder chamou, em 2013, a despertar a memória do território ancestral.",
+      "Em 2020, a Corte Interamericana julgou o caso das comunidades da associação Lhaka Honhat contra a Argentina, e decidiu que o Estado violou o direito delas a um ambiente sadio, à alimentação, à água e à identidade cultural. No Paraguai, a Constituição de 1992 reconhece os povos indígenas e o direito deles à propriedade comunitária da terra."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Segundo Greco e Gustavsson, os qom e os pilagá viveram da caça, da pesca e da coleta até o fim do século 19; depois sofreram a perda da terra, a sedentarização forçada e o trabalho por temporada nos engenhos, que a mecanização dos anos 1960 e 1970 reduziu. Com a lei provincial 426 de 1984, os qom do oeste obtiveram os títulos de grande parte das terras que reivindicavam. Entre as mulheres qom, a língua é o que mais se mantém firme. A Federação de Comunidades Indígenas do Povo Pilagá põe a terra no centro da sua agenda, e num encontro de 2013 uma líder pilagá chamou a despertar a memória do território ancestral.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "John Renshaw escreve que os ayoreo vivem dos dois lados da fronteira entre o Paraguai e a Bolívia e são de 4 a 5 mil pessoas, 2.016 delas no Paraguai pelo censo de 2002; na Bolívia, foram contatados pela primeira vez por missionários protestantes da New Tribes Mission nos anos 1950, e no Paraguai por missionários salesianos em 1962. Os sarode, cantos de cura curtos e repetitivos, servem sobretudo a males simples, como infecção nos olhos, dor de cabeça, dor de estômago, queimaduras, feridas e parto prolongado; a eficácia deles vem do poder do mundo dos jnani bajade, os seres originários, que são ao mesmo tempo ayoreo e antepassados ou donos dos animais, plantas e minerais de hoje.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Segundo M. Flamini, o futebol substituiu entre os wichí o hóquei chaquenho, jogo de bola tradicional que os missionários anglicanos da Sociedade Missionária Sul-Americana proibiram por violento e pelas apostas; a revista da missão registra partidas desde 1911. Depois que a missão de El Carmen foi abandonada, nos anos 1970, os wichí continuaram jogando e voltaram a apostar; nos últimos anos, as mulheres wichí também começaram a jogar.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Lido o resumo do artigo, não o texto inteiro.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Castilla escreve que o povo qom tem pouco mais de cem mil pessoas que se reconhecem como parte dele, pelo censo argentino (INDEC, 2012), e que a província do Chaco tem pouco mais de 40 mil integrantes de povos originários. O Instituto do Aborígene Chaquenho (IDACH) foi criado em 1987 pela lei aborígene 3258, e a comunidade elege o presidente dele.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "No caso Lhaka Honhat contra a Argentina, de 2020, levado pela Associação de Comunidades Aborígenes Lhaka Honhat, que já tinha litigado contra a província de Salta na Corte Suprema argentina, a Corte Interamericana de Direitos Humanos decidiu que foi violado o artigo 26 da Convenção Americana, quanto aos direitos a um meio ambiente sadio, a uma alimentação adequada, à água e à identidade cultural; foi a primeira vez que a Corte examinou esses direitos de forma autônoma.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "A Constituição do Paraguai de 1992 reconhece a existência dos povos indígenas (artigo 62), garante o direito deles de preservar e desenvolver a identidade étnica (artigo 63) e o direito à propriedade comunitária da terra, e proíbe tirá-los do seu habitat sem o consentimento expresso deles (artigo 64).",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-chaco-povos-c1",
+   "tipo": "pergunta",
+   "frente": "Que jogo dos wichí os missionários anglicanos proibiram, e o que entrou no lugar?",
+   "verso": "O hóquei chaquenho, por violento e pelas apostas. No lugar, o futebol, registrado pela missão desde 1911."
+  },
+  {
+   "id": "v-chaco-povos-c2",
+   "tipo": "pergunta",
+   "frente": "O que são os sarode dos ayoreo?",
+   "verso": "Cantos de cura curtos e repetidos, para males como dor de cabeça, queimaduras e parto demorado; a força deles vem dos seres das origens, os jnani bajade."
+  },
+  {
+   "id": "v-chaco-povos-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ie-chaco-napalpi"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Greco e Gustavsson, As massacres e a cultura nas memórias pilagá e qom (Mana, 2022), na SciELO",
+    "url": "https://www.scielo.br/j/mana/a/WZqWYvztbJG6mr7XjbnBZcH/?lang=es",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Como os pilagá e os qom lembram o passado hoje, em oficinas de história e de dança."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém dos povos qom, wichí ou ayoreo."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Lucrecia Raquel Greco e Anne Gustavsson, artigo sobre as massacres, a cultura e a memória entre coletivos pilagá e qom em contextos interculturais, Mana 28, n. 1 (2022), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/mana/a/WZqWYvztbJG6mr7XjbnBZcH/?lang=es",
+   "autor": "Lucrecia Raquel Greco e Anne Gustavsson",
+   "ano": 2022,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "John Renshaw, A eficácia simbólica revisitada: cantos de cura ayoreo, Revista de Antropologia 49, n. 1 (2006), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ra/a/vYC5P3M9wdYX79K6W5XBDpk/?lang=pt",
+   "autor": "John Renshaw",
+   "ano": 2006,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "M. Flamini, El fútbol wichí: misión y pasión en el Gran Chaco, Boletim do Museu Paraense Emílio Goeldi. Ciências Humanas 20, n. 1 (2025), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/bgoeldi/a/zN7DrLyv4wbGnf4zByNh5yd/?lang=es",
+   "ano": 2025,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "M. I. Castilla, Territorios y fronteras: procesos de apropiación del espacio simbólico y geográfico en las comunidades indígenas de Pampa del Indio, Chaco, Boletim do Museu Paraense Emílio Goeldi. Ciências Humanas 13, n. 3 (2018), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/scielo.php?pid=S1981-81222018000300541&script=sci_arttext",
+   "ano": 2018,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Gabriela Navarro, Marina Mejía Saldaña e João A. M. de Queiroz Figueiredo, Derechos indígenas en América del Sur: cumplimiento de los estándares interamericanos, Revista Direito e Práxis 13, n. 1 (2022), páginas 580 a 606, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rdp/a/7FzDGsWPmCqjcstBxSkQFmm/?format=pdf&lang=es",
+   "ano": 2022,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Bartomeu Melià e Ignacio Telesca, Los pueblos indígenas en el Paraguay: conquistas legales y problemas de tierra, Horizontes Antropológicos 3, n. 6 (1997), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ha/a/VGfvkfjSSK6QjzjXQTFdMhn/?lang=es",
+   "autor": "Bartomeu Melià e Ignacio Telesca",
+   "ano": 1997,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G12, lote g12ie. Não houve fonte aberta publicada pelos próprios povos do Chaco (as páginas das organizações e a sentença da Corte Interamericana, em corteidh.or.cr, ficaram fora da rede da sessão); a seção Hoje usa o que as etnografias anotam das falas e das organizações deles, e o selo fica pendente. Os artigos da SciELO foram lidos pela página da revista; o de Flamini, só pelo resumo. A massacre de Napalpí e a Guerra do Chaco têm pontos próprios no mesmo lote."
+}
