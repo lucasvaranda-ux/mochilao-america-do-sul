@@ -1,0 +1,319 @@
+{
+ "v": 1,
+ "no": "parry-lord",
+ "lote": "g18id",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Milman Parry",
+  "Albert Lord",
+  "teoria oral-formular",
+  "The Singer of Tales",
+  "aedo",
+  "guslar",
+  "griô",
+  "manaschi",
+  "poesia oral"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Como alguém canta milhares de versos sem nada escrito? Milman Parry achou que Homero tinha sido um cantor assim, porque as mesmas expressões voltam o tempo todo na Ilíada e na Odisseia. Para provar, foi ouvir cantores que não sabiam ler, na Iugoslávia.",
+      "Parry chamou de fórmula um grupo de palavras usado sempre na mesma posição do verso para dizer a mesma ideia. Com fórmulas e cenas que se repetem, o cantor compõe enquanto canta."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-kosovo-1389-guslares-kobilca"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os aedos da Grécia",
+     "texto": [
+      "Na Odisseia, o rei dos feácios manda chamar Demódoco, o cantor a quem o deus deu mais que a todos o dom do canto. A Musa o amava e lhe deu o bem e o mal: tirou-lhe a vista e deu-lhe o canto doce. No fim do poema, o cantor Fêmio pede a Odisseu que não o mate: aprendi sozinho, diz ele, e o deus plantou no meu coração todo tipo de canto."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os guslares dos Bálcãs",
+     "texto": [
+      "Đemail Zogić, dono de um café em Novi Pazar, contou à equipe de Parry que, numa só noite, aprendeu uma canção ouvindo outro cantor, Suljo Makić, e que no dia seguinte a cantou inteira. Era a mesma, palavra por palavra, verso por verso, disse ele, e a cantaria igual dali a vinte anos. Mas também disse que dois cantores nunca cantam igual a mesma canção."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Os griôs do Manden",
+     "texto": [
+      "Na aldeia de Niagassola (Nyagassola), no norte da Guiné, a família Kouyaté guarda o Sosso-Bala, um balafom que, pela tradição, foi do rei Sumaoro Kanté, no começo do século 13. O instrumento acompanha a epopeia de Sundiata, que fala do fundador do império do Mali. Só o patriarca, o balatigui, toca o balafom, no ano-novo muçulmano e nos enterros, e ensina as crianças a partir dos sete anos."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Os manaschis do Quirguistão",
+     "texto": [
+      "No Quirguistão, quem conta a epopeia de Manas diz que começou depois de um sonho, que entende como um sinal dos heróis da própria epopeia. Na hora de narrar, entra num estado perto do transe, e uma narração seguida pode durar até treze horas. O saber passa do mestre ao aprendiz, sem escola."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Como se canta uma epopeia sem livro?",
+      "linhas": [
+       {
+        "povo": "Os aedos da Grécia antiga",
+        "no": "odisseia",
+        "afirma": "f2",
+        "parecido": "cantam de cor diante de quem ouve, com um instrumento de cordas",
+        "diferente": "dizem que o canto vem da Musa e de um deus",
+        "contato": "leitura",
+        "conexao": "c-v4-g18id-parry-odisseia"
+       },
+       {
+        "povo": "Os guslares da Bósnia, da Sérvia e de Montenegro",
+        "no": "kosovo-1389-guslares",
+        "afirma": "f3",
+        "parecido": "cantam de cor, com a gusle",
+        "diferente": "juram repetir palavra por palavra; as gravações mostram versões parecidas, não iguais",
+        "contato": "leitura",
+        "conexao": "c-v4-g03ic-kosovo-parry"
+       },
+       {
+        "povo": "Os griôs do Manden",
+        "no": "epopeia-sundiata",
+        "afirma": "f4",
+        "parecido": "guardam de cor a história de um rei e a cantam com um instrumento",
+        "diferente": "o ofício e o instrumento ficam numa família",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Os manaschis do Quirguistão",
+        "no": "epopeia-manas",
+        "afirma": "f5",
+        "parecido": "narram de cor, por horas, a epopeia de um herói",
+        "diferente": "dizem ter sido chamados num sonho e narram perto do transe",
+        "contato": "leitura",
+        "conexao": "c-v4-g18id-parry-manas"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com quatro linhas: os aedos da Odisseia, que cantam pelo dom da Musa; os guslares, que dizem cantar palavra por palavra o que ouviram; os griôs da família Kouyaté, que guardam o balafom de Sumaoro e a epopeia de Sundiata; e os manaschis do Quirguistão, chamados num sonho. Entre os quatro, nenhum contato provado: a semelhança é lida por quem estuda."
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Aedos e guslares: muitos séculos os separam, e não há contato provado. A ligação é de método: Parry foi ouvir os guslares para entender como Homero compunha.",
+      "Guslares e manaschis: também sem contato provado. Mas Lord, numa nota, lembra que o viajante Radloff tinha visto coisa parecida entre os cantores quirguizes em 1885. Griôs e os outros três: nenhum contato provado; a comparação é do Aprendiz, a partir do que a própria tradição publicou."
+     ],
+     "afirma": [
+      "f1",
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18id-parry-odisseia",
+      "c-v4-g18id-parry-manas",
+      "c-v4-g02ec-iliada-parry-lord"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Será que é a mesma coisa? Lord só chama de poeta oral quem compõe enquanto canta. Na própria Iugoslávia, ele achou cantores que decoravam canções de livros impressos e os chamou de meros intérpretes. Os griôs guardam um instrumento numa família, e os manaschis dizem ter sido chamados num sonho. Chamar tudo de um jeito só de cantar epopeia pode apagar essas diferenças."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Parry já tinha analisado os epítetos que se repetem na Ilíada e na Odisseia, o que o convenceu de que os poemas de Homero eram tradicionais e compostos de boca. Para provar, foi estudar as epopeias da Iugoslávia, observando cantores que aprendiam e praticavam a arte sem ler nem escrever; um dos textos foi ditado em agosto de 1933. Parry definiu a fórmula como um grupo de palavras usado regularmente nas mesmas condições de métrica para dizer uma ideia essencial; o cantor também compõe com temas, cenas que se repetem. Numa nota, Lord compara com a situação dos cantores quirguizes descrita por Wilhelm Radloff em 1885.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Alcínoo manda chamar o cantor divino, Demódoco, a quem o deus deu, mais que a todos, o dom do canto. A Musa o amava acima de todos os homens e lhe deu o bem e o mal: tirou-lhe a vista e lhe deu o dom do canto doce, e é a Musa que o move a cantar os feitos dos guerreiros. No canto 22, o cantor Fêmio, que cantava à força para os pretendentes, pede a Odisseu que não o mate: aprendi sozinho, e o deus plantou no meu coração todo tipo de canto.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Homero, Odisseia, canto 8, versos 43 a 74, e canto 22, versos 330 a 353, na tradução inglesa de A. T. Murray",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "O cantor Đemail Zogić, que tinha um café em Novi Pazar, conta que ouviu Suljo Makić cantar uma canção no seu café, numa noite, e que na noite seguinte a cantou inteira; que era a mesma, palavra por palavra e verso por verso, sem acrescentar nem errar nada; e que cantaria a mesma canção igual dali a vinte anos. Na mesma conversa, diz que dois cantores não cantam do mesmo jeito a canção que ouviram de um terceiro: acrescentam, erram, esquecem.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Đemail Zogić, guslar de Novi Pazar, em conversa gravada pela equipe de Parry, como Lord a publica em The Singer of Tales, capítulo 2",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "O Sosso-Bala é um balafom que, segundo as histórias escritas e orais, foi do rei Sumaoro Kanté, que subiu ao trono de Sosso no começo do século 13; ou ele o fez, ou um gênio lho deu. O balafom transmitiu a epopeia de Sundiata, o fundador do império do Mali. O original fica numa casa redonda de barro na aldeia de Niagassola (Nyagassola), no norte da Guiné, guardado pelos griôs Kouyaté da família Dökala; só o patriarca, o balatigui, o toca, no ano-novo muçulmano e nos enterros, e ensina o balafom às crianças a partir dos sete anos.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a tradição dos Kouyaté de Niagassola, como a candidatura da Guiné a registrou na UNESCO",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Os narradores da trilogia de Manas, Semetei e Seitek, homens e mulheres de todas as idades, dizem que atenderam a um chamado depois de um sonho que consideram profético, um sinal dos heróis da epopeia. Ao narrar, entram num estado perto do transe e usam ritmo, tom e gestos próprios; uma narração contínua pode durar até treze horas. O saber passa de mestre a aprendiz, fora da escola.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os narradores quirguizes da epopeia de Manas, como a candidatura do Quirguistão os descreve na UNESCO",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "A palavra poeta oral, no sentido de Parry e de Lord, vale só para quem compõe enquanto canta. Lord avisa que, mesmo na Iugoslávia, há cantores que decoraram canções de coletâneas impressas; apesar do jeito autêntico, não os conta como poetas orais, mas como meros intérpretes. As fichas da UNESCO mostram outras diferenças: entre os griôs, o ofício e o balafom ficam numa família; entre os quirguizes, o narrador diz ter sido chamado num sonho.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O aviso sobre os cantores que decoram é de Lord; juntar esse aviso às fichas da UNESCO, como objeção à comparação, é leitura do Aprendiz. Nenhum crítico da teoria de Parry e Lord foi aberto nesta pesquisa.",
+   "de_quem": "Leitura do Aprendiz, a partir de Albert Lord (1960) e das fichas da UNESCO",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-parry-lord-c1",
+   "tipo": "pergunta",
+   "frente": "O que o guslar Đemail Zogić dizia que fazia com uma canção que ouviu uma vez?",
+   "verso": "Que a cantava inteira, palavra por palavra e verso por verso. As gravações mostraram versões parecidas, não iguais."
+  },
+  {
+   "id": "v-parry-lord-c2",
+   "tipo": "pergunta",
+   "frente": "O que Milman Parry chamou de fórmula?",
+   "verso": "Um grupo de palavras usado sempre nas mesmas condições de métrica para dizer uma mesma ideia essencial."
+  },
+  {
+   "id": "v-parry-lord-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18id-parry-odisseia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Homero, Odisseia, canto 8, tradução inglesa de A. T. Murray, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8:card=1",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O canto em que Demódoco, o cantor cego, canta na corte dos feácios."
+  },
+  {
+   "site": {
+    "titulo": "UNESCO, Patrimônio Imaterial: Singing to the accompaniment of the Gusle",
+    "url": "https://ich.unesco.org/en/RL/singing-to-the-accompaniment-of-the-gusle-01377",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Como os guslares da Sérvia descrevem a própria arte, inscrita na UNESCO em 2018."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um griô, um guslar ou um manaschi."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Albert B. Lord, The Singer of Tales (Cambridge, Harvard University Press, 1960), introdução, capítulo 2 e notas, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/AlbertB.LordTheSingerOfTalesHarvardStudiesInComparativeLiterature19811",
+   "autor": "Albert B. Lord",
+   "ano": 1960,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Homero, Odisseia, cantos 8 e 22, tradução inglesa de A. T. Murray (1919), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8:card=55",
+   "autor": "Homero",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial, Cultural space of Sosso-Bala (proclamado em 2001, inscrito em 2008)",
+   "tipo": "de-dentro",
+   "url": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial, Kyrgyz epic trilogy: Manas, Semetey, Seytek (inscrito em 2013)",
+   "tipo": "de-dentro",
+   "url": "https://ich.unesco.org/en/RL/kyrgyz-epic-trilogy-manas-semetey-seytek-00876",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "O pino fica em Novi Pazar, onde a equipe de Parry ouviu Đemail Zogić, e não no lugar da fonte mais antiga (a Odisseia, de lugar incerto). Os sites de Harvard sobre a coleção Milman Parry recusaram a conexão desta rede; o livro de Lord foi lido numa cópia do Internet Archive."
+}
