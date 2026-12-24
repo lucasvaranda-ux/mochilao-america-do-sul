@@ -1,0 +1,349 @@
+{
+ "v": 1,
+ "no": "layla-majnun",
+ "lote": "g07ib",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Leyli o Majnun",
+  "Layla and Majnun",
+  "Laili e Majnun",
+  "Leila e Majnun",
+  "Qays ibn al-Mulawwah",
+  "Khamsa de Nizami",
+  "Nizami Ganjavi",
+  "لیلی و مجنون"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Layla e Majnun é o poema persa de amor que Nizami escreveu em 1188 ou 1189: o rapaz Qays ama tanto a moça Layla que enlouquece, vira Majnun, o louco, e só fica junto dela no túmulo. É o terceiro dos cinco poemas longos de Nizami, o Quinteto."
+     ],
+     "afirma": [
+      "f1",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O amor na escola"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O pedido e a Caaba"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A guerra de Nawfal"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "O casamento e as feras"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O túmulo"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem do poema: o amor na escola; o pedido recusado e a reza na Caaba; a guerra de Nawfal; o casamento de Layla com outro e Majnun entre as feras; a morte dos dois e o túmulo."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O amor na escola",
+     "texto": [
+      "Na escola, Qays e Layla se apaixonam. Enquanto os outros leem os livros, os dois leem os olhos um do outro e escrevem poemas de amor. Todos percebem. Quando os separam, Qays perde o sono, anda pelas ruas chorando e foge para o deserto, descalço e sem nada na cabeça. Passam a chamá-lo de Majnun, o louco."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O pedido e a Caaba",
+     "texto": [
+      "O pai de Qays vai pedir a mão de Layla. O pai dela recusa: o teu filho é louco, primeiro cure o juízo dele. Desesperado, o pai leva o filho a Meca e, na Caaba, pede a Deus que o livre do amor. Majnun sorri e responde que o amor dele não se destrói e que não quer deixar de amar."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A guerra de Nawfal",
+     "texto": [
+      "No deserto, um chefe árabe, Nawfal, tem pena de Majnun e vai à guerra contra o clã de Layla para conseguir a moça para ele. Nawfal vence. Mesmo vencido, o pai de Layla diz que prefere matar a filha a entregá-la a um louco. Nawfal desiste, e Majnun o acusa de ter deixado a gazela fugir."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O casamento e as feras",
+     "texto": [
+      "Layla é dada em casamento a outro homem, Ibn Salam, e o recusa: prefere morrer a ser dele. Majnun vive no deserto, e as feras viram a sua companhia; nos olhos de uma gazela ele vê os olhos de Layla. Anos depois, Ibn Salam morre."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O túmulo",
+     "texto": [
+      "Layla adoece. Antes de morrer, pede à mãe que deixe Majnun chorar no túmulo dela. Majnun chega, abraça a pedra e morre ali, rezando. As feras guardam o corpo por um ano. Depois os amigos o enterram ao lado de Layla, e um homem, Zayd, sonha com os dois sentados juntos nos jardins do paraíso."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Majnun",
+        "outros_nomes": [
+         "Qays"
+        ],
+        "linha": "O rapaz que ama Layla desde a escola e enlouquece de amor. Não quer ser curado: quer só ela.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Layla",
+        "linha": "A moça que ama Qays e é casada com outro por vontade da família. Guarda o amor até o fim.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "o pai de Layla",
+        "linha": "Chefe do clã dela. Não quer a filha casada com um louco nem a honra do clã manchada.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "o pai de Majnun",
+        "linha": "Pede a mão de Layla para o filho e depois o leva a Meca para tentar curá-lo.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Nawfal",
+        "linha": "Chefe árabe que tem pena de Majnun e vai à guerra por ele.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Ibn Salam",
+        "linha": "O homem com quem Layla é casada. Ela o recusa.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Zayd",
+        "linha": "Amigo que, depois da morte dos dois, os vê em sonho no paraíso.",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Os personagens: Majnun, também chamado Qays; Layla; o pai de Layla; o pai de Majnun; Nawfal; Ibn Salam; e Zayd."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Antes de Nizami",
+     "texto": [
+      "A história é mais velha que o poema. Em árabe circula um livro de poemas de amor atribuído a Qays, o Majnun, uma figura quase lendária que teria morrido por volta de 689. Nizami pôs a história na Arábia, entre árabes do deserto, mas com cores persas."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Depois de Nizami",
+     "texto": [
+      "Em Shiraz, Sa'di reconta Majnun no Jardim das Rosas: um rei manda buscar Layla para ver que beleza era aquela e acha a moça miúda e morena. Majnun responde que é preciso olhar Layla pelos olhos de Majnun. Em Bagdá, o poeta Fuzuli recontou o romance em turco, e a história ficou ainda mais famosa no oeste da Ásia."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g07ib-sadi-layla"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Segundo Edward Browne, que segue o estudo de Wilhelm Bacher, Nizami nasceu em Ganja por volta de 1140 e escreveu cinco poemas longos, chamados juntos de Khamsa, o Quinteto. O terceiro, Layla e Majnun, é de 1188 ou 1189 e foi dedicado a Akhsitan, rei de Shirvan. Em árabe circula um livro de poemas de amor atribuído a Qays al-Amiri, o Majnun, o possuído, figura quase lendária que teria morrido por volta de 689. No poema, a história se passa na Arábia, entre árabes do deserto, mas as cores são quase todas persas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Na tradução inglesa em verso de James Atkinson (1836), Qays e Layla se apaixonam na escola e só pensam um no outro. Separados, Qays anda pelas ruas chorando e foge para o deserto, descalço. O pai dele pede a mão de Layla, e o pai dela recusa: o filho é louco, que primeiro recupere o juízo. O pai leva o filho a Meca e reza para que Deus o livre do amor; Majnun sorri e diz que o amor dele não se destrói.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Na mesma tradução, o chefe árabe Nawfal luta contra o clã de Layla para conseguir a moça para Majnun e vence. O pai de Layla responde que prefere matar a filha a dá-la a um louco, e Nawfal desiste; Majnun o acusa de ter deixado a gazela escapar. Layla é casada com Ibn Salam e o recusa. Majnun vive no deserto com as feras e vê nos olhos de uma gazela os olhos de Layla. Ibn Salam morre.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "No fim do poema, na tradução de Atkinson, Layla adoece e pede à mãe que deixe Majnun chorar no túmulo dela. Majnun morre sobre o túmulo, rezando; as feras guardam o corpo por um ano; os amigos o enterram ao lado de Layla. Zayd vê os dois em sonho, sentados juntos no paraíso. Browne traduz esse sonho, em que Zayd vê Layla e Majnun nos jardins do paraíso.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "No Gulistan, capítulo 5, história 18, Sa'di conta que um rei árabe mandou trazer Layla e achou a moça de pele morena e corpo franzino, menos bonita que a última criada do harém. Majnun lhe disse que era preciso contemplar Layla pela janela dos olhos de um Majnun.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Para Browne, desde Nizami o romance de Layla e Majnun é uma das histórias de amor mais populares do Oriente, talvez a mais popular, na Pérsia e na Turquia, onde Fuzuli de Bagdá deu à história um novo impulso em direção ao oeste da Ásia.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-layla-majnun-c1",
+   "tipo": "pergunta",
+   "frente": "O que quer dizer Majnun, o apelido de Qays?",
+   "verso": "O louco, o possuído: Qays ganha o apelido quando enlouquece de amor por Layla."
+  },
+  {
+   "id": "v-layla-majnun-c2",
+   "tipo": "pergunta",
+   "frente": "Onde Majnun morre, no poema de Nizami?",
+   "verso": "Sobre o túmulo de Layla. As feras guardam o corpo dele, e ele é enterrado ao lado dela."
+  },
+  {
+   "id": "v-layla-majnun-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g07ib-sadi-layla"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Lailí and Majnún, tradução inglesa em verso de James Atkinson (1836), no Internet Archive",
+    "url": "https://archive.org/details/lailandmajnnapo00atkigoog",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O poema inteiro, resumido em verso inglês, com as notas do tradutor."
+  },
+  {
+   "site": {
+    "titulo": "Sa'di, Gulistan, tradução de James Ross, no Project Gutenberg (capítulo 5, história 18)",
+    "url": "https://www.gutenberg.org/ebooks/13060",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A história do rei que quis ver Layla, contada por Sa'di."
+  },
+  {
+   "site": {
+    "titulo": "Edward G. Browne, A Literary History of Persia, volume 2, no Internet Archive (o capítulo sobre Nizami)",
+    "url": "https://archive.org/details/in.ernet.dli.2015.102288",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A vida de Nizami, as datas dos cinco poemas e o sonho de Zayd traduzido."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-belo",
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Edward G. Browne, A Literary History of Persia, volume 2: from Firdawsi to Sa'di (Londres, 1906), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.102288",
+   "autor": "Edward G. Browne",
+   "ano": 1906,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Nizami, Lailí and Majnún, tradução inglesa em verso de James Atkinson (Londres, 1836), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lailandmajnnapo00atkigoog",
+   "autor": "Nizami; tradução de James Atkinson",
+   "ano": 1836,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Sa'di, Gulistan, tradução inglesa de James Ross, em The Persian Literature, volume 2 (1900), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/13060",
+   "autor": "Sa'di; tradução de James Ross",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Ponto da lista SEM_FIGURA: nenhuma miniatura (as do poema mostram figuras e algumas mostram o Profeta), por isso o verbete vai sem imagem. A tradução de Atkinson resume o poema; a de Rudolf Gelpke (1966) tem direitos e não foi aberta."
+}
