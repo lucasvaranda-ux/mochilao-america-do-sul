@@ -1,0 +1,365 @@
+{
+ "v": 1,
+ "no": "revolucoes",
+ "lote": "g16id",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Independência dos Estados Unidos",
+  "Guerra de Independência dos Estados Unidos",
+  "American Revolution",
+  "American Revolutionary War",
+  "Declaração de Independência",
+  "Lexington e Concord",
+  "Constituição de 1787",
+  "Treze Colônias"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Entre 1775 e 1787, as treze colônias inglesas da América do Norte pegam em armas contra o rei, declaram a independência em 4 de julho de 1776, assinam a paz em 1783 e escrevem uma Constituição. A Declaração diz que todos os homens são criados iguais, mas o mesmo Congresso cortou dela a condenação da escravidão."
+     ],
+     "afirma": [
+      "r1",
+      "r3",
+      "r4",
+      "r5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-revolucoes-trumbull"
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O que a Declaração diz",
+     "texto": [
+      "A Declaração de Independência dá as razões. Há verdades que se veem por si: todos os homens são criados iguais e têm direitos que não se podem tirar, entre eles a vida, a liberdade e a busca da felicidade. Os governos existem para garantir esses direitos e tiram o seu poder do consentimento dos governados. Quando um governo destrói esses fins, o povo tem o direito de mudá-lo ou de aboli-lo."
+     ],
+     "afirma": [
+      "r3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16id-empiristas-revolucoes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Começo: Lexington, 19 de abril de 1775",
+     "texto": [
+      "Na véspera, o conselho de guerra do general inglês Gage decide mandar tropas destruir os depósitos públicos de Massachusetts. Em 19 de abril de 1775, em Lexington, o capitão Parker manda os milicianos não atirarem se não forem atacados e, diante do major Pitcairn, manda dispersar. Um oficial inglês a cavalo dispara a pistola; Pitcairn grita fogo, e a segunda descarga já é para matar. Segundo a lista de Coburn, morreram naquele dia 49 americanos."
+     ],
+     "afirma": [
+      "r1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Meio: 4 de julho de 1776",
+     "texto": [
+      "O Congresso debate a Declaração em 2, 3 e 4 de julho. Corta os trechos contra o povo inglês e a cláusula que condenava escravizar os habitantes da África. Na noite de 4 de julho, a Declaração é aprovada e assinada por todos os presentes, menos Dickinson."
+     ],
+     "afirma": [
+      "r4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: a paz de 1783 e a Constituição de 1787",
+     "texto": [
+      "O tratado de paz definitivo é assinado em Paris em 3 de setembro de 1783. Em 17 de setembro de 1787, a convenção dos estados aprova a Constituição."
+     ],
+     "afirma": [
+      "r4",
+      "r5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1775,
+      "ate": 1787,
+      "marcos": [
+       {
+        "ano": 1775,
+        "data": "19 de abril",
+        "titulo": "Os tiros de Lexington",
+        "afirma": "r1"
+       },
+       {
+        "ano": 1776,
+        "data": "4 de julho",
+        "titulo": "A Declaração de Independência",
+        "afirma": "r4"
+       },
+       {
+        "ano": 1783,
+        "data": "3 de setembro",
+        "titulo": "O tratado de paz, em Paris",
+        "afirma": "r4"
+       },
+       {
+        "ano": 1787,
+        "data": "17 de setembro",
+        "titulo": "A Constituição",
+        "afirma": "r5"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Quem atirou primeiro em Lexington",
+        "afirma": [
+         "r2"
+        ]
+       },
+       {
+        "titulo": "Os que ficaram com o rei",
+        "afirma": [
+         "r6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha de 1775 a 1787: os tiros de Lexington em 19 de abril de 1775, a Declaração em 4 de julho de 1776, a paz de Paris em 3 de setembro de 1783 e a Constituição em 17 de setembro de 1787. Embaixo, os dois relatos do primeiro tiro e os legalistas que partiram."
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Quem atirou primeiro",
+     "texto": [
+      "Os ingleses sempre disseram que os americanos atiraram primeiro em Lexington: assim contam uma carta do oficial W. S. Evelyn, o relato de De Berniere e o informe do coronel Smith. Os depoimentos americanos, como o de Thomas Fessenden, dizem que foi um oficial inglês. Coburn acha que isso importa pouco: o primeiro ato de guerra foi a decisão de Gage, na véspera."
+     ],
+     "afirma": [
+      "r2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Os que ficaram com o rei",
+     "texto": [
+      "Muita gente da América ficou do lado do rei: os legalistas. Quando os ingleses deixaram Nova York e Savannah, pelo menos 30.000 pessoas saíram dos Estados Unidos para a Nova Escócia e o Novo Brunswick. Em 1910, o historiador James Stark chamou essa gente de americanos fiéis às suas convicções, que sofreram de tudo, menos a perda da liberdade."
+     ],
+     "afirma": [
+      "r6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Os escravizados",
+     "texto": [
+      "A Declaração fala de homens iguais, mas o Congresso cortou dela a cláusula contra a escravidão, para agradar à Carolina do Sul e à Geórgia, que queriam continuar trazendo escravos. Os do norte, conta Jefferson, também se sentiram atingidos, porque o seu povo tinha levado escravos para os outros. A Constituição, para dividir deputados e impostos, soma as pessoas livres e três quintos de todas as outras."
+     ],
+     "afirma": [
+      "r4",
+      "r5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g14ia-haudenosaunee-revolucoes",
+      "c-v4-g16id-revolucoes-inconfidencia"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "r1",
+   "tipo": "fato",
+   "texto": "Coburn, em 1912, conta que o conselho de guerra do general Gage decidiu em 18 de abril de 1775 marchar para destruir os depósitos públicos de Massachusetts. Em 19 de abril, em Lexington, o capitão John Parker mandou os milicianos não atirarem se não fossem atacados e, diante do major Pitcairn, que mandava largar as armas, deu ordem de dispersar. Um oficial inglês a cavalo, de nome desconhecido, disparou a pistola contra eles; Pitcairn mandou atirar, a primeira descarga foi por cima das cabeças e a segunda, para matar. Segundo a lista de perdas americanas daquele dia que Coburn publica, foram 49 mortos, 41 feridos e 5 desaparecidos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "r2",
+   "tipo": "disputa",
+   "texto": "Quem atirou primeiro em Lexington é contado de dois jeitos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o lado inglês e os depoimentos americanos, segundo Coburn (1912)",
+   "lados": [
+    {
+     "texto": "O lado inglês sustenta que os americanos atiraram primeiro, como mostram a carta de W. S. Evelyn, que estava com Percy, o relato de De Berniere e o informe do coronel Smith.",
+     "de_quem": "o lado inglês, pelas fontes que Coburn (1912) cita",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Os depoimentos americanos que Coburn usa, como o de Thomas Fessenden, dizem que um oficial inglês a cavalo disparou primeiro; Coburn acha que pouco importa quem atirou, porque o primeiro ato de guerra foi a decisão do conselho de Gage.",
+     "de_quem": "os depoimentos americanos e Frank Warren Coburn (1912)",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "r3",
+   "tipo": "fato",
+   "texto": "A Declaração de Independência dos treze Estados Unidos da América diz que são evidentes por si as verdades de que todos os homens são criados iguais, dotados pelo Criador de certos direitos inalienáveis, entre eles a vida, a liberdade e a busca da felicidade; que para garantir esses direitos se instituem governos, que tiram os seus justos poderes do consentimento dos governados; e que, quando um governo se torna destruidor desses fins, é direito do povo alterá-lo ou aboli-lo.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "r4",
+   "tipo": "fato",
+   "texto": "Na autobiografia, Jefferson conta que o Congresso debateu a Declaração nos dias 2, 3 e 4 de julho de 1776 e que, na noite do dia 4, ela foi aprovada e assinada por todos os membros presentes, menos Dickinson. Antes, foram cortados os trechos que censuravam o povo da Inglaterra e a cláusula que condenava escravizar os habitantes da África, para agradar à Carolina do Sul e à Geórgia, que queriam continuar importando escravos; os irmãos do norte, diz ele, também se sentiram atingidos, porque o seu povo tinha sido transportador de escravos para outros. Conta ainda que o tratado de paz definitivo foi assinado em Paris em 3 de setembro de 1783.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "r5",
+   "tipo": "fato",
+   "texto": "A Constituição dos Estados Unidos foi feita na convenção, com o consentimento unânime dos estados presentes, em 17 de setembro de 1787. O artigo 1, seção 2, divide os deputados e os impostos diretos entre os estados somando o número total de pessoas livres, contando as que servem por um prazo de anos e tirando os indígenas que não pagam imposto, a três quintos de todas as outras pessoas.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "r6",
+   "tipo": "fato",
+   "texto": "Stark, em 1910, escreve que, quando os ingleses deixaram Nova York e Savannah, pelo menos 30.000 pessoas saíram dos Estados Unidos para a Nova Escócia e o Novo Brunswick, e que outros legalistas foram para o Alto Canadá, a Flórida, as Bahamas e as Antilhas. Diz que esses homens, que largaram casa, amigos e bens por uma ideia, eram americanos fiéis às suas convicções, que sofreram de tudo menos a perda da liberdade.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-revolucoes-c1",
+   "tipo": "pergunta",
+   "frente": "Que trecho do rascunho da Declaração o Congresso cortou para agradar à Carolina do Sul e à Geórgia?",
+   "verso": "A cláusula que condenava escravizar os habitantes da África."
+  },
+  {
+   "id": "v-revolucoes-c2",
+   "tipo": "pergunta",
+   "frente": "Em Lexington, em 19 de abril de 1775, quem atirou primeiro?",
+   "verso": "Depende de quem conta: os ingleses diziam que foram os americanos; os depoimentos americanos, que foi um oficial inglês a cavalo."
+  },
+  {
+   "id": "v-revolucoes-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16id-revolucoes-inconfidencia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "A Declaração de Independência dos Estados Unidos, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O texto inteiro, com a lista de queixas contra o rei."
+  },
+  {
+   "site": {
+    "titulo": "James Henry Stark, The Loyalists of Massachusetts and the Other Side of the American Revolution (1910), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/39316",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A revolução contada do lado de quem ficou com o rei."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Frank Warren Coburn, The Battle of April 19, 1775 (1912), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/49742",
+   "autor": "Frank Warren Coburn",
+   "ano": 1912,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "A Declaração de Independência dos Estados Unidos (4 de julho de 1776), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1",
+   "autor": "Congresso Continental",
+   "ano": 1776,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Thomas Jefferson, autobiografia, em Memoir, Correspondence and Miscellanies, volume 1 (1829), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/16781",
+   "autor": "Thomas Jefferson",
+   "ano": 1821,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "A Constituição dos Estados Unidos (17 de setembro de 1787), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/5",
+   "autor": "Convenção Constitucional",
+   "ano": 1787,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "James Henry Stark, The Loyalists of Massachusetts and the Other Side of the American Revolution (1910), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/39316",
+   "autor": "James Henry Stark",
+   "ano": 1910,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "O nó revolucoes era Revoluções: América, França, Haiti; agora é só a Revolução Americana, como pede a lista. A França (revolucao-francesa) e o Haiti (revolucao-haitiana) têm nós próprios. Três usos antigos de u22 e u30 falam da França: ver o pedido em nos/g16id.json."
+}
