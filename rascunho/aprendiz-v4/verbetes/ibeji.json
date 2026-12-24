@@ -23,10 +23,10 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Ibeji são os gêmeos divinos dos iorubás, um povo em que nascem gêmeos como em poucos lugares do mundo. No Brasil, juntaram-se a Cosme e Damião, os santos gêmeos, e às crianças da Umbanda."
+      "Ibeji são os gêmeos divinos dos iorubás, um povo com uma das taxas de nascimento de gêmeos mais altas do mundo. No Brasil, juntaram-se a Cosme e Damião, os santos gêmeos, e às crianças da Umbanda."
      ],
      "afirma": [
-      "f5",
+      "f3",
       "f6"
      ]
     }
@@ -79,6 +79,18 @@
        "c-v4-g11ia-ibeji-genesis"
       ]
      }
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Os gêmeos do alafim Ajaká",
+     "texto": [
+      "A tradição anotada por Samuel Johnson conta que, nos tempos antigos, matar gêmeos era costume na terra iorubá. Um dia, uma das mulheres do alafim Ajaká, o rei de Oió, deu à luz gêmeos. O rei não quis destruí-los.",
+      "Mandou que a mãe e os gêmeos fossem levados para um canto distante do reino, onde seriam tidos como mortos. Ela partiu com muitos amigos e servidores e se fixou numa terra pouco povoada. Os moradores sabiam quem eram os recém-chegados e passaram a obedecer a eles. Assim nasceu Ondo, que quer dizer os que se fixaram. Para Johnson, foi talvez daí que o costume de matar gêmeos começou a acabar."
+     ],
+     "afirma": [
+      "f8"
+     ]
     }
    ]
   },
@@ -91,11 +103,10 @@
      "id": "b5",
      "titulo": "Doces no 27 de setembro",
      "texto": [
-      "Os gêmeos continuam a nascer muito no sudoeste da Nigéria: num estudo de quatro hospitais, de 1995 a 2004, foram em média 40,2 pares a cada mil partos, uma das taxas mais altas já registradas no mundo.",
-      "No Brasil, o 27 de setembro é dia de Cosme e Damião. Na iconografia oficial europeia, os santos gêmeos são adultos, padroeiros da medicina; aqui, misturados às divindades africanas, ganharam feições de criança e um terceiro companheiro, Doum. No Rio de Janeiro, à tarde se distribuem saquinhos de doces, e à noite os terreiros de Umbanda fazem o grande banquete da gira da ibejada, os espíritos de criança. Na Bahia, festeja-se o dia com caruru. Algumas igrejas evangélicas tentam tirar a legitimidade da festa."
+      "No Brasil, o 27 de setembro é dia de Cosme e Damião. Na iconografia oficial europeia, os santos gêmeos são adultos, padroeiros da medicina; aqui, misturados às divindades africanas, ganharam feições de criança e um terceiro companheiro, Doum.",
+      "No Rio de Janeiro, à tarde se distribuem saquinhos de doces, e à noite os terreiros de Umbanda fazem o grande banquete da gira da ibejada, os espíritos de criança. Na Bahia, festeja-se o dia com caruru. Há evangélicos que tentam tirar a legitimidade da festa."
      ],
      "afirma": [
-      "f5",
       "f6",
       "f7"
      ],
@@ -112,7 +123,7 @@
   {
    "id": "f1",
    "tipo": "tradicao",
-   "texto": "Os gêmeos iorubás nascem com o nome, que se diz trazido do céu, porque conta como nasceram. O que nasce primeiro se chama Taiwo, forma curta de To-aiye-wo, prove o mundo: foi mandado na frente para anunciar a chegada do outro e é tido como o mais novo. O segundo é Kehinde, o que fica para trás. A criança que nasce depois dos gêmeos se chama Idowu, e é tida como teimosa.",
+   "texto": "Os gêmeos iorubás nascem com o nome, que se diz trazido do céu, porque conta como nasceram. O que nasce primeiro se chama Taiwo, forma curta de To-aiye-wo, prove o mundo: foi mandado na frente para anunciar a chegada do outro e é tido como o mais novo. O segundo é Kehinde, o que fica para trás, e por isso é tido como o mais velho. A criança que nasce depois dos gêmeos se chama Idowu, e é tida como teimosa.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
@@ -120,9 +131,19 @@
    "conferido_em": "2026-12-24"
   },
   {
+   "id": "f8",
+   "tipo": "tradicao",
+   "texto": "Nos tempos antigos, matar gêmeos era costume em toda a terra iorubá, e ninguém sabe dizer quando nem por quem o costume acabou. Uma das mulheres do alafim Ajaká deu à luz gêmeos, e o rei não quis destruí-los: mandou que fossem levados com a mãe para um canto distante do reino, onde deviam ficar e ser tidos como mortos. Ela partiu com muitos amigos e servidores e se fixou onde hoje fica Ondo, então pouco povoada pelo povo idoko; daí o nome Ondo, os que se fixaram. Os moradores, sabendo quem eram os recém-chegados, obedeceram a eles, e eles viraram os chefes do lugar. Johnson acha provável que daí em diante o costume de matar crianças tenha levado o golpe de morte, pelo menos na terra iorubá propriamente dita.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a tradição iorubá anotada por Samuel Johnson, The History of the Yorubas (terminada em 1897; publicada em 1921), página 25",
+   "conferido_em": "2026-12-24"
+  },
+  {
    "id": "f3",
    "tipo": "fato",
-   "texto": "Na região iorubá que foi do império de Oió, os gêmeos são chamados emi alagbara, espíritos poderosos, que trazem riqueza aos pais e azar a quem não os honra. O culto dos gêmeos resultou de uma virada nas atitudes perto da passagem para o século 19: de gêmeos vistos como coisa ruim ou assustadora a gêmeos recebidos como reis e orixás, e os estudiosos não sabem que fato causou a mudança. Xangô é o orixá mais ligado à saúde dos gêmeos.",
+   "texto": "Os iorubás têm uma das taxas de nascimento de gêmeos mais altas do mundo. Na região iorubá que foi do império de Oió, os gêmeos são chamados emi alagbara, espíritos poderosos, que trazem riqueza aos pais e azar a quem não os honra. O culto dos gêmeos resultou de uma virada nas atitudes perto da passagem para o século 19: de gêmeos vistos como coisa ruim ou assustadora a gêmeos recebidos como reis e orixás, e os estudiosos não sabem que fato causou a mudança. Xangô é o orixá mais ligado à saúde dos gêmeos.",
    "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
@@ -133,15 +154,6 @@
    "tipo": "fato",
    "texto": "Quando um gêmeo morre, a família consulta um sacerdote de Ifá e encomenda a um escultor uma figura, a ère ìbejì, que guarda a lembrança da criança e é um ponto de contato com a alma dela. A figura representa um bebê, mas tem traços de adulto, e é cuidada como uma criança viva: untada com óleo, lavada, alimentada e vestida.",
    "fonte": "s3",
-   "certeza": "alta",
-   "ressalva": "",
-   "conferido_em": "2026-12-24"
-  },
-  {
-   "id": "f5",
-   "tipo": "fato",
-   "texto": "Num estudo de quatro hospitais do sudoeste da Nigéria, de 1995 a 2004, nasceram em média 40,2 pares de gêmeos a cada mil partos, uma das taxas mais altas já registradas no mundo.",
-   "fonte": "s4",
    "certeza": "alta",
    "ressalva": "",
    "conferido_em": "2026-12-24"
@@ -158,7 +170,7 @@
   {
    "id": "f7",
    "tipo": "fato",
-   "texto": "Na Bahia, um jeito comum de festejar o 27 de setembro é o caruru oferecido a Cosme e Damião. Na iconografia do catolicismo oficial europeu, os santos gêmeos são adultos, padroeiros da medicina; no Brasil, a mistura com as divindades africanas lhes deu feições de criança e um terceiro elemento, a figura de Doum. Algumas igrejas evangélicas têm estratégias para tirar a legitimidade da festa.",
+   "texto": "Segundo os capítulos do livro Doces santos (Museu Nacional, 2020), resumidos numa resenha: na Bahia, um jeito comum de festejar o 27 de setembro é o caruru oferecido a Cosme e Damião. Na iconografia do catolicismo oficial europeu, os santos gêmeos são adultos, padroeiros da medicina; no Brasil, a mistura com as divindades africanas lhes deu feições de criança e um terceiro elemento, a figura de Doum. Há evangélicos com discursos e práticas para tirar a legitimidade da festa.",
    "fonte": "s6",
    "certeza": "alta",
    "ressalva": "",
@@ -214,7 +226,7 @@
  "fontes": [
   {
    "id": "s1",
-   "titulo": "Samuel Johnson, The History of the Yorubas (Londres, Routledge, 1921; terminada em 1897), página 80, no Internet Archive",
+   "titulo": "Samuel Johnson, The History of the Yorubas (Londres, Routledge, 1921; terminada em 1897), páginas 25 e 80, no Internet Archive",
    "tipo": "primaria",
    "url": "https://archive.org/details/historyofyorubas00john",
    "autor": "Samuel Johnson",
@@ -236,15 +248,6 @@
    "visto_em": "2026-12-24"
   },
   {
-   "id": "s4",
-   "titulo": "A. Akinboro, M. A. Azeez e A. A. Bakare, Frequency of twinning in southwest Nigeria, Indian Journal of Human Genetics 14 (2), 2008, no PubMed Central",
-   "tipo": "dados",
-   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2840794/",
-   "autor": "A. Akinboro, M. A. Azeez e A. A. Bakare",
-   "ano": 2008,
-   "visto_em": "2026-12-24"
-  },
-  {
    "id": "s5",
    "titulo": "Morena Barroso Martins de Freitas, Comida de criança: doces (e) ibejadas da umbanda, Religião & Sociedade 42 (2), 2022, na SciELO",
    "tipo": "secundaria",
@@ -263,5 +266,5 @@
    "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Lote g11ia. Johnson também anota (página 24) que matar gêmeos foi costume antigo e conta como os gêmeos de uma mulher do alafim Ajaká teriam fundado Ondo; ficou fora do curto. A foto de um par de ibejis no MASP (Commons, Sailko, CC BY 3.0) não baixou: o servidor de imagens respondeu 429."
+ "sobre": "Lote g11ia. A foto de um par de ibejis no MASP (Commons, Sailko, CC BY 3.0) não baixou: o servidor de imagens respondeu 429. Conferência (2026-12-24): entrou a história dos gêmeos do alafim Ajaká e da fundação de Ondo (Johnson, página 25), no lugar da taxa de gêmeos do estudo de quatro hospitais (que saiu para caber nas seis afirmações; a taxa alta fica pela ficha do Art Institute). A resenha da Revista de Antropologia resume capítulos do livro Doces santos: o texto agora diz isso."
 }
