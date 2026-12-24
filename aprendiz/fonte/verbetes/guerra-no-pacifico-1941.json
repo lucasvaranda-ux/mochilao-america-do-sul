@@ -1,0 +1,343 @@
+{
+ "v": 1,
+ "no": "guerra-no-pacifico-1941",
+ "lote": "g15ia",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Pacific War",
+  "Guerra do Pacífico de 1941 a 1945",
+  "Pearl Harbor",
+  "Guadalcanal",
+  "Jacob Vouza",
+  "Taiheiyō Sensō",
+  "太平洋戦争"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em 7 de dezembro de 1941, forças aéreas e navais do Japão atacaram de surpresa os Estados Unidos em Pearl Harbor, no Havaí. No mesmo dia, naquela noite e na manhã seguinte, atacaram também a península Malaia, Hong Kong, Guam, as Filipinas e as ilhas Wake e Midway. A guerra no Pacífico só acabou com a rendição do Japão, assinada em 2 de setembro de 1945."
+     ],
+     "afirma": [
+      "g1",
+      "g2",
+      "g5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: Pearl Harbor e o resto do Pacífico",
+     "texto": [
+      "No dia seguinte ao ataque, o presidente Franklin Roosevelt falou ao Congresso dos Estados Unidos. Ontem, 7 de dezembro de 1941, disse ele, uma data que vai viver na infâmia, o país foi atacado de repente e de propósito pelas forças do Japão.",
+      "Depois contou o resto. No mesmo dia, o Japão tinha atacado a península Malaia; à noite, Hong Kong, Guam, as Filipinas e a ilha Wake; e de manhã, Midway. Era uma ofensiva de surpresa por todo o Pacífico."
+     ],
+     "afirma": [
+      "g1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: Guadalcanal",
+     "texto": [
+      "Em 7 de agosto de 1942, os fuzileiros navais americanos desembarcaram em Guadalcanal, nas ilhas Salomão, a primeira grande ofensiva contra os japoneses. A luta pela ilha durou seis meses. Em fevereiro de 1943, o Japão tirou de lá, em três noites, uns 11 mil soldados; em 9 de fevereiro, os americanos se encontraram em Cape Esperance e não havia mais tropa japonesa organizada.",
+      "Segundo a história oficial dos fuzileiros, as forças de terra americanas tiveram 1.598 mortos. Pela mesma conta, o Japão perdeu perto de 25 mil homens em Guadalcanal; cerca de metade morreu em combate, e o resto de doença, ferimentos e fome."
+     ],
+     "afirma": [
+      "g3"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1941,
+      "ate": 1945,
+      "marcos": [
+       {
+        "ano": 1941,
+        "data": "7 de dezembro",
+        "titulo": "O Japão ataca Pearl Harbor",
+        "afirma": "g1"
+       },
+       {
+        "ano": 1942,
+        "data": "7 de agosto",
+        "titulo": "Os fuzileiros desembarcam em Guadalcanal",
+        "afirma": "g3"
+       },
+       {
+        "ano": 1942,
+        "data": "27 de agosto",
+        "titulo": "Jacob Vouza é preso e não fala",
+        "afirma": "g4"
+       },
+       {
+        "ano": 1943,
+        "data": "9 de fevereiro",
+        "titulo": "Acaba a luta em Guadalcanal",
+        "afirma": "g3"
+       },
+       {
+        "ano": 1945,
+        "data": "6 de agosto",
+        "titulo": "A bomba atômica sobre Hiroshima",
+        "afirma": "g5",
+        "no": "hiroshima"
+       },
+       {
+        "ano": 1945,
+        "data": "15 de agosto",
+        "titulo": "Hirohito anuncia a rendição pelo rádio",
+        "afirma": "g5"
+       },
+       {
+        "ano": 1945,
+        "data": "2 de setembro",
+        "titulo": "A rendição é assinada no Missouri",
+        "afirma": "g5"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1941 a 1945: o ataque a Pearl Harbor em 7 de dezembro de 1941; o desembarque em Guadalcanal em 7 de agosto de 1942; a prisão de Jacob Vouza em 27 de agosto; o fim da luta em Guadalcanal em 9 de fevereiro de 1943; a bomba sobre Hiroshima em 6 de agosto de 1945; o anúncio da rendição pelo rádio em 15 de agosto; e a assinatura da rendição a bordo do Missouri em 2 de setembro."
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: as bombas e a rendição",
+     "texto": [
+      "Em 6 de agosto de 1945, às 8h15, os Estados Unidos explodiram uma bomba atômica sobre Hiroshima. No fim do dia 8, a União Soviética declarou guerra ao Japão, e horas depois uma segunda bomba caiu sobre Nagasaki. Em 15 de agosto, o imperador Hirohito anunciou a rendição numa fala gravada, transmitida pelo rádio. A rendição foi assinada em 2 de setembro, a bordo do encouraçado americano Missouri."
+     ],
+     "afirma": [
+      "g5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g15ia-guerra-hiroshima"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Vouza depois da guerra",
+     "texto": [
+      "Jacob Vouza, o policial das Salomão que não falou sob tortura, voltou a servir à sua gente depois da guerra. Foi chefe de distrito em 1949, presidente do Conselho de Guadalcanal de 1952 a 1958 e membro do conselho consultivo do protetorado britânico de 1950 a 1960. Os fuzileiros americanos continuaram a visitá-lo na ilha. Foi feito cavaleiro pela rainha Elizabeth II em 1979 e morreu em 1984."
+     ],
+     "afirma": [
+      "g6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Washington e Tóquio",
+     "texto": [
+      "Para Roosevelt, os Estados Unidos estavam em paz com o Japão e ainda conversavam com o governo dele quando foram atacados. O ataque tinha sido planejado dias ou semanas antes, e o Japão mentira de propósito, falando em paz.",
+      "O decreto com que o imperador declarou guerra conta outra coisa. A guerra seria inevitável e contra a vontade dele. Os culpados seriam o governo chinês de Chungking, protegido pelos americanos e britânicos, e a pressão econômica e política dos dois sobre o império. Sem outro recurso, o Japão apelava às armas, para existir e se defender. O decreto saiu sete horas e meia depois de começado o ataque a Pearl Harbor. Muitos estudiosos de hoje veem na ordem que ele dizia defender, a Esfera de Coprosperidade da Grande Ásia Oriental, um pretexto para o imperialismo."
+     ],
+     "afirma": [
+      "g2"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g15ia-xintoismo-guerra"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A guerra vista das ilhas",
+     "texto": [
+      "Nas ilhas, a guerra contou também com quem as conhecia por dentro. Eram menos de 1.500 vigias da costa, em postos isolados na selva. Avisavam dos aviões, navios e tropas japonesas e salvaram 118 pilotos aliados. O almirante americano William Halsey escreveu que os vigias salvaram Guadalcanal, e Guadalcanal salvou o Pacífico.",
+      "Jacob Vouza, nascido em Guadalcanal em 1900, era sargento aposentado da polícia das ilhas Salomão. Em 27 de agosto de 1942, os japoneses o pegaram numa missão de reconhecimento, o amarraram a uma árvore e o interrogaram por horas. Ele não falou. Ferido a baioneta e deixado para morrer, soltou-se, atravessou quilômetros de selva e avisou os fuzileiros de um ataque que vinha, antes de aceitar tratamento."
+     ],
+     "afirma": [
+      "g4"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "g1",
+   "tipo": "fato",
+   "texto": "Roosevelt disse ao Congresso que, em 7 de dezembro de 1941, uma data que vai viver na infâmia, os Estados Unidos foram atacados de repente e de propósito por forças navais e aéreas do Japão. Disse também que, no mesmo dia, o Japão atacou a península Malaia; naquela noite, Hong Kong, Guam, as Filipinas e a ilha Wake; e na manhã seguinte, Midway: uma ofensiva de surpresa por todo o Pacífico.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "tipo": "disputa",
+   "texto": "Os Estados Unidos e o Japão deram razões opostas para a mesma guerra.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O lado japonês vem da Wikipedia em inglês, que traz o decreto em tradução inglesa; o texto japonês, os arquivos do Japão e os estudiosos que ela resume não foram abertos nesta pesquisa.",
+   "de_quem": "Franklin Roosevelt e o decreto imperial de 8 de dezembro de 1941",
+   "lados": [
+    {
+     "texto": "Os Estados Unidos estavam em paz com o Japão e ainda em conversa com o seu governo. A distância do Havaí mostra que o ataque foi planejado dias ou semanas antes, e nesse tempo o governo japonês tentou enganar o país de propósito, falando em paz.",
+     "de_quem": "Franklin Roosevelt, ao Congresso, em 8 de dezembro de 1941",
+     "fonte": "s1"
+    },
+    {
+     "texto": "A guerra foi inevitável e contra a vontade do imperador. O regime chinês de Chungking contava com a proteção americana e britânica, e os dois países aumentaram a pressão econômica e política para obrigar o império a se render. Para existir e se defender, o Japão não tinha outro recurso senão apelar às armas. O decreto foi publicado sete horas e meia depois do começo do ataque a Pearl Harbor.",
+     "de_quem": "o decreto imperial de declaração de guerra, segundo a Wikipedia em inglês",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Para muitos estudiosos de hoje, a Esfera de Coprosperidade da Grande Ásia Oriental, a ordem que o decreto dizia defender, foi um pretexto para o imperialismo japonês.",
+     "de_quem": "estudiosos de hoje, segundo a Wikipedia em inglês",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "tipo": "fato",
+   "texto": "Em 7 de agosto de 1942, a 1ª Divisão de Fuzileiros Navais desembarcou em Guadalcanal, nas ilhas Salomão. Nas noites de 1 a 8 de fevereiro de 1943, o Japão retirou uns 11 mil homens, e em 9 de fevereiro soldados americanos se encontraram em Cape Esperance: não restava tropa japonesa organizada na ilha. A campanha custou às forças de terra americanas 1.598 mortos, e o Japão perdeu perto de 25 mil homens em Guadalcanal, cerca de metade em combate e o resto de doença, ferimentos e fome, segundo o autor.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "tipo": "fato",
+   "texto": "Menos de 1.500 vigias da costa, que conheciam a geografia e a gente do Pacífico, avisavam dos movimentos japoneses em terra, no ar e no mar, de postos isolados na selva, e salvaram 118 pilotos aliados nas Salomão; o almirante Halsey escreveu que eles salvaram Guadalcanal, e Guadalcanal salvou o Pacífico. Jacob Vouza, nascido em 1900 em Tasimboko, Guadalcanal, sargento aposentado da polícia das ilhas Salomão, voltou ao serviço com os vigias. Em 27 de agosto de 1942, foi preso pelos japoneses, amarrado a uma árvore e interrogado por horas; não falou, foi ferido a baioneta e deixado para morrer, soltou-se, atravessou a selva e deu aos fuzileiros a notícia de um ataque japonês que vinha, antes de aceitar tratamento.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "tipo": "fato",
+   "texto": "Em 6 de agosto de 1945, às 8h15, os Estados Unidos explodiram uma bomba atômica sobre Hiroshima. No fim do dia 8, a União Soviética declarou guerra ao Japão, e horas depois os Estados Unidos lançaram uma segunda bomba sobre Nagasaki. Em 15 de agosto, o imperador Hirohito anunciou a rendição numa fala gravada, pelo rádio, e a rendição foi assinada em 2 de setembro de 1945, a bordo do encouraçado Missouri.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita não foram abertas nesta pesquisa.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "tipo": "fato",
+   "texto": "Depois da guerra, Vouza foi nomeado chefe de distrito em 1949, presidiu o Conselho de Guadalcanal de 1952 a 1958 e foi membro do Conselho Consultivo do Protetorado Britânico das Ilhas Salomão de 1950 a 1960. Visitou os Estados Unidos em 1968, foi feito cavaleiro pela rainha Elizabeth II em 1979 e morreu em 15 de março de 1984.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-guerra-no-pacifico-1941-c1",
+   "tipo": "pergunta",
+   "frente": "Quanto tempo depois do começo do ataque a Pearl Harbor o Japão publicou o decreto de guerra?",
+   "verso": "Umas sete horas e meia depois."
+  },
+  {
+   "id": "v-guerra-no-pacifico-1941-c2",
+   "tipo": "pergunta",
+   "frente": "Quem foi Jacob Vouza?",
+   "verso": "Um sargento aposentado da polícia das ilhas Salomão que, preso e torturado pelos japoneses em Guadalcanal, em 1942, não falou, escapou e avisou os fuzileiros de um ataque."
+  },
+  {
+   "id": "v-guerra-no-pacifico-1941-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g15ia-guerra-hiroshima"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Henry I. Shaw Jr., First Offensive: The Marine Campaign for Guadalcanal (1992), em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/48807",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A campanha de Guadalcanal contada pela história oficial dos fuzileiros, com os quadros sobre os vigias da costa e sobre Jacob Vouza."
+  },
+  {
+   "site": {
+    "titulo": "Franklin D. Roosevelt, discurso do Dia da Infâmia (8 de dezembro de 1941), em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/21805",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O discurso inteiro, de poucos minutos, com a lista dos ataques daquela noite."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador japonês nem por alguém das ilhas Salomão."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Franklin D. Roosevelt, Day of Infamy Speech, ao Congresso dos Estados Unidos, 8 de dezembro de 1941, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/21805",
+   "autor": "Franklin D. Roosevelt",
+   "ano": 1941,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Japanese declaration of war on the United States and the British Empire",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Japanese_declaration_of_war_on_the_United_States_and_the_British_Empire",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Henry I. Shaw Jr., First Offensive: The Marine Campaign for Guadalcanal (Washington, Marine Corps Historical Center, 1992), com os quadros de Robert V. Aquilina e Ann A. Ferrante, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/48807",
+   "autor": "Henry I. Shaw Jr.",
+   "ano": 1992,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Surrender of Japan",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Surrender_of_Japan",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "A história oficial dos fuzileiros americanos é a única fonte aberta sobre os ilhéus na guerra; falta uma voz das ilhas Salomão contada por eles mesmos, e falta o lado japonês em fonte própria (o banco de documentos worldjpn.net e o JACAR não foram tentados nesta rede). Os números de mortos ficam só os de Guadalcanal, com quem estima."
+}

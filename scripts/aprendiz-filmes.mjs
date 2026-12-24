@@ -13,8 +13,9 @@ const existe = async (p, raiz) => access(new URL(p, raiz)).then(() => true, () =
 const lista = v => (Array.isArray(v) ? v.filter(x => typeof x === 'string' && x.trim()).slice(0, 12) : []);
 const LOCAL = /^\/telas\/cartazes\/[a-f0-9]{16}\.(webp|jpg|jpeg|png)$/;
 // filmes que nunca ganham o cartaz do Whatch, mesmo que o robô de pôsteres ache um: o de Dez Canoas (U30) é foto de
-// atores yolŋu, e a volta 3 não mostra foto de povos aborígenes. Sem cartaz, a página desenha um (título e ano).
-export const SEM_CARTAZ = new Set(['f-u30-dez-canoas']);
+// atores yolŋu e o de Geração Roubada (U46), de atrizes aborígines, e o Aprendiz não mostra foto de povos aborígenes.
+// Sem cartaz, a página desenha um (título e ano).
+export const SEM_CARTAZ = new Set(['f-u30-dez-canoas', 'f-v4-povos-aborigines-geracao-roubada']);
 const IMDB = /^tt\d{7,8}$/;
 
 /** os filmes que as unidades pedem: [{ id, imdb, telas_id, titulo, unidades }] */

@@ -3,8 +3,9 @@
 // (próxima sessão entre todas as voltas abertas, cartões do dia, lição de casa da unidade que vem, fio do
 // dia, cronômetro 5 / 15 / 10). A volta 2 mostra os oito jeitos de viajar; a volta 3, as sete lentes e os
 // quatro casos (recolhidos) e o laço da última unidade de volta à primeira (trilha.json > fecho). A volta 4
-// (as cosmovisões e as grandes histórias) é um caminho entre os verbetes: abre com a U35 e mostra as unidades
-// previstas ("previstas" em trilha.json), sem link, no caminho e no fim da volta.
+// (as cosmovisões e as grandes histórias) é um caminho entre os verbetes, com as 14 unidades no ar: a U35 é a
+// porta e a U48 fecha com as convergências. Uma volta aberta que ainda tenha unidades por vir ("previstas" em
+// trilha.json) as mostra sem link, no caminho e no fim da volta; hoje nenhuma tem.
 // No computador, três colunas (o caminho com o ano de cada âncora, a volta, Hoje); com uma unidade aberta
 // ao lado, fica só a lista (o caminho). Passar ou focar numa unidade acende o trecho dela na régua do tempo
 // (evento "aprendiz:acende", { unidade }).
@@ -109,7 +110,7 @@
   }
 
   function voltasFechadas(atlas) { return ((atlas.trilha && atlas.trilha.voltas) || []).some(function (v) { return !v.aberta; }); }
-  /** a última volta aberta que ainda tem unidades previstas (a 4, enquanto as unidades dela vão chegando) */
+  /** a última volta aberta que ainda tem unidades previstas (hoje nenhuma: a volta 4 chegou inteira) */
   function comPrevistas(atlas) { return ((atlas.trilha && atlas.trilha.voltas) || []).filter(function (v) { return v.aberta && (v.previstas || []).length; }).pop() || null; }
   /** as unidades previstas de uma volta aberta: só o título provisório, sem link (ainda não existem) */
   function previstasDaVolta(v, curto) {

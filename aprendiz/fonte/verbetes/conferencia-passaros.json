@@ -1,0 +1,327 @@
+{
+ "v": 1,
+ "no": "conferencia-passaros",
+ "lote": "g07ia",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Mantiq al-Tayr",
+  "Mantiq ut-Tair",
+  "A linguagem dos pássaros",
+  "The Conference of the Birds",
+  "Le Langage des oiseaux",
+  "Bird Parliament",
+  "منطق الطیر",
+  "Mantic Uttair"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Na Conferência dos Pássaros, o poeta persa Attar conta a viagem dos pássaros do mundo atrás do seu rei, o Simorgh. Atravessam sete vales, quase todos morrem pelo caminho, e os trinta que chegam se veem no rei como num espelho: em persa, si morgh quer dizer trinta pássaros."
+     ],
+     "afirma": [
+      "c1",
+      "c4",
+      "c5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A poupa chama os pássaros",
+     "texto": [
+      "Os pássaros do mundo se reúnem porque não têm rei. A poupa, que viajou com Salomão e conhece o caminho, diz que eles têm, sim, um rei legítimo: o Simorgh, que mora atrás do monte Qaf. Ele está perto de nós, diz ela, e nós estamos longe dele. Ninguém o viu, mas uma noite uma pena dele caiu na China, e todo mundo copiou o desenho dela; toda alma traz a marca desse desenho."
+     ],
+     "afirma": [
+      "c1",
+      "c2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "As desculpas",
+     "texto": [
+      "Muitos pássaros arranjam desculpas. O rouxinol vive do amor da rosa e diz que o Simorgh é demais para as suas forças. O papagaio, preso numa gaiola, só quer a fonte da vida eterna que Khidr guarda. O pavão, expulso do paraíso por ter feito amizade com a serpente, só quer voltar para lá. A poupa responde a cada um."
+     ],
+     "afirma": [
+      "c3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Os sete vales",
+     "texto": [
+      "A poupa avisa que o caminho tem sete vales e que ninguém voltou para dizer quanto mede. O primeiro é o da busca. Depois vêm o do amor, que não tem limite, o do conhecimento, o da independência, o da unidade, o do espanto e, por último, o da pobreza e do aniquilamento, além do qual não se pode ir."
+     ],
+     "afirma": [
+      "c4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O caminho",
+     "texto": [
+      "Os pássaros partem e viajam por anos. Uns se afogam no mar, outros morrem de sede no alto das montanhas, outros têm as penas queimadas pelo sol, outros são comidos por tigres e panteras, outros morrem de cansaço no deserto. Dos milhares que encheram o mundo, chegam só trinta, sem penas nem asas, de coração partido."
+     ],
+     "afirma": [
+      "c5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O espelho",
+     "texto": [
+      "Diante da majestade do rei, os trinta se queimam de vergonha até virarem pó, e então ganham uma vida nova na luz do Simorgh. Olham e percebem que o Simorgh são eles: trinta pássaros, si morgh. O Simorgh lhes diz que a sua majestade é um espelho: quem chega se vê dentro dele. Vieram trinta e se veem trinta; se viessem quarenta ou cinquenta, o véu também se abriria."
+     ],
+     "afirma": [
+      "c5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "A poupa chama os pássaros"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "As desculpas"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "Os sete vales"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "O caminho"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O espelho"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros do poema: a poupa reúne os pássaros e fala do Simorgh, cuja pena caiu na China; o rouxinol, o papagaio e o pavão dão desculpas; a poupa descreve os sete vales; a viagem mata quase todos; os trinta que chegam se veem no Simorgh como num espelho."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Poupa",
+        "outros_nomes": [
+         "hudhud",
+         "huppe"
+        ],
+        "linha": "A guia dos pássaros. Viajou com Salomão e diz que conhece o caminho até o rei.",
+        "afirma": "c1"
+       },
+       {
+        "nome": "Simorgh",
+        "outros_nomes": [
+         "Simurgh",
+         "Simorg"
+        ],
+        "linha": "O rei dos pássaros, que mora atrás do monte Qaf: perto de todos, e todos longe dele.",
+        "afirma": "c1"
+       },
+       {
+        "nome": "Rouxinol",
+        "linha": "Apaixonado pela rosa, diz que o amor dela lhe basta.",
+        "afirma": "c3"
+       },
+       {
+        "nome": "Papagaio",
+        "linha": "Preso numa gaiola, só sonha com a fonte da vida eterna guardada por Khidr.",
+        "afirma": "c3"
+       },
+       {
+        "nome": "Pavão",
+        "linha": "Expulso do paraíso por amizade com a serpente, só quer voltar para lá.",
+        "afirma": "c3"
+       },
+       {
+        "nome": "Trinta pássaros",
+        "linha": "Os poucos que aguentam o caminho inteiro.",
+        "afirma": "c5"
+       }
+      ]
+     },
+     "descricao": "Quem é quem no poema. Poupa: a guia, que viajou com Salomão. Simorgh: o rei que mora atrás do monte Qaf. Rouxinol: só quer a rosa. Papagaio: só quer a fonte de Khidr. Pavão: só quer voltar ao paraíso. Trinta pássaros: os que chegam ao fim."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Garcin de Tassy publicou em Paris, em 1863, a tradução francesa do poema, Le Langage des oiseaux. No século 20 vieram as traduções inglesas de C. S. Nott, em 1954, e de Afkham Darbandi e Dick Davis, em 1984.",
+      "Em 1979, Peter Brook e Jean-Claude Carrière publicaram a peça La Conférence des oiseaux. Antes, Brook tinha levado versões dela por aldeias da África, em 1972 e 1973, e depois a montou em Nova York e em Paris."
+     ],
+     "afirma": [
+      "c1",
+      "c6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g07ia-conferencia-baha-i",
+      "c-v4-g07ia-conferencia-noite"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "c1",
+   "tipo": "fato",
+   "texto": "Na tradução francesa de Garcin de Tassy (Paris, 1863), os pássaros se reúnem e a poupa, que acompanhou Salomão nas viagens, lhes diz que têm um rei legítimo, o Simorgh, que mora atrás do monte Qaf: ele está perto de nós, e nós estamos longe dele, e o lugar onde ele mora é inacessível.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "tipo": "fato",
+   "texto": "O poema conta que o Simorgh se mostrou primeiro na China, no meio da noite: uma das suas penas caiu ali, a fama dela encheu o mundo, e cada um copiou o desenho. Por isso, diz o poema, o Profeta mandou buscar a ciência até na China, e toda alma traz a marca do desenho dessa pena.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "tipo": "fato",
+   "texto": "No poema, o rouxinol diz que o amor da rosa lhe basta e que chegar ao Simorgh está acima das suas forças; o papagaio, preso numa gaiola de ferro, só deseja a fonte da água da imortalidade guardada por Khidr; o pavão, expulso do paraíso por ter feito amizade com a serpente, só quer voltar ao paraíso. A poupa responde a cada um.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "tipo": "fato",
+   "texto": "A poupa diz que há sete vales a atravessar e que ninguém voltou dessa estrada. O primeiro é o da busca (talab); depois vêm o do amor (ishq), sem limite, o do conhecimento (marifat), o da independência (istighna), o da pura unidade (tawhid), o do terrível espanto (hayrat) e, por último, o da pobreza (faqr) e do aniquilamento (fana), além do qual não se pode avançar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "tipo": "fato",
+   "texto": "Os pássaros viajam por anos; uns se afogam no oceano, outros morrem de sede no alto das montanhas, outros têm as penas queimadas pelo sol, outros são devorados por tigres e panteras, outros morrem de cansaço no deserto. Dos milhares, chegam só trinta, sem penas nem asas. Purificados, ganham nova vida na luz do Simorgh e veem que ele não é outro senão eles, trinta pássaros, si morgh. O Simorgh lhes diz que a sua majestade é um espelho: quem chega se vê dentro dele; vieram trinta e se veem trinta, e se viessem quarenta ou cinquenta, o véu que esconde o Simorgh também se abriria.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "tipo": "fato",
+   "texto": "O poema foi traduzido para o inglês por C. S. Nott (1954) e por Afkham Darbandi e Dick Davis (1984). Peter Brook e Jean-Claude Carrière o adaptaram para o teatro numa peça publicada em 1979, que Brook levou em versões iniciais por aldeias da África em 1972 e 1973 e depois montou em Nova York e em Paris.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as traduções e a peça não foram vistas nesta pesquisa.",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-conferencia-passaros-c1",
+   "tipo": "pergunta",
+   "frente": "O que quer dizer si morgh em persa, e por que isso importa no fim do poema?",
+   "verso": "Trinta pássaros. Os trinta que chegam descobrem que o Simorgh, o rei que buscavam, são eles mesmos."
+  },
+  {
+   "id": "v-conferencia-passaros-c2",
+   "tipo": "pergunta",
+   "frente": "Quais são os sete vales da Conferência dos Pássaros?",
+   "verso": "Busca, amor, conhecimento, independência, unidade, espanto e, por último, pobreza e aniquilamento."
+  },
+  {
+   "id": "v-conferencia-passaros-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g07ia-conferencia-noite"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Attar, Le Langage des oiseaux, tradução francesa de Garcin de Tassy (1863), no Internet Archive",
+    "url": "https://archive.org/details/LeLangageDesOiseauxManticUttair",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O poema em francês, com o discurso da poupa, as desculpas dos pássaros, os sete vales e o fim."
+  },
+  {
+   "site": {
+    "titulo": "Attar, Bird Parliament, versão inglesa resumida de Edward FitzGerald, no Internet Archive",
+    "url": "https://archive.org/details/BirdParliamentEnglishFareeduddinAttaarFitzgerald",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A versão curta, em verso, do tradutor do Rubaiyat, publicada depois da morte dele, em 1889."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um leitor de persa nem por um sufi."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Farid ud-Din Attar, Mantic Uttaïr ou le Langage des oiseaux, tradução francesa de Garcin de Tassy (Paris, Imprimerie Impériale, 1863): o discurso da poupa, as desculpas, os sete vales e o fim, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/LeLangageDesOiseauxManticUttair",
+   "autor": "Farid ud-Din Attar; tradução de Garcin de Tassy",
+   "ano": 1863,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete The Conference of the Birds",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/The_Conference_of_the_Birds",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Nenhuma imagem: a ficha do Met da folha de rosto iluminada do Mantiq al-Tayr de 1487 (objeto 63.210.1, domínio público, sem figuras) foi vista pela API, mas o servidor de imagens do Met (images2.metmuseum.org) não abre nesta sessão; vale baixá-la depois, com sem_figura true. As outras folhas daquele manuscrito têm gente e não servem para este ponto. Conferência de 24/12/2026: as fontes foram abertas de novo e as afirmações conferidas. Mudou: nomes: Simorgh e Simurgh saíram (são o rei dos pássaros, não o poema); entrou Mantic Uttair, a grafia de Garcin de Tassy."
+}

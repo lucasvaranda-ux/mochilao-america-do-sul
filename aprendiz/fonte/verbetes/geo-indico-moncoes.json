@@ -1,0 +1,323 @@
+{
+ "v": 1,
+ "no": "geo-indico-moncoes",
+ "lote": "g08ia",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "monção",
+  "monsoon",
+  "Mar Eritreu",
+  "vento Hípalo",
+  "Hippalus"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "No Índico, o vento muda de lado duas vezes por ano. No verão ele vem do oceano para a Índia; no inverno, volta. Quem sabia esperar atravessava o mar em linha reta, da Arábia a Muziris, na Índia, em quarenta dias, e voltava no mesmo ano."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O vento que vira",
+     "texto": [
+      "O Périplo do Mar Eritreu, um guia escrito por um comerciante grego, explica: na época em que sopram os ventos etésios no Mediterrâneo, no verão, na costa da Índia o vento vem do oceano, do sudoeste. Os marinheiros gregos chamavam esse vento de Hípalo.",
+      "Plínio, o Velho, dá o calendário. Saía-se de Berenice, no mar Vermelho, no meio do verão. Em uns trinta dias se chegava a Ocelis, na Arábia, e dali, com o Hípalo, em quarenta dias a Muziris. A volta começava em dezembro, ou até meados de janeiro, com o vento do sudeste."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": -116,
+      "ate": 1498,
+      "marcos": [
+       {
+        "ano": -116,
+        "data": "no reinado de Ptolomeu VIII",
+        "titulo": "Um indiano perdido mostra o caminho a Eudoxo",
+        "afirma": "f1"
+       },
+       {
+        "ano": 50,
+        "data": "século 1 d.C.",
+        "titulo": "O Périplo conta o vento de Hípalo",
+        "afirma": "f2"
+       },
+       {
+        "ano": 414,
+        "data": "até 414 d.C.",
+        "titulo": "O monge Faxian volta à China por mar",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1498,
+        "data": "24 de abril a 20 de maio",
+        "titulo": "Um piloto de Melinde leva Gama a Calicute",
+        "afirma": "f5"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo do século 2 a.C. a 1498: no reinado de Ptolomeu VIII, um indiano perdido mostra ao grego Eudoxo o caminho da Índia; no século 1 d.C., o Périplo conta o vento de Hípalo; até 414 d.C., o monge chinês Faxian volta para casa por mar; e em 1498 um piloto mandado pelo rei de Melinde leva Vasco da Gama a Calicute."
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Começo: o indiano que sabia o caminho",
+     "texto": [
+      "Estrabão conta, a partir do filósofo Posidônio, uma história do reinado de Ptolomeu VIII Evérgeta II, que começou a reinar no Egito em 170 a.C. Os guardas do golfo Arábico acharam um indiano sozinho num barco, meio morto. Ele aprendeu grego e contou que tinha saído da Índia, perdido o rumo e visto os companheiros morrerem. Em troca da volta, mostraria o caminho por mar.",
+      "Eudoxo de Cízico foi com ele e voltou com perfumes e pedras preciosas, que o rei tomou para si. Estrabão não acreditou na história: achou improvável que um homem sozinho conduzisse um navio daquele tamanho, e que o rei precisasse de guia num mar que tantos já conheciam."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Meio: pimenta por moeda, livros por mar",
+     "texto": [
+      "Com o vento, o comércio cresceu. A Muziris e Nelcinda, na costa da Índia, iam navios grandes buscar pimenta e malabatro. Levavam muita moeda. Plínio reclamava que a Índia tirava de Roma, todo ano, não menos de 550 milhões de sestércios.",
+      "O mesmo mar servia a outros. O monge chinês Faxian foi de navio do porto de Tamralipti, em Bengala, ao Ceilão, no começo do inverno, em catorze dias. Dois anos depois, voltou para a China com os livros que juntou, num navio mercante de mais de duzentas pessoas, passando por Java."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08ia-moncoes-faxian"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: o piloto de Melinde",
+     "texto": [
+      "Em 1498, o rei de Melinde, na costa da África, mandou um piloto a Vasco da Gama. A frota saiu em 24 de abril, ficou vinte e três dias sem ver terra, com o vento em popa, e em 20 de maio ancorou perto de Calicute. O diário chama o piloto de cristão; para o tradutor inglês, ele era um homem do Guzerate, a quem os cronistas portugueses chamam Malemo Cana."
+     ],
+     "afirma": [
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08ia-moncoes-gama"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Quem descobriu o vento?",
+     "texto": [
+      "Para o autor do Périplo, foi o piloto Hípalo quem primeiro descobriu como atravessar o oceano em linha reta, observando os portos e o mar, e por isso o vento leva o nome dele.",
+      "Para Wilfred Schoff, que traduziu o Périplo em 1912, barcos árabes e do sul da Índia já cruzavam aquele mar havia séculos, e seria inconcebível que não usassem as monções. Hípalo merece ser lembrado, diz ele, por ter livrado Roma do monopólio árabe, e não por uma descoberta nova para o mundo.",
+      "Também a história de Eudoxo, em que nem Estrabão acreditou, põe um indiano mostrando o caminho aos gregos."
+     ],
+     "afirma": [
+      "f6",
+      "f1"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Estrabão conta, a partir de Posidônio, que no reinado de Ptolomeu VIII Evérgeta II os guardas do golfo Arábico acharam um indiano sozinho num barco, meio morto. Depois de aprender grego, ele disse que tinha saído da Índia, perdido o rumo e visto os companheiros morrerem de fome, e se ofereceu para mostrar o caminho por mar até a Índia. Eudoxo de Cízico foi um dos enviados e voltou com perfumes e pedras preciosas, que o rei tomou. Estrabão não acreditou: achou improvável que um homem sozinho conduzisse um navio daquele tamanho e que o rei precisasse de guias num mar que tantos já conheciam. O tradutor de Estrabão põe o começo desse reinado em 170 a.C.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "O Périplo do Mar Eritreu, guia de um comerciante grego, conta que antes se fazia a viagem da Arábia à Índia em barcos pequenos, rente à costa. O piloto Hípalo, observando os portos e o mar, foi o primeiro a descobrir como atravessar o oceano em linha reta: na época em que sopram os ventos etésios no Mediterrâneo, na costa da Índia o vento vem do oceano, do sudoeste, e esse vento se chama Hípalo. A Muziris e Nelcinda iam navios grandes, por causa da pimenta e do malabatro; levavam muita moeda; e quem saía do Egito partia por volta do mês de julho.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Plínio, o Velho, escreve que a viagem do Egito à Índia saía de Berenice, no mar Vermelho, no meio do verão; em uns trinta dias se chegava a Ocelis, na Arábia, e dali, se soprasse o vento chamado Hípalo, em quarenta dias a Muziris. A volta começava no mês egípcio de Tibi, o dezembro romano, ou antes do sexto dia de Mechir, os idos de janeiro, com o vento do sudeste: assim se ia e voltava no mesmo ano. Plínio reclama que a Índia tirava de Roma, todo ano, não menos de 550 milhões de sestércios.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O monge chinês Faxian, que viajou entre 399 e 414 d.C., foi de Tamralipti, porto de Bengala perto da foz do rio Hugli, ao Ceilão num grande navio mercante, no começo do inverno, com vento favorável, em catorze dias. Depois de dois anos no Ceilão, embarcou com os livros que tinha juntado, os que copiou na Índia e os que conseguiu no Ceilão, num navio de mais de duzentas pessoas; uma tempestade e mais de noventa dias de mar o levaram a Java, onde esperou cinco meses antes de tomar outro navio para Cantão, que se perdeu e foi dar na costa da China, ao sul do monte Lao.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O diário da primeira viagem de Vasco da Gama conta que o rei de Melinde mandou um piloto, que o diário chama de cristão. A frota saiu de Melinde em 24 de abril de 1498, ficou vinte e três dias sem ver terra, navegando com o vento em popa, avistou montanhas altas em 18 de maio e ancorou perto de Calicute em 20 de maio. Numa nota, o tradutor E. G. Ravenstein diz que o piloto era natural do Guzerate e que os cronistas portugueses o chamam Malemo Cana.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Quem descobriu o caminho das monções? Os textos gregos e romanos dão o nome de um piloto, Hípalo; o tradutor do Périplo acha que árabes e indianos já o conheciam havia séculos.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o autor do Périplo do Mar Eritreu e o seu tradutor, Wilfred H. Schoff (1912)",
+   "lados": [
+    {
+     "texto": "Hípalo foi o piloto que, observando a posição dos portos e as condições do mar, primeiro descobriu como atravessar o oceano em linha reta; por isso o vento do sudoeste se chama Hípalo.",
+     "de_quem": "o autor do Périplo do Mar Eritreu, parágrafo 57",
+     "fonte": "s2"
+    },
+    {
+     "texto": "É provável que barcos árabes e dravídicos frequentassem aquele oceano havia muitos séculos, e é inconcebível que não usassem as mudanças periódicas das monções. Hípalo deve ser lembrado não por uma descoberta nova para o mundo, mas por ter livrado o Império Romano do monopólio árabe do comércio do Oriente.",
+     "de_quem": "Wilfred H. Schoff, notas ao parágrafo 57 da sua tradução (1912)",
+     "fonte": "s6"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-geo-indico-moncoes-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo o Périplo, de que lado sopra, no verão, o vento que os gregos chamavam Hípalo?",
+   "verso": "Do sudoeste: do oceano para a costa da Índia."
+  },
+  {
+   "id": "v-geo-indico-moncoes-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo Plínio, em quanto tempo se ia de Ocelis, na Arábia, a Muziris, na Índia, com o vento Hípalo?",
+   "verso": "Em quarenta dias. E voltava-se no mesmo ano, saindo em dezembro ou até meados de janeiro."
+  },
+  {
+   "id": "v-geo-indico-moncoes-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g08ia-moncoes-gama"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "O Périplo do Mar Eritreu, tradução inglesa de W. H. Schoff (1912), no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.110158",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O guia inteiro, porto por porto, com as notas do tradutor sobre Hípalo e as monções."
+  },
+  {
+   "site": {
+    "titulo": "Faxian, A Record of Buddhistic Kingdoms, tradução de James Legge (1886), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2124",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os últimos capítulos contam a volta do monge à China por mar, com a tempestade e a espera em Java."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Estrabão, Geografia, livro 2, capítulo 3, seções 4 e 5, tradução de H. C. Hamilton e W. Falconer (1903), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=2:chapter=3:section=4",
+   "autor": "Estrabão",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "O Périplo do Mar Eritreu, parágrafos 56 e 57, tradução de W. H. Schoff (Nova York, 1912), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.110158",
+   "autor": "comerciante grego desconhecido",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Plínio, o Velho, História Natural, livro 6, capítulo 26, tradução de J. Bostock e H. T. Riley (1855), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=6:chapter=26",
+   "autor": "Plínio, o Velho",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Faxian, A Record of Buddhistic Kingdoms, tradução de James Legge (Oxford, 1886), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2124",
+   "autor": "Faxian",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "A Journal of the First Voyage of Vasco da Gama, 1497-1499, tradução e notas de E. G. Ravenstein (Londres, Hakluyt Society, 1898), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/46440",
+   "ano": 1898,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "W. H. Schoff, notas à tradução do Périplo do Mar Eritreu (1912), nota ao parágrafo 57, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.110158",
+   "autor": "Wilfred H. Schoff",
+   "ano": 1912,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Conferido de novo em 24/12/2026: Estrabão, o Périplo com as notas de Schoff, Plínio, Faxian e o diário de Vasco da Gama reabertos. O ano de 116 a.C. do começo da linha é o da morte de Ptolomeu VIII pelos manuais; a tradução de Estrabão só dá o começo do reinado, 170 a.C."
+}

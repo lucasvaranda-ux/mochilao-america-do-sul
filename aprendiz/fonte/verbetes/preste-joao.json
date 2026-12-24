@@ -1,0 +1,271 @@
+{
+ "v": 1,
+ "no": "preste-joao",
+ "lote": "g10ia",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Prester John",
+  "Presbyter Johannes",
+  "Preste Juan",
+  "Prêtre Jean",
+  "Preste João das Índias",
+  "Unc Can"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Preste João é a lenda de um rei cristão, ao mesmo tempo rei e sacerdote, que reinava no Oriente e viria ajudar a cristandade. Durante quatro séculos, a Europa o procurou: primeiro na Ásia, depois entre os mongóis e, por fim, na Etiópia."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A notícia de 1145",
+     "texto": [
+      "Em 1145, o bispo de Jabala, na Síria, foi à corte do papa chorar o perigo da Igreja no Oriente, depois da queda de Edessa. Contou que um certo João, rei e sacerdote, cristão nestoriano, vivia no extremo Oriente, além da Pérsia e da Armênia. Ele tinha vencido os reis dos persas e dos medos numa batalha de três dias e marchava para ajudar Jerusalém. Mas chegou ao rio Tigre e não tinha barcos. Esperou anos que o rio congelasse, perdeu muita gente e voltou. Era da família dos Reis Magos e tinha um cetro de esmeralda."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A carta das maravilhas",
+     "texto": [
+      "Por volta de 1165 começou a correr pela Europa uma carta dele, endereçada ao imperador Manuel, de Constantinopla. Nela, o Preste João diz que setenta e dois reis lhe pagam tributo e que reina sobre as três Índias, onde está o corpo do apóstolo Tomé. A terra dele tem gigantes, homens com chifres e um rio de pedras. Tem uma fonte que deixa quem bebe três vezes com a força de trinta anos, e um espelho onde ele vê tudo o que se passa no reino. Lá ninguém mente."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O papa escreve",
+     "texto": [
+      "Os relatos chegaram a Roma. Em 27 de setembro de 1177, o papa Alexandre III escreveu ao magnífico rei das Índias e entregou a carta ao seu médico, Filipe, para levá-la em pessoa. Filipe partiu e nunca voltou. Para o papa, o rei-sacerdote só seria um bom cristão se obedecesse a Roma."
+     ],
+     "afirma": [
+      "f3",
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O Preste João dos tártaros",
+     "texto": [
+      "No século 13, quando os mongóis chegaram, a lenda os encontrou. Marco Polo conta que os tártaros pagavam tributo a Unc Can, o mesmo que os europeus chamavam de Preste João. Quando Gengis Khan pediu a filha dele em casamento, Unc Can respondeu que preferia jogá-la no fogo. Houve uma grande batalha, e o Preste João morreu nela."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Na corte da Etiópia",
+     "texto": [
+      "Depois a lenda foi parar na Etiópia, cujo rei cristão os portugueses chamavam de Preste João. Em 1487, dom João II mandou Pero da Covilhã saber dele. Covilhã passou pela Índia, chegou à corte etíope e foi bem recebido, mas os reis não o deixaram voltar. Anos depois, o padre Francisco Álvares o encontrou lá, ouviu dele essa história e a contou no livro que publicou em 1540."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Quem era o rei da notícia de 1145? Para M. d'Avezac e Gustav Oppert, estudiosos do século 19, era o fundador do império do Kara Khitai, um príncipe khitan que em 1141 venceu o sultão seljúcida Sanjar perto de Samarcanda. Mas não há prova de que ele fosse cristão.",
+      "O professor Bruun, de Odessa, propôs outro: o general georgiano João Orbelian, cristão e chamado João, que tomou a cidade de Ani, a Ecbátana de Otto. Henry Yule, que conta as duas leituras, acha que nenhuma está provada e desconfia de que o título tenha sido, desde o começo, do rei da Etiópia."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g10ia-preste-etiopia",
+      "c-v4-g11ec-preste-joao-lalibela"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Em 1145, na corte do papa, o bispo de Jabala lamentou o perigo da Igreja no Oriente depois da queda de Edessa e contou que, poucos anos antes, um João, rei e sacerdote, que vivia no extremo Oriente além da Pérsia e da Armênia e era cristão nestoriano com o seu povo, venceu numa batalha de três dias os reis irmãos dos persas e dos medos, chamados samiardos, e tomou Ecbátana. Depois marchou para ajudar a Igreja de Jerusalém, mas no rio Tigre não achou como passar o exército; foi para o norte esperar o gelo, que não veio, perdeu muitos homens e voltou. Seria da raça dos Magos do Evangelho e usaria só um cetro de esmeralda.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Otto de Freising, Crônica, relatando o que ouviu do bispo de Jabala em Roma, em 1145, na tradução inglesa citada por Henry Yule e Henri Cordier (1903)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Na carta, João, sacerdote e rei dos reis, escreve ao imperador Manuel de Constantinopla: setenta e dois reis lhe pagam tributo; reina sobre as três Índias, onde descansa o corpo do apóstolo Tomé; a terra dele tem gigantes, homens com chifres, ciclopes e um rio de pedras sem água; quem bebe três vezes de uma fonte fica para sempre como um homem de trinta anos; diante do palácio, um espelho mostra tudo o que se passa nas províncias; e ninguém mente, porque quem mente é tido por morto.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a Carta do Preste João ao imperador Manuel Comneno (c. 1165), na tradução inglesa de Sabine Baring-Gould (1866); a data de 1165 vem da crônica de Alberico de Trois-Fontaines",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Em 27 de setembro de 1177, o papa Alexandre III escreveu uma carta ao rei-sacerdote e a confiou ao seu médico, Filipe, para entregá-la em pessoa; Filipe partiu e nunca voltou. A carta fala dos relatos que chegaram ao papa e afirma que a profissão de fé cristã do rei não vale sem submissão ao sucessor de Pedro. Henry Yule diz que a carta foi preservada por Rogério de Hoveden e era dirigida ao magnífico rei dos índios.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "O conteúdo e a data vêm de Baring-Gould (1866) e de uma nota de Yule (1903); a carta em latim não foi aberta.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Os tártaros pagavam tributo, um animal em cada dez, a um grande príncipe chamado Unc Can, o mesmo que os europeus chamam de Preste João. Em 1200, Gengis Khan pediu a filha dele em casamento; Unc Can respondeu que antes a poria no fogo. Os dois lutaram na maior batalha já vista, e o Preste João morreu nela.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marco Polo, livro 1, capítulos 46 a 50, na tradução inglesa de Henry Yule revista por Henri Cordier (1903)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Pero da Covilhã contou a Francisco Álvares que, em 7 de maio de 1487, em Santarém, o rei dom João II mandou ele e Afonso de Paiva descobrir e saber do Preste João e de onde vinha a canela. Covilhã foi a Calecute, Goa e Ormuz, chegou por Zeila à corte do Preste João e entregou as cartas ao rei Alexandre, que o recebeu com muito prazer; os reis seguintes, Naod e Davi, não lhe deram licença para voltar.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Francisco Álvares, Verdadeira informação das terras do Preste João das Índias (1540), capítulo 103, que registra o que o próprio Pero da Covilhã lhe contou",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Estudiosos do século 19 discordam sobre quem era o rei João da notícia de 1145, e Henry Yule expõe as leituras.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "M. d'Avezac e Gustav Oppert, o professor Bruun, de Odessa, e o próprio Henry Yule, todos segundo Henry Yule e Henri Cordier (1903)",
+   "lados": [
+    {
+     "texto": "Era o fundador do Kara Khitai, um príncipe da dinastia khitan Liao, chamado pelos chineses Yeliu Tashi, que em 1141 ajudou o rei de Khwarizm e derrotou o sultão seljúcida Sanjar, que acabava de tomar Samarcanda. Não há prova de que ele fosse cristão.",
+     "de_quem": "M. d'Avezac e Gustav Oppert, segundo Henry Yule (1903)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Era o general georgiano João Orbelian, cristão e chamado João, que em 1123 e 1124 tomou dos turcos a cidade armênia de Ani, que Otto, em outro trecho, identifica com Ecbátana. Mas não se tem notícia de uma batalha dele contra os grandes príncipes seljúcidas.",
+     "de_quem": "o professor Bruun, de Odessa, segundo Henry Yule (1903)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "A notícia de Otto é a única base de boa-fé da história. A leitura de Bruun abre caminho, mas não prova; a de Oppert tem a seu favor a vitória sobre Sanjar na data certa. E talvez o título tenha sido, desde o começo, do rei da Abissínia, a quem a carta do papa de 1177 quase certamente se dirigia.",
+     "de_quem": "Henry Yule (1903)",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-preste-joao-c1",
+   "tipo": "pergunta",
+   "frente": "Em que ano a notícia de um rei e sacerdote chamado João chegou ao papa, e por quem?",
+   "verso": "Em 1145, pelo bispo de Jabala, na Síria, segundo a crônica de Otto de Freising."
+  },
+  {
+   "id": "v-preste-joao-c2",
+   "tipo": "pergunta",
+   "frente": "Quem, para Marco Polo, era o Preste João?",
+   "verso": "Unc Can, o chefe a quem os tártaros pagavam tributo e que Gengis Khan venceu e matou."
+  },
+  {
+   "id": "v-preste-joao-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10ia-preste-navegacoes"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Francisco Álvares, Verdadeira informação das terras do Preste João das Índias, edição de 1889, no Internet Archive",
+    "url": "https://archive.org/details/verdadeirainform00alvauoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro do padre que viveu seis anos na Etiópia, com a história de Pero da Covilhã no capítulo 103."
+  },
+  {
+   "site": {
+    "titulo": "Sabine Baring-Gould, Curious Myths of the Middle Ages (1866), capítulo Prester John, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/36127",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Um ensaio antigo, com a carta das maravilhas traduzida quase inteira; o tom é o de um clérigo inglês do século 19."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Henry Yule e Henri Cordier, The Travels of Marco Polo, volume 1 (1903), livro 1, capítulos 46 a 50 e notas, com o trecho de Otto de Freising, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/10636",
+   "autor": "Henry Yule e Henri Cordier",
+   "ano": 1903,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Sabine Baring-Gould, Curious Myths of the Middle Ages (1866), capítulo Prester John, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/36127",
+   "autor": "Sabine Baring-Gould",
+   "ano": 1866,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Francisco Álvares, Verdadeira informação das terras do Preste João das Índias (1540), capítulo 103, edição da Imprensa Nacional (Lisboa, 1889), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/verdadeirainform00alvauoft",
+   "autor": "Francisco Álvares",
+   "ano": 1540,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Conferência de 24/12/2026: O que se discute passou a trazer as duas leituras que Yule expõe (Oppert e Bruun) e a dele; a conexão com as navegações passou a apontar para vasco-gama-magalhaes (o caminho da Índia), porque o nó navegacoes foi reescrito pelo G15 como os europeus no Pacífico."
+}
