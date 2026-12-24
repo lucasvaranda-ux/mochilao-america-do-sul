@@ -1,7 +1,7 @@
 // Aprendiz: Lição de casa (#/casa[?item=<id>]). A estante de filmes e livros pedidos pelas unidades,
 // com estado (para ver, vendo, visto), a cena e o trecho, onde assistir (do Whatch, quando houver)
 // e o debate, que abre depois de marcar "visto" ou "lido". A estante se agrupa pela unidade que pede
-// (na ordem da trilha) e filtra por volta (todas, a 1, a 2, a 3) e por tipo. No computador: estante,
+// (na ordem da trilha) e filtra por volta (todas, ou uma das voltas abertas) e por tipo. No computador: estante,
 // detalhe e debate lado a lado. No celular: a lista; tocar abre o detalhe (o Voltar volta à lista).
 // Os filmes e livros que um verbete pede (midias.json > pedido_por_verbete) entram quando a pessoa lê o ponto:
 // ficam no fim, agrupados pelo ponto, e no filtro de volta aparecem como "Pontos lidos".
@@ -109,11 +109,22 @@
     var vs = voltasAbertas();
     var temP = Object.keys(VIVO.lidos || {}).length && lista.some(function (x) { return pontosDe(x).length; });
     if (vs.length > 1 || temP) {
-      var opV = [{ id: 'todas', rotulo: 'Todas' }].concat(vs.length > 1 ? vs.map(function (v) { return { id: v.id, rotulo: 'Volta ' + v.n }; }) : []);
+      // com quatro voltas ou mais, "Volta" fica uma vez só, ao lado, e os botões levam o número (o nome inteiro vai no
+      // aria-label e no title): a coluna da estante tem 320 px no computador e o filtro cabe numa linha
+      var curto = vs.length >= 4;
+      var opV = [{ id: 'todas', rotulo: 'Todas' }].concat(vs.length > 1 ? vs.map(function (v) { return { id: v.id, rotulo: curto ? String(v.n) : 'Volta ' + v.n }; }) : []);
       if (temP) opV.push({ id: 'pontos', rotulo: 'Pontos lidos' });
       var segV = U.botoes(opV, filtroVolta(), function (f) { try { G().ui('casa_volta', f); } catch (e) { /* nada */ } desenha(); }, 'De onde vem');
       segV.classList.add('casa-filtros', 'casa-voltas');
-      col.appendChild(segV);
+      if (curto) {
+        Array.prototype.forEach.call(segV.children, function (bt, i) {
+          var v = i > 0 ? vs[i - 1] : null;
+          if (!v) return;
+          bt.setAttribute('aria-label', 'Volta ' + v.n + ': ' + txt(v.titulo));
+          bt.setAttribute('title', 'Volta ' + v.n + ': ' + txt(v.titulo));
+        });
+        col.appendChild(h('div', { class: 'casa-voltas-l' }, h('span', { class: 'casa-voltas-k pequeno fraco', 'aria-hidden': 'true' }, 'Volta'), segV));
+      } else col.appendChild(segV);
     }
     var seg = U.botoes(FILTROS, filtro, function (f) { try { G().ui('casa_filtro', f); } catch (e) { /* nada */ } desenha(); }, 'Mostrar');
     seg.classList.add('casa-filtros');

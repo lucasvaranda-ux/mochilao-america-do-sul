@@ -158,20 +158,25 @@ export function valida(F, opcoes = {}) {
 
   // --- trilha ---
   const trilhaU = new Map();
-  if (T.v !== 1 || !Array.isArray(T.voltas) || T.voltas.length !== 3) E('trilha', 'trilha.json: v 1 e três voltas');
+  // quatro voltas desde a volta 4 (24/12/2026): as cosmovisões e as grandes histórias, um caminho entre os verbetes
+  const VOLTAS = [1, 2, 3, 4];
+  if (T.v !== 1 || !Array.isArray(T.voltas) || T.voltas.length !== VOLTAS.length) E('trilha', 'trilha.json: v 1 e quatro voltas');
   for (const u of T.unidades || []) {
     const q = 'trilha ' + u.id;
     if (!/^u\d{2}-[a-z0-9-]+$/.test(u.id || '')) { E('trilha', q + ': id no formato u00-nome'); continue; }
     if (trilhaU.has(u.id)) E('trilha', q + ' repetida');
     trilhaU.set(u.id, u);
-    if (!int(u.n) || ![1, 2, 3].includes(u.volta) || !str(u.titulo) || !str(u.curto) || !str(u.pergunta)) E('trilha', q + ': n, volta, título, curto e pergunta');
+    if (!int(u.n) || !VOLTAS.includes(u.volta) || !str(u.titulo) || !str(u.curto) || !str(u.pergunta)) E('trilha', q + ': n, volta, título, curto e pergunta');
     if (str(u.curto) && u.curto.length > 24) E('trilha', q + ': curto com mais de 24 letras');
     if (!doms.has(u.dominio) || !(u.dominios2 || []).every(d => doms.has(d))) E('trilha', q + ': domínios');
     if (!porNo.has(u.ancora)) E('trilha', q + ': âncora não é nó');
   }
   const naTrilha = new Set();
-  T.voltas?.forEach(v => {
-    if (!ID.test(v.id || '') || !str(v.titulo) || !str(v.pergunta) || typeof v.aberta !== 'boolean') E('trilha', 'volta ' + v.id + ' mal formada');
+  T.voltas?.forEach((v, i) => {
+    if (!ID.test(v.id || '') || v.n !== i + 1 || !str(v.titulo) || !str(v.pergunta) || typeof v.aberta !== 'boolean') E('trilha', 'volta ' + v.id + ' mal formada (id, n na ordem, título, pergunta e aberta)');
+    for (const id of v.unidades || []) if (trilhaU.has(id) && trilhaU.get(id).volta !== v.n) E('trilha', 'volta ' + v.id + ': a unidade ' + id + ' diz que é da volta ' + trilhaU.get(id).volta);
+    // opcional (aberta ou fechada): "previstas", os títulos provisórios das unidades que ainda vão chegar, na ordem
+    if (v.previstas != null && !(Array.isArray(v.previstas) && v.previstas.length && v.previstas.every(x => str(x)) && new Set(v.previstas).size === v.previstas.length)) E('trilha', 'volta ' + v.id + ': previstas é uma lista de títulos, sem repetir');
     for (const id of v.unidades || []) { if (!trilhaU.has(id)) E('trilha', 'volta ' + v.id + ' cita unidade sem ficha: ' + id); if (naTrilha.has(id)) E('trilha', id + ' em duas voltas'); naTrilha.add(id); }
     // opcionais (volta 2): "nota" (texto curto da abertura) e "jeitos" (os jeitos de viajar, cada um com as unidades da volta onde aparece)
     if (v.nota != null && !str(v.nota)) E('trilha', 'volta ' + v.id + ': nota vazia');
@@ -297,7 +302,7 @@ export function valida(F, opcoes = {}) {
     if (!u || arquivo !== u.id + '.json' || !/^u\d{2}-[a-z0-9-]+$/.test(u.id || '')) { E(cat, arquivo + ': id igual ao nome do arquivo, no formato u00-nome'); continue; }
     if (u.v !== 1) E(cat, q + ': v 1');
     if (!int(u.n) || numeros.has(u.n)) E(cat, q + ': n inteiro e único'); numeros.add(u.n);
-    if (![1, 2, 3].includes(u.volta)) E(cat, q + ': volta 1, 2 ou 3');
+    if (!VOLTAS.includes(u.volta)) E(cat, q + ': volta de 1 a ' + VOLTAS.length);
     if (!['pronta', 'rascunho'].includes(u.estado)) E(cat, q + ': estado é pronta ou rascunho');
     if (u.exemplo != null && typeof u.exemplo !== 'boolean') E(cat, q + ': exemplo é true ou false');
     if (u.curta != null && typeof u.curta !== 'boolean') E(cat, q + ': curta é true ou false');
@@ -486,7 +491,11 @@ export function valida(F, opcoes = {}) {
       } else {
         conta('sessões', (u.sessoes || []).length, 5, 7); conta('afirmações', (u.afirmacoes || []).length, 10, 15);
         conta('princípios', (u.principios || []).length, 1, 3); conta('filmes', usados.filmes.size, 2); conta('livros', usados.livros.size, 2, 4);
-        conta('vídeos', usados.videos.size, 2, 4); conta('imagens', usados.imagens.size, 4, 6); conta('cenas próprias', cenas.length, 1);
+        conta('vídeos', usados.videos.size, 2, 4); conta('imagens', usados.imagens.size, 4, 6);
+        // a volta 4 é um roteiro entre verbetes: em vez da cena própria das voltas 1 a 3, só peças genéricas e blocos
+        // "verbete" (duas seções de verbete ou mais); o jogo de fim de unidade ("escreva") o teste confere
+        if (u.volta === 4) conta('blocos "verbete"', (u.sessoes || []).flatMap(s => s.blocos || []).filter(b => b.t === 'verbete').length, 2);
+        else conta('cenas próprias', cenas.length, 1);
         conta('peças genéricas', genericas.length, 1); conta('exercícios', (u.sessoes || []).flatMap(s => s.blocos || []).filter(b => b.t === 'exercicio').length, 1);
         conta('cartões', (u.cartoes || []).length, 6, 10); conta('jogos', jogosU.length + apostas.size, 4);
         if (u.estado !== 'pronta') A('minimo', q + ': ainda em rascunho');
@@ -672,6 +681,8 @@ export function gera(F) {
       for (const n of u.nos) { if (!unidadesDoNo.has(n)) unidadesDoNo.set(n, []); unidadesDoNo.get(n).push(id); }
       const blocos = u.sessoes.flatMap(s => s.blocos);
       const pecas = [...new Set(blocos.filter(b => b.t === 'peca').map(b => b.peca))];
+      // os verbetes que os blocos "verbete" da unidade mostram (volta 4): "Guardar a trilha inteira" leva estes também
+      const verbs = [...new Set(blocos.filter(b => b.t === 'verbete' && verbeteDe.has(b.no)).map(b => b.no))];
       const graus = { alta: 0, media: 0, baixa: 0 }; for (const a of u.afirmacoes || []) graus[a.certeza]++;
       const ancora = ancoraDe(u.ancora.no, u.ancora);
       resumoU.push({
@@ -686,7 +697,7 @@ export function gera(F) {
           cenas: pecas.filter(p => (B.cenas || []).includes(p)), pecas, jogos: blocos.filter(b => b.t === 'jogo').length + blocos.filter(b => b.t === 'aposta').length,
           cartoes: (u.cartoes || []).length, afirmacoes: (u.afirmacoes || []).length, graus
         },
-        n_conexoes: toca(u).length, versao: sha8(JSON.stringify(u))
+        n_conexoes: toca(u).length, ...(verbs.length ? { verbetes: verbs } : {}), versao: sha8(JSON.stringify(u))
       });
     } else if (tr) {
       const ancora = ancoraDe(tr.ancora);
@@ -701,10 +712,14 @@ export function gera(F) {
   for (const n of nos) if (n.unidade && !arquivoDe.has(n.unidade)) { if (!unidadesDoNo.has(n.id)) unidadesDoNo.set(n.id, []); if (!unidadesDoNo.get(n.id).includes(n.unidade)) unidadesDoNo.get(n.id).push(n.unidade); }
 
   const xy = posicoes(nos, B);
+  // "unidade" é a primeira unidade da trilha que lista o nó. Os nós dos lotes da v4 chegam sem ela (são dos verbetes);
+  // quando uma unidade da trilha passa a listá-los (a U35, da volta 4), o gerador a preenche aqui, sem mexer no lote.
+  const naTrilhaU = new Set(T.voltas.flatMap(v => v.unidades || []));
   const nosSaida = nos.map(n => {
     const V = verbeteDe.get(n.id);
+    const dono = n.unidade != null ? n.unidade : ((unidadesDoNo.get(n.id) || []).find(id => naTrilhaU.has(id)) || null);
     return {
-      ...n, era: eraDe(n.inicio, B.eras).id, continente: regioes.get(n.regiao).continente, xy: xy.get(n.id),
+      ...n, unidade: dono, era: eraDe(n.inicio, B.eras).id, continente: regioes.get(n.regiao).continente, xy: xy.get(n.id),
       unidades: unidadesDoNo.get(n.id) || [], n_conexoes: nCon.get(n.id) || 0,
       ...(V ? { verbete: V.tamanho, molde: V.molde, nomes: V.nomes || [] } : {})
     };

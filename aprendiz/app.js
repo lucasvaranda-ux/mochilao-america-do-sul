@@ -733,8 +733,14 @@
   }
   function listaParaGuardar() {
     var r = A.raiz, l = [r + 'dados/atlas.json', r + 'dados/conexoes.json', r + 'dados/midias.json', r + 'dados/busca.json', r + 'dados/busca-texto.json', r + 'dados/estante.json', r + 'dados/lentes.json', r + 'mapa/mundo.json'];
-    (ATLAS && ATLAS.unidades || []).forEach(function (u) { if (u.versao && (!u.exemplo || EXEMPLO)) l.push(r + 'dados/u/' + u.id + '.json'); });
-    pontosParaGuardar().forEach(function (id) { l.push(r + 'dados/v/' + id + '.json'); });
+    var vs = pontosParaGuardar();
+    (ATLAS && ATLAS.unidades || []).forEach(function (u) {
+      if (!u.versao || (u.exemplo && !EXEMPLO)) return;
+      l.push(r + 'dados/u/' + u.id + '.json');
+      // os verbetes que as sessões da unidade mostram (volta 4, blocos "verbete") vão junto com a trilha
+      (Array.isArray(u.verbetes) ? u.verbetes : []).forEach(function (id) { if (U.idOk(id) && vs.indexOf(id) < 0) vs.push(id); });
+    });
+    vs.forEach(function (id) { l.push(r + 'dados/v/' + id + '.json'); });
     return l;
   }
   function menuGuardar(bt) {

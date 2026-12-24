@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "sobre": "A trilha: três voltas, cada uma com uma pergunta. A versão 1 é a volta 1. Cada unidade listada aqui vale pelo seu arquivo em fonte/u/ quando ele existe; sem o arquivo, aparece como planejada, com os dados abaixo.",
+  "sobre": "A trilha: quatro voltas, cada uma com uma pergunta. Cada unidade listada aqui vale pelo seu arquivo em fonte/u/ quando ele existe; sem o arquivo, aparece como planejada, com os dados abaixo. Uma volta aberta pode ter \"previstas\": os títulos provisórios das unidades que ainda vão chegar, na ordem.",
   "voltas": [
     {
       "id": "v1", "n": 1, "titulo": "O mapa", "aberta": true,
@@ -43,7 +43,14 @@
         {"id": "vaca", "nome": "A vaca sagrada", "no": "vaca-sagrada", "onde": "Índia, sobretudo o norte", "voz_de": "u34-boyer"},
         {"id": "tanna", "nome": "John Frum, em Tanna", "no": "john-frum", "onde": "Ilha de Tanna, Vanuatu, desde cerca de 1940", "voz_de": "u34-boyer"}
       ],
-      "fecho": {"unidade": "u34-boyer", "volta_a": "u01-mao-na-parede", "texto": "A trilha termina onde começou: na mão pintada no escuro de Chauvet, agora com sete jeitos de olhar para ela, e com a pergunta que sobra para você."}
+      "fecho": {"unidade": "u34-boyer", "volta_a": "u01-mao-na-parede", "texto": "Os porquês terminam onde a trilha começou: na mão pintada no escuro de Chauvet, agora com sete jeitos de olhar para ela, e com a pergunta que sobra para você."}
+    },
+    {
+      "id": "v4", "n": 4, "titulo": "As cosmovisões e as grandes histórias", "aberta": true,
+      "pergunta": "Como cada povo contou o mundo, e o que essas contas têm em comum?",
+      "nota": "Esta volta é um caminho sugerido entre os verbetes: cada ponto também abre sozinho, pela busca ou pela Estante. A porta é a U35, sobre quem leva o sagrado ao público e o que se ganha e se perde ao dizer que todas as tradições dizem o mesmo; as outras unidades vêm depois.",
+      "unidades": ["u35-muitos-nomes"],
+      "previstas": ["Os deuses do Olimpo e o fim deles", "Troia, a volta e a fundação", "O Norte que sabe que vai acabar", "Os deuses do rio e das estrelas", "Um Deus, três livros", "Muitos deuses, um mundo que gira", "Um céu de funcionários", "O mar de capim", "Os orixás, os voduns e os inquices, dos dois lados do mar", "Pachamama, Tupã e a serpente emplumada", "O Sonhar e os navegadores", "O que está em cima", "As convergências: o que se repete, e por quê"]
     }
   ],
   "unidades": [
@@ -80,6 +87,7 @@
     {"id": "u31-eliade-otto", "n": 31, "volta": 3, "titulo": "Com Otto e Eliade: o sagrado é coisa própria", "curto": "Com Otto e Eliade", "pergunta": "E se a fé não for sinal de outra coisa?", "dominio": "lente", "dominios2": ["fe", "historia"], "ancora": "lente-eliade-otto"},
     {"id": "u32-geertz", "n": 32, "volta": 3, "titulo": "Com Geertz: ler por cima do ombro", "curto": "Com Geertz", "pergunta": "Dá para entender uma fé sem crer nela e sem desmontá-la?", "dominio": "lente", "dominios2": ["fe", "letras"], "ancora": "lente-geertz"},
     {"id": "u33-harris", "n": 33, "volta": 3, "titulo": "Com Harris: a conta do sagrado", "curto": "Com Harris", "pergunta": "Por trás de todo tabu existe uma conta?", "dominio": "lente", "dominios2": ["fe", "terra"], "ancora": "lente-harris"},
-    {"id": "u34-boyer", "n": 34, "volta": 3, "titulo": "Com Boyer: a mente que crê", "curto": "Com Boyer", "pergunta": "Por que deuses e espíritos são tão fáceis de pensar?", "dominio": "lente", "dominios2": ["fe", "arte"], "ancora": "lente-cognitiva"}
+    {"id": "u34-boyer", "n": 34, "volta": 3, "titulo": "Com Boyer: a mente que crê", "curto": "Com Boyer", "pergunta": "Por que deuses e espíritos são tão fáceis de pensar?", "dominio": "lente", "dominios2": ["fe", "arte"], "ancora": "lente-cognitiva"},
+    {"id": "u35-muitos-nomes", "n": 35, "volta": 4, "titulo": "Uma verdade, muitos nomes?", "curto": "Muitos nomes", "pergunta": "Quando alguém diz que todas as tradições dizem o mesmo, o que se ganha e o que se perde?", "dominio": "filosofia", "dominios2": ["fe", "lente"], "ancora": "nova-acropole"}
   ]
 }

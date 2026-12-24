@@ -220,10 +220,15 @@
     var alvo = resumoDe(C.atlas, f.volta_a);
     var nome = alvo ? txt(alvo.curto || alvo.titulo) : f.volta_a;
     var ir = '#/u/' + f.volta_a;
+    // a próxima unidade da trilha, numa volta que vem depois (desde a volta 4, a trilha segue depois da U34)
+    var us = ((C.atlas && C.atlas.unidades) || []).filter(function (x) { return x && !x.exemplo; });
+    var i = us.map(function (x) { return x.id; }).indexOf(f.unidade), prox = i >= 0 ? us[i + 1] : null;
+    var irP = prox ? '#/u/' + prox.id : null;
     return h('div', { class: 'bl-fecho bl-fecho-fim', 'data-dominio': alvo ? alvo.dominio : null },
-      h('p', { class: 'k' }, 'O fim da trilha'),
+      h('p', { class: 'k' }, prox ? 'O fim da volta ' + (resumoDe(C.atlas, f.unidade) || {}).volta : 'O fim da trilha'),
       f.texto ? h('p', { class: 'fecho-t' }, txt(f.texto)) : null,
-      h('a', { class: 'bt pri fecho-bt', href: ir, 'data-ir': ir }, U.glifo(alvo ? alvo.dominio : 'arte'), h('span', null, 'Voltar ' + comPrep('a', nome))));
+      h('a', { class: 'bt pri fecho-bt', href: ir, 'data-ir': ir }, U.glifo(alvo ? alvo.dominio : 'arte'), h('span', null, 'Voltar ' + comPrep('a', nome))),
+      prox ? h('p', { class: 'fecho-seg' }, h('a', { href: irP, 'data-ir': irP }, 'Ou siga para a volta ' + prox.volta + ': U' + prox.n + ', ' + txt(prox.curto || prox.titulo) + ' →')) : null);
   }
 
   // ---------- mídia: cartaz, capa, onde assistir ----------
@@ -751,6 +756,73 @@
     }
   };
 
+  // ---------- bloco "verbete" (volta 4): uma seção de um verbete dentro da sessão ----------
+  // A unidade da volta 4 é um roteiro entre verbetes: { t: 'verbete', no, secao } busca dados/v/<no>.json (o mesmo
+  // arquivo da página do ponto; fica na memória e no cache dos verbetes) e desenha aquela seção com os blocos das
+  // unidades, num contexto em que afirmações, fontes e mídias são as do verbete. O que a unidade não desenha aqui
+  // (fios, lentes, debate) fica para o verbete inteiro. Sem rede e sem cópia: o resumo do ponto pelo atlas e "Tentar de
+  // novo". Sempre com o caminho para o verbete inteiro, aberto na mesma seção.
+  var VB_SEC = { texto: 1, foto: 1, olhe: 1, citacao: 1, video: 1, filme: 1, livro: 1, peca: 1 };
+  function contextoVerbete(C, n, v) {
+    return { atlas: C.atlas, verbete: v, u: { id: n.id, dominio: n.dominio, titulo: n.titulo, fontes: v.fontes || [], afirmacoes: v.afirmacoes || [], midias: v.midias || {}, lentes: v.lentes || [], principios: v.principios || [], debates: v.debates || [], conexoes: v.conexoes || [], sessoes: [] } };
+  }
+  function pecaDoVerbete(x, CV) {
+    if (!U.idOk(x.peca)) return null;
+    var alvo = h('div', { class: 'bl-peca-alvo' });
+    var caixa = h('div', { class: 'bl-peca' }, alvo,
+      x.descricao ? h('details', { class: 'pc-texto' }, h('summary', null, 'Em texto'), h('p', null, txt(x.descricao))) : null);
+    var pr = A.vigiaPeca(alvo, x.peca, x.args || {}, { atlas: CV.atlas, verbete: CV.verbete, unidade: CV.u });
+    // peça que não monta: o quadro some e a descrição fica aberta, como texto
+    if (pr && typeof pr.then === 'function') pr.then(function () { if (alvo.classList.contains('vazia')) { var d = caixa.querySelector('details'); if (d) d.open = true; } }, function () { /* nada */ });
+    return caixa;
+  }
+  function blocoVerbete(b, C) {
+    if (!U.idOk(b.no) || !U.idOk(b.secao)) return null;
+    var n = app().no ? app().no(b.no) : null;
+    if (!n) return null;
+    var ir = '#/p/' + b.no + '/' + b.secao;
+    var m = C.atlas.moldes && n.molde ? C.atlas.moldes[n.molde] : null;
+    var sm = m ? por(m.secoes, b.secao) : null;
+    var tp = app().tipoPonto ? app().tipoPonto(n) : null;
+    var cab = h('h3', { class: 'vb-sec' }, sm ? txt(sm.titulo) : '');
+    var corpo = h('div', { class: 'vb-corpo' });
+    var pe = h('p', { class: 'vb-pe' }, h('a', { class: 'bt', href: ir, 'data-ir': ir }, 'Abrir o verbete inteiro'));
+    var el = h('section', { class: 'bl-verbete', 'data-dominio': n.dominio, 'data-no': n.id, 'data-secao': b.secao, 'aria-label': 'Do verbete ' + txt(n.titulo) },
+      h('div', { class: 'vb-cab' },
+        h('p', { class: 'k' }, 'Do verbete'),
+        h('p', { class: 'vb-no' }, h('a', { href: ir, 'data-ir': ir }, U.glifo(n.dominio), h('span', null, txt(n.titulo)))),
+        h('p', { class: 'pequeno fraco' }, [tp && tp.rotulo, tp && tp.tempo, n.quando_txt].filter(Boolean).join(' · '))),
+      cab, corpo, pe);
+    function carrega() {
+      U.limpa(corpo);
+      corpo.setAttribute('aria-busy', 'true');
+      corpo.appendChild(h('p', { class: 'pequeno fraco' }, 'Abrindo a seção do verbete…'));
+      A.dados('v/' + b.no).then(function (v) {
+        var s = v && por(v.secoes, b.secao);
+        if (!s) throw new Error('sem a seção ' + b.secao);
+        if (!sm) cab.textContent = txt(s.titulo);
+        U.limpa(corpo);
+        corpo.removeAttribute('aria-busy');
+        var CV = contextoVerbete(C, n, v), fora = 0;
+        cada(s.blocos, function (x) {
+          if (!x || !VB_SEC[x.t]) { fora++; return; }
+          var d = x.t === 'peca' ? pecaDoVerbete(x, CV) : BLOCOS[x.t](x, CV);
+          if (d) corpo.appendChild(h('div', { class: 'vb-b vb-t-' + x.t }, d));
+        });
+        if (fora) corpo.appendChild(h('p', { class: 'pequeno fraco' }, 'No verbete inteiro, esta seção tem mais: os fios, as lentes ou o debate dela.'));
+      }).catch(function () {
+        U.limpa(corpo);
+        corpo.removeAttribute('aria-busy');
+        if (n.resumo) corpo.appendChild(h('p', null, txt(n.resumo)));
+        corpo.appendChild(h('p', { class: 'pequeno fraco' }, 'A seção do verbete não abriu agora. Sem internet, ela abre se o verbete já foi aberto ou guardado antes.'));
+        corpo.appendChild(h('button', { type: 'button', class: 'bt', onclick: carrega }, 'Tentar de novo'));
+      });
+    }
+    carrega();
+    return el;
+  }
+  BLOCOS.verbete = blocoVerbete;
+
   // a pessoa liga dois nós e escreve o porquê
   function fioProprio(C) {
     var caixa = h('div', { class: 'fio-meu' });
@@ -795,7 +867,7 @@
   }
 
   // ---------- notas por bloco ----------
-  var COM_NOTA = { texto: 1, foto: 1, olhe: 1, peca: 1, citacao: 1, video: 1, lentes: 1, enquanto: 1, fios: 1, filme: 1, livro: 1 };
+  var COM_NOTA = { texto: 1, foto: 1, olhe: 1, peca: 1, citacao: 1, video: 1, lentes: 1, enquanto: 1, fios: 1, filme: 1, livro: 1, verbete: 1 };
   function notasDoBloco(C, bloco, aoMudar) {
     var caixa = h('div', { class: 'bl-notas' });
     var aberto = false;
