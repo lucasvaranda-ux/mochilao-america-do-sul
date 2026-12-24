@@ -1,0 +1,301 @@
+{
+ "v": 1,
+ "no": "guerras-mundiais",
+ "lote": "g17ia",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Primeira Guerra Mundial",
+  "Grande Guerra",
+  "World War I",
+  "First World War",
+  "Great War",
+  "Erster Weltkrieg",
+  "Première Guerre mondiale",
+  "Guerra de 1914"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A Primeira Guerra Mundial começou em julho de 1914, um mês depois de um assassinato em Sarajevo, e acabou com o armistício de 11 de novembro de 1918. Morreram nela de 9 a 11 milhões de militares e de 6 a 13 milhões de civis, segundo as estimativas. O tratado de paz pôs a culpa na Alemanha e nos aliados dela, e a briga sobre quem foi culpado não acabou ali."
+     ],
+     "afirma": [
+      "w1",
+      "w6",
+      "w2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: Sarajevo",
+     "texto": [
+      "Em 28 de junho de 1914, o arquiduque Francisco Fernando, herdeiro do trono da Áustria e da Hungria, visitava Sarajevo, capital da Bósnia, com a mulher, Sofia Chotek. De manhã, jogaram uma bomba contra o carro, e eles escaparam. À tarde, um estudante muito jovem, Gavrilo Princip, matou os dois a tiros.",
+      "A Áustria acusou a Sérvia de estar por trás do crime; os sérvios disseram não saber de nada. Em 28 de julho, a Áustria declarou guerra à Sérvia. Em poucas semanas, as alianças puseram a Alemanha, a Áustria e depois a Turquia de um lado, e a Rússia, a França, a Inglaterra e o Japão do outro."
+     ],
+     "afirma": [
+      "w1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: o mundo entra",
+     "texto": [
+      "A guerra se espalhou pelo mundo. Enquanto se lutava, em maio de 1916, a França e a Inglaterra combinaram em segredo, no acordo Sykes-Picot, como repartir as terras árabes do Império Otomano: a França ficaria com a Síria, e a Inglaterra com a Mesopotâmia e a Palestina. O Brasil declarou guerra à Alemanha em 26 de outubro de 1917."
+     ],
+     "afirma": [
+      "w5",
+      "w1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: o armistício e o tratado",
+     "texto": [
+      "O armistício foi assinado em 11 de novembro de 1918. Em 1919, em Versalhes, o artigo 231 do tratado de paz diz que a Alemanha aceita a responsabilidade dela e dos aliados por todas as perdas e danos que os Aliados sofreram na guerra imposta pela agressão deles.",
+      "O economista inglês John Maynard Keynes representava o Tesouro britânico na conferência de paz e saiu dela em junho de 1919. No livro que escreveu em seguida, chamou aquela de paz cartaginesa, como a que Roma impôs a Cartago, e disse que ela não era certa nem possível na prática."
+     ],
+     "afirma": [
+      "w1",
+      "w2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A piedade da guerra",
+     "texto": [
+      "O poeta inglês Wilfred Owen lutou na França e morreu em 4 de novembro de 1918, tentando fazer os seus homens atravessarem o canal do Sambre, uma semana antes do armistício. No prefácio dos poemas, publicados depois da morte dele, escreveu: o meu assunto é a Guerra, e a piedade da Guerra. A poesia está na piedade.",
+      "Num dos poemas, ele vê um companheiro que não pôs a máscara a tempo num ataque de gás. E chama de velha mentira, dita a crianças ansiosas por glória, o verso latino de Horácio: é doce e digno morrer pela pátria."
+     ],
+     "afirma": [
+      "w4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Abraão nas trincheiras",
+     "texto": [
+      "Owen também recontou o sacrifício de Isaque. Na parábola dele, Abraão amarra o rapaz com cintos e correias, e ergue parapeitos e trincheiras. O anjo manda poupar o filho e oferecer em lugar dele o Carneiro do Orgulho. Mas o velho não quis, e matou o filho."
+     ],
+     "afirma": [
+      "w4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17ia-abraao-guerras-mundiais",
+      "c-v4-g17ia-guerras-mundiais-otomano",
+      "c-v4-g17eb-segunda-primeira"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Cada lado contou a guerra de um jeito. Para o jornalista americano Francis March, num livro de 1919, o crime de Sarajevo foi a desculpa que a Alemanha esperava, e a guerra pôs à vista a luta entre a autocracia e a democracia.",
+      "Em 7 de maio de 1919, em Versalhes, os vencedores entregaram os termos da paz à delegação alemã. O chefe dela, o conde Ulrich von Brockdorff-Rantzau, respondeu a Clemenceau que se recusava a admitir que a Alemanha fosse a única responsável pela guerra e a única culpada pelos crimes dela. E lembrou que o bloqueio de comida mantido pelos Aliados depois do armistício tinha custado a vida de centenas de milhares de civis alemães."
+     ],
+     "afirma": [
+      "w3"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "w1",
+   "tipo": "fato",
+   "texto": "Francis March conta que, em 28 de junho de 1914, o arquiduque Francisco Fernando, herdeiro dos tronos da Áustria e da Hungria, e a mulher, Sofia Chotek, visitavam Sarajevo, capital da Bósnia; de manhã jogaram uma bomba contra eles, sem feri-los, e à tarde um estudante muito jovem, Gavrilo Princip, matou os dois com uma pistola. A Áustria disse que o crime vinha de uma conspiração ligada à Sérvia, e os sérvios disseram não saber de nada. Pela lista de declarações de guerra que ele reproduz, a Áustria declarou guerra à Sérvia em 28 de julho de 1914, a Bélgica à Alemanha em 4 de agosto de 1914 e o Brasil à Alemanha em 26 de outubro de 1917; do lado da Alemanha ficaram a Áustria e depois a Turquia; do outro, a Inglaterra, a França, a Rússia e o Japão. O armistício foi assinado em 11 de novembro de 1918.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w2",
+   "tipo": "fato",
+   "texto": "Keynes, que representou o Tesouro britânico na Conferência de Paz de Paris até 7 de junho de 1919, transcreve o artigo 231 do Tratado de Versalhes: os governos aliados e associados afirmam, e a Alemanha aceita, a responsabilidade da Alemanha e dos seus aliados por causar todas as perdas e danos que eles sofreram em consequência da guerra imposta pela agressão da Alemanha e dos seus aliados. No mesmo livro, ele escreve que o seu propósito é mostrar que a paz cartaginesa não é certa nem possível na prática.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w3",
+   "tipo": "disputa",
+   "texto": "Os vencedores e a delegação alemã contaram a culpa pela guerra de jeitos opostos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Francis A. March (1919) e Ulrich von Brockdorff-Rantzau, segundo Herbert Adams Gibbons (1923)",
+   "lados": [
+    {
+     "texto": "Para o americano Francis March, o assassinato de Sarajevo foi a desculpa pela qual a Alemanha esperava, e com a entrada da Inglaterra a questão entre autocracia e democracia ficou clara diante do mundo.",
+     "de_quem": "Francis A. March, History of the World War (1919)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Em Versalhes, depois de receber os termos da paz em 7 de maio de 1919, o chefe da delegação alemã, o conde Brockdorff-Rantzau, recusou admitir a responsabilidade só da Alemanha pela guerra e a culpa só dela pelos crimes da guerra, e lembrou que o bloqueio de alimentos dos Aliados nos seis meses depois do armistício tinha custado a vida de centenas de milhares de civis alemães.",
+     "de_quem": "Ulrich von Brockdorff-Rantzau, segundo Herbert Adams Gibbons, Europe Since 1918 (1923)",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w4",
+   "tipo": "fato",
+   "texto": "Segundo a introdução de Siegfried Sassoon aos poemas, Wilfred Owen nasceu em 1893, serviu na França e foi morto em 4 de novembro de 1918, tentando fazer os seus homens atravessarem o canal do Sambre. O prefácio de Owen diz que o livro não é sobre heróis e que o seu assunto é a Guerra e a piedade da Guerra: a poesia está na piedade. No poema Dulce et Decorum est, ele descreve um homem que se afoga no gás e diz que ninguém contaria com tanto entusiasmo, a crianças ardentes por alguma glória desesperada, a velha mentira: o verso de Horácio, doce e digno é morrer pela pátria. Na Parábola dos velhos e dos jovens, Abraão amarra o rapaz com cintos e correias e ergue parapeitos e trincheiras; o anjo manda oferecer o Carneiro do Orgulho em lugar dele, mas o velho não quis, e matou o filho.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w5",
+   "tipo": "fato",
+   "texto": "Gibbons escreve que, em maio de 1916, a França e a Grã-Bretanha, a quem a Rússia e a Itália tinham deixado as partes não turcas do Império Otomano, fizeram o acordo Sykes-Picot: a França ficaria com a Síria e a Cilícia, com o interior até Mossul, e a Grã-Bretanha com a Mesopotâmia e a Palestina.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "w6",
+   "tipo": "fato",
+   "texto": "As estimativas de mortes da Primeira Guerra Mundial incluem de 9 a 11 milhões de militares e de 6 a 13 milhões de civis; os países contaram e classificaram as baixas de jeitos diferentes, e as mortes de civis são difíceis de estimar.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que marca o total de mortos com um aviso de verificação falha; os estudos que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-guerras-mundiais-c1",
+   "tipo": "pergunta",
+   "frente": "O que diz o artigo 231 do Tratado de Versalhes?",
+   "verso": "Que a Alemanha aceita a responsabilidade dela e dos aliados por todas as perdas e danos que os Aliados sofreram na guerra."
+  },
+  {
+   "id": "v-guerras-mundiais-c2",
+   "tipo": "pergunta",
+   "frente": "Quando morreu o poeta Wilfred Owen, e que verso ele chamou de velha mentira?",
+   "verso": "Em 4 de novembro de 1918, uma semana antes do armistício. O verso de Horácio: é doce e digno morrer pela pátria."
+  },
+  {
+   "id": "v-guerras-mundiais-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17ia-abraao-guerras-mundiais"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-v4-guerras-mundiais-nada-de-novo",
+   "por_que": "A guerra vista por um soldado alemão, da farda reaproveitada de um morto ao último ataque, minutos antes do armistício."
+  },
+  {
+   "site": {
+    "titulo": "Wilfred Owen, Poems (1920), com introdução de Siegfried Sassoon, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1034",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os poemas de um soldado que morreu uma semana antes do fim."
+  },
+  {
+   "site": {
+    "titulo": "John Maynard Keynes, The Economic Consequences of the Peace (1919), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/15776",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A crítica de um economista que saiu da conferência de paz."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Francis A. March, History of the World War (1919), capítulo sobre Sarajevo e a lista de declarações de guerra, no Project Gutenberg (livro 18993)",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/18993",
+   "autor": "Francis A. March",
+   "ano": 1919,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Herbert Adams Gibbons, Europe Since 1918 (1923), capítulos sobre a Conferência de Paris e a partilha do Império Otomano, no Project Gutenberg (livro 59573)",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/59573",
+   "autor": "Herbert Adams Gibbons",
+   "ano": 1923,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "John Maynard Keynes, The Economic Consequences of the Peace (1919), prefácio e capítulos 1 e 5, no Project Gutenberg (livro 15776)",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/15776",
+   "autor": "John Maynard Keynes",
+   "ano": 1919,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wilfred Owen, Poems (1920), introdução de Siegfried Sassoon, prefácio e os poemas Dulce et Decorum est e Parable of the Old Men and the Young, no Project Gutenberg (livro 1034)",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1034",
+   "autor": "Wilfred Owen",
+   "ano": 1920,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete World War I casualties",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/World_War_I_casualties",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G17, lote g17ia, 24/12/2026. O ponto guerras-mundiais existia como As duas guerras (1914 a 1945); a lista o recorta na Primeira Guerra, porque a Segunda tem ponto próprio (segunda-guerra). Ver o pedido em nos/g17ia.json sobre a conexão c-u26-guerra-existencialismo, que fala da Segunda Guerra. A grafia do livro de March é Gavrilo Prinzep; o verbete usa a de hoje, Princip."
+}

@@ -1,0 +1,288 @@
+{
+ "v": 1,
+ "no": "constantinopla-1453",
+ "lote": "g16ia",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Queda de Constantinopla",
+  "Tomada de Constantinopla",
+  "Fall of Constantinople",
+  "Fetih",
+  "İstanbul’un Fethi",
+  "Mehmed II",
+  "Maomé II",
+  "Constantino XI"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em 29 de maio de 1453, depois de quase dois meses de cerco, o exército do sultão otomano Mehmed II entra em Constantinopla pela muralha quebrada. O imperador Constantino morre na luta, a cidade é saqueada por três dias e Santa Sofia vira mesquita."
+     ],
+     "afirma": [
+      "k1",
+      "k4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: a cidade cercada",
+     "texto": [
+      "Em agosto de 1452, Mehmed II termina um castelo perto da cidade, o Rumeli Hisar. Em janeiro de 1453, chega à cidade o genovês João Giustiniani com os seus homens, e uma corrente fecha o porto, o Corno de Ouro. Em 6 e 7 de abril, o exército otomano se põe diante das muralhas, do mar de Mármara ao Corno de Ouro.",
+      "Dentro, Frantzes faz o censo a pedido do imperador: 4.983 gregos capazes de lutar e menos de 2.000 estrangeiros. O imperador manda guardar segredo. Fora, as contas vão de 150.000 a 400.000 homens."
+     ],
+     "afirma": [
+      "k1",
+      "k2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: navios por terra",
+     "texto": [
+      "A corrente impede a frota otomana de entrar no porto. Então os otomanos levam o porto até a frota: abrem um caminho por terra, põem tábuas e toras untadas e fazem descer sobre rolos entre setenta e oitenta navios do Bósforo até o Corno de Ouro."
+     ],
+     "afirma": [
+      "k3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: a muralha quebrada",
+     "texto": [
+      "Em 29 de maio, os janízaros atacam. Giustiniani é ferido e se retira, a paliçada cai, e o imperador morre na luta. Segundo o historiador otomano Saadeddin, as tropas entram pela muralha quebrada e abrem as portas por dentro. O saque dura três dias. Os mortos do lado cristão nesse dia, pela estimativa de Pears, que junta as contas da época, ficam entre 3.000 e 4.000, e os presos passam de 50.000."
+     ],
+     "afirma": [
+      "k4",
+      "k5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1452,
+      "ate": 1453,
+      "marcos": [
+       {
+        "ano": 1452,
+        "data": "agosto",
+        "titulo": "Fica pronto o castelo de Rumeli Hisar",
+        "afirma": "k1"
+       },
+       {
+        "ano": 1453,
+        "data": "janeiro",
+        "titulo": "Giustiniani chega com os seus homens",
+        "afirma": "k1"
+       },
+       {
+        "ano": 1453,
+        "data": "6 e 7 de abril",
+        "titulo": "O exército otomano diante das muralhas",
+        "afirma": "k1"
+       },
+       {
+        "ano": 1453,
+        "data": "abril",
+        "titulo": "Setenta a oitenta navios vão por terra",
+        "afirma": "k3"
+       },
+       {
+        "ano": 1453,
+        "data": "29 de maio",
+        "titulo": "O assalto final e a morte do imperador",
+        "afirma": "k4"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Os que perderam e os que venceram",
+        "afirma": [
+         "k6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha de 1452 a 1453: o castelo de Rumeli Hisar fica pronto em agosto de 1452; Giustiniani chega em janeiro de 1453; o exército otomano se põe diante das muralhas em 6 e 7 de abril; os navios passam por terra ao Corno de Ouro; e em 29 de maio vem o assalto final. Embaixo, os dois jeitos de contar o mesmo dia."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "No dia da tomada, Mehmed chama um imã, que sobe ao púlpito de Santa Sofia e faz a declaração da fé muçulmana. Desde então, escreve Pears em 1903, o templo da Santa Sabedoria é mesquita."
+     ],
+     "afirma": [
+      "k4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ia-1453-santa-sofia",
+      "c-v4-g03ib-moscou-1453"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Os escritores gregos e latinos contam pelos que perderam: Leonardo fala de sessenta mil cativos amarrados juntos; Critóbulo e Ducas, de livros de Platão e Aristóteles vendidos por quase nada.",
+      "O historiador otomano Saadeddin conta pelos que venceram: as tropas entram de coração alegre, com a licença do sultão, e fazem chorar os infiéis. Até os números mudam conforme quem conta: só entre os cronistas cristãos, o exército otomano vai de 150.000 a 400.000 homens."
+     ],
+     "afirma": [
+      "k6",
+      "k2"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "k1",
+   "tipo": "fato",
+   "texto": "Pears conta que Mehmed II construiu o castelo de Rumeli Hisar, pronto em agosto de 1452; que o genovês João Giustiniani chegou à cidade em janeiro de 1453, com os seus homens, e que uma corrente foi estendida na entrada do porto, o Corno de Ouro. Em 6 de abril, o exército turco avançou para perto das muralhas e, em 7 de abril, já ocupava a linha do mar de Mármara ao Corno de Ouro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "k2",
+   "tipo": "fato",
+   "texto": "Pears reúne as contas da época. Do lado de dentro, Frantzes, que fez o censo a pedido do imperador, contou 4.983 gregos capazes de lutar, monges incluídos, e pouco menos de 2.000 estrangeiros, e o imperador mandou que não contasse a ninguém; Tetaldi fala em 6.000 a 7.000 combatentes, Ducas em não mais de 8.000. Do lado de fora, Barbaro fala em 150.000 homens, Tetaldi em 200.000, dos quais 140.000 soldados, Ducas em 250.000, Frantzes em 258.000, Leonardo em 300.000 e Calcondilas em 400.000; Pears acha seguro falar em 150.000, com pelo menos 20.000 cavaleiros.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "k3",
+   "tipo": "fato",
+   "texto": "Pears conta que, para passar a frota por cima da corrente, os otomanos levaram por terra entre setenta e oitenta navios do Bósforo ao Corno de Ouro: abriram um caminho nivelado, puseram tábuas e toras, e os navios desceram sobre rolos untados de gordura até o vale das Fontes.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "k4",
+   "tipo": "fato",
+   "texto": "Pears conta o assalto final de 29 de maio de 1453: os janízaros atacam, Giustiniani é ferido e se retira, a paliçada cai e o imperador Constantino morre na luta. O historiador otomano Saadeddin escreve que as tropas entraram pela muralha quebrada entre Top Kapi e a porta de Adrianópolis e abriram as portas por dentro. Escritores cristãos e muçulmanos concordam que o saque durou três dias, como o sultão tinha prometido. Mehmed chamou um imã, que subiu ao púlpito de Santa Sofia e fez a declaração da fé muçulmana; desde então, escreve Pears, o templo é mesquita.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "k5",
+   "tipo": "fato",
+   "texto": "Pears reúne as contas dos mortos e presos. Leonardo diz que sessenta mil cativos foram amarrados juntos. Critóbulo calcula que os gregos e italianos mortos no cerco e depois da tomada foram 4.000, e que mais de 50.000 moradores e 500 soldados foram escravizados. O superior dos franciscanos, que estava lá, fala em 3.000 mortos dos dois lados em 29 de maio. Pears estima entre 3.000 e 4.000 mortos do lado cristão nesse dia e 50.000 prisioneiros.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "k6",
+   "tipo": "disputa",
+   "texto": "O mesmo dia é contado como perda por uns e como vitória por outros.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os escritores cristãos do cerco e o historiador otomano Saadeddin, citados por Pears",
+   "lados": [
+    {
+     "texto": "Os escritores gregos e latinos contam o saque pelos que perderam: Leonardo fala de sessenta mil cativos amarrados juntos; Critóbulo e Ducas, de livros de Platão e Aristóteles vendidos por quase nada.",
+     "de_quem": "Leonardo de Quios, Critóbulo e Ducas, segundo Pears",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Saadeddin conta pelos que venceram: as tropas entraram na cidade de coração alegre, com a licença do sultão, e fizeram chorar os infiéis miseráveis; e conta o saque de três dias com imagens de festa.",
+     "de_quem": "Hoca Saadeddin, Coroa das Histórias (Taj ut-Tevarikh), na tradução inglesa de E. J. W. Gibb citada por Pears",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-constantinopla-1453-c1",
+   "tipo": "pergunta",
+   "frente": "Quantos defensores o censo de Frantzes contou em Constantinopla, em 1453?",
+   "verso": "4.983 gregos capazes de lutar e menos de 2.000 estrangeiros. O imperador mandou guardar segredo."
+  },
+  {
+   "id": "v-constantinopla-1453-c2",
+   "tipo": "pergunta",
+   "frente": "Como a frota otomana entrou no Corno de Ouro, fechado por uma corrente?",
+   "verso": "Por terra: setenta a oitenta navios desceram sobre rolos e toras untadas."
+  },
+  {
+   "id": "v-constantinopla-1453-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ia-1453-santa-sofia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Edwin Pears, The Destruction of the Greek Empire (1903), no Internet Archive",
+    "url": "https://archive.org/details/destructionofgre00pear",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O cerco contado dia a dia, com as contas de cada cronista lado a lado."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Edwin Pears, The Destruction of the Greek Empire and the Story of the Capture of Constantinople by the Turks (Londres, Longmans, Green, 1903), capítulos 10 a 17, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/destructionofgre00pear",
+   "autor": "Edwin Pears",
+   "ano": 1903,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G16, lote g16ia. Uma fonte só, Edwin Pears (1903), que reúne e cita os cronistas dos dois lados (Frantzes, Ducas, Leonardo, Barbaro, Tetaldi, Critóbulo e o otomano Saadeddin). Os cronistas não foram abertos por inteiro; as traduções de Critóbulo e de Saadeddin não estão abertas no Internet Archive. A comemoração turca do 29 de maio de hoje não teve fonte aberta e ficou de fora."
+}

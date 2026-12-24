@@ -181,7 +181,7 @@
    "inicio": 1574,
    "fim": null,
    "quando_txt": "no Brasil desde os degredos de Portugal (o primeiro registro citado é de 1574); vivos hoje",
-   "lugar": "Brasil, de norte a sul, em casas e acampamentos; os primeiros degredados chegaram pelo Rio de Janeiro, pela Bahia e pelo Maranhão",
+   "lugar": "Brasil, de norte a sul, em casas e acampamentos; os primeiros registros falam do Rio de Janeiro e, a partir de 1686, do Maranhão",
    "regiao": "brasil",
    "lat": -22.9,
    "lon": -43.2,
@@ -210,7 +210,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "A data de 1574 e o nome do primeiro degredado vêm de um livro de direito que cita o historiador Rodrigo Corrêa Teixeira; o livro de Teixeira não foi aberto. O pino no Rio de Janeiro é só um lugar de chegada."
+   "ressalva": "A data de 1574 vem de um capítulo de um livro de direito, sem a fonte primária; outro capítulo do mesmo livro, que cita o historiador Rodrigo Corrêa Teixeira (2008), põe a ordem contra o primeiro degredado no século 17. O livro de Teixeira não foi aberto. O pino no Rio de Janeiro é só um lugar de chegada."
   },
   {
    "novo": true,
@@ -246,7 +246,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "O fim em 1885 (as últimas rendições) vem só da Wikipedia em inglês, que dá a última batalha em outubro de 1884."
+   "ressalva": "O fim em 1885 é a data de convenção das últimas rendições: a Wikipedia em inglês dá a última batalha em 18 de outubro de 1884 e a rendição de Inacayal e Foyel cerca de dois meses depois, sem o dia; trabalhos do CONICET que dão a rendição de Sayhueque em janeiro de 1885 não abriram nesta rede."
   },
   {
    "novo": true,
@@ -281,7 +281,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "O pino perto de Samarcanda segue a leitura de Yule, que liga a notícia de 1145 à vitória do fundador do Kara Khitai em 1141; o lugar da batalha (Qatwan) é aproximado."
+   "ressalva": "O pino perto de Samarcanda segue a leitura de d'Avezac e Oppert, relatada por Yule, que liga a notícia de 1145 à vitória do fundador do Kara Khitai em 1141; o lugar da batalha (Qatwan) é aproximado. Outra leitura, a de Bruun, também em Yule, põe o rei João na Geórgia."
   }
  ],
  "pedidos": [
@@ -318,6 +318,21 @@
   {
    "tipo": "host",
    "texto": "es.wikipedia.org responde 403; e o Commons respondeu 429 em quase todos os pedidos da sessão, por isso só um retrato de Kublai veio do Commons."
+  },
+  {
+   "tipo": "outro",
+   "ids": [
+    "preste-joao"
+   ],
+   "texto": "A conexão c-v4-g10ia-preste-navegacoes (a missão de Pero da Covilhã, 1487) passou a apontar para vasco-gama-magalhaes, o caminho da Índia, em vez de navegacoes, que o G15 reescreveu como os europeus no Pacífico (ver o pedido trocar-id em nos/g15ia.json, que ainda cita esta conexão no sentido atlântico). O id ficou o mesmo para não quebrar o que já a cita. Se a costura mantiver navegacoes como Navegações e 1492, pode voltar."
+  },
+  {
+   "tipo": "host",
+   "ids": [
+    "conquista-deserto",
+    "calons-brasil"
+   ],
+   "texto": "Na conferência, www.conicet.gov.ar, dialnet.unirioja.es, agenciagov.ebc.com.br e www25.senado.leg.br não abriram: a data da rendição de Sayhueque (janeiro de 1885), uma fala pública de liderança calon e a tramitação do PLS 248/2015 ficaram sem fonte aberta."
   }
  ],
  "porta": [
@@ -327,5 +342,5 @@
   "conquista-deserto",
   "preste-joao"
  ],
- "sobre": "Lote g10ia (G10, faixa I): oito verbetes curtos. O nó indo-europeu manteve o domínio letras e o nome da família, porque a U07 o usa como âncora; ganhou os yamnaya no título e o fim null."
+ "sobre": "Lote g10ia (G10, faixa I): oito verbetes curtos. O nó indo-europeu manteve o domínio letras e o nome da família, porque a U07 o usa como âncora; ganhou os yamnaya no título e o fim null. Conferido em 24/12/2026: cada fonte reaberta (Perseus, Gutenberg, Internet Archive, PMC, OpenAlex, Planalto, Wikipedia)."
 }

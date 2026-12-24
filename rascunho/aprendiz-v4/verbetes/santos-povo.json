@@ -1,0 +1,388 @@
+{
+ "v": 1,
+ "no": "santos-povo",
+ "lote": "g18ib",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "santos populares",
+  "folk saints",
+  "Padre Cícero",
+  "Escrava Anastácia",
+  "Gauchito Gil",
+  "Difunta Correa",
+  "Santa Muerte",
+  "Santa Morte",
+  "Antonio Gil",
+  "Deolinda Correa",
+  "canonização popular"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Padre Cícero foi padre, e a Igreja o puniu. Anastácia talvez nem tenha existido. O Gauchito Gil era um gaúcho fugitivo, preso e degolado. A Difunta Correa morreu no deserto com o filho no colo. A Santa Muerte é um esqueleto. A Igreja não canonizou nenhum deles, e todos recebem pedidos.",
+      "Esta página pergunta: o que os devotos contam de cada um? Houve contato entre essas devoções? E o que se ganha e o que se perde quando todos cabem numa palavra só, santos do povo?"
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "O que os devotos contam do seu santo?",
+      "linhas": [
+       {
+        "povo": "Brasil, Juazeiro do Norte (Padre Cícero)",
+        "no": "catolicismo-popular",
+        "afirma": "f1",
+        "parecido": "um morto que continua presente e a quem se reza",
+        "diferente": "foi padre, e o sangue da hóstia de 1889 virou relíquia",
+        "contato": "provado",
+        "conexao": "c-v4-g18ib-santos-catolicismo"
+       },
+       {
+        "povo": "Brasil, Rio de Janeiro (Escrava Anastácia)",
+        "no": "pretos-velhos",
+        "afirma": "f2",
+        "parecido": "uma mártir a quem se pedem curas e graças",
+        "diferente": "não tem história oficial, e a imagem vem de uma gravura de 1839",
+        "contato": "provado",
+        "conexao": "c-v4-g11ia-pretos-velhos-anastacia"
+       },
+       {
+        "povo": "Argentina, Corrientes (Gauchito Gil)",
+        "no": "bandido-do-povo",
+        "afirma": "f3",
+        "parecido": "morto injustamente, faz milagres",
+        "diferente": "um fora da lei que tirava dos ricos, festejado com o vermelho",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ib-santos-bandido"
+       },
+       {
+        "povo": "Argentina, San Juan (Difunta Correa)",
+        "afirma": "f4",
+        "parecido": "uma morte trágica que salva quem pede",
+        "diferente": "o milagre é de mãe: o bebê vivo no peito dela",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "México, Tepito (Santa Muerte)",
+        "afirma": "f5",
+        "parecido": "a quem se pedem proteção e cura",
+        "diferente": "não é uma pessoa que morreu: é a própria morte",
+        "contato": "nao-se-sabe"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com cinco linhas, uma por devoção: Padre Cícero, em Juazeiro do Norte; a Escrava Anastácia, no Rio de Janeiro; o Gauchito Gil, em Corrientes; a Difunta Correa, em San Juan; e a Santa Muerte, no bairro de Tepito, na Cidade do México. Cada linha diz o que os devotos contam, o que é parecido e o que é diferente. Contato provado só de Padre Cícero com o catolicismo do povo e de Anastácia com os pretos-velhos da Umbanda; entre as cinco, nenhum."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Padre Cícero, em Juazeiro",
+     "texto": [
+      "Para os romeiros, Padre Cícero continua vivo e presente, como Jesus, Maria e os santos. Milhares deles andam pelo sertão do Nordeste até Juazeiro e, assim, o trazem de volta à vida.",
+      "Em 1889, na comunhão da beata Maria de Araújo, ele testemunhou o milagre da hóstia que verte sangue. Os paninhos que guardaram esse sangue viraram objeto de veneração. Os primeiros romeiros esperavam o Juízo Final e a Nova Jerusalém em Juazeiro."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Anastácia, no Rio de Janeiro",
+     "texto": [
+      "Anastácia não tem história oficial. Uns contam que era filha de uma família real quimbundo, de Angola, levada escravizada para a Bahia; outros, que era princesa nagô; outros, que nasceu na Bahia. Anastácia teria sido o nome que lhe deram na escravidão.",
+      "A imagem da devoção mostra uma mulher negra com uma máscara de ferro na boca e um colar de ferro no pescoço. A oração do santinho diz: eras pura, superior, tanto assim que Deus levou-te para as planuras do Céu e deu-te o poder de fazeres curas, graças e milagres mil."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O Gauchito Gil, em Corrientes",
+     "texto": [
+      "Contam que Antonio Gil, gaúcho de Corrientes, desertou do exército depois de sonhar que Deus lhe dizia para não matar inocentes, e que roubava dos ricos para ajudar os pobres. Foi preso em 8 de janeiro de 1878 e pendurado de cabeça para baixo numa árvore, para ser degolado.",
+      "Antes de morrer, disse ao carrasco que ia achar o filho muito doente, e que o menino se salvaria se ele pedisse a intercessão de Gil. O carrasco pediu, e o menino se salvou. O santuário fica perto de Mercedes; nas estradas, os altares dele são vermelhos, com fitas e bandeiras vermelhas."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A Difunta Correa, em San Juan",
+     "texto": [
+      "Conta a lenda que, por volta de 1840, nas guerras civis da Argentina, o marido de Deolinda Correa foi levado à força pelas tropas e, doente, abandonado. Ela seguiu os rastros da tropa pelo deserto de San Juan e morreu quando acabaram as provisões.",
+      "Os gaúchos que acharam o corpo viram o bebê ainda vivo, mamando no peito dela, e tiveram aquilo por milagre. No santuário de Vallecito, os devotos deixam garrafas de água, para acalmar a sede eterna dela."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A Santa Muerte, em Tepito",
+     "texto": [
+      "Para os devotos, a Santa Muerte é a morte em pessoa, quase sempre uma figura de esqueleto vestida de mulher. A ela se pedem cura, proteção e uma boa passagem para o outro lado.",
+      "A devoção ficou escondida até o começo dos anos 2000. Em 2001, Enriqueta Romero pôs uma imagem dela, em tamanho natural, num altar na própria casa, no bairro de Tepito, na Cidade do México."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Entre as cinco devoções, nenhuma das fontes abertas mostra contato. Padre Cícero e Anastácia são do Brasil; o Gauchito Gil e a Difunta Correa, da Argentina; a Santa Muerte, do México.",
+      "O contato provado é de outro tipo. Anastácia é chamada há mais de um século, com outros espíritos de escravizados, no catolicismo do povo e nas fés que o misturam. E o que as cinco têm em comum é esse chão: Frank Graziano, que estudou seis santos do povo da América espanhola, entre eles o Gauchito Gil e a Difunta Correa, os lê dentro do catolicismo, o da Igreja e o do povo, com os mesmos temas: a morte trágica, o milagre e o contrato de quem pede e paga a promessa."
+     ],
+     "afirma": [
+      "f2",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g11ia-pretos-velhos-anastacia",
+      "c-v4-g18ib-santos-catolicismo",
+      "c-v4-g18ib-santos-bandido",
+      "c-v4-g18ib-santos-china"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "A objeção vem de dois lados. A Igreja não reconhece nenhum dos cinco, mas não tratou todos igual. Em 1987, a arquidiocese do Rio disse que Anastácia nunca existiu e proibiu missas em honra dela. Em 2015, o Vaticano assinou uma carta de reconciliação histórica com Padre Cícero, que anulou as punições de 1892. E a devoção à Santa Muerte é condenada como blasfêmia.",
+      "O outro lado é o das próprias devoções, que nem são do mesmo tipo: Padre Cícero foi padre; Anastácia talvez nunca tenha existido; a Santa Muerte não é uma pessoa que morreu, é a própria morte."
+     ],
+     "afirma": [
+      "f6",
+      "f1",
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Para os romeiros e devotos, Padre Cícero, como Jesus, Maria e os santos, continua vivo e presente, um elo entre os vivos e os mortos. Milhares de romeiros andam pelo sertão do Nordeste até Juazeiro e, com isso, continuam a trazê-lo de volta à vida. Em 1889, na comunhão da beata Maria de Araújo, ele testemunhou o milagre da hóstia que verte sangue; os paninhos que guardaram esse sangue viraram objeto de veneração. Para os primeiros romeiros, o Juízo Final e a Nova Jerusalém iam acontecer em Juazeiro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "romeiros e devotos de Juazeiro do Norte, segundo o antropólogo Carlos Alberto Steil (2021)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Anastácia não tem história oficial. Uns contam que era filha de uma família real quimbundo, nascida em Angola, levada para a Bahia e escravizada por uma família portuguesa; outros, que era princesa nagô; outros, que nasceu na Bahia. Anastácia teria sido o nome que lhe deram na escravidão. A imagem da devoção mostra uma mulher negra com uma máscara de ferro na boca e um colar de ferro no pescoço, e a oração do santinho diz: eras pura, superior, tanto assim que Deus levou-te para as planuras do Céu e deu-te o poder de fazeres curas, graças e milagres mil. A invocação de Anastácia, com outros espíritos de escravizados, existe há mais de um século no catolicismo popular e sincrético. A imagem vem de uma gravura de Jacques Arago publicada em 1839, cuja legenda falava em punição de escravos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "devotos de Anastácia, segundo o antropólogo Edilson Pereira (2023), que cita Grada Kilomba para as versões da vida dela",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Contam que Antonio Gil, gaúcho de Corrientes, desertou do exército depois de um sonho em que Deus lhe dizia para não matar inocentes, e que roubava dos ricos para ajudar os pobres. Foi preso em 8 de janeiro de 1878 e condenado a ser pendurado de cabeça para baixo numa árvore de espinilho, para ser degolado. Antes de morrer, disse ao carrasco que ele ia achar o filho muito doente, e que o menino se salvaria se ele pedisse a intercessão de Gil; o carrasco pediu, e o menino se salvou. O santuário principal fica a uns 8 km da cidade de Mercedes, no lugar da execução; nas estradas, os altares dele são pintados de vermelho, com fitas e bandeiras vermelhas.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita não foram abertas nesta pesquisa. A própria página diz que a existência de Gil não está bem documentada.",
+   "de_quem": "devotos do Gauchito Gil, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Conta a lenda que, por volta de 1840, nas guerras civis da Argentina, o marido de Deolinda Correa foi recrutado à força e, doente, abandonado pela tropa. Ela seguiu os rastros da tropa pelo deserto de San Juan e morreu quando acabaram as provisões. Os gaúchos que acharam o corpo viram o bebê ainda vivo, mamando no peito dela, e tiveram aquilo por milagre. No santuário de Vallecito, a 63 km da cidade de San Juan, os devotos deixam garrafas de água, para acalmar a sede eterna dela.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita não foram abertas nesta pesquisa. A existência de Deolinda Correa não está confirmada.",
+   "de_quem": "devotos da Difunta Correa, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Para os devotos, a Santa Muerte é a morte em pessoa, quase sempre uma figura de esqueleto vestida de mulher, a quem se pedem cura, proteção e uma boa passagem para o outro lado. A devoção aberta ficou escondida até o começo dos anos 2000; em 2001, Enriqueta Romero pôs uma imagem dela, em tamanho natural, num altar na própria casa, no bairro de Tepito, na Cidade do México.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita não foram abertas nesta pesquisa.",
+   "de_quem": "devotos da Santa Muerte, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "A Igreja não canonizou nenhum dos cinco, e tratou cada caso de um jeito. Quem estuda os lê juntos, como santos do povo.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "O lado da Santa Muerte vem da Wikipedia em inglês, cujas fontes não foram abertas. Do livro de Graziano, só a página da editora foi aberta, com o resumo e os capítulos.",
+   "de_quem": "a arquidiocese do Rio de Janeiro, o Vaticano e a Igreja no México, e o estudioso Frank Graziano",
+   "lados": [
+    {
+     "texto": "Em 1987, a arquidiocese do Rio de Janeiro publicou que Anastácia nunca existiu; a irmandade do Rosário foi proibida de celebrar missas em honra dela, e o Museu do Negro ficou fechado em 1988.",
+     "de_quem": "a arquidiocese do Rio de Janeiro, segundo Edilson Pereira (2023)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Em 2015, o Vaticano assinou uma carta de reconciliação histórica da Igreja com Padre Cícero, que anulou as punições de 1892. Em 1894, a Santa Sé tinha julgado o milagre de 1889 uma fraude.",
+     "de_quem": "o Vaticano, segundo Carlos Alberto Steil (2021)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "A Igreja católica condena como blasfêmia a devoção à Santa Muerte no México e na América Latina; o papa Francisco a repudiou na visita ao México em 2016.",
+     "de_quem": "a Igreja católica, segundo a Wikipedia em inglês",
+     "fonte": "s5"
+    },
+    {
+     "texto": "Frank Graziano estuda seis santos do povo da América espanhola, entre eles o Gauchito Gil, a Difunta Correa e San La Muerte, dentro do catolicismo da Igreja e do povo e da cultura de cada região, com temas que voltam: a morte trágica, os curandeiros, os milagres e o contrato espiritual de quem pede.",
+     "de_quem": "Frank Graziano, Cultures of Devotion (2006)",
+     "fonte": "s6"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-santos-povo-c1",
+   "tipo": "pergunta",
+   "frente": "O que os devotos deixam no santuário da Difunta Correa, e por quê?",
+   "verso": "Garrafas de água, para acalmar a sede eterna dela: a lenda diz que ela morreu no deserto de San Juan e que o bebê sobreviveu mamando no seu peito."
+  },
+  {
+   "id": "v-santos-povo-c2",
+   "tipo": "pergunta",
+   "frente": "Em que ano o Vaticano assinou a carta de reconciliação com Padre Cícero, e o que ela anulou?",
+   "verso": "Em 2015. Ela anulou as punições de 1892."
+  },
+  {
+   "id": "v-santos-povo-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ib-santos-china"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Carlos Alberto Steil, Padre Cícero: reconciliação e modernidade (2021), na SciELO",
+    "url": "https://www.scielo.br/j/sant/a/Qht8x448QwFDqxs99LvCfRp/?format=html&lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O milagre de 1889, as punições, os romeiros e a reconciliação de 2015, por um antropólogo."
+  },
+  {
+   "site": {
+    "titulo": "Edilson Pereira, Da escravidão à liberdade: a imagem de Anastácia (2023), na SciELO",
+    "url": "https://www.scielo.br/j/ha/a/8wRzHWvMJpQKfwj7MZrG4zz/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "De onde vem a imagem de Anastácia, a devoção no Rio e o que a Igreja disse dela."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por devotos de Padre Cícero, de Anastácia, do Gauchito Gil, da Difunta Correa ou da Santa Muerte, nem por um estudioso do catolicismo popular."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Carlos Alberto Steil, Padre Cícero: reconciliação e modernidade, Sociologia & Antropologia, volume 11, número 1 (2021), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/sant/a/Qht8x448QwFDqxs99LvCfRp/?format=html&lang=pt",
+   "autor": "Carlos Alberto Steil",
+   "ano": 2021,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Edilson Pereira, Da escravidão à liberdade: a imagem de Anastácia entre arte contemporânea, política e religião, Horizontes Antropológicos, volume 29, número 67 (2023), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ha/a/8wRzHWvMJpQKfwj7MZrG4zz/?lang=pt",
+   "autor": "Edilson Pereira",
+   "ano": 2023,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Gauchito Gil",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Gauchito_Gil",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Difunta Correa",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Difunta_Correa",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Santa Muerte",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Santa_Muerte",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Frank Graziano, Cultures of Devotion: Folk Saints of Spanish America (Nova York, Oxford University Press, 2006), página do livro na editora",
+   "tipo": "secundaria",
+   "url": "https://academic.oup.com/book/27049",
+   "autor": "Frank Graziano",
+   "ano": 2006,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g18ib. Sem imagem: a gravura de Arago (1839) que deu o rosto de Anastácia mostra uma pessoa escravizada sob tortura, e a regra do Aprendiz não põe imagem de corpo nesses casos. Os estudos argentinos e mexicanos que a busca achou (redalyc.org, buenosaires.gob.ar) não abriram nesta sessão; por isso Gil, a Difunta Correa e a Santa Muerte vêm da Wikipedia, com certeza média. O artigo de Steil foi lido por uma ferramenta que devolve trechos curtos, conferidos frase a frase."
+}

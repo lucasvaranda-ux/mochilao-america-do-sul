@@ -1,0 +1,256 @@
+{
+ "v": 1,
+ "no": "tiradentes",
+ "lote": "g16ia",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Joaquim José da Silva Xavier",
+  "Alferes Joaquim José",
+  "O Tiradentes",
+  "Patrono cívico da Nação"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Joaquim José da Silva Xavier, o Tiradentes, alferes e tirador de dentes de Minas, foi o único da Inconfidência Mineira levado à forca, no Rio de Janeiro, em 21 de abril de 1792. Quase cem anos depois, a República fez dele o seu herói."
+     ],
+     "afirma": [
+      "t1",
+      "t3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "1746: é batizado em 12 de novembro, na Fazenda do Pombal, perto de São João del-Rei. A data do nascimento não se conhece.",
+      "1781: é nomeado alferes dos Dragões.",
+      "1789: é preso em maio, no Rio de Janeiro."
+     ],
+     "afirma": [
+      "t1"
+     ],
+     "margem": {
+      "ao_mesmo_tempo": [
+       "inconfidencia"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "texto": [
+      "1792: em 19 de abril, a sentença o condena à forca; no dia seguinte, os outros condenados à morte têm a pena trocada pelo degredo. Em 21 de abril, é enforcado no Rio.",
+      "1890: o decreto da República faz do 21 de abril a festa dos precursores da Independência, resumidos em Tiradentes."
+     ],
+     "afirma": [
+      "t2",
+      "t1",
+      "t3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Tiradentes trabalhou em mineração, no comércio e com medicina e dentes, de onde veio o apelido. Como alferes, era oficial dos Dragões. Na conspiração de Vila Rica, foi o único que pagou com a vida.",
+      "A sentença manda pôr a cabeça dele num poste no lugar mais frequentado de Vila Rica, pendurar os pedaços do corpo ao longo do caminho de Minas, arrasar a casa e salgar o chão, e declarar infames os filhos e os netos. O biógrafo do centenário diz que ele assumiu toda a culpa diante dos juízes e que se alegrou por ir sozinho."
+     ],
+     "afirma": [
+      "t1",
+      "t2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Em 1890, a República recém-proclamada cria as festas nacionais e põe Tiradentes no 21 de abril. Em 1965, uma lei o declara patrono cívico da Nação e manda que toda repartição pública inaugure a efígie dele; diz que a condenação criminal não mancha a sua memória. Em 1989, no bicentenário da Inconfidência, o nome dele entra no Livro dos Heróis da Pátria, junto com o de Deodoro.",
+      "Não há retrato de Tiradentes feito em vida. O rosto que todos conhecem, com barba e cabelos longos, parecido com o de Cristo, foi dado a ele pela arte da República."
+     ],
+     "afirma": [
+      "t3",
+      "t4",
+      "t5",
+      "t6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g16ia-tiradentes-cristo"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "t1",
+   "tipo": "fato",
+   "texto": "Segundo a Wikipedia em português, Joaquim José da Silva Xavier nasceu na Fazenda do Pombal, no termo da Vila de São José del-Rei, em Minas Gerais, e foi batizado em 12 de novembro de 1746; a data do nascimento não se conhece. Trabalhou em mineração, no comércio e com medicina e odontologia práticas, de onde veio o apelido. Em 1781 foi nomeado alferes dos Dragões. Foi preso em maio de 1789 no Rio de Janeiro. Foi o único condenado à morte: os outros tiveram a pena trocada pelo degredo por D. Maria I. Foi enforcado no Rio em 21 de abril de 1792; o corpo foi esquartejado e as partes expostas no Caminho Novo, a cabeça levada a Vila Rica, a casa destruída, os bens tomados e a memória declarada infame. Não se conhece retrato dele feito em vida.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português; o registro de batismo, os autos da devassa e a sentença não foram abertos nesta pesquisa (os volumes do Internet Archive que têm a sentença não estão lá).",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "t2",
+   "tipo": "fato",
+   "texto": "A biografia escrita por João Montenegro Cordeiro para o centenário, impressa em Paris em 1892 e datada no calendário positivista, conta que o tribunal vindo de Portugal se reuniu em 18 de abril de 1792 e que a sentença foi lida no dia 19, por duas horas. Tiradentes foi condenado à forca; a cabeça seria posta num poste no lugar mais frequentado de Vila Rica, o corpo cortado em pedaços pregados ao longo do caminho de Minas, os filhos e netos declarados infames, e a casa arrasada e o chão salgado. Outros dez foram condenados à morte. Em 20 de abril, leu-se uma carta régia de 15 de outubro de 1790 que trocava a morte pelo degredo para todos, menos para Tiradentes. O biógrafo diz que ele sempre assumiu diante dos juízes toda a culpa e que, ao saber, se alegrou por ir sozinho.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "t3",
+   "tipo": "fato",
+   "texto": "O decreto de 14 de janeiro de 1890, do Governo Provisório da República, assinado por Deodoro da Fonseca, Rui Barbosa, Benjamin Constant e outros, diz que o regime republicano se baseia no sentimento da fraternidade universal e cria os dias de festa nacional, entre eles o 21 de abril, consagrado à comemoração dos precursores da Independência Brasileira, resumidos em Tiradentes.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "t4",
+   "tipo": "fato",
+   "texto": "A Lei nº 4.897, de 9 de dezembro de 1965, assinada pelo presidente Castelo Branco, declara Tiradentes patrono cívico da Nação Brasileira. Manda que as Forças Armadas, as escolas e as repartições públicas inaugurem a efígie dele no 21 de abril, data do seu sacrifício, e diz que a homenagem mostra que a condenação criminal dele não mancha a sua memória.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "t5",
+   "tipo": "fato",
+   "texto": "A Lei nº 7.919, de 11 de dezembro de 1989, em comemoração do bicentenário da Inconfidência Mineira e do centenário da República, inscreve no Livro dos Heróis da Pátria os nomes de Tiradentes e do marechal Deodoro da Fonseca.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "t6",
+   "tipo": "leitura",
+   "texto": "Depois de 1889, intelectuais e políticos positivistas tiveram papel central em fazer de Tiradentes um mártir da liberdade e precursor da nação republicana; a imagem que ficou, com barba e cabelos longos e traços ligados aos de Jesus Cristo, foi um modo de tornar sagrada a morte dele.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português, que se apoia em José Murilo de Carvalho, A formação das almas (1990), e em Dolci (2014); esses livros não foram abertos nesta pesquisa. Os quadros de Décio Villares, Pedro Américo e Aurélio de Figueiredo não foram vistos numa ficha de museu.",
+   "de_quem": "José Murilo de Carvalho (1990) e Dolci (2014), segundo a Wikipedia em português",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-tiradentes-c1",
+   "tipo": "pergunta",
+   "frente": "Por que o 21 de abril é feriado no Brasil?",
+   "verso": "É o dia em que Tiradentes foi enforcado, em 1792. Em 1890, a República fez dele a festa dos precursores da Independência."
+  },
+  {
+   "id": "v-tiradentes-c2",
+   "tipo": "pergunta",
+   "frente": "Existe retrato de Tiradentes feito em vida?",
+   "verso": "Não se conhece nenhum. A barba e o cabelo longos, como os de Cristo, vêm da arte da República."
+  },
+  {
+   "id": "v-tiradentes-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ia-tiradentes-republica"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-u21-inconfidentes",
+   "por_que": "O filme de 1972 sobre os conspiradores de Vila Rica e o processo."
+  },
+  {
+   "site": {
+    "titulo": "Lei nº 4.897, de 1965, que declara Tiradentes patrono cívico da Nação, no Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l4897.htm",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Uma lei curta que mostra como o Estado fala do enforcado de 1792."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Wikipedia em português, verbete Tiradentes",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Tiradentes",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "João Montenegro Cordeiro, Tiradentes (esquisse biographique) (Paris, 1892), escrito para o centenário, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/tiradentesesqui00cordgoog",
+   "autor": "João Montenegro Cordeiro",
+   "ano": 1892,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Decreto nº 155-B, de 14 de janeiro de 1890, que declara os dias de festa nacional, no portal da legislação do Planalto",
+   "tipo": "primaria",
+   "url": "https://www.planalto.gov.br/ccivil_03/decreto/1851-1899/d155-b.htm",
+   "autor": "Governo Provisório da República",
+   "ano": 1890,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Lei nº 4.897, de 9 de dezembro de 1965, que declara Tiradentes patrono cívico da Nação, no portal da legislação do Planalto",
+   "tipo": "primaria",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/l4897.htm",
+   "ano": 1965,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Lei nº 7.919, de 11 de dezembro de 1989, que inscreve Tiradentes e Deodoro no Livro dos Heróis da Pátria, no portal da legislação do Planalto",
+   "tipo": "primaria",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/1989_1994/l7919.htm",
+   "ano": 1989,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G16, lote g16ia. A sentença foi lida pela biografia de 1892 (que é ela mesma parte do culto republicano: escrita por um positivista em Paris, para o centenário); os autos da devassa com a sentença (volume 7) não estão no Internet Archive. Não há imagem: os quadros de Tiradentes do século 19 mostram o corpo esquartejado ou a forca, e o Commons respondeu 429 nesta sessão, o que impediu procurar o retrato de Décio Villares (1890)."
+}

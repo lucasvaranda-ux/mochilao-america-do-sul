@@ -1,0 +1,380 @@
+{
+ "v": 1,
+ "no": "deusa-triplice",
+ "lote": "g18ib",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Triple Goddess",
+  "donzela, mãe e anciã",
+  "Maiden, Mother and Crone",
+  "A Deusa Branca",
+  "The White Goddess",
+  "deusa trina"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Muitos wiccanos e outros neopagãos cultuam hoje a Deusa Tríplice: donzela, mãe e anciã, como a Lua crescente, a cheia e a minguante. E os textos antigos estão mesmo cheios de trios de mulheres divinas: a Hécate de três formas, as três Moiras, as três nornas, as três filhas de Ernmas.",
+      "Esta página pergunta: esses trios são uma deusa só? E de onde vêm a donzela, a mãe e a anciã?"
+     ],
+     "afirma": [
+      "f5",
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-hecate-hekataion"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Que trio de mulheres divinas cada povo conta?",
+      "linhas": [
+       {
+        "povo": "Romanos (Hécate na Eneida)",
+        "no": "hecate",
+        "afirma": "f1",
+        "parecido": "uma deusa com três formas",
+        "diferente": "os três rostos são de uma virgem, não três idades",
+        "contato": "provado",
+        "conexao": "c-v4-g01-exemplo-hecate-deusa-triplice"
+       },
+       {
+        "povo": "Gregos (as Moiras na Teogonia)",
+        "no": "moiras",
+        "afirma": "f2",
+        "parecido": "três mulheres que decidem a vida",
+        "diferente": "são três irmãs, filhas de Zeus e Têmis, não uma deusa só",
+        "contato": "provado",
+        "conexao": "c-v4-g18ib-triplice-moiras"
+       },
+       {
+        "povo": "Nórdicos (as nornas na Edda)",
+        "no": "eddas",
+        "afirma": "f3",
+        "parecido": "três moças que marcam o tempo da vida",
+        "diferente": "a Edda diz que as nornas são muitas, de deuses, elfos e anões",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Irlandeses (as filhas de Ernmas)",
+        "no": "celtas-druidas",
+        "afirma": "f4",
+        "parecido": "três irmãs com nomes ligados",
+        "diferente": "são fúrias da guerra",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Neopagãos de hoje (a Deusa Tríplice)",
+        "no": "wicca",
+        "afirma": "f5",
+        "parecido": "uma deusa só em três formas",
+        "diferente": "as formas são três idades da mulher e três fases da Lua",
+        "contato": "provado",
+        "conexao": "c-v4-g18ib-triplice-wicca"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com cinco linhas: os romanos, com a Hécate de três formas da Eneida; os gregos, com as três Moiras da Teogonia; os nórdicos, com as nornas da Edda de Snorri; os irlandeses, com Badb, Macha e Morrígu, as filhas de Ernmas; e os neopagãos de hoje, com a Deusa Tríplice de donzela, mãe e anciã. Cada linha diz o que é parecido e o que é diferente. Contato provado da Hécate, das Moiras e dos neopagãos com a deusa tríplice do século 20, pelos livros; entre gregos, nórdicos e irlandeses, não se sabe."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Roma: Hécate de três formas",
+     "texto": [
+      "Na Eneida, Dido manda erguer uma pira no pátio do palácio. Com os altares em volta e o cabelo solto, a sacerdotisa chama, com voz de trovão, trezentos deuses, o Érebo e o Caos, e Hécate de três formas, os três rostos da virgem Diana."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Grécia: as Moiras",
+     "texto": [
+      "Na Teogonia, Têmis dá a Zeus as Horas e as Moiras, a quem Zeus deu a maior honra: Cloto, Láquesis e Átropos, que dão aos homens o bem e o mal. Outra esposa dele, Eurínome, lhe dá as três Graças."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Escandinávia: as nornas",
+     "texto": [
+      "Na Edda de Snorri, debaixo do freixo do mundo, junto ao poço, há um salão de onde saem três moças: Urd, Verdandi e Skuld. Elas marcam o tempo da vida dos homens e se chamam nornas.",
+      "Mas há muitas nornas: as que vêm a cada criança que nasce, umas da raça dos deuses, outras dos elfos, outras dos anões. As boas dão vida boa; quem sofre má sorte é governado por nornas más."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Irlanda: as filhas de Ernmas",
+     "texto": [
+      "No Livro das Invasões da Irlanda, Ernmas é mãe de Ériu, Banba e Fódla, e tem outras três filhas: Badb, Macha e Morrígu, cujo nome era Anand. O editor do texto, R. A. S. Macalister, as chama de as famosas fúrias da guerra."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Hoje: a Deusa Tríplice",
+     "texto": [
+      "Muitos wiccanos e outros neopagãos cultuam a Deusa Tríplice: donzela, mãe e anciã. Cada uma é uma fase da vida da mulher e uma fase da Lua. A anciã é a sabedoria, o repouso, a morte e os fins."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Na Eneida, a Hécate de três formas e os três rostos de Diana estão no mesmo verso: Roma já lia as duas deusas juntas. Entre gregos, nórdicos e irlandeses, nenhuma fonte aberta aqui mostra contato: os trios se parecem, e só.",
+      "A Deusa Tríplice de hoje tem contato provado, mas pelos livros. Jane Harrison leu as Moiras e a Hécate das encruzilhadas; Robert Graves citou Hera, as Moiras, Hécate, Perséfone, Deméter e Diana; e a corrente diânica da Wicca adotou a deusa de Graves."
+     ],
+     "afirma": [
+      "f1",
+      "f6",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g01-exemplo-hecate-deusa-triplice",
+      "c-v4-g18ib-triplice-moiras",
+      "c-v4-g18ib-triplice-wicca",
+      "c-v4-g18ib-triplice-grande-mae"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "A objeção é de data. Os trios de deusas são antigos; a deusa única que é donzela, mãe e anciã, não. Em 1903, Jane Harrison explicou os trios gregos como uma dupla, a Mãe e a Moça, que ganhou uma terceira. Em 1948, Robert Graves fez da deusa tríplice uma deusa da Lua: moça na Lua nova, mulher na cheia, velha na minguante.",
+      "Quem estuda as fontes lembra que esse trio não aparece em nenhuma fonte antiga sobre Hécate: ela e Diana quase sempre são moças, e as três figuras costumam ter a mesma idade. A Edda também diz que as nornas são muitas. O que é antigo são os trios; a donzela, a mãe e a anciã são do século 20."
+     ],
+     "afirma": [
+      "f6",
+      "f3"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na Eneida, Dido manda erguer uma pira no pátio do palácio. Com os altares em volta e o cabelo solto, a sacerdotisa chama, com voz de trovão, trezentos deuses, o Érebo e o Caos, e Hécate de três formas, os três rostos da virgem Diana.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Virgílio, Eneida, canto 4, versos 504 a 511, texto latino de J. B. Greenough, no Perseus; tradução do Aprendiz",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Na Teogonia, Zeus se casa com Têmis, que lhe dá as Horas e as Moiras, a quem Zeus deu a maior honra: Cloto, Láquesis e Átropos, que dão aos homens o bem e o mal. Outra esposa, Eurínome, lhe dá as três Graças.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 901 a 911, na tradução inglesa de H. G. Evelyn-White (1914)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Na Edda de Snorri, Hár conta que, debaixo do freixo, junto ao poço, há um salão de onde saem três moças: Urd, Verdandi e Skuld. Elas marcam o tempo da vida dos homens, e se chamam nornas. Mas há muitas nornas, diz ele: as que vêm a cada criança que nasce, para marcar a vida dela, umas da raça dos deuses, outras dos elfos, outras dos anões. As boas dão vida boa; quem sofre má sorte é governado por nornas más.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Snorri Sturluson, Edda, A enganação de Gylfi, capítulo 15, na tradução inglesa de A. G. Brodeur (1916)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No Livro das Invasões da Irlanda, Ernmas é mãe de Ériu, Banba e Fódla, e tem outras três filhas: Badb, Macha e Morrígu, cujo nome era Anand. O editor do texto, R. A. S. Macalister, as chama de as famosas fúrias da guerra.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lebor Gabála Érenn (Livro das Invasões da Irlanda), seção 7, sobre os Tuatha Dé Danann, na tradução inglesa de R. A. S. Macalister (Irish Texts Society, 1941)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Muitos wiccanos e outros neopagãos cultuam a Deusa Tríplice: donzela, mãe e anciã. Cada uma é uma fase da vida da mulher e uma fase da Lua, a crescente, a cheia e a minguante; a anciã é a sabedoria, o repouso, a morte e os fins. A corrente diânica da Wicca adotou a deusa tríplice de Robert Graves.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e as falas de praticantes que ela cita não foram abertos.",
+   "de_quem": "wiccanos e neopagãos, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "De onde vem a deusa que é donzela, mãe e anciã? Uma estudiosa de 1903, um poeta de 1948 e quem estuda as fontes antigas contam de jeitos diferentes.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Os lados de Graves e dos críticos vêm da Wikipedia em inglês; A Deusa Branca e os livros de Ronald Hutton não foram abertos. Harrison foi lida no Internet Archive.",
+   "de_quem": "Jane Ellen Harrison (1903), Robert Graves (1948) e estudiosos citados pela Wikipedia em inglês, entre eles Ronald Hutton",
+   "lados": [
+    {
+     "texto": "Jane Harrison explica os trios de deusas da Grécia, como as Moiras, as Graças e as Horas, como uma dupla que ganhou uma terceira: a Mãe e a Moça, as duas idades da mulher. Em Delfos, lembra ela, se cultuavam duas Moiras, e não três. E o três era número sagrado nos ritos dos mortos, como na Hécate de três formas das encruzilhadas.",
+     "de_quem": "Jane Ellen Harrison, Prolegomena to the Study of Greek Religion (1903), capítulo 6",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Robert Graves, em A Deusa Branca (1948), fez dela uma deusa da Lua: na Lua nova ou na primavera, uma moça; na Lua cheia ou no verão, uma mulher; na Lua velha ou no inverno, uma velha. Chamou o trio de vários jeitos, entre eles donzela, mãe e anciã, e citou Hera, as Moiras, Hécate, Perséfone, Deméter e Diana.",
+     "de_quem": "Robert Graves, segundo a Wikipedia em inglês",
+     "fonte": "s5"
+    },
+    {
+     "texto": "O trio donzela, mãe e anciã não aparece em nenhuma fonte antiga sobre Hécate; Diana e Hécate quase sempre são descritas como moças, e as três formas costumam ter a mesma idade. O historiador Ronald Hutton não nega que houve trios de deusas no mundo antigo; diz que Harrison os usou para explicar como uma deusa podia ser virgem e mãe.",
+     "de_quem": "estudiosos citados pela Wikipedia em inglês, entre eles Ronald Hutton",
+     "fonte": "s5"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-deusa-triplice-c1",
+   "tipo": "pergunta",
+   "frente": "Quem fez da deusa tríplice uma deusa da Lua, moça, mulher e velha, e em que livro?",
+   "verso": "Robert Graves, em A Deusa Branca, de 1948."
+  },
+  {
+   "id": "v-deusa-triplice-c2",
+   "tipo": "pergunta",
+   "frente": "Como se chamam as três nornas que saem do salão junto ao freixo, na Edda de Snorri?",
+   "verso": "Urd, Verdandi e Skuld. Mas a Edda diz também que há muitas nornas, de deuses, de elfos e de anões."
+  },
+  {
+   "id": "v-deusa-triplice-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ib-triplice-moiras"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Jane Ellen Harrison, Prolegomena to the Study of Greek Religion (1903), no Internet Archive",
+    "url": "https://archive.org/details/prolegomenatostu00harruoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 6, As trindades de moças, é uma das raízes da deusa tríplice do século 20."
+  },
+  {
+   "site": {
+    "titulo": "Hesíodo, Teogonia, versos 901 em diante, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=901",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "As Moiras, as Horas e as Graças, os trios gregos na fonte antiga."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por quem cultua a Deusa Tríplice hoje nem por uma estudiosa da religião grega antiga."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Virgílio, Eneida, canto 4, versos 504 a 521, texto latino de J. B. Greenough, no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0055:book=4:card=504",
+   "autor": "Virgílio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Hesíodo, Teogonia, versos 901 a 911, tradução de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=901",
+   "autor": "Hesíodo",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Snorri Sturluson, The Prose Edda, tradução de Arthur Gilchrist Brodeur (Nova York, American-Scandinavian Foundation, 1916), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/proseedda00snor",
+   "autor": "Snorri Sturluson",
+   "ano": 1916,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Lebor Gabála Érenn: The Book of the Taking of Ireland, parte 4, edição e tradução de R. A. S. Macalister (Dublin, Irish Texts Society, volume 41, 1941), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/leborgablare04macauoft",
+   "ano": 1941,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Triple Goddess (Neopaganism)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Triple_Goddess_(Neopaganism)",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Jane Ellen Harrison, Prolegomena to the Study of Greek Religion (Cambridge, University Press, 1903), capítulo 6, páginas 286 a 288, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/prolegomenatostu00harruoft",
+   "autor": "Jane Ellen Harrison",
+   "ano": 1903,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g18ib. A imagem é a do hekataion do Met, fichada pelo lote g01-exemplo (i-v4-hecate-hekataion). A Deusa Branca, de Graves, só existe no Internet Archive como empréstimo (e numa cópia enviada por um usuário, que não foi usada); por isso o que ele escreveu vem da Wikipedia. O mesmo vale para Ronald Hutton, The Triumph of the Moon (1999)."
+}

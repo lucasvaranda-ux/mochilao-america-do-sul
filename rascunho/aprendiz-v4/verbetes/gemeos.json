@@ -1,0 +1,337 @@
+{
+ "v": 1,
+ "no": "gemeos",
+ "lote": "g18ia",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Twins",
+  "Gêmeos míticos",
+  "Dióscuros",
+  "Hunahpu e Xbalanque",
+  "Taiwo e Kehinde",
+  "Tamendonare e Aricute",
+  "Ibeji"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Por que tantos povos contam histórias de gêmeos? No Popol Vuh, dois irmãos vencem os senhores do mundo de baixo e viram o sol e a lua. Os gregos cantam Castor e Pólux; os tupinambás, dois gêmeos filhos de pais diferentes; os iorubás dão a cada gêmeo que nasce um nome trazido do céu.",
+      "E quase sempre os dois não são iguais. A pergunta é se é a mesma ideia, ou se a mesma coisa que espanta, dois nascidos de uma vez, ganha em cada povo um sentido próprio."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Quem são os gêmeos de cada povo, e os dois são iguais?",
+      "linhas": [
+       {
+        "povo": "Maias k'iche' (Popol Vuh)",
+        "no": "popol-vuh",
+        "afirma": "f1",
+        "parecido": "dois irmãos que agem juntos até o fim",
+        "diferente": "vencem a morte e viram o sol e a lua",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Gregos (Castor e Pólux)",
+        "no": "castor-e-polux-ifigenia",
+        "afirma": "f2",
+        "parecido": "um gêmeo filho de deus, o outro de homem",
+        "diferente": "dividem a imortalidade: um dia no céu, outro debaixo da terra",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Tupinambás",
+        "no": "tupinambas",
+        "afirma": "f3",
+        "parecido": "pais diferentes, como Castor e Pólux",
+        "diferente": "um gêmeo vira sarigüê; os irmãos rivais trazem o dilúvio",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Iorubás (Taiwo e Kehinde)",
+        "no": "ibeji",
+        "afirma": "f4",
+        "parecido": "a ordem do nascimento decide quem é quem",
+        "diferente": "o primeiro a nascer é o mais novo",
+        "contato": "provado",
+        "conexao": "c-v4-g18ia-gemeos-ibeji"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com quatro linhas. Maias k'iche', no Popol Vuh: Hunahpu e Xbalanque agem juntos e viram o sol e a lua. Gregos: Castor e Pólux, um filho de Zeus e outro de um mortal, dividem a imortalidade. Tupinambás: dois gêmeos de pais diferentes, um deles vira sarigüê, e os irmãos rivais Tamendonare e Aricute trazem o dilúvio. Iorubás: Taiwo e Kehinde, e o primeiro a nascer é o mais novo. Nas três primeiras linhas, só semelhança; na dos iorubás, contato provado, porque os gêmeos atravessaram o Atlântico."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Maias k'iche': Hunahpu e Xbalanque",
+     "texto": [
+      "A moça Xquic chega grávida dos gêmeos Hunahpu e Xbalanque. Já crescidos, os dois descem ao mundo de baixo e passam pelas provas dos senhores de lá. Sabendo que vão morrer, ficam de frente um para o outro, dão as mãos e se lançam juntos na fogueira; os ossos são moídos e jogados no rio.",
+      "Mas voltam, vencem todos os do mundo de baixo e sobem ao céu: um vira o sol, o outro a lua."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Gregos: Castor e Pólux",
+     "texto": [
+      "Pólux era filho de Zeus; Castor, do marido mortal da mãe deles. Quando Castor morreu numa luta, Pólux pediu para morrer junto. Zeus lhe deu a escolha: morar no Olimpo, sem velhice nem morte, ou dividir tudo com o irmão. Pólux escolheu o irmão sem pensar duas vezes.",
+      "Desde então os Dióscuros trocam de lugar: um dia junto de Zeus, outro debaixo da terra, em Terapne."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Tupinambás: os gêmeos de Maíra",
+     "texto": [
+      "Os tupinambás do Rio de Janeiro contaram a Thevet de dois gêmeos de pais diferentes: um, filho do grande herói Maíra-atá; o outro, de um homem comum, cuja única aventura fora do comum é virar sarigüê.",
+      "Contavam também dos irmãos rivais Tamendonare e Aricute, cuja briga fez a água cobrir o mundo; os dois se salvaram no alto das árvores. Os tupinambás diziam descender de Tamendonare, e os temiminós, de Aricute."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Iorubás: Taiwo e Kehinde",
+     "texto": [
+      "Entre os iorubás, os gêmeos já nascem com nome, que se diz trazido do céu. O primeiro é Taiwo, forma curta de To-aiye-wo, prove o mundo: foi mandado na frente para anunciar o irmão, e por isso é tido como o mais novo. O segundo é Kehinde, o que fica para trás.",
+      "O pastor iorubá Samuel Johnson comparou isso a Esaú e Jacó, na Bíblia, em que o primeiro a nascer acaba sendo o mais novo."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Par a par, entre os maias, os gregos, os tupinambás e os iorubás, sem contato provado nestas histórias. A coincidência mais curiosa é a dos gregos e dos tupinambás: nos dois casos, um gêmeo tem pai divino e o outro, pai mortal.",
+      "Contato provado, só um: os gêmeos iorubás atravessaram o Atlântico. No Brasil, Cosme e Damião, santos gêmeos que a Igreja da Europa mostra como médicos adultos, ganharam feições de criança e um terceiro irmão, Doum, ao se juntarem aos gêmeos sagrados africanos."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ia-gemeos-ibeji",
+      "c-v4-g11ee-dogon-gemeos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "A palavra gêmeos junta coisas que os povos não tratam do mesmo jeito. Entre os iorubás, os gêmeos são chamados espíritos poderosos, que trazem riqueza a quem os honra. Mas o culto deles nasceu de uma virada, perto da passagem para o século 19: antes, os gêmeos eram vistos como coisa ruim ou assustadora; depois, foram recebidos como reis e orixás.",
+      "Os estudiosos não sabem o que causou a mudança. O mesmo nascimento pode ser bênção ou ameaça, até dentro de um só povo."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No Popol Vuh, a moça Xquic chega grávida à casa da velha mãe de Hun-batz e Hun-choven; os filhos que vão nascer se chamam Hunahpu e Xbalanque. Já crescidos, os gêmeos descem ao mundo de baixo, que Ximénez traduz por inferno, e passam pelas provas dos senhores de lá. Sabendo da própria morte, ficam de frente um para o outro, estendem as mãos e se lançam juntos na fogueira; os ossos deles são moídos e jogados no rio. Depois de vencerem todos os do mundo de baixo, sobem ao céu: um é posto como sol e o outro como lua, e os quatrocentos rapazes que Sipacua matou viram as estrelas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Popol Vuh, livro dos k'iche' da Guatemala, na tradução de Francisco Ximénez, edição de Scherzer (1857)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Píndaro conta que os Dióscuros, os guardiões de Esparta, trocam de lugar: passam um dia junto do pai, Zeus, e o outro debaixo da terra, nas grutas de Terapne. Quando Castor foi morto numa luta, Pólux, em lágrimas, pediu para morrer com ele. Zeus respondeu: você é meu filho, mas Castor foi gerado depois, pelo herói marido da sua mãe, de semente mortal. E deu a escolha: morar no Olimpo, livre da morte e da velhice, ou dividir tudo com o irmão, metade do tempo debaixo da terra e metade nas casas de ouro do céu. Pólux não pensou duas vezes, e Castor voltou a abrir os olhos e a falar.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Píndaro, Nemeia 10, versos 49 a 90, na tradução inglesa de Diane Arnson Svarlien",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Thevet recolheu da boca dos tupinambás do Rio de Janeiro o mito de dois gêmeos de destinos muito ligados, mas de pais diferentes: um é filho de Maíra-atá, o grande herói civilizador; o outro, de um homem que não se distingue em nada dos mortais comuns, e cuja única aventura fora do comum é virar sarigüê. Os tupinambás contavam também dos irmãos rivais Tamendonare e Aricute: numa briga, Aricute jogou na choça do irmão o braço de um inimigo, e a aldeia subiu ao céu; Tamendonare bateu o pé no chão, a água jorrou e cobriu o mundo, e os dois se salvaram com as mulheres no alto das árvores e povoaram a terra de novo. Os tupinambás diziam descender de Tamendonare, e os temiminós, de Aricute.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os tupinambás do Rio de Janeiro, como Thevet os ouviu, no resumo de Alfred Métraux, A religião dos tupinambás (1928), capítulo 11",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Entre os iorubás, os gêmeos nascem com nome, que se diz trazido do céu, porque o nome conta como nasceram. O primeiro a nascer se chama Taiwo, forma curta de To-aiye-wo, prove o mundo: foi mandado na frente para anunciar a chegada do outro, e é tido como o mais novo dos dois. O segundo é Kehinde, o que fica para trás. Johnson compara isso às histórias de Esaú e Jacó e de Farés e Zara, na Bíblia, em que o primeiro gêmeo a nascer acabou sendo o mais novo.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a tradição iorubá, escrita pelo pastor iorubá Samuel Johnson, The History of the Yorubas (terminada em 1897), página 80",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Na iconografia do catolicismo oficial da Europa, os santos gêmeos Cosme e Damião aparecem como adultos, padroeiros da medicina. No Brasil, a mistura com as divindades africanas recriou a imagem deles: associados aos gêmeos sagrados das cosmologias negras, ganharam feições de criança e um terceiro irmão, a figura de Doum. Nos terreiros de Umbanda, as ibejadas, entidades crianças, e os seus doces fazem parte da mesma festa.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Os iorubás têm uma das taxas de nascimento de gêmeos mais altas do mundo. Na região que foi do império de Oió, os gêmeos são chamados espíritos poderosos, que trazem riqueza aos pais e azar a quem não os honra. O culto dos gêmeos resultou de uma virada radical nas atitudes perto da passagem para o século 19: de gêmeos vistos como coisa ruim ou assustadora a gêmeos recebidos como reis e orixás. Os estudiosos não sabem que fato causou essa mudança.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-gemeos-c1",
+   "tipo": "pergunta",
+   "frente": "No Popol Vuh, em que se transformam os gêmeos Hunahpu e Xbalanque no fim?",
+   "verso": "Sobem ao céu: um vira o sol e o outro a lua."
+  },
+  {
+   "id": "v-gemeos-c2",
+   "tipo": "pergunta",
+   "frente": "Entre os iorubás, por que Taiwo, o primeiro gêmeo a nascer, é tido como o mais novo?",
+   "verso": "Porque foi mandado na frente para provar o mundo e anunciar a chegada do irmão."
+  },
+  {
+   "id": "v-gemeos-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g11ee-dogon-gemeos"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Píndaro, Nemeia 10, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0162:book=N.:poem=10",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A escolha de Pólux contada por inteiro."
+  },
+  {
+   "site": {
+    "titulo": "Alfred Métraux, A religião dos tupinambás, no Internet Archive",
+    "url": "https://archive.org/details/fr3_20230926",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 11, sobre os gêmeos míticos dos tupinambás e dos outros povos tupi-guaranis."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "de-onde-veio-o-mundo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém de terreiro nem por gente dos povos k'iche' e tupinambá."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Francisco Ximénez, Las historias del origen de los indios de esta provincia de Guatemala, edição de Karl Scherzer (Viena, 1857), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lashistoriasdelo00xim",
+   "autor": "autores k'iche' anônimos; tradução de Francisco Ximénez",
+   "ano": 1857,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Píndaro, Nemeia 10, tradução de Diane Arnson Svarlien (1990), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0162:book=N.:poem=10",
+   "autor": "Píndaro",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Alfred Métraux, A religião dos tupinambás (1928), tradução de Estevão Pinto (São Paulo, 1950), capítulo 11, páginas 75 e 76, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/fr3_20230926",
+   "autor": "Alfred Métraux",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Samuel Johnson, The History of the Yorubas (Londres, 1921; terminada em 1897), página 80, no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/historyofyorubas00john",
+   "autor": "Samuel Johnson",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Sueli do Carmo Oliveira, Sobre santos, doces e crianças: devoções a Cosme e Damião no Rio de Janeiro, Revista de Antropologia, volume 67, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ra/a/Zh37YWSbF7VbqP5hr7gQ3pS/?lang=pt",
+   "autor": "Sueli do Carmo Oliveira",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Art Institute of Chicago, Twin Commemorative Figure (Ibeji) with Cowrie Shirt, atribuída a Akiodé, objeto 1982.1515, texto da ficha",
+   "tipo": "museu",
+   "url": "https://www.artic.edu/artworks/108752",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "A leitura de Lévi-Strauss em História de Lince (os gêmeos ameríndios que nunca são iguais) ficou de fora: os artigos que a discutem estão em hosts que recusam a conexão (revistas.usp.br, periodicos.usp.br, dialnet.unirioja.es). Ver o pedido em nos/g18ia.json."
+}

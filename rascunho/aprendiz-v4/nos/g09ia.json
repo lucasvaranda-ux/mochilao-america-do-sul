@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g09ia",
- "sobre": "Lote g09ia (G9, faixa I): oito verbetes curtos. Dois pontos que já existiam ganharam título novo e um ponto mantém o título de antes; ver os pedidos.",
+ "sobre": "Lote g09ia (G9, faixa I): oito verbetes curtos. Dois pontos que já existiam ganharam título novo e um ponto mantém o título de antes; ver os pedidos. Conferido em 24/12/2026 por um segundo agente, que reabriu as fontes.",
  "porta": [
   "livro-tibetano-mortos",
   "religiao-shang",
@@ -34,11 +34,21 @@
   },
   {
    "tipo": "host",
-   "texto": "Faltaram nesta pesquisa: www.metmuseum.org e images.metmuseum.org (não resolvem; a API collectionapi responde), inari.jp (o santuário de Fushimi Inari), depts.washington.edu (o túmulo de Fu Hao), archaeology.org e www.smithsonianmag.com (Sanxingdui), pmc.ncbi.nlm.nih.gov e www.nature.com (pedem verificação ou dão 503), iep.utm.edu/dogen (503 no dia) e os servidores de download do Internet Archive (dn*.archive.org, ia*.us.archive.org); os textos do Archive foram lidos pela página stream. A Wikipedia respondeu 429 várias vezes.",
+   "texto": "Faltaram nesta pesquisa: www.metmuseum.org e images.metmuseum.org (não resolvem; a API collectionapi responde), inari.jp (o santuário de Fushimi Inari), depts.washington.edu (o túmulo de Fu Hao), archaeology.org e www.smithsonianmag.com (Sanxingdui), pmc.ncbi.nlm.nih.gov e www.nature.com (pedem verificação ou dão 503), iep.utm.edu/dogen (503 no dia) e os servidores de download do Internet Archive (dn*.archive.org, ia*.us.archive.org); os textos do Archive foram lidos pela página stream. A Wikipedia respondeu 429 várias vezes. Na conferência também não abriram: treasuryoflives.org (a biografia de Karma Lingpa), eos.kokugakuin.ac.jp (a enciclopédia do xintoísmo da Universidade Kokugakuin) e jahis.law.nagoya-u.ac.jp (o texto da Diretiva do Xintoísmo, SCAPIN 448); com eles, i3, i6, x5 e x6 poderiam subir de grau.",
    "ids": [
     "inari",
     "religiao-shang",
     "budismo-mahayana-zen"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "texto": "Na conferência, a conexão c-v4-g09ia-sima-herodoto saiu, porque o G2 escreveu o mesmo par com o mesmo tipo (c-v4-g02ia-herodoto-sima-qian), e o cartão v-sima-qian-c3 passou a apontar para c-v4-g09ia-qin-sima. A ligação budismo-mahayana-zen com zen-no-brasil, que a pesquisa deixou de fora, já existe no lote g19ba.",
+   "ids": [
+    "sima-qian",
+    "herodoto",
+    "budismo-mahayana-zen",
+    "zen-no-brasil"
    ]
   }
  ],
@@ -46,7 +56,7 @@
   {
    "id": "taoismo",
    "titulo": "Taoismo: o caminho, os Mestres Celestiais e os imortais",
-   "quando_txt": "dos textos clássicos (entre os séculos 5 e 3 a.C.) aos Mestres Celestiais (desde 142, pela data da tradição); vivo hoje",
+   "quando_txt": "dos primeiros exemplares do Daodejing (já em circulação na segunda metade do século 4 a.C.) aos Mestres Celestiais (desde 142, pela data da tradição); vivo hoje",
    "resumo": "O caminho do dao, que não se pode nomear. Desde os Mestres Celestiais, no século 2, é também uma fé com sacerdotes, deuses, imortais e uma alquimia que busca o elixir dentro do corpo.",
    "perguntas": [
     "como-falar-do-indizivel",
@@ -72,7 +82,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "O começo em 400 a.C. é uma aproximação: a fonte põe os textos clássicos entre os séculos 5 e 3 a.C. O ano de 142 é a data da tradição para a revelação a Zhang Daoling. O pino, perto de Xi'an, ficou o do ponto de antes: o taoismo não tem um lugar só."
+   "ressalva": "O começo em 400 a.C. é uma aproximação: a fonte diz que exemplares do Daodejing já circulavam na segunda metade do século 4 a.C. e que o texto guarda tradições orais mais antigas. O ano de 142 é a data da tradição para a revelação a Zhang Daoling. O pino, perto de Xi'an, ficou o do ponto de antes: o taoismo não tem um lugar só."
   },
   {
    "id": "religiao-shang",
@@ -117,10 +127,10 @@
    "curto": "Bardo Thödol",
    "dominio": "letras",
    "tipo": "historia",
-   "inicio": 1350,
-   "fim": 1350,
-   "quando_txt": "revelado no século 14 por Karma Lingpa; a tradição o faz remontar a Padmasambhava, no século 8; traduzido para o inglês em 1927",
-   "lugar": "Tibete; o pino fica em Dakpo, no sudeste, onde a tradição põe o monte Gampodar",
+   "inicio": 1341,
+   "fim": 1341,
+   "quando_txt": "revelado por Karma Lingpa no século 14 (c. 1341, pelo que se conta); a tradição o faz remontar a Padmasambhava, no século 8; traduzido para o inglês em 1927",
+   "lugar": "Tibete; o pino fica no sudeste, onde Karma Lingpa teria nascido (lugar aproximado)",
    "regiao": "china",
    "lat": 29.1,
    "lon": 92.6,
@@ -140,10 +150,15 @@
      "titulo": "Ficha da edição de 1995 de The Psychedelic Experience, que cataloga o texto como de Karma Lingpa, século 14, no Internet Archive",
      "url": "https://archive.org/details/psychedelicexper00leary",
      "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Karma Lingpa",
+     "url": "https://en.wikipedia.org/wiki/Karma_Lingpa",
+     "visto_em": "2026-12-24"
     }
    ],
    "certeza": "media",
-   "ressalva": "O ano de 1350 marca o meio do século 14, quando viveu Karma Lingpa, que o catálogo da biblioteca põe no século 14; o ano exato da revelação não foi conferido. O pino é aproximado: o monte Gampodar não foi localizado com precisão."
+   "ressalva": "O ano de 1341 vem da Wikipedia em inglês, que dá 1326 a 1386 para Karma Lingpa e diz que ele achou os textos aos 15 anos; as fontes dela não foram abertas. Evans-Wentz (1927) diz que não conseguiu saber quando Karma Lingpa viveu e põe a terra dele no norte do Tibete; a Wikipedia diz que ele nasceu no sudeste. O pino é aproximado, e o monte Gampodar não foi localizado."
   },
   {
    "novo": true,
@@ -200,7 +215,7 @@
    "regiao": "africa-norte",
    "lat": 31.2,
    "lon": 29.92,
-   "resumo": "A vida de Alexandre, o Grande, contada como história de maravilhas: filho de um mago egípcio, ele conquista o mundo, vê árvores que falam e morre envenenado. Viajou do grego a dezenas de línguas.",
+   "resumo": "A vida de Alexandre, o Grande, como história de maravilhas: filho de um mago egípcio, ele conquista o mundo, vê árvores que falam e morre envenenado. Passou do grego ao latim, ao siríaco e ao persa.",
    "perguntas": [
     "o-que-acontece-quando-morro",
     "quem-sou-eu"
