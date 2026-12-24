@@ -20,12 +20,11 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Santa Sara Kali é venerada como santa pelos roma católicos. A tradição a põe na chegada das Marias ao sul da França, e todo mês de maio a imagem dela sai da cripta da igreja de Saintes-Maries-de-la-Mer e é levada até o mar."
+      "Santa Sara Kali é venerada como santa pelos roma católicos, os ciganos. A tradição de Provença a põe no pequeno grupo que trouxe pelo mar as Marias do Evangelho ao sul da França, e todo mês de maio a imagem dela sai da cripta da igreja de Saintes-Maries-de-la-Mer e é levada até o mar."
      ],
      "afirma": [
       "f1",
-      "f3",
-      "f4"
+      "f3"
      ]
     }
    ]
@@ -38,7 +37,7 @@
      "t": "texto",
      "id": "b2",
      "texto": [
-      "Há duas Saras. Na mais antiga, ela é a criada negra, indo-egípcia, de uma das Marias, em geral Maria Jacobé. Aparece pela primeira vez num livro de Vincent Philippon, a Légende des Saintes-Maries, de 1521, como uma mulher caridosa que ajudava os pobres pedindo esmolas.",
+      "Há duas Saras. Na mais antiga, ela é a criada negra de uma das Marias, em geral Maria Jacobé. Aparece pela primeira vez num livro de Vincent Philippon, a Légende des Saintes-Maries, de 1521, como uma mulher caridosa que ajudava os pobres pedindo esmolas.",
       "Na outra, contada por Franz de Ville em 1956, Sara é de família nobre e chefe do seu povo à beira do Ródano. Quando o manto de Maria Salomé vira jangada no mar, é Sara quem, rezando, ajuda as santas a chegar à terra."
      ],
      "afirma": [
@@ -51,11 +50,11 @@
      "titulo": "Kali, a negra?",
      "texto": [
       "De onde vem o nome Kali? O escritor romani Ronald Lee propôs em 2001 que o culto da deusa indiana Kali, ou Durga, passou para uma figura cristã. Ele e outros autores lembram que, no Durgasaptashati, Sara aparece como um dos nomes de Durga enquanto Kali. É uma leitura, sem documento que ligue as duas.",
-      "Para a Igreja Católica, Sara não é santa canonizada, embora os roma católicos a venerem."
+      "Para a Igreja Católica, Sara não é santa, embora os roma católicos a venerem."
      ],
      "afirma": [
       "f5",
-      "f4"
+      "f2"
      ]
     }
    ]
@@ -68,13 +67,13 @@
      "t": "texto",
      "id": "b4",
      "texto": [
-      "A lenda francesa conta que, depois da crucificação, as Marias saíram de Alexandria por mar, com José de Arimateia, e chegaram a uma espécie de fortaleza chamada Oppidum-Râ. O lugar passou a se chamar Nossa Senhora da Barca, depois Nossa Senhora do Mar e, desde 1838, Saintes-Maries-de-la-Mer, as Santas Marias do Mar.",
-      "Sara entra nessa história de dois jeitos: chega com as Marias, como criada, ou as recebe na praia, como gente do lugar."
+      "Por volta do ano 40, conta a tradição, a perseguição expulsou da Judeia um pequeno grupo de amigos de Jesus. Eles se entregaram ao mar, rumo ao ocidente, e chegaram à praia deserta da Camarga: Maria Jacobé e Maria Salomé, a serva delas, Sara, Lázaro, a irmã dele, Marta, Maximino e Maria Madalena.",
+      "Depois o grupo se dividiu. Maximino foi para Aix, Lázaro para Marselha, Marta para Tarascon, Madalena para a gruta da Sainte-Baume. As duas Marias e Sara ficaram sozinhas naquela praia, viveram ali pobres e ali morreram. Por isso o lugar se chama as Santas Marias, e Sara ficou na cripta como a padroeira dos boêmios, os ciganos."
      ],
      "afirma": [
-      "f1",
-      "f2"
-     ]
+      "f1"
+     ],
+     "titulo": "A chegada pelo mar"
     }
    ]
   },
@@ -87,13 +86,24 @@
      "id": "b5",
      "texto": [
       "Em maio, por cerca de uma semana, roma católicos e outros devotos enchem Saintes-Maries-de-la-Mer: são de 25 mil a 40 mil pessoas. O relicário que guardaria os ossos das santas desce do alto até o altar, a cripta se abre para que se honre a imagem de Sara, e em dias seguidos as imagens de Sara e das Marias são levadas da igreja até a praia e entram no mar. A festa de Sara é em 24 de maio.",
+      "O culto dela na cripta já aparece no poema Mirèio, de Frédéric Mistral, escrito em provençal: na capela debaixo da terra está Santa Sara, venerada pelos boêmios morenos.",
       "No Brasil, um decreto de 2006 criou o Dia Nacional do Cigano em 24 de maio, o mesmo dia."
      ],
      "afirma": [
       "f3",
+      "f2",
       "f4",
       "f6"
      ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Na capela debaixo da terra está Santa Sara, venerada pelos boêmios morenos.",
+     "obra": "Mirèio, canto 10",
+     "onde": "na versão francesa citada por Charles Lenthéric, Les villes mortes du golfe de Lyon (1879), páginas 429 e 430",
+     "autor": "Frédéric Mistral",
+     "tradutor": "tradução do Aprendiz a partir da versão francesa citada por Lenthéric",
+     "fonte": "s4"
     },
     {
      "t": "fios",
@@ -108,20 +118,20 @@
   {
    "id": "f1",
    "tipo": "tradicao",
-   "texto": "Segundo uma lenda francesa, depois da crucificação as Marias partiram de Alexandria por mar, com o tio José de Arimateia, e chegaram a uma espécie de fortaleza chamada Oppidum-Râ. O lugar ficou conhecido como Notre-Dame-de-Ratis, Nossa Senhora da Barca, depois Notre-Dame-de-la-Mer, e em 1838 passou a se chamar Saintes-Maries-de-la-Mer. A Sara dos roma seria a criada egípcia de pele escura das três Marias; em outra versão, uma mulher do lugar que as recebeu.",
-   "fonte": "s1",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; os textos da lenda (a Légende de Philippon, os relatos provençais) não foram abertos.",
-   "de_quem": "a lenda francesa das Santas Marias, segundo a Wikipedia em inglês",
+   "texto": "Poucos anos depois da morte de Jesus, por volta do ano 40, membros da família de Betânia, expulsos da Judeia pela perseguição, se entregaram ao mar rumo ao ocidente e vieram para a Provença. As duas mulheres que deram nome ao lugar são Maria Jacobé e Maria Salomé; a tradição lhes dá por companheira uma humilde serva chamada Sara, que ficou na Camarga como a padroeira lendária dos boêmios e recebe deles, na cripta da igreja de Nossa Senhora do Mar, um culto muito particular. Com elas estavam Maximino, Lázaro, Marta, a irmã dele, e Maria Madalena. Maximino foi para Aix, Lázaro para Marselha, Marta para Tarascon e Madalena para a Sainte-Baume; as duas Marias, com a serva Sara, ficaram sozinhas naquela praia, viveram ali pobres e ali morreram.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a tradição de Provença, contada por Charles Lenthéric, Les villes mortes du golfe de Lyon (1879), capítulo 12, páginas 412 a 414",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "f2",
    "tipo": "tradicao",
-   "texto": "Sara seria natural de Berenice Troglodítica e aparece como a criada negra indo-egípcia de uma das três Marias, em geral Maria Jacobé. A primeira aparição é no livro de Vincent Philippon, La Légende des Saintes-Maries (1521), em que é uma mulher caridosa que ajudava as pessoas recolhendo esmolas. Na versão de Franz de Ville (1956), é de nascimento nobre e chefe do seu povo à beira do Ródano; quando o manto de Maria Salomé vira jangada, Sara ajuda as santas a chegar à terra, rezando.",
+   "texto": "Sara seria natural de Berenice Troglodítica e aparece como a criada negra indo-egípcia de uma das três Marias, em geral Maria Jacobé. A primeira aparição é no livro de Vincent Philippon, La Légende des Saintes-Maries (1521), em que é uma mulher caridosa que ajudava as pessoas recolhendo esmolas. Na versão de Franz de Ville (1956), é de nascimento nobre e chefe do seu povo à beira do Ródano; quando o manto de Maria Salomé vira jangada, Sara ajuda as santas a chegar à terra, rezando. A festa dela é em 24 de maio. Embora venerada pelos roma católicos, ela não é considerada santa pela Igreja Católica.",
    "fonte": "s2",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; os livros de Philippon e de Franz de Ville não foram abertos.",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Philippon e de Franz de Ville não foram abertos, e nenhuma fonte da Igreja foi aberta.",
    "de_quem": "Vincent Philippon (1521) e Franz de Ville (1956), segundo a Wikipedia em inglês",
    "conferido_em": "2026-12-24"
   },
@@ -137,10 +147,10 @@
   {
    "id": "f4",
    "tipo": "fato",
-   "texto": "A festa de Sara é em 24 de maio, em Saintes-Maries-de-la-Mer, na Camarga. Embora venerada pelos roma católicos, ela não é considerada santa pela Igreja Católica.",
-   "fonte": "s2",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; nenhuma fonte da Igreja foi aberta.",
+   "texto": "No canto 10 de Mirèio, Frédéric Mistral escreve que, na igreja das Santas, na capela debaixo da terra está Santa Sara, venerada pelos boêmios morenos; Lenthéric cita os versos em francês.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
    "conferido_em": "2026-12-24"
   },
   {
@@ -186,8 +196,16 @@
  "ver_e_ler": [
   {
    "site": {
+    "titulo": "Charles Lenthéric, Les villes mortes du golfe de Lyon (1879), no Internet Archive",
+    "url": "https://archive.org/details/lesvillesmortesd00lent",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo sobre Arles e as Santas Marias conta a tradição da barca e cita os versos de Mistral sobre Santa Sara."
+  },
+  {
+   "site": {
     "titulo": "Decreto de 25 de maio de 2006, que institui o Dia Nacional do Cigano, no Planalto",
-    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/Dnn/Dnn10841.htm",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/dnn/dnn10841.htm",
     "visto_em": "2026-12-24"
    },
    "por_que": "O texto curto do decreto que pôs o dia dos ciganos no calendário brasileiro em 24 de maio."
@@ -220,9 +238,18 @@
    "id": "s3",
    "titulo": "Decreto de 25 de maio de 2006, que institui o Dia Nacional do Cigano, no Planalto",
    "tipo": "primaria",
-   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/Dnn/Dnn10841.htm",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/dnn/dnn10841.htm",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Charles Lenthéric, Les villes mortes du golfe de Lyon (Paris, Plon, 1879), capítulo 12, Arles et les Saintes-Maries, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lesvillesmortesd00lent",
+   "autor": "Charles Lenthéric",
+   "ano": 1879,
    "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Verbete curto do G10, lote g10if, 24/12/2026. fr.wikipedia.org não abriu na rede da sessão, e com ele faltaram a primeira procissão de Sara ao mar (atribuída aos anos 1930 e a Folco de Baroncelli) e a descoberta das relíquias no século 15. Nenhuma imagem: o Commons não respondeu à busca."
+ "sobre": "Verbete curto do G10, lote g10if, 24/12/2026. Conferência de 24/12/2026: a tradição da barca passou a vir de Lenthéric (1879), aberto no Internet Archive, com os versos de Mistral que ele cita; a lenda de Oppidum-Râ e os nomes antigos do lugar, que só a Wikipedia dava, saíram. fr.wikipedia.org não abriu na rede da sessão, e com ele faltaram a primeira procissão de Sara ao mar (atribuída aos anos 1930 e a Folco de Baroncelli) e a descoberta das relíquias no século 15. Nenhuma imagem: o Commons não respondeu à busca."
 }
