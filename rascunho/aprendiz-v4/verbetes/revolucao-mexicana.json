@@ -7,16 +7,9 @@
  "nomes": [
   "Revolución Mexicana",
   "Mexican Revolution",
-  "Emiliano Zapata",
-  "Pancho Villa",
-  "Francisco Villa",
-  "Francisco I. Madero",
+  "Revolução de 1910",
   "Plano de Ayala",
-  "Plan de Ayala",
-  "Plan de San Luis",
-  "Tierra y Libertad",
-  "Constituição de 1917",
-  "Porfiriato"
+  "Plan de Ayala"
  ],
  "secoes": [
   {
@@ -27,18 +20,30 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Em 1910, o México de Porfirio Díaz explodiu. Camponeses que tinham perdido as terras, mineiros e indígenas pegaram em armas; Madero, Zapata, Villa, Carranza e Obregón lutaram primeiro contra Díaz e depois uns contra os outros. Dez anos de guerra deixaram, pelas estimativas, entre 1,7 milhão e 2,7 milhões de mortos, e a Constituição de 1917, a primeira do mundo a pôr direitos sociais na lei."
+      "De 1910 a 1920, o México derrubou Porfirio Díaz e viveu dez anos de guerra, em que até os revolucionários se mataram entre si: Zapata foi morto a mando de Carranza, em 1919. Dela saíram a Constituição de 1917, com a reforma agrária e a proteção ao trabalho, e de cerca de 1 milhão a 2,7 milhões de mortos, conforme a estimativa."
      ],
      "afirma": [
       "x1",
-      "x3",
-      "x6"
+      "x2",
+      "x3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "A pergunta era a terra. Numa noite de quartel contada por John Reed, um soldado leu aos outros uma proclamação do governador de Durango que dividia entre os pobres as terras das grandes fazendas. A principal causa do descontentamento que fez o povo pegar em armas em 1910, dizia o decreto, era a falta absoluta de propriedade.",
+      "Um capitão de Pancho Villa resumiu assim ao jornalista John Reed: quando ganharmos, será um governo dos homens, e não dos ricos; estas terras eram dos ricos e agora são minhas e dos companheiros."
      ],
-     "margem": {
-      "fios": [
-       "c-v4-g17ic-mexicana-russa"
-      ]
-     }
+     "afirma": [
+      "x4"
+     ]
     }
    ]
   },
@@ -48,153 +53,39 @@
    "blocos": [
     {
      "t": "texto",
-     "id": "b2",
-     "titulo": "Começo: o tigre solto",
-     "texto": [
-      "Porfirio Díaz governou em nome da ordem e do progresso: trouxe fábricas, ferrovias e dinheiro de fora. Mas, em 1900, mais de nove décimos das terras comunais dos povoados já tinham sido vendidas, e milhões de camponeses trabalhavam para os grandes fazendeiros.",
-      "Francisco Madero chamou a revolta para 20 de novembro de 1910. Orozco e Villa tomaram Ciudad Juárez, na fronteira, e pelo tratado de 21 de maio de 1911 Díaz deixou o poder e foi para o exílio em Paris. Contam que disse: Madero soltou um tigre; vamos ver se consegue domá-lo."
-     ],
-     "afirma": [
-      "x1"
-     ]
-    },
-    {
-     "t": "texto",
      "id": "b3",
-     "titulo": "Meio: Ayala, Huerta e Celaya",
+     "titulo": "Começo: Madero, 1910",
      "texto": [
-      "Eleito, Madero não fez a reforma agrária. Em 28 de novembro de 1911, Emiliano Zapata e o professor Otilio Montaño lançaram, em Morelos, o Plano de Ayala: Madero tinha traído a revolução, e os povoados deviam receber de volta as terras, as matas e as águas, mais um terço das terras dos grandes donos.",
-      "Em fevereiro de 1913, o general Victoriano Huerta derrubou Madero, que foi assassinado. Carranza, Villa e Obregón se uniram contra Huerta e o expulsaram em julho de 1914. Logo brigaram entre si: em abril de 1915, em Celaya, Obregón derrotou Villa. Em março de 1916, homens de Villa atacaram a cidade de Columbus, nos Estados Unidos, que mandaram tropas atrás dele, sem conseguir pegá-lo."
+      "Em 20 de novembro de 1910, Francisco Madero chamou o país às armas contra Porfirio Díaz, no Plano de San Luis Potosí. Em maio de 1911, Díaz renunciou e foi para o exílio. Madero virou presidente, mas em novembro de 1911 Emiliano Zapata rompeu com ele no Plano de Ayala: queria as terras dos grandes donos repartidas entre os camponeses."
      ],
      "afirma": [
-      "x2",
-      "x3"
+      "x1",
+      "x2"
      ]
     },
     {
      "t": "texto",
      "id": "b4",
-     "titulo": "Fim: a Constituição e os mortos",
+     "titulo": "Meio: Huerta e a Constituição, 1913 a 1917",
      "texto": [
-      "Em fevereiro de 1917 saiu a Constituição, com o artigo 27, da terra e das riquezas do subsolo, o 123, do trabalho, e o 3, da escola leiga. Zapata foi morto por ordem de Carranza, em 10 de abril de 1919; Carranza foi morto em 1920, e Villa, em 1923. Em 1º de dezembro de 1920, Obregón assumiu a presidência, e a guerra acabou."
+      "Em fevereiro de 1913, Madero e o vice-presidente, Pino Suárez, foram assassinados por ordem de Victoriano Huerta, o novo presidente. A guerra continuou. Em 5 de fevereiro de 1917, a nova Constituição pôs no papel a reforma agrária, no artigo 27, e a proteção ao trabalho, no artigo 123."
      ],
      "afirma": [
-      "x3"
+      "x1",
+      "x2"
      ]
     },
     {
-     "t": "peca",
-     "peca": "linha-do-episodio",
-     "args": {
-      "de": 1910,
-      "ate": 1920,
-      "marcos": [
-       {
-        "ano": 1910,
-        "data": "20 de novembro",
-        "titulo": "Madero chama a revolta",
-        "afirma": "x1"
-       },
-       {
-        "ano": 1911,
-        "data": "21 de maio",
-        "titulo": "Tratado de Ciudad Juárez: Díaz vai para o exílio",
-        "afirma": "x1"
-       },
-       {
-        "ano": 1911,
-        "data": "28 de novembro",
-        "titulo": "Zapata lança o Plano de Ayala",
-        "afirma": "x2"
-       },
-       {
-        "ano": 1913,
-        "data": "fevereiro",
-        "titulo": "Huerta derruba Madero, que é assassinado",
-        "afirma": "x3"
-       },
-       {
-        "ano": 1914,
-        "data": "julho",
-        "titulo": "Huerta deixa o poder",
-        "afirma": "x3"
-       },
-       {
-        "ano": 1915,
-        "data": "abril",
-        "titulo": "Em Celaya, Obregón derrota Villa",
-        "afirma": "x3"
-       },
-       {
-        "ano": 1916,
-        "data": "março",
-        "titulo": "Villa ataca Columbus, nos Estados Unidos",
-        "afirma": "x3"
-       },
-       {
-        "ano": 1917,
-        "data": "fevereiro",
-        "titulo": "A nova Constituição",
-        "afirma": "x3"
-       },
-       {
-        "ano": 1919,
-        "data": "10 de abril",
-        "titulo": "Zapata é assassinado",
-        "afirma": "x3"
-       },
-       {
-        "ano": 1920,
-        "data": "1º de dezembro",
-        "titulo": "Obregón assume a presidência",
-        "afirma": "x3"
-       }
-      ],
-      "lados": [
-       {
-        "titulo": "Contam os de baixo: Zapata e os soldados de Villa",
-        "afirma": [
-         "x2",
-         "x4",
-         "x5"
-        ]
-       },
-       {
-        "titulo": "Conta a ordem de Porfirio Díaz",
-        "afirma": [
-         "x6"
-        ]
-       }
-      ]
-     },
-     "descricao": "Uma linha do tempo de 1910 a 1920: Madero chama a revolta (20 de novembro de 1910); o tratado de Ciudad Juárez manda Díaz para o exílio (21 de maio de 1911); Zapata lança o Plano de Ayala (28 de novembro de 1911); Huerta derruba Madero, que é assassinado (fevereiro de 1913); Huerta deixa o poder (julho de 1914); Obregón derrota Villa em Celaya (abril de 1915); Villa ataca Columbus, nos Estados Unidos (março de 1916); sai a nova Constituição (fevereiro de 1917); Zapata é assassinado (10 de abril de 1919); e Obregón assume a presidência (1º de dezembro de 1920). Embaixo, dois lados: o que contam Zapata e os soldados de Villa e o que conta a ordem de Porfirio Díaz."
-    }
-   ]
-  },
-  {
-   "id": "o-que-ficou",
-   "titulo": "O que ficou",
-   "blocos": [
-    {
      "t": "texto",
      "id": "b5",
+     "titulo": "Fim: as emboscadas, 1919 e 1920",
      "texto": [
-      "A Constituição de 1917 é tida como a primeira do mundo a escrever direitos sociais, antes da Constituição soviética de 1918 e da alemã de Weimar, de 1919. Depois da morte de Zapata, o grito do Plano de Ayala virou Tierra y Libertad, terra e liberdade. Em Chiapas, o Exército Zapatista de Libertação Nacional, que luta pela terra dos povos indígenas, tirou do plano muitas ideias e usa o mesmo grito."
+      "Em 10 de abril de 1919, Zapata foi atraído para uma emboscada e morto por agentes do presidente Carranza. Em 1920, foi a vez de Carranza morrer numa emboscada. A data mais usada para o fim é 1920, o ano da eleição, embora generais da revolução tenham governado até 1940."
      ],
      "afirma": [
-      "x3",
-      "x2"
-     ],
-     "margem": {
-      "fios": [
-       "c-v4-g14ba-revolucao-muralismo",
-       "c-v4-g18ea-guadalupe-bandeira"
-      ]
-     }
-    },
-    {
-     "t": "filme",
-     "filme": "f-v4-revolucao-mexicana-viva-zapata"
+      "x2",
+      "x3"
+     ]
     }
    ]
   },
@@ -205,40 +96,31 @@
     {
      "t": "texto",
      "id": "b6",
-     "titulo": "Os soldados de Villa, por John Reed",
+     "titulo": "Do lado de Villa",
      "texto": [
-      "O jornalista John Reed andou com os soldados de Villa e anotou o que diziam. Quando a revolução vencer, disse-lhe um capitão, o governo será dos homens, não dos ricos: estamos cavalgando sobre as terras dos homens, que eram dos ricos e agora são minhas e dos companheiros. Outro disse que lutava pela liberdade, e liberdade era poder fazer o que ele quisesse.",
-      "Villa contou a Reed o seu sonho: um México sem exército, porque não há ditador sem exército, com colônias de veteranos que trabalhariam três dias por semana e treinariam outros três. Ele queria morar numa delas, fazer selas e criar gado e milho."
+      "Os que lutavam falavam da terra. John Reed, que andou com as tropas de Villa em 1914, conta que, quando Madero se levantou, Villa ainda era um fora da lei, e que ele não entendia por que os ricos deviam receber enormes extensões de terra e os pobres não."
      ],
      "afirma": [
+      "x5",
       "x4"
      ]
     },
     {
      "t": "texto",
      "id": "b7",
-     "titulo": "Zapata e os títulos de Anenecuilco",
+     "titulo": "Depois: as contas e as datas",
      "texto": [
-      "Em Anenecuilco, a vila de Zapata, se falava espanhol e náuatle, e os chefes guardavam os títulos de terra do tempo da colônia, alguns em náuatle, para provar na Justiça que as terras eram do povo. Uma testemunha de Milpa Alta, Luz Jiménez, contou que Zapata falava náuatle."
+      "Quem conta depois não chega a um número. Uma estimativa fala em cerca de um milhão de mortos, a maioria não combatentes; outra, entre 1,7 milhão e 2,7 milhões. Nem o fim é certo: a data mais usada é 1920, mas generais da revolução governaram até 1940."
      ],
      "afirma": [
-      "x5"
-     ],
-     "margem": {
-      "fios": [
-       "c-v4-g17ic-mexicana-nauatle"
-      ]
-     }
+      "x3"
+     ]
     },
     {
-     "t": "texto",
-     "id": "b8",
-     "titulo": "A ordem de Díaz",
-     "texto": [
-      "Do outro lado estava a ordem de Díaz. Ele dizia que só ele sabia o que era melhor para o país, e o lema do governo era ordem e progresso. A riqueza e o poder estavam com poucas famílias de grandes fazendeiros, quase todas de origem europeia ou mestiça, e as empresas estrangeiras tinham muita influência."
-     ],
-     "afirma": [
-      "x6"
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g14ba-revolucao-muralismo",
+      "c-v4-g18ea-guadalupe-bandeira"
      ]
     }
    ]
@@ -248,78 +130,68 @@
   {
    "id": "x1",
    "tipo": "fato",
-   "texto": "Porfirio Díaz governou o México com o lema ordem e progresso, atraindo investimento estrangeiro, fábricas e ferrovias. Em 1900, mais de noventa por cento das terras comunais do país tinham sido vendidas, e estima-se que 9,5 milhões de camponeses foram forçados a servir aos grandes fazendeiros. A riqueza, o poder e a educação estavam com poucas famílias de grandes fazendeiros, quase todas de origem europeia ou mestiça, e empresas estrangeiras tinham muita influência. Contra ele vieram os levantes que responderam ao Plano de San Luis Potosí, de Francisco Madero: lavradores, mineiros e outros trabalhadores, com boa parte dos povos indígenas, enfrentaram as forças de Díaz; a revolução vai de 20 de novembro de 1910 a 1º de dezembro de 1920. Orozco e Villa tomaram Ciudad Juárez, e pelo tratado de Ciudad Juárez, de 21 de maio de 1911, Díaz renunciou e foi para o exílio em Paris; contam que ele disse que Madero tinha soltado um tigre, e que queria ver se Madero conseguiria controlá-lo.",
-   "fonte": "s3",
+   "texto": "A Revolução Mexicana é datada de 20 de novembro de 1910 a 1º de dezembro de 1920. Francisco Madero chamou uma revolta armada contra Porfirio Díaz no Plano de San Luis Potosí; Díaz renunciou em maio de 1911 e foi para o exílio. Em fevereiro de 1913, Madero e o vice-presidente Pino Suárez foram assassinados por ordem do novo presidente, Victoriano Huerta.",
+   "fonte": "s1",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; os livros que ela cita não foram abertos nesta pesquisa. A frase do tigre é dada como relato, não como palavra conferida.",
+   "ressalva": "Vem da Wikipedia em inglês; os livros que ela cita não foram abertos nesta pesquisa.",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "x2",
    "tipo": "fato",
-   "texto": "O Plano de Ayala foi escrito por Emiliano Zapata com a ajuda do professor Otilio Montaño e proclamado em 28 de novembro de 1911, em Ayala, Morelos, três semanas depois de Madero, que não fez a reforma agrária, assumir a presidência. Denuncia Madero por trair a revolução do Plano de San Luis Potosí e declara que um terço das propriedades monopolizadas será tomado e dado aos povoados e às pessoas sem terra; pede que os povoados recebam, por justiça, as terras, as matas e as águas. O grito do plano, Reforma, Liberdade, Justiça e Lei, virou depois da morte de Zapata Tierra y Libertad. O Exército Zapatista de Libertação Nacional, de Chiapas, cujos objetivos principais são a reforma agrária e a terra para os povos indígenas, tira dele muitas ideias e usa o mesmo grito.",
-   "fonte": "s4",
+   "texto": "Emiliano Zapata lançou o Plano de Ayala em novembro de 1911, rompendo com Madero e pedindo a expropriação de terras e a sua divisão entre os camponeses. A nova Constituição foi aprovada em 5 de fevereiro de 1917; o artigo 27 deu ao governo poder de expropriar a propriedade estrangeira dos recursos e abriu caminho à reforma agrária, e o artigo 123 é um código forte de proteção ao trabalho organizado. Zapata foi atraído para uma emboscada e morto em 10 de abril de 1919 por agentes do presidente Venustiano Carranza, que morreu também numa emboscada em 1920.",
+   "fonte": "s1",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; o texto do Plano de Ayala e os livros que ela cita não foram abertos nesta pesquisa.",
+   "ressalva": "Vem da Wikipedia em inglês; o texto do Plano de Ayala e o da Constituição de 1917 não foram abertos nesta pesquisa (es.wikisource está fora da rede da sessão).",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "x3",
-   "tipo": "fato",
-   "texto": "Em fevereiro de 1913, Victoriano Huerta derrubou Madero, que foi assassinado. Venustiano Carranza lançou o Plano de Guadalupe, e Villa e Obregón lutaram com ele; Huerta deixou o poder em julho de 1914. Em abril de 1915, na batalha de Celaya, Obregón derrotou Villa. Em março de 1916, forças de Villa atacaram Columbus, no Novo México, e os Estados Unidos mandaram o general Pershing ao México, sem conseguir capturá-lo. A Constituição de fevereiro de 1917 deu ao Estado o poder de expropriar e fazer a reforma agrária (artigo 27), protegeu o trabalho (artigo 123) e fez a escola leiga (artigo 3); é tida como a primeira do mundo a fixar direitos sociais, antes da Constituição soviética de 1918 e da de Weimar, de 1919. Zapata foi morto em 10 de abril de 1919, por ordem de Carranza; Carranza foi morto em 1920, e Villa, em 1923. As estimativas de mortos citadas vão de 1,7 milhão a 2,7 milhões de mexicanos, entre civis e militares.",
-   "fonte": "s3",
+   "tipo": "disputa",
+   "texto": "Quantos morreram e quando a revolução acabou? As contas e as datas não batem.",
+   "fonte": "s1",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês (verbetes Mexican Revolution, Plan of Ayala e Constitution of Mexico); os livros que ela cita não foram abertos nesta pesquisa. Os números de mortos variam muito entre os autores, e um deles é o cálculo de Rudolph Rummel.",
-   "de_quem": "",
+   "ressalva": "Vem da Wikipedia em inglês, que não diz, no trecho lido, quem fez cada estimativa; o estudo demográfico de Robert McCaa (2003) não foi aberto.",
+   "de_quem": "as estimativas citadas pela Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "O conflito levou à morte de cerca de um milhão de pessoas, a maioria não combatentes.",
+     "de_quem": "a abertura do verbete da Wikipedia em inglês",
+     "fonte": "s1"
+    },
+    {
+     "texto": "As mortes de mexicanos, civis e militares, estimam-se entre 1,7 milhão e 2,7 milhões.",
+     "de_quem": "o quadro-resumo do mesmo verbete, com fontes que ele não nomeia no trecho lido",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Quando a revolução acabou não está bem definido: o verbete usa 1920, o ano da eleição, e lembra que generais da revolução governaram de 1920 a 1940.",
+     "de_quem": "a Wikipedia em inglês",
+     "fonte": "s1"
+    }
+   ],
    "conferido_em": "2026-12-24"
   },
   {
    "id": "x4",
    "tipo": "fato",
-   "texto": "John Reed conta que um capitão villista lhe disse que, quando ganhassem a revolução, o governo seria dos homens e não dos ricos, e que cavalgavam sobre as terras dos homens, que eram dos ricos e agora eram dele e dos companheiros; que o soldado Isidro Amayo disse lutar pela Libertad, e que Libertad era quando ele podia fazer o que queria; e que Pancho Villa lhe contou o sonho de um México onde não haveria mais exército, porque os exércitos são o maior apoio da tirania e não há ditador sem exército: os veteranos viveriam em colônias militares, trabalhando três dias por semana e recebendo instrução militar nos outros três; ele mesmo queria viver numa delas, fazer selas e freios e criar gado e milho.",
-   "fonte": "s1",
+   "texto": "John Reed, jornalista americano que acompanhou as tropas de Pancho Villa, registra o capitão Fernando: quando ganharmos a revolução, será um governo dos homens, e não dos ricos; estamos cavalgando pelas terras dos homens, que eram dos ricos e agora são minhas e dos companheiros. Registra também uma proclamação do governador de Durango, lida a soldados, que dividia entre os pobres as terras das grandes fazendas, dizendo que a principal causa do descontentamento que fez o povo pegar em armas em 1910 era a falta absoluta de propriedade individual.",
+   "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "John Reed, Insurgent Mexico (Nova York, Appleton, 1914), reportagem feita entre os soldados de Pancho Villa",
+   "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "x5",
    "tipo": "fato",
-   "texto": "Por volta de 1900, Anenecuilco, em Morelos, a vila da família Zapata, era uma cidade mista, de mestiços que falavam espanhol e de indígenas que falavam náuatle, com uma longa história de protestos contra as fazendas que tomavam as terras da comunidade; os chefes guardavam os títulos de terra do tempo da colônia para provar as suas reclamações, alguns em náuatle, com traduções para o espanhol. Não se sabe ao certo se Zapata falava náuatle; o historiador Miguel León-Portilla cita proclamações zapatistas e testemunhas, como Luz Jiménez, de Milpa Alta, que contou que Zapata falava a língua fluentemente.",
-   "fonte": "s5",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; o relato de Luz Jiménez (na edição de Fernando Horcasitas, 1968) e os textos de León-Portilla não foram abertos nesta pesquisa.",
+   "texto": "Reed conta que, quando Madero entrou em campanha em 1910, Villa ainda era um fora da lei, e que depois se manteve leal a Madero, coisa rara. Escreve que Villa não entendia por que homens ricos deviam receber enormes extensões de terra e os pobres não, e que toda a complicada estrutura da civilização era nova para ele.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
    "de_quem": "",
-   "conferido_em": "2026-12-24"
-  },
-  {
-   "id": "x6",
-   "tipo": "disputa",
-   "texto": "A ordem de Porfirio Díaz e os camponeses que se levantaram contam o México de antes de 1910 de jeitos opostos.",
-   "fonte": "s3",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês e da reportagem de Reed; as falas de Díaz não foram abertas na fonte original nesta pesquisa.",
-   "de_quem": "o governo de Porfirio Díaz e os revolucionários, segundo a Wikipedia em inglês e John Reed",
-   "lados": [
-    {
-     "texto": "Díaz fraudava eleições alegando que só ele sabia o que era melhor para o país; ordem e progresso eram os lemas do seu governo, que promoveu a indústria e as obras abrindo o país ao capital estrangeiro.",
-     "de_quem": "o regime de Díaz, segundo a Wikipedia em inglês",
-     "fonte": "s3"
-    },
-    {
-     "texto": "Fazendeiros e camponeses se queixavam de opressão e de exploração; a polícia montada de Díaz tomava as terras dos camponeses, que tentavam em vão recuperá-las na Justiça e com petições.",
-     "de_quem": "os camponeses, segundo a Wikipedia em inglês",
-     "fonte": "s3"
-    },
-    {
-     "texto": "Quando ganharmos a Revolução, o governo será dos homens, e não dos ricos.",
-     "de_quem": "um capitão de Villa, a John Reed",
-     "fonte": "s1"
-    }
-   ],
    "conferido_em": "2026-12-24"
   }
  ],
@@ -327,19 +199,19 @@
   {
    "id": "v-revolucao-mexicana-c1",
    "tipo": "pergunta",
-   "frente": "O que o Plano de Ayala, de 1911, pedia para os povoados?",
-   "verso": "Que recebessem as terras, as matas e as águas, e um terço das terras dos grandes donos."
+   "frente": "O que Zapata pedia no Plano de Ayala, de novembro de 1911?",
+   "verso": "A expropriação de terras e a sua divisão entre os camponeses. Com o plano, rompeu com Madero."
   },
   {
    "id": "v-revolucao-mexicana-c2",
    "tipo": "pergunta",
-   "frente": "Que sonho Pancho Villa contou ao jornalista John Reed?",
-   "verso": "Um México sem exército, com colônias de veteranos que trabalhariam três dias e treinariam três. Ele queria fazer selas e criar gado e milho."
+   "frente": "Que dois artigos da Constituição mexicana de 1917 tratam da terra e do trabalho?",
+   "verso": "O artigo 27, da terra e dos recursos, e o artigo 123, do trabalho."
   },
   {
    "id": "v-revolucao-mexicana-c3",
    "tipo": "conexao",
-   "conexao": "c-v4-g17ic-mexicana-nauatle"
+   "conexao": "c-v4-g14ba-revolucao-muralismo"
   }
  ],
  "vozes": [],
@@ -350,51 +222,31 @@
     "url": "https://www.gutenberg.org/ebooks/48108",
     "visto_em": "2026-12-24"
    },
-   "por_que": "A revolução vista de dentro das tropas de Villa."
-  },
-  {
-   "filme": "f-v4-revolucao-mexicana-viva-zapata",
-   "por_que": "A vida de Zapata contada por Hollywood, com roteiro de John Steinbeck."
+   "por_que": "A revolução vista de perto, com as tropas de Villa, por um jornalista americano."
   }
  ],
  "perguntas": [
-  "como-viver-junto"
+  "como-viver-junto",
+  "por-que-existe-o-mal"
  ],
- "revisao_externa": {
-  "pendente": true,
-  "texto": "Ainda não lida por uma historiadora mexicana."
- },
+ "revisao_externa": null,
  "fontes": [
   {
    "id": "s1",
+   "titulo": "Wikipedia em inglês, verbete Mexican Revolution",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Mexican_Revolution",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
    "titulo": "John Reed, Insurgent Mexico (Nova York, D. Appleton, 1914), no Project Gutenberg",
    "tipo": "primaria",
    "url": "https://www.gutenberg.org/ebooks/48108",
    "autor": "John Reed",
    "ano": 1914,
    "visto_em": "2026-12-24"
-  },
-  {
-   "id": "s3",
-   "titulo": "Wikipedia em inglês, verbetes Mexican Revolution e Constitution of Mexico",
-   "tipo": "secundaria",
-   "url": "https://en.wikipedia.org/wiki/Mexican_Revolution",
-   "visto_em": "2026-12-24"
-  },
-  {
-   "id": "s4",
-   "titulo": "Wikipedia em inglês, verbete Plan of Ayala",
-   "tipo": "secundaria",
-   "url": "https://en.wikipedia.org/wiki/Plan_of_Ayala",
-   "visto_em": "2026-12-24"
-  },
-  {
-   "id": "s5",
-   "titulo": "Wikipedia em inglês, verbete Emiliano Zapata",
-   "tipo": "secundaria",
-   "url": "https://en.wikipedia.org/wiki/Emiliano_Zapata",
-   "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Verbete curto do G17, lote g17ic. A reportagem de John Reed foi lida no Project Gutenberg; o resto vem da Wikipedia em inglês (media). O texto do Plano de Ayala em espanhol e a entrevista de Díaz a James Creelman (1908) não foram abertos: a Wikipedia respondeu 429 a algumas páginas. Sem imagem: o Commons respondeu 429."
+ "sobre": "Verbete curto do G17, lote g17ic, 24/12/2026. A cronologia vem da Wikipedia em inglês (certeza media); o testemunho é o livro de John Reed (1914), lido no Project Gutenberg. Ficaram fora da rede da sessão o texto do Plano de Ayala (es.wikisource.org) e o estudo de Robert McCaa sobre o custo demográfico (users.pop.umn.edu). Sem imagem: as fotos de Zapata e Villa do Commons não baixaram (429)."
 }

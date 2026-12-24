@@ -1,0 +1,253 @@
+{
+ "v": 1,
+ "no": "expulsao-judeus-espanha",
+ "lote": "g16ic",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Decreto de Alhambra",
+  "Édito de Granada",
+  "Alhambra Decree",
+  "Edicto de Granada",
+  "Sefarditas",
+  "Sephardim",
+  "Isaac Abravanel",
+  "Batismos forçados de 1497",
+  "Os Estaus"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em 1492, os Reis Católicos mandam os judeus deixar a Espanha em quatro meses. Muitos vão para Portugal, onde, em 1497, o rei Manuel manda batizar à força, primeiro as crianças, depois quem esperava para partir."
+     ],
+     "afirma": [
+      "e1",
+      "e4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o édito da Alhambra",
+     "texto": [
+      "Do palácio da Alhambra, em Granada, sai o édito: os judeus têm quatro meses para sair. Podem levar os bens, mas não ouro, prata nem dinheiro. A razão escrita é que eles afastavam da fé os cristãos-novos.",
+      "Isaac Abravanel oferece aos reis uma fortuna para que o édito caia. Conta-se que Torquemada entrou com um crucifixo e disse que Judas vendeu Cristo por trinta moedas e os reis o venderiam por 300 mil ducados. A rainha mantém o édito."
+     ],
+     "afirma": [
+      "e1",
+      "e2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: a partida",
+     "texto": [
+      "Os judeus vendem o que têm por quase nada: uma casa por um asno, diz o cronista Bernáldez. Saem por terra e por mar, para Portugal, Navarra, a África, a Itália e a Turquia. Quantos? 35 mil famílias, conta Bernáldez; cerca de 300 mil pessoas, escreve Graetz."
+     ],
+     "afirma": [
+      "e3",
+      "e5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: Portugal, 1497",
+     "texto": [
+      "Em Portugal, o rei Manuel quer casar com a infanta da Espanha, e ela exige um reino sem judeus. Em dezembro de 1496, ele manda que se batizem ou saiam.",
+      "Mas não quer perder essa gente. Na Páscoa de 1497, manda tirar dos pais as crianças de até 14 anos para batizá-las. O bispo Fernando Coutinho, contra o batismo forçado, escreve que viu muitos arrastados à pia pelos cabelos. Os que esperavam em Lisboa para partir são presos e levados às igrejas."
+     ],
+     "afirma": [
+      "e4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Os que chegam à Turquia têm mais sorte. O sultão Bajazet II manda recebê-los bem e ameaça de morte quem os maltratar. O grão-rabino Moisés Capsali junta dinheiro para libertar os que chegam como escravos. E Bajazet, segundo Graetz, zomba do rei que empobreceu a Espanha e enriqueceu a Turquia."
+     ],
+     "afirma": [
+      "e5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ic-expulsao-bajazet",
+      "c-v4-g16ic-expulsao-zacuto",
+      "c-v4-g06ia-cabala-expulsao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "O cronista dos reis, o padre Andrés Bernáldez, viu a saída, mas põe a culpa nos próprios judeus: cegos, teimosos, enganados pelo Talmude e pelas esperanças vãs que os rabinos davam.",
+      "O historiador judeu Heinrich Graetz, quatro séculos depois, lê o mesmo édito ao contrário: se a única acusação era a fidelidade à própria fé, o édito é um elogio. E lembra que a partida caiu no 9 de Av, o dia das antigas tristezas."
+     ],
+     "afirma": [
+      "e3",
+      "e1"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "e1",
+   "tipo": "fato",
+   "texto": "Graetz conta que, do palácio da Alhambra, os Reis Católicos publicaram, em 31 de março de 1492, que dentro de quatro meses os judeus deviam deixar Castela, Aragão, a Sicília e a Sardenha, sob pena de morte. Podiam levar os bens, mas não ouro, prata nem dinheiro. O édito não os acusava de usura nem de crimes: dizia que os cristãos-novos voltavam à descrença judaica pelo convívio com os judeus. Nenhum cristão poderia abrigá-los depois do prazo. No fim de abril, arautos anunciaram que podiam ficar só até o fim de julho.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "e2",
+   "tipo": "fato",
+   "texto": "Graetz conta que Isaac Abravanel foi aos reis e ofereceu somas enormes em nome dos judeus para que o édito fosse retirado, com o apoio de nobres cristãos amigos. Conta, como coisa que se dizia, que o inquisidor Torquemada entrou com um crucifixo erguido e disse que Judas tinha vendido Cristo por trinta moedas e que os reis iam vendê-lo por 300 mil ducados. A rainha decidiu manter o édito.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "e3",
+   "tipo": "disputa",
+   "texto": "Quantos saíram, e por quê? O cronista dos reis e o historiador judeu contam de jeitos diferentes.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Andrés Bernáldez e Heinrich Graetz",
+   "lados": [
+    {
+     "texto": "Andrés Bernáldez, padre e cronista dos Reis Católicos, escreve que o édito desterrava 35 mil vassalos, contando as famílias, 30 mil e mais só em Castela; que pela fronteira de Zamora saíram para Portugal 30 mil almas, por Ciudad Rodrigo 35 mil, e que 8 mil casas da Andaluzia embarcaram em Cádis. Para ele, a culpa era da cegueira e da teimosia dos judeus, enganados pelo Talmude, e os rabinos lhes davam esperanças vãs. Conta também que vendiam uma casa por um asno e uma vinha por um pouco de pano.",
+     "de_quem": "Andrés Bernáldez, Historia de los Reyes Católicos, capítulos 110 a 113",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Heinrich Graetz escreve que cerca de 300 mil deixaram a terra que amavam: uns para Navarra, outros para a África, a Itália ou a Turquia, e a maioria para Portugal. A data da partida caiu no 9 de Av, dia de antigas tristezas do povo judeu, e alguns rabinos mandaram flautistas e tambores tocar à frente, para que ninguém fraquejasse. O édito, diz ele, é um testemunho a favor dos judeus da Espanha: a única coisa de que podia acusá-los era terem ficado fiéis à sua religião.",
+     "de_quem": "Heinrich Graetz, History of the Jews, volume 4, capítulo 11",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "e4",
+   "tipo": "fato",
+   "texto": "Graetz conta que muitos expulsos foram para Portugal. O rei Manuel queria casar com a infanta espanhola Isabel, que escreveu que não poria o pé em Portugal enquanto a terra não estivesse limpa dos judeus. O contrato foi assinado em 30 de novembro de 1496 e, em 24 de dezembro, mandou que judeus e mouros se batizassem ou deixassem o reino. Contrariado ao ver os judeus partirem com os seus bens, Manuel procurou um jeito de retê-los. O bispo do Algarve, Fernando Coutinho, disse que ninguém podia ser forçado ao batismo. Mesmo assim, no começo de abril de 1497, Manuel mandou em segredo tirar dos pais, no domingo de Páscoa, os filhos de até 14 anos, para batizá-los. Coutinho escreveu que viu muitos arrastados à pia pelos cabelos. Dos que esperaram em Lisboa para partir, cerca de 20 mil, diz-se, segundo Graetz, muitos foram presos nos Estaus e levados à força às igrejas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "e5",
+   "tipo": "fato",
+   "texto": "Graetz conta que os mais felizes foram os que chegaram à Turquia. O sultão Bajazet II mandou receber os judeus perseguidos com bondade nas províncias europeias do império e ameaçou de morte quem os maltratasse. O grão-rabino Moisés Capsali recolheu dinheiro para libertar os espanhóis que chegavam como mendigos ou escravos. E conta que Bajazet disse: chamam de sábio o rei Fernando, que empobreceu o próprio país e enriqueceu o nosso.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-expulsao-judeus-espanha-c1",
+   "tipo": "pergunta",
+   "frente": "Quanto tempo o édito de 1492 deu aos judeus para deixar a Espanha?",
+   "verso": "Quatro meses: até o fim de julho de 1492."
+  },
+  {
+   "id": "v-expulsao-judeus-espanha-c2",
+   "tipo": "pergunta",
+   "frente": "O que o rei Manuel mandou fazer na Páscoa de 1497?",
+   "verso": "Tirar dos pais, à força, os filhos de até 14 anos, para batizá-los."
+  },
+  {
+   "id": "v-expulsao-judeus-espanha-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ic-expulsao-bajazet"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Heinrich Graetz, History of the Jews, volume 4, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/43900",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os capítulos 11 e 12 contam a expulsão da Espanha e os batismos de Portugal."
+  },
+  {
+   "site": {
+    "titulo": "Andrés Bernáldez, Historia de los Reyes Católicos, tomo 1, no Internet Archive",
+    "url": "https://archive.org/details/historiadelosrey00bern",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O cronista que viu a saída, em espanhol do século 15, capítulos 110 a 113."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador dos judeus sefarditas nem por alguém de uma comunidade sefardita."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Heinrich Graetz, History of the Jews, volume 4 (Filadélfia, Jewish Publication Society of America, 1894), capítulos 11 e 12, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/43900",
+   "autor": "Heinrich Graetz",
+   "ano": 1894,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Andrés Bernáldez, Historia de los Reyes Católicos D. Fernando y Doña Isabel, tomo 1 (Sevilha, 1870), capítulos 110 a 113, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historiadelosrey00bern",
+   "autor": "Andrés Bernáldez",
+   "ano": 1870,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G16, lote g16ic. O édito tem duas datas nas fontes abertas: 31 de março de 1492 (Graetz) e 30 de março (nota de E. G. Bourne na edição de 1906 do diário de Colombo); o verbete segue Graetz e o nó registra as duas. O texto espanhol do édito, os estudos recentes sobre o número de expulsos e Damião de Góis não foram abertos. O verbete diaspora-judaica já traz uma disputa sobre a mesma expulsão; este foca o episódio inteiro, de Granada a Lisboa."
+}

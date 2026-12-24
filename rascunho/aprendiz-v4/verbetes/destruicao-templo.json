@@ -1,0 +1,270 @@
+{
+ "v": 1,
+ "no": "destruicao-templo",
+ "lote": "g16ic",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Primeira guerra judaico-romana",
+  "First Jewish Roman War",
+  "Masada",
+  "Metzada",
+  "Cerco de Jerusalém",
+  "Siege of Jerusalem",
+  "Flávio Josefo",
+  "Arco de Tito",
+  "Destruction of the Second Temple"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os judeus da Judeia se levantam contra Roma no tempo de Nero. Tito cerca Jerusalém, e o Templo queima; os tesouros dele desfilam em Roma. Na fortaleza de Massada, os últimos rebeldes preferem morrer a servir aos romanos."
+     ],
+     "afirma": [
+      "d2",
+      "d4",
+      "d5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: Cesareia",
+     "texto": [
+      "Josefo diz que a guerra começou em Cesareia, numa briga em torno de uma sinagoga ao lado do terreno de um grego. Para ele, o governador Floro piorava a vida dos judeus de propósito, para que se revoltassem."
+     ],
+     "afirma": [
+      "d2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: o cerco e o fogo",
+     "texto": [
+      "Jerusalém fica cercada. Muita gente tinha subido para a festa dos pães ázimos e não pôde sair. Para Josefo, morreram ali 1.100.000 pessoas; para Tácito, os sitiados chegavam a 600 mil.",
+      "Tito queria atacar o Templo de manhã, mas um soldado, sem ordem, jogou fogo por uma janela de ouro. O santuário queimou no mesmo dia do ano em que a Babilônia tinha queimado o primeiro Templo."
+     ],
+     "afirma": [
+      "d3",
+      "d4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g06ea-segundo-templo-destruicao-templo"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: Massada",
+     "texto": [
+      "Os últimos rebeldes, os sicários de Eleazar, resistem em Massada. Quando a muralha queima, Eleazar diz que tinham jurado não servir a ninguém senão a Deus. Os homens matam as famílias e depois uns aos outros: 960 mortos, contando mulheres e crianças, segundo Josefo.",
+      "Duas mulheres e cinco crianças, escondidas debaixo da terra, sobrevivem. São elas que contam aos romanos o que aconteceu."
+     ],
+     "afirma": [
+      "d5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-segundo-templo-arco-tito"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Em Roma, o triunfo exibe a mesa de ouro, o candelabro de sete lâmpadas e, por último, a Lei dos judeus. Vespasiano guarda os vasos num templo novo, dedicado à Paz. "
+     ],
+     "afirma": [
+      "d4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ic-templo-jamnia",
+      "c-v4-g16ic-templo-roma-paz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Quem conta a guerra quase inteira é Josefo, um sacerdote judeu que lutou contra Roma, foi preso e anunciou a Vespasiano que ele seria imperador. Ele diz escrever contra quem bajulava os romanos ou odiava os judeus.",
+      "Do lado romano, Tácito chama os judeus de afundados na superstição e lê os sinais do céu como anúncio da vitória de Vespasiano e Tito. Até os números mudam: 1.100.000 mortos, segundo Josefo; 600 mil sitiados, segundo Tácito."
+     ],
+     "afirma": [
+      "d1",
+      "d6",
+      "d3"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "d1",
+   "tipo": "fato",
+   "texto": "Josefo se apresenta no prefácio: José, filho de Matias, hebreu de nascimento e sacerdote, que no começo lutou contra os romanos e depois foi forçado a assistir ao que veio. Diz que escreve porque outros contaram a guerra por ouvir dizer, por bajulação aos romanos ou por ódio aos judeus. Conta também que, preso, disse a Vespasiano que ele seria César e imperador, ele e o filho.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "d2",
+   "tipo": "fato",
+   "texto": "Josefo conta que a guerra começou no décimo segundo ano do reinado de Nero, no mês de Artemísio, quando os gregos de Cesareia ganharam de Nero o governo da cidade. A ocasião foi uma briga em torno da sinagoga dos judeus de Cesareia, ao lado do terreno de um grego. Ele acusa o governador Floro de aumentar o sofrimento dos judeus a cada dia, para empurrá-los à revolta.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Josefo data pelo reinado de Nero; a conversão do décimo segundo ano de Nero para o ano 66 é a dos manuais e não foi vista numa fonte aberta aqui.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "d3",
+   "tipo": "disputa",
+   "texto": "Quantos estavam em Jerusalém e quantos morreram? As duas fontes antigas dão números diferentes.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Josefo e Tácito",
+   "lados": [
+    {
+     "texto": "Josefo diz que morreram durante o cerco 1.100.000 pessoas, a maior parte gente de fora da cidade, que tinha subido para a festa dos pães ázimos e ficou presa pelo exército; e que, na guerra toda, os cativos foram 97 mil.",
+     "de_quem": "Josefo, A guerra dos judeus, livro 6, capítulo 9",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Tácito diz que, segundo se conta, os sitiados, homens e mulheres de todas as idades, chegavam a 600 mil.",
+     "de_quem": "Tácito, Histórias, livro 5, capítulo 13",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "d4",
+   "tipo": "fato",
+   "texto": "Josefo conta que Tito queria atacar o Templo na manhã seguinte, mas que um soldado, sem esperar ordem, pegou um tição e pôs fogo numa janela de ouro, e o santuário queimou no décimo dia do mês de Lous, o mesmo em que o rei da Babilônia tinha queimado o primeiro. No triunfo em Roma desfilaram a mesa de ouro, o candelabro de ouro de sete lâmpadas e, por último, a Lei dos judeus. Vespasiano construiu um templo à Paz e guardou nele os vasos de ouro do Templo; a Lei e os véus de púrpura ficaram no palácio.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "d5",
+   "tipo": "fato",
+   "texto": "Josefo conta o fim de Massada, onde estavam os sicários de Eleazar. Quando a muralha queimou, Eleazar falou aos seus: tinham decidido havia muito não servir aos romanos nem a ninguém senão a Deus. Os homens mataram as famílias e depois uns aos outros. Morreram 960 pessoas, contando mulheres e crianças. Uma mulher idosa e uma parenta de Eleazar, com cinco crianças, se esconderam nas galerias debaixo da terra e, de manhã, contaram aos romanos o que tinha sido feito. Era o dia quinze do mês de Xântico.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "d6",
+   "tipo": "fato",
+   "texto": "Tácito, senador romano, escreve que os judeus estavam tão afundados na superstição que não aceitavam afastar o mal com sacrifícios ou votos. Conta os sinais vistos em Jerusalém: exércitos no céu, o Templo iluminado por um fogo súbito, as portas do santuário que se abriram e uma voz sobre-humana chamando os deuses para fora. A profecia de que o Oriente venceria, diz ele, falava na verdade de Vespasiano e Tito.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-destruicao-templo-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo Josefo, quantas pessoas morreram em Massada, e quem sobreviveu?",
+   "verso": "960, contando mulheres e crianças. Sobreviveram duas mulheres e cinco crianças, escondidas debaixo da terra."
+  },
+  {
+   "id": "v-destruicao-templo-c2",
+   "tipo": "pergunta",
+   "frente": "O que desfilou por último entre os despojos do Templo, no triunfo de Roma?",
+   "verso": "A Lei dos judeus, depois da mesa de ouro e do candelabro de sete lâmpadas."
+  },
+  {
+   "id": "v-destruicao-templo-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ic-templo-jamnia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Flávio Josefo, A guerra dos judeus, tradução de William Whiston, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2850",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O cerco de Jerusalém está no livro 6; Massada, no fim do livro 7."
+  },
+  {
+   "site": {
+    "titulo": "Tácito, Histórias, tradução de W. Hamilton Fyfe, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/16927",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O começo do livro 5 mostra como um senador romano via os judeus e o cerco."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador do judaísmo antigo nem por alguém de uma comunidade judaica."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Flávio Josefo, A guerra dos judeus, prefácio e livros 2, 3, 6 e 7, tradução inglesa de William Whiston, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2850",
+   "autor": "Flávio Josefo",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Tácito, Histórias, livro 5, capítulos 12 e 13, tradução inglesa de W. Hamilton Fyfe, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/16927",
+   "autor": "Tácito",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G16, lote g16ic. O fogo no Templo também está na conexão c-v4-g06ea-segundo-templo-destruicao-templo, que este verbete cita. A imagem do Arco de Tito é do lote g06ea. O uso moderno de Massada como símbolo e a memória rabínica do 9 de Av ficaram de fora: as fontes abertas (Sefaria, UNESCO) não responderam daqui."
+}

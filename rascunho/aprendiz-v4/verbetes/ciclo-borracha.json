@@ -5,17 +5,13 @@
  "molde": "episodio",
  "tamanho": "curto",
  "nomes": [
-  "febre da borracha",
-  "Amazon rubber boom",
-  "fiebre del caucho",
-  "seringueiros",
-  "seringal",
-  "Teatro Amazonas",
-  "Putumayo",
-  "Peruvian Amazon Company",
-  "Julio César Arana",
-  "Roger Casement",
-  "Tratado de Petrópolis"
+  "Ciclo da Borracha",
+  "Rubber boom",
+  "Fiebre del caucho",
+  "Atrocidades do Putumayo",
+  "Putumayo genocide",
+  "Casa Arana",
+  "Peruvian Amazon Company"
  ],
  "secoes": [
   {
@@ -26,19 +22,31 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "De perto de 1879 a 1912, o mundo industrial quis borracha, e a borracha estava nas árvores da Amazônia. Manaus e Belém se encheram de luxo, até com teatro de ópera. Nos seringais, os seringueiros trabalhavam presos a dívidas, e no rio Putumayo milhares de indígenas foram escravizados e mortos. O ciclo acabou quando as plantações britânicas da Ásia passaram a produzir mais barato."
+      "Entre o fim do século 19 e 1912, o mundo quis borracha, e a maior parte vinha da Amazônia. Belém e Manaus enriqueceram, enquanto nos seringais do Putumayo, entre a Colômbia e o Peru, indígenas endividados e escravizados morriam aos milhares, segundo o relatório de Roger Casement."
      ],
      "afirma": [
       "k1",
-      "k2",
-      "k3",
-      "k5"
+      "k4",
+      "k6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "No fim do século 19, a borracha virou o segundo produto que o Brasil mais vendia ao exterior. Em 1892, a Amazônia brasileira dava quase 62% da borracha do mundo.",
+      "O dinheiro ficava nas cidades. Entre 1860 e 1910, estima-se, a renda por pessoa da região cresceu 800%, muito concentrada, e a receita do governo do Pará passou de 2,5 milhões para 59,5 milhões de francos. Nos seringais, o trabalhador da base, admitia o próprio governo do Pará em 1886, era uma espécie de escravizado do dono."
      ],
-     "margem": {
-      "fios": [
-       "c-v4-g11if-congo-borracha"
-      ]
-     }
+     "afirma": [
+      "k1",
+      "k3"
+     ]
     }
    ]
   },
@@ -48,124 +56,10 @@
    "blocos": [
     {
      "t": "texto",
-     "id": "b2",
-     "titulo": "Começo: a vulcanização e o Acre",
-     "texto": [
-      "Em 1839, Charles Goodyear descobriu a vulcanização: a borracha misturada com enxofre, no calor, deixava de grudar no calor e de quebrar no frio. A indústria passou a querer cada vez mais. A Amazônia, que exportava 2.100 toneladas em 1855, chegou a 10 mil toneladas em 1879. Seringueiros entraram floresta adentro, até a Bolívia, e a disputa pelo Acre só acabou com o Tratado de Petrópolis, de 17 de novembro de 1903: o Brasil ficou com o Acre e pagou à Bolívia 2 milhões de libras esterlinas, terras em Mato Grosso e uma ferrovia até o rio Madeira."
-     ],
-     "afirma": [
-      "k1"
-     ],
-     "margem": {
-      "fios": [
-       "c-v4-g17ic-borracha-industrial"
-      ]
-     }
-    },
-    {
-     "t": "texto",
      "id": "b3",
-     "titulo": "Meio: o homem que trabalha para escravizar-se",
+     "titulo": "Começo: as sementes de Wickham",
      "texto": [
-      "Em 1909, Euclides da Cunha contou a conta do seringueiro. No dia em que sai do Ceará, ele já deve a passagem até o Pará e o dinheiro que recebeu para se preparar. Depois deve o barco até o barracão do patrão e as ferramentas: a bacia, mil tigelinhas, a machadinha, um rifle Winchester com duzentas balas. Antes de cortar a primeira árvore, já deve mais de dois contos de réis. É o patrão quem dá o preço das coisas e escreve as contas.",
-      "Por isso, escreveu Euclides, o seringueiro realiza uma tremenda anomalia: é o homem que trabalha para escravizar-se."
-     ],
-     "afirma": [
-      "k3"
-     ]
-    },
-    {
-     "t": "texto",
-     "id": "b4",
-     "titulo": "Fim: as sementes que foram embora",
-     "texto": [
-      "Em 1876, o inglês Henry Wickham levou do Brasil 70 mil sementes de seringueira. Delas nasceram as plantações britânicas da Malásia, do Sri Lanka e da África, que produziam mais e mais barato. O preço da borracha da Amazônia despencou. Em 30 de abril de 1912, quando a ferrovia Madeira-Mamoré ficou pronta, ela já chegava tarde demais."
-     ],
-     "afirma": [
-      "k1"
-     ]
-    },
-    {
-     "t": "peca",
-     "peca": "linha-do-episodio",
-     "args": {
-      "de": 1839,
-      "ate": 1912,
-      "marcos": [
-       {
-        "ano": 1839,
-        "titulo": "Goodyear descobre a vulcanização",
-        "afirma": "k1"
-       },
-       {
-        "ano": 1876,
-        "titulo": "Henry Wickham leva 70 mil sementes para fora",
-        "afirma": "k1"
-       },
-       {
-        "ano": 1879,
-        "titulo": "A Amazônia exporta 10 mil toneladas",
-        "afirma": "k1"
-       },
-       {
-        "ano": 1896,
-        "data": "31 de dezembro",
-        "titulo": "Inauguração do Teatro Amazonas, em Manaus",
-        "afirma": "k2"
-       },
-       {
-        "ano": 1903,
-        "data": "17 de novembro",
-        "titulo": "Tratado de Petrópolis: o Acre fica com o Brasil",
-        "afirma": "k1"
-       },
-       {
-        "ano": 1909,
-        "titulo": "A legação do Peru nega os crimes do Putumayo",
-        "afirma": "k6"
-       },
-       {
-        "ano": 1909,
-        "titulo": "Euclides: o homem que trabalha para escravizar-se",
-        "afirma": "k3"
-       },
-       {
-        "ano": 1912,
-        "data": "30 de abril",
-        "titulo": "A ferrovia Madeira-Mamoré fica pronta, tarde",
-        "afirma": "k1"
-       }
-      ],
-      "lados": [
-       {
-        "titulo": "Contam a companhia e o governo do Peru",
-        "afirma": [
-         "k6"
-        ]
-       },
-       {
-        "titulo": "Contam Casement e os que denunciaram",
-        "afirma": [
-         "k4",
-         "k6"
-        ]
-       }
-      ]
-     },
-     "descricao": "Uma linha do tempo de 1839 a 1912: a vulcanização de Goodyear (1839); as 70 mil sementes levadas por Henry Wickham (1876); as 10 mil toneladas exportadas pela Amazônia (1879); a inauguração do Teatro Amazonas, em Manaus (31 de dezembro de 1896); o Tratado de Petrópolis, que deu o Acre ao Brasil (17 de novembro de 1903); a negação dos crimes do Putumayo pela legação do Peru em Londres (1909); o texto de Euclides da Cunha sobre o seringueiro (1909); e a ferrovia Madeira-Mamoré, pronta tarde demais (30 de abril de 1912). Embaixo, dois lados: o que contam a companhia e o governo do Peru e o que contam Casement e os que denunciaram."
-    }
-   ]
-  },
-  {
-   "id": "o-que-ficou",
-   "titulo": "O que ficou",
-   "blocos": [
-    {
-     "t": "texto",
-     "id": "b5",
-     "titulo": "O teatro de ópera na floresta",
-     "texto": [
-      "Em Manaus ficou o Teatro Amazonas, começado em 1884 e inaugurado em 31 de dezembro de 1896, com telhas da Alsácia, aço de Glasgow, mármore de Carrara e móveis da França; a cúpula tem 36 mil peças de cerâmica nas cores da bandeira. A primeira ópera, La Gioconda, de Ponchielli, subiu ao palco em 7 de janeiro de 1897."
+      "Em 1876, o inglês Henry Wickham levou alguns milhares de sementes de seringueira da Amazônia para o jardim botânico de Kew, na Inglaterra. Delas nasceram as plantações das colônias inglesas e holandesas no Sudeste Asiático."
      ],
      "afirma": [
       "k2"
@@ -173,14 +67,16 @@
     },
     {
      "t": "texto",
-     "id": "b6",
-     "titulo": "O Putumayo",
+     "id": "b4",
+     "titulo": "Meio: o Putumayo e o relatório de Casement",
      "texto": [
-      "No rio Putumayo, na fronteira entre o Peru e a Colômbia, a Peruvian Amazon Company, do barão da borracha Julio César Arana, escravizou os povos uitoto, bora e andoque. Quem não trazia a cota de borracha era açoitado, mutilado ou morto. As estimativas vão de 30 mil mortos, no relatório do cônsul britânico Roger Casement para os anos de 1900 a 1911, a mais de 40 mil, segundo outros cálculos. Em 23 de abril de 2024, o governo da Colômbia pediu perdão formal aos povos da Amazônia pela escravidão dos tempos da borracha."
+      "No rio Putumayo, a Peruvian Amazon Company e os agentes de Arana tiravam borracha com o trabalho de indígenas endividados e escravizados. Em julho de 1910, o cônsul britânico Roger Casement, que já tinha investigado as atrocidades do Congo, foi mandado ao Putumayo.",
+      "O relatório dele mostrou que, de 1900 a 1911, as 4 mil toneladas de borracha do Putumayo custaram 30 mil vidas, segundo o editor do livro de Hardenburg, que o resume."
      ],
      "afirma": [
       "k4",
-      "k5"
+      "k5",
+      "k6"
      ],
      "margem": {
       "fios": [
@@ -189,8 +85,15 @@
      }
     },
     {
-     "t": "filme",
-     "filme": "f-v4-ciclo-borracha-serpente"
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: a queda, de 1908 a 1912",
+     "texto": [
+      "Em 1908, o preço da borracha caiu 40% em poucos meses; entre 1910 e 1911, caiu quase pela metade. De 1910 a 1912, a parte da Amazônia na borracha do mundo caiu de 44% para 35%. A partir dos anos 1910, a borracha plantada na Ásia passou a da Amazônia, que em 1919 já era só 8,5% da oferta do mundo."
+     ],
+     "afirma": [
+      "k2"
+     ]
     }
    ]
   },
@@ -200,21 +103,31 @@
    "blocos": [
     {
      "t": "texto",
-     "id": "b7",
+     "id": "b6",
+     "titulo": "Os de cima",
      "texto": [
-      "Quando a revista londrina Truth publicou as denúncias de Walter Hardenburg, a primeira resposta foi negar. A companhia negou, o governo do Peru negou, e a legação peruana em Londres escreveu, em setembro de 1909, que negava categoricamente que aqueles atos, punidos pelas leis do país, pudessem ter acontecido sem que o governo soubesse, num rio com autoridades e uma guarnição militar.",
-      "Do outro lado ficaram Hardenburg, a Sociedade Antiescravidão de Londres e o relatório de Casement, que concluiu que as 4 mil toneladas de borracha tiradas do Putumayo de 1900 a 1911 custaram 30 mil vidas."
+      "No auge, os próprios governantes discutiam. Para o naturalista Ferreira Penna, a borracha era uma indústria maldita para o interior, que roubava os braços da agricultura. Para o governador Lauro Sodré, era a verdadeira árvore de ouro da Amazônia.",
+      "Quando a denúncia do Putumayo saiu na imprensa de Londres, a companhia, o governo do Peru e a legação peruana negaram tudo. O secretário da companhia escreveu que os diretores não tinham razão para crer nas atrocidades."
      ],
      "afirma": [
-      "k6",
-      "k4"
+      "k3",
+      "k5"
      ]
     },
     {
-     "t": "fios",
-     "conexoes": [
-      "c-v4-g17ic-borracha-regencia"
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Os de baixo",
+     "texto": [
+      "Os descendentes contam de outro lugar. Em 2014, o Centro Nacional de Memoria Histórica, da Colômbia, publicou um livro de memória dirigido aos povos indígenas do Putumayo, cujos avós e mais velhos trabalharam endividados e escravizados nos seringais. Nele, Aquileo Tovar, filho de mãe murui, conta que o pai foi empregado da Casa Arana, ganhando a miséria de cinquenta soles por mês."
+     ],
+     "afirma": [
+      "k6"
      ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-u20-abraco-serpente"
     }
    ]
   }
@@ -223,73 +136,78 @@
   {
    "id": "k1",
    "tipo": "fato",
-   "texto": "O ciclo da borracha da Amazônia vai de 1879 a 1912. Em 1839, Charles Goodyear descobriu a vulcanização, que misturava a borracha com enxofre em alta temperatura e a tornava resistente ao calor e ao frio, e a demanda da indústria cresceu. A Amazônia exportou mais de 2.100 toneladas de borracha em 1855 e 10 mil em 1879; Manaus e Belém se urbanizaram. A busca de seringueiras levou trabalhadores brasileiros ao território da Bolívia e à questão do Acre, resolvida pelo Tratado de Petrópolis, de 17 de novembro de 1903: o Brasil ficou com o Acre em troca de terras em Mato Grosso, 2 milhões de libras esterlinas e uma ferrovia até o rio Madeira. Em 30 de abril de 1912, a Madeira-Mamoré ficou pronta, tarde demais: o preço da borracha tinha despencado, porque o governo britânico plantara seringueiras na Malásia, no Sri Lanka e na África tropical, com as sementes que Henry Wickham levou do Brasil em 1876.",
-   "fonte": "s3",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; os livros que ela cita não foram abertos nesta pesquisa. Sobre as sementes, a Wikipedia diz 70 mil num trecho citado; o número não foi visto em outra fonte.",
+   "texto": "Andrada conta que a borracha se tornou o segundo produto da pauta de exportação do Brasil no fim do século 19 e que, em 1892, a borracha da Amazônia brasileira respondia por quase 62% de toda a oferta do mundo. Durante a Belle Époque, de 1870 a 1914, Belém e Manaus prosperaram: estima-se que a renda por pessoa na região, muito concentrada, cresceu 800% entre 1860 e 1910, e a receita do governo do Pará passou de 2,5 milhões para 59,5 milhões de francos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "k2",
    "tipo": "fato",
-   "texto": "A construção do Teatro Amazonas, em Manaus, começou em 1884, com o arquiteto italiano Celestial Sacardim, e o teatro foi inaugurado em 31 de dezembro de 1896; a primeira apresentação, em 7 de janeiro de 1897, foi a ópera La Gioconda, de Amilcare Ponchielli. As telhas vieram da Alsácia, as paredes de aço de Glasgow, o mármore de Carrara, na Itália, e os móveis da França; a cúpula é coberta por 36 mil peças de cerâmica pintadas nas cores da bandeira do Brasil.",
-   "fonte": "s4",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; o livro de João Mendonça de Souza que ela cita não foi aberto nesta pesquisa.",
+   "texto": "Andrada conta que, em 1876, Henry Wickham levou alguns milhares de sementes de seringueira brasileira para o jardim botânico de Kew, na Inglaterra, origem das plantações nas colônias inglesas e holandesas do Sudeste Asiático. Em 1908, o preço internacional da borracha caiu 40% em poucos meses; entre 1910 e 1911, o preço máximo da borracha fina caiu quase pela metade, e a parte da Amazônia na oferta do mundo caiu de 44% para 35% entre 1910 e 1912. A partir dos anos 1910, a produção da Ásia passou a do Brasil, e a parte da Amazônia na oferta do mundo caiu de quase 62%, em 1892, para 8,5%, em 1919.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "k3",
-   "tipo": "fato",
-   "texto": "Euclides da Cunha escreve que nos seringais o espera a mais criminosa organização do trabalho já inventada pelo egoísmo, e que o seringueiro, o freguês preso à terra e não o patrão, realiza uma tremenda anomalia: é o homem que trabalha para escravizar-se. No dia em que parte do Ceará, ele começa a dever: a passagem até o Pará (35 mil réis) e o dinheiro para se preparar (150 mil réis); depois, o transporte até o barracão (150 mil réis) e cerca de 800 mil réis de utensílios, entre eles uma bacia, mil tigelinhas, uma machadinha, um terçado, um rifle Winchester e duzentas balas; e os víveres de três meses, cerca de 750 mil réis. Antes de dar o primeiro talho, já deve 2:090$000. O patrão dá o preço das mercadorias e escreve as contas, e o seringueiro raramente deixa de ser devedor.",
+   "tipo": "disputa",
+   "texto": "No próprio auge, os governantes da Amazônia discutiam se a borracha era bênção ou maldição.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "Euclides da Cunha, À margem da história (1909), primeira parte, Terra sem história (Amazônia), na edição da Lello Brasileira (1967)",
+   "de_quem": "Domingos Soares Ferreira Penna, Lauro Sodré e uma publicação oficial do Pará de 1886, segundo Andrada",
+   "lados": [
+    {
+     "texto": "Para o naturalista Domingos Soares Ferreira Penna, secretário do governo do Pará, a borracha enriquecia Belém, mas era uma indústria maldita para o interior e para todos os que dela se ocupavam: roubava quase todos os braços e quase toda a força da agricultura.",
+     "de_quem": "Domingos Soares Ferreira Penna, segundo Andrada",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para Lauro Sodré, governador do Pará depois de 1891, com a renda do estado vinda quase toda dos impostos de exportação, a seringueira continuava a ser a verdadeira árvore de ouro da Amazônia.",
+     "de_quem": "Lauro Sodré, segundo Andrada",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Uma publicação oficial do Pará, de 1886, achava racional que o maior número possível de homens trabalhasse na borracha, mas reconhecia que o trabalhador da base era uma espécie de escravizado do dono da fábrica em que trabalhava, e vivia miseravelmente.",
+     "de_quem": "publicação oficial do governo do Pará (1886), segundo Andrada",
+     "fonte": "s1"
+    }
+   ],
    "conferido_em": "2026-12-24"
   },
   {
    "id": "k4",
    "tipo": "fato",
-   "texto": "Na introdução ao livro de Hardenburg, Enock escreve que o relatório de Sir Roger Casement mostra que, nos doze anos de 1900 a 1911, as 4 mil toneladas de borracha do Putumayo custaram 30 mil vidas; que as denúncias foram publicadas em Londres pela revista Truth; e que a Sociedade Antiescravidão e a coragem do editor da Truth impediram que os ultrajes contra os indígenas uitoto do Putumayo ficassem escondidos.",
+   "texto": "Na introdução ao livro de Hardenburg, C. Reginald Enock escreve que, segundo o relatório de Sir Roger Casement, nos doze anos de 1900 a 1911 a produção de 4 mil toneladas de borracha do Putumayo custou 30 mil vidas, e que uma estimativa mais antiga já dizia que cada tonelada de borracha do vale do Amazonas custava duas vidas humanas. Conta que em julho de 1910 o cônsul britânico Roger Casement, conhecido pela investigação das atrocidades do Congo, foi mandado ao Putumayo, porque súditos britânicos de Barbados tinham sido empregados como capatazes por Arana e pela companhia.",
    "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "C. Reginald Enock, introdução e notas a W. E. Hardenburg, The Putumayo, the Devil's Paradise (Londres, Fisher Unwin, 1912)",
+   "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "k5",
    "tipo": "fato",
-   "texto": "No rio Putumayo, então fronteira entre a Colômbia e o Peru, colombianos e peruanos escravizaram e exploraram a população indígena; entre os andoques, os boras e os uitotos, mais de 40 mil pessoas foram mortas, segundo as estimativas citadas. Os piores responsáveis foram o barão da borracha Julio César Arana e os empregados da Peruvian Amazon Company, que impunham uma cota; quem não a cumpria podia ser açoitado, mutilado ou executado. Em 23 de abril de 2024, o governo da Colômbia pediu perdão formal aos povos indígenas da Amazônia pela escravidão e pela brutalidade dos tempos da borracha, que na Amazônia colombiana mataram cerca de 60 mil indígenas.",
-   "fonte": "s3",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês; o relatório de Casement (1912), os estudos sobre o Putumayo e o pedido de perdão do governo colombiano não foram abertos nesta pesquisa. Os números de mortos variam entre os autores.",
+   "texto": "Enock conta que a primeira resposta à denúncia das atrocidades do Putumayo, publicada na imprensa de Londres, foi negar. A Peruvian Amazon Company negou, o governo do Peru negou, e a legação peruana em Londres escreveu em 1909 que negava categoricamente que tais atos pudessem ter acontecido sem o conhecimento do governo. O secretário da companhia escreveu, no mesmo ano, que os diretores não tinham razão para crer que as atrocidades tivessem acontecido.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "k6",
-   "tipo": "disputa",
-   "texto": "A companhia, o governo do Peru e os que denunciaram contam o Putumayo de jeitos opostos.",
-   "fonte": "s2",
+   "tipo": "fato",
+   "texto": "O Centro Nacional de Memoria Histórica da Colômbia publicou em 2014 Putumayo: la vorágine de las caucherías, feito de documentos escritos por indígenas e mestiços, caucheiros, missionários, militares e funcionários, e dirigido aos povos indígenas do Putumayo, cujos taitas, avós e mais velhos, como mão de obra endividada e escravizada, sofreram os abusos do primeiro auge da borracha. O livro traz o relato de Aquileo Tovar, filho de mãe murui do rio Caraparaná e de pai branco, que conta que o pai foi um empregado da Casa Arana, ganhando a miséria de cinquenta soles por mês.",
+   "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "a legação do Peru em Londres (1909) e Enock, Hardenburg e Casement (1912)",
-   "lados": [
-    {
-     "texto": "Esta legação nega categoricamente que os atos descritos, severamente punidos pelas nossas leis, possam ter acontecido sem o conhecimento do governo no rio Putumayo, onde o Peru tem autoridades nomeadas pelo governo supremo e mantém uma forte guarnição militar.",
-     "de_quem": "a legação do Peru em Londres, carta publicada pela revista Truth em setembro de 1909, citada por Enock",
-     "fonte": "s2"
-    },
-    {
-     "texto": "A primeira resposta à publicação das atrocidades foi negar: a companhia negou, o governo peruano negou, e o cônsul do Peru em Londres negou com ainda mais força; mas o relatório de Casement mostrou que a borracha do Putumayo de 1900 a 1911 custou 30 mil vidas.",
-     "de_quem": "C. Reginald Enock, introdução e notas a W. E. Hardenburg, The Putumayo, the Devil's Paradise (Londres, Fisher Unwin, 1912)",
-     "fonte": "s2"
-    }
-   ],
+   "de_quem": "",
    "conferido_em": "2026-12-24"
   }
  ],
@@ -297,14 +215,14 @@
   {
    "id": "v-ciclo-borracha-c1",
    "tipo": "pergunta",
-   "frente": "Por que Euclides da Cunha disse que o seringueiro é o homem que trabalha para escravizar-se?",
-   "verso": "Porque ele começava a dever no dia em que saía do Ceará: a passagem, as ferramentas e a comida viravam dívida com o patrão, que dava os preços e escrevia as contas."
+   "frente": "Que parte da borracha do mundo vinha da Amazônia brasileira em 1892, e quanto em 1919?",
+   "verso": "Quase 62% em 1892; só 8,5% em 1919, depois que a borracha plantada na Ásia passou a da Amazônia."
   },
   {
    "id": "v-ciclo-borracha-c2",
    "tipo": "pergunta",
-   "frente": "O que derrubou a borracha da Amazônia por volta de 1912?",
-   "verso": "As plantações britânicas na Ásia, nascidas das sementes que Henry Wickham levou do Brasil em 1876, que produziam mais barato."
+   "frente": "Segundo o resumo do relatório de Casement, quanto custaram em vidas as 4 mil toneladas de borracha do Putumayo, de 1900 a 1911?",
+   "verso": "Cerca de 30 mil vidas."
   },
   {
    "id": "v-ciclo-borracha-c3",
@@ -315,67 +233,62 @@
  "vozes": [],
  "ver_e_ler": [
   {
+   "filme": "f-u20-abraco-serpente",
+   "por_que": "A Amazônia dos seringais vista do lado de um xamã."
+  },
+  {
    "site": {
     "titulo": "W. E. Hardenburg, The Putumayo, the Devil's Paradise (1912), em inglês, no Project Gutenberg",
     "url": "https://www.gutenberg.org/ebooks/45204",
     "visto_em": "2026-12-24"
    },
-   "por_que": "A denúncia de 1909, com o resumo do relatório de Casement."
+   "por_que": "A denúncia que levou à investigação de Casement, com a introdução de Enock."
   },
   {
    "site": {
-    "titulo": "Euclides da Cunha, À margem da história (1909), no Internet Archive",
-    "url": "https://archive.org/details/EuclidesDaCunha.AMargemDaHistoriaEditoraLelloBrasileiraS.a1967",
+    "titulo": "Putumayo: la vorágine de las caucherías. Memoria y testimonio (Centro Nacional de Memoria Histórica, 2014), no Internet Archive",
+    "url": "https://archive.org/details/aa.-vv.-putumayo-la-voragine-de-las-caucherias.-memoria-y-testimonio.-primera-parte-2014",
     "visto_em": "2026-12-24"
    },
-   "por_que": "A primeira parte conta a Amazônia e a conta do seringueiro."
-  },
-  {
-   "filme": "f-v4-ciclo-borracha-serpente",
-   "por_que": "Um xamã e dois cientistas sobem o rio nos tempos da borracha."
+   "por_que": "A memória dos povos do Putumayo, com o relato de Aquileo Tovar."
   }
  ],
  "perguntas": [
-  "como-viver-junto",
-  "por-que-existe-o-mal"
+  "por-que-existe-o-mal",
+  "como-viver-junto"
  ],
  "revisao_externa": {
   "pendente": true,
-  "texto": "Ainda não lida por alguém dos povos uitoto, bora ou andoque, nem por uma historiadora da Amazônia."
+  "texto": "Ainda não lida por alguém dos povos uitoto, bora ou murui do Putumayo."
  },
  "fontes": [
   {
    "id": "s1",
-   "titulo": "Euclides da Cunha, À margem da história (1909), na edição da Lello Brasileira (Rio de Janeiro, 1967), primeira parte, no Internet Archive",
-   "tipo": "primaria",
-   "url": "https://archive.org/details/EuclidesDaCunha.AMargemDaHistoriaEditoraLelloBrasileiraS.a1967",
-   "autor": "Euclides da Cunha",
-   "ano": 1909,
+   "titulo": "Alexandre Flavio Silva Andrada, \"Indústria maldita\" ou \"árvore de ouro\"? Uma análise do debate econômico nos tempos do ciclo da borracha na Amazônia brasileira, 1850-1914, Almanack 39, 2025, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/alm/a/nmzHMF7QxHmwkDdYCx9cDgF/?format=html&lang=pt",
+   "autor": "Alexandre Flavio Silva Andrada",
+   "ano": 2025,
    "visto_em": "2026-12-24"
   },
   {
    "id": "s2",
-   "titulo": "W. E. Hardenburg, The Putumayo, the Devil's Paradise, editado com introdução de C. Reginald Enock (Londres, T. Fisher Unwin, 1912), no Project Gutenberg",
+   "titulo": "W. E. Hardenburg, The Putumayo, the Devil's Paradise, com introdução de C. Reginald Enock (Londres, T. Fisher Unwin, 1912), capítulo 1, no Project Gutenberg",
    "tipo": "primaria",
    "url": "https://www.gutenberg.org/ebooks/45204",
-   "autor": "W. E. Hardenburg",
+   "autor": "W. E. Hardenburg e C. Reginald Enock",
    "ano": 1912,
    "visto_em": "2026-12-24"
   },
   {
    "id": "s3",
-   "titulo": "Wikipedia em inglês, verbete Amazon rubber cycle",
+   "titulo": "Centro Nacional de Memoria Histórica (Colômbia), Putumayo: la vorágine de las caucherías. Memoria y testimonio, primera parte (Bogotá, 2014), no Internet Archive",
    "tipo": "secundaria",
-   "url": "https://en.wikipedia.org/wiki/Amazon_rubber_cycle",
-   "visto_em": "2026-12-24"
-  },
-  {
-   "id": "s4",
-   "titulo": "Wikipedia em inglês, verbete Teatro Amazonas",
-   "tipo": "secundaria",
-   "url": "https://en.wikipedia.org/wiki/Teatro_Amazonas",
+   "url": "https://archive.org/details/aa.-vv.-putumayo-la-voragine-de-las-caucherias.-memoria-y-testimonio.-primera-parte-2014",
+   "autor": "Centro Nacional de Memoria Histórica",
+   "ano": 2014,
    "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Verbete curto do G17, lote g17ic. O Congo de Leopoldo II tem verbete próprio (congo-leopoldo-ii, G11), ligado pela conexão do G11 sobre Casement; aqui ele entra só pela ligação. Euclides foi lido no Internet Archive e Hardenburg no Project Gutenberg. Enock, na introdução, usa expressões preconceituosas sobre os latino-americanos; o verbete cita só os fatos e a carta da legação. Nenhuma imagem dos indígenas presos ou açoitados foi usada (o livro de Hardenburg tem fotos assim). Sem imagem: o Commons respondeu 429."
+ "sobre": "Verbete curto do G17, lote g17ic, 24/12/2026. O Congo de Leopoldo II tem ponto próprio (congo-leopoldo-ii, do G11), ligado por c-v4-g11if-congo-borracha. A introdução de Enock ao livro de Hardenburg tem juízos preconceituosos sobre os latino-americanos; deles não se usou nada. O relatório de Casement (Blue Book de 1912) não foi aberto: o número de vidas vem do resumo de Enock. Ficaram de fora o Teatro Amazonas e a migração nordestina, sem fonte aberta nesta rodada."
 }
