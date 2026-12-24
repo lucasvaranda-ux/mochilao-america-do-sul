@@ -1039,9 +1039,12 @@ if (faz('verbetes')) await seguro('verbetes', async () => {
       n2++;
       const r = await buscaTopo(A.p, nome, 1440);
       if (!r.slice(0, 8).some(x => x.t === n.titulo)) ruins.push(n.id + ' por "' + nome + '"');
-      const w = normaliza(nome).split(' ')[0];
+      // duas letras trocadas na palavra mais longa do nome, e o nome inteiro na busca (como alguém digitaria "Grande Dliúvio")
+      const pals = normaliza(nome).split(' ');
+      const k = pals.reduce((m, x, i) => x.length > pals[m].length ? i : m, 0);
+      const w = pals[k];
       if (w.length >= 5) {
-        const errado = w.slice(0, 2) + w[3] + w[2] + w.slice(4);   // duas letras trocadas
+        const errado = pals.map((x, i) => i === k ? w.slice(0, 2) + w[3] + w[2] + w.slice(4) : x).join(' ');
         const r2 = await buscaTopo(A.p, errado, 1440);
         if (!r2.slice(0, 8).some(x => x.t === n.titulo)) ruins.push(n.id + ' por "' + errado + '"');
       }
