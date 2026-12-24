@@ -28,7 +28,8 @@
      "afirma": [
       "f2",
       "f3",
-      "f4"
+      "f4",
+      "f5"
      ]
     }
    ]
@@ -55,14 +56,18 @@
      "id": "b3",
      "titulo": "Meio: Micenas e os presentes de Creta",
      "texto": [
-      "No continente, os gregos de Micenas tomaram de Creta a escrita, por volta de 1600 a.C., e fizeram a deles, o Linear B. Depois de 1450 a.C., Cnossos virou um centro de governo dos micênicos. Micenas era uma cidadela com palácio, celeiros, santuários e muralhas enormes; a Porta dos Leões foi construída tarde, quando a muralha cresceu.",
-      "No Egito, num túmulo de Tebas pintado no tempo de Tutmés III, estrangeiros trazem presentes, e o Museu Metropolitano chama a cena de Cretenses trazendo presentes."
+      "No continente, os gregos de Micenas tomaram de Creta a escrita, por volta de 1600 a.C., e fizeram a deles, o Linear B. Depois de 1450 a.C., Cnossos virou um centro de governo dos micênicos. Micenas era uma cidadela com palácio, celeiros, santuários e muralhas enormes; a grande Porta dos Leões veio tarde, quando a muralha cresceu."
      ],
      "afirma": [
       "f4",
       "f2",
-      "f3",
-      "f5"
+      "f3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g02ib-creta-egito"
      ]
     },
     {
@@ -70,12 +75,12 @@
      "id": "b4",
      "titulo": "Fim: o fogo",
      "texto": [
-      "Por volta de 1350 a.C., um grande incêndio destruiu o palácio de Cnossos. No continente, uma primeira onda de destruições veio por volta de 1250 a.C., e Micenas caiu de vez por volta de 1190 a.C. Em Pilos, o palácio foi destruído pouco depois de construído, e o fogo cozeu as tabuinhas de barro, que assim chegaram até nós. Depois veio a Idade das Trevas grega, séculos sem escrita."
+      "Por volta de 1350 a.C., um grande incêndio destruiu o palácio de Cnossos. No continente, uma primeira onda de destruições veio por volta de 1250 a.C., e Micenas caiu de vez por volta de 1190 a.C. Em Pilos, o palácio foi destruído pouco depois de construído, e o fogo cozeu as tabuinhas de barro, que assim chegaram até nós. Depois veio a Idade das Trevas grega, um tempo sem registros escritos."
      ],
      "afirma": [
       "f2",
-      "f3",
-      "f4"
+      "f4",
+      "f5"
      ]
     },
     {
@@ -98,12 +103,6 @@
         "afirma": "f4"
        },
        {
-        "ano": -1479,
-        "data": "c. 1479 a 1425 a.C.",
-        "titulo": "Cretenses pintados num túmulo de Tebas, no Egito",
-        "afirma": "f5"
-       },
-       {
         "ano": -1450,
         "data": "c. 1450 a.C.",
         "titulo": "Cnossos vira centro micênico",
@@ -114,6 +113,12 @@
         "data": "c. 1350 a.C.",
         "titulo": "O incêndio do palácio de Cnossos",
         "afirma": "f2"
+       },
+       {
+        "ano": -1300,
+        "data": "c. 1300 a.C.",
+        "titulo": "O palácio de Pilos",
+        "afirma": "f5"
        },
        {
         "ano": -1250,
@@ -135,7 +140,7 @@
        }
       ]
      },
-     "descricao": "Uma linha do tempo de 1900 a 1100 a.C.: o primeiro palácio de Cnossos (c. 1900), o Linear B (c. 1600), os cretenses pintados no Egito (c. 1479 a 1425), Cnossos micênica (c. 1450), o incêndio de Cnossos (c. 1350), a primeira onda de destruições (c. 1250), a queda de Micenas (c. 1190) e o começo da Idade das Trevas (c. 1100)."
+     "descricao": "Uma linha do tempo de 1900 a 1100 a.C.: o primeiro palácio de Cnossos (c. 1900), o Linear B (c. 1600), Cnossos micênica (c. 1450), o incêndio de Cnossos (c. 1350), o palácio de Pilos (c. 1300), a primeira onda de destruições (c. 1250), a queda de Micenas (c. 1190) e o começo da Idade das Trevas (c. 1100)."
     }
    ]
   },
@@ -185,7 +190,7 @@
   {
    "id": "f1",
    "tipo": "fato",
-   "texto": "Arthur Evans conta que as escavações que fez a partir de 1900 no sítio de Cnossos trouxeram à luz o palácio pré-histórico, que ocupava uns seis acres. O machado duplo sagrado, o labrys, aparece como sinal nos blocos mais que todas as outras marcas das paredes juntas. Evans dividiu a Idade Minoica em períodos.",
+   "texto": "Arthur Evans conta que as escavações que fez a partir de 1900 no sítio de Cnossos trouxeram à luz o palácio pré-histórico, que ocupava bem uns seis acres. O machado duplo sagrado, o labrys, aparece como sinal nos blocos mais que todas as outras marcas das paredes juntas. Em 1904 ele propôs o nome minoico para a civilização de Creta, dividida em três partes, antiga, média e recente, cada uma com três períodos.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
@@ -205,7 +210,7 @@
   {
    "id": "f3",
    "tipo": "fato",
-   "texto": "Micenas era uma cidadela com palácio, muralhas, celeiros, guaritas e santuários; a muralha foi aumentada no fim da fase da cerâmica chamada Heládico Recente IIIB, quando se construiu a Porta dos Leões, e a cidadela e o palácio foram destruídos no fim dessa fase. Schliemann escavou ali de 1874 a 1876. Em Pilos, o palácio, construído perto do fim da Idade do Bronze, por volta de 1300 a.C., foi destruído e abandonado pouco depois; centenas de tabuinhas em Linear B se conservaram por acaso, cozidas no fogo que destruiu o palácio.",
+   "texto": "Micenas era uma cidadela com palácio, muralhas, celeiros, guaritas e santuários. A muralha foi aumentada na fase da cerâmica chamada Heládico Recente IIIB; perto do fim dessa fase se construiu a grande Porta dos Leões, e no fim dela a cidadela e o palácio foram destruídos. Schliemann escavou ali de 1874 a 1876.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
@@ -215,17 +220,17 @@
   {
    "id": "f4",
    "tipo": "fato",
-   "texto": "Por volta de 1600 a.C., os gregos micênicos tomaram dos minoicos o Linear A e criaram o Linear B, usado nos palácios para registrar a economia em tabuinhas de barro. Michael Ventris o decifrou em 1952 e mostrou que era grego, o dialeto grego mais antigo conhecido, do qual partes sobreviveram na língua de Homero por uma longa tradição oral. Nas tabuinhas aparece Poseidon, Po-se-da-o. Por volta de 1250 a.C. veio uma primeira onda de destruições no continente, e por volta de 1190 a.C. uma segunda destruição acabou com Micenas como potência; seguiu-se a Idade das Trevas grega, de 1100 a 750 a.C.",
+   "texto": "Por volta de 1600 a.C., os gregos micênicos tomaram dos minoicos o Linear A e criaram o Linear B, usado nos palácios para registrar a economia em tabuinhas de barro. Michael Ventris o decifrou em 1952 e mostrou que era grego, o dialeto grego mais antigo conhecido, do qual partes sobreviveram na língua de Homero por uma longa tradição oral. Nas tabuinhas aparece Poseidon, Po-se-da-o. Por volta de 1250 a.C. veio uma primeira onda de destruições no continente, e por volta de 1190 a.C. uma segunda destruição acabou com Micenas como potência; seguiu-se a Idade das Trevas grega, um tempo de transição sem registros escritos, a partir de c. 1100 a.C.",
    "fonte": "s4",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês (verbete Mycenaean Greece); as fontes dela, como os trabalhos de Chadwick e de Knodell, não foram abertas.",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Mycenaean Greece); as fontes dela, como os trabalhos de Chadwick e de Knodell, não foram abertas. O próprio verbete dá dois fins para a Idade das Trevas, c. 800 e c. 750 a.C.; por isso o texto só dá o começo.",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "f5",
    "tipo": "fato",
-   "texto": "O Museu Metropolitano de Nova York guarda uma cópia em tamanho real, em têmpera sobre papel, feita por Nina de Garis Davies, de uma pintura do túmulo de Rekhmire, em Tebas, no Egito, do tempo de Tutmés III e do começo de Amenhotep II, c. 1479 a 1425 a.C. O museu chama a cena de Cretenses trazendo presentes e a classifica como estrangeiros, Keftiu.",
+   "texto": "Em Pilos, o palácio que a tradição dava como de Nestor foi construído perto do fim da Idade do Bronze, por volta de 1300 a.C., e pouco depois foi destruído e abandonado. Centenas de tabuinhas de barro em Linear B se conservaram ali por acaso, cozidas no fogo que destruiu o palácio.",
    "fonte": "s5",
    "certeza": "alta",
    "ressalva": "",
@@ -322,7 +327,7 @@
   },
   {
    "id": "s3",
-   "titulo": "Perseus, catálogo de sítios: Mycenae e Pylos",
+   "titulo": "Perseus, catálogo de sítios: Mycenae",
    "tipo": "secundaria",
    "url": "https://www.perseus.tufts.edu/hopper/artifact?name=Mycenae&object=Site",
    "visto_em": "2026-12-24"
@@ -336,9 +341,9 @@
   },
   {
    "id": "s5",
-   "titulo": "The Metropolitan Museum of Art, Cretans Bringing Gifts, Tomb of Rekhmire (30.4.84), na API aberta do museu",
-   "tipo": "museu",
-   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544609",
+   "titulo": "Perseus, catálogo de sítios: Pylos",
+   "tipo": "secundaria",
+   "url": "https://www.perseus.tufts.edu/hopper/artifact?name=Pylos&object=Site",
    "visto_em": "2026-12-24"
   },
   {
@@ -366,5 +371,5 @@
    "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Verbete curto do G2 (episódio de período longo). O sítio de Cnossos não está no catálogo do Perseus; por isso as datas de Creta vêm da Wikipedia (media) e o resto, de Evans e do Perseus. Seis acres dão perto de dois hectares e meio (conta nossa). Imagem: a cópia de Rekhmire do Met (30.4.84, CC0, também no Commons como File:Cretans Bringing Gifts, Tomb of Rekhmire MET DT10883.jpg) ficou de fora, porque o servidor de imagens do Met (images2.metmuseum.org) recusou a conexão e o Commons respondeu 429 duas vezes, com minutos de intervalo. Vale baixar na costura."
+ "sobre": "Verbete curto do G2 (episódio de período longo). Conferido em 24/12/2026: Evans, o Perseus (Micenas e Pilos), Tucídides e Schliemann reabertos; as datas de Creta e do colapso seguem pela Wikipedia (media). A cena de Rekhmire saiu do texto e ficou na conexão c-v4-g02ib-creta-egito (a ficha do Met), porque a fonte de uma afirmação só abre uma página e as de Micenas e Pilos são duas. Seis acres dão perto de dois hectares e meio (conta nossa). A cópia de Rekhmire no Commons (File:Cretans Bringing Gifts, Tomb of Rekhmire MET DT10883.jpg, CC0) não baixou: o Commons respondeu 429 de novo em 24/12/2026, também depois de alguns minutos; vale baixar na costura e pôr como foto em comeco-meio-fim."
 }
