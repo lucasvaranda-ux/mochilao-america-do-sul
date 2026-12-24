@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g15ba",
- "sobre": "Lote g15ba (faixa B do G15, Oceania e os povos do mar): nove pontos novos abertos só com o nó, o resumo e uma ou duas fontes cada, sem verbete. Mudanças de propósito em relação à lista: kanak vai para a região oceania (a lista dizia japao-coreia); mauna-kea vai para o domínio terra, como Uluru (a lista dizia arte); margaret-mead-derek-freeman vai para o domínio lente, porque o ponto é a briga sobre a lente da cultura (a lista dizia historia). Faixa B não tem imagem.",
+ "sobre": "Lote g15ba (faixa B do G15, Oceania e os povos do mar): nove pontos novos abertos só com o nó, o resumo e uma ou duas fontes cada, sem verbete. Mudanças de propósito em relação à lista: kanak vai para a região oceania (a lista dizia japao-coreia); mauna-kea vai para o domínio terra, como Uluru (a lista dizia arte); margaret-mead-derek-freeman vai para o domínio lente, porque o ponto é a briga sobre a lente da cultura (a lista dizia historia). Faixa B não tem imagem. Conferência de 24/12/2026: todas as fontes foram reabertas; bunyip desceu para media (1852 não é o registro mais antigo, e Tiddalik é só a rã de Port Albert); os resumos de qat, bunyip, chamorros-guam, margaret-mead-derek-freeman e mauna-kea foram acertados ao que as fontes dizem.",
  "pedidos": [
   {
    "tipo": "host",
@@ -16,6 +16,14 @@
    "ids": [
     "kanak",
     "chamorros-guam"
+   ]
+  },
+  {
+   "tipo": "host",
+   "texto": "Para Sina e a enguia, a versão de Samoa contada pelo Parque Nacional da Samoa Americana (home.nps.gov, página Sina and Her Eel) e o livro Polynesian Culture (freebooks.uvu.edu) não abriram nesta sessão; para os kanak, o capítulo de arqueologia da ANU Press (press-files.anu.edu.au) também não. Com eles, a versão de Samoa e a data lapita deixariam de depender da Wikipedia.",
+   "ids": [
+    "sina",
+    "kanak"
    ]
   }
  ],
@@ -99,7 +107,7 @@
    "regiao": "oceania",
    "lat": -13.8,
    "lon": 167.47,
-   "resumo": "Herói das ilhas Banks, em Vanuatu, nascido de uma pedra que se abriu. Com os onze irmãos, todos chamados Tangaro, fez gente, porcos e árvores, comprou a noite e partiu numa canoa, num dilúvio.",
+   "resumo": "Herói das ilhas Banks, em Vanuatu, nascido de uma pedra que se abriu. Tinha onze irmãos, todos chamados Tangaro. Fez gente, porcos e árvores, comprou a noite e partiu numa canoa, num dilúvio.",
    "perguntas": [
     "de-onde-veio-o-mundo"
    ],
@@ -129,7 +137,7 @@
    "regiao": "oceania",
    "lat": -38.67,
    "lon": 146.69,
-   "resumo": "O bunyip é o ser das águas fundas que muitos povos do sudeste da Austrália temiam. Para um artista barkandji, é uma forma da Ngatyi. A rã Tiddalik guardava a água do mundo e só a soltou de tanto rir.",
+   "resumo": "O bunyip é o ser das águas fundas nas histórias de muitos povos do sudeste da Austrália. Para um artista barkandji, é uma forma da Ngatyi. A rã Tiddalik, cheia de água, ri tanto que vem um dilúvio.",
    "perguntas": [],
    "unidade": null,
    "estado": "aberto",
@@ -145,8 +153,8 @@
      "visto_em": "2026-12-24"
     }
    ],
-   "certeza": "alta",
-   "ressalva": ""
+   "certeza": "media",
+   "ressalva": "1852 é o ano do relato de William Buckley, lido aqui no livro de Smyth, e não o registro mais antigo: segundo a Wikipedia em inglês, a palavra bunyip saiu num jornal de Geelong em 1845, e bahnyip no Sydney Gazette em 1812; esses jornais não foram abertos. O nome Tiddalik é o da rã de Port Albert; na versão de Lake Tyers, a rã que guarda toda a água do mundo não tem nome. As duas histórias foram anotadas por colonos e publicadas por Smyth, não pelos próprios povos."
   },
   {
    "novo": true,
@@ -157,7 +165,7 @@
    "tipo": "povo",
    "inicio": -1000,
    "fim": null,
-   "quando_txt": "gente na Nova Caledônia desde a cultura lapita, c. 1000 a.C.; colônia francesa desde 1853; acordos de Matignon (1988) e de Nouméa (1998); votos sobre a independência em 2018, 2020 e 2021; vivos hoje",
+   "quando_txt": "gente na Nova Caledônia desde a cultura lapita, c. 1000 a.C.; tomada pela França em 1853; acordos de Matignon (1988) e de Nouméa (1998); votos sobre a independência em 2018, 2020 e 2021; vivos hoje",
    "lugar": "Nova Caledônia, no sudoeste do Pacífico: a Grande Terre e as ilhas da Lealdade; o ponto fica no meio da Grande Terre",
    "regiao": "oceania",
    "lat": -21.3,
@@ -197,7 +205,7 @@
    "regiao": "oceania",
    "lat": 13.45,
    "lon": 144.79,
-   "resumo": "Povo das ilhas Marianas, com Guam a maior. Chegaram pelo mar aberto há uns 3.500 anos e ergueram casas sobre pilares de pedra, as latte. A missão espanhola de 1668 trouxe guerra e doença.",
+   "resumo": "Povo das ilhas Marianas, como Guam. Os antepassados vieram pelo mar aberto há uns 3.500 anos; depois, fizeram casas sobre pilares de pedra, as latte. A missão espanhola de 1668 trouxe guerra e doença.",
    "perguntas": [],
    "unidade": null,
    "estado": "aberto",
@@ -214,7 +222,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "As datas são aproximadas: os sítios mais antigos têm c. 3.500 anos, e sinais no ambiente sugerem gente desde 4.300 anos atrás; o tempo das latte vem de um artigo que o põe uns mil anos depois de dois esqueletos de c. 2.200 anos. A guerra de 1668 a 1695 é contada por um relatório do exército dos Estados Unidos, de 1900, que não ouve os chamorros. A voz chamorro (CHamoru) e o Guam de hoje, território dos Estados Unidos, não foram abertos aqui."
+   "ressalva": "As datas são aproximadas: os sítios mais antigos têm c. 3.500 anos, e sinais no ambiente sugerem gente desde 4.300 anos atrás; o tempo das latte, uns mil anos atrás, é o da grande mudança que o artigo de 2021 marca nessa época. A guerra de 1668 a 1695 é contada por um relatório do exército dos Estados Unidos, de 1900, que não ouve os chamorros. A voz chamorro (CHamoru) e o Guam de hoje, território dos Estados Unidos, não foram abertos aqui."
   },
   {
    "novo": true,
@@ -249,7 +257,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "As datas são as das casas citadas: Te Hau-ki-Turanga em 1845, segundo o chefe Tareha em 1868, e Hotunui em 1878; quando a casa grande entalhada se espalhou não foi conferido. A leitura da casa como corpo vem de um manuscrito do informante Te Whare Turuwhenua, da costa leste e da região de Tūhoe, publicado por Simmons em 1984; o próprio Simmons nota que fora dali o pai da gente é Tiki, e não Tāne. Te Ara e os museus de hoje não foram abertos."
+   "ressalva": "As datas são as das casas citadas: Te Hau-ki-Turanga em 1845, segundo o chefe Tareha em 1868, e Hotunui em 1878; quando a casa grande entalhada se espalhou não foi conferido. A leitura da casa como corpo vem de um manuscrito do informante Te Whare Turuwhenua, da costa leste e da região de Tūhoe, publicado por Simmons em 1984; o próprio Simmons nota que fora dali o pai da gente é Tiki, e não Tāne. Te Ara e os museus de hoje não foram abertos, e por isso o uso das casas hoje não foi conferido em fonte."
   },
   {
    "novo": true,
@@ -265,7 +273,7 @@
    "regiao": "oceania",
    "lat": -14.23,
    "lon": -169.47,
-   "resumo": "Em 1928, Margaret Mead escreveu que, em Samoa, a adolescência não era tempo de tormenta: a cultura pesaria mais que a natureza. Em 1983, Derek Freeman atacou o método dela. A briga segue.",
+   "resumo": "Em 1928, Margaret Mead escreveu que, em Samoa, a adolescência não era tempo de tormenta: a cultura pesaria mais que a natureza. Em 1983, Derek Freeman atacou o método dela, e a briga durou décadas.",
    "perguntas": [
     "como-sei-que-sei",
     "quem-sou-eu"
@@ -285,7 +293,7 @@
     }
    ],
    "certeza": "media",
-   "ressalva": "Os anos da pesquisa (1925 e 1926) vêm só da Wikipedia em inglês; o livro de Mead, lido numa edição de 1934, diz nove meses na ilha de Taʻū, com cinquenta moças de três aldeias. O livro de Freeman (1983) não foi aberto: o que ele criticou vem de um artigo de 2010, que fala de método e do peso dado à cultura. A acusação posterior de que Mead foi enganada, e as respostas de Martin Orans (1996) e Paul Shankman (2009), ficaram de fora porque só a Wikipedia foi vista. Nenhuma voz samoana foi aberta."
+   "ressalva": "Os anos da pesquisa (1925 e 1926) e as décadas de briga vêm só da Wikipedia em inglês; o livro de Mead, lido numa edição de 1934, diz nove meses na ilha de Taʻū, com cinquenta moças de três aldeias. O livro de Freeman (1983) não foi aberto: o que ele criticou vem de um artigo de 2010, que fala de método e do peso dado à cultura. A acusação de que Mead foi enganada, que Freeman fez num segundo livro, de 1998, e as respostas de Martin Orans (1996) e Paul Shankman (2009), ficaram de fora porque só a Wikipedia foi vista. Nenhuma voz samoana foi aberta."
   },
   {
    "novo": true,
@@ -296,12 +304,12 @@
    "tipo": "lugar",
    "inicio": 1100,
    "fim": null,
-   "quando_txt": "pedreiras de pedra para enxós no alto da montanha desde c. 1100; telescópios desde 1970; protestos contra o Telescópio de Trinta Metros desde 2014; uma autoridade nova, com havaianos no conselho, desde 2022",
+   "quando_txt": "pedreiras de pedra para enxós no alto da montanha desde c. 1100; telescópios no cume desde c. 1970 (a estrada é de 1964); protestos contra o Telescópio de Trinta Metros desde 2014; uma autoridade nova, com havaianos no conselho, desde 2022",
    "lugar": "ilha do Havaí, a maior do arquipélago; o ponto fica no cume, a 4.207 metros",
    "regiao": "oceania",
    "lat": 19.8207,
    "lon": -155.4681,
-   "resumo": "O vulcão mais alto do Havaí, a montanha branca. Para os havaianos, o cume é sagrado, morada de Poliʻahu, a deusa da neve. Desde 1970 tem telescópios, e um novo, gigante, enfrenta protestos desde 2014.",
+   "resumo": "O vulcão mais alto do Havaí, a montanha branca. Para os havaianos, o cume é sagrado, casa de Poliʻahu, a deusa da neve. Tem telescópios desde c. 1970; um novo, gigante, enfrenta protestos desde 2014.",
    "perguntas": [],
    "unidade": null,
    "estado": "aberto",

@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "no": "adinkra-sankofa",
+  "lote": "g11if",
+  "molde": "cosmovisao",
+  "tamanho": "curto",
+  "fe_hoje": "viva",
+  "nomes": ["Adinkra symbols", "Sankɔfa", "Gye Nyame", "Nyame dua", "adinkra cloth", "pano adinkra"],
+  "secoes": [
+    {"id": "em-uma-frase", "titulo": "Em uma frase", "blocos": [
+      {"t": "texto", "id": "b1", "texto": [
+        "Os adinkra são símbolos dos akan, de Gana e da Costa do Marfim. Cada um guarda um provérbio, e todos são estampados com carimbos de cabaça num pano que se vestia nos funerais. O mais conhecido no mundo é o Sankofa, o pássaro que vira a cabeça para trás."
+      ], "afirma": ["f1", "f2", "f3"]}
+    ]},
+    {"id": "como-ve", "titulo": "Como vê o mundo", "blocos": [
+      {"t": "texto", "id": "b2", "titulo": "Um provérbio em cada desenho", "texto": [
+        "Cada símbolo diz uma frase que os akan conhecem. Gye Nyame quer dizer exceto Deus: não tema nada, a não ser Deus. Nyame dua é um altar ao Deus do céu, Nyame.",
+        "Os crocodilos siameses, Funtunfunefu Denkyemfunefu, têm um estômago só e mesmo assim brigam pela comida: quem vive junto divide a mesma sorte e ainda assim disputa."
+      ], "afirma": ["f1"], "margem": {"fios": ["c-v4-g11if-adinkra-nyame"]}},
+      {"t": "foto", "img": "i-v4-adinkra-sankofa-peso"},
+      {"t": "texto", "id": "b3", "titulo": "Voltar para buscar", "texto": [
+        "O Sankofa é um pássaro que vira a cabeça para trás para pegar um ovo com o bico. O provérbio akan que vai com ele diz: se wo were fi na wosan kofa a yenkyiri. Quer dizer que não é tabu voltar para buscar o que você esqueceu.",
+        "Costuma ser lido como aprender com o passado para construir o futuro."
+      ], "afirma": ["f2"]}
+    ]},
+    {"id": "hoje", "titulo": "Hoje", "blocos": [
+      {"t": "texto", "id": "b4", "titulo": "Da vila de Ntonso ao mundo", "texto": [
+        "Os carimbos são cortados do fundo de uma cabaça. A tinta escura sai da casca e das raízes da árvore badie, fervidas e engrossadas por horas. A vila de Ntonso, a uns 20 km de Kumasi, é o centro do ofício, que também se faz na Costa do Marfim.",
+        "Hoje os símbolos aparecem em tecidos, logotipos, cerâmica e paredes, e muitos panos são feitos em fábrica, em cores mais vivas. Fora de Gana, o Sankofa virou um símbolo dos debates pan-africanos e afrocêntricos."
+      ], "afirma": ["f3", "f4"], "margem": {"fios": ["c-v4-g11if-adinkra-pan-africanismo"]}}
+    ]},
+    {"id": "discute", "titulo": "O que se discute", "blocos": [
+      {"t": "texto", "id": "b5", "titulo": "O rei Adinkra e o pano de 1817", "texto": [
+        "Uma tradição contada entre os asantes diz que o pano tem o nome de Adinkra, rei de Gyaman, que o vestia na guerra contra os asantes. Ele morreu, e o filho contou o segredo do pano para salvar a vida.",
+        "O inglês Thomas Bowdich esteve em Kumasi em 1817. No livro de 1819, conta que o rei de Gaman se chamava Adinkara, que os asantes exigiam dele o banco real coberto de ouro e que o rei asante anunciou guerra contra ele. Conta também que mandaria ao British Museum um pano branco pintado.",
+        "Um pano de 1817, com 15 símbolos estampados, está no British Museum desde 1818 e é tido como o adinkra mais antigo que existe. É de antes da guerra de 1818. Por isso a origem em Gyaman se discute: talvez o nome venha de outra história, a do corpo do rei Adinkra envolto num pano estampado."
+      ], "afirma": ["f5", "f6"]}
+    ]}
+  ],
+  "afirmacoes": [
+    {"id": "f1", "tipo": "tradicao", "texto": "Os símbolos adinkra têm nomes e sentidos que os akan conhecem: Gye Nyame quer dizer exceto Deus ou só Deus, e significa não temer nada senão Deus; Nyame dua é um altar ao Deus do céu; Funtunfunefu Denkyemfunefu são os crocodilos siameses, que têm um estômago só e mesmo assim brigam pela comida.", "fonte": "s3", "certeza": "media", "ressalva": "Os sentidos vêm da Wikipedia em inglês; os livros que ela cita sobre os provérbios não foram abertos.", "de_quem": "os provérbios akan dos símbolos adinkra, como a Wikipedia em inglês os resume", "conferido_em": "2026-12-24"},
+    {"id": "f2", "tipo": "tradicao", "texto": "O Sankofa é um popular símbolo adinkra dos akan: um pássaro que vira a cabeça para trás para pegar um ovo com o bico. O provérbio akan ligado a ele é se wo were fi na wosan kofa a yenkyiri, traduzido como não é tabu voltar para buscar algo que você esqueceu, e costuma ser lido como aprender com o passado para construir o futuro.", "fonte": "s2", "certeza": "alta", "ressalva": "", "de_quem": "o provérbio akan do Sankofa, na tradução de Anke Graness e Martina Kopf (2024)", "conferido_em": "2026-12-24"},
+    {"id": "f3", "tipo": "fato", "texto": "Os carimbos adinkra são cortados do fundo de um pedaço de cabaça, e a tinta escura sai da casca e das raízes da árvore badie, fervidas e engrossadas por horas. A produção se concentra em Ntonso, a uns 20 km a noroeste de Kumasi, e também acontece na Costa do Marfim. O pano era usado pela realeza e pelos líderes espirituais nos funerais e em outras ocasiões muito especiais. Hoje os símbolos aparecem em tecidos, logotipos, cerâmica e paredes, e o pano é muitas vezes feito em fábrica, em tecidos de cores mais vivas.", "fonte": "s3", "certeza": "media", "ressalva": "Vem da Wikipedia em inglês; os livros e as fichas de museu que ela cita não foram abertos.", "conferido_em": "2026-12-24"},
+    {"id": "f4", "tipo": "fato", "texto": "O Sankofa é muito usado nos debates pan-africanos e afrocêntricos, bem além de Gana.", "fonte": "s2", "certeza": "alta", "ressalva": "", "conferido_em": "2026-12-24"},
+    {"id": "f5", "tipo": "disputa", "texto": "De onde vem o nome adinkra? Uma tradição o liga ao rei Adinkra, de Gyaman, e à guerra contra os asantes; o pano mais antigo que se conhece é de antes dessa guerra.", "fonte": "s4", "certeza": "media", "ressalva": "A tradição vem de uma unidade didática de 1978, que não diz de quem a ouviu, e há outras versões. A data do pano e a da guerra vêm da Wikipedia; a ficha do British Museum não abriu.", "de_quem": "a tradição asante sobre o nome e a Wikipedia em inglês", "lados": [
+      {"texto": "O pano tem o nome de Adinkra, rei de Gyaman, que o vestia na guerra contra os asantes. Adinkra foi morto e o filho, Apau, preso; para salvar a vida, Apau contou o segredo do pano. A vila de Asokwa virou o centro oficial onde se estampava o pano para o rei asante.", "de_quem": "a tradição asante, como a resume a unidade didática African Art: Adinkra Cloth (1978)", "fonte": "s4"},
+      {"texto": "A ligação com a guerra entre Gyaman e os asantes começou em 1818, depois de Bowdich ter visto pano adinkra sendo feito em Kumasi, em 1817. O pano mais antigo que resta, de 1817, tem 15 símbolos estampados e está no British Museum desde 1818. O nome talvez venha de outra história, a do corpo do rei Adinkra envolto em pano estampado.", "de_quem": "a Wikipedia em inglês, verbete Adinkra symbols", "fonte": "s3"}
+    ], "conferido_em": "2026-12-24"},
+    {"id": "f6", "tipo": "fato", "texto": "Em 1819, Thomas Edward Bowdich, que esteve na corte asante em 1817, escreveu que o rei de Gaman se chamava Adinkara e que a capital dele era Buntookoo. O rei asante exigiu o banco real de Gaman, coberto e gravado de ouro, e Adinkara o entregou por medo; a irmã dele mandou fazer um de ouro maciço, que os asantes também exigiram. Diante de Bowdich, o rei asante anunciou que ia em pessoa fazer guerra contra Adinkara. No capítulo do comércio, Bowdich anotou que um pedaço do pano branco de algodão dos dagwumba, pintado, seria mandado ao British Museum.", "fonte": "s1", "certeza": "alta", "ressalva": "", "conferido_em": "2026-12-24"}
+  ],
+  "cartoes": [
+    {"id": "v-adinkra-sankofa-c1", "tipo": "pergunta", "frente": "O que diz o provérbio akan do Sankofa, o pássaro que olha para trás?", "verso": "Que não é tabu voltar para buscar o que você esqueceu.", "img": "i-v4-adinkra-sankofa-peso"},
+    {"id": "v-adinkra-sankofa-c2", "tipo": "pergunta", "frente": "Com que se estampam os símbolos adinkra no pano?", "verso": "Com carimbos cortados do fundo de uma cabaça e uma tinta escura da casca e das raízes da árvore badie."},
+    {"id": "v-adinkra-sankofa-c3", "tipo": "conexao", "conexao": "c-v4-g11if-adinkra-pan-africanismo"}
+  ],
+  "vozes": [],
+  "ver_e_ler": [
+    {"filme": "f-v4-adinkra-sankofa-gerima", "por_que": "Um filme de 1993, de Haile Gerima, que tomou o nome do símbolo."},
+    {"site": {"titulo": "T. Edward Bowdich, Mission from Cape Coast Castle to Ashantee (1819), no Internet Archive", "url": "https://archive.org/details/missionfromcapec00bowd", "visto_em": "2026-12-24"}, "por_que": "O livro do inglês que viu a corte asante em 1817 e fala do rei Adinkara de Gaman."}
+  ],
+  "perguntas": ["o-que-acontece-quando-morro", "quem-sou-eu"],
+  "revisao_externa": {"pendente": true, "texto": "Ainda não lida por alguém akan que faça ou use os adinkra, nem por alguém de terreiro."},
+  "fontes": [
+    {"id": "s1", "titulo": "T. Edward Bowdich, Mission from Cape Coast Castle to Ashantee (Londres, John Murray, 1819), páginas 169, 245, 332, 333, 399 e 400, no Internet Archive", "tipo": "primaria", "url": "https://archive.org/details/missionfromcapec00bowd", "autor": "T. Edward Bowdich", "ano": 1819, "visto_em": "2026-12-24"},
+    {"id": "s2", "titulo": "Anke Graness e Martina Kopf, Changing the Frame: New Epistemic Frameworks and Social Transformation in African Feminist Theory, The Monist 107 (3), 2024, conclusão", "tipo": "secundaria", "url": "https://academic.oup.com/monist/article/107/3/279/7695282", "autor": "Anke Graness e Martina Kopf", "ano": 2024, "visto_em": "2026-12-24"},
+    {"id": "s3", "titulo": "Wikipedia em inglês, verbete Adinkra symbols", "tipo": "secundaria", "url": "https://en.wikipedia.org/wiki/Adinkra_symbols", "visto_em": "2026-12-24"},
+    {"id": "s4", "titulo": "African Art: Adinkra Cloth. An Instructional Unit for Seventh-Ninth Grade Art (1978), documento ERIC ED189000, no Internet Archive", "tipo": "secundaria", "url": "https://archive.org/details/ERIC_ED189000", "ano": 1978, "visto_em": "2026-12-24"}
+  ],
+  "sobre": "O artigo da British Art Studies sobre o pano adinkra de 1817 (britishartstudies.ac.uk) e a ficha do British Museum não abriram; por isso a data do pano ficou media. A imagem é a do Met, pela cópia no Commons."
+}
