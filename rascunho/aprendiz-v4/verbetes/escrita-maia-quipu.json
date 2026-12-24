@@ -4,7 +4,16 @@
  "lote": "g12ia",
  "molde": "povo",
  "tamanho": "curto",
- "nomes": ["quipu", "khipu", "kipu", "glifos maias", "escrita maia", "chasqui", "chaski", "quipucamayoc"],
+ "nomes": [
+  "quipu",
+  "khipu",
+  "kipu",
+  "glifos maias",
+  "escrita maia",
+  "chasqui",
+  "chaski",
+  "quipucamayoc"
+ ],
  "secoes": [
   {
    "id": "em-uma-frase",
@@ -14,9 +23,13 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "As Américas guardaram a memória de dois jeitos. Na Mesoamérica, os maias escreviam com glifos, uma escrita inventada ali. Nos Andes, o império inca governava com quipus, cordões coloridos com nós que guardavam as contas e corriam pelas estradas nas mãos dos chasquis."
+      "As Américas guardaram a memória de dois jeitos. Na Mesoamérica, os maias escreviam com glifos em livros e em pinturas. Nos Andes, o império inca governava com quipus, cordões coloridos com nós que guardavam as contas e corriam pelas estradas nas mãos dos chasquis."
      ],
-     "afirma": ["f1", "f4"]
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
     }
    ]
   },
@@ -30,9 +43,12 @@
      "titulo": "Os glifos e os livros queimados",
      "texto": [
       "O sinal escrito mais antigo e seguro do calendário mesoamericano de 260 dias é um dia 7 Veado, pintado num mural de San Bartolo, na Guatemala, entre 300 e 200 a.C.",
-      "No século 16, o frade Diego de Landa escreveu que os maias de Yucatán usavam letras para guardar em livros as coisas antigas e as ciências. Contou também que os frades acharam muitos desses livros e, por verem neles superstição, os queimaram todos, o que os maias sentiram muito."
+      "Diego de Landa, na Relación de las cosas de Yucatán, escreveu que os maias usavam letras para guardar em livros as coisas antigas e as ciências. Contou também que ele e os seus acharam muitos desses livros e, por verem neles superstição, os queimaram todos, o que os maias sentiram muito."
      ],
-     "afirma": ["f1", "f2"]
+     "afirma": [
+      "f1",
+      "f2"
+     ]
     },
     {
      "t": "texto",
@@ -41,7 +57,9 @@
      "texto": [
       "Os quipus são mais antigos que os incas. Três quipus do estilo wari, do Horizonte Médio, foram datados entre 780 e 1024 d.C. A maioria dos quipus incas datados é do fim do império e do começo da Colônia, entre 1500 e 1600."
      ],
-     "afirma": ["f3"]
+     "afirma": [
+      "f3"
+     ]
     }
    ]
   },
@@ -61,7 +79,9 @@
       "Garcilaso conta que cada cor de cordão queria dizer uma coisa: o amarelo, o ouro; o branco, a prata; o vermelho, os soldados. Os nós marcavam unidades, dezenas, centenas, milhares e dezenas de milhares, nunca mais de nove em cada casa, em fila, como os números de uma conta de somar.",
       "Os quipucamayos, os que cuidavam dos quipus, contavam o tributo de cada casa, os que iam à guerra, os que nasciam e os que morriam. Em cada aldeia havia de quatro a trinta deles, para um vigiar o outro. As palavras e as histórias não cabiam nos nós: ficavam na memória, em frases curtas e em versos que os poetas cantavam."
      ],
-     "afirma": ["f4"]
+     "afirma": [
+      "f4"
+     ]
     },
     {
      "t": "texto",
@@ -70,8 +90,14 @@
      "texto": [
       "Nas estradas do império, a cada quarto de légua, havia duas cabanas com quatro ou seis rapazes que corriam muito: os chasquis. Quem chegava gritava o recado de longe, e o outro saía correndo com ele até a cabana seguinte. O recado ia de boca ou num quipu. Para avisar de uma revolta, acendiam fumaça de dia e fogo de noite, e o Inca sabia em poucas horas."
      ],
-     "afirma": ["f4"],
-     "margem": {"fios": ["c-v4-g12ia-escrita-quipu-persia"]}
+     "afirma": [
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g12ia-escrita-quipu-persia"
+      ]
+     }
     }
    ]
   },
@@ -87,8 +113,15 @@
       "Os quipus não acabaram com a conquista. Na comunidade andina de Santiago de Anchucaya, no Peru, quipus no estilo inca marcaram até os anos 1940 quanto cada um devia ao trabalho comum.",
       "Hoje, numa aldeia dos Andes do Peru, as autoridades guardam dois quipus que os moradores chamam de sagrados e dizem ser cartas que contam uma guerra. Por isso se discute se os quipus eram só números ou também uma escrita."
      ],
-     "afirma": ["f5", "f6"],
-     "margem": {"fios": ["c-v4-g12ia-garcilaso-quipus"]}
+     "afirma": [
+      "f5",
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g12ia-garcilaso-quipus"
+      ]
+     }
     }
    ]
   }
@@ -107,7 +140,7 @@
   {
    "id": "f2",
    "tipo": "fato",
-   "texto": "Diego de Landa escreve que os maias de Yucatán usavam certos caracteres ou letras com que escreviam nos livros as coisas antigas e as ciências, e que com elas, com figuras e com sinais nas figuras entendiam e ensinavam as suas coisas. Diz que os frades acharam grande número de livros dessas letras e, porque não havia neles coisa sem superstição e falsidades do demônio, os queimaram todos, o que os maias sentiram muito e lhes deu pena.",
+   "texto": "Diego de Landa escreve que os maias de Yucatán usavam certos caracteres ou letras com que escreviam nos livros as coisas antigas e as ciências, e que com elas, com figuras e com sinais nas figuras entendiam e ensinavam as suas coisas. Diz que ele e os seus acharam grande número de livros dessas letras e, porque não havia neles coisa sem superstição e falsidades do demônio, os queimaram todos, o que os maias sentiram muito e lhes deu pena.",
    "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
@@ -153,32 +186,129 @@
    "ressalva": "",
    "de_quem": "Leland Locke (1912) e Sabine Hyland (2017)",
    "lados": [
-    {"texto": "Estudando os quipus do Museu Americano de História Natural, Locke concluiu que os nós eram usados só para números, em base dez, e serviam para guardar registros, não para fazer contas.", "de_quem": "L. Leland Locke, American Anthropologist (1912)", "fonte": "s6"},
-    {"texto": "Em 2015, Hyland examinou dois quipus guardados pelas autoridades de uma aldeia do Peru; os moradores dizem que são cartas sagradas que contam uma guerra. Eles têm 95 símbolos diferentes, um número que cabe numa escrita de sinais de palavras e sílabas, e no fim parecem trazer nomes de ayllus.", "de_quem": "Sabine Hyland, Current Anthropology (2017)", "fonte": "s7"}
+    {
+     "texto": "Estudando os quipus do Museu Americano de História Natural, Locke concluiu que os nós eram usados só para números, em base dez, e serviam para guardar registros, não para fazer contas.",
+     "de_quem": "L. Leland Locke, American Anthropologist (1912)",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Em 2015, Hyland examinou dois quipus guardados pelas autoridades de uma aldeia do Peru; os moradores dizem que são cartas sagradas que contam uma guerra. Eles têm 95 símbolos diferentes, um número que cabe numa escrita de sinais de palavras e sílabas, e no fim parecem trazer nomes de ayllus.",
+     "de_quem": "Sabine Hyland, Current Anthropology (2017)",
+     "fonte": "s7"
+    }
    ],
    "conferido_em": "2026-12-24"
   }
  ],
  "cartoes": [
-  {"id": "v-escrita-maia-quipu-c1", "tipo": "pergunta", "frente": "Num quipu, segundo Garcilaso, que cor de cordão indicava o ouro?", "verso": "O amarelo. O branco indicava a prata, e o vermelho, os soldados.", "img": "i-v4-escrita-maia-quipu-quipucamayoc"},
-  {"id": "v-escrita-maia-quipu-c2", "tipo": "pergunta", "frente": "Quem eram os chasquis?", "verso": "Rapazes postos a cada quarto de légua nas estradas incas, que passavam os recados de boca ou em quipus, correndo de uma cabana à outra."},
-  {"id": "v-escrita-maia-quipu-c3", "tipo": "conexao", "conexao": "c-v4-g12ia-escrita-quipu-persia"}
+  {
+   "id": "v-escrita-maia-quipu-c1",
+   "tipo": "pergunta",
+   "frente": "Num quipu, segundo Garcilaso, que cor de cordão indicava o ouro?",
+   "verso": "O amarelo. O branco indicava a prata, e o vermelho, os soldados.",
+   "img": "i-v4-escrita-maia-quipu-quipucamayoc"
+  },
+  {
+   "id": "v-escrita-maia-quipu-c2",
+   "tipo": "pergunta",
+   "frente": "Quem eram os chasquis?",
+   "verso": "Rapazes postos a cada quarto de légua nas estradas incas, que passavam os recados de boca ou em quipus, correndo de uma cabana à outra."
+  },
+  {
+   "id": "v-escrita-maia-quipu-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ia-escrita-quipu-persia"
+  }
  ],
  "vozes": [],
  "ver_e_ler": [
-  {"site": {"titulo": "L. Leland Locke, The Ancient Quipu, a Peruvian Knot Record, American Anthropologist 14 (1912), no Internet Archive", "url": "https://archive.org/details/jstor-659935", "visto_em": "2026-12-24"}, "por_que": "O artigo que leu os números dos nós, com a fotografia e o desenho de um quipu."},
-  {"site": {"titulo": "Garcilaso, Comentários reais, livro 6, capítulos 7 a 9, na tradução de Markham, volume 2, no Internet Archive", "url": "https://archive.org/details/firstpartofroyal02vega", "visto_em": "2026-12-24"}, "por_que": "Os chasquis e os quipus contados por quem aprendeu a ler os nós em Cusco."}
+  {
+   "site": {
+    "titulo": "L. Leland Locke, The Ancient Quipu, a Peruvian Knot Record, American Anthropologist 14 (1912), no Internet Archive",
+    "url": "https://archive.org/details/jstor-659935",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O artigo que leu os números dos nós, com a fotografia e o desenho de um quipu."
+  },
+  {
+   "site": {
+    "titulo": "Garcilaso, Comentários reais, livro 6, capítulos 7 a 9, na tradução de Markham, volume 2, no Internet Archive",
+    "url": "https://archive.org/details/firstpartofroyal02vega",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os chasquis e os quipus contados por quem aprendeu a ler os nós em Cusco."
+  }
  ],
- "perguntas": ["como-sei-que-sei", "como-viver-junto"],
- "revisao_externa": {"pendente": true, "texto": "Ainda não lida por alguém das aldeias andinas que guardam quipus nem por um maia."},
+ "perguntas": [
+  "como-sei-que-sei",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém das aldeias andinas que guardam quipus nem por um maia."
+ },
  "fontes": [
-  {"id": "s1", "titulo": "Ivan Šprajc, Takeshi Inomata e Anthony F. Aveni, Origins of Mesoamerican astronomy and calendar: Evidence from the Olmec and Maya regions, Science Advances 9 (2023), no PubMed Central", "tipo": "secundaria", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821873/", "autor": "Ivan Šprajc, Takeshi Inomata e Anthony F. Aveni", "ano": 2023, "visto_em": "2026-12-24"},
-  {"id": "s2", "titulo": "Diego de Landa, Relación de las cosas de Yucatán, edição de Brasseur de Bourbourg (Paris, 1864), no Project Gutenberg", "tipo": "primaria", "url": "https://www.gutenberg.org/ebooks/59539", "autor": "Diego de Landa", "visto_em": "2026-12-24"},
-  {"id": "s3", "titulo": "Radiocarbon chronology of Andean khipus, Open Journal of Archaeometry 2 (2014), resumo na OpenAlex", "tipo": "dados", "url": "https://doi.org/10.4081/arc.2014.5260", "ano": 2014, "visto_em": "2026-12-24"},
-  {"id": "s4", "titulo": "Inca Garcilaso de la Vega, Comentários reais, livro 6, capítulos 7 a 9, tradução de C. R. Markham, volume 2 (1871), no Internet Archive", "tipo": "primaria", "url": "https://archive.org/details/firstpartofroyal02vega", "autor": "Inca Garcilaso de la Vega", "ano": 1609, "visto_em": "2026-12-24"},
-  {"id": "s5", "titulo": "Sabine Hyland, How khipus indicated labour contributions in an Andean village, Journal of Material Culture 21 (2016), resumo na OpenAlex", "tipo": "secundaria", "url": "https://doi.org/10.1177/1359183516662677", "autor": "Sabine Hyland", "ano": 2016, "visto_em": "2026-12-24"},
-  {"id": "s6", "titulo": "L. Leland Locke, The Ancient Quipu, a Peruvian Knot Record, American Anthropologist 14 (1912), no Internet Archive", "tipo": "secundaria", "url": "https://archive.org/details/jstor-659935", "autor": "L. Leland Locke", "ano": 1912, "visto_em": "2026-12-24"},
-  {"id": "s7", "titulo": "Sabine Hyland, Writing with Twisted Cords: The Inscriptive Capacity of Andean Khipus, Current Anthropology 58 (2017), resumo na OpenAlex", "tipo": "secundaria", "url": "https://doi.org/10.1086/691682", "autor": "Sabine Hyland", "ano": 2017, "visto_em": "2026-12-24"}
+  {
+   "id": "s1",
+   "titulo": "Ivan Šprajc, Takeshi Inomata e Anthony F. Aveni, Origins of Mesoamerican astronomy and calendar: Evidence from the Olmec and Maya regions, Science Advances 9 (2023), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9821873/",
+   "autor": "Ivan Šprajc, Takeshi Inomata e Anthony F. Aveni",
+   "ano": 2023,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Diego de Landa, Relación de las cosas de Yucatán, edição de Brasseur de Bourbourg (Paris, 1864), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/59539",
+   "autor": "Diego de Landa",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Radiocarbon chronology of Andean khipus, Open Journal of Archaeometry 2 (2014), resumo na OpenAlex",
+   "tipo": "dados",
+   "url": "https://doi.org/10.4081/arc.2014.5260",
+   "ano": 2014,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Inca Garcilaso de la Vega, Comentários reais, livro 6, capítulos 7 a 9, tradução de C. R. Markham, volume 2 (1871), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/firstpartofroyal02vega",
+   "autor": "Inca Garcilaso de la Vega",
+   "ano": 1609,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Sabine Hyland, How khipus indicated labour contributions in an Andean village, Journal of Material Culture 21 (2016), resumo na OpenAlex",
+   "tipo": "secundaria",
+   "url": "https://doi.org/10.1177/1359183516662677",
+   "autor": "Sabine Hyland",
+   "ano": 2016,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "L. Leland Locke, The Ancient Quipu, a Peruvian Knot Record, American Anthropologist 14 (1912), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/jstor-659935",
+   "autor": "L. Leland Locke",
+   "ano": 1912,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s7",
+   "titulo": "Sabine Hyland, Writing with Twisted Cords: The Inscriptive Capacity of Andean Khipus, Current Anthropology 58 (2017), resumo na OpenAlex",
+   "tipo": "secundaria",
+   "url": "https://doi.org/10.1086/691682",
+   "autor": "Sabine Hyland",
+   "ano": 2017,
+   "visto_em": "2026-12-24"
+  }
  ],
  "sobre": "Verbete curto do lote g12ia. O nó junta glifos maias e quipus andinos (ver o pedido em nos/g12ia.json): o verbete trata dos dois, com mais peso nos quipus, que a lista pede. Dos artigos de 2014, 2016 e 2017 foram lidos os resumos (OpenAlex)."
 }
