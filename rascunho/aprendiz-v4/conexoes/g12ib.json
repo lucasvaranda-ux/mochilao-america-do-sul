@@ -100,7 +100,7 @@
    "base": "leitura",
    "dirigida": false,
    "titulo": "Um nome que diz que o mundo mudou",
-   "texto": "Os dois são lembrados como o rei que venceu os vizinhos, refez o reino a partir da capital e ganhou um nome que diz isso. Zheng, rei de Qin, inventou para si o título de Primeiro Imperador. Inca Yupanqui recebeu o de Pachacuti, a virada do tempo. O diferente: na China havia escrita, e o imperador mandou que ela fosse a mesma em toda parte; a história de Pachacuti foi guardada de boca e só posta no papel pelos espanhóis, em 1551. Sem contato provado entre a China e os Andes.",
+   "texto": "Os dois são lembrados como o rei que venceu os vizinhos, refez o reino a partir da capital e ganhou um nome que diz isso. Zheng, rei de Qin, inventou para si o título de Primeiro Imperador. Inca Yupanqui recebeu o de Pachacuti, a virada do tempo. O diferente: na China havia escrita, e o imperador mandou que ela fosse a mesma em toda parte; a história de Pachacuti foi contada de boca, e Juan de Betanzos a ouviu dos mais antigos de Cusco e a pôs no papel em 1551. Sem contato provado entre a China e os Andes.",
    "fonte": {
     "titulo": "Juan de Betanzos, Suma y narración de los Incas (1551), cap. 17, no Project Gutenberg",
     "url": "https://www.gutenberg.org/ebooks/25705"
@@ -109,6 +109,78 @@
    "ressalva": "A ponta de Qin vem do verbete qin-shi-huang (Sima Qian, Registros do Historiador, cap. 6), que não foi reaberto aqui; a comparação é do Aprendiz.",
    "de_quem": "Leitura do Aprendiz, a partir de Juan de Betanzos (1551) e de Sima Qian, Registros do Historiador, cap. 6",
    "aposta": "Que rei da China, como Pachacuti, ganhou um nome que dizia que o mundo começava de novo com ele?"
+  },
+  {
+   "id": "c-v4-g12ib-quilla-inti",
+   "de": "mama-quilla",
+   "para": "inti",
+   "tipo": "mesmo-lugar",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "A mulher do Sol, na casa do Sol",
+   "texto": "Garcilaso conta que os incas tinham a Lua por irmã e mulher do Sol e mãe dos incas. Os dois moravam na mesma casa: no templo do Sol de Cusco, a sala da Lua era a mais perto da capela principal, a do Sol. Ao Sol se faziam sacrifícios; à Lua, não.",
+   "fonte": {
+    "titulo": "Inca Garcilaso de la Vega, Los comentarios reales de los incas (1609), livro 2, cap. 1, e livro 3, caps. 20 e 21, edição de Horacio H. Urteaga (Lima, 1918), no Internet Archive",
+    "url": "https://archive.org/details/loscomentariosre01vega"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "aposta": "No templo do Sol de Cusco, qual sala ficava mais perto da capela do Sol?"
+  },
+  {
+   "id": "c-v4-g12ib-quilla-viracocha",
+   "de": "viracocha",
+   "para": "mama-quilla",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O Criador manda a Lua subir",
+   "texto": "Na história que Sarmiento ouviu, depois do dilúvio Viracocha foi à ilha do Titicaca e mandou que o Sol, a Lua e as estrelas saíssem e fossem para o céu dar luz ao mundo. A Lua saiu mais clara que o Sol, e o Sol, com ciúme, jogou cinza no rosto dela.",
+   "fonte": {
+    "titulo": "Pedro Sarmiento de Gamboa, History of the Incas (1572), cap. 7, tradução inglesa de C. R. Markham (Hakluyt Society, 1907), no Internet Archive",
+    "url": "https://archive.org/details/historyofincas00sarm"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "aposta": "Na história que Sarmiento ouviu, de onde o Criador mandou a Lua subir ao céu?"
+  },
+  {
+   "id": "c-v4-g12ib-pachacuti-inti",
+   "de": "pachacuti",
+   "para": "inti",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Um menino de ouro para o Sol",
+   "texto": "Na história que Betanzos ouviu, depois de vencer os chancas Inca Yupanqui fez uma casa para o Sol, antes mesmo de repartir as terras. Mandou que os ourives fizessem a imagem dele: um menino de ouro maciço, do tamanho de uma criança de um ano, porque nessa figura, muito resplandecente, tinha vindo a ele quem lhe falou antes da batalha.",
+   "fonte": {
+    "titulo": "Juan de Betanzos, Suma y narración de los Incas (1551), cap. 11, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/25705"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "aposta": "Que forma tinha a imagem de ouro do Sol que Inca Yupanqui mandou fazer, segundo Betanzos?"
+  },
+  {
+   "id": "c-v4-g12ib-pachacuti-viracocha",
+   "de": "viracocha",
+   "para": "pachacuti",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A reza antes da batalha",
+   "texto": "Na história que Betanzos ouviu, na noite antes da batalha contra os chancas, Inca Yupanqui rezou ao Criador, Viracocha Pachayachachic. É o deus, não o pai dele, o rei Viracocha Inca, que tinha o mesmo nome. Em sonho, o Criador veio em figura de homem e prometeu mandar gente. No dia, apareceram vinte esquadrões de gente que nem ele nem os seus conheciam.",
+   "fonte": {
+    "titulo": "Juan de Betanzos, Suma y narración de los Incas (1551), cap. 8, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/25705"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "aposta": "A quem Inca Yupanqui rezou na noite antes da batalha contra os chancas, segundo Betanzos?"
   }
  ]
 }
