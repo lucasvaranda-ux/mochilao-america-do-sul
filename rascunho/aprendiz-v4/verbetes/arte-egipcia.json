@@ -5,7 +5,16 @@
   "molde": "cosmovisao",
   "tamanho": "curto",
   "fe_hoje": "extinta",
-  "nomes": ["arte egípcia", "Egyptian art", "arte do Egito antigo", "arte faraônica", "cânone egípcio", "retratos do Faium", "Fayum portraits", "arte de Amarna"],
+  "nomes": [
+    "arte egípcia",
+    "Egyptian art",
+    "arte do Egito antigo",
+    "arte faraônica",
+    "cânone egípcio",
+    "retratos do Faium",
+    "Fayum portraits",
+    "arte de Amarna"
+  ],
   "secoes": [
     {
       "id": "em-uma-frase",
@@ -15,9 +24,12 @@
           "t": "texto",
           "id": "b1",
           "texto": [
-            "A arte do Egito antigo seguiu regras que duraram muito. Cada figura é um desenho das partes do corpo pelo lado que melhor as mostra, medido numa grade. E a imagem não era enfeite: para o morto, uma comida pintada podia valer como comida de verdade."
+            "A arte do Egito antigo seguiu convenções. Uma figura junta as partes do corpo, cada uma pelo lado que melhor a mostra, e os artistas usavam grades para copiar desenhos. A imagem também não era enfeite: para o morto, uma comida pintada podia valer como comida de verdade."
           ],
-          "afirma": ["f1", "f2"]
+          "afirma": [
+            "f1",
+            "f2"
+          ]
         }
       ]
     },
@@ -29,12 +41,42 @@
           "t": "olhe",
           "img": "i-v4-arte-egipcia-estela",
           "pontos": [
-            {"x": 0.4, "y": 0.3, "titulo": "A cabeça de perfil", "texto": "A cabeça vai de perfil, a vista em que ela melhor se reconhece."},
-            {"x": 0.4, "y": 0.4, "titulo": "Os ombros de frente", "texto": "Os ombros vão de frente. O peito, os quadris e as pernas voltam ao perfil."},
-            {"x": 0.4, "y": 0.8, "titulo": "As pernas de perfil", "texto": "As pernas andam de lado, uma à frente da outra."},
-            {"x": 0.67, "y": 0.36, "titulo": "O filho, menor", "texto": "O filho do casal aparece em escala menor, no alto."},
-            {"x": 0.76, "y": 0.3, "titulo": "Mais alto é mais longe", "texto": "A profundidade vira altura: as oferendas de cima estão mais longe que as de baixo."},
-            {"x": 0.23, "y": 0.4, "titulo": "Duas cores de pele", "texto": "A pele dele é marrom avermelhada e a dela, amarela. Para a ficha do museu, a cor marca que ele trabalha fora e a casa é o reino dela."}
+            {
+              "x": 0.4,
+              "y": 0.3,
+              "titulo": "A cabeça de perfil",
+              "texto": "A cabeça vai de perfil, a vista em que ela melhor se reconhece."
+            },
+            {
+              "x": 0.4,
+              "y": 0.4,
+              "titulo": "Os ombros de frente",
+              "texto": "Os ombros vão de frente. O peito, os quadris e as pernas voltam ao perfil."
+            },
+            {
+              "x": 0.4,
+              "y": 0.8,
+              "titulo": "As pernas de perfil",
+              "texto": "As pernas andam de lado, uma à frente da outra."
+            },
+            {
+              "x": 0.67,
+              "y": 0.36,
+              "titulo": "O filho, menor",
+              "texto": "O filho do casal aparece em escala menor, no alto."
+            },
+            {
+              "x": 0.76,
+              "y": 0.3,
+              "titulo": "Mais alto é mais longe",
+              "texto": "A profundidade vira altura: as oferendas de cima estão mais longe que as de baixo."
+            },
+            {
+              "x": 0.23,
+              "y": 0.4,
+              "titulo": "Duas cores de pele",
+              "texto": "A pele dele é marrom avermelhada e a dela, amarela. Para a ficha do museu, a cor marca que ele trabalha fora e a casa é o reino dela."
+            }
           ]
         },
         {
@@ -45,7 +87,9 @@
             "A estela de Amenemhat e Hemet foi feita há quase quatro mil anos. A cabeça está de perfil e os ombros, de frente. O peito, os quadris e as pernas voltam ao perfil. Ninguém fica assim de verdade. O artista não copiava o que o olho vê de um ponto só: juntava as vistas que melhor mostram cada parte.",
             "O tamanho também fala. O filho do casal é pequeno. E o que está mais longe vai mais alto: as oferendas de cima ficam atrás das de baixo."
           ],
-          "afirma": ["f1"]
+          "afirma": [
+            "f1"
+          ]
         },
         {
           "t": "texto",
@@ -54,17 +98,22 @@
           "texto": [
             "A estela foi feita para durar para sempre. Os hieróglifos dão os nomes do casal e pedem comida para eles na outra vida. Uma oferenda podia ser comida de verdade, a imagem da comida, a palavra escrita ou uma reza. Por isso a imagem tem de ser clara: ela precisa funcionar."
           ],
-          "afirma": ["f1"]
+          "afirma": [
+            "f1"
+          ]
         },
         {
           "t": "texto",
           "id": "b4",
           "titulo": "A grade e a medida",
           "texto": [
-            "Para acertar as medidas, os artistas usavam grades. Numa placa de calcário do tempo dos Ptolomeus, alguém desenhou uma grade de quadrados por cima de um leão, para copiá-lo em outro lugar.",
+            "Uma placa de calcário do tempo dos Ptolomeus mostra um jeito de copiar figuras. Por cima do desenho de um leão, alguém traçou uma grade de quadrados, para passar a imagem para outra superfície. Mais tarde, a placa ainda serviu de bloco de notas: alguém escreveu nela, a tinta, uma lista de nomes.",
             "Diodoro da Sicília conta que os egípcios não mediam a estátua a olho, como os gregos. Dividiam o corpo inteiro em 21 partes e um quarto. Com a medida combinada, artistas que trabalhavam longe um do outro faziam partes que se encaixavam."
           ],
-          "afirma": ["f2", "f3"]
+          "afirma": [
+            "f2",
+            "f3"
+          ]
         }
       ]
     },
@@ -79,21 +128,27 @@
           "texto": [
             "Diodoro conta também uma história. Dois escultores gregos, Telecles e Teodoro, filhos de Reco, passaram um tempo no Egito. Depois fizeram uma estátua de madeira de Apolo para a ilha de Samos. Telecles esculpiu uma metade em Samos e Teodoro, a outra em Éfeso. Quando juntaram as duas, elas se encaixaram como se fossem obra de um só artista. Para Diodoro, o segredo era o método egípcio."
           ],
-          "afirma": ["f3"]
+          "afirma": [
+            "f3"
+          ]
         },
         {
           "t": "fios",
-          "conexoes": ["c-v4-g05ic-arte-egipcia-grega"]
+          "conexoes": [
+            "c-v4-g05ic-arte-egipcia-grega"
+          ]
         },
         {
           "t": "texto",
           "id": "b6",
           "titulo": "Um rosto de verdade",
           "texto": [
-            "Muito depois, no Egito governado por Roma, os mortos ganharam outro rosto. Os retratos do Faium, nome da região onde muitos foram achados, são pintados com cera colorida numa tábua fina de madeira. A cera dá volume e aguenta o clima seco.",
-            "Cada retrato é de uma pessoa, parecido com ela, com a roupa e as joias que mostravam a riqueza de quem morreu. A ficha do museu liga esses retratos a duas culturas, a egípcia e a romana, e os livros que ela cita os chamam de retratos de múmia."
+            "Muito depois, no Egito governado por Roma, os mortos ganharam outro rosto. Os retratos do Faium levam o nome da região onde muitos foram achados. São muito individuais e parecidos com a pessoa, e mostram a riqueza de quem morreu pela roupa e pelas joias.",
+            "O retrato do Art Institute de Chicago é de um homem com uma coroa de hera dourada, do século 2 d.C. Foi pintado com cera colorida numa tábua fina de madeira. A cera dá volume e aguenta o clima seco. A ficha do museu diz que a obra é egípcia, do Faium, do período romano, e os livros que ela cita chamam esses quadros de retratos de múmia."
           ],
-          "afirma": ["f4"]
+          "afirma": [
+            "f4"
+          ]
         }
       ]
     },
@@ -106,10 +161,12 @@
           "id": "b7",
           "titulo": "Três mil anos sem mudar?",
           "texto": [
-            "Platão achava que sim. Nas Leis, ele elogia o Egito porque lá as figuras boas foram fixadas nos templos e os artistas eram proibidos de inventar. Diz que o que se pintou ou esculpiu dez mil anos antes não era nem melhor nem pior que o de hoje, e insiste: dez mil mesmo, não é modo de dizer.",
+            "Platão achava que sim. Nas Leis, ele elogia o Egito porque lá as posturas e as melodias boas foram fixadas há muito tempo e postas nos templos, e pintores e os outros que faziam figuras eram proibidos de inovar. Diz que o que se pintou ou gravou dez mil anos antes não era nem melhor nem pior que o de hoje, e insiste: dez mil mesmo, não é modo de dizer.",
             "Quem estudou a arte egípcia de perto viu outra coisa. Em 1930, W. Deonna escreveu que as proporções variaram muito, ora curtas, ora alongadas, conforme a época, e que não dá para fixar um cânone só."
           ],
-          "afirma": ["f5"]
+          "afirma": [
+            "f5"
+          ]
         },
         {
           "t": "texto",
@@ -119,11 +176,15 @@
             "A mudança mais famosa veio com o faraó Akhenaton. Para o egiptólogo Arthur Weigall, a arte do reinado dele quis romper com a tradição: poses livres, o andar e o sentar como são. O rei pedia para ser mostrado apoiado num bastão, cuidando dos filhos, comendo.",
             "Bek, o chefe dos escultores, mandou gravar numa rocha de Assuã que era o ajudante que o próprio rei ensinou."
           ],
-          "afirma": ["f6"]
+          "afirma": [
+            "f6"
+          ]
         },
         {
           "t": "fios",
-          "conexoes": ["c-v4-g05ic-akhenaton-arte-egipcia"]
+          "conexoes": [
+            "c-v4-g05ic-akhenaton-arte-egipcia"
+          ]
         }
       ]
     }
@@ -141,7 +202,7 @@
     {
       "id": "f2",
       "tipo": "fato",
-      "texto": "Numa placa de calcário do período ptolomaico (332 a 30 a.C.), usada várias vezes, um artista desenhou uma grade por cima do desenho de um leão, para copiar a imagem em outra superfície.",
+      "texto": "Numa placa de calcário do período ptolomaico (332 a 30 a.C.), usada várias vezes, um artista desenhou uma grade por cima do desenho de um leão, para copiar a imagem em outra superfície. Mais tarde, a placa serviu de bloco de notas, e nela foi escrita a tinta uma lista de nomes, talvez de testemunhas de um negócio.",
       "fonte": "s2",
       "certeza": "alta",
       "ressalva": "",
@@ -159,7 +220,7 @@
     {
       "id": "f4",
       "tipo": "fato",
-      "texto": "O Retrato de um Homem com Coroa de Hera, do período romano (começo a meados do século 2 d.C.), pertence ao grande grupo dos retratos do Faium, nome da região do norte do Egito onde muitos foram achados. Foi pintado numa tábua fina de madeira com encáustica, a cera com pigmento, que dava a impressão de volume e resistia ao clima seco. Esses retratos são muito individuais e parecidos com a vida, e mostram a riqueza de quem é retratado pela roupa e pelas joias. A ficha liga a obra às culturas egípcia e romana, e a bibliografia dela chama esses retratos de retratos de múmia (Mumienporträts, Ritratti di mummie).",
+      "texto": "O Retrato de um Homem com Coroa de Hera, do período romano (começo a meados do século 2 d.C.), pertence ao grande grupo dos retratos do Faium, nome da região do norte do Egito onde muitos foram achados. Este foi pintado numa tábua fina de madeira com encáustica, a cera com pigmento, que dava a impressão de volume e resistia ao clima seco do Egito. Esses retratos são muito individuais e parecidos com a vida, e mostram a riqueza de quem é retratado pela roupa, pelas joias e por enfeites como a coroa de hera dourada. A ficha diz que a obra é egípcia, do Faium, do período romano, e a bibliografia dela chama esses retratos de retratos de múmia (Mumienporträts, Ritratti di mummie).",
       "fonte": "s4",
       "certeza": "alta",
       "ressalva": "",
@@ -175,7 +236,7 @@
       "de_quem": "Platão, nas Leis, e W. Deonna, em Dédale (1930)",
       "lados": [
         {
-          "texto": "Nas Leis, o ateniense diz que no Egito as posturas e as figuras boas foram fixadas há muito tempo e postas nos templos, e que pintores e escultores eram proibidos de inovar. Por isso o que foi pintado ou esculpido ali há dez mil anos, e ele insiste que diz dez mil ao pé da letra, não é nem melhor nem pior do que o de hoje.",
+          "texto": "Nas Leis, o ateniense diz que os egípcios fixaram há muito tempo as posturas e as melodias boas que os jovens deviam praticar, e as expuseram nos templos; fora dessa lista, pintores e todos os que faziam posturas e figuras eram proibidos de inovar. Por isso o que foi pintado ou gravado ali há dez mil anos, e ele insiste que diz dez mil ao pé da letra, não é nem melhor nem pior do que o de hoje, e foi feito com a mesma arte.",
           "de_quem": "Platão, Leis, livro 2, 656d a 657a, na tradução inglesa de R. G. Bury",
           "fonte": "s5"
         },
@@ -221,31 +282,94 @@
   "vozes": [],
   "ver_e_ler": [
     {
-      "site": {"titulo": "A estela de Amenemhat e Hemet no Art Institute of Chicago", "url": "https://www.artic.edu/artworks/127859", "visto_em": "2026-12-24"},
+      "site": {
+        "titulo": "A estela de Amenemhat e Hemet no Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/127859",
+        "visto_em": "2026-12-24"
+      },
       "por_que": "A foto grande da estela, para procurar a cabeça de perfil, os ombros de frente e o filho pequeno."
     },
     {
-      "site": {"titulo": "Retrato de um homem com coroa de hera, do Faium, no Art Institute of Chicago", "url": "https://www.artic.edu/artworks/5519", "visto_em": "2026-12-24"},
+      "site": {
+        "titulo": "Ashley Arico, Reading Ancient Egyptian Art: A Curator Answers Common Questions (Art Institute of Chicago, 2020)",
+        "url": "https://www.artic.edu/articles/824/reading-ancient-egyptian-art-a-curator-answers-common-questions",
+        "visto_em": "2026-12-24"
+      },
+      "por_que": "Uma curadora do museu lê a estela de Amenemhat e Hemet: o que dizem os hieróglifos, por que a comida parece flutuar e o trocadilho dos dez pães."
+    },
+    {
+      "site": {
+        "titulo": "Retrato de um homem com coroa de hera, do Faium, no Art Institute of Chicago",
+        "url": "https://www.artic.edu/artworks/5519",
+        "visto_em": "2026-12-24"
+      },
       "por_que": "Um retrato do Egito romano, pintado com cera, para comparar com o rosto ideal da arte mais antiga."
     },
     {
-      "site": {"titulo": "Platão, Leis, livro 2, 656d, em inglês, no Perseus", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0166:book=2:section=656d", "visto_em": "2026-12-24"},
+      "site": {
+        "titulo": "Platão, Leis, livro 2, 656d, em inglês, no Perseus",
+        "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0166:book=2:section=656d",
+        "visto_em": "2026-12-24"
+      },
       "por_que": "O trecho em que Platão elogia o Egito por não mudar as figuras em dez mil anos."
-    },
-    {
-      "site": {"titulo": "Diodoro da Sicília, Biblioteca histórica, volume 1, tradução de C. H. Oldfather (1933), no Internet Archive", "url": "https://archive.org/details/in.gov.ignca.2849", "visto_em": "2026-12-24"},
-      "por_que": "No livro 1, capítulo 98, a história das duas metades do Apolo de Samos e da medida egípcia."
     }
   ],
-  "perguntas": ["o-que-e-belo", "o-que-acontece-quando-morro"],
-  "revisao_externa": {"pendente": true, "texto": "Ainda não lida por um egiptólogo nem por um historiador da arte antiga."},
-  "fontes": [
-    {"id": "s1", "titulo": "The Art Institute of Chicago, ficha da Estela de Amenemhat e Hemet (1920.262), pela API do museu", "tipo": "museu", "url": "https://api.artic.edu/api/v1/artworks/127859", "visto_em": "2026-12-24"},
-    {"id": "s2", "titulo": "The Art Institute of Chicago, ficha da Placa de dois lados com um leão e aves (1920.254)", "tipo": "museu", "url": "https://www.artic.edu/artworks/93553", "visto_em": "2026-12-24"},
-    {"id": "s3", "titulo": "Diodoro da Sicília, Biblioteca histórica, livro 1, 98, 5 a 9, com as notas de C. H. Oldfather (Loeb, volume 1, 1933), no Internet Archive", "tipo": "primaria", "url": "https://archive.org/details/in.gov.ignca.2849", "autor": "Diodoro da Sicília", "ano": 1933, "visto_em": "2026-12-24"},
-    {"id": "s4", "titulo": "The Art Institute of Chicago, ficha do Retrato de um Homem com Coroa de Hera (1922.4798)", "tipo": "museu", "url": "https://www.artic.edu/artworks/5519", "visto_em": "2026-12-24"},
-    {"id": "s5", "titulo": "Platão, Leis, livro 2, 656d a 657a, tradução de R. G. Bury (1967 e 1968), no Perseus", "tipo": "primaria", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0166:book=2:section=656d", "autor": "Platão", "visto_em": "2026-12-24"},
-    {"id": "s6", "titulo": "Arthur Weigall, The Life and Times of Akhnaton, Pharaoh of Egypt (1910; segunda impressão, 1911), no Projeto Gutenberg", "tipo": "secundaria", "url": "https://www.gutenberg.org/ebooks/62434", "autor": "Arthur Weigall", "ano": 1911, "visto_em": "2026-12-24"}
+  "perguntas": [
+    "o-que-e-belo",
+    "o-que-acontece-quando-morro"
   ],
-  "sobre": "Verbete curto (faixa I) do lote g05ic. Molde cosmovisao com fe_hoje extinta: a arte do Egito antigo como um jeito de ver o mundo, sem culto hoje. As pirâmides, o Livro dos Mortos e Akhenaton têm pontos próprios e não se repetem aqui."
+  "revisao_externa": {
+    "pendente": true,
+    "texto": "Ainda não lida por um egiptólogo nem por um historiador da arte antiga."
+  },
+  "fontes": [
+    {
+      "id": "s1",
+      "titulo": "The Art Institute of Chicago, ficha da Estela de Amenemhat e Hemet (1920.262), pela API do museu",
+      "tipo": "museu",
+      "url": "https://api.artic.edu/api/v1/artworks/127859",
+      "visto_em": "2026-12-24"
+    },
+    {
+      "id": "s2",
+      "titulo": "The Art Institute of Chicago, ficha da Placa de dois lados com um leão e aves (1920.254)",
+      "tipo": "museu",
+      "url": "https://www.artic.edu/artworks/93553",
+      "visto_em": "2026-12-24"
+    },
+    {
+      "id": "s3",
+      "titulo": "Diodoro da Sicília, Biblioteca histórica, livro 1, 98, 5 a 9, com as notas de C. H. Oldfather (Loeb, volume 1, 1933), no Internet Archive",
+      "tipo": "primaria",
+      "url": "https://archive.org/details/in.gov.ignca.2849",
+      "autor": "Diodoro da Sicília",
+      "ano": 1933,
+      "visto_em": "2026-12-24"
+    },
+    {
+      "id": "s4",
+      "titulo": "The Art Institute of Chicago, ficha do Retrato de um Homem com Coroa de Hera (1922.4798)",
+      "tipo": "museu",
+      "url": "https://www.artic.edu/artworks/5519",
+      "visto_em": "2026-12-24"
+    },
+    {
+      "id": "s5",
+      "titulo": "Platão, Leis, livro 2, 656d a 657a, tradução de R. G. Bury (1967 e 1968), no Perseus",
+      "tipo": "primaria",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0166:book=2:section=656d",
+      "autor": "Platão",
+      "visto_em": "2026-12-24"
+    },
+    {
+      "id": "s6",
+      "titulo": "Arthur Weigall, The Life and Times of Akhnaton, Pharaoh of Egypt (1910; segunda impressão, 1911), no Projeto Gutenberg",
+      "tipo": "secundaria",
+      "url": "https://www.gutenberg.org/ebooks/62434",
+      "autor": "Arthur Weigall",
+      "ano": 1911,
+      "visto_em": "2026-12-24"
+    }
+  ],
+  "sobre": "Verbete curto (faixa I) do lote g05ic. Molde cosmovisao com fe_hoje extinta: a arte do Egito antigo como um jeito de ver o mundo, sem culto hoje. As pirâmides, o Livro dos Mortos e Akhenaton têm pontos próprios e não se repetem aqui. Conferido de novo em 24/12/2026: as fichas do Art Institute (pela API), Diodoro 1, 98 na tradução de Oldfather, as Leis de Platão no Perseus e Weigall no Gutenberg foram reabertos; o texto de Platão fala de posturas e melodias, não de figuras, e foi corrigido; o retrato do Faium deixou de valer como regra para todos (a técnica é a deste retrato); a grade é a da placa do leão, não uma regra geral. O texto da curadora Ashley Arico (2020) entrou em Ver e ler, no lugar do Diodoro, que segue nas fontes."
 }

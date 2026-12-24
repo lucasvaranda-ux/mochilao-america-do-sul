@@ -13,16 +13,36 @@
       "regiao": "africa-norte",
       "lat": 25.72,
       "lon": 32.61,
-      "resumo": "Por quase três mil anos, a arte do Egito seguiu regras: cada parte do corpo pelo lado que melhor a mostra, medidas numa grade, imagens feitas para durar e servir aos mortos.",
-      "perguntas": ["o-que-e-belo", "o-que-acontece-quando-morro"],
+      "resumo": "A arte do Egito antigo seguiu convenções: cada parte do corpo pelo lado que melhor a mostra, grades para copiar, imagens para durar e servir aos mortos. Se mudou em três mil anos, se discute.",
+      "perguntas": [
+        "o-que-e-belo",
+        "o-que-acontece-quando-morro"
+      ],
       "estado": "aberto",
       "fontes": [
-        {"titulo": "The Art Institute of Chicago, ficha da Estela de Amenemhat e Hemet (1920.262), pela API do museu", "url": "https://api.artic.edu/api/v1/artworks/127859", "visto_em": "2026-12-24"},
-        {"titulo": "Diodoro da Sicília, Biblioteca histórica, livro 1, capítulo 98, tradução de C. H. Oldfather (Loeb, 1933), no Internet Archive", "url": "https://archive.org/details/in.gov.ignca.2849", "visto_em": "2026-12-24"},
-        {"titulo": "Platão, Leis, livro 2, 656d a 657a, tradução de R. G. Bury, no Perseus", "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0166:book=2:section=656d", "visto_em": "2026-12-24"}
+        {
+          "titulo": "The Art Institute of Chicago, ficha da Estela de Amenemhat e Hemet (1920.262), pela API do museu",
+          "url": "https://api.artic.edu/api/v1/artworks/127859",
+          "visto_em": "2026-12-24"
+        },
+        {
+          "titulo": "Diodoro da Sicília, Biblioteca histórica, livro 1, capítulo 98, tradução de C. H. Oldfather (Loeb, 1933), no Internet Archive",
+          "url": "https://archive.org/details/in.gov.ignca.2849",
+          "visto_em": "2026-12-24"
+        },
+        {
+          "titulo": "Platão, Leis, livro 2, 656d a 657a, tradução de R. G. Bury, no Perseus",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0166:book=2:section=656d",
+          "visto_em": "2026-12-24"
+        },
+        {
+          "titulo": "The Art Institute of Chicago, ficha da Placa de dois lados com um leão e aves (1920.254), período ptolomaico (332 a 30 a.C.)",
+          "url": "https://www.artic.edu/artworks/93553",
+          "visto_em": "2026-12-24"
+        }
       ],
       "certeza": "media",
-      "ressalva": "O que o nó diz das regras vem das fichas do Art Institute e de Diodoro. As datas de começo e de fim são as de costume (os primeiros reis e o fim dos Ptolomeus) e não vêm de uma fonte aberta aqui."
+      "ressalva": "O que o nó diz das convenções vem das fichas do Art Institute e de Diodoro. O fim, 30 a.C., é o do período ptolomaico na ficha do museu; o começo, c. 3000 a.C., é a data de costume para os primeiros reis e não vem de uma fonte aberta aqui."
     },
     {
       "id": "sabedoria-egito-mesopotamia",
@@ -30,24 +50,47 @@
       "dominio": "filosofia",
       "inicio": -2400,
       "fim": -600,
-      "quando_txt": "c. 2400 a.C. (o reinado a que se atribui o Ensinamento de Ptahhotep) a c. 600 a.C. (a cópia do Ensinamento de Amenemope no Museu Britânico)",
+      "quando_txt": "c. 2400 a.C. (o reinado a que se atribui o Ensinamento de Ptahhotep) a c. 600 a 500 a.C. (a cópia do Ensinamento de Amenemope no Museu Britânico)",
       "lugar": "Mênfis e Tebas, no Egito; a Babilônia, na Mesopotâmia",
       "regiao": "africa-norte",
       "lat": 29.85,
       "lon": 31.25,
-      "resumo": "Conselhos de um velho para quem vai servir: falar bem, ouvir, ser justo. No Egito e na Babilônia, escribas os escreveram; parte deles reaparece no livro bíblico dos Provérbios.",
-      "perguntas": ["como-viver-bem", "por-que-existe-o-mal"],
+      "resumo": "Conselhos de um velho para quem vai servir: falar bem, ouvir, ser justo. No Egito, escribas os escreveram; na Babilônia, um poema perguntou por que o justo sofre. Parte volta nos Provérbios.",
+      "perguntas": [
+        "como-viver-bem",
+        "por-que-existe-o-mal"
+      ],
       "estado": "aberto",
       "fontes": [
-        {"titulo": "The Instruction of Ptah-hotep and the Instruction of Ke'gemni, tradução de Battiscombe G. Gunn (1906), no Projeto Gutenberg", "url": "https://www.gutenberg.org/ebooks/30508", "visto_em": "2026-12-24"},
-        {"titulo": "E. A. Wallis Budge, The Teaching of Amen-em-apt, son of Kanekht (1924), no Internet Archive", "url": "https://archive.org/details/teachingofamenem0000eawa", "visto_em": "2026-12-24"},
-        {"titulo": "S. Langdon, Babylonian Wisdom (1923), no Internet Archive", "url": "https://archive.org/details/babylonianwisdom0000slan", "visto_em": "2026-12-24"},
-        {"titulo": "Wikipedia em inglês, verbete Instruction of Amenemope", "url": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope", "visto_em": "2026-12-24"},
-        {"titulo": "Wikipedia em inglês, verbete Djedkare Isesi", "url": "https://en.wikipedia.org/wiki/Djedkare_Isesi", "visto_em": "2026-12-24"}
+        {
+          "titulo": "The Instruction of Ptah-hotep and the Instruction of Ke'gemni, tradução de Battiscombe G. Gunn (1906), no Projeto Gutenberg",
+          "url": "https://www.gutenberg.org/ebooks/30508",
+          "visto_em": "2026-12-24"
+        },
+        {
+          "titulo": "E. A. Wallis Budge, The Teaching of Amen-em-apt, son of Kanekht (1924), no Internet Archive",
+          "url": "https://archive.org/details/teachingofamenem0000eawa",
+          "visto_em": "2026-12-24"
+        },
+        {
+          "titulo": "S. Langdon, Babylonian Wisdom (1923), no Internet Archive",
+          "url": "https://archive.org/details/babylonianwisdom0000slan",
+          "visto_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wikipedia em inglês, verbete Instruction of Amenemope",
+          "url": "https://en.wikipedia.org/wiki/Instruction_of_Amenemope",
+          "visto_em": "2026-12-24"
+        },
+        {
+          "titulo": "Wikipedia em inglês, verbete Djedkare Isesi",
+          "url": "https://en.wikipedia.org/wiki/Djedkare_Isesi",
+          "visto_em": "2026-12-24"
+        }
       ],
       "certeza": "media",
-      "ressalva": "Os textos foram lidos em traduções antigas (Gunn, 1906; Langdon, 1923; Budge, 1924). As datas em anos (c. 2400 a.C. para o rei Isesi e c. 600 a.C. para a cópia de Amenemope) vêm da Wikipedia e não de uma fonte aberta aqui."
+      "ressalva": "Os textos foram lidos em traduções antigas (Gunn, 1906; Langdon, 1923; Budge, 1924). As datas em anos (c. 2400 a.C. para o rei Isesi e c. 600 a 500 a.C. para a cópia de Amenemope, que a tabela da Wikipedia põe no fim da 26ª ou no começo da 27ª dinastia) vêm da Wikipedia e não de uma fonte aberta aqui."
     }
   ],
-  "sobre": "Lote g05ic do G5 (faixa I, verbetes curtos): arte-egipcia e sabedoria-egito-mesopotamia, os dois já existentes em nos.json, abertos aqui. Pesquisa de 24/12/2026. Em sabedoria-egito-mesopotamia o domínio continua filosofia (o de nos.json; a lista diz letras): o nó trata de como viver bem e de por que o justo sofre, e já ocupa o lugar dos primeiros conselhos antes da filosofia. A região continua africa-norte (a lista diz oriente-medio): o centro do nó é o Egito, e o pino fica em Mênfis. O título passa a ser o da lista. Desta rede não abriram etcsl.orinst.ox.ac.uk (as Instruções de Shuruppak ficaram de fora), penelope.uchicago.edu, a página web do Met e as imagens do Met (images2.metmuseum.org); a página da estela no site do Art Institute entra em laço de redirecionamento, e por isso a ficha foi lida pela API do museu; o Commons respondeu 429."
+  "sobre": "Lote g05ic do G5 (faixa I, verbetes curtos): arte-egipcia e sabedoria-egito-mesopotamia, os dois já existentes em nos.json, abertos aqui. Pesquisa de 24/12/2026. Em sabedoria-egito-mesopotamia o domínio continua filosofia (o de nos.json; a lista diz letras): o nó trata de como viver bem e de por que o justo sofre, e já ocupa o lugar dos primeiros conselhos antes da filosofia. A região continua africa-norte (a lista diz oriente-medio): o centro do nó é o Egito, e o pino fica em Mênfis. O título passa a ser o da lista. Desta rede não abriram etcsl.orinst.ox.ac.uk (as Instruções de Shuruppak ficaram de fora), penelope.uchicago.edu, a página web do Met e as imagens do Met (images2.metmuseum.org); a página da estela no site do Art Institute entra em laço de redirecionamento, e por isso a ficha foi lida pela API do museu; o Commons respondeu 429. Conferência de 24/12/2026: fontes reabertas, resumos ajustados ao que elas dizem (a grade é a da placa do leão; a Babilônia entra pelo poema do justo que sofre, não por conselhos)."
 }
