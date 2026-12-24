@@ -49,23 +49,23 @@
        },
        {
         "povo": "Umbandistas e quimbandeiros, no Brasil",
-        "no": "quimbanda",
-        "afirma": "f3",
-        "parecido": "o mesmo nome",
-        "diferente": "é uma falange de entidades, não uma mulher só",
-        "contato": "nao-se-sabe",
-        "conexao": "c-v4-g18ia-padilha-quimbanda"
+        "no": "umbanda",
+        "afirma": "f5",
+        "parecido": "uma mulher poderosa, amada e temida",
+        "diferente": "é uma força que trabalha como um exu, numa falange de pombagiras, não uma mulher só da história",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ia-padilha-umbanda"
        }
       ]
      },
-     "descricao": "Uma tabela com duas linhas. Castelhanos, nos romances: Maria de Padilha é a amante do rei Pedro, e o romance a liga à morte da rainha Branca. Umbandistas e quimbandeiros, no Brasil: Maria Padilha é uma falange de pombagiras, que se diz inspirada na mulher de Castela. Nas duas linhas, o caminho entre uma e outra não foi aberto aqui."
+     "descricao": "Uma tabela com duas linhas. Castelhanos, nos romances: Maria de Padilha é a amante do rei Pedro, e o romance a liga à morte da rainha Branca. Umbandistas e quimbandeiros, no Brasil: Maria Padilha é uma pombagira, uma força feminina que trabalha como um exu, e se diz que a falange foi inspirada na mulher de Castela. Entre uma linha e outra, o caminho é uma leitura de estudiosa, não um contato provado por documento."
     },
     {
      "t": "texto",
      "id": "b2",
      "titulo": "Castela: o romance de Dona María",
      "texto": [
-      "Um romance anônimo, cantado e depois impresso nas coleções da Espanha, põe na boca do rei Pedro: Dona María de Padilla, não fiqueis triste, não; se me casei duas vezes, foi pelo vosso amor, e para fazer pouco de Dona Branca de Borbón.",
+      "Um romance anônimo, que Agustín Durán juntou no Romancero general, põe na boca do rei Pedro: Dona María de Padilla, não fiqueis triste, não; se me casei duas vezes, foi pelo vosso amor, e para fazer pouco de Dona Branca de Borbón.",
       "O rei manda bordar um pendão cor de sangue e chama Alonso Ortiz para matar a rainha. Ortiz recusa: quem mata a sua senhora é traidor. O rei manda então dois maceiros, que encontram a rainha rezando."
      ],
      "afirma": [
@@ -77,9 +77,11 @@
      "id": "b3",
      "titulo": "Brasil: uma falange de pombagiras",
      "texto": [
-      "Na Umbanda e na Quimbanda, Maria Padilha é uma falange, um grupo de pombagiras, e se diz que o arquétipo dela foi inspirado na María de Padilla de Castela. As cores dela são o vermelho e o preto. Em Teresina, no Piauí, uma festa de Maria Padilha reúne terreiros todo ano desde o começo do século 21."
+      "Para a maioria dos umbandistas, as pombagiras são exus femininos. Numa pesquisa em terreiros de São Paulo, perguntaram a uma Maria Padilha como ela é. A resposta: mulher, a mulher mais linda, a mais vivida na terra de vocês, uma mulher que passou de geração em geração. E ela disse que não trata só de amor: é uma força feminina, mas igual a um exu.",
+      "Na Umbanda e na Quimbanda, Maria Padilha é uma falange, um grupo de pombagiras, e se diz que ela foi inspirada na María de Padilla de Castela. As cores dela costumam ser o vermelho e o preto."
      ],
      "afirma": [
+      "f5",
       "f3"
      ]
     }
@@ -94,16 +96,18 @@
      "id": "b4",
      "texto": [
       "O que se prova com documento é a mulher de Castela. A crônica de Pero López de Ayala conta que o rei, indo a Gijón em 1352, tomou Dona María de Padilla, uma donzela muito formosa. Em 1353, logo depois de casar em Valladolid com Dona Branca de Borbón, o rei partiu para Montalbán, onde ela estava.",
-      "María morreu em Sevilha em 1361, o mesmo ano em que a rainha Branca foi morta. Em 1362, nas Cortes de Sevilha, o rei disse que tinha sido casado com ela e fez jurar o filho dele, Alfonso. Entre ela e a pombagira, o nome é o mesmo e a lembrança de um amor de rei também; o caminho, passo a passo, ainda não foi aberto neste ponto."
+      "María morreu em Sevilha em 1361, o mesmo ano em que a rainha Branca foi morta. Em 1362, nas Cortes de Sevilha, o rei disse que tinha sido casado com ela e fez jurar o filho dele, Alfonso.",
+      "Entre a dama de Castela e a pombagira, quem estudou o caminho foi Marlyse Meyer, num livro de 1993 com o subtítulo de amante de um rei de Castela a pombagira de umbanda. A análise dela passa pelas feiticeiras dos séculos 16 e 17. O nome é o mesmo; o caminho entre as duas vem da leitura de uma estudiosa."
      ],
      "afirma": [
       "f1",
-      "f3"
+      "f6"
      ]
     },
     {
      "t": "fios",
      "conexoes": [
+      "c-v4-g18ia-padilha-umbanda",
       "c-v4-g18ia-padilha-quimbanda"
      ]
     }
@@ -151,10 +155,10 @@
   {
    "id": "f3",
    "tipo": "tradicao",
-   "texto": "Na Umbanda e na Quimbanda, Maria Padilha é uma falange, um grupo de pombajiras ou inzilas, e o arquétipo dessa falange teria sido inspirado em María de Padilla, a amante do rei Pedro I de Castela, que, um ano depois de morta, o rei declarou diante dos nobres de Sevilha ter sido a sua única esposa verdadeira. As cores dela são o vermelho e o preto. Em Teresina, no Piauí, uma festa de Maria Padilha reúne terreiros desde o começo do século 21.",
+   "texto": "Na Umbanda e na Quimbanda, Maria Padilha é uma falange, um grupo de pombajiras ou inzilas, e o arquétipo dessa falange teria sido inspirado em María de Padilla, a amante do rei Pedro I de Castela, que, um ano depois de morta, o rei declarou diante dos nobres de Sevilha ter sido a sua única esposa verdadeira. As cores preferidas dela costumam ser o vermelho e o preto.",
    "fonte": "s3",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em português, que se apoia em textos de imprensa e de sites religiosos; as fontes dela não foram abertas aqui, e nenhum livro de terreiro foi lido.",
+   "ressalva": "Vem só da Wikipedia em português, que se apoia em textos de imprensa e de sites religiosos; as fontes dela não foram abertas aqui, e nenhum livro de terreiro foi lido.",
    "de_quem": "umbandistas e quimbandeiros, segundo a Wikipedia em português",
    "conferido_em": "2026-12-24"
   },
@@ -166,6 +170,26 @@
    "certeza": "alta",
    "ressalva": "",
    "de_quem": "Reginaldo Prandi, O Brasil com axé (2004)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Para a maioria dos umbandistas, as pombagiras são exus femininos. Numa pesquisa em seis terreiros de umbanda do estado de São Paulo, perguntaram a uma pombagira Maria Padilha como é Maria Padilha. Ela respondeu: mulher, é a mulher, a mulher mais linda, a mais vivida na terra de vocês, uma mulher que passou de geração em geração. E disse que não trata só de problema amoroso: é uma força que é feminina, mas é exatamente como um exu, não tem diferença.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a pombagira Maria Padilha de uma médium de Jardinópolis (SP), entrevistada na pesquisa de Mariana Leal de Barros e José Francisco Miguel Henriques Bairrão (2015)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Marlyse Meyer escreveu em 1993 o livro Maria Padilha e toda a sua quadrilha, com o subtítulo de amante de um rei de Castela a pombagira de umbanda. A análise dela remonta às feiticeiras dos séculos 16 e 17. Para Meyer, as pombagiras pertencem ao mesmo mundo de representações de Exu.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem do resumo de Barros e Bairrão (2015); o livro de Meyer, os processos da Inquisição e as feiticeiras que ela estuda não foram abertos aqui.",
+   "de_quem": "Marlyse Meyer (1993), segundo Mariana Leal de Barros e José Francisco Miguel Henriques Bairrão (2015)",
    "conferido_em": "2026-12-24"
   }
  ],
@@ -180,6 +204,12 @@
    "id": "v-maria-padilha-c2",
    "tipo": "conexao",
    "conexao": "c-v4-g18ia-padilha-quimbanda"
+  },
+  {
+   "id": "v-maria-padilha-c3",
+   "tipo": "pergunta",
+   "frente": "Que subtítulo Marlyse Meyer deu ao livro de 1993 sobre Maria Padilha?",
+   "verso": "De amante de um rei de Castela a pombagira de umbanda."
   }
  ],
  "vozes": [],
@@ -199,6 +229,14 @@
     "visto_em": "2026-12-24"
    },
    "por_que": "Como exus e pombagiras foram tomados por figuras do diabo."
+  },
+  {
+   "site": {
+    "titulo": "Mariana Leal de Barros e José Bairrão, Performances de gênero na umbanda (2015), na SciELO",
+    "url": "https://www.scielo.br/j/rieb/a/X4H65Gj37NQqctdySqMGS5c/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Uma pesquisa em terreiros de São Paulo que ouve as médiuns e as próprias pombagiras, Maria Padilha entre elas."
   }
  ],
  "perguntas": [
@@ -242,7 +280,16 @@
    "autor": "Reginaldo Prandi",
    "ano": 2004,
    "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Mariana Leal de Barros e José Francisco Miguel Henriques Bairrão, Performances de gênero na umbanda: a pombagira como interpretação afro-brasileira de mulher?, Revista do Instituto de Estudos Brasileiros, número 62, 2015, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rieb/a/X4H65Gj37NQqctdySqMGS5c/?lang=pt",
+   "autor": "Mariana Leal de Barros e José Francisco Miguel Henriques Bairrão",
+   "ano": 2015,
+   "visto_em": "2026-12-24"
   }
  ],
- "sobre": "A passagem de Castela aos terreiros, pela feitiçaria ibérica e pelos processos da Inquisição (Marlyse Meyer, Maria Padilha e toda a sua quadrilha, 1993, e o artigo dela na Revista USP; Laura de Mello e Souza, O diabo e a Terra de Santa Cruz, 1986; o artigo de Afro-Ásia 66, 2022), não pôde ser aberta: revistas.usp.br, redalyc.org e doaj.org recusam a conexão, e o livro de Souza só está para empréstimo no Internet Archive. Por isso o verbete não afirma o caminho. Ver o pedido em nos/g18ia.json."
+ "sobre": "A passagem de Castela aos terreiros, pela feitiçaria ibérica e pelos processos da Inquisição (Marlyse Meyer, Maria Padilha e toda a sua quadrilha, 1993, e o artigo dela na Revista USP; Laura de Mello e Souza, O diabo e a Terra de Santa Cruz, 1986; o artigo de Afro-Ásia 66, 2022), não pôde ser aberta: revistas.usp.br, redalyc.org e doaj.org recusam a conexão, e o livro de Souza só está para empréstimo no Internet Archive. Na conferência entrou o artigo de Barros e Bairrão (2015, na SciELO), que dá a voz de dentro e resume a tese de Meyer; o caminho segue como leitura, não como contato provado. Ver o pedido em nos/g18ia.json."
 }
