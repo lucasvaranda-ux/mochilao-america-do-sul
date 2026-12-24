@@ -45,7 +45,7 @@ const CATS = [
   ['base', 'base.json: 7 domínios, 8 eras sem buraco, regiões, 10 perguntas, 15 tipos de conexão, 6 lentes'],
   ['nos', 'nós: esquema, datas (início antes do fim), regiões, esqueleto "baixa" com ressalva, aberto com fonte, 240 ou mais'],
   ['remendos', 'remendos em fonte/nos-abertos/: só nós que existem (ou "novo": true), um grupo por nó'],
-  ['trilha', 'trilha.json: três voltas, unidades com ficha e âncora que existe'],
+  ['trilha', 'trilha.json: quatro voltas, unidades com ficha e âncora que existe'],
   ['midias', 'mídias: vídeo com id do YouTube, título, canal, trecho e oEmbed; filme com ano e IMDb; livro com tradutor; imagem com licença livre e os dois arquivos'],
   ['conexoes', 'conexões e fios: tipo conhecido, leitura nunca "alta", documentada com fonte, "sem contato provado", sem duplicata'],
   ['unidades', 'unidades: esquema, sessões e blocos, afirmações com fonte, grau e tipo, referências (nó, mídia, peça, conexão, princípio, aposta)'],
@@ -271,7 +271,7 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   const FORTES_V1_IDS = ['c-forte-buda-de-toga', 'c-forte-aristoteles-deserto', 'c-forte-cinco-vozes', 'c-forte-paraiso', 'c-forte-prensa-teses', 'c-forte-onda-arles', 'c-forte-vulcao-frankenstein', 'c-forte-dezesseis', 'c-forte-schopenhauer-upanixades', 'c-forte-kandinsky-teosofia'];
   const nV1 = C.filter(c => V1.has(c.grupo) || FORTES_V1_IDS.includes(c.id)).length;
   ok(nV1 >= 60 && nV1 <= 120, 'a volta 1 tem de 60 a 90 conexões, como o plano pede (folga até 120): ' + nV1);
-  { const CU = C.filter(c => !/^c-v4-/.test(c.id)); ok(CU.length >= 6 * US.length && CU.length <= 12 * US.length, 'as conexões das unidades (sem as dos verbetes da volta 4) são de 6 a 12 por unidade com arquivo (' + US.length + ' unidades): ' + CU.length); }
+  { const CU = C.filter(c => !/^c-v4-/.test(c.id)), U3 = US.filter(u => u.volta <= 3); ok(CU.length >= 6 * U3.length && CU.length <= 12 * U3.length, 'as conexões das unidades das voltas 1 a 3 (sem as da volta 4, que vêm dos verbetes) são de 6 a 12 por unidade com arquivo (' + U3.length + ' unidades): ' + CU.length); }
   // as 15 fortes da trilha (desenho da trilha, seção 3): a 10 caiu na conferência e as reservas entraram
   const FORTES = { 1: 'c-u02-cabeca-de-boi', 2: 'c-forte-buda-de-toga', 3: 'c-forte-aristoteles-deserto', 4: 'c-forte-cinco-vozes', 5: 'c-u02-diluvio', 6: 'c-u07-jones-familia', 7: 'c-forte-paraiso', 8: 'c-forte-prensa-teses', 9: 'c-forte-onda-arles', 10: 'c-forte-schopenhauer-upanixades', 11: 'c-u09-kardec-umbanda', 12: 'c-u09-umbanda-quimbundo', 13: 'c-u01-gobekli-agricultura', 14: 'c-forte-vulcao-frankenstein', 15: 'c-forte-dezesseis', reserva: 'c-forte-kandinsky-teosofia' };
   const faltaF = Object.entries(FORTES).filter(([, id]) => !CID.has(id));
@@ -515,7 +515,20 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
   const fioT = fios.find(x => x.id === 'fio-o-terreiro-sete-vezes');
   if (fioT && !fioT.passos.slice(1, 8).every(p => /^Com .+(herdeiro|aplicação do Aprendiz|o próprio autor)/.test(p.ponte || ''))) probFi3.push('fio-o-terreiro-sete-vezes: cada ponte de lente diz a marca de origem da célula');
   if (fioT && fioT.pergunta !== 'Quem tem o direito de explicar?') probFi3.push('fio-o-terreiro-sete-vezes: a pergunta do desenho');
-  ok(probFi3.length === 0 && fios.length === 14, 'volta 3: os 3 fios prontos do desenho (14 no atlas), na ordem dos nós, cada passo numa unidade que o lista, com ponte; o do terreiro com a marca de origem de cada célula' + (probFi3.length ? ': ' + probFi3.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
+  ok(probFi3.length === 0 && fios.length >= 14, 'volta 3: os 3 fios prontos do desenho (14 ou mais no atlas), na ordem dos nós, cada passo numa unidade que o lista, com ponte; o do terreiro com a marca de origem de cada célula' + (probFi3.length ? ': ' + probFi3.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
+  // etapa 1 da expansão: os 17 fios dos temas essenciais (24/12/2026)
+  const FIOS_E1 = ['fio-o-comeco-contado', 'fio-procurando-noe', 'fio-quem-le-o-ceu', 'fio-a-arvore-do-meio', 'fio-a-terra-chamada-mae', 'fio-o-malandro-sagrado', 'fio-as-mascaras-do-diabo', 'fio-matar-casar-ou-rezar', 'fio-o-santo-guerreiro', 'fio-para-onde-vao-os-mortos', 'fio-fim-do-mundo', 'fio-sacrificio', 'fio-ritos-de-passagem', 'fio-viajar-ou-receber', 'fio-a-planta-que-mostra', 'fio-uma-palavra-para-muitos', 'fio-a-outra-face'];
+  const probFiE1 = [];
+  for (const id of FIOS_E1) {
+    const f = fios.find(x => x.id === id);
+    if (!f) { probFiE1.push(id + ' falta'); continue; }
+    if (f.passos.length < 5 || f.passos.length > 8) probFiE1.push(id + ': 5 a 8 passos');
+    f.passos.forEach((ps, i) => {
+      if (i < f.passos.length - 1 && !/contato (é )?provado/i.test(ps.ponte || '')) probFiE1.push(id + ' passo ' + (i + 1) + ': a ponte diz se há contato provado');
+      if (i === f.passos.length - 1 && ps.ponte) probFiE1.push(id + ': o último passo sem ponte');
+    });
+  }
+  ok(probFiE1.length === 0 && fios.length === 14 + FIOS_E1.length, 'etapa 1: os 17 fios dos temas essenciais (31 no atlas), de 5 a 8 passos, cada ponte dizendo se há contato provado' + (probFiE1.length ? ': ' + probFiE1.slice(0, 4).join('; ') : ' (' + fios.length + ')'));
 
   // os nós novos (seção 4): abertos, com fonte; os que saem de esqueleto, abertos
   const NOS_V3 = ['vaca-sagrada', 'john-frum', 'tabu-do-porco', 'hinduismo-bali', 'taiping', 'canudos', 'teologia-libertacao', 'guerra-camponeses', 'azande-oraculo', 'lente-geertz', 'lente-harris', 'lente-tylor-frazer', 'sonho-aborigine', 'hinduismo-bhakti', 'revolucao-industrial'];
@@ -686,6 +699,51 @@ if (ok(DADOS.atlas && DADOS.conexoes && DADOS.midias && US.length, 'dados gerado
     }
   }
   ok(piorMix >= 4.5, 'a tinta passa de 4,5 sobre toda mistura opaca de cor dos CSS das frentes, nos dois temas e com o acento de cada domínio (pior ' + piorMix.toFixed(2) + (piorMix < 4.5 ? ': ' + ondeMix : '') + ')');
+}
+
+// ---------- volta 4 na trilha (24/12/2026): as cosmovisões e as grandes histórias, com a U35 de porta ----------
+// A volta 4 é um caminho entre os verbetes: a U35 tem 5 a 7 sessões, só peças genéricas, blocos "verbete" que apontam
+// para verbetes e seções que existem, o selo de leitura externa (é de fé, pelos domínios) e o jogo "escreva" no fim.
+// E nada no código, no CSS ou em trilha.json diz mais "três voltas" nem que a trilha termina na U34.
+if (DADOS.atlas) {
+  const prob4 = [];
+  const V4T = F.trilha.voltas[3], U35 = 'u35-muitos-nomes';
+  if (F.trilha.voltas.length !== 4) prob4.push('trilha.json com quatro voltas (' + F.trilha.voltas.length + ')');
+  if (!V4T || V4T.id !== 'v4' || V4T.n !== 4 || V4T.aberta !== true || V4T.titulo !== 'As cosmovisões e as grandes histórias' || !(V4T.pergunta || '').trim() || !(V4T.nota || '').trim()) prob4.push('a volta 4 aberta, "As cosmovisões e as grandes histórias", com pergunta e nota');
+  if (!V4T || JSON.stringify(V4T.unidades) !== JSON.stringify([U35])) prob4.push('a volta 4 tem a U35, e só ela, entre as unidades');
+  if (!V4T || !Array.isArray(V4T.previstas) || V4T.previstas.length !== 13 || !V4T.previstas.every(x => typeof x === 'string' && x.trim()) || V4T.previstas[V4T.previstas.length - 1] !== 'As convergências: o que se repete, e por quê') prob4.push('as 13 previstas da volta 4, na ordem, terminando nas convergências');
+  const tr35 = (F.trilha.unidades || []).find(u => u.id === U35);
+  const u35 = JSON.parse(await le('aprendiz/dados/u/' + U35 + '.json').catch(() => 'null'));
+  if (!tr35 || tr35.n !== 35 || tr35.volta !== 4 || !u35 || tr35.titulo !== u35.titulo || tr35.curto !== u35.curto || tr35.pergunta !== u35.pergunta || tr35.dominio !== u35.dominio || JSON.stringify(tr35.dominios2) !== JSON.stringify(u35.dominios2) || tr35.ancora !== (u35.ancora || {}).no) prob4.push('a entrada da U35 em trilha.json (n 35, volta 4) igual ao arquivo da unidade');
+  const r35 = DADOS.atlas.unidades.find(u => u.id === U35);
+  if (!r35 || r35.volta !== 4 || r35.estado !== 'pronta' || !(DADOS.atlas.trilha.voltas[3] || {}).aberta) prob4.push('a U35 pronta no atlas, na volta 4 aberta');
+  if (u35) {
+    const ss = u35.sessoes || [], blocos = ss.flatMap(s => s.blocos || []);
+    if (ss.length < 5 || ss.length > 7) prob4.push('U35: 5 a 7 sessões (' + ss.length + ')');
+    const fontes = new Set((u35.fontes || []).map(f => f.id));
+    const afs = u35.afirmacoes || [];
+    if (afs.length < 10 || afs.some(a => !fontes.has(a.fonte) || !['alta', 'media', 'baixa'].includes(a.certeza) || (a.certeza !== 'alta' && !(a.ressalva || '').trim()))) prob4.push('U35: 10 afirmações ou mais, cada uma com fonte da unidade e grau (ressalva fora do "alta")');
+    const vbs = blocos.filter(b => b.t === 'verbete');
+    if (vbs.length < 2) prob4.push('U35: dois blocos "verbete" ou mais (' + vbs.length + ')');
+    for (const b of vbs) {
+      const v = await lerJ('aprendiz/dados/v/' + b.no + '.json').catch(() => null);
+      if (!v || !(v.secoes || []).some(s => s.id === b.secao)) prob4.push('U35: o bloco "verbete" ' + b.no + ' › ' + b.secao + ' aponta para verbete e seção que existem');
+      if (!(u35.nos || []).includes(b.no)) prob4.push('U35: ' + b.no + ' (de um bloco "verbete") na lista de nós');
+    }
+    if (JSON.stringify((r35 || {}).verbetes || []) !== JSON.stringify([...new Set(vbs.map(b => b.no))])) prob4.push('atlas.json: a U35 lista os verbetes dos blocos (o "Guardar" leva estes)');
+    const pecas = [...new Set(blocos.filter(b => b.t === 'peca').map(b => b.peca))];
+    if (!pecas.length || pecas.some(pc => !(F.base.pecas_genericas || []).includes(pc))) prob4.push('U35: só peças genéricas (' + pecas.join(', ') + ')');
+    const ult = (ss[ss.length - 1] || {}).blocos || [], fim = ult[ult.length - 1] || {};
+    if (!(fim.t === 'jogo' && fim.jogo === 'escreva' && (fim.texto || '').trim())) prob4.push('U35: a última sessão termina no jogo "escreva"');
+    const deFe = u35.dominio === 'fe' || (u35.dominios2 || []).includes('fe');
+    if (deFe && !(u35.revisao_externa && u35.revisao_externa.pendente === true && /^Ainda não lida por /.test(u35.revisao_externa.texto || ''))) prob4.push('U35 (de fé pelos domínios): o selo "Ainda não lida por…"');
+    if (deFe && !((u35.lentes || []).length >= 3 && u35.lentes[0].id === 'tradicao')) prob4.push('U35 (de fé pelos domínios): 3 lentes ou mais, a da tradição primeiro');
+  }
+  // nada diz "três voltas" (código, CSS, casca, trilha.json); o fecho da U34 não diz mais que a trilha termina ali
+  const arqs = [...(await arvore('aprendiz/modos/')), ...(await arvore('aprendiz/css/')), ...(await arvore('aprendiz/pecas/')), 'aprendiz/app.js', 'aprendiz/base.js', 'aprendiz/guarda.js', 'aprendiz/sw.js', 'aprendiz/aprendiz.css', 'aprendiz.html', 'aprendiz/fonte/trilha.json'].filter(p => /\.(js|css|html|json)$/.test(p));
+  for (const a of arqs) { const x = await le(a).catch(() => ''); if (/tr[eê]s voltas|3 voltas|trilha termina/i.test(x)) prob4.push(a + ': ainda diz "três voltas" ou "a trilha termina"'); }
+  if (/^A trilha termina/.test((F.trilha.voltas[2].fecho || {}).texto || '')) prob4.push('o fecho da U34 ainda diz que a trilha termina ali');
+  ok(prob4.length === 0, 'volta 4 na trilha: aberta, com a U35 e as 13 previstas; a U35 com 5 a 7 sessões, afirmações com fonte e grau, blocos "verbete" em verbetes e seções que existem, só peças genéricas, o selo de leitura externa e o "escreva" no fim; nada diz "três voltas"' + (prob4.length ? '\n        ' + prob4.slice(0, 10).join('\n        ') : ''));
 }
 
 // ---------- volta 4 e verbetes (expansão v4; aprendiz/CONTRATO.md, seção 13, e rascunho/aprendiz-v4/CONTRATO.md) ----------
@@ -1046,7 +1104,8 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   // volta 4: o cache dos verbetes, o modo ponto, as 4 peças, os CSS novos, a Estante e a busca no texto; "Guardar" leva só os pontos abertos
   {
     const probSw = [];
-    if (!/var VERSAO = 'v4'/.test(sw)) probSw.push("VERSAO 'v4'");
+    // v5 desde a volta 4 na trilha (24/12/2026): a U35, o bloco "verbete" na unidade e os verbetes dela no "Guardar"
+    if (!/var VERSAO = 'v5'/.test(sw)) probSw.push("VERSAO 'v5'");
     if (!/var VERBETES = 'aprendiz-verbetes'/.test(sw) || !/function ehVerbete\(p\) \{ return p\.indexOf\(R \+ 'dados\/v\/'\) === 0; \}/.test(sw)) probSw.push('cache aprendiz-verbetes para dados/v/');
     if (!/ehVerbete\(p\) \? VERBETES : DADOS/.test(sw)) probSw.push('o verbete vai para o cache próprio (rede primeiro, cópia sem rede)');
     if (!/caches\.delete\(VERBETES\)/.test(sw)) probSw.push('"esquece" apaga os verbetes também');

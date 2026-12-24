@@ -72,3 +72,51 @@
 .br-no-acoes { display: flex; flex-wrap: wrap; gap: 2px 16px; margin: 4px 0 0; }
 .br-estudar { text-decoration-thickness: 2px; text-decoration-color: var(--acento); }
 .br-ponte-conv { border-left: 3px solid var(--acento); padding-left: 12px; }
+
+/* ---------- a volta 4 na Trilha (24/12/2026): quatro voltas no segmentado e as unidades previstas ----------
+   Com mais de uma volta aberta, cada botão do segmentado tem duas linhas ("Volta 4" e o título), numa grade: duas
+   colunas no celular, uma por volta a partir de 640 px. No computador não é a fileira de pílulas do celular esticada:
+   os quatro cabem lado a lado, com a mesma altura. O ponto entre o número e o título (" · ") só some da tela. */
+.tr-vseg[data-n] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 8px; }
+.tr-vseg[data-n] button {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 2px;
+  min-height: var(--toque); padding: 8px 12px 9px; border-radius: var(--raio-p); text-align: left; white-space: normal; line-height: 1.25;
+}
+.tr-vseg-p { display: none; }
+.tr-vseg-n { font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .8; }
+.tr-vseg-t { font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+@media (min-width: 640px) {
+  .tr-vseg[data-n="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tr-vseg[data-n="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+/* as unidades que ainda vão chegar: no fim da volta (o título provisório, sem link) e, recolhidas, no caminho */
+.tr-prev { margin-top: 22px; padding: 14px 16px 16px; border: 1px dashed var(--linha); border-radius: var(--raio); }
+.tr-prev > .k { margin: 0 0 4px; }
+.tr-prev > p { margin: 0 0 10px; max-width: 72ch; }
+.tr-prev-l { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+.tr-prev-l li { padding: 7px 10px; border-radius: var(--raio-p); background: var(--s1); border: 1px dashed var(--linha); color: var(--tinta2); font-size: 14px; line-height: 1.35; }
+.tr-prev-d { margin: 6px 0 0 8px; }
+.tr-prev-d > summary { cursor: pointer; color: var(--tinta2); min-height: 32px; display: flex; align-items: center; }
+.tr-prev-d .tr-prev-l { grid-template-columns: minmax(0, 1fr); gap: 2px; margin: 4px 0 0; }
+.tr-prev-d .tr-prev-l li { padding: 3px 8px; border: 0; background: none; font-size: 13px; }
+
+/* ---------- a seção de um verbete dentro de uma sessão (bloco "verbete", volta 4) ---------- */
+.bl-verbete { padding: 14px 16px 16px; border: 1px solid var(--linha); border-left: 4px solid var(--acento); border-radius: var(--raio); background: var(--s1); }
+.vb-cab { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+.vb-cab > p { margin: 0; }
+.vb-cab > .k { flex-basis: 100%; }
+.vb-no { font-family: var(--serifa); font-size: 21px; font-weight: 600; line-height: 1.2; }
+.vb-no a { display: inline-flex; align-items: center; gap: 7px; color: inherit; text-decoration-color: var(--acento); text-underline-offset: 3px; }
+.vb-no .glifo { flex: none; fill: var(--acento); }
+.bl-verbete .vb-sec { margin: 10px 0 2px; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--tinta2); }
+.vb-corpo > .vb-b { margin: 12px 0 0; }
+.vb-corpo .bl-texto h3 { font-size: 18px; }
+.vb-corpo .bl-foto, .vb-corpo .bl-peca { margin: 0; }
+.vb-pe { margin: 16px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+
+/* ---------- Lição de casa: com quatro voltas, "Volta" uma vez e o número em cada botão ---------- */
+.casa-voltas-l { display: flex; align-items: center; gap: 8px; margin: 10px 0; }
+.casa-voltas-l .casa-voltas { margin: 0; flex-wrap: wrap; }
+.casa-voltas-l .casa-voltas button { min-width: 44px; padding-left: 12px; padding-right: 12px; }
+.casa-voltas-k { flex: none; font-weight: 700; }
+.fecho-seg { margin: 0; font-weight: 600; }

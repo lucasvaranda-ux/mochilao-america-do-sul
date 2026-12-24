@@ -1,8 +1,10 @@
-// Aprendiz: a Trilha (#/trilha). A direção sugerida, sem trancar nada: as três voltas à vista e abertas
-// (um segmentado entre elas, que abre na volta da próxima sessão), as unidades da volta escolhida e "Hoje"
+// Aprendiz: a Trilha (#/trilha). A direção sugerida, sem trancar nada: as voltas à vista e abertas (um
+// segmentado entre elas, que abre na volta da próxima sessão), as unidades da volta escolhida e "Hoje"
 // (próxima sessão entre todas as voltas abertas, cartões do dia, lição de casa da unidade que vem, fio do
 // dia, cronômetro 5 / 15 / 10). A volta 2 mostra os oito jeitos de viajar; a volta 3, as sete lentes e os
-// quatro casos (recolhidos) e o laço da última unidade de volta à primeira (trilha.json > fecho).
+// quatro casos (recolhidos) e o laço da última unidade de volta à primeira (trilha.json > fecho). A volta 4
+// (as cosmovisões e as grandes histórias) é um caminho entre os verbetes: abre com a U35 e mostra as unidades
+// previstas ("previstas" em trilha.json), sem link, no caminho e no fim da volta.
 // No computador, três colunas (o caminho com o ano de cada âncora, a volta, Hoje); com uma unidade aberta
 // ao lado, fica só a lista (o caminho). Passar ou focar numa unidade acende o trecho dela na régua do tempo
 // (evento "aprendiz:acende", { unidade }).
@@ -107,6 +109,21 @@
   }
 
   function voltasFechadas(atlas) { return ((atlas.trilha && atlas.trilha.voltas) || []).some(function (v) { return !v.aberta; }); }
+  /** a última volta aberta que ainda tem unidades previstas (a 4, enquanto as unidades dela vão chegando) */
+  function comPrevistas(atlas) { return ((atlas.trilha && atlas.trilha.voltas) || []).filter(function (v) { return v.aberta && (v.previstas || []).length; }).pop() || null; }
+  /** as unidades previstas de uma volta aberta: só o título provisório, sem link (ainda não existem) */
+  function previstasDaVolta(v, curto) {
+    var ps = (v && v.aberta && v.previstas) || [];
+    if (!ps.length) return null;
+    var ol = h('ul', { class: 'tr-prev-l' });
+    cada(ps, function (p) { ol.appendChild(h('li', null, txt(p))); });
+    var rot = ps.length === 1 ? '1 unidade prevista' : ps.length + ' unidades previstas';
+    if (curto) return h('details', { class: 'tr-prev-d' }, h('summary', { class: 'pequeno' }, 'Depois, ' + rot), ol);
+    return h('div', { class: 'tr-prev' },
+      h('p', { class: 'k' }, 'Depois, nesta volta'),
+      h('p', { class: 'pequeno fraco' }, rot + ', na ordem em que devem chegar. Os títulos ainda podem mudar. Enquanto isso, cada ponto do atlas já abre pela busca ou pela Estante.'),
+      ol);
+  }
 
   function colHoje(atlas, lista) {
     var col = h('aside', { class: 'tr-hoje', 'aria-labelledby': 'tr-hoje-t' }, h('h2', { id: 'tr-hoje-t' }, 'Hoje'));
@@ -128,7 +145,7 @@
       var algumaPronta = lista.some(pronta);
       col.appendChild(h('div', { class: 'cartao tr-prox' },
         h('p', { class: 'k' }, 'Próxima sessão'),
-        h('p', null, algumaPronta ? (voltasFechadas(atlas) ? 'Você fez todas as sessões das unidades prontas. A próxima volta está sendo escrita; enquanto isso, os cartões e o atlas seguem abertos.' : 'Você fez todas as sessões das três voltas. A trilha termina onde começou, na mão na parede; os cartões, o atlas e os brinquedos seguem abertos.') : 'As unidades estão sendo escritas e conferidas. Enquanto isso, o atlas já está aberto para brincar.'),
+        h('p', null, algumaPronta ? (voltasFechadas(atlas) ? 'Você fez todas as sessões das unidades prontas. A próxima volta está sendo escrita; enquanto isso, os cartões e o atlas seguem abertos.' : comPrevistas(atlas) ? 'Você fez todas as sessões que já estão no ar. As próximas unidades da volta ' + comPrevistas(atlas).n + ' estão sendo escritas; enquanto isso, os verbetes, os cartões, o atlas e os brinquedos seguem abertos.' : 'Você fez todas as sessões da trilha. Os cartões, o atlas e os brinquedos seguem abertos.') : 'As unidades estão sendo escritas e conferidas. Enquanto isso, o atlas já está aberto para brincar.'),
         h('div', { class: 'tr-acoes' }, h('a', { class: 'bt', href: '#/atlas', 'data-ir': 'atlas' }, 'Abrir o atlas'), h('a', { class: 'bt', href: '#/brincar', 'data-ir': 'brincar' }, 'Brincar'))));
     }
     // ou entre por onde quiser: a busca e três pontos com verbete
@@ -301,7 +318,7 @@
       var cl = h('ul', { class: 'tr-casos-l' });
       cada(cs, function (c) { cl.appendChild(h('li', null, h('strong', null, txt(c.nome)), c.onde ? h('span', { class: 'pequeno fraco' }, ' · ' + txt(c.onde)) : null)); });
       casos.appendChild(cl);
-      casos.appendChild(h('p', { class: 'pequeno fraco' }, 'Em cada caso, a voz de quem pratica vem primeiro, com o mesmo tamanho. Na última unidade, os casos e as lentes aparecem lado a lado numa tabela.'));
+      casos.appendChild(h('p', { class: 'pequeno fraco' }, 'Em cada caso, a voz de quem pratica vem primeiro, com o mesmo tamanho. Na última unidade da volta, a U34, os casos e as lentes aparecem lado a lado numa tabela.'));
     }
     var det = h('details', { class: 'tr-jeitos-d tr-lentes-d' },
       h('summary', null,
@@ -333,15 +350,25 @@
   function colVolta(v, voltas, abertas, lista, atlas, aberta) {
     var vol = h('section', { class: 'tr-volta', 'aria-labelledby': 'tr-volta-t', 'data-volta': v.id });
     if (abertas.length > 1) {
-      var seg = U.botoes(abertas.map(function (x) { return { id: x.id, rotulo: 'Volta ' + x.n + ' · ' + x.titulo }; }), v.id, function (id) {
+      var seg = U.botoes(abertas.map(function (x) { return { id: x.id, rotulo: 'Volta ' + x.n + ' · ' + txt(x.titulo) }; }), v.id, function (id) {
         VIVO.volta = id;
         try { desenha(VIVO.el, { atlas: VIVO.ctx.atlas }); var t = VIVO.el.querySelector('#tr-volta-t'); if (t) t.focus({ preventScroll: true }); } catch (e) { /* nada */ }
       }, 'Voltas abertas');
       seg.classList.add('tr-vseg');
+      // com quatro voltas: cada botão em duas linhas ("Volta 4" e o título), numa grade de 4 colunas no computador e
+      // de 2 no celular. O texto do botão continua "Volta 4 · título" (o ponto fica escondido na grade)
+      seg.setAttribute('data-n', String(abertas.length));
+      Array.prototype.forEach.call(seg.children, function (bt, i) {
+        var x = abertas[i]; if (!x) return;
+        U.limpa(bt);
+        bt.appendChild(h('span', { class: 'tr-vseg-n' }, 'Volta ' + x.n));
+        bt.appendChild(h('span', { class: 'tr-vseg-p', 'aria-hidden': 'true' }, ' · '));
+        bt.appendChild(h('span', { class: 'tr-vseg-t' }, txt(x.titulo)));
+      });
       vol.appendChild(seg);
     }
-    var nU = (v.unidades || []).length;
-    vol.appendChild(h('p', { class: 'k' }, 'Volta ' + v.n + ' de ' + (voltas.length || 3) + (nU ? ' · ' + nU + ' unidades' : '')));
+    var nU = (v.unidades || []).length, nP = (v.previstas || []).length;
+    vol.appendChild(h('p', { class: 'k' }, 'Volta ' + v.n + ' de ' + voltas.length + (nU ? ' · ' + nU + (nU === 1 ? ' unidade' : ' unidades') : '') + (v.aberta && nP ? ' no ar, ' + nP + ' previstas' : '')));
     vol.appendChild(h('h1', { id: 'tr-volta-t', tabindex: '-1' }, txt(v.titulo)));
     if (v.pergunta) vol.appendChild(h('p', { class: 'tr-volta-perg' }, txt(v.pergunta)));
     var jeitos = jeitosDaVolta(v, lista);
@@ -354,6 +381,8 @@
     vol.appendChild(grade);
     var lc = laco(v, lista, false);
     if (lc) vol.appendChild(lc);
+    var pv4 = previstasDaVolta(v, false);
+    if (pv4) vol.appendChild(pv4);
     // a outra volta aberta, num atalho no fim (no celular a lista da esquerda não aparece)
     var outras = abertas.filter(function (x) { return x !== v; });
     cada(outras, function (o) {
@@ -396,6 +425,8 @@
         var lcl = laco(v, lista, true);
         if (lcl) ol.appendChild(lcl);
         bloco.appendChild(ol);
+        var pvl = previstasDaVolta(v, true);
+        if (pvl) bloco.appendChild(pvl);
       } else if ((v.previstas || []).length) {
         var ul = h('ul', { class: 'tr-previstas' });
         cada(v.previstas, function (p) { ul.appendChild(h('li', null, txt(p))); });

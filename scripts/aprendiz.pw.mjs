@@ -4,15 +4,15 @@
 // do Google respondem vazio; qualquer outro host é recusado e conta como falha).
 //
 // Cobre: os 8 modos em 390, 1280, 1440 e 1920 px, claro e escuro (sem erro, sem pedido a terceiros, sem rolagem
-// lateral; no computador, painéis lado a lado na largura inteira); a Trilha com as três voltas (segmentado, "Hoje",
-// lista das 34 com o ano, lentes e casos da volta 3, o laço da U34 à U1, a régua acesa); uma unidade da volta 3 inteira
+// lateral; no computador, painéis lado a lado na largura inteira); a Trilha com as quatro voltas (segmentado, "Hoje",
+// lista das unidades com o ano, lentes e casos da volta 3, o laço da U34 à U1, a régua acesa); uma unidade da volta 3 inteira
 // (aposta, sessões, jogo "jl" no Caderno › As lentes, cartões com relógio falso pelos sete degraus e a aposta no dia 21);
 // a U34 (a aposta da U1 na porta, a tabela caso × lente, também a 1.280 e 1.440 px com a Trilha ao lado, as sete
 // respostas, "E você?" e a volta à U1); os fios da última sessão recolhidos e os dois lados da U28; os brinquedos
 // Troque a lente e Advogado do outro lado (o outro lado só depois da resposta); Lição de casa, Caderno e busca com a
 // volta 3; as 8 cenas novas no banco de prova (exemplo e args de verdade, 390 e 1440, claro e escuro, com e sem
 // movimento reduzido); sem internet nos dois endereços (service worker v4, as unidades, as lentes e as fotos
-// guardadas); exportar, apagar e importar o Caderno com as respostas do jl; e todas as sessões das três voltas abrindo.
+// guardadas); exportar, apagar e importar o Caderno com as respostas do jl; e todas as sessões das quatro voltas abrindo.
 // K (volta 4, verbetes e entrada livre; tudo pelos dados, com 2 ou com 1.030 verbetes): a rota #/p/<id> e com seção em
 // 390, 1280, 1440 e 1920, claro e escuro (painel ao lado do atlas no computador); o Voltar e o Esc de um ponto a outro;
 // todos os verbetes abrindo com as seções do molde e as peças montadas; a busca pelo outro nome ("Hekate" acha Hécate;
@@ -21,8 +21,12 @@
 // degraus; Caderno › Pontos; exportar e importar com os pontos; sem internet (o verbete aberto abre inteiro; o nunca
 // aberto mostra o resumo do atlas; "Guardar" leva só os pontos abertos e as fotos deles).
 //
-// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes,verbetes]
-// Capturas (PNG reduzidos, até 30) em docs/aprendiz/capturas/v3/ e, as da seção K (até 24), em v4/. Sai com código 1 se algo falhar.
+// L (volta 4 na trilha, 24/12/2026): as quatro voltas no segmentado, a volta 4 com a U35 e as previstas, "Hoje" levando à
+// U35, as sete sessões da U35 com as seções de verbete (390 e 1.440 px), a Lição de casa, o Sobre e o fim da U34.
+//
+// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes,volta4,verbetes]
+// Capturas (PNG reduzidos, até 30) em docs/aprendiz/capturas/v3/, as da seção K (até 24) em v4/ e as da L (até 16) em
+// volta4/. Sai com código 1 se algo falhar.
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync, readdirSync, unlinkSync, renameSync, existsSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
@@ -172,7 +176,7 @@ if (faz('modos')) await seguro('modos', async () => {
   ok(r.status === 200 && /<title>Aprendiz<\/title>/.test(html) && /manifest-app\.webmanifest/.test(html), 'aprendiz.localhost/: o middleware serve a casca com o título e o manifesto do app');
   ok(meta && r.headers.get('content-security-policy') === meta + "; frame-ancestors 'none'" && r.headers.get('x-robots-tag') === 'noindex', 'a CSP do cabeçalho é a do <meta> mais frame-ancestors, e noindex');
   const sw = await pede(APP + '/aprendiz/sw.js');
-  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v4'/.test(await sw.text()), 'sw.js na versão v4, com Service-Worker-Allowed: /');
+  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v5'/.test(await sw.text()), 'sw.js na versão v5, com Service-Worker-Allowed: /');
   const red = await pede(APP + '/peru');
   ok([307, 308].includes(red.status) && red.headers.get('location') === '/', 'no endereço do app, /peru volta para /');
   const m = await pede(MOCH + '/aprendiz');
@@ -215,14 +219,14 @@ if (faz('modos')) await seguro('modos', async () => {
 
 // =====================================================================================================================
 if (faz('trilha')) await seguro('trilha', async () => {
-  secao('B. A Trilha com as três voltas, Hoje e a régua');
+  secao('B. A Trilha com as quatro voltas, Hoje e a régua');
   let A = await abre('#/trilha', { largura: 1440 });
   await pronto(A.p, 'trilha');
   const seg = await A.p.$$eval('.tr-vseg button', bs => bs.map(b => [b.textContent, b.getAttribute('aria-pressed')]));
-  ok(seg.length === 3 && seg[2][0] === 'Volta 3 · Os porquês' && seg[0][1] === 'true', 'o segmentado tem as três voltas e, sem nada feito, abre na volta 1 (' + seg.map(s => s[0]).join(' | ') + ')');
+  ok(seg.length === 4 && seg[2][0] === 'Volta 3 · Os porquês' && seg[3][0] === 'Volta 4 · As cosmovisões e as grandes histórias' && seg[0][1] === 'true', 'o segmentado tem as quatro voltas e, sem nada feito, abre na volta 1 (' + seg.map(s => s[0]).join(' | ') + ')');
   const itens = await A.p.$$eval('.tr-caminho .tr-li', as => as.map(a => [a.getAttribute('href'), (a.querySelector('.tr-li-a') || {}).textContent || '']));
-  ok(itens.length === 34 && itens.every(x => x[1].trim()), 'a lista da esquerda tem as 34 unidades, cada uma com o ano da âncora (' + itens.length + ')');
-  ok(itens.slice(27).map(x => x[0]).join() === V3.map(u => '#/u/' + u.id).join(), 'as sete da volta 3 na ordem, de U28 a U34');
+  ok(itens.length === UNIDADES.length && itens.every(x => x[1].trim()), 'a lista da esquerda tem as ' + UNIDADES.length + ' unidades, cada uma com o ano da âncora (' + itens.length + ')');
+  ok(itens.slice(27, 34).map(x => x[0]).join() === V3.map(u => '#/u/' + u.id).join(), 'as sete da volta 3 na ordem, de U28 a U34');
   ok(await conta(A.p, '.tr-caminho .tr-laco-li a[href="#/u/u01-mao-na-parede"]') === 1, 'na lista, a U34 tem o laço de volta à U1');
   // a régua acende o trecho da unidade ao passar o ponteiro
   await A.p.hover('.tr-caminho a[href="#/u/u30-durkheim"]');
@@ -234,7 +238,7 @@ if (faz('trilha')) await seguro('trilha', async () => {
   ok(/As sete lentes e os quatro casos/.test(sum) && /Marx/.test(sum) && /Tanna/.test(sum), 'a volta 3 abre com "As sete lentes e os quatro casos", recolhido');
   await A.p.click('.tr-lentes-d summary');
   ok(await conta(A.p, '.tr-teorias .tr-jeito') === 7 && await conta(A.p, '.tr-casos-l li') === 4, 'aberto: as sete teorias com a pergunta e a unidade, e os quatro casos');
-  ok(await conta(A.p, '.tr-laco a[href="#/u/u01-mao-na-parede"]') === 1 && /termina onde começou/.test(await texto(A.p, '.tr-laco')), 'depois da U34, o laço com o texto do fecho e "Voltar à U1"');
+  ok(await conta(A.p, '.tr-laco a[href="#/u/u01-mao-na-parede"]') === 1 && /terminam onde a trilha começou/.test(await texto(A.p, '.tr-laco')), 'depois da U34, o laço com o texto do fecho ("Os porquês terminam onde a trilha começou") e "Voltar à U1"');
   await A.p.hover('.tr-volta a[href="#/u/u32-geertz"]');
   ok(await esperaTexto(A.p, '.rg-un-t', /Unidade 32/), 'passar o ponteiro num cartão da volta 3 também acende a régua');
   ok(!A.erros.length && !A.fora.length, 'Trilha: sem erro e sem pedido a terceiros');
@@ -252,10 +256,10 @@ if (faz('trilha')) await seguro('trilha', async () => {
   await A.p.evaluate(() => { const e = document.querySelector('.tr-laco'); if (e) e.scrollIntoView({ block: 'center' }); });
   await captura(A.p, 'trilha-laco-1280-escuro');
   await A.fecha();
-  A = await abre('#/trilha', { largura: 390, estado: estado({ voltas: [1, 2, 3] }) });
+  A = await abre('#/trilha', { largura: 390, estado: estado({ voltas: [1, 2, 3, 4] }) });
   await pronto(A.p, 'trilha');
-  ok(/três voltas/.test(await texto(A.p, '.tr-prox')), 'com tudo feito, "Hoje" diz que as três voltas terminaram');
-  ok(await lateral(A.p) <= 1, 'Trilha no celular, com as três voltas: sem rolagem lateral');
+  ok(/todas as sessões que já estão no ar/.test(await texto(A.p, '.tr-prox')) && /volta 4/.test(await texto(A.p, '.tr-prox')), 'com tudo feito, "Hoje" diz que as próximas unidades da volta 4 estão sendo escritas');
+  ok(await lateral(A.p) <= 1, 'Trilha no celular, com as quatro voltas: sem rolagem lateral');
   await A.fecha();
   // com uma unidade da volta 3 aberta ao lado, a régua acende a unidade
   A = await abre('#/u/u31-eliade-otto/s2', { largura: 1440 });
@@ -543,14 +547,14 @@ if (faz('outros')) await seguro('outros', async () => {
   secao('F. Lição de casa, Caderno e busca com a volta 3');
   let A = await abre('#/casa', { largura: 1440 });
   await pronto(A.p, 'casa');
-  const vs = await A.p.$$eval('.casa-voltas button', bs => bs.map(b => b.textContent));
-  ok(vs.join('|') === 'Todas|Volta 1|Volta 2|Volta 3', 'Lição de casa: filtro "Todas · Volta 1 · Volta 2 · Volta 3"');
+  const vs = await A.p.$$eval('.casa-voltas button', bs => bs.map(b => b.textContent + (b.getAttribute('aria-label') ? '=' + b.getAttribute('aria-label') : '')));
+  ok(vs.join('|') === 'Todas|1=Volta 1: O mapa|2=Volta 2: As viagens|3=Volta 3: Os porquês|4=Volta 4: As cosmovisões e as grandes histórias' && /^Volta/.test(await texto(A.p, '.casa-voltas-l')), 'Lição de casa: filtro "Volta: Todas · 1 · 2 · 3 · 4", com o nome inteiro de cada volta no aria-label (' + vs.join(' | ') + ')');
   ok(await A.p.evaluate(() => new Set([...document.querySelectorAll('.casa-voltas button')].map(b => Math.round(b.getBoundingClientRect().top))).size === 1), 'o filtro de volta cabe numa linha na coluna da estante');
   await A.p.click('.casa-voltas button:nth-child(4)');
   await A.p.waitForTimeout(400);
   const est = await texto(A.p, '.casa-estante');
   const f3 = MIDIAS.filmes.filter(f => f.pedido_por.some(u => porId[u] && porId[u].volta === 3)).map(f => f.titulo);
-  const f1 = MIDIAS.filmes.filter(f => f.pedido_por.every(u => porId[u] && porId[u].volta === 1)).map(f => f.titulo);
+  const f1 = MIDIAS.filmes.filter(f => f.pedido_por.length && f.pedido_por.every(u => porId[u] && porId[u].volta === 1)).map(f => f.titulo); // só os pedidos por unidade (um filme só de verbete não tem pedido_por)
   ok(f3.every(t => est.includes(t)) && !f1.some(t => est.includes(t)), 'com a Volta 3, a estante mostra os ' + f3.length + ' filmes dela e nenhum só da volta 1');
   ok(/U28|28/.test(est), 'a estante se agrupa pela unidade que pede (U28 primeiro)');
   await A.fecha();
@@ -572,7 +576,7 @@ if (faz('outros')) await seguro('outros', async () => {
   A = await abre('#/sobre', { largura: 1440 });
   await pronto(A.p, 'sobre');
   const sb = await texto(A.p, '#modo-sobre');
-  ok(/Volta 3, "Os porquês"/.test(sb) && /As três voltas estão abertas/.test(sb) && !/As voltas 2 e 3/.test(sb), 'Sobre fala das três voltas abertas');
+  ok(/Volta 3, "Os porquês"/.test(sb) && /Volta 4, "As cosmovisões e as grandes histórias"/.test(sb) && /As quatro voltas estão abertas/.test(sb) && !/três voltas/.test(sb), 'Sobre fala das quatro voltas abertas');
   await A.fecha();
 });
 
@@ -602,7 +606,7 @@ if (faz('banco')) await seguro('banco', async () => {
 
 // =====================================================================================================================
 if (faz('offline')) await seguro('offline', async () => {
-  secao('H. Sem internet: service worker v4 nos dois endereços');
+  secao('H. Sem internet: service worker v5 nos dois endereços');
   const s2 = await inicia({ porta: 0 });
   const BASE2 = 'http://aprendiz.localhost:' + s2.porta, MOCH2 = 'http://localhost:' + s2.porta;
   // as fotos que as unidades pedem (as dos verbetes só entram com o ponto aberto: seção K)
@@ -629,7 +633,7 @@ if (faz('offline')) await seguro('offline', async () => {
       const im = await caches.open('aprendiz-img'); out.img = (await im.keys()).filter(q => /-640\.webp$/.test(q.url)).length;
       return out;
     });
-    ok(cx.ks.includes('aprendiz-casca-v4') && cx.unidades === UNIDADES.length && cx.lentes, nome + ': casca v4, as ' + UNIDADES.length + ' unidades e as lentes guardadas (' + cx.unidades + ')');
+    ok(cx.ks.includes('aprendiz-casca-v5') && cx.unidades === UNIDADES.length && cx.lentes, nome + ': casca v5, as ' + UNIDADES.length + ' unidades e as lentes guardadas (' + cx.unidades + ')');
     ok(cx.img >= imagens, nome + ': as ' + imagens + ' fotos de 640 px das unidades guardadas (' + cx.img + ')');
     // sem rede: a casca, uma unidade da volta 3 nunca aberta (com foto e cena), os brinquedos das lentes e a tabela
     await A.ctx.setOffline(true);
@@ -690,11 +694,11 @@ if (faz('caderno')) await seguro('caderno', async () => {
 
 // =====================================================================================================================
 if (faz('sessoes')) await seguro('sessoes', async () => {
-  secao('J. Todas as sessões das três voltas abrem, no celular e no computador');
+  secao('J. Todas as sessões das quatro voltas abrem, no celular e no computador');
   for (const largura of [390, 1440]) {
     const A = await abre('#/trilha', { largura });
     await pronto(A.p, 'trilha');
-    const porVolta = { 1: [0, 0], 2: [0, 0], 3: [0, 0] }, ruins = [];
+    const porVolta = { 1: [0, 0], 2: [0, 0], 3: [0, 0], 4: [0, 0] }, ruins = [];
     let npecas = 0;
     for (const u of UNIDADES) for (const s of u.sessoes) {
       const antes = A.erros.length;
@@ -705,6 +709,8 @@ if (faz('sessoes')) await seguro('sessoes', async () => {
         abriu = true;
       } catch { /* conta como falha */ }
       porVolta[u.volta][1]++;
+      // volta 4: as seções de verbete chegam depois (dados/v/<id>.json); espera todas antes de contar as peças
+      if (abriu && await conta(A.p, '.un-sessao .bl-verbete')) { try { await A.p.waitForFunction(() => !document.querySelector('.un-sessao .vb-corpo[aria-busy]'), null, { timeout: 10000 }); } catch { /* conta abaixo */ } }
       const lat = largura < 600 ? await lateral(A.p) : 0;
       // no computador, cada peça da sessão é levada à tela e tem de montar (nenhuma fica vazia)
       let vazias = 0;
@@ -719,9 +725,156 @@ if (faz('sessoes')) await seguro('sessoes', async () => {
     const tot = Object.values(porVolta).reduce((a, x) => [a[0] + x[0], a[1] + x[1]], [0, 0]);
     ok(porVolta[1][0] + porVolta[2][0] === porVolta[1][1] + porVolta[2][1], largura + ' px: as ' + (porVolta[1][1] + porVolta[2][1]) + ' sessões das voltas 1 e 2 ainda abrem (' + (porVolta[1][0] + porVolta[2][0]) + ')' + (ruins.length ? ' (' + ruins.filter(x => !/^u(2[89]|3\d)-/.test(x)).slice(0, 3).join(' / ') + ')' : ''));
     ok(porVolta[3][0] === porVolta[3][1], largura + ' px: as ' + porVolta[3][1] + ' sessões da volta 3 abrem (' + porVolta[3][0] + ')' + (ruins.length ? ' (' + ruins.slice(0, 3).join(' / ') + ')' : ''));
+    ok(porVolta[4][1] > 0 && porVolta[4][0] === porVolta[4][1], largura + ' px: as ' + porVolta[4][1] + ' sessões da volta 4 abrem, com as seções de verbete e as peças delas (' + porVolta[4][0] + ')' + (ruins.length ? ' (' + ruins.filter(x => /^u3[5-9]-/.test(x)).slice(0, 3).join(' / ') + ')' : ''));
     ok(!A.fora.length, largura + ' px: ' + tot[1] + ' sessões sem pedido a terceiros' + (npecas ? ', e as ' + npecas + ' peças delas montadas' : ''));
     await A.fecha();
   }
+});
+
+// =====================================================================================================================
+// L. A volta 4 na trilha (24/12/2026): as quatro voltas no segmentado (numa linha no computador, em duas no celular), a
+// volta 4 com a U35 e as previstas, "Hoje" levando à U35, as sete sessões da U35 com as seções de verbete desenhadas
+// (em 390 e 1.440 px, sem erro e sem pedido para fora), "Abrir o verbete inteiro", a Lição de casa e o Sobre com a
+// volta 4, e o fim da U34 que agora segue para a volta 4. Capturas em docs/aprendiz/capturas/volta4/.
+const U35 = UNIDADES.find(u => u.volta === 4);
+const V4T = (ATLAS.trilha.voltas || []).find(v => v.n === 4);
+let nCap5 = 0;
+const CAP5 = path.join(RAIZ, 'docs/aprendiz/capturas/volta4');
+if (CAPTURAS && faz('volta4')) { mkdirSync(CAP5, { recursive: true }); for (const f of readdirSync(CAP5)) if (f.endsWith('.png')) unlinkSync(path.join(CAP5, f)); }
+async function captura5(p, nome) {
+  if (!CAPTURAS || nCap5 >= 16) return;
+  nCap5++;
+  const bruto = path.join(TMP, 'v5-' + nome + '.png'), fim = path.join(CAP5, nome + '.png');
+  await p.screenshot({ path: bruto });
+  if (temConvert && spawnSync('convert', [bruto, '-resize', '1280x>', '-strip', '-colors', '256', '-define', 'png:compression-level=9', fim]).status === 0) return;
+  renameSync(bruto, fim);
+}
+if (faz('volta4')) await seguro('volta4', async () => {
+  secao('L. A volta 4: as quatro voltas, a U35 e as previstas, Hoje, as sete sessões da U35 com os verbetes, Lição de casa, Sobre e o fim da U34');
+  if (!ok(!!U35 && !!V4T && V4T.aberta && (V4T.unidades || []).includes(U35.id) && (V4T.previstas || []).length > 0, 'a volta 4 está aberta no atlas, com a U35 e as previstas')) return;
+  const U35D = le('aprendiz/dados/u/' + U35.id + '.json');
+  const tituloSecao = (no, sec) => { const n = ATLAS.nos.find(x => x.id === no), m = n && ATLAS.moldes && ATLAS.moldes[n.molde], s = m && (m.secoes || []).find(x => x.id === sec); return s ? s.titulo : ((le('aprendiz/dados/v/' + no + '.json').secoes || []).find(x => x.id === sec) || {}).titulo; };
+  // o segmentado: as quatro voltas numa linha a partir de 640 px, em duas no celular, com a mesma altura, sem rolagem lateral
+  for (const [largura, tema] of [[390, 'claro'], [1280, 'escuro'], [1440, 'claro'], [1920, 'escuro']]) {
+    const A = await abre('#/trilha', { largura, tema });
+    await pronto(A.p, 'trilha');
+    const f = await A.p.evaluate(() => {
+      const bs = [...document.querySelectorAll('.tr-vseg button')], rs = bs.map(b => b.getBoundingClientRect()), g = document.querySelector('.tr-vseg');
+      return { n: bs.length, linhas: new Set(rs.map(r => Math.round(r.top))).size, alturas: new Set(rs.map(r => Math.round(r.height))).size, larg: g ? g.getBoundingClientRect().width : 0, cabe: rs.every(r => r.right <= innerWidth + 0.5 && r.left >= -0.5) };
+    });
+    const lat = await lateral(A.p);
+    ok(f.n === 4 && f.cabe && lat <= 1 && f.linhas === (largura < 640 ? 2 : 1) && f.alturas === 1, largura + ' px, ' + tema + ': as quatro voltas no segmentado, ' + (largura < 640 ? 'em duas linhas' : 'numa linha só') + ', com a mesma altura e sem rolagem lateral (' + f.linhas + ' linha(s) em ' + Math.round(f.larg) + ' px)');
+    await A.p.click('.tr-vseg button:nth-child(4)');
+    await A.p.waitForTimeout(300);
+    const v4 = await A.p.evaluate(() => ({
+      t: (document.querySelector('#tr-volta-t') || {}).textContent, k: (document.querySelector('.tr-volta > .k') || {}).textContent || '',
+      cartoes: [...document.querySelectorAll('.tr-volta .tr-cartao')].map(a => a.getAttribute('href')),
+      prev: [...document.querySelectorAll('.tr-volta .tr-prev-l li')].map(l => l.textContent), linksPrev: document.querySelectorAll('.tr-volta .tr-prev a').length,
+      nota: (document.querySelector('.tr-volta .tr-volta-nota') || {}).textContent || ''
+    }));
+    ok(v4.t === V4T.titulo && v4.cartoes.join() === '#/u/' + U35.id && v4.prev.join('|') === V4T.previstas.join('|') && !v4.linksPrev && /Volta 4 de 4/.test(v4.k) && /U35/.test(v4.nota), largura + ' px: tocar em "Volta 4" mostra a U35 e as ' + v4.prev.length + ' previstas, sem link (' + v4.k + ')');
+    ok(await lateral(A.p) <= 1, largura + ' px: a volta 4 aberta, sem rolagem lateral');
+    if (largura >= 1280) {
+      const cam = await A.p.evaluate(() => { const d = document.querySelector('.tr-caminho .tr-prev-d'); return d ? { s: d.querySelector('summary').textContent, n: d.querySelectorAll('li').length, links: d.querySelectorAll('a').length, u35: !!document.querySelector('.tr-caminho .tr-li[href="#/u/u35-muitos-nomes"] .tr-li-a') } : null; });
+      ok(!!cam && cam.u35 && cam.n === V4T.previstas.length && cam.links === 0 && /previstas/.test(cam.s), largura + ' px: no caminho, a volta 4 lista a U35 (com o ano) e, recolhidas, as ' + (cam ? cam.n : 0) + ' previstas');
+    }
+    ok(!A.erros.length && !A.fora.length, largura + ' px: Trilha com a volta 4 sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    if (largura === 1440 || largura === 390) await captura5(A.p, 'trilha-volta4-' + largura + '-' + tema);
+    await A.fecha();
+  }
+  // "Hoje": com as voltas 1 a 3 feitas, a Trilha abre na volta 4 e sugere a U35; "Começar" abre a porta
+  let A = await abre('#/trilha', { largura: 1440, estado: estado({ voltas: [1, 2, 3] }) });
+  await pronto(A.p, 'trilha');
+  const prox = await texto(A.p, '.tr-prox');
+  ok((await texto(A.p, '#tr-volta-t')) === V4T.titulo && /Unidade 35/.test(prox) && /volta 4/.test(prox), 'com as voltas 1, 2 e 3 feitas, a Trilha abre na volta 4 e "Hoje" sugere a U35 (' + prox.slice(0, 80) + ')');
+  await A.p.click('.tr-prox .bt.pri');
+  ok(await esperaTexto(A.p, '.un-s-cab h2', new RegExp('^' + U35D.sessoes[0].titulo + '$')), '"Começar" abre a primeira sessão da U35');
+  await A.fecha();
+
+  // as sete sessões da U35, em 390 e 1440: cada bloco "verbete" desenha a seção pedida, com o título e o link certos
+  let nVb = 0;
+  for (const [largura, tema] of [[390, 'escuro'], [1440, 'claro']]) {
+    const B = await abre('#/u/' + U35.id + '/' + U35D.sessoes[0].id, { largura, tema });
+    await pronto(B.p, 'unidade');
+    const ruins = [];
+    for (const s of U35D.sessoes) {
+      const antes = B.erros.length;
+      await vaiA(B.p, '#/u/' + U35.id + '/' + s.id);
+      let abriu = false;
+      try { await B.p.waitForFunction(t => { const e = document.querySelector('.un-s-cab h2'); return !!e && e.textContent === t; }, s.titulo, { timeout: 12000 }); abriu = true; } catch { /* conta abaixo */ }
+      const pedidos = s.blocos.filter(b => b.t === 'verbete').map(b => ({ no: b.no, secao: b.secao, titulo: tituloSecao(b.no, b.secao) }));
+      let vb = { n: 0, prontos: 0, certos: 0, vazias: 0 };
+      if (abriu && pedidos.length) {
+        try { await B.p.waitForFunction(n => document.querySelectorAll('.un-sessao .bl-verbete').length === n && !document.querySelector('.un-sessao .vb-corpo[aria-busy]'), pedidos.length, { timeout: 12000 }); } catch { /* conta abaixo */ }
+        if (largura >= 1280) { await B.p.evaluate(async () => { for (const e of document.querySelectorAll('.un-sessao .vb-corpo .bl-peca-alvo')) { e.scrollIntoView({ block: 'center' }); await new Promise(r => setTimeout(r, 150)); } }); await B.p.waitForTimeout(600); }
+        vb = await B.p.evaluate(ps => {
+          const els = [...document.querySelectorAll('.un-sessao .bl-verbete')];
+          return {
+            n: els.length, prontos: els.filter(e => e.querySelector('.vb-corpo .vb-b')).length,
+            certos: els.filter((e, i) => ps[i] && e.dataset.no === ps[i].no && e.dataset.secao === ps[i].secao && !!e.querySelector('a[href="#/p/' + ps[i].no + '/' + ps[i].secao + '"]') && (e.querySelector('.vb-sec') || {}).textContent === ps[i].titulo).length,
+            vazias: document.querySelectorAll('.un-sessao .vb-corpo .bl-peca-alvo.vazia').length
+          };
+        }, pedidos);
+        nVb += vb.prontos;
+      }
+      const lat = largura < 600 ? await lateral(B.p) : 0;
+      if (!abriu || B.erros.length > antes || lat > 1 || vb.n !== pedidos.length || vb.prontos !== pedidos.length || vb.certos !== pedidos.length || vb.vazias)
+        ruins.push(s.id + (abriu ? '' : ' não abriu') + (lat > 1 ? ' rolagem lateral' : '') + (vb.n !== pedidos.length ? ' ' + vb.n + ' de ' + pedidos.length + ' verbetes' : '') + (vb.prontos !== pedidos.length ? ' ' + vb.prontos + ' desenhados' : '') + (vb.certos !== pedidos.length ? ' ' + vb.certos + ' certos' : '') + (vb.vazias ? ' ' + vb.vazias + ' peça(s) vazia(s)' : '') + (B.erros.length > antes ? ' ' + B.erros[antes] : ''));
+      if (pedidos.length && ((largura === 1440 && s.id === 's2') || (largura === 390 && s.id === 's6'))) { await B.p.evaluate(() => { const e = document.querySelector('.un-sessao .bl-verbete'); if (e) e.scrollIntoView({ block: 'start' }); const pn = document.getElementById('painel'); if (pn && pn.scrollTop) pn.scrollTop -= 60; }); await B.p.waitForTimeout(300); await captura5(B.p, 'u35-' + s.id + '-verbete-' + largura + '-' + tema); }
+    }
+    ok(!ruins.length, largura + ' px, ' + tema + ': as ' + U35D.sessoes.length + ' sessões da U35 abrem sem erro e sem rolagem lateral, e cada bloco "verbete" desenha a seção pedida, com o título e o link certos' + (ruins.length ? ' (' + ruins.join(' / ') + ')' : ''));
+    ok(!B.fora.length, largura + ' px: a U35 sem pedido a terceiros' + (B.fora.length ? ' (' + [...new Set(B.fora)].join(', ') + ')' : ''));
+    if (largura === 1440) {
+      // "Abrir o verbete inteiro" leva à página do ponto, na mesma seção
+      const p0 = U35D.sessoes.flatMap(s => s.blocos.map(b => ({ s: s.id, b }))).find(x => x.b.t === 'verbete');
+      await vaiA(B.p, '#/u/' + U35.id + '/' + p0.s);
+      await B.p.waitForSelector('.un-sessao .bl-verbete .vb-pe a', { timeout: 12000 }).catch(() => null);
+      await B.p.click('.un-sessao .bl-verbete .vb-pe a');
+      let foi = false;
+      try { await B.p.waitForSelector('#pt-s-' + p0.b.secao, { timeout: 12000 }); foi = true; } catch { /* conta abaixo */ }
+      ok(foi && /#\/p\//.test(await B.p.evaluate(() => location.hash)), '"Abrir o verbete inteiro" abre a página do ponto (' + p0.b.no + '), na seção ' + p0.b.secao);
+    }
+    await B.fecha();
+  }
+  ok(nVb > 0, 'as seções de verbete da U35 desenhadas nas duas larguras: ' + nVb);
+  // sem o verbete (o arquivo não chega): o resumo do ponto e "Tentar de novo", sem erro
+  {
+    const C = await abre(null, { largura: 1440 });
+    await C.ctx.route(/\/dados\/v\/[a-z0-9-]+\.json/, r => r.fulfill({ status: 503, body: '' }));
+    const s1 = U35D.sessoes.find(s => s.blocos.some(b => b.t === 'verbete'));
+    await C.p.goto(APP + '/#/u/' + U35.id + '/' + s1.id);
+    await pronto(C.p, 'unidade');
+    const falhou = await esperaTexto(C.p, '.un-sessao .bl-verbete', /não abriu agora/, 12000);
+    ok(falhou && await conta(C.p, '.un-sessao .bl-verbete .vb-corpo button') >= 1 && !C.erros.filter(e => !/503|Failed to load resource/.test(e)).length, 'sem o arquivo do verbete, o bloco mostra o resumo do ponto e "Tentar de novo", sem erro');
+    await C.fecha();
+  }
+
+  // Lição de casa: "Volta: Todas · 1 · 2 · 3 · 4" numa linha, no celular e no computador; a volta 4 mostra os filmes da U35
+  const f35 = MIDIAS.filmes.filter(f => (f.pedido_por || []).includes(U35.id)).map(f => f.titulo);
+  for (const largura of [390, 1440]) {
+    const D = await abre('#/casa', { largura });
+    await pronto(D.p, 'casa');
+    const linha = await D.p.evaluate(() => new Set([...document.querySelectorAll('.casa-voltas button')].map(b => Math.round(b.getBoundingClientRect().top))).size);
+    ok(linha === 1 && await lateral(D.p) <= 1, largura + ' px: o filtro de volta da Lição de casa, com quatro voltas, cabe numa linha, sem rolagem lateral');
+    await D.p.click('.casa-voltas button[aria-label^="Volta 4"]');
+    await D.p.waitForTimeout(400);
+    const est = await texto(D.p, '.casa-estante');
+    ok(f35.length > 0 && f35.every(x => est.includes(x)) && /35/.test(est), largura + ' px: com a volta 4, a estante mostra os ' + f35.length + ' filmes da U35 (' + f35.join(', ') + ')');
+    if (largura === 1440) await captura5(D.p, 'casa-volta4-1440-claro');
+    await D.fecha();
+  }
+  // Sobre no celular: a volta 4 com as previstas, e as quatro voltas abertas
+  A = await abre('#/sobre', { largura: 390, tema: 'escuro' });
+  await pronto(A.p, 'sobre');
+  const sb = await texto(A.p, '#modo-sobre');
+  ok(/Volta 4, "As cosmovisões e as grandes histórias"/.test(sb) && sb.includes(V4T.previstas[V4T.previstas.length - 1]) && /As quatro voltas estão abertas/.test(sb) && !/três voltas/.test(sb) && await lateral(A.p) <= 1, 'Sobre (390 px): a volta 4, as previstas e "As quatro voltas estão abertas"');
+  await A.fecha();
+  // o fim da U34: "O fim da volta 3", a volta à U1 e o caminho para a volta 4
+  A = await abre('#/u/u34-boyer/s7', { largura: 1440 });
+  await pronto(A.p, 'unidade');
+  const fimU34 = await A.p.evaluate(() => { const f = document.querySelector('.bl-fecho-fim'); return f ? { k: (f.querySelector('.k') || {}).textContent, seg: (f.querySelector('.fecho-seg a') || {}).getAttribute ? f.querySelector('.fecho-seg a').getAttribute('href') : null, t: f.textContent } : null; });
+  ok(!!fimU34 && fimU34.k === 'O fim da volta 3' && fimU34.seg === '#/u/' + U35.id && /volta 4/.test(fimU34.t) && /terminam onde a trilha começou/.test(fimU34.t), 'o fim da U34 diz "O fim da volta 3", volta à mão na parede e segue para a volta 4 (U35)');
+  await A.fecha();
 });
 
 // =====================================================================================================================
@@ -1191,7 +1344,7 @@ if (faz('verbetes')) await seguro('verbetes-offline', async () => {
     let guardou = false;
     try { await A.p.waitForFunction(async id => { const c = await caches.open('aprendiz-verbetes'); return (await c.keys()).some(q => new URL(q.url).pathname.endsWith('/dados/v/' + id + '.json')); }, V0b.id, { timeout: 8000, polling: 300 }); guardou = true; } catch { /* conta abaixo */ }
     const ks = await A.p.evaluate(() => caches.keys());
-    ok(guardou && ks.includes('aprendiz-casca-v4') && ks.includes('aprendiz-verbetes'), nome + ': casca v4, e o verbete aberto guardado no cache aprendiz-verbetes');
+    ok(guardou && ks.includes('aprendiz-casca-v5') && ks.includes('aprendiz-verbetes'), nome + ': casca v5, e o verbete aberto guardado no cache aprendiz-verbetes');
     ok(!!(await guarda(A.p, 'ponto', V0b.id)), nome + ': abrir o ponto o registra no aparelho (entra em "os pontos que abri")');
     // "Guardar a trilha inteira e os pontos que abri", pelo botão (no celular, pelo menu Mais)
     await vaiA(A.p, '#/trilha'); await pronto(A.p, 'trilha');
@@ -1242,6 +1395,6 @@ if (faz('verbetes')) await seguro('verbetes-offline', async () => {
 
 await nav.close();
 await srv.fecha();
-console.log('\n' + (oks + falhas) + ' checagens: ' + oks + ' ok, ' + falhas + ' falha(s).' + (CAPTURAS ? ' ' + nCap + ' capturas em docs/aprendiz/capturas/v3/ e ' + nCap4 + ' em v4/.' : ''));
+console.log('\n' + (oks + falhas) + ' checagens: ' + oks + ' ok, ' + falhas + ' falha(s).' + (CAPTURAS ? ' ' + nCap + ' capturas em docs/aprendiz/capturas/v3/ e ' + nCap4 + ' em v4/ e ' + nCap5 + ' em volta4/.' : ''));
 if (falhas) { console.log('\nFalhas:\n- ' + lista.join('\n- ')); process.exit(1); }
 console.log('TUDO OK');

@@ -27,6 +27,14 @@
   }
   function lista(itens) { return h('ul', null, itens.map(function (t) { return h('li', null, t); })); }
 
+  var EXTENSO = ['nenhuma', 'uma', 'duas', 'três', 'quatro', 'cinco', 'seis', 'sete'];
+  /** "As quatro voltas estão abertas." (ou quantas estiverem), dito a partir de trilha.json */
+  function abertasTxt(voltas) {
+    var ab = voltas.filter(function (v) { return v.aberta; }).length, tot = voltas.length;
+    if (!tot) return 'A trilha está sendo escrita.';
+    if (ab === tot) return tot === 1 ? 'A volta está aberta.' : 'As ' + (EXTENSO[tot] || tot) + ' voltas estão abertas.';
+    return (ab === 1 ? 'Uma volta está aberta' : (EXTENSO[ab] || ab).replace(/^./, function (c) { return c.toUpperCase(); }) + ' voltas estão abertas') + ', de ' + tot + '.';
+  }
   function texto(atlas) {
     var graus = atlas.graus || {};
     var tipos = atlas.tipos_afirmacao || {};
@@ -42,8 +50,10 @@
       h('p', null, 'O Aprendiz junta filosofia, fé, arte, história, línguas e lugares no mesmo mapa. O atlas mostra quando, onde e o quê. A trilha sugere uma ordem, em voltas. Os fios ligam uma coisa à outra.'),
       h('p', null, 'A trilha anda em espiral. ' + (voltas[0] ? 'A volta 1, "' + txt(voltas[0].titulo) + '", entrega o mapa inteiro cedo, com ' + (voltas[0].unidades || []).length + ' unidades.' : '') + ' As voltas seguintes voltam aos mesmos lugares com outras perguntas. O preço: a volta 1 é rasa de propósito.'),
       voltas.length > 1 ? lista(voltas.map(function (v) {
-        return h('span', null, h('strong', null, 'Volta ' + v.n + ', "' + txt(v.titulo) + '"'), (v.pergunta ? ': ' + txt(v.pergunta) : '') + ' ' + (v.unidades || []).length + ' unidades.' +
-          (v.n === 3 ? ' Sete teorias do porquê, uma por unidade (Marx, Weber, Durkheim, Otto e Eliade, Geertz, Harris, Boyer), olham os mesmos quatro casos: o terreiro de Umbanda, a Reforma, a vaca sagrada e John Frum, em Tanna. A voz de quem pratica vem primeiro, e nenhuma teoria ganha. A última unidade volta à primeira.' : ''));
+        var nU = (v.unidades || []).length, nP = (v.previstas || []).length;
+        return h('span', null, h('strong', null, 'Volta ' + v.n + ', "' + txt(v.titulo) + '"'), (v.pergunta ? ': ' + txt(v.pergunta) : '') + ' ' + nU + (nU === 1 ? ' unidade' : ' unidades') + (nP ? ' no ar' : '') + '.' +
+          (v.n === 3 ? ' Sete teorias do porquê, uma por unidade (Marx, Weber, Durkheim, Otto e Eliade, Geertz, Harris, Boyer), olham os mesmos quatro casos: o terreiro de Umbanda, a Reforma, a vaca sagrada e John Frum, em Tanna. A voz de quem pratica vem primeiro, e nenhuma teoria ganha. A U34, a última desta volta, leva de novo à primeira unidade.' : '') +
+          (nP ? ' É um caminho sugerido entre os verbetes, as páginas de estudo de cada ponto do atlas, que também abrem sozinhas, pela busca ou pela Estante. Mais ' + nP + ' unidades estão previstas: ' + v.previstas.map(txt).join('; ') + '.' : ''));
       })) : null,
       h('p', null, 'Cada unidade tem de 5 a 7 sessões de até 30 minutos: a porta (com uma aposta), o chão (onde e quando), as ideias, a lição de casa (um filme, um trecho de livro), o debate, a mão na massa e os fios. Nada fica trancado.')
     ]));
@@ -99,15 +109,15 @@
       ])
     ]));
     col.appendChild(sec('falta', 'O que ainda não cobre', [
-      h('p', null, 'As três voltas estão abertas. Ficam para depois:'),
-      lista([
+      h('p', null, abertasTxt(voltas) + ' Ficam para depois:'),
+      lista([].concat(voltas.filter(function (v) { return v.aberta && (v.previstas || []).length; }).map(function (v) { var nU = (v.unidades || []).length; return 'As outras ' + v.previstas.length + ' unidades da volta ' + v.n + ' (por enquanto, ela tem ' + (nU === 1 ? 'só a porta' : nU + ' unidades') + ').'; }), [
         'Texto e fonte dos pontos do atlas que aparecem esmaecidos ("ainda por abrir"). Buracos conhecidos: Sudeste Asiático, novas religiões, a psicanálise como lente.',
         'A leitura das unidades marcadas "ainda não lida por…", a começar pelas 8 e 9, por alguém de terreiro.',
         'Fronteiras históricas no mapa, ano a ano.',
         'Perguntar ao vivo a uma IA ("ligue estes dois"). Sem isso, as conexões são as escritas e conferidas.',
         'Levar o progresso de um aparelho a outro sem arquivo.',
         'Mais brinquedos: mapa mudo, adivinhe a era, só um tema.'
-      ])
+      ]))
     ]));
     col.appendChild(sec('aparelho', 'O que fica no aparelho', [
       h('p', null, 'Sessões feitas, cartões, notas, apostas, respostas e fios ficam só neste aparelho e neste navegador. Nada vai para um servidor. Para levar a outro aparelho, use Caderno › Guardar e levar.'),
