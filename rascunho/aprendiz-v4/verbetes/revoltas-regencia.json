@@ -5,18 +5,15 @@
  "molde": "episodio",
  "tamanho": "curto",
  "nomes": [
-  "Cabanagem",
-  "Guerra dos Farrapos",
-  "Revolução Farroupilha",
-  "Balaiada",
-  "Guerra dos Bem-te-vis",
-  "Sabinada",
-  "Revolta dos Malês",
-  "República Rio-Grandense",
-  "República Bahiense",
   "Período Regencial",
-  "Negro Cosme",
-  "Duque de Caxias"
+  "Regência",
+  "Cabanagem",
+  "Revolução Farroupilha",
+  "Guerra dos Farrapos",
+  "Balaiada",
+  "Sabinada",
+  "Massacre de Porongos",
+  "Ragamuffin War"
  ],
  "secoes": [
   {
@@ -27,21 +24,34 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Enquanto Pedro II era menino, regentes governavam o Brasil, e o país quase se partiu. Em janeiro de 1835, os cabanos tomaram Belém do Pará, e no mesmo mês os malês, africanos muçulmanos, se levantaram em Salvador. Em setembro começou no Rio Grande do Sul a guerra dos Farrapos, que durou dez anos. Em 1837 veio a Sabinada, na Bahia, e em 1838 a Balaiada, no Maranhão.",
-      "Gente que até ali não contava na política pegou em armas: lavradores sem terra, pobres da cidade, libertos, soldados e, às vezes, escravos. A unidade do país ficou em perigo, mas o Império reprimiu todas as revoltas."
+      "Nos anos em que o Brasil foi governado por regentes, à espera de um imperador menino, houve revoltas no Grão-Pará, no Rio Grande do Sul, no Maranhão e na Bahia. Algumas duraram anos, e só a Cabanagem deixou mais de 30 mil mortos, segundo Magda Ricci."
      ],
      "afirma": [
       "r1",
       "r2",
       "r3",
-      "r4",
-      "r6"
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Em 7 de abril de 1831, Pedro I abdicou. O herdeiro, Pedro II, tinha 5 anos. Até ele crescer, o Império foi governado por regentes, e em 1834 o Ato Adicional deu mais poder às províncias.",
+      "Cada revolta tinha as suas razões. Os cabanos do Pará queriam um presidente aclamado por eles, não um mandado pela Regência. A Sabinada, na Bahia, contestava a centralização do poder e dos impostos no Rio de Janeiro. No Sul, os farroupilhas lutaram dez anos, com um exército republicano."
      ],
-     "margem": {
-      "fios": [
-       "c-v4-g17ic-regencia-males"
-      ]
-     }
+     "afirma": [
+      "r1",
+      "r2",
+      "r4",
+      "r3"
+     ]
     }
    ]
   },
@@ -51,137 +61,42 @@
    "blocos": [
     {
      "t": "texto",
-     "id": "b2",
-     "titulo": "Começo: Belém e o pampa, 1835",
-     "texto": [
-      "Na madrugada de 7 de janeiro de 1835, tapuios, cabanos e negros tomaram o quartel e o palácio do governo em Belém e mataram o presidente da província, Lobo de Sousa. O primeiro presidente cabano, o fazendeiro Félix Malcher, estava mais perto da elite e foi deposto e morto pelos próprios cabanos. Os cabanos perderam a cidade e a retomaram em agosto. Depois o Império bombardeou Belém e tirou os cabanos do poder, mas muitos seguiram lutando no interior até 1840.",
-      "No Sul, em 20 de setembro de 1835, os farroupilhas se revoltaram contra o governo imperial e proclamaram a República Rio-Grandense. Os estancieiros e charqueadores reclamavam do imposto alto sobre o charque e da concorrência do charque da Argentina e do Uruguai. O italiano Giuseppe Garibaldi lutou do lado deles."
-     ],
-     "afirma": [
-      "r1",
-      "r2"
-     ]
-    },
-    {
-     "t": "texto",
      "id": "b3",
-     "titulo": "Meio: Salvador e o Maranhão, 1837 e 1838",
+     "titulo": "Começo: 1835",
      "texto": [
-      "Em 7 de novembro de 1837, em Salvador, o médico e jornalista Francisco Sabino e o advogado João Carneiro proclamaram a República Bahiense, que duraria só até Pedro II chegar à maioridade. Em março de 1838, o governo retomou a cidade por terra e por mar.",
-      "Em 13 de dezembro de 1838, na vila da Manga, no Maranhão, o vaqueiro Raimundo Gomes e nove companheiros arrombaram a cadeia e soltaram os presos. Logo apareceu o Balaio, um homem pobre que jurou vingar as filhas, desonradas por um oficial. Nas fazendas abandonadas, três mil escravizados fugiram e seguiram o negro Cosme, que assinava Dom Cosme, tutor e imperador das liberdades bem-te-vis, e abriu no seu quilombo uma escola de ler e escrever."
+      "Em 7 de janeiro de 1835, em Belém, o povo aclamou Félix Malcher para governar o Grão-Pará. Ele foi morto pelos próprios partidários um mês e meio depois, e a Cabanagem se espalhou pelos rios até Santarém, Manaus e o Amapá.",
+      "No mesmo ano, africanos muçulmanos se levantaram em Salvador, no levante dos malês, vencido no segundo dia, e começou no Rio Grande do Sul a Farroupilha. Os cabanos deixaram mais de 30 mil mortos, segundo Magda Ricci, matando gente pobre e também boa parte da elite."
      ],
      "afirma": [
-      "r3",
-      "r4"
+      "r4",
+      "r2",
+      "r3"
      ]
     },
     {
      "t": "texto",
      "id": "b4",
-     "titulo": "Fim: Caxias, o pacificador",
+     "titulo": "Meio: 1837 a 1840",
      "texto": [
-      "O coronel Luís Alves de Lima e Silva, o futuro duque de Caxias, foi mandado ao Maranhão em 1840 como presidente da província e comandante das armas. De 1839 a 1845 ele chefiou as tropas do Império contra a Balaiada, as revoltas liberais e os Farrapos. A guerra do Sul acabou em 1º de março de 1845. Na Cabanagem, estima-se que de 30% a 40% dos cerca de cem mil habitantes do Grão-Pará tenham morrido."
+      "Em 1837, a Sabinada proclamou a Bahia um estado independente até a maioridade do imperador. Segundo um estudo de 2023, morreram 1.598 rebeldes e 594 soldados legalistas. No fim de 1838, no Maranhão, começou a Balaiada. O chefe Raimundo Gomes chamou os cidadãos brasileiros e deixou de fora os escravizados; só em 1840, perdendo, tentou levantá-los.",
+      "Em 1840, o Senado declarou Pedro II maior de idade, aos 14 anos. A anistia acalmou o Maranhão, mas não para todos: o chefe quilombola Cosme foi preso para ser enforcado diante dos escravizados da região."
      ],
      "afirma": [
+      "r4",
       "r5",
-      "r1",
-      "r2"
+      "r1"
      ]
     },
     {
-     "t": "peca",
-     "peca": "linha-do-episodio",
-     "args": {
-      "de": 1835,
-      "ate": 1845,
-      "marcos": [
-       {
-        "ano": 1835,
-        "data": "7 de janeiro",
-        "titulo": "Os cabanos tomam Belém",
-        "afirma": "r1"
-       },
-       {
-        "ano": 1835,
-        "data": "24 para 25 de janeiro",
-        "titulo": "Levante dos malês em Salvador",
-        "afirma": "r6"
-       },
-       {
-        "ano": 1835,
-        "data": "20 de setembro",
-        "titulo": "Começa a guerra dos Farrapos",
-        "afirma": "r2"
-       },
-       {
-        "ano": 1837,
-        "data": "7 de novembro",
-        "titulo": "Sabinada: a República Bahiense",
-        "afirma": "r3"
-       },
-       {
-        "ano": 1838,
-        "data": "março",
-        "titulo": "O governo retoma Salvador",
-        "afirma": "r3"
-       },
-       {
-        "ano": 1838,
-        "data": "13 de dezembro",
-        "titulo": "Balaiada: Raimundo Gomes na vila da Manga",
-        "afirma": "r4"
-       },
-       {
-        "ano": 1840,
-        "titulo": "Caxias assume o Maranhão; fim da Cabanagem",
-        "afirma": "r5"
-       },
-       {
-        "ano": 1845,
-        "data": "1º de março",
-        "titulo": "Fim da guerra dos Farrapos",
-        "afirma": "r2"
-       }
-      ],
-      "lados": [
-       {
-        "titulo": "Conta o governo, por Gonçalves de Magalhães",
-        "afirma": [
-         "r4",
-         "r6"
-        ]
-       },
-       {
-        "titulo": "Conta o historiador João José Reis",
-        "afirma": [
-         "r6"
-        ]
-       }
-      ]
-     },
-     "descricao": "Uma linha do tempo de 1835 a 1845: os cabanos tomam Belém (7 de janeiro de 1835); o levante dos malês em Salvador (noite de 24 para 25 de janeiro de 1835); começa a guerra dos Farrapos (20 de setembro de 1835); a Sabinada proclama a República Bahiense (7 de novembro de 1837); o governo retoma Salvador (março de 1838); Raimundo Gomes começa a Balaiada na vila da Manga (13 de dezembro de 1838); Caxias assume o Maranhão e a Cabanagem termina (1840); e a guerra dos Farrapos acaba (1º de março de 1845). Embaixo, dois lados: o que conta o governo, por Gonçalves de Magalhães, e o que conta o historiador João José Reis."
-    }
-   ]
-  },
-  {
-   "id": "o-que-ficou",
-   "titulo": "O que ficou",
-   "blocos": [
-    {
      "t": "texto",
      "id": "b5",
+     "titulo": "Fim: Porongos e Ponche Verde, 1844 e 1845",
      "texto": [
-      "Nenhuma província se separou. Caxias, que comandou a repressão, depois liderou o Brasil na Guerra do Paraguai, e em 1962 foi declarado patrono do Exército Brasileiro. Em Belém, desde 1985, um monumento de Oscar Niemeyer lembra a Cabanagem."
+      "A Farroupilha foi a última a acabar. Às vésperas da paz, em 14 de novembro de 1844, um corpo de lanceiros negros foi atacado de madrugada em Porongos e morto; os documentos indicam que estava desarmado. Em 1845, o Tratado de Ponche Verde encerrou dez anos de guerra."
      ],
      "afirma": [
-      "r5",
-      "r1"
-     ],
-     "margem": {
-      "fios": [
-       "c-v4-g17ic-regencia-paraguai"
-      ]
-     }
+      "r3"
+     ]
     }
    ]
   },
@@ -192,9 +107,21 @@
     {
      "t": "texto",
      "id": "b6",
+     "titulo": "Motim ou revolução",
      "texto": [
-      "Gonçalves de Magalhães contou a Balaiada do lado do governo, numa memória com os documentos da repressão. Ele chama Cosme de facinoroso, a figura que mais assustava os fazendeiros, e diz que Raimundo Gomes era incapaz de decidir a revolta sozinho: uma mão oculta dirigia aquele drama.",
-      "O historiador João José Reis olha de outro jeito. Para ele, as revoltas regionais ameaçaram a unidade do país, e a Balaiada, a Cabanagem e a guerra dos Farrapos expressaram a ansiedade de quem não via na Independência a chance de uma vida melhor, e contaram com gente até então deixada de fora da política."
+      "Para a história oficial do século 19, as revoltas foram motins e barbárie contra a civilização da monarquia. O barão de Guajará, primeiro a estudar a Cabanagem, viu nela fogo de sedição posto na relva seca da Amazônia.",
+      "Os historiadores do século 20 em diante contam de outro jeito. Para Magda Ricci, a Cabanagem foi uma revolução social, em que indígenas, negros e mestiços se reconheceram como patriotas contra o domínio branco e português. Para Astolfo Serra, os crimes dos balaios foram consequência, e não causa, da guerra."
+     ],
+     "afirma": [
+      "r5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Porongos: traição ou surpresa?",
+     "texto": [
+      "Porongos divide até hoje. Uma carta do barão de Caxias sugere que o general farroupilha David Canabarro desarmou e separou os lanceiros antes do ataque, porque o Império não aceitava libertar os escravizados que lutavam pelos rebeldes. Para uns, foi traição; para outros, a carta foi forjada para desmoralizar Canabarro. Quem fez o inventário de Porongos escolheu chamar de massacre."
      ],
      "afirma": [
       "r6"
@@ -203,7 +130,8 @@
     {
      "t": "fios",
      "conexoes": [
-      "c-v4-g17ic-regencia-palmares"
+      "c-v4-g17ic-revoltas-luiz-gama",
+      "c-v4-g17ic-males-revoltas"
      ]
     }
    ]
@@ -213,71 +141,93 @@
   {
    "id": "r1",
    "tipo": "fato",
-   "texto": "A Cabanagem foi uma revolta popular e social na província do Grão-Pará, de 1835 a 1840, no tempo da regência de Feijó. Na madrugada de 7 de janeiro de 1835, rebeldes (tapuios, cabanos e negros) tomaram o quartel e a sede do governo em Belém, mataram o presidente Bernardo Lobo de Sousa e fizeram presidente Félix Clemente Malcher, um latifundiário mais ligado à elite, que foi deposto e morto pelos cabanos. O Império bombardeou Belém; os cabanos, com Antônio Vinagre e Eduardo Angelim, retomaram a cidade em agosto de 1835; depois o Império bombardeou Belém e tirou os cabanos do poder, mas muitos seguiram lutando, e em 1840 o Império sufocou a revolta. Estima-se que de 30% a 40% dos cerca de cem mil habitantes do Grão-Pará tenham morrido no conflito. Em 1985 foi erguido em Belém o Memorial da Cabanagem, de Oscar Niemeyer.",
-   "fonte": "s3",
+   "texto": "A Regência é o nome da década de 1831 a 1840 no Império do Brasil. Pedro I abdicou em favor do filho na madrugada de 7 de abril de 1831, quando Pedro II tinha 5 anos e 4 meses. O Ato Adicional, de 12 de agosto de 1834, levou princípios federalistas para a monarquia. O período acabou quando o Senado declarou Pedro II maior de idade, aos 14 anos, em 23 de julho de 1840.",
+   "fonte": "s1",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em português; os livros que ela cita não foram abertos nesta pesquisa. A porcentagem de mortos é uma estimativa, e as fontes variam.",
+   "ressalva": "Vem da Wikipedia em inglês; os livros que ela cita não foram abertos nesta pesquisa.",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "r2",
    "tipo": "fato",
-   "texto": "A Guerra dos Farrapos, ou Revolução Farroupilha, foi uma revolta de caráter republicano contra o governo imperial na província de São Pedro do Rio Grande do Sul, de 20 de setembro de 1835 a 1º de março de 1845, que proclamou a República Rio-Grandense e, em Laguna, a República Juliana; no fim, as duas repúblicas foram dissolvidas e voltaram ao Império. Os principais produtos da província, o charque e o couro, eram muito tributados, e o charque rio-grandense saía mais caro que o da Argentina e do Uruguai; os estancieiros e charqueadores exigiam imposto sobre o charque de fora. Entre os que lutaram do lado farroupilha estava o capitão italiano Giuseppe Garibaldi.",
-   "fonte": "s4",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em português; os livros que ela cita não foram abertos nesta pesquisa.",
+   "texto": "Magda Ricci conta que a revolução social dos cabanos explodiu em Belém do Pará em 1835 e deixou mais de 30 mil mortos, numa população que só voltou a crescer de verdade em 1860. O movimento matou mestiços, indígenas e africanos pobres ou escravizados, mas também boa parte da elite da Amazônia; o alvo principal eram os brancos, sobretudo os portugueses ricos. Em 7 de janeiro de 1835, Félix Clemente Malcher foi aclamado pelo povo para governar o Grão-Pará em nome de Pedro II, e um mês e meio depois foi morto pelos próprios partidários; os cabanos pediram à Regência que não nomeasse ninguém para o lugar do presidente morto até a maioridade de Pedro II, porque não receberiam qualquer presidente que ela mandasse. Em 1836 e 1837, os cabanos chegaram a Santarém, a Manaus e à fronteira do Amapá; perseguidos, muitos entraram nos rios e matas e ampliaram quilombos ou criaram comunidades de negros, indígenas e mestiços.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "r3",
    "tipo": "fato",
-   "texto": "Como o herdeiro do trono tinha só cinco anos quando Pedro I abdicou, o Brasil foi governado por regentes até a maioridade dele. A Sabinada ocorreu na Bahia, nesse período regencial, de 6 de novembro de 1837 a 16 de março de 1838. Os líderes, o médico e jornalista Francisco Sabino e o advogado João Carneiro da Silva Rego, proclamaram em 7 de novembro, na Câmara de Salvador, uma República Bahiense que duraria até Pedro II alcançar a maioridade. Em março de 1838, depois de um cerco por terra e por mar, as forças do governo retomaram a cidade num conflito que, segundo a Wikipedia, matou cerca de 1.800 pessoas.",
-   "fonte": "s5",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em português; os documentos e livros que ela cita não foram abertos nesta pesquisa.",
+   "texto": "Salaini e Graeff contam que a Revolução Farroupilha durou dez anos, de 1835 a 1845, e acabou com o Tratado de Ponche Verde. Segundo Raul Carrion, negros livres e escravizados, que lutavam com a promessa de liberdade, foram de um terço à metade do exército republicano, nos corpos de lanceiros negros. Na madrugada de 14 de novembro de 1844, perto do Cerro de Porongos, hoje Pinheiro Machado, um desses corpos foi atacado e morto por uma tropa imperial do coronel Francisco Pedro de Abreu, o Moringue; documentos da época indicam que os lanceiros estavam desarmados.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
    "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "r4",
    "tipo": "fato",
-   "texto": "Gonçalves de Magalhães conta que, em 13 de dezembro de 1838, na vila da Manga, à margem do Iguará, o vaqueiro Raimundo Gomes, com nove companheiros, arrombou a cadeia e soltou os presos; que logo surgiu o célebre Balaio, que deu nome a todos os rebeldes, homem de condição baixa e pobre, levado à revolta por vingança, porque um oficial desonrou as filhas dele; e que escravos das fazendas abandonadas, em número de mais de três mil, se juntaram sob o negro Cosme, que assinava D. Cosme, tutor e imperador das liberdades bem-te-vis, dava títulos e postos, abriu uma escola de ler e escrever e fez um quilombo nas cabeceiras do rio Preto.",
-   "fonte": "s1",
-   "certeza": "alta",
-   "ressalva": "",
-   "de_quem": "Domingos José Gonçalves de Magalhães, A revolução da província do Maranhão desde 1839 até 1840: memória histórica e documentada (edição de 1858)",
+   "texto": "Vasconcelos conta que, em 1835, cerca de 600 africanos se levantaram em Salvador sob liderança nagô e muçulmana, no levante dos malês; foram vencidos no segundo dia, e cerca de 70 foram mortos e mais de 500 punidos, segundo o historiador João José Reis. A Sabinada, de 1837 e 1838, liderada pelo médico Francisco Sabino Álvares da Rocha Vieira, contestava a centralização do poder e dos impostos no Rio de Janeiro e proclamou a Bahia um estado independente até a maioridade do imperador; segundo o mesmo estudo, que não diz de onde tirou os números, morreram 1.598 rebeldes e 594 soldados legalistas, e 2.298 pessoas foram presas.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "O estudo não diz de onde vêm os números de mortos e presos da Sabinada; outras contagens não foram abertas nesta pesquisa.",
+   "de_quem": "",
    "conferido_em": "2026-12-24"
   },
   {
    "id": "r5",
-   "tipo": "fato",
-   "texto": "Luís Alves de Lima e Silva, duque de Caxias, foi promovido a coronel em 2 de dezembro de 1839 e mandado ao Maranhão para reprimir a Balaiada, como presidente da província e comandante das armas (assumiu em 17 de fevereiro de 1840). De 1839 a 1845 comandou as forças leais ao Império contra a Balaiada, as revoltas liberais e a Revolução Farroupilha, e depois liderou as forças brasileiras na Guerra do Paraguai. Em 13 de março de 1962 recebeu o título de patrono do Exército Brasileiro.",
-   "fonte": "s6",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em português; os livros que ela cita não foram abertos nesta pesquisa.",
-   "de_quem": "",
+   "tipo": "disputa",
+   "texto": "Janotti conta que, num manifesto de 14 de dezembro de 1838, o chefe balaio Raimundo Gomes chamou os cidadãos brasileiros e amigos da pátria e deixou de fora os escravizados, com um “Fora feitores e escravos!”, e que só no segundo semestre de 1840, com as forças balaias se desfazendo, tentou levantar o maior número possível deles. Numa carta, uma moradora de São Luís conta que a pacificação veio sobretudo com a maioridade do imperador e que o chefe Cosme foi preso para ser enforcado diante dos escravizados da região, como exemplo para os que sonhavam fugir para os quilombos. A Cabanagem e a Balaiada foram contadas de jeitos opostos pela história oficial do século 19 e pelos historiadores do século 20 em diante.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Domingos Antônio Raiol, segundo Magda Ricci; os historiadores do século 19, Carlota Carvalho e Astolfo Serra, segundo Janotti; e Magda Ricci",
+   "lados": [
+    {
+     "texto": "Para Domingos Antônio Raiol, o barão de Guajará, o primeiro a estudar a Cabanagem de modo sistemático, depois de 1865, ela foi um motim político: levantes nascidos da sedição no Rio de Janeiro depois de 1831, que puseram fogo na relva ressequida da Amazônia.",
+     "de_quem": "Domingos Antônio Raiol, segundo Magda Ricci",
+     "fonte": "s2"
+    },
+    {
+     "texto": "No século 19, os historiadores julgaram a Balaiada como uma anomalia, uma manifestação da barbárie contra a civilização, representada pela ordem monárquica.",
+     "de_quem": "os historiadores do século 19, segundo Janotti",
+     "fonte": "s5"
+    },
+    {
+     "texto": "Para Magda Ricci, a Cabanagem foi uma revolução social: os patriotas cabanos, indígenas, negros e mestiços, criaram um sentimento comum de identidade contra o domínio branco e português.",
+     "de_quem": "Magda Ricci (2007)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Carlota Carvalho (1924) e Astolfo Serra (1948) quiseram reabilitar os chefes balaios, antes chamados de vândalos e celerados; para Serra, os crimes e as violências foram consequência, e não causa, da guerra.",
+     "de_quem": "Carlota Carvalho e Astolfo Serra, segundo Janotti",
+     "fonte": "s5"
+    }
+   ],
    "conferido_em": "2026-12-24"
   },
   {
    "id": "r6",
    "tipo": "disputa",
-   "texto": "Quem governava e quem estuda hoje contam essas revoltas de jeitos diferentes.",
-   "fonte": "s1",
+   "texto": "Porongos foi surpresa, traição ou massacre? A disputa vem de uma carta e continua viva entre os grupos que lembram os lanceiros negros.",
+   "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "Gonçalves de Magalhães (memória do lado do governo, edição de 1858) e João José Reis (1986)",
+   "de_quem": "historiadores gaúchos desde o fim do século 19 e os autores do inventário de Porongos, segundo Salaini e Graeff",
    "lados": [
     {
-     "texto": "Raimundo Gomes, homem de cor muito escura, era incapaz de tomar por si uma decisão assim, e uma mão oculta dirigia aquele drama; o negro Cosme, o facinoroso fugitivo das cadeias da capital, era a figura que mais assustava os fazendeiros, à frente de três mil escravos sublevados por ele.",
-     "de_quem": "Domingos José Gonçalves de Magalhães, A revolução da província do Maranhão desde 1839 até 1840: memória histórica e documentada (edição de 1858)",
-     "fonte": "s1"
+     "texto": "A Carta de Porongos, do barão de Caxias ao coronel Moringue, mostraria um acordo prévio com o general farroupilha David Canabarro: como o Império não aceitava libertar os escravizados que lutavam com os rebeldes, Canabarro teria desarmado e separado os lanceiros negros antes do ataque. Alfredo Varela, no fim do século 19, viu ali uma traição.",
+     "de_quem": "Alfredo Varela e quem defende a tese da traição, segundo Salaini e Graeff",
+     "fonte": "s3"
     },
     {
-     "texto": "A ênfase das revoltas regionais na autonomia das províncias ameaçou seriamente a unidade política da antiga colônia. Movimentos como a Balaiada, a Cabanagem e a Guerra dos Farrapos contaram com a participação de grupos até então marginalizados da política, como lavradores sem terra, pobres urbanos, libertos, soldados e, em alguns casos, escravos, e expressaram a ansiedade de quem não via na Independência a chance de uma vida melhor. Esse clima de conflito explica em parte o levante dos malês, os africanos muçulmanos da Bahia, em Salvador, na noite de 24 para 25 de janeiro de 1835.",
-     "de_quem": "João José Reis, Rebelião escrava no Brasil: a história do levante dos malês (1835) (São Paulo, Brasiliense, 1986), capítulo 2",
-     "fonte": "s2"
+     "texto": "Alfredo Ferreira Rodrigues defendeu que a carta foi forjada pelos imperiais para desmoralizar Canabarro, e nos anos 1920 e 1930 a tendência foi falar em surpresa. Diante da dúvida sobre a carta e da certeza de que os lanceiros estavam desarmados, Salaini e Graeff escolheram a palavra massacre.",
+     "de_quem": "Alfredo Ferreira Rodrigues e os autores do inventário, segundo Salaini e Graeff",
+     "fonte": "s3"
     }
    ],
    "conferido_em": "2026-12-24"
@@ -287,94 +237,97 @@
   {
    "id": "v-revoltas-regencia-c1",
    "tipo": "pergunta",
-   "frente": "Como assinava o negro Cosme, chefe de três mil escravizados na Balaiada?",
-   "verso": "Dom Cosme, tutor e imperador das liberdades bem-te-vis. No quilombo dele havia uma escola de ler e escrever."
+   "frente": "Que idade tinha Pedro II quando o pai abdicou, em 1831, e com que idade foi declarado maior?",
+   "verso": "Tinha 5 anos e 4 meses; foi declarado maior aos 14, em 23 de julho de 1840."
   },
   {
    "id": "v-revoltas-regencia-c2",
    "tipo": "pergunta",
-   "frente": "Quanto tempo durou a guerra dos Farrapos, e o que ela proclamou?",
-   "verso": "Dez anos, de 20 de setembro de 1835 a 1º de março de 1845. Proclamou a República Rio-Grandense."
+   "frente": "O que aconteceu em Porongos, em 14 de novembro de 1844?",
+   "verso": "Um corpo de lanceiros negros da Farroupilha foi atacado de madrugada por uma tropa imperial e morto. Os documentos indicam que estavam desarmados."
   },
   {
    "id": "v-revoltas-regencia-c3",
    "tipo": "conexao",
-   "conexao": "c-v4-g17ic-regencia-paraguai"
+   "conexao": "c-v4-g17ic-revoltas-luiz-gama"
   }
  ],
  "vozes": [],
  "ver_e_ler": [
   {
    "site": {
-    "titulo": "Gonçalves de Magalhães, A revolução da província do Maranhão desde 1839 até 1840 (1858), no Internet Archive",
-    "url": "https://archive.org/details/010887-completo",
+    "titulo": "Magda Ricci, Cabanagem, cidadania e identidade revolucionária (Tempo, 2007), na SciELO",
+    "url": "https://www.scielo.br/j/tem/a/ZX5z5skg9g7YyC47qtn533N/?lang=pt",
     "visto_em": "2026-12-24"
    },
-   "por_que": "A Balaiada contada por quem estava do lado do governo, com os documentos da época."
+   "por_que": "A Cabanagem pelos seus líderes e pelas palavras que os cabanos usavam: patriota, constituição."
   },
   {
    "site": {
-    "titulo": "João José Reis, Rebelião escrava no Brasil (1986), no Internet Archive",
-    "url": "https://archive.org/details/549246263-j-j-reis-rebeliao-escrava-no-brasil-a-historia-do-levante-dos-males-em-1835",
+    "titulo": "Maria de Lourdes Monaco Janotti, Balaiada: construção da memória histórica (História, 2005), na SciELO",
+    "url": "https://www.scielo.br/j/his/a/8hSqyNvfZJp6mRbSPkKKxPy/?format=html&lang=pt",
     "visto_em": "2026-12-24"
    },
-   "por_que": "O capítulo 2 põe o levante dos malês no meio das revoltas da Regência."
+   "por_que": "Como a Balaiada foi contada, do século 19 até hoje, com as cartas de duas mulheres de São Luís."
+  },
+  {
+   "site": {
+    "titulo": "Cristian Jobi Salaini e Lucas Graeff, o caso do INRC Porongos (Horizontes Antropológicos, 2011), na SciELO",
+    "url": "https://www.scielo.br/j/ha/a/NZQsNPWZjTpH8Jsf9MmXHRq/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os lanceiros negros da Farroupilha e a disputa pela memória de Porongos."
   }
  ],
  "perguntas": [
-  "como-viver-junto"
+  "como-viver-junto",
+  "por-que-existe-o-mal"
  ],
- "revisao_externa": {
-  "pendente": true,
-  "texto": "Ainda não lida por historiadores do Pará, do Maranhão, da Bahia e do Rio Grande do Sul."
- },
+ "revisao_externa": null,
  "fontes": [
   {
    "id": "s1",
-   "titulo": "Domingos José Gonçalves de Magalhães, A revolução da província do Maranhão desde 1839 até 1840: memória histórica e documentada (edição de 1858), no Internet Archive",
-   "tipo": "primaria",
-   "url": "https://archive.org/details/010887-completo",
-   "autor": "Domingos José Gonçalves de Magalhães",
-   "ano": 1858,
+   "titulo": "Wikipedia em inglês, verbete Regency period (Empire of Brazil)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Regency_period_(Empire_of_Brazil)",
    "visto_em": "2026-12-24"
   },
   {
    "id": "s2",
-   "titulo": "João José Reis, Rebelião escrava no Brasil: a história do levante dos malês (1835) (São Paulo, Brasiliense, 1986), no Internet Archive",
+   "titulo": "Magda Ricci, Cabanagem, cidadania e identidade revolucionária: o problema do patriotismo na Amazônia entre 1835 e 1840, Tempo 11 (22), 2007, na SciELO",
    "tipo": "secundaria",
-   "url": "https://archive.org/details/549246263-j-j-reis-rebeliao-escrava-no-brasil-a-historia-do-levante-dos-males-em-1835",
-   "autor": "João José Reis",
-   "ano": 1986,
+   "url": "https://www.scielo.br/j/tem/a/ZX5z5skg9g7YyC47qtn533N/?lang=pt",
+   "autor": "Magda Ricci",
+   "ano": 2007,
    "visto_em": "2026-12-24"
   },
   {
    "id": "s3",
-   "titulo": "Wikipedia em português, verbete Cabanagem",
+   "titulo": "Cristian Jobi Salaini e Lucas Graeff, A respeito da materialidade do patrimônio imaterial: o caso do INRC Porongos, Horizontes Antropológicos 17 (36), 2011, na SciELO",
    "tipo": "secundaria",
-   "url": "https://pt.wikipedia.org/wiki/Cabanagem",
+   "url": "https://www.scielo.br/j/ha/a/NZQsNPWZjTpH8Jsf9MmXHRq/?lang=pt",
+   "autor": "Cristian Jobi Salaini e Lucas Graeff",
+   "ano": 2011,
    "visto_em": "2026-12-24"
   },
   {
    "id": "s4",
-   "titulo": "Wikipedia em português, verbete Revolução Farroupilha",
+   "titulo": "Pedro de Almeida Vasconcelos, Movimentos sociais em Salvador e na Bahia na longa duração, Mercator 22, 2023, na SciELO",
    "tipo": "secundaria",
-   "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Farroupilha",
+   "url": "https://www.scielo.br/j/mercator/a/PHYvK9NmLXMshmSRdmyr86f/?format=html&lang=pt",
+   "autor": "Pedro de Almeida Vasconcelos",
+   "ano": 2023,
    "visto_em": "2026-12-24"
   },
   {
    "id": "s5",
-   "titulo": "Wikipedia em português, verbete Sabinada",
+   "titulo": "Maria de Lourdes Monaco Janotti, Balaiada: construção da memória histórica, História (São Paulo) 24 (1), 2005, na SciELO",
    "tipo": "secundaria",
-   "url": "https://pt.wikipedia.org/wiki/Sabinada",
-   "visto_em": "2026-12-24"
-  },
-  {
-   "id": "s6",
-   "titulo": "Wikipedia em português, verbete Luís Alves de Lima e Silva",
-   "tipo": "secundaria",
-   "url": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_Alves_de_Lima_e_Silva",
+   "url": "https://www.scielo.br/j/his/a/8hSqyNvfZJp6mRbSPkKKxPy/?format=html&lang=pt",
+   "autor": "Maria de Lourdes Monaco Janotti",
+   "ano": 2005,
    "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Verbete curto do G17, lote g17ic. A Revolta dos Malês tem verbete próprio (males, G7): aqui entra só a data e a ligação. Gonçalves de Magalhães e João José Reis foram lidos no Internet Archive; as datas da Cabanagem, dos Farrapos e da Sabinada vêm da Wikipedia em português (media). O massacre dos lanceiros negros em Porongos (1844) ficou de fora por não ter fonte aberta nesta pesquisa. O Arquivo Nacional, o Senado e a Câmara não abrem daqui. Sem imagem: o Commons respondeu 429."
+ "sobre": "Verbete curto do G17, lote g17ic, 24/12/2026. O levante dos malês tem ponto próprio (males, do G7): aqui só entra o que situa a revolta entre as outras da Regência. A região do nó passou de america-sul, na lista, para brasil. Sem imagem: o quadro da cavalaria farroupilha de Guilherme Litran, no Commons, não baixou (429)."
 }

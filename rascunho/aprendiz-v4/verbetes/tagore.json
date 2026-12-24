@@ -20,9 +20,10 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Rabindranath Tagore foi o poeta de Bengala que, em 1913, se tornou o primeiro indiano e o primeiro não europeu a ganhar um Prêmio Nobel. Escreveu as canções que são hoje os hinos da Índia e de Bangladesh, abriu uma escola inspirada nas escolas da floresta da Índia antiga e discutiu com Einstein se a verdade existe sem o homem."
+      "Rabindranath Tagore foi o poeta de Bengala que, em 1913, ganhou o Prêmio Nobel de Literatura, o primeiro de fora da Europa a ganhá-lo. Escreveu as canções que são hoje os hinos da Índia e de Bangladesh, abriu uma escola inspirada nas escolas da floresta da Índia antiga e discutiu com Einstein se a verdade existe sem o homem."
      ],
      "afirma": [
+      "f5",
       "f3",
       "f1",
       "f4"
@@ -35,16 +36,21 @@
    "titulo": "A vida em cinco datas",
    "blocos": [
     {
+     "t": "foto",
+     "img": "i-v4-tagore-retrato-1909"
+    },
+    {
      "t": "texto",
      "id": "b2",
      "titulo": "De Calcutá ao Nobel",
      "texto": [
       "1861. Nasce em Calcutá, filho do Maharshi Devendranath Tagore. O sobrenome, no original Thakur, quer dizer senhor ou deus.",
       "1901. Começa uma escola com dois ou três meninos em Shanti Niketan, perto de Bolpur, em Bengala.",
-      "1913. É o primeiro indiano e o primeiro não europeu a ganhar um Prêmio Nobel."
+      "1913. Em 13 de novembro, a Academia Sueca lhe dá o Prêmio Nobel de Literatura. É o primeiro indiano a ganhar um Nobel e o primeiro de fora da Europa a ganhar o de Literatura. Tagore não vai a Estocolmo: o ministro da Inglaterra recebe o prêmio por ele."
      ],
      "afirma": [
       "f1",
+      "f5",
       "f3"
      ]
     },
@@ -53,7 +59,7 @@
      "id": "b3",
      "titulo": "O protesto e o fim",
      "texto": [
-      "1919. Depois do massacre de Jallianwala Bagh, devolve o título de cavaleiro que os britânicos lhe tinham dado em 1915. Escreve ao vice-rei: chegou a hora em que as insígnias de honra tornam a nossa vergonha mais gritante.",
+      "1919. Depois do massacre de Jallianwala Bagh, devolve o título de cavaleiro que os britânicos lhe tinham dado em 1915. Escreve ao vice-rei: chegou a hora em que as insígnias de honra tornam gritante a nossa vergonha.",
       "1941. Morre em 7 de agosto, em Calcutá, num quarto de cima da casa de Jorasanko, onde cresceu."
      ],
      "afirma": [
@@ -71,10 +77,12 @@
      "id": "b4",
      "titulo": "Gitanjali",
      "texto": [
-      "Gitanjali é uma coleção de traduções em prosa que Tagore mesmo fez, para o inglês, dos seus poemas em bengali. A introdução, do poeta irlandês W. B. Yeats, é de setembro de 1912. Yeats escreveu que aquelas traduções lhe agitaram o sangue como nada em anos."
+      "Gitanjali é uma coleção de traduções em prosa que Tagore mesmo fez, para o inglês, dos seus poemas em bengali. A introdução, do poeta irlandês W. B. Yeats, é de setembro de 1912. Yeats escreveu que aquelas traduções lhe agitaram o sangue como nada em anos.",
+      "Na cerimônia do Nobel, o presidente do comitê disse que foi esse livro, Gitanjali, o que mais chamou a atenção dos que escolheram."
      ],
      "afirma": [
-      "f2"
+      "f2",
+      "f5"
      ]
     },
     {
@@ -131,7 +139,7 @@
       "Com Gandhi, discutiu em público. Em janeiro de 1934, um terremoto devastou Bihar. Gandhi disse que era um castigo de Deus pelo pecado da intocabilidade. Tagore respondeu que as catástrofes físicas têm causas só físicas, e que um Deus que ensinasse matando crianças ao acaso seria moralmente pior que os homens. Gandhi respondeu que não podia evitar: cria que dos fatos físicos vêm consequências além do físico, mesmo sem saber como."
      ],
      "afirma": [
-      "f5",
+      "f3",
       "f6"
      ],
      "margem": {
@@ -165,10 +173,10 @@
   {
    "id": "f3",
    "tipo": "fato",
-   "texto": "Em 1913, Tagore foi o primeiro indiano e o primeiro não europeu a ganhar um Prêmio Nobel. Foi feito cavaleiro em 1915 e renunciou ao título depois do massacre de Jallianwala Bagh, em 1919, com uma carta a lorde Chelmsford em que escreveu que chegara a hora em que as insígnias de honra tornam a nossa vergonha gritante. Escreveu e compôs os hinos nacionais da Índia, Jana Gana Mana, e de Bangladesh, Amar Shonar Bangla. Morreu em 7 de agosto de 1941, aos 80 anos, num quarto de cima da casa de Jorasanko, em Calcutá, onde cresceu.",
+   "texto": "Em 1913, Tagore foi o primeiro indiano a ganhar um Prêmio Nobel e o primeiro de fora da Europa a ganhar o de Literatura; em qualquer área, foi o segundo de fora da Europa, depois do americano Theodore Roosevelt. Foi feito cavaleiro em 1915 e renunciou ao título depois do massacre de Jallianwala Bagh, em 1919, com uma carta a lorde Chelmsford em que escreveu que chegara a hora em que as insígnias de honra tornam a nossa vergonha gritante. Escreveu e compôs os hinos nacionais da Índia, Jana Gana Mana, e de Bangladesh, Amar Shonar Bangla. Morreu em 7 de agosto de 1941, aos 80 anos, num quarto de cima da casa de Jorasanko, em Calcutá, onde cresceu. Tagore chegou a Buenos Aires em 6 de novembro de 1924 e, doente, foi para a Villa Miralrío a pedido de Victoria Ocampo; voltou para casa em janeiro de 1925.",
    "fonte": "s3",
    "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês (verbete Rabindranath Tagore), lida com uma ferramenta que resume a página; a carta a Chelmsford, os registros do Nobel e as fontes da data da morte não foram abertos.",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Rabindranath Tagore), relida no texto da página. A própria página se contradiz: no começo diz que ele foi o primeiro não europeu a ganhar um Nobel de qualquer área; mais abaixo, que foi o segundo, depois de Theodore Roosevelt, Nobel da Paz de 1906. Ficou a versão de baixo. A carta a Chelmsford, as fontes da data da morte e o livro de Victoria Ocampo sobre Tagore não foram abertos.",
    "conferido_em": "2026-12-24"
   },
   {
@@ -183,10 +191,10 @@
   {
    "id": "f5",
    "tipo": "fato",
-   "texto": "Tagore chegou a Buenos Aires em 6 de novembro de 1924 e, doente, foi para a Villa Miralrío a pedido de Victoria Ocampo; voltou para casa em janeiro de 1925.",
-   "fonte": "s3",
-   "certeza": "media",
-   "ressalva": "Vem da Wikipedia em inglês, lida com uma ferramenta que resume a página; o livro de Victoria Ocampo sobre Tagore não foi aberto.",
+   "texto": "A Academia Sueca decidiu, em 13 de novembro de 1913, dar o Prêmio Nobel de Literatura daquele ano a Rabindranath Tagore, pela inspiração profunda e nobre e pela beleza e novidade que o seu gênio poético soube trazer, em forma inglesa, à literatura do Ocidente. Tagore não foi à cerimônia de Estocolmo: o ministro da Inglaterra, Clive, recebeu o prêmio por ele. No discurso, o presidente do comitê do Nobel, Harald Hjärne, disse que Gitanjali foi a obra que mais chamou a atenção dos que escolheram.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
    "conferido_em": "2026-12-24"
   },
   {
@@ -301,7 +309,16 @@
    "autor": "Mahatma Gandhi e Rabindranath Tagore",
    "ano": 1974,
    "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Les Prix Nobel en 1913 (Estocolmo, Imprimerie Royale, 1914), páginas sobre a decisão da Academia Sueca, a cerimônia e o discurso de Harald Hjärne, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lesprixnobel1913nobe",
+   "autor": "Fundação Nobel",
+   "ano": 1914,
+   "visto_em": "2026-12-24"
   }
  ],
- "sobre": "Conferido de novo em 24/12/2026: Rhys (1915), Gitanjali e The Religion of Man reabertos. A discussão do terremoto de 1934 agora vem dos textos de Gandhi e de Tagore no volume 57 das Obras Completas de Gandhi; a frase \"carma sísmico\", que vinha da Wikipedia, saiu, porque não está nesses textos."
+ "sobre": "Conferido de novo em 24/12/2026: Rhys (1915), Gitanjali e The Religion of Man reabertos. A discussão do terremoto de 1934 agora vem dos textos de Gandhi e de Tagore no volume 57 das Obras Completas de Gandhi; a frase \"carma sísmico\", que vinha da Wikipedia, saiu, porque não está nesses textos. O Nobel de 1913 agora vem de Les Prix Nobel en 1913, o livro da própria Fundação Nobel."
 }
