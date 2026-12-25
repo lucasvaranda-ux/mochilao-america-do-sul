@@ -930,33 +930,65 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   }
   ok(probBu.length === 0, 'v4, busca: busca.json com um item por ponto (tipo, e molde, tamanho e outros nomes nos que têm verbete; acha por qualquer nome), busca-texto.json com o resumo de cada ponto' + (probBu.length ? '\n        ' + probBu.slice(0, 6).join('\n        ') : '') + (BU && BT ? ' (' + (JSON.stringify(BU).length / 1024).toFixed(0) + ' KB e ' + (JSON.stringify(BT).length / 1024).toFixed(0) + ' KB)' : ''));
 
-  // a ordem da busca, com o código da casca de verdade (as funções de app.js, sem navegador): o nome curto de cada
-  // ponto com verbete o traz entre os 3 primeiros (em 1º, salvo quando outro ponto tem o mesmo nome), e o nome
-  // curto vai no item como "c" quando é diferente do título
+  // a ordem da busca, com o código da casca de verdade: as funções da busca e o ORDEM_K tirados de app.js, e o
+  // U.norm de base.js (o mesmo carregado acima), sem navegador. (1) O nome curto vai no item como "c" quando é
+  // diferente do título, nos pontos e nas unidades, e só nesse caso. (2) O nome curto de cada ponto com verbete o
+  // traz em 1º, ou entre os 3 primeiros quando um ponto antes dele tem o mesmo nome (título, nome curto ou outro
+  // nome). (3) O nome curto com duas letras trocadas na palavra mais longa (6 letras ou mais) traz o ponto entre os
+  // 8 primeiros, como o teste de navegador confere pela amostra: sem a regra da letra errada, isso falha. (4) Abaixo.
   {
     const probOr = [];
     try {
       const src = await le('aprendiz/app.js');
-      const corta = nome => { const i = src.indexOf('  function ' + nome + '('); const j = src.indexOf('\n  }\n', i); if (i < 0 || j < 0) throw new Error('sem a função ' + nome + ' em app.js'); return src.slice(i, j + 4); };
-      const normJs = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-      const api = new Function('var U={norm:' + normJs.toString() + ',HOJE:2026};var EXEMPLO=false;var BUSCA={itens:null,porId:{},texto:null};var ORDEM_K={unidade:0,no:1,fio:2,filme:3,livro:3,video:3};' + ['umErro', 'casaPalavra', 'preparaItens', 'notaTexto', 'procura', 'limpaQ'].map(corta).join('\n') + ';return {procura:procura,preparaItens:preparaItens,BUSCA:BUSCA};')();
+      // uma função de uma linha (chaves fechadas na mesma linha) vai só com a sua linha; as outras, até o "  }" dela
+      const corta = nome => {
+        const i = src.indexOf('\n  function ' + nome + '(');
+        if (i < 0) throw new Error('app.js sem a função ' + nome + ' (a checagem tira as funções da busca de app.js pelo nome)');
+        const fimL = src.indexOf('\n', i + 1), linha = src.slice(i + 1, fimL);
+        const ab = (linha.match(/\{/g) || []).length, fe = (linha.match(/\}/g) || []).length;
+        if (ab && ab === fe) return linha + '\n';
+        const j = src.indexOf('\n  }\n', i + 1);
+        if (j < 0) throw new Error('app.js: sem o fim da função ' + nome);
+        return src.slice(i + 1, j + 4);
+      };
+      const mk = /\n  var ORDEM_K = (\{[^}\n]*\});/.exec(src);
+      if (!mk) throw new Error('app.js sem a linha "var ORDEM_K = {...};"');
+      if (!A || !A.util || typeof A.util.norm !== 'function') throw new Error('base.js não carregou (sem U.norm)');
+      const FN = ['umErro', 'casaPalavra', 'casaNoTexto', 'preparaItens', 'notaTexto', 'procura', 'limpaQ'];
+      let api;
+      try { api = new Function('U', 'var EXEMPLO=false;var BUSCA={itens:null,porId:{},texto:null};var ORDEM_K=' + mk[1] + ';' + FN.map(corta).join('\n') + ';return {procura:procura,preparaItens:preparaItens,BUSCA:BUSCA,limpaQ:limpaQ};')(A.util); }
+      catch (e) { throw new Error('as funções da busca tiradas de app.js não rodam sozinhas (' + e.message + '): talvez dependam de algo novo fora de ' + FN.join(', ')); }
       api.BUSCA.itens = api.preparaItens(BU.itens);
-      const itN = new Map(BU.itens.filter(i => i.k === 'no').map(i => [i.id, i]));
-      let em1 = 0, n = 0;
+      if (!api.procura(normB([...NO.values()][0].titulo)).length) throw new Error('a busca não achou nem o título do primeiro ponto: as funções tiradas de app.js chamam algo que não veio junto');
+      const itN = new Map(BU.itens.filter(i => i.k === 'no').map(i => [i.id, i])), itU = new Map(BU.itens.filter(i => i.k === 'unidade').map(i => [i.id, i]));
+      const temC = (o, it) => { const quer = !!o.curto && normB(o.curto) !== normB(o.titulo); return quer ? !!it && it.c === o.curto : !!it && !('c' in it); };
+      for (const p of NO.values()) if (!temC(p, itN.get(p.id))) probOr.push(p.id + ': "c" no item da busca só quando o nome curto difere do título');
+      for (const u of DADOS.atlas.unidades || []) if (!u.exemplo && !temC(u, itU.get(u.id))) probOr.push(u.id + ': "c" no item da unidade só quando o nome curto difere do título');
+      const mesmo = (x, q) => x.k === 'no' && [x.it.t, x.it.c, ...(x.it.o || [])].some(t => t && normB(t) === normB(q));
+      let em1 = 0, n = 0, nt = 0;
       for (const p of NO.values()) {
         if (!p.verbete || !p.curto) continue;
-        const it = itN.get(p.id);
-        if (normB(p.curto) !== normB(p.titulo) && (!it || it.c !== p.curto)) probOr.push(p.id + ': o nome curto fora do item da busca (c)');
         n++;
         const r = api.procura(p.curto), pos = r.findIndex(x => x.k === 'no' && x.it.id === p.id);
         if (pos === 0) em1++;
         else if (pos < 0 || pos > 2) probOr.push(p.id + ': "' + p.curto + '" dá ' + (pos < 0 ? 'fora da lista' : pos + 1 + 'º'));
-        else if (!r.slice(0, pos).some(x => x.k === 'no' && ((x.it.c && normB(x.it.c) === normB(p.curto)) || normB(x.it.t) === normB(p.curto) || (x.it.o || []).some(o => normB(o) === normB(p.curto)))))
-          probOr.push(p.id + ': "' + p.curto + '" dá ' + (pos + 1) + 'º sem outro ponto com o mesmo nome antes');
+        else if (!r.slice(0, pos).some(x => mesmo(x, p.curto))) probOr.push(p.id + ': "' + p.curto + '" dá ' + (pos + 1) + 'º sem outro ponto com o mesmo nome antes');
+        const pals = api.limpaQ(p.curto).split(' '), k = pals.reduce((m, x, i) => x.length > pals[m].length ? i : m, 0), w = pals[k];
+        if (w.length >= 6 && w[2] !== w[3]) {
+          nt++;
+          const q = pals.map((x, i) => i === k ? w.slice(0, 2) + w[3] + w[2] + w.slice(4) : x).join(' ');
+          const r2 = api.procura(q), p2 = r2.findIndex(x => x.k === 'no' && x.it.id === p.id);
+          if (p2 < 0 || p2 > 7) probOr.push(p.id + ': "' + q + '" (duas letras trocadas) dá ' + (p2 < 0 ? 'fora da lista' : p2 + 1 + 'º'));
+        }
       }
-      if (!probOr.length) console.log('      ' + em1 + ' de ' + n + ' em 1º pelo nome curto');
+      // (4) nenhum resultado com uma letra errada fica acima de um que casa sem erro (uma palavra de cada 8 do
+      // texto da busca, com 4 letras ou mais): a regra da letra errada só reordena os palpites entre si
+      const pals4 = [...new Set(BU.itens.flatMap(i => (i.n || '').split(' ')).filter(w => w.length >= 4))].sort().filter((w, i) => i % 8 === 0);
+      let nInv = 0;
+      for (const w of pals4) { let comErro = false; for (const x of api.procura(w)) { if (x.erro) comErro = true; else if (comErro) { nInv++; if (nInv <= 3) probOr.push('"' + w + '": um resultado com letra errada acima de um sem erro'); break; } } }
+      if (!probOr.length) console.log('      ' + em1 + ' de ' + n + ' em 1º pelo nome curto; ' + nt + ' com duas letras trocadas, todos entre os 8 primeiros; ' + pals4.length + ' palavras sem palpite acima de acerto');
     } catch (e) { probOr.push(String(e && e.message || e)); }
-    ok(probOr.length === 0, 'v4, ordem da busca (o código de app.js): o nome curto de cada ponto com verbete o traz em 1º, ou logo depois de outro ponto com o mesmo nome' + (probOr.length ? '\n        ' + probOr.slice(0, 8).join('\n        ') : ''));
+    ok(probOr.length === 0, 'v4, ordem da busca (o código de app.js e base.js): "c" com o nome curto nos pontos e unidades; o nome curto traz o ponto em 1º (ou entre os 3 primeiros, depois de outro ponto com o mesmo nome); com duas letras trocadas, entre os 8 primeiros; palpite nunca acima de acerto' + (probOr.length ? '\n        ' + probOr.slice(0, 8).join('\n        ') : ''));
   }
 
   // a Estante

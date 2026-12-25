@@ -651,6 +651,17 @@
     }
     return -1;
   }
+  /** todas as palavras da busca casam com palavras do texto? 2.2 sim, com as erradas casando palavras inteiras;
+   *  2.3 sim, mas alguma errada só casa o começo de uma palavra mais longa; 3 não */
+  function casaNoTexto(pal, txt) {
+    var ws = txt.split(' '), pior = 2.2;
+    for (var i = 0; i < pal.length; i++) {
+      var p = pal[i], c = casaPalavra(p, ws, txt);
+      if (c < 0) return 3;
+      if (c === 2 && !ws.some(function (w) { return Math.abs(w.length - p.length) <= 1 && umErro(p, w); })) pior = 2.3;
+    }
+    return pior;
+  }
   function preparaItens(l) {
     var out = [];
     (l || []).forEach(function (it) {
@@ -689,20 +700,25 @@
           if (c < 0) return;
           if (c === 2) erros++; else if (c === 1) dentro++;
         }
-        // o nome curto ("Cruzadas", "Edison") vale como o título
+        // o nome curto ("Cruzadas", "Edison") vale como o título do ponto; o de uma unidade vem logo depois do título
+        // exato de um ponto ("Umbanda" traz o ponto, depois a unidade) e antes de filmes e livros de mesmo título.
+        // Quando o título não tem o que se buscou, o nome curto aparece como "Também"
         var nota = notaTexto(x.t, t), viaNome = null;
-        if (x.c) nota = Math.min(nota, notaTexto(x.c, t));
+        if (x.c) { var nc = notaTexto(x.c, t) + (x.it.k === 'unidade' ? 0.06 : 0); if (nc < nota) { if (x.t.indexOf(t) < 0) viaNome = x.it.c; nota = nc; } }
         x.o.forEach(function (o) { var k = notaTexto(o.n, t); if (k < nota) { nota = k; viaNome = o.cru; } });
         // com um erro, o que casa no título (ou no nome curto, ou num outro nome) vem antes do que casa só no
-        // texto do item ("taihti" acha o Taiti antes das unidades que falam do Taiti)
+        // texto do item, e a palavra inteira antes do começo de uma palavra mais longa ("taihti" acha o Taiti,
+        // pelo nome Tahiti, antes da Guerra do Pacífico, pelo começo de Taiheiyō, e das unidades que falam do Taiti).
+        // Isso só reordena o que tem erro: tudo o que casa sem erro continua antes (o desconto é menor que 60).
+        var desconto = 0;
         if (nota === 3 && erros) {
-          var tc = x.c ? x.t + ' ' + x.c : x.t;
-          if (pal.every(function (p) { return casaPalavra(p, tc.split(' '), tc) >= 0; })) nota = 2.2;
-          else x.o.forEach(function (o) { if (nota > 2.2 && pal.every(function (p) { return casaPalavra(p, o.n.split(' '), o.n) >= 0; })) { nota = 2.2; viaNome = o.cru; } });
+          var k2 = casaNoTexto(pal, x.c ? x.t + ' ' + x.c : x.t);
+          x.o.forEach(function (o) { var k = casaNoTexto(pal, o.n); if (k < k2) k2 = k; });
+          desconto = k2 === 2.2 ? 25 : k2 === 2.3 ? 15 : 0;
         }
         if (nota === 3 && !erros && !dentro) nota = 2.5;   // todas as palavras começam palavras do item
         var it = x.it, vb = it.vb === 'completo' ? 0 : it.vb === 'curto' ? 1 : 2;
-        var pontos = nota * 100 + erros * 60 + dentro * 10 + (ORDEM_K[it.k] || 0) * 3 + (it.k === 'no' ? vb : 0);
+        var pontos = nota * 100 + erros * 60 - desconto + dentro * 10 + (ORDEM_K[it.k] || 0) * 3 + (it.k === 'no' ? vb : 0);
         vistos[it.k + ':' + it.id] = 1;
         out.push({ it: it, nota: pontos, via: viaNome, erro: erros > 0 });
       } catch (e) { /* item estragado fica de fora */ }

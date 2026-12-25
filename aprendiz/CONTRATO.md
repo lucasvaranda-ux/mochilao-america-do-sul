@@ -359,7 +359,7 @@ Com 1.260 pontos, a busca se parte em dois:
 ]}
 ```
 
-`n` é minúsculo, sem acento, só `a-z0-9` e espaço (a função `norm` de sempre). O resumo **saiu** do `n` do ponto: está no arquivo abaixo. A busca de hoje continua funcionando (acha por título, nome, lugar e ano). Na ordem dos resultados (25/12/2026), o nome curto (`c`) conta como o título ("Cruzadas" traz primeiro o ponto das Cruzadas), e uma busca com uma letra errada que casa no título, no nome curto ou num outro nome vem antes da que casa só no resto do texto ("taihti" acha o Taiti antes das unidades que falam dele).
+`n` é minúsculo, sem acento, só `a-z0-9` e espaço (a função `norm` de sempre). O resumo **saiu** do `n` do ponto: está no arquivo abaixo. A busca de hoje continua funcionando (acha por título, nome, lugar e ano). Na ordem dos resultados (25/12/2026), o nome curto (`c`) conta como o título no ponto ("Cruzadas" traz primeiro o ponto das Cruzadas); o da unidade vem logo depois do título exato de um ponto ("Umbanda" traz o ponto e depois a unidade) e antes de filmes e livros de mesmo título, e aparece como "Também" quando o título não tem o que se buscou. Uma busca com uma letra errada que casa no título, no nome curto ou num outro nome vem antes da que casa só no resto do texto, e a palavra inteira vem antes do começo de uma palavra mais longa ("taihti" traz o Taiti em 1º: pelo nome Tahiti, antes da Guerra do Pacífico, que casa só o começo de Taiheiyō, e das unidades que falam do Taiti). Isso só reordena os resultados com letra errada entre si: nenhum deles passa na frente de um que casa sem erro.
 
 **`dados/busca-texto.json`** (sob demanda, quando a busca por nome não basta):
 
@@ -436,6 +436,7 @@ Um item por ponto do atlas (aberto ou esqueleto): o resumo e, se houver verbete,
 - A casca guarda também o modo `ponto` (em `MODOS`), as quatro peças (em `PECAS`) e `css/c4.css`, `d7.css` e `b4.css`; `DADOS_FIXOS` ganhou `dados/estante.json` e `dados/busca-texto.json` (a Estante e a busca no texto abrem sem rede).
 - **"Guardar a trilha inteira e os pontos que abri"** (o rótulo ganha "e os pontos que abri" quando há algum): a página manda as unidades e os verbetes dos pontos que a pessoa abriu, leu ou quer ver depois (`pontosParaGuardar` em `app.js`); nunca os 1.030 de uma vez. Das fotos dos verbetes, só entram (e ficam) as dos verbetes da lista e as dos que já estão em `aprendiz-verbetes`; a foto que uma unidade pede entra sempre. "Esquecer" apaga também os verbetes.
 - Ao acrescentar modo, peça ou CSS: o nome em `MODOS`, `PECAS` ou `CASCA_ARQS` e a `VERSAO` nova (o teste confere).
+- Depois da v4 (anotado em 25/12/2026): a VERSAO subiu com cada mudança da casca; `v8` com a casca do iPhone e o visor (25/12/2026) e `v9` com a ordem nova da busca (o nome curto `c` e `casaNoTexto`, 25/12/2026). O que está acima sobre os caches continua valendo; só o número muda (`aprendiz-casca-v9`).
 
 ### 13.13 Os testes da volta 4
 
