@@ -2,7 +2,7 @@
    O layout de cada modo mora em aprendiz/css/b.css, c.css e d.css (uma frente por arquivo).
 
    Dois eixos de cor:
-   - tema da pessoa: claro "papel" e escuro "noite" (Sistema · Claro · Escuro). <html data-theme="light|dark"> força um tema.
+   - tema da pessoa: claro "papel" e escuro "vinho" (Sistema · Claro · Escuro; o escuro era um azul quase preto até 25/12/2026). <html data-theme="light|dark"> força um tema.
    - domínio do conteúdo: --d-<domínio>; num bloco com data-dominio="<id>", --acento vira a cor do domínio.
    - era: --e-<era> é um tom de fundo suave; num bloco com data-era="<id>", --era vira esse tom.
 
@@ -14,7 +14,8 @@
    (claro: daltonismo ΔE 8,6 ou mais entre vizinhas, visão normal 16,3; escuro, depois de baixar fé, história e lentes
    para a faixa de luminosidade do tema (OKLCH L 0,665): daltonismo 7,1 entre Terra e Lentes, aviso aceito porque o glifo
    vai sempre junto, visão normal 15,6), com texto 4,5:1 ou mais
-   sobre fundo, s1 e s2 e 3:1 ou mais sobre os oito tons de era. Todas juntas, par a par, não passam:
+   sobre fundo, s1 e s2 e 3:1 ou mais sobre os oito tons de era. No escuro vinho (25/12/2026) as sete passaram de novo:
+   nenhuma falha, um aviso (Letras e História, daltonismo ΔE 6,4; o glifo vai junto); texto 7,3:1, domínio sobre s2 4,56:1. Todas juntas, par a par, não passam:
    por isso o glifo, o rótulo e a legenda são obrigatórios. O teste (scripts/aprendiz.teste.mjs) refaz o contraste. */
 
 :root {
@@ -50,31 +51,31 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    /* tema escuro: noite */
-    --fundo: #0d1016; --s1: #161a22; --s2: #1f2530;
-    --tinta: #eef0f4; --tinta2: #a9b1bf; --linha: #2c3442;
-    --acento: #eef0f4; --acento2: #a9b1bf; --sobre-acento: #0d1016;
-    --era: #1f2530;
-    --vidro: rgba(13, 16, 22, .88); --veu: rgba(0, 0, 0, .62);
+    /* tema escuro: vinho à luz de vela (25/12/2026, pedido do Lucas: fugir do preto, para o marrom e o roxo escuros) */
+    --fundo: #1e1416; --s1: #2a1c1f; --s2: #36252a;
+    --tinta: #f4eadb; --tinta2: #c9b5a6; --linha: #4d373b;
+    --acento: #f4eadb; --acento2: #c9b5a6; --sobre-acento: #170e10;
+    --era: #36252a;
+    --vidro: rgba(30, 20, 22, .9); --veu: rgba(14, 7, 9, .66);
     --sombra: none;
-    --d-fe: #ba8c02; --d-filosofia: #668af9; --d-arte: #d462b2; --d-historia: #e8673e;
-    --d-letras: #0ab074; --d-terra: #2d95be; --d-lente: #9d7aef;
-    --e-origens: #2a1d14; --e-cidades: #2b2410; --e-mestres: #141f30; --e-medios: #24162b;
-    --e-travessias: #2e1712; --e-luzes: #10261f; --e-moderna: #1a1b26; --e-agora: #0f2029;
+    --d-fe: #c4941c; --d-filosofia: #7896f6; --d-arte: #dc70b8; --d-historia: #ec6d3e;
+    --d-letras: #2fb36c; --d-terra: #3ea3c6; --d-lente: #a07cf0;
+    --e-origens: #33201a; --e-cidades: #332612; --e-mestres: #2b2234; --e-medios: #331d33;
+    --e-travessias: #3a1c18; --e-luzes: #272a1e; --e-moderna: #2b2230; --e-agora: #25252e;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --fundo: #0d1016; --s1: #161a22; --s2: #1f2530;
-  --tinta: #eef0f4; --tinta2: #a9b1bf; --linha: #2c3442;
-  --acento: #eef0f4; --acento2: #a9b1bf; --sobre-acento: #0d1016;
-  --era: #1f2530;
-  --vidro: rgba(13, 16, 22, .88); --veu: rgba(0, 0, 0, .62);
+  --fundo: #1e1416; --s1: #2a1c1f; --s2: #36252a;
+  --tinta: #f4eadb; --tinta2: #c9b5a6; --linha: #4d373b;
+  --acento: #f4eadb; --acento2: #c9b5a6; --sobre-acento: #170e10;
+  --era: #36252a;
+  --vidro: rgba(30, 20, 22, .9); --veu: rgba(14, 7, 9, .66);
   --sombra: none;
-  --d-fe: #ba8c02; --d-filosofia: #668af9; --d-arte: #d462b2; --d-historia: #e8673e;
-  --d-letras: #0ab074; --d-terra: #2d95be; --d-lente: #9d7aef;
-  --e-origens: #2a1d14; --e-cidades: #2b2410; --e-mestres: #141f30; --e-medios: #24162b;
-  --e-travessias: #2e1712; --e-luzes: #10261f; --e-moderna: #1a1b26; --e-agora: #0f2029;
+  --d-fe: #c4941c; --d-filosofia: #7896f6; --d-arte: #dc70b8; --d-historia: #ec6d3e;
+  --d-letras: #2fb36c; --d-terra: #3ea3c6; --d-lente: #a07cf0;
+  --e-origens: #33201a; --e-cidades: #332612; --e-mestres: #2b2234; --e-medios: #331d33;
+  --e-travessias: #3a1c18; --e-luzes: #272a1e; --e-moderna: #2b2230; --e-agora: #25252e;
   color-scheme: dark;
 }
 

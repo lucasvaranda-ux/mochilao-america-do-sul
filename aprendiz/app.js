@@ -56,7 +56,7 @@
       else html.removeAttribute('data-theme');
       var r = temaResolvido();
       var meta = doc.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', getComputedStyle(html).getPropertyValue('--fundo').trim() || (r === 'escuro' ? '#0d1016' : '#f7f2e8'));
+      if (meta) meta.setAttribute('content', getComputedStyle(html).getPropertyValue('--fundo').trim() || (r === 'escuro' ? '#1e1416' : '#f7f2e8'));
       var bt = doc.getElementById('bt-tema');
       if (bt) bt.setAttribute('aria-label', 'Tema: ' + (t === 'sistema' ? 'o do sistema' : t));
       if (r !== temaAntes) { temaAntes = r; A.emite('aprendiz:tema', { tema: r }); }
