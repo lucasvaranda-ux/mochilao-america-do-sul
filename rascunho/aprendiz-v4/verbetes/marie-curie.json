@@ -1,0 +1,686 @@
+{
+ "v": 1,
+ "no": "marie-curie",
+ "lote": "g17db",
+ "molde": "pessoa",
+ "tamanho": "completo",
+ "nomes": [
+  "Maria Skłodowska",
+  "Marie Skłodowska-Curie",
+  "Marie Sklodowska Curie",
+  "Madame Curie",
+  "Maria Salomea Skłodowska",
+  "Mme Curie",
+  "radioatividade",
+  "polônio e rádio"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Marie Curie nasceu Maria Skłodowska, em Varsóvia, numa Polônia sob o domínio russo. Em Paris, mediu os raios que o urânio solta sozinho e deu a isso o nome de radioatividade. Mostrou que esses raios vêm de dentro do átomo. Com Pierre Curie, achou dois elementos novos, o polônio e o rádio. Foi a primeira mulher a ganhar um prêmio Nobel e a única pessoa com o Nobel em duas ciências: a física, em 1903, e a química, em 1911."
+     ],
+     "afirma": [
+      "m1",
+      "m4",
+      "m3",
+      "m11"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1867,
+      "ate": 1934,
+      "marcos": [
+       {
+        "ano": 1867,
+        "data": "7 de novembro",
+        "titulo": "Nasce em Varsóvia, sob o domínio russo",
+        "afirma": "m1"
+       },
+       {
+        "ano": 1891,
+        "data": "novembro",
+        "titulo": "Chega a Paris, aos 24 anos, para estudar",
+        "afirma": "m1"
+       },
+       {
+        "ano": 1895,
+        "data": "julho",
+        "titulo": "Casa com o físico Pierre Curie",
+        "afirma": "m1"
+       },
+       {
+        "ano": 1898,
+        "data": "julho e dezembro",
+        "titulo": "Anuncia o polônio e o rádio",
+        "afirma": "m3"
+       },
+       {
+        "ano": 1902,
+        "titulo": "Um decigrama de rádio puro",
+        "afirma": "m5"
+       },
+       {
+        "ano": 1903,
+        "titulo": "O doutorado e o primeiro Nobel",
+        "afirma": "m6"
+       },
+       {
+        "ano": 1906,
+        "data": "19 de abril",
+        "titulo": "Pierre morre; ela assume a cátedra dele",
+        "afirma": "m6"
+       },
+       {
+        "ano": 1911,
+        "titulo": "O segundo Nobel, desta vez sozinha",
+        "afirma": "m6"
+       },
+       {
+        "ano": 1914,
+        "data": "agosto",
+        "titulo": "Os carros de raio X da guerra",
+        "afirma": "m8"
+       },
+       {
+        "ano": 1934,
+        "data": "4 de julho",
+        "titulo": "Morre no sanatório de Sancellemoz",
+        "afirma": "m10"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1867 a 1934 com dez marcos: o nascimento em Varsóvia, sob o domínio russo (1867), a chegada a Paris (1891), o casamento com Pierre Curie (1895), o polônio e o rádio (1898), o primeiro decigrama de rádio puro (1902), o doutorado e o primeiro Nobel (1903), a morte de Pierre e a cátedra dele na Sorbonne (1906), o segundo Nobel (1911), os carros de raio X da Primeira Guerra (1914) e a morte no sanatório de Sancellemoz (1934)."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "1867 a 1891: Varsóvia e a universidade escondida",
+     "texto": [
+      "Maria Skłodowska nasceu em Varsóvia em 7 de novembro de 1867, a mais nova de cinco filhos. O pai ensinava física e matemática num liceu. A mãe morreu quando ela tinha nove anos.",
+      "Varsóvia vivia sob o domínio russo. Nas escolas, até as crianças pequenas tinham de aprender russo, e uma palavra imprudente em polonês podia prejudicar a família inteira. Mal tinha feito 17 anos quando saiu de casa para trabalhar como governanta. Nas horas livres, ensinava as crianças da aldeia a ler e a escrever, o que o governo russo proibia.",
+      "Em Varsóvia, ela frequentou a Universidade Volante, um curso secreto. As aulas de anatomia, história natural e sociologia eram dadas em casas particulares, para oito ou dez alunos de cada vez. Se a polícia descobrisse, iriam todos para a prisão."
+     ],
+     "afirma": [
+      "m1",
+      "m2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "1891 a 1895: Paris",
+     "texto": [
+      "Em novembro de 1891, aos 24 anos, ela chegou a Paris para estudar ciências na Sorbonne. Morava num sótão tão frio que a água da bacia congelava à noite, e carregava o carvão sozinha por seis andares. Em 1893, foi a primeira da turma na licenciatura em física; em 1894, a segunda na de matemática.",
+      "Em 1894, conheceu o físico Pierre Curie. Casaram-se em julho de 1895, sem vestido especial, com poucos amigos."
+     ],
+     "afirma": [
+      "m1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "1903 a 1911: a cátedra e o segundo Nobel",
+     "texto": [
+      "Em 1903, ela defendeu o doutorado, e o Nobel de física daquele ano foi dado a Henri Becquerel, a Pierre e a ela. Em 19 de abril de 1906, Pierre morreu num acidente de rua, em Paris. A Faculdade de Ciências ofereceu a ela a cátedra dele. Até então, nenhuma mulher tinha tido um posto assim.",
+      "No fim de 1911, ela recebeu o segundo Nobel, o de química, desta vez sozinha, pela descoberta dos elementos novos e pelo preparo do rádio puro. Estava doente, mas foi a Estocolmo receber o prêmio."
+     ],
+     "afirma": [
+      "m6",
+      "m7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "1914 a 1918: os carros de raio X",
+     "texto": [
+      "Quando a Primeira Guerra começou, em 1914, o serviço de saúde do exército francês quase não tinha raio X. Marie Curie juntou os aparelhos que achou e, com a Cruz Vermelha, montou um carro com tudo dentro: o aparelho e um dínamo movido pelo motor, que fazia a eletricidade. O carro ia aos hospitais que chamavam.",
+      "Ela equipou 20 carros e ajudou a montar ou melhorar cerca de 200 postos de radiologia. Aprendeu a dirigir, porque faltava motorista. A filha Irène, de 17 anos, trabalhou com ela. A partir de 1916, as duas ajudaram a formar 150 mulheres para operar os aparelhos. No exército, os carros ganharam o apelido de pequenas Curies."
+     ],
+     "afirma": [
+      "m8",
+      "m9"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-marie-curie-carro"
+    },
+    {
+     "t": "citacao",
+     "texto": "Para odiar a própria ideia da guerra, devia bastar ver uma vez o que eu vi tantas vezes, durante todos aqueles anos.",
+     "obra": "Notas autobiográficas",
+     "onde": "capítulo 3, no livro Pierre Curie (1923)",
+     "autor": "Marie Curie",
+     "tradutor": "tradução do Aprendiz a partir da tradução inglesa de Charlotte e Vernon Kellogg",
+     "fonte": "s1"
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "1934: Sancellemoz",
+     "texto": [
+      "Em 1934, a filha Irène e o genro, Frédéric Joliot, criaram elementos radioativos que não existem na natureza. Marie Curie estava na plateia quando eles apresentaram o trabalho, e saiu de lá feliz com os seus jovens.",
+      "Ela morreu em 4 de julho de 1934, no sanatório de Sancellemoz, nas montanhas da França. O médico escreveu que a doença era uma anemia aplástica, de evolução rápida: a medula dos ossos não reagia, provavelmente ferida por muitos anos de radiação."
+     ],
+     "afirma": [
+      "m10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O que é radioatividade",
+     "texto": [
+      "Henri Becquerel tinha visto que sais de urânio marcam uma chapa fotográfica embrulhada em papel preto, mesmo guardados meses no escuro. O urânio solta raios sozinho, sem precisar de luz. Esses raios atravessam o papel e deixam o ar conduzir eletricidade.",
+      "Marie Curie chamou de radioativas as substâncias que soltam raios assim, e o nome pegou. Depois mediu: a força dos raios depende só de quanto urânio, ou tório, há na amostra. Não importa o estado físico da amostra, nem com o que o urânio está combinado. Por isso, disse ela, a radioatividade é uma propriedade do próprio átomo, e não de uma reação química."
+     ],
+     "afirma": [
+      "m3",
+      "m4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "passo-a-passo",
+     "args": {
+      "passos": [
+       {
+        "titulo": "Espalhar o pó",
+        "texto": "A amostra, moída, vai sobre uma placa de metal. Outra placa fica em cima, sem encostar."
+       },
+       {
+        "titulo": "Os raios deixam o ar conduzir",
+        "texto": "Uma das placas recebe uma carga elétrica. Os raios tornam o ar entre as duas condutor, e passa uma corrente muito fraca."
+       },
+       {
+        "titulo": "O quartzo equilibra a corrente",
+        "texto": "Um eletrômetro mostra a carga que chega. Um cristal de quartzo, esticado por pesos, solta a carga contrária na medida certa. Assim a corrente é medida com precisão. O aparelho de quartzo era invenção de Pierre e do irmão, Jacques Curie."
+       },
+       {
+        "titulo": "Comparar com o urânio",
+        "texto": "Quanto mais forte a corrente, mais ativa a amostra. Algumas rochas eram três ou quatro vezes mais ativas do que o urânio que tinham. Só podia haver ali uma substância desconhecida."
+       }
+      ]
+     },
+     "descricao": "Como Marie Curie media os raios, em quatro passos. Primeiro, a amostra moída vai sobre uma placa de metal, com outra placa por cima, sem encostar. Segundo, uma das placas recebe carga elétrica, e os raios deixam o ar entre elas conduzir uma corrente muito fraca. Terceiro, um eletrômetro mostra a carga, e um cristal de quartzo esticado por pesos solta a carga contrária na medida certa, o que dá a medida da corrente; o aparelho era invenção de Pierre e Jacques Curie. Quarto, compara-se com o urânio: algumas rochas eram três ou quatro vezes mais ativas do que o urânio que continham, e só podia haver ali uma substância desconhecida."
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O polônio e o rádio",
+     "texto": [
+      "Algumas rochas de urânio, como a pechblenda de St. Joachimsthal, eram ativas demais. Marie Curie pensou que havia nelas uma substância desconhecida e muito ativa. Pierre concordou, e os dois começaram a procurar juntos.",
+      "Eles separaram a rocha pelos métodos da química e mediram os raios de cada parte. Era um jeito novo de analisar. Em julho de 1898, anunciaram um elemento que andava junto com o bismuto, e ela o chamou de polônio, em memória do seu país. Em dezembro, veio um segundo, que andava com o bário: o rádio."
+     ],
+     "afirma": [
+      "m3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Quatro anos num galpão",
+     "texto": [
+      "Faltava provar, do jeito que a química pede, que o rádio era um elemento de verdade. Para isso, era preciso tirá-lo puro. O governo da Áustria cedeu os restos da mina de St. Joachimsthal: sacos de poeira marrom com agulhas de pinheiro.",
+      "O trabalho foi feito num galpão abandonado, antiga sala de dissecação, com teto de vidro que deixava a chuva entrar. Às vezes passava o dia inteiro mexendo uma massa fervente com uma barra de ferro quase do tamanho dela. Em 1902, depois de tratar uma tonelada de resíduos, tinha um decigrama de cloreto de rádio puro e pôde medir o peso do átomo dele. À noite, os frascos brilhavam fraquinho no escuro."
+     ],
+     "afirma": [
+      "m5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "O átomo que se transforma",
+     "texto": [
+      "O que eram aqueles raios? Em 1903, os ingleses Ramsay e Soddy viram que o rádio solta sem parar um pouco de gás hélio: um átomo virando outro. Logo depois, Rutherford e Soddy retomaram uma hipótese que Marie Curie tinha pensado em 1900 e propuseram que os elementos radioativos se transformam sozinhos, e são mais ativos quanto mais depressa se transformam.",
+      "Pierre Curie escreveu que era uma verdadeira teoria da transmutação dos corpos simples, mas não como os alquimistas a entendiam."
+     ],
+     "afirma": [
+      "m7"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17db-alquimia-marie-curie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Pierre Curie",
+        "linha": "Físico, marido e parceiro de pesquisa. Com o irmão Jacques, descobriu a piezoeletricidade do quartzo. Morreu em 1906.",
+        "afirma": "m3"
+       },
+       {
+        "nome": "Henri Becquerel",
+        "linha": "Achou os raios do urânio, que ela escolheu estudar no doutorado. Dividiu com os Curie o Nobel de física de 1903.",
+        "afirma": "m3"
+       },
+       {
+        "nome": "Jacques Curie",
+        "linha": "Irmão de Pierre. Os dois criaram o aparelho de quartzo com que ela media os raios.",
+        "afirma": "m3"
+       },
+       {
+        "nome": "Bronya",
+        "outros_nomes": [
+         "Bronisława"
+        ],
+        "linha": "A irmã mais velha. Estudou medicina em Paris, e Maria foi morar com ela quando chegou, em 1891.",
+        "afirma": "m1"
+       },
+       {
+        "nome": "Irène Joliot-Curie",
+        "linha": "A filha mais velha. Fez raio X com a mãe na guerra e, com o marido, criou elementos radioativos novos. Nobel de química em 1935.",
+        "afirma": "m11"
+       },
+       {
+        "nome": "Frédéric Joliot",
+        "linha": "Genro e parceiro de Irène na descoberta da radioatividade artificial, em 1934.",
+        "afirma": "m10"
+       },
+       {
+        "nome": "Eve Curie",
+        "linha": "A filha mais nova, nascida em 1904. Escreveu a biografia da mãe.",
+        "afirma": "m6"
+       },
+       {
+        "nome": "Ernest Rutherford",
+        "linha": "Com Frederick Soddy, propôs que os elementos radioativos se transformam sozinhos, uns nos outros.",
+        "afirma": "m7"
+       },
+       {
+        "nome": "Albert Einstein",
+        "linha": "Amigo. Em 1913, caminhou com ela e as filhas pelos Alpes suíços, falando de física.",
+        "afirma": "m9"
+       },
+       {
+        "nome": "Sra. Meloney",
+        "linha": "Jornalista americana. Juntou o dinheiro das mulheres dos Estados Unidos para dar a ela um grama de rádio, em 1921.",
+        "afirma": "m6"
+       }
+      ]
+     },
+     "descricao": "Quem é quem em volta de Marie Curie: Pierre Curie, o marido e parceiro de pesquisa; Henri Becquerel, que achou os raios do urânio e dividiu com eles o Nobel de 1903; Jacques Curie, irmão de Pierre, que com ele criou o aparelho de quartzo; Bronya, a irmã mais velha, com quem ela morou em Paris; Irène Joliot-Curie, a filha mais velha, Nobel de química em 1935; Frédéric Joliot, o genro; Eve Curie, a filha mais nova, que escreveu a biografia da mãe; Ernest Rutherford, que com Soddy explicou que os elementos radioativos se transformam; Albert Einstein, o amigo das caminhadas de 1913; e a Sra. Meloney, a jornalista que juntou o dinheiro do grama de rádio de 1921."
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Einstein, os Alpes e Bruxelas",
+     "texto": [
+      "Marie Curie e Einstein eram amigos. No verão de 1913, ela caminhou pela Engadina, nos Alpes suíços, de mochila nas costas, com as filhas, Einstein e o filho dele. Os dois falavam de física em francês e em alemão. Einstein, distraído, passava pelas fendas sem olhar e, de repente, perguntava o que acontece com quem está num elevador em queda livre.",
+      "Ela ia sempre aos congressos Solvay, em Bruxelas, onde os físicos da época discutiam as descobertas e as teorias novas."
+     ],
+     "afirma": [
+      "m9"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17db-marie-curie-fisicos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O instituto, o padrão e o tratamento",
+     "texto": [
+      "O Instituto do Rádio, em Paris, começou a ser construído em 1912 e ficou pronto para o ano letivo de 1919 e 1920. Tinha dois laboratórios: o dela, para a física e a química dos elementos radioativos, e um de biologia e medicina, ligado ao Instituto Pasteur.",
+      "Em 1911, ela preparou o padrão internacional do rádio, um tubinho de vidro com cerca de 21 miligramas de sal puro, guardado em Sèvres, perto de Paris. O tratamento com rádio, que na França se chamou curieterapia, nasceu de experiências com amostras do laboratório dela e passou a ser usado contra o câncer. A filha Irène e Frédéric Joliot ganharam o Nobel de química em 1935."
+     ],
+     "afirma": [
+      "m8",
+      "m5",
+      "m11"
+     ]
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-marie-curie-notas"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O preço no corpo",
+     "texto": [
+      "No começo, ninguém sabia quanto mal a radiação fazia. A própria Marie Curie escreveu que mexer com rádio não é livre de perigo e que várias vezes sentiu um mal-estar que atribuía a ele. O médico que a atendeu em 1934 ligou a doença dela a muitos anos de radiação.",
+      "Os papéis de laboratório dela dos anos 1890 ainda são radioativos. Ficam em caixas forradas de chumbo, e quem quer consultá-los veste roupa de proteção. O rádio leva cerca de 1.600 anos para perder metade da força."
+     ],
+     "afirma": [
+      "m8",
+      "m10",
+      "m12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Uma mulher na ciência de 1900",
+     "texto": [
+      "Em 1903, o comitê do Nobel pensou primeiro em premiar só Pierre Curie e Becquerel. Um membro, o matemático sueco Gösta Mittag-Leffler, avisou Pierre, e o nome dela entrou. No fim de 1910, ela se candidatou à Academia de Ciências de Paris. A eleição virou a pergunta se mulheres podiam entrar, e ela perdeu por poucos votos. Não quis tentar de novo, porque detestava pedir votos de porta em porta.",
+      "Em 1911, jornais atacaram a vida privada dela e a trataram como estrangeira, e o presidente do comitê do Nobel tentou fazer com que não fosse a Estocolmo. Ela foi. Em 1995, os restos dela e os de Pierre foram levados ao Panteão de Paris. Ela foi a primeira mulher enterrada ali pelos próprios méritos."
+     ],
+     "afirma": [
+      "m6",
+      "m12"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "É possível imaginar que, em mãos criminosas, o rádio possa ser muito perigoso, e então se pergunta se é vantagem para a humanidade conhecer os segredos da natureza. (...) Sou dos que acreditam, com Nobel, que a humanidade tirará mais bem do que mal das descobertas futuras.",
+     "obra": "Conferência Nobel",
+     "onde": "Estocolmo, 1905, citada na abertura do livro Pierre Curie (1923)",
+     "autor": "Pierre Curie",
+     "tradutor": "tradução do Aprendiz a partir da tradução inglesa de Charlotte e Vernon Kellogg",
+     "fonte": "s1"
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17db-marie-curie-hiroshima",
+      "c-v4-g17db-marie-curie-guerras-mundiais"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "m1",
+   "tipo": "fato",
+   "texto": "Marie Curie, nascida Marie Sklodowska, conta que nasceu em Varsóvia em 7 de novembro de 1867, a mais nova de cinco filhos; o pai ensinava física e matemática num liceu, e a mãe morreu quando ela tinha nove anos. Varsóvia vivia sob o domínio russo: as escolas tinham de ensinar russo até a crianças pequenas, e uma palavra imprudente em polonês podia prejudicar a família. Mal tinha feito 17 anos quando foi trabalhar como governanta, e ensinou as crianças da aldeia a ler e escrever, o que o governo proibia. Em Varsóvia, entrou num grupo secreto que dava cursos à noite. A irmã mais velha estudou medicina em Paris, e Marie foi morar com ela em novembro de 1891, aos 24 anos. Morou num sótão tão frio que a água congelava na bacia e carregava sozinha o carvão pelos seis andares; foi a primeira na licenciatura em física, em 1893, e a segunda na de matemática, em 1894. Conheceu Pierre Curie em 1894 e casou-se com ele em julho de 1895, sem vestido especial e com poucos amigos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m2",
+   "tipo": "fato",
+   "texto": "Eve Curie conta que a mãe frequentou, em Varsóvia, as sessões da Universidade Volante (Floating University, na tradução inglesa): aulas de anatomia, história natural e sociologia, dadas em segredo, em casas particulares, para oito ou dez alunos de cada vez. Se a polícia descobrisse, seria prisão para todos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m3",
+   "tipo": "fato",
+   "texto": "Nas Notas autobiográficas, Marie Curie conta que escolheu para o doutorado os raios do urânio, achados por Henri Becquerel: um sal de urânio marca uma chapa fotográfica embrulhada em papel preto, mesmo guardado meses no escuro, e descarrega um eletroscópio. Ela decidiu medir esses raios com precisão, com um aparelho melhor que o eletroscópio comum. Achou que a emissão é uma propriedade atômica do urânio, qualquer que seja o estado físico ou químico do sal, e que o tório se comporta igual. Algumas rochas eram três ou quatro vezes mais ativas do que o urânio ou o tório que tinham. Ela pensou que havia nelas uma substância desconhecida e muito ativa; Pierre concordou, e os dois procuraram juntos, analisando a pechblenda de St. Joachimsthal pela química e medindo os raios de cada parte, um método novo. Em julho de 1898 anunciaram um elemento que acompanha o bismuto, que ela chamou de polônio, em memória do seu país natal, e em dezembro de 1898 o rádio, que acompanha o bário. No mesmo livro, ela conta que Pierre e o irmão Jacques descobriram a piezoeletricidade do quartzo e criaram dela um eletrômetro de quartzo, que depois prestou grande serviço ao estudo da radioatividade.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m4",
+   "tipo": "fato",
+   "texto": "Na tese de 1903, Marie Curie escreve que chamou de radioativas as substâncias que emitem os raios de Becquerel, e que o nome foi adotado por todos. Ela media os raios pelo efeito deles na condutividade do ar: o pó ia sobre uma placa de um condensador; o ar entre as placas virava condutor; um eletrômetro mostrava a carga, e uma balança elétrica de quartzo, esticada por pesos, fornecia a carga contrária, o que dava a corrente em unidades absolutas. As medidas mostraram que a radioatividade dos compostos de urânio e de tório é uma propriedade atômica: depende da presença dos átomos desses elementos, não muda com o estado físico nem com a decomposição química, e é proporcional à quantidade do metal.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m5",
+   "tipo": "fato",
+   "texto": "Marie Curie conta que o governo da Áustria cedeu os resíduos da pechblenda da usina de St. Joachimsthal, sacos de poeira marrom com agulhas de pinheiro, e que o trabalho foi feito num galpão abandonado, antiga sala de dissecação, com teto de vidro que não segurava a chuva. Ela mexia massas ferventes com uma barra de ferro quase do tamanho dela. Só depois de tratar uma tonelada de resíduos teve resultados; em 1902, tinha um decigrama de cloreto de rádio muito puro e determinou o peso atômico dele, depois de quase quatro anos. À noite, os frascos brilhavam fracamente. Em 1910, isolou o rádio metálico. Em 1911, preparou o padrão internacional do rádio, cerca de 21 miligramas de cloreto num tubo de vidro, guardado no Bureau Internacional de Pesos e Medidas, em Sèvres. As primeiras experiências biológicas com o rádio foram feitas na França com amostras do laboratório dos Curie, e daí nasceu o tratamento com rádio, que na França se chamou curieterapia, usado sobretudo contra o câncer.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m6",
+   "tipo": "fato",
+   "texto": "Marie Curie conta que terminou o doutorado em 1903 e que o Nobel desse ano foi dado juntos a Becquerel, a Pierre e a ela. Em 1904 nasceu a segunda filha, Eve. Pierre morreu em 19 de abril de 1906, atropelado numa rua de Paris. A Faculdade de Ciências ofereceu a ela a cátedra dele, uma decisão excepcional, porque até então nenhuma mulher tinha tido um posto assim; ela começou a ensinar em 1906 e virou titular dois anos depois. No fim de 1910, aceitou ser candidata à Academia de Ciências de Paris; a candidatura levantou a questão da entrada de mulheres, muitos acadêmicos eram contra por princípio, e ela teve alguns votos a menos do que precisava. Não quis se candidatar de novo, por desgosto com os pedidos de voto. No fim de 1911, recebeu o segundo Nobel, desta vez sozinha, e foi a Estocolmo mesmo doente. Em 1921, as mulheres dos Estados Unidos lhe deram um grama de rádio, numa campanha da jornalista Meloney, entregue pelo presidente Harding na Casa Branca.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m7",
+   "tipo": "fato",
+   "texto": "Na lista dos prêmios da mãe, Eve Curie dá o Nobel de física de 1903, junto com Henri Becquerel e Pierre Curie, e o Nobel de química de 1911. Ela conta que, em 1903, Ramsay e Soddy mostraram que o rádio solta continuamente um pouco de gás hélio, o primeiro exemplo conhecido de transformação de átomos, e que Rutherford e Soddy, retomando uma hipótese que Marie Curie tinha considerado já em 1900, publicaram a teoria da transformação radioativa: os elementos radioativos estão em evolução espontânea, e são mais ativos quanto mais depressa se transformam. Pierre Curie escreveu que era uma verdadeira teoria da transmutação dos corpos simples, mas não como os alquimistas a entendiam.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m8",
+   "tipo": "fato",
+   "texto": "Marie Curie conta que, no começo da Primeira Guerra, o serviço de saúde do exército não tinha organização de radiologia. Ela juntou aparelhos, montou postos em agosto e setembro de 1914 e, com a Cruz Vermelha, um carro radiológico: um carro de passeio com o aparelho completo e um dínamo movido pelo motor, que ia aos hospitais que chamavam. Com doações, cerca de 200 instalações de radiologia foram montadas ou melhoradas, e ela equipou e deu ao exército 20 carros. Aprendeu a dirigir porque faltavam motoristas. A filha Irène, então com 17 anos, estudou enfermagem e radiologia e a ajudou, inclusive no front. Em 1916, um curso no Instituto do Rádio começou a formar mulheres para operar os aparelhos, 150 até o fim da guerra. Ela escreveu que mexer com rádio está longe de ser livre de perigo, e que várias vezes sentiu um mal-estar que atribuía a isso, e que, para odiar a ideia da guerra, devia bastar ver uma vez o que ela viu. O Instituto do Rádio, com um laboratório de física e outro de biologia, este ligado ao Instituto Pasteur, começou a ser construído em 1912; ela mudou o laboratório para lá em 1915, e ele ficou pronto para o ano letivo de 1919 e 1920.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m9",
+   "tipo": "fato",
+   "texto": "Eve Curie conta que, na zona do exército, os carros radiológicos foram apelidados de pequenas Curies (little Curies, na tradução inglesa). Conta também que, no verão de 1913, a mãe fez uma caminhada pela Engadina, de mochila, com as filhas, a governanta, Albert Einstein e o filho dele; que os dois eram amigos e conversavam sem fim sobre física teórica, em francês e em alemão; que Einstein, distraído, passava pelas fendas sem notar e de repente perguntava o que acontece com os passageiros de um elevador que cai no vazio; e que Marie Curie ia sempre aos congressos Solvay, em Bruxelas, onde os amantes da física discutiam descobertas e teorias novas.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m10",
+   "tipo": "fato",
+   "texto": "Eve Curie conta que, em 1934, Irène e Frédéric Joliot descobriram a radioatividade artificial: bombardeando certas substâncias, como o alumínio, com os raios dos elementos radioativos, criaram elementos radioativos novos, que não existem na natureza. Marie Curie estava na plateia da Sociedade de Física quando o casal apresentou o trabalho, e voltou para casa falando sem parar do sucesso dos seus jovens. Levada às montanhas, ela morreu no sanatório de Sancellemoz em 4 de julho de 1934. O relatório do doutor Tobé diz que a doença foi uma anemia perniciosa aplástica, de evolução rápida e febril, e que a medula dos ossos não reagiu, provavelmente porque tinha sido ferida por uma longa acumulação de radiações.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m11",
+   "tipo": "fato",
+   "texto": "Marie Curie foi a primeira mulher a ganhar um prêmio Nobel e a única pessoa a ganhar o Nobel em dois campos diferentes das ciências, física (1903) e química (1911). Foi a primeira mulher professora da Universidade de Paris. A filha, Irène Joliot-Curie, ganhou o Nobel de química em 1935.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "m12",
+   "tipo": "fato",
+   "texto": "Em 1903, o comitê pensava em premiar só Pierre Curie e Henri Becquerel, mas um membro, o matemático sueco Gösta Mittag-Leffler, avisou Pierre, e depois da reclamação dele o nome de Marie entrou. Em 1911, a imprensa explorou a vida privada dela, com ataques que a pintavam como estrangeira, e o presidente do comitê do Nobel, Svante Arrhenius, tentou impedir que ela fosse à cerimônia; ela foi. Os papéis dela dos anos 1890 têm contaminação radioativa, ficam em caixas forradas de chumbo e são consultados com roupa de proteção; como o rádio 226 leva cerca de 1.600 anos para perder metade da atividade, devem seguir radioativos por mais de mil anos. Em 1995, os restos dela e de Pierre foram levados ao Panteão de Paris; ela foi a primeira mulher enterrada ali pelos próprios méritos.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes que ela cita (os arquivos do Nobel, a imprensa, o livro de Bill Bryson) não foram abertas, nem o acervo da Biblioteca Nacional da França, que guarda os cadernos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-marie-curie-c1",
+   "tipo": "pergunta",
+   "frente": "Por que Marie Curie deu o nome de polônio ao primeiro elemento que achou, em 1898?",
+   "verso": "Em memória do país natal dela, a Polônia, que então vivia sob o domínio russo."
+  },
+  {
+   "id": "v-marie-curie-c2",
+   "tipo": "pergunta",
+   "frente": "O que Marie Curie mediu que mostrou que a radioatividade vem do próprio átomo?",
+   "verso": "Que a força dos raios depende só da quantidade de urânio ou de tório na amostra, e não do estado da amostra nem do que está combinado com ele."
+  },
+  {
+   "id": "v-marie-curie-c3",
+   "tipo": "pergunta",
+   "frente": "Por que a pechblenda fez os Curie procurarem um elemento novo?",
+   "verso": "Porque era três ou quatro vezes mais ativa do que o urânio que tinha. Só podia haver nela uma substância desconhecida e muito ativa."
+  },
+  {
+   "id": "v-marie-curie-c4",
+   "tipo": "pergunta",
+   "frente": "O que eram as pequenas Curies, na Primeira Guerra?",
+   "verso": "Os carros de raio X que ela montou para atender os feridos. Equipou 20 carros e ajudou a montar cerca de 200 postos de radiologia.",
+   "img": "i-v4-marie-curie-carro"
+  },
+  {
+   "id": "v-marie-curie-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17db-alquimia-marie-curie"
+  },
+  {
+   "id": "v-marie-curie-c6",
+   "tipo": "pergunta",
+   "frente": "Em que duas ciências Marie Curie ganhou o prêmio Nobel, e quando?",
+   "verso": "Física, em 1903, junto com Pierre Curie e Henri Becquerel; química, em 1911, sozinha."
+  }
+ ],
+ "vozes": [
+  {
+   "papel": "de_dentro",
+   "livro": "l-v4-marie-curie-notas",
+   "por_que": "Marie Curie conta a própria vida, da Varsóvia ocupada aos carros de raio X, em notas escritas a pedido de amigos americanos, em 1923."
+  },
+  {
+   "papel": "de_fora",
+   "texto": {
+    "titulo": "Marie Curie (1867 a 1934): Twice Nobel Laureate and Her Enduring Legacy in Radiation Medicine, revista Cureus (2024), na PubMed Central",
+    "autor": "Shanbhag, Bin Sumaida e Balaraj",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390158/",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Um artigo de médicos, numa revista revisada, sobre o que a obra dela deixou para a radiologia e o tratamento do câncer."
+  }
+ ],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-marie-curie-notas",
+   "por_que": "As notas que ela mesma escreveu: o sótão de Paris, o galpão do rádio e a guerra, em poucas páginas."
+  },
+  {
+   "livro": "l-v4-marie-curie-tese",
+   "por_que": "A tese de 1903, inteira e aberta. O primeiro capítulo mostra como se mede um raio que ninguém vê."
+  },
+  {
+   "livro": "l-v4-marie-curie-eve",
+   "por_que": "A biografia escrita pela filha, com a Universidade Volante, as cartas e os últimos dias."
+  },
+  {
+   "site": {
+    "titulo": "Radio-Active Substances, a tese de Marie Curie, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/60564",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Para ler direto, no navegador, a página em que ela dá nome à radioatividade."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma física ou química nem por uma historiadora da ciência."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Marie Curie, Pierre Curie, com as Notas autobiográficas de Marie Curie, tradução inglesa de Charlotte e Vernon Kellogg (Nova York, Macmillan, 1923), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/69617",
+   "autor": "Marie Curie",
+   "ano": 1923,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Eve Curie, Madame Curie, tradução inglesa de Vincent Sheean (Londres, Heinemann, 1938), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/MadameCurie",
+   "autor": "Eve Curie",
+   "ano": 1938,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Marie Curie, Radio-Active Substances, tese apresentada à Faculdade de Ciências de Paris (Chemical News, Londres, 1904, segunda edição), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/60564",
+   "autor": "Marie Curie",
+   "ano": 1904,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Shanbhag, Bin Sumaida e Balaraj, Marie Curie (1867 a 1934): Twice Nobel Laureate and Her Enduring Legacy in Radiation Medicine, Cureus 16 (2024), na PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390158/",
+   "ano": 2024,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Marie Curie",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g17db, 25/12/2026. Fontes primárias no Project Gutenberg (as Notas autobiográficas no livro Pierre Curie e a tese de 1903) e a biografia de Eve Curie no Internet Archive. O artigo da Cureus foi lido pela API da Europe PMC (www.ebi.ac.uk). O site do Nobel (www.nobelprize.org), o Musée Curie e o arquivo do American Institute of Physics não abriram nesta sessão (hosts fora da rede permitida); por isso a indicação de 1903, o episódio de 1911, os cadernos radioativos e o Panteão ficaram em media, pela Wikipedia. Imagem: a foto do carro radiológico, do Commons, baixada depois de duas esperas por causa do 429; o retrato de 1903 (File:Marie_Curie_1903.jpg) ficou de fora porque o Commons respondeu 429 de novo."
+}

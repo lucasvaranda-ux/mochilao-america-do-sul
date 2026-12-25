@@ -1,0 +1,423 @@
+{
+ "v": 1,
+ "no": "santos-dumont",
+ "lote": "g17dd",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Alberto Santos Dumont",
+  "14-bis",
+  "Oiseau de Proie",
+  "Demoiselle",
+  "Petit Santos",
+  "prêmio Deutsch",
+  "Bagatelle"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Alberto Santos Dumont era um brasileiro, filho de cafeicultores, que fez em Paris os seus experimentos de voo. Em 1901, contornou a Torre Eiffel num dirigível e ganhou o prêmio Deutsch. Em 1906, o 14-bis saiu do gramado de Bagatelle sozinho, sobre rodas, diante de juízes, e foi o primeiro avião a ganhar um prêmio de aviação. Quem voou primeiro, ele ou os irmãos Wright, ainda se discute."
+     ],
+     "afirma": [
+      "d1",
+      "d2",
+      "d3",
+      "d6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-santos-dumont-14bis"
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1873,
+      "ate": 1932,
+      "marcos": [
+       {
+        "ano": 1873,
+        "data": "20 de julho",
+        "titulo": "Nasce em Palmira, em Minas Gerais",
+        "afirma": "d5"
+       },
+       {
+        "ano": 1891,
+        "titulo": "A primeira viagem a Paris",
+        "afirma": "d1"
+       },
+       {
+        "ano": 1901,
+        "data": "19 de outubro",
+        "titulo": "A volta da Torre Eiffel e o prêmio Deutsch",
+        "afirma": "d2"
+       },
+       {
+        "ano": 1906,
+        "data": "23 de outubro",
+        "titulo": "O 14-bis voa 60 metros em Bagatelle",
+        "afirma": "d3"
+       },
+       {
+        "ano": 1906,
+        "data": "12 de novembro",
+        "titulo": "O 14-bis voa 220 metros",
+        "afirma": "d4"
+       },
+       {
+        "ano": 1910,
+        "titulo": "Os desenhos do Demoiselle saem numa revista",
+        "afirma": "d5"
+       },
+       {
+        "ano": 1932,
+        "data": "23 de julho",
+        "titulo": "Morre no Guarujá",
+        "afirma": "d5"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1873 a 1932 com sete marcos: o nascimento em Palmira, Minas Gerais (1873); a primeira viagem a Paris (1891); a volta da Torre Eiffel, que deu o prêmio Deutsch (1901); os voos do 14-bis em Bagatelle, de 60 metros em 23 de outubro e de 220 metros em 12 de novembro (1906); os desenhos do Demoiselle publicados numa revista (1910); e a morte no Guarujá (1932)."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "1873 a 1892: a fazenda e Paris",
+     "texto": [
+      "Santos Dumont nasceu em 20 de julho de 1873, em Palmira, Minas Gerais. Cresceu numa fazenda de café de São Paulo, fundada pelo pai, Henrique Dumont, um engenheiro formado na França. Ali, da chegada dos grãos às oficinas até o embarque nos navios, só máquinas tocavam o café. Aos sete anos ele já dirigia as máquinas a vapor do campo; aos doze, as locomotivas da ferrovia da fazenda.",
+      "Em 1891, a família foi a Paris. Ele queria ver os balões dirigíveis, e descobriu que não havia nenhum: só balões redondos, como o primeiro, de 1783. Voltou a Paris em 1892, decidido a voar."
+     ],
+     "afirma": [
+      "d1",
+      "d5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "1901: a volta da Torre Eiffel",
+     "texto": [
+      "O prêmio Deutsch, de 100 mil francos, era para quem saísse de Saint-Cloud num dirigível, contornasse a Torre Eiffel e voltasse em meia hora, sem tocar o chão: 11 quilômetros. Santos Dumont conseguiu em 19 de outubro de 1901, com o dirigível número 6. Dos 125 mil francos que recebeu ao todo, deu 75 mil aos pobres de Paris e dividiu o resto entre os seus empregados.",
+      "O governo do Brasil lhe deu outro prêmio e uma medalha de ouro. Nela está um verso de Camões com uma palavra trocada, que ele já levava na flâmula do dirigível: Por céus nunca dantes navegados."
+     ],
+     "afirma": [
+      "d2"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17dd-lusiadas-santos-dumont"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "1910 e 1932: o Demoiselle e o fim",
+     "texto": [
+      "O Demoiselle foi um avião pequeno e leve, feito para competições de esporte. Em 1910 os desenhos dele saíram na revista americana Popular Mechanics, e trezentos foram construídos em vários países.",
+      "Os últimos anos foram de doença e tristeza. Em 1932, durante a revolta de São Paulo, tirou a própria vida no Guarujá, em 23 de julho, aos 59 anos. Está enterrado no cemitério São João Batista, no Rio de Janeiro."
+     ],
+     "afirma": [
+      "d5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Do dirigível ao avião",
+     "texto": [
+      "Um avião é mais pesado que o ar. Para ele voar, contam quatro forças: o peso, o arrasto do ar, a sustentação das asas e a tração do motor com a hélice. Santos Dumont trabalhou com as quatro.",
+      "Em julho de 1906, prendeu um avião ao seu balão número 14, para diminuir o peso: daí o nome, 14-bis, o 14 de novo. Mas o balão, com o seu arrasto, freava o avião. Tirou o balão e pôs um motor de 50 cavalos, duas vezes mais forte. Em setembro, o avião só deu um salto de 7 metros. Faltava sustentação: ele envernizou a seda das asas, para o ar não passar pelo tecido."
+     ],
+     "afirma": [
+      "d3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "23 de outubro e 12 de novembro de 1906",
+     "texto": [
+      "Em 23 de outubro de 1906, em Bagatelle, o avião decolou na primeira tentativa, às 16h45. Ficou 6 segundos no ar, subiu 3 metros e voou 60 metros. O prêmio Archdeacon pedia 25 metros, e as regras exigiam uma comissão de juízes assistindo. Foi o primeiro avião a ganhar um prêmio de aviação.",
+      "Em 12 de novembro, no mesmo campo, voou 220 metros em 21 segundos e meio. Ganhou o prêmio do Aeroclube da França para o primeiro voo de mais de 100 metros."
+     ],
+     "afirma": [
+      "d3",
+      "d4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O motor e as patentes",
+     "texto": [
+      "Para os dirigíveis, ele escolheu o motor a petróleo, leve, e não o elétrico, pesado por causa da bateria. Em abril de 1902, nos Estados Unidos, Thomas Edison lhe disse que tinha feito bem: era o único motor com que um aeronauta podia sonhar. Os dois falaram de patentes, e depois da conversa Santos Dumont disse aos jornais americanos que não pretendia patentear os seus aviões."
+     ],
+     "afirma": [
+      "d2",
+      "d5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17dd-edison-santos-dumont"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Quem voou primeiro?",
+     "texto": [
+      "Os irmãos Wright contam que voaram em 17 de dezembro de 1903, perto de Kitty Hawk, nos Estados Unidos. O primeiro voo durou 12 segundos e foi de pouco mais de 36 metros; o quarto, de 59 segundos. Havia cinco testemunhas, e o avião partia de um trilho, contra um vento forte. Para eles, foi a primeira vez que uma máquina com um homem subiu ao ar pela própria força. A Federação Aeronáutica Internacional reconhece esse voo.",
+      "Quem defende Santos Dumont lembra que o 14-bis subiu sobre rodas, sem trilho e sem catapulta, em público e com juízes oficiais. Os Wright precisavam de um trilho e, com vento fraco, de uma catapulta, e só mostraram os voos ao público de forma convincente em 1908. No Brasil, o historiador Valdir Ramalho notou que os biógrafos de Santos Dumont tendem a lhe dar a primazia de tudo o que ele usou, e que são raros os livros brasileiros que admitem a dos Wright."
+     ],
+     "afirma": [
+      "d6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "O inventor e a guerra",
+     "texto": [
+      "Em julho de 1903, Santos Dumont voou com o dirigível número 9 sobre um desfile do exército francês. Depois escreveu ao ministro da Guerra da França: em caso de guerra contra qualquer país, menos os das Américas, punha a sua frota aérea à disposição.",
+      "Na Primeira Guerra, o Demoiselle serviu para treinar pilotos, e o sonho dele virou pesadelo. A partir de 1920 fez campanha contra o uso do avião na guerra, sem sucesso, e em 1926 pediu à Liga das Nações que o proibisse. Em 1932, durante a revolta de São Paulo, disse que estava horrorizado com os aviões que passavam sobre Santos, e perguntou se não havia jeito de evitar o sangue de irmãos."
+     ],
+     "afirma": [
+      "d2",
+      "d5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17dd-santos-dumont-guerras-mundiais"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "d1",
+   "tipo": "fato",
+   "texto": "Em My Airships, de 1904, Santos-Dumont começa a própria história na fazenda de café de São Paulo onde diz ter nascido, em 1873. Conta que a fazenda era tocada com ciência: da chegada dos grãos às oficinas, de trem, até o embarque nos navios, nenhuma mão humana tocava o café; que aos sete anos já dirigia as locomóveis, máquinas a vapor do campo, e aos doze as locomotivas Baldwin da ferrovia de sessenta milhas da fazenda. O pai, Henrique Santos-Dumont, fundador das fazendas, estudou engenharia na França, na École Centrale. Em 1891 a família foi a Paris; ele queria ver os balões dirigíveis e soube que não havia nenhum, só balões esféricos como o de Charles, de 1783. Voltou a Paris em 1892, ainda obcecado pela ideia do balão.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "d2",
+   "tipo": "fato",
+   "texto": "Em My Airships, Santos-Dumont conta que o prêmio Deutsch, de 100 mil francos, oferecido na primavera de 1900, seria dado pela comissão científica do Aeroclube de Paris ao dirigível que saísse de Saint-Cloud, sem tocar o chão e só com os próprios meios, contornasse a Torre Eiffel e voltasse em meia hora no máximo: 11 quilômetros. Ganhou-o em 19 de outubro de 1901, com o dirigível número 6. Dos 125 mil francos do prêmio, deu 75 mil ao prefeito de polícia de Paris, para os pobres, e dividiu o resto entre os seus empregados. O governo do Brasil lhe deu 100 contos e uma medalha de ouro com o verso de Camões alterado numa palavra, que ele levava na flâmula do dirigível: Por céus nunca dantes navegados. Ele conta também que escolheu o motor a petróleo, e não o elétrico, pesado por causa da bateria; e que em abril de 1902 Edison lhe disse que fizera bem, porque o motor a petróleo era o único com que um aeronauta podia sonhar. Em 14 de julho de 1903, voou com o dirigível número 9 sobre o desfile militar de Longchamps e depois escreveu ao ministro da Guerra, oferecendo, em caso de hostilidades com qualquer país, menos os das duas Américas, pôr a sua frota aérea à disposição do governo francês.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "d3",
+   "tipo": "fato",
+   "texto": "Rodrigo Visoni e João Canalle, do Museu Aeroespacial e da UERJ, contam que em outubro de 1904 a França criou o prêmio Archdeacon, de 3 mil francos, para quem voasse 25 metros, e o do Aeroclube da França, de 1.500 francos, para quem voasse 100 metros, com a prova sempre na França e diante de uma comissão. Em julho de 1906, Santos Dumont uniu um avião ao balão número 14, e por isso o híbrido se chamou 14-bis; apresentou-o em 19 de julho e, no dia seguinte, aniversário dele, completava 33 anos. O balão diminuía o peso, mas o arrasto atrapalhava; ele o tirou, trocou o motor de 24 cavalos por um de 50 e, em 13 de setembro, o avião deu um salto de 7 metros. Envernizou a seda das asas para aumentar a sustentação. Em 23 de outubro de 1906, em Bagatelle, o avião decolou na primeira tentativa, às 16h45, ficou 6 segundos no ar, subiu 3 metros e voou 60 metros, mais do dobro do necessário, e foi o primeiro avião a ganhar um prêmio aeronáutico. Os autores explicam o caminho pelas quatro forças do voo dos mais pesados que o ar: a tração, o arrasto, o peso e a sustentação.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "d4",
+   "tipo": "fato",
+   "texto": "Em 12 de novembro de 1906, Santos Dumont fez com o 14-bis um voo de 220 metros que durou 21,5 segundos e ganhou o prêmio de 1.500 francos do Aeroclube da França para o primeiro voo de mais de 100 metros. Depois de um acidente em 4 de abril de 1907, abandonou o projeto e usou peças, sobretudo o motor Antoinette, nos aviões seguintes, como o Demoiselle.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português; os relatos de 1906 da revista L'Aérophile não foram abertos. A Wikipedia em inglês dá 22 segundos para o mesmo voo.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "d5",
+   "tipo": "fato",
+   "texto": "Santos-Dumont nasceu em 20 de julho de 1873 em Palmira, Minas Gerais, herdeiro de uma família rica de produtores de café. Em abril de 1902 visitou nos Estados Unidos os laboratórios de Thomas Edison; os dois conversaram sobre patentes, e depois do encontro ele disse à imprensa americana que não pretendia patentear os seus aviões. O Demoiselle foi pensado para competições esportivas; trezentos foram construídos em vários países, e os desenhos saíram nas edições de junho e julho de 1910 da revista Popular Mechanics. Na Primeira Guerra Mundial ofereceu os seus serviços ao Ministério da Guerra da França, o Demoiselle foi usado para treinar pilotos, e o sonho dele virou pesadelo. Mostrava sinais de esclerose múltipla e passou por depressão. A partir de 1920 fez campanha internacional contra o uso do avião na guerra, sem sucesso, e em 1926 pediu à Liga das Nações que parasse de usar aviões como armas. Em 1932, durante a revolta de São Paulo, disse estar horrorizado com os aviões que passavam sobre Santos e perguntou se não havia jeito de evitar o sangue de irmãos. Morreu por suicídio no Guarujá, em 23 de julho de 1932, aos 59 anos, e foi enterrado no cemitério São João Batista, no Rio de Janeiro.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes dela (Henrique Lins de Barros, 2003; Paul Hoffman, 2010; Elie Cheniaux, 2022) não foram abertas. O encontro com Edison em abril de 1902 é confirmado pelo próprio Santos-Dumont em My Airships.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "d6",
+   "tipo": "disputa",
+   "texto": "Quem fez o primeiro voo de avião, os irmãos Wright em 1903 ou Santos Dumont em 1906, depende do que se exige de um voo.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "O lado dos Wright vem do relato de Orville Wright, aberto; o dos defensores de Santos Dumont, da Wikipedia em português, cujas fontes não foram abertas; o de Ramalho, do artigo dele na SciELO, lido por um resumo da página.",
+   "de_quem": "Orville Wright (1913), os defensores de Santos Dumont e o historiador Valdir Ramalho (2013)",
+   "lados": [
+    {
+     "texto": "Orville Wright conta que os primeiros voos com motor foram em 17 de dezembro de 1903, perto de Kitty Hawk, diante de cinco testemunhas. O avião partiu de um trilho, contra um vento de cerca de 27 milhas por hora. O primeiro voo durou 12 segundos e foi a pouco mais de 120 pés, uns 36 metros, do ponto em que subiu; o quarto durou 59 segundos e cobriu 852 pés. Para ele, foi a primeira vez na história que uma máquina com um homem se ergueu pela própria força em voo livre, seguiu sem perder velocidade e pousou sem se quebrar.",
+     "de_quem": "Orville Wright, How We Made the First Flight (1913), em The Early History of the Airplane",
+     "fonte": "s5"
+    },
+    {
+     "texto": "Os defensores de Santos Dumont dizem que o 14-bis decolou por conta própria, sobre rodas, em público e com supervisão oficial, enquanto os Wright precisavam de um trilho e, com vento fraco, de uma catapulta, voaram num lugar isolado, com poucas testemunhas, e só mostraram os voos ao público de forma convincente em 1908. Os defensores dos Wright respondem que eles fizeram o primeiro voo sustentado e controlado três anos antes, e a Federação Aeronáutica Internacional reconhece o voo de 17 de dezembro de 1903.",
+     "de_quem": "defensores de cada lado, segundo a Wikipedia em português",
+     "fonte": "s3"
+    },
+    {
+     "texto": "O historiador Valdir Ramalho, ao rever as biografias de Santos Dumont publicadas sobretudo entre 1935 e 1953, notou que elas tendem a idealizá-lo e a lhe atribuir a primazia de qualquer coisa que ele usou, e que são raríssimas as obras brasileiras que admitem a prioridade do voo dos irmãos Wright.",
+     "de_quem": "Valdir Ramalho, As biografias históricas de Santos Dumont, Scientiae Studia (2013)",
+     "fonte": "s6"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-santos-dumont-c1",
+   "tipo": "pergunta",
+   "frente": "O que o 14-bis fez em Bagatelle em 23 de outubro de 1906?",
+   "verso": "Decolou sozinho, sobre rodas, diante de uma comissão de juízes: 60 metros em 6 segundos, a 3 metros de altura. Foi o primeiro avião a ganhar um prêmio de aviação."
+  },
+  {
+   "id": "v-santos-dumont-c2",
+   "tipo": "pergunta",
+   "frente": "O que Santos Dumont fez com o dinheiro do prêmio Deutsch, em 1901?",
+   "verso": "Deu 75 mil francos aos pobres de Paris, por meio do prefeito de polícia, e dividiu o resto entre os seus empregados."
+  },
+  {
+   "id": "v-santos-dumont-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17dd-lusiadas-santos-dumont"
+  }
+ ],
+ "vozes": [
+  {
+   "papel": "de_dentro",
+   "livro": "l-v4-santos-dumont-my-airships",
+   "por_que": "Santos Dumont conta, em 1904, a fazenda de café, os balões, os dirigíveis e o prêmio Deutsch."
+  },
+  {
+   "papel": "de_fora",
+   "texto": {
+    "titulo": "Como Santos Dumont inventou o avião, Revista Brasileira de Ensino de Física (2009)",
+    "autor": "Rodrigo Moura Visoni e João Batista Garcia Canalle",
+    "url": "https://www.scielo.br/j/rbef/a/qSVYNDJvjSfsLQF7hgjdkYt/?lang=pt",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Um pesquisador do Museu Aeroespacial e um físico da UERJ explicam, pelas quatro forças do voo, como o dirigível virou avião."
+  }
+ ],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-santos-dumont-my-airships",
+   "por_que": "O livro de 1904, aberto, com a fazenda, Paris e a volta da Torre Eiffel contados por ele."
+  },
+  {
+   "site": {
+    "titulo": "Orville Wright e Wilbur Wright, The Early History of the Airplane, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/25420",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O outro lado: os Wright contam, eles mesmos, o dia 17 de dezembro de 1903."
+  },
+  {
+   "site": {
+    "titulo": "Rodrigo Moura Visoni e João Batista Garcia Canalle, Como Santos Dumont inventou o avião, na SciELO",
+    "url": "https://www.scielo.br/j/rbef/a/qSVYNDJvjSfsLQF7hgjdkYt/?lang=pt",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Do prêmio Deutsch ao 23 de outubro de 1906, passo a passo, em português."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da aviação."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Alberto Santos-Dumont, My Airships: The Story of My Life (Londres, 1904), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/42344",
+   "autor": "Alberto Santos-Dumont",
+   "ano": 1904,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Rodrigo Moura Visoni e João Batista Garcia Canalle, Como Santos Dumont inventou o avião, Revista Brasileira de Ensino de Física, volume 31, número 3 (2009), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rbef/a/qSVYNDJvjSfsLQF7hgjdkYt/?lang=pt",
+   "autor": "Rodrigo Moura Visoni e João Batista Garcia Canalle",
+   "ano": 2009,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em português, verbete 14-bis",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/14-bis",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Alberto Santos-Dumont",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Alberto_Santos-Dumont",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "Orville Wright e Wilbur Wright, The Early History of the Airplane (com How We Made the First Flight, de Orville Wright, 1913), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/25420",
+   "autor": "Orville Wright e Wilbur Wright",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s6",
+   "titulo": "Valdir Ramalho, As biografias históricas de Santos Dumont, Scientiae Studia, volume 11, número 3 (2013), na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ss/a/Rr48ndmW8jQvvs3YFxRMxtB/?lang=pt",
+   "autor": "Valdir Ramalho",
+   "ano": 2013,
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g17dd, 25/12/2026. Fontes abertas: My Airships (1904) e o relato dos Wright no Project Gutenberg, o artigo de Visoni e Canalle na SciELO, o de Valdir Ramalho (a SciELO pediu verificação de navegador ao curl; a página foi lida pelo leitor de páginas da sessão, que resume, e por isso o lado dele na disputa ficou media) e as Wikipedias. Ficaram fora da rede da sessão, e fariam falta: fai.org (a página da FAI sobre o voo de 12 de novembro de 1906), a revista da UNIFA (o artigo de 1987 sobre as falsas primazias), a Revista Brasileira de História da Ciência e o livreto de Henrique Lins de Barros no CBPF. A morte está dita sem detalhe. Santos Dumont fica em europa-oeste, como na lista. A foto do 14-bis é do Museu Paulista (domínio público); a ficha do museu diz que é retocada à mão, e a legenda avisa."
+}
