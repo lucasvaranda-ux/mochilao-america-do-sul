@@ -1,0 +1,269 @@
+{
+ "v": 1,
+ "no": "sudeste-menores",
+ "lote": "g08ba",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Hang Tuah",
+  "Hikayat Hang Tuah",
+  "Sejarah Melayu",
+  "Malay Annals",
+  "I La Galigo",
+  "Hang Jebat"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Hang Tuah é o herói de Malaca, o guerreiro que serve ao sultão mesmo quando o sultão é injusto com ele, e que mata um companheiro para limpar a honra do rei. Este ponto é uma porta para as histórias do mundo malaio e das ilhas, como o I La Galigo, a longa história da criação dos bugis de Sulawesi, com cerca de 300 mil linhas, cujo herói é Sawérigading."
+     ],
+     "afirma": [
+      "f2",
+      "f4",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O rapaz que vence o amok"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "A acusação"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "Ninguém sobe ao palácio"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "O punhal do rei"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "A luta na escada"
+       }
+      ]
+     },
+     "descricao": "Hang Tuah no Sejarah Melayu, em cinco quadros: o jovem Tuah mata um homem em amok em Malaca; acusado sem prova, é condenado e escondido pelo bendahara; Hang Casturi se tranca no palácio e ninguém ousa subir; o sultão se arrepende, Tuah volta acorrentado e recebe o punhal do rei; e Tuah mata Casturi e vira laksamana."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Em Malaca, no tempo do sultão Mansur Shah, há nove rapazes de força sem igual: Hang Jabut, Hang Casturi, Hang Lakir, Hang Lakiu e outros. O melhor de todos é Hang Tuah, a quem os outros chamam, de brincadeira, de laksamana, o almirante.",
+      "Um dia, um javanês com febre, caçoado pelos rapazes, corre amok com uma faca e mata muita gente. Tuah recua e deixa cair o próprio kris. O javanês pega o kris e larga a faca; Tuah toma a faca e o mata. O sultão lhe dá uma roupa de honra e passa a chamá-lo de laksamana."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "texto": [
+      "Já homem, Tuah é acusado sem prova de ter seduzido uma moça do palácio. O sultão, furioso, manda o bendahara, Sri Nara di Raja, matá-lo.",
+      "O bendahara acha que a culpa não está provada e que um servidor assim faz falta. Esconde Tuah numa aldeia, acorrentado, e diz ao sultão que ele morreu."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Tempos depois, Hang Casturi se envolve com uma das concubinas do sultão. Descoberto, tranca o palácio e espalha panelas e bacias de bronze pelo chão de bambu, que tilintam sob os pés dele. Mata a amante. Ninguém ousa subir até ele.",
+      "O sultão pensa em Tuah e diz o nome dele três vezes: pena que ele não está aqui, ele logo tiraria essa vergonha de mim."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Então o bendahara confessa: não matou Tuah, guardou-o acorrentado. O sultão fica contente e manda buscá-lo. Tuah chega pálido e fraco, depois de tanto tempo nas correntes, e o sultão primeiro lhe dá de comer.",
+      "Depois tira o próprio kris da cintura, o punhal, e o entrega a Tuah: com isto, limpe esta mancha do meu rosto."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Na escada do palácio, Casturi diz que pensava que Tuah estava morto, e por isso ousou o que fez. Os dois lutam. O kris de Tuah fica preso duas ou três vezes na parede, e Casturi o deixa soltar. Quando o de Casturi prende na porta, Tuah o apunhala pelas costas.",
+      "Casturi reclama: isso é coisa de homem, quebrar a promessa? E Tuah responde: de que serve a lealdade a um homem mau como você? O sultão lhe dá as roupas que vestia e o título de laksamana."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "No Sejarah Melayu, a crônica da corte de Malaca, o rebelde morto por Tuah é Hang Casturi, e o crime dele é o caso com a concubina. Na Hikayat Hang Tuah, escrita em malaio por vários autores do século 17 ao começo do 18, o rebelde é Hang Jebat, e a revolta dele nasce da lealdade ao amigo que o sultão mandou matar. Perdoado, Tuah luta com Jebat por sete dias e o mata.",
+      "A mesma luta, com outro inimigo e outro motivo. Numa, Tuah mata quem se deitou com a concubina do rei. Na outra, mata o amigo que se revoltou por ele."
+     ],
+     "afirma": [
+      "f5",
+      "f3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08ba-hang-tuah-malaca"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Entre os rapazes de Malaca, no tempo do sultão Mansur Shah, nove são de força sem igual: Hang Jabut, Hang Casturi, Hang Lakir, Hang Lakiu, Hang Ali, Hang Secander, Hang Haran, Hang Husain e Hang Tuah, o melhor de todos, a quem os rapazes chamam de laksamana do sultão. Um javanês com febre, caçoado pelos rapazes, corre amok com uma faca e mata muitos. Tuah recua e deixa cair o kris; o javanês pega o kris e larga a faca; Tuah toma a faca e o mata. O sultão lhe dá uma roupa de honra e lhe fixa o nome de laksamana.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sejarah Melayu, na tradução inglesa de John Leyden (1821), capítulo 14",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Já adulto, Hang Tuah é acusado sem razão de ter seduzido uma das moças do palácio. O sultão Mansur Shah manda Sri Nara di Raja matá-lo. Sri Nara di Raja, achando que a culpa não estava provada e que era difícil achar um servidor como ele, o esconde numa aldeia, acorrentado, e diz ao rei que ele morreu.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sejarah Melayu, na tradução inglesa de John Leyden (1821), capítulo 14",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Hang Casturi se liga a uma das concubinas do sultão e, descoberto, fica cercado no palácio. Tranca as portas, espalha pelo chão de bambu panelas e bacias de bronze, que tilintam sob os pés dele, e mata a amante. Ninguém consegue subir até ele. O sultão lamenta que Tuah não esteja ali para tirar logo a vergonha dele e diz o nome de Tuah três vezes. Sri Nara di Raja confessa que não o matou e que o guardou acorrentado. Tuah é trazido, pálido e fraco das correntes; o sultão manda dar-lhe de comer e depois lhe entrega o kris da própria cintura: com isto, limpe esta mancha do meu rosto.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sejarah Melayu, na tradução inglesa de John Leyden (1821), capítulo 16",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Hang Casturi, vendo Hang Tuah, diz que pensava que ele estava morto e por isso ousou o que fez. Na luta, o kris de Tuah fica preso na parede duas ou três vezes, e Casturi o deixa soltá-lo. Quando o kris de Casturi prende na porta, Tuah o apunhala pelas costas. Casturi reclama da promessa quebrada, e Tuah responde: de que serve a lealdade a um homem mau como você? O sultão dá a Tuah as roupas que vestia e o título de laksamana; o corpo de Casturi é jogado ao mar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sejarah Melayu, na tradução inglesa de John Leyden (1821), capítulo 16",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "A Hikayat Hang Tuah foi escrita e reunida em malaio por vários autores, do século 17 ao começo do 18. Conta de Hang Tuah e de quatro companheiros, que teriam vivido no auge do sultanato de Malaca, no século 15. Acusado falsamente por rivais, Tuah é condenado à morte pelo sultão, mas o bendahara o poupa em segredo. O amigo Hang Jebat se revolta por lealdade a ele. Perdoado e chamado de volta, Tuah luta sete dias com Jebat e o mata.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as obras que ela cita não foram abertas nesta pesquisa. Ela cita Virginia Matheson Hooker e Kassim Ahmad; o texto malaio não foi aberto.",
+   "de_quem": "Hikayat Hang Tuah, segundo a Wikipedia em inglês",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "O I La Galigo, ou Sureq Galigo, é uma história da criação dos bugis, do sul de Sulawesi, na Indonésia. Foi posto em manuscritos entre os séculos 18 e 20 a partir de uma tradição oral mais velha. As partes que se guardaram somam cerca de 6 mil páginas ou 300 mil linhas, e o herói principal é Sawérigading.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as obras que ela cita não foram abertas nesta pesquisa. As páginas da UNESCO e da biblioteca de Leiden sobre o manuscrito não abriram.",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-sudeste-menores-c1",
+   "tipo": "pergunta",
+   "frente": "No Sejarah Melayu, quem salva Hang Tuah quando o sultão manda matá-lo?",
+   "verso": "O bendahara Sri Nara di Raja, que o esconde acorrentado numa aldeia e diz ao sultão que ele morreu."
+  },
+  {
+   "id": "v-sudeste-menores-c2",
+   "tipo": "pergunta",
+   "frente": "Quem é o amigo que Hang Tuah mata: Hang Casturi ou Hang Jebat?",
+   "verso": "Depende da versão. No Sejarah Melayu, Hang Casturi; na Hikayat Hang Tuah, Hang Jebat."
+  },
+  {
+   "id": "v-sudeste-menores-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g08ba-hang-tuah-malaca"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Malay Annals, tradução de John Leyden (1821), no Internet Archive",
+    "url": "https://archive.org/details/malayannals-sejarahmelayu",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A crônica de Malaca em inglês, com as histórias de Hang Tuah e de Hang Casturi."
+  }
+ ],
+ "perguntas": [
+  "como-viver-bem"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Malay Annals, traduzidos do malaio por John Leyden, com introdução de Thomas Stamford Raffles (Londres, 1821), capítulos 14 a 16, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/malayannals-sejarahmelayu",
+   "autor": "John Leyden (tradutor)",
+   "ano": 1821,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Hikayat Hang Tuah",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Hikayat_Hang_Tuah",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete La Galigo",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/La_Galigo",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g08ba, 25/12/2026. O ponto junta seis assuntos; o verbete conta Hang Tuah (pelo Sejarah Melayu, na tradução de Leyden, capítulos 14 e 16) e só abre a porta do I La Galigo. Conferência no mesmo dia: Leyden reaberto frase a frase (a data da obra, 1021 da Hégira, está na introdução do autor), e as páginas da Wikipedia sobre a Hikayat e o I La Galigo reabertas. Os dayak, os minangkabau, o Krakatoa e José Rizal ficaram de fora do texto, sem fonte aberta: o pedido de pontos próprios continua em nos/g08ba.json."
+}

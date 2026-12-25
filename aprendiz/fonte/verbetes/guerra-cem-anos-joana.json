@@ -1,0 +1,364 @@
+{
+ "v": 1,
+ "no": "guerra-cem-anos-joana",
+ "lote": "g16ba",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Hundred Years' War",
+  "Guerre de Cent Ans",
+  "Joana d'Arc",
+  "Jeanne d'Arc",
+  "Joan of Arc",
+  "Donzela de Orléans",
+  "La Pucelle",
+  "Azincourt",
+  "Agincourt"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A Guerra dos Cem Anos é a longa briga entre os reis da Inglaterra e da França, de 1337 a 1453, com tréguas no meio. Nela aparece Joana d'Arc, uma moça de Domrémy que salva Orléans em 1429, leva o rei a ser coroado em Reims e é queimada em Rouen em 1431, com uns dezenove anos."
+     ],
+     "afirma": [
+      "g1",
+      "g5",
+      "g4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Vassalo e rival",
+     "texto": [
+      "Os reis ingleses tinham terras na França e, por elas, eram vassalos do rei da França. Quando Filipe VI subiu ao trono francês, o rei inglês Eduardo III disse que a coroa da França era dele.",
+      "Somavam-se as brigas por Flandres e pela Escócia, onde Filipe se metia, e as intrigas de Roberto de Artois, um nobre francês. A guerra estourou na Guiena, em 1337."
+     ],
+     "afirma": [
+      "g1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Começo: as vitórias inglesas",
+     "texto": [
+      "No mar, a frota francesa foi destruída em Sluys, em 24 de junho de 1340. Em 1346, Eduardo III desembarcou na Normandia e venceu em Crécy, em 26 de agosto. Calais se rendeu no ano seguinte. Em Poitiers, em 19 de setembro de 1356, o próprio rei da França, João II, foi feito prisioneiro.",
+      "A paz de Brétigny, em 1360, deu uns anos de descanso. Depois, o condestável Du Guesclin tirou dos ingleses as terras entre o Loire e o Gironde."
+     ],
+     "afirma": [
+      "g2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Meio: Azincourt, Troyes e Orléans",
+     "texto": [
+      "Em 25 de outubro de 1415, o rei inglês Henrique V venceu em Azincourt, enquanto a França se gastava na briga entre armagnacs e borguinhões. Pelo tratado de Troyes, de 1420, ele se casou com Catarina, filha do rei Carlos VI, e a coroa da França devia passar aos filhos dos dois, tirada do delfim, o filho do rei.",
+      "Henrique V morreu pouco depois. O filho, Henrique VI, com menos de um ano, foi proclamado rei da França e da Inglaterra, e o tio dele, o duque de Bedford, governou a França ocupada. Orléans, a última grande cidade fiel ao delfim, estava cercada desde 12 de outubro de 1428."
+     ],
+     "afirma": [
+      "g2",
+      "g3",
+      "g5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Joana",
+     "texto": [
+      "Joana contou aos juízes que nasceu em Domrémy, que a mãe lhe ensinou o Pai-Nosso, a Ave-Maria e o Credo, e que tinha uns dezenove anos. Aos treze, ao meio-dia, no verão, no jardim do pai, ouviu uma voz que vinha de Deus e teve muito medo. Era a voz de um anjo, São Miguel; depois vieram Santa Catarina e Santa Margarida. Duas ou três vezes por semana, a voz dizia: você precisa ir para a França.",
+      "Ela salvou Orléans em 8 de maio de 1429, venceu os ingleses em Patay em 16 de junho e levou o delfim a ser coroado em Reims, como Carlos VII, em 17 de julho. Em maio de 1430 foi presa em Compiègne."
+     ],
+     "afirma": [
+      "g4",
+      "g5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Fim: a fogueira e Castillon",
+     "texto": [
+      "Em 30 de maio de 1431, Joana foi queimada em Rouen. Dali em diante, os ingleses só perderam terreno. Pelo tratado de Arras, de 1435, o duque da Borgonha fez as pazes com Carlos VII. Paris foi retomada em 1436, e a Normandia, depois da batalha de Formigny, em 1450.",
+      "Em 17 de julho de 1453, o capitão inglês Talbot foi vencido e morto em Castillon, e Bordeaux se rendeu em 9 de outubro. A guerra acabou com os ingleses expulsos e já ocupados, em casa, com a Guerra das Rosas."
+     ],
+     "afirma": [
+      "g5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1337,
+      "ate": 1456,
+      "marcos": [
+       {
+        "ano": 1337,
+        "titulo": "A guerra estoura na Guiena",
+        "afirma": "g1"
+       },
+       {
+        "ano": 1346,
+        "data": "26 de agosto",
+        "titulo": "Vitória inglesa em Crécy",
+        "afirma": "g2"
+       },
+       {
+        "ano": 1356,
+        "data": "19 de setembro",
+        "titulo": "Em Poitiers, o rei João II é preso",
+        "afirma": "g2"
+       },
+       {
+        "ano": 1415,
+        "data": "25 de outubro",
+        "titulo": "Henrique V vence em Azincourt",
+        "afirma": "g2"
+       },
+       {
+        "ano": 1420,
+        "titulo": "Tratado de Troyes",
+        "afirma": "g3"
+       },
+       {
+        "ano": 1429,
+        "data": "8 de maio",
+        "titulo": "Joana salva Orléans",
+        "afirma": "g5"
+       },
+       {
+        "ano": 1429,
+        "data": "17 de julho",
+        "titulo": "Carlos VII coroado em Reims",
+        "afirma": "g5"
+       },
+       {
+        "ano": 1431,
+        "data": "30 de maio",
+        "titulo": "Joana é queimada em Rouen",
+        "afirma": "g5"
+       },
+       {
+        "ano": 1453,
+        "data": "17 de julho",
+        "titulo": "Talbot vencido e morto em Castillon",
+        "afirma": "g5"
+       },
+       {
+        "ano": 1456,
+        "data": "7 de julho",
+        "titulo": "A condenação de Joana é anulada",
+        "afirma": "g6"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Lado inglês: herege em 1431",
+        "afirma": [
+         "g6"
+        ]
+       },
+       {
+        "titulo": "Lado francês: inocente em 1456",
+        "afirma": [
+         "g6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha de 1337 a 1456: a guerra estoura na Guiena em 1337; os ingleses vencem em Crécy em 1346; em Poitiers, em 1356, o rei João II é preso; Henrique V vence em Azincourt em 1415; vem o tratado de Troyes em 1420; Joana salva Orléans em 8 de maio de 1429 e Carlos VII é coroado em Reims em 17 de julho; Joana é queimada em Rouen em 30 de maio de 1431; Talbot é vencido e morto em Castillon em 17 de julho de 1453; e a condenação de Joana é anulada em 7 de julho de 1456. Embaixo, os dois lados: o tribunal de 1431, do lado inglês, que a condenou como herege, e o de 1456, do lado francês, que anulou a condenação."
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A voz dela nos autos",
+     "texto": [
+      "A própria voz de Joana ficou nos autos do processo que a condenou. Um dos juízes perguntou se ela sabia estar na graça de Deus. Ela respondeu: se não estou, que Deus me ponha nela; se estou, que Deus me guarde nela."
+     ],
+     "afirma": [
+      "g4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Herege ou inocente?",
+     "texto": [
+      "Do lado inglês, o duque de Bedford, regente, escreveu ao conselho do rei em Londres sobre os soldados assustados com os encantamentos desse membro do demônio. O tribunal de 1431, presidido pelo bispo de Beauvais, a condenou. A sentença a declara herege relapsa, que voltou aos erros como o cão volta ao vômito, e a entrega ao braço secular. Guillaume Manchon, o notário do processo, disse depois que o bispo estava do lado dos ingleses.",
+      "O lado francês contou o contrário. Em 1450, depois de retomar Rouen, Carlos VII mandou investigar o processo feito pelos antigos inimigos, os ingleses, que a mataram com crueldade: a mancha de heresia sobre a moça que o levou à coroação punha em dúvida a fé do próprio rei. Por ordem do papa Calisto, em 1455, o processo foi reexaminado, e em 7 de julho de 1456, em Rouen, a condenação foi anulada e declarada injusta.",
+      "As testemunhas lembraram o carrasco, que temia estar condenado por ter queimado uma santa, e Jean Tressart, que voltou da praça chorando: estamos todos perdidos, queimamos uma santa."
+     ],
+     "afirma": [
+      "g6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ba-cem-anos-shakespeare"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "g1",
+   "tipo": "fato",
+   "texto": "A Britannica de 1911 dá o nome de Guerra dos Cem Anos ao conflito entre a França e a Inglaterra de 1337 a 1453, nos reinados de Filipe VI, João II, Carlos V, Carlos VI e Carlos VII, na França, e de Eduardo III, Ricardo II, Henrique IV, Henrique V e Henrique VI, na Inglaterra. As causas principais, segundo ela: as brigas pelas terras francesas dos reis ingleses, que por elas eram vassalos dos reis da França; a pretensão de Eduardo III ao trono francês depois da subida de Filipe VI; a intervenção de Filipe em Flandres e na Escócia; e as intrigas de Roberto de Artois. A guerra estourou na Guiena, em 1337.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g2",
+   "tipo": "fato",
+   "texto": "A Britannica de 1911 conta: a frota francesa foi destruída em Sluys em 24 de junho de 1340; Eduardo III desembarcou na Normandia em 1346 e venceu em Crécy em 26 de agosto; Calais se rendeu em 3 de agosto de 1347; na batalha de Poitiers, em 19 de setembro de 1356, o rei João foi feito prisioneiro; o tratado de Brétigny, de 8 de maio de 1360, deu à França alguns anos de descanso; Du Guesclin, feito condestável, expulsou os ingleses das terras entre o Loire e o Gironde; e Henrique V venceu em Azincourt em 25 de outubro de 1415, enquanto a França se esgotava nas brigas entre armagnacs e borguinhões.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g3",
+   "tipo": "fato",
+   "texto": "Murray, na introdução aos autos, conta que pelo tratado de Troyes, de 1420, a coroa da França devia passar do delfim aos filhos de Henrique V e da princesa Catarina; que, quando Henrique V morreu, o filho foi proclamado rei da França e da Inglaterra como Henrique VI, com menos de um ano; e que o tio dele, João, duque de Bedford, governou a França como regente.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g4",
+   "tipo": "fato",
+   "texto": "Nos autos de 1431, Joana diz aos juízes que nasceu em Domrémy, que tem uns dezenove anos e que aprendeu com a mãe o Pai-Nosso, a Ave-Maria e o Credo; que aos treze anos teve uma voz de Deus, ao meio-dia, no verão, no jardim do pai, e ficou muito assustada; que reconheceu a voz de um anjo, São Miguel, e que depois falaram com ela Santa Catarina e Santa Margarida; e que a voz lhe dizia duas ou três vezes por semana que ela precisava ir para a França. Perguntada se sabia estar na graça de Deus, respondeu: se não estou, que Deus me ponha nela; se estou, que Deus me guarde nela.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g5",
+   "tipo": "fato",
+   "texto": "A Britannica de 1911 conta que Orléans estava cercada desde 12 de outubro de 1428 e prestes a se render quando Joana apareceu; que ela salvou Orléans em 8 de maio de 1429, venceu os ingleses em Patay em 16 de junho, fez Carlos VII ser coroado em Reims em 17 de julho, foi presa em Compiègne em maio de 1430 e queimada em Rouen em 30 de maio de 1431. Dali em diante os ingleses perderam terreno: o tratado de Arras, de 1435, aproximou Carlos VII e o duque da Borgonha; Paris foi retomada em 1436; a derrota inglesa em Formigny, em 1450, completou a conquista da Normandia; Talbot foi vencido e morto em Castillon em 17 de julho de 1453, e Bordeaux se rendeu em 9 de outubro. A guerra acabou com a expulsão dos ingleses, já ocupados com a Guerra das Rosas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g6",
+   "tipo": "disputa",
+   "texto": "Dois tribunais da Igreja, cada um ligado a um lado da guerra, contaram Joana de jeitos opostos: o de 1431, sob os ingleses, a condenou como herege; o de 1456, pedido pelo lado francês, anulou a condenação.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o lado inglês e o tribunal de 1431, o lado francês e o tribunal de 1456, nos autos traduzidos e apresentados por Murray",
+   "conferido_em": "2026-12-25",
+   "lados": [
+    {
+     "texto": "Para os ingleses, Joana era um membro do demônio: o duque de Bedford, regente, escreveu ao conselho do rei em Londres sobre os soldados assustados com os encantamentos dela. A sentença de 30 de maio de 1431 a declara herege relapsa, que voltou aos erros como o cão volta ao vômito, membro podre cortado da Igreja e entregue ao braço secular. Guillaume Manchon, notário do processo, disse num depoimento de 1452 que o bispo de Beauvais, que presidia, estava do lado dos ingleses.",
+     "de_quem": "o relatório do duque de Bedford, contado na introdução de Murray; a sentença de 1431, lida pelo bispo de Beauvais; e o depoimento de Guillaume Manchon, em 1452",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Em 1450, depois de retomar a Normandia e Rouen, Carlos VII mandou investigar o processo feito por seus antigos inimigos, os ingleses, que contra a razão a mataram com crueldade; a mancha de heresia sobre a moça que o levou à sagração punha em dúvida a fé dele. Por ordem do papa Calisto, em 1455, a pedido da família de Joana, um tribunal de juristas e religiosos reexaminou o caso, e em 7 de julho de 1456, em Rouen, a condenação foi anulada e declarada injusta. As testemunhas contam que o carrasco temia estar condenado por ter queimado uma santa e que Jean Tressart voltou da execução dizendo: estamos todos perdidos, queimamos uma santa.",
+     "de_quem": "a declaração de Carlos VII de 1450 e o processo de anulação (1455 e 1456), com as testemunhas ouvidas nele, contados por Murray",
+     "fonte": "s2"
+    }
+   ]
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-guerra-cem-anos-joana-c1",
+   "tipo": "pergunta",
+   "frente": "O que Joana respondeu quando perguntaram se ela estava na graça de Deus?",
+   "verso": "Se não estou, que Deus me ponha nela; se estou, que Deus me guarde nela."
+  },
+  {
+   "id": "v-guerra-cem-anos-joana-c2",
+   "tipo": "pergunta",
+   "frente": "Em que dia Joana salvou Orléans, e onde Carlos VII foi coroado?",
+   "verso": "Em 8 de maio de 1429. Carlos VII foi coroado em Reims, em 17 de julho de 1429."
+  },
+  {
+   "id": "v-guerra-cem-anos-joana-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ba-cem-anos-shakespeare"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-guerra-cem-anos-joana-murray",
+   "por_que": "As perguntas dos juízes e as respostas de Joana, e depois as testemunhas do processo de anulação."
+  },
+  {
+   "filme": "f-v4-guerra-cem-anos-joana-dreyer",
+   "por_que": "O filme de Dreyer tirado dos autos do processo, quase todo em rostos."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da Idade Média francesa nem por um historiador inglês do período."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Encyclopaedia Britannica, 11ª edição (1911), verbete Hundred Years' War, no Projeto Gutenberg (volume Hudson River a Hurstmonceaux)",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/38964",
+   "ano": 1911,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "T. Douglas Murray (org.), Jeanne d'Arc, Maid of Orleans, Deliverer of France: os autos do processo de 1431 e do processo de anulação, em tradução inglesa (Londres, Heinemann, 1902), no Projeto Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/57389",
+   "autor": "T. Douglas Murray",
+   "ano": 1902,
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Sem imagem: a foto de Joana no registro do Parlamento de Paris (Commons) respondeu 429 duas vezes. A Britannica de 1911 erra o ano de Troyes (imprime 1415) e de Meaux (imprime 1429); o ano 1420 vem de Murray. Sem número de mortos: nenhuma fonte aberta dá uma faixa. Conferido de novo em 25/12/2026: a testemunha que diz que o bispo de Beauvais estava do lado dos ingleses é o notário Guillaume Manchon (depoimento de 1452), não um frade; os dois lados agora são o inglês (Bedford e a sentença de 1431) e o francês (Carlos VII em 1450 e a anulação de 1456)."
+}

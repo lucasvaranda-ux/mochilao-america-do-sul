@@ -1,0 +1,371 @@
+{
+ "v": 1,
+ "no": "perseu",
+ "lote": "g01ba",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Perseus",
+  "Περσεύς",
+  "Medusa",
+  "Μέδουσα",
+  "Górgona",
+  "Gorgon",
+  "Andrômeda",
+  "Dânae",
+  "Pégaso"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Perseu, filho de Zeus e de Dânae, corta a cabeça da Medusa, a Górgona que transforma em pedra quem a olha. Na volta, salva Andrômeda de um monstro do mar e cumpre, sem querer, o oráculo que o avô temia."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A arca no mar",
+     "texto": [
+      "Um oráculo avisa Acrísio de que a filha, Dânae, terá um filho que o matará. Ele a prende num quarto de bronze debaixo da terra. Zeus entra pelo teto como uma chuva de ouro, e nasce Perseu. Acrísio não acredita que o pai seja Zeus: põe mãe e filho numa arca e a joga no mar. A arca dá na praia da ilha de Sérifos, e Díctis cria o menino."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "As Greias e as ninfas",
+     "texto": [
+      "Polidectes, rei de Sérifos, quer Dânae e pede presentes aos amigos. Perseu diz que traria até a cabeça da Górgona, e o rei cobra a promessa. Guiado por Hermes e Atena, ele chega às Greias, três velhas que dividem um olho e um dente. Perseu toma o olho e o dente e só devolve quando elas ensinam o caminho até as ninfas. As ninfas lhe dão sandálias aladas, uma bolsa e o capacete de Hades, que deixa invisível quem o usa. Hermes lhe dá uma foice de adamante."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A cabeça da Medusa",
+     "texto": [
+      "As Górgonas dormem além do Oceano. Têm a cabeça coberta de escamas de dragão, presas de javali, mãos de bronze e asas de ouro, e quem as olha vira pedra. Só a Medusa é mortal. Perseu olha a imagem dela refletida num escudo de bronze, Atena guia a mão dele, e ele corta a cabeça. Do corpo dela saltam o cavalo alado Pégaso e Crisaor, filhos que ela teve de Poseidon. As irmãs acordam, mas não veem Perseu, escondido pelo capacete."
+     ],
+     "afirma": [
+      "f2",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Andrômeda",
+     "texto": [
+      "Na Etiópia, Perseu acha Andrômeda, a filha do rei Cefeu, amarrada numa pedra para ser comida por um monstro do mar. A mãe dela, Cassiopeia, disse ser mais bela que as Nereidas, e Poseidon mandou uma enchente e o monstro. Perseu mata o monstro e se casa com Andrômeda. Fineu, a quem ela fora prometida antes, trama contra ele e vira pedra diante da cabeça da Medusa."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O disco",
+     "texto": [
+      "Em Sérifos, Perseu mostra a cabeça a Polidectes e aos amigos dele, que viram pedra na posição em que estavam. Devolve a Hermes as sandálias, a bolsa e o capacete, e dá a cabeça a Atena, que a põe no meio do escudo. Depois, em jogos fúnebres em Larissa, o disco que ele lança acerta o pé de Acrísio, que estava ali, e o mata. O oráculo se cumpre."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Perseu",
+        "outros_nomes": [
+         "Perseus"
+        ],
+        "linha": "Filho de Dânae e de Zeus; uma versão diz que o pai é Preto, irmão de Acrísio. Promete a cabeça da Górgona e precisa cumprir.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Dânae",
+        "linha": "Filha de Acrísio, presa num quarto de bronze. É jogada ao mar com o filho numa arca.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Acrísio",
+        "linha": "Avô de Perseu. Teme o oráculo e faz de tudo para fugir dele.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Zeus",
+        "linha": "Chega a Dânae como uma chuva de ouro.",
+        "no": "zeus",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Polidectes",
+        "linha": "Rei de Sérifos. Quer Dânae e manda o rapaz buscar a cabeça da Górgona.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Atena",
+        "outros_nomes": [
+         "Minerva"
+        ],
+        "linha": "Guia Perseu e conduz a mão dele na hora do golpe.",
+        "no": "atena",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Hermes",
+        "linha": "Guia Perseu e lhe dá a foice de adamante.",
+        "no": "hermes",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Greias",
+        "linha": "Três irmãs das Górgonas, velhas desde que nasceram, com um olho e um dente para as três.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Medusa",
+        "linha": "A única Górgona mortal. Quem olha para ela vira pedra.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Andrômeda",
+        "linha": "Filha de Cefeu e Cassiopeia, amarrada numa pedra para pagar a vaidade da mãe.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Fineu",
+        "linha": "Irmão de Cefeu e noivo de Andrômeda antes de Perseu chegar.",
+        "afirma": "f3"
+       }
+      ]
+     },
+     "descricao": "Onze nomes, um por linha: Perseu; Dânae, a mãe; Acrísio, o avô que teme o oráculo; Zeus, a chuva de ouro; Polidectes, o rei de Sérifos; Atena e Hermes, os guias; as Greias, com um olho e um dente; a Medusa, a única Górgona mortal; Andrômeda, presa na pedra; e Fineu, o noivo de antes."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-perseu-pelike"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Hesíodo e Apolodoro",
+     "texto": [
+      "Hesíodo, na Teogonia, conta só um pedaço: as Górgonas moram além do Oceano, só a Medusa é mortal, Poseidon se deitou com ela, e quando Perseu lhe cortou a cabeça nasceram Crisaor e Pégaso. Pégaso voou para o céu e mora na casa de Zeus, levando para ele o trovão e o raio.",
+      "A história inteira, da arca ao disco, está na Biblioteca de Apolodoro."
+     ],
+     "afirma": [
+      "f5",
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Ovídio",
+     "texto": [
+      "Ovídio, nas Metamorfoses, põe Perseu contando a aventura num banquete, depois do casamento com Andrômeda. Alguém pergunta por que só a Medusa tinha serpentes no cabelo. Perseu responde: ela era famosa pela beleza dos cabelos, o deus do mar a tomou no templo de Minerva, e a deusa, para castigar esse crime, trocou os cabelos dela por serpentes. No mesmo canto, Ovídio conta que a cabeça, posta sobre algas, as fez endurecer, e que assim nasceu o coral."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Um oráculo disse a Acrísio que a filha, Dânae, teria um filho que o mataria. Ele a guardou num quarto de bronze debaixo da terra. Alguns dizem que ela foi seduzida por Preto, irmão de Acrísio; outros, que Zeus a possuiu na forma de uma chuva de ouro que caiu pelo teto. Acrísio não acreditou que o pai fosse Zeus e jogou mãe e filho no mar dentro de uma arca. A arca chegou a Sérifos, e Díctis criou o menino.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 1, na tradução inglesa de J. G. Frazer (1921)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Polidectes, rei de Sérifos, mandou Perseu buscar a cabeça da Górgona. Guiado por Hermes e Atena, Perseu tomou das Greias o único olho e o único dente delas até que mostrassem o caminho das ninfas, que lhe deram sandálias aladas, a bolsa chamada kibisis e o capacete de Hades. Hermes lhe deu uma foice de adamante. Das três Górgonas, só a Medusa era mortal; quem as olhava virava pedra. Perseu olhou o reflexo dela num escudo de bronze, Atena guiou a mão dele, e ele a decapitou. Dela saltaram Pégaso e Crisaor, que ela tivera de Poseidon.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 2, na tradução inglesa de J. G. Frazer (1921)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Na Etiópia, Andrômeda, filha do rei Cefeu, estava exposta a um monstro do mar, porque a mãe, Cassiopeia, disse ser mais bela que as Nereidas. Perseu matou o monstro e se casou com ela. Fineu, irmão de Cefeu e noivo de Andrômeda, tramou contra ele e virou pedra ao ver a cabeça. Em Sérifos, Polidectes e os amigos também viraram pedra. Perseu devolveu a Hermes as sandálias, a bolsa e o capacete e deu a cabeça a Atena, que a pôs no meio do escudo.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 3, na tradução inglesa de J. G. Frazer (1921)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Acrísio fugiu de Argos com medo do oráculo. Em Larissa, em jogos fúnebres, o disco lançado por Perseu acertou o pé de Acrísio e o matou na hora. Perseu viu que o oráculo se cumprira e, com vergonha de herdar o reino de quem matara, trocou Argos por Tirinto e fortificou também Mideia e Micenas.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 4, na tradução inglesa de J. G. Frazer (1921)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "As Górgonas moram além do Oceano, na fronteira com a Noite. Só a Medusa é mortal. Poseidon se deitou com ela, e quando Perseu lhe cortou a cabeça nasceram Crisaor e o cavalo Pégaso. Pégaso deixou a terra, foi para junto dos deuses e mora na casa de Zeus, levando para ele o trovão e o raio.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 270 a 286, na tradução inglesa de H. G. Evelyn-White (1914)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Nas Metamorfoses, Perseu conta a própria aventura num banquete. Perguntado por que só a Medusa tinha serpentes no cabelo, responde que ela era famosa pela beleza dos cabelos; diz a fama que o senhor do mar a tomou no templo de Minerva, e a deusa, para castigar o crime, trocou os cabelos da Górgona por serpentes. No mesmo canto, a cabeça posta sobre algas as faz endurecer, e daí nasce o coral.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Ovídio, Metamorfoses, livro 4, versos 706 a 803, na tradução inglesa de Brookes More (1922)",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-perseu-c1",
+   "tipo": "pergunta",
+   "frente": "Como Perseu consegue cortar a cabeça da Medusa sem virar pedra?",
+   "verso": "Olha a imagem dela refletida num escudo de bronze, e Atena guia a mão dele.",
+   "img": "i-v4-perseu-pelike"
+  },
+  {
+   "id": "v-perseu-c2",
+   "tipo": "pergunta",
+   "frente": "Como se cumpre o oráculo que Acrísio temia?",
+   "verso": "Em jogos fúnebres em Larissa, o disco lançado por Perseu acerta o pé do avô e o mata."
+  },
+  {
+   "id": "v-perseu-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ba-perseu-atena"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Apolodoro, Biblioteca, livro 2, capítulo 4, tradução de J. G. Frazer, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=2:chapter=4:section=1",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A história inteira de Perseu, com as notas do tradutor sobre as outras versões."
+  },
+  {
+   "site": {
+    "titulo": "Ovídio, Metamorfoses, livro 4, tradução de Brookes More, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028:book=4:card=765",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Perseu e Andrômeda, o coral e a razão das serpentes da Medusa, contados por Ovídio."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-belo"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 1, tradução inglesa de J. G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=2:chapter=4:section=1",
+   "autor": "Apolodoro",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 2, tradução inglesa de J. G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=2:chapter=4:section=2",
+   "autor": "Apolodoro",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 3, tradução inglesa de J. G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=2:chapter=4:section=3",
+   "autor": "Apolodoro",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Apolodoro, Biblioteca, livro 2, capítulo 4, seção 4, tradução inglesa de J. G. Frazer (1921), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Library:book=2:chapter=4:section=4",
+   "autor": "Apolodoro",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "Hesíodo, Teogonia, versos 270 a 286, tradução inglesa de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=270",
+   "autor": "Hesíodo",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s6",
+   "titulo": "Ovídio, Metamorfoses, livro 4, tradução inglesa de Brookes More (1922), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028:book=4:card=765",
+   "autor": "Ovídio",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g01ba (etapa 4), conferido por um segundo agente em 25/12/2026, que reabriu Apolodoro, a Teogonia e Ovídio no Perseus. A história se conta pela Biblioteca de Apolodoro; Hesíodo e Ovídio entram em Versões. A peça de teatro e os filmes ficaram de fora (o Wikidata respondeu 429, e as fichas não puderam ser conferidas)."
+}
