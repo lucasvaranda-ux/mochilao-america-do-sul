@@ -1,0 +1,409 @@
+{
+ "v": 1,
+ "no": "andes-menores",
+ "lote": "g12ba",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "pishtaco",
+  "kharisiri",
+  "ñakaq",
+  "wiphala",
+  "shuar",
+  "jívaros",
+  "Jemmy Button",
+  "patagões",
+  "Patagonia"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Cinco histórias pequenas do sul da América, de 1520 a 2009, que giram em torno da mesma coisa: quem dá nome a quem. Magalhães chama de patagões a gente de San Julián; um menino da Terra do Fogo ganha o nome do botão com que foi comprado; os de fora dizem jívaros a quem se chama shuar; nos Andes, pishtaco é o nome do estranho que tira a gordura do corpo; e a wiphala é a bandeira que um povo levanta para si."
+     ],
+     "afirma": [
+      "f1",
+      "f5",
+      "f4",
+      "f3",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1520,
+      "ate": 2009,
+      "marcos": [
+       {
+        "ano": 1520,
+        "titulo": "Magalhães chama de patagões a gente de San Julián",
+        "afirma": "f1",
+        "no": "vasco-gama-magalhaes"
+       },
+       {
+        "ano": 1560,
+        "titulo": "Começa o medo do unguento tirado do corpo",
+        "afirma": "f2",
+        "no": "taki-onqoy"
+       },
+       {
+        "ano": 1599,
+        "titulo": "Os shuar derrotam os espanhóis em Logroño",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1830,
+        "titulo": "FitzRoy leva Jemmy Button para a Inglaterra",
+        "afirma": "f5",
+        "no": "povos-terra-fogo"
+       },
+       {
+        "ano": 1834,
+        "titulo": "Jemmy diz a Darwin que não quer voltar",
+        "afirma": "f5",
+        "no": "darwin"
+       },
+       {
+        "ano": 2009,
+        "titulo": "A wiphala entra na Constituição da Bolívia",
+        "afirma": "f6",
+        "no": "aimaras"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Quem chegou de fora e escreveu",
+        "afirma": [
+         "f1",
+         "f2",
+         "f4",
+         "f5"
+        ]
+       },
+       {
+        "titulo": "Quem estava e conta",
+        "afirma": [
+         "f3",
+         "f6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1520 a 2009, com seis marcos: 1520, Magalhães chama de patagões a gente de San Julián; 1560, começa nos Andes o medo de um unguento tirado do corpo dos indígenas; 1599, os shuar derrotam os espanhóis em Logroño; 1830, FitzRoy leva Jemmy Button para a Inglaterra; 1834, Jemmy diz a Darwin que não quer voltar; 2009, a wiphala entra na Constituição da Bolívia. Embaixo, dois lados: os que chegaram de fora e escreveram (Pigafetta, Molina, Velasco, Darwin) e os que estavam e contam (os vendedores dos mercados andinos, os movimentos que levantam a wiphala)."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "1520: os patagões",
+     "texto": [
+      "Em 1520, a frota de Magalhães ficou cerca de cinco meses num porto do sul que chamou de San Julián. Ali apareceu gente muito alta, que Pigafetta chama de gigantes, vestida de pele de guanaco e morando em tendas da mesma pele, de um lugar para outro. O capitão chamou esse povo de patagões.",
+      "Para levar dois deles à Espanha, o capitão usou um truque. Encheu as mãos dos dois rapazes de facas, espelhos e contas e mostrou dois pares de argolas de ferro, como se fossem presente. Quando eles aceitaram, prendeu as argolas nos pés deles. Ao ver o engano, os dois bufaram como touros e chamaram por Setebos.",
+      "O editor de 1906 explica o nome por pés grandes, pelo calçado de pele cheio de palha. E anota, com Brinton, que eles se chamam a si mesmos chonek, tzoneca ou inaken, gente, e que os vizinhos os chamam tehuelche, os do sul."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "1560: o unguento",
+     "texto": [
+      "O padre Cristóbal de Molina escrevia em Cusco. Ele conta que em 1560, e não antes, os indígenas passaram a acreditar numa coisa: a Espanha mandara buscar um unguento tirado do corpo deles, para curar uma doença que lá não tinha remédio. Por isso fugiam dos espanhóis. Não levavam lenha nem capim à casa de um espanhol, com medo de serem levados para dentro e mortos para tirar esse unguento. Molina diz que o boato foi plantado para pôr indígenas contra espanhóis."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "1599: os shuar e o ouro",
+     "texto": [
+      "As cabeceiras dos rios da terra shuar têm ouro. Para Stirling, foi provavelmente o ouro que atraiu primeiro os incas e depois os espanhóis. Os espanhóis fundaram cidades, como Logroño e Sevilla del Oro. Em 1599, conta Velasco, o governador de Macas mandou que indígenas e espanhóis dessem uma doação para as festas da coroação de Filipe III.",
+      "Quirruba, um chefe, pediu segredo aos seus e mandou juntar ainda mais ouro do que a ordem pedia. Numa noite combinada, os shuar cercaram Logroño, prenderam o governador e, dizendo que agora ele se fartaria de ouro, derramaram ouro derretido na garganta dele. Depois atacaram Sevilla del Oro. O levante acabou com o domínio espanhol naquela terra, e os shuar voltaram a viver do seu jeito."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "1830 a 1834: Jemmy Button",
+     "texto": [
+      "Na viagem de 1826 a 1830, o capitão FitzRoy tomou fueguinos como reféns por um bote roubado e comprou um menino por um botão de madrepérola. Levou-os para a Inglaterra, para educá-los e ensinar religião. O menino ficou conhecido como Jemmy Button: o nome dizia o preço.",
+      "No Beagle, com Darwin a bordo, Jemmy voltou para casa. Em março de 1834, Darwin o reencontrou magro, de cabelo comprido, quase sem roupa. Jemmy disse que tinha comida bastante, que não sentia frio, que os parentes eram gente boa e que não queria voltar para a Inglaterra. Contou, orgulhoso, que já falava um pouco da própria língua."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Ficaram os nomes. Patagônia está no mapa, embora eles se chamem a si mesmos chonek ou inaken, gente. Os que os espanhóis chamavam de jívaros se chamam shuara, como Stirling anotou em 1938. O medo do estranho que tira a gordura do corpo ainda se conta nos mercados de Arequipa e de Yunguyo. E a wiphala, quadrada e com as sete cores do arco-íris, está desde 2009 na Constituição da Bolívia, ao lado da bandeira tricolor."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f3",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O pishtaco: quem conta e quem estuda",
+     "texto": [
+      "Nos mercados de Arequipa e Yunguyo, no sul do Peru, vendedores foram ouvidos em 2011 e 2013. Eles falam do kharisiri, em aimará, do nakaq, em quíchua, e do pishtaco, no Peru de língua espanhola. Ele tira gordura e sangue de quem está desprevenido. Pode ser padre, político, engenheiro ou médico. E a gordura, dizem, é vendida para fora, aos Estados Unidos e à Europa, para virar sabão, vela ou óleo de máquina.",
+      "Quem estuda lê de outro jeito. Para Joseph Bastien, perder a gordura nas mãos de estrangeiros é sinal das desigualdades sociais e políticas. Para Mary Weismantel, o pishtaco é uma expressão indígena da violência racial: mostra a brancura e o poder masculino como ameaça."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "A wiphala: de quando?",
+     "texto": [
+      "A wiphala é muito usada nas marchas indígenas e camponesas da Bolívia, e as autoridades do país promovem a leitura que o movimento katarista faz das suas cores. Há quem aponte quadrados coloridos parecidos em tecidos e cerâmicas de Tiwanaku.",
+      "Historiadores como María Rostworowski dizem o contrário: os incas não tinham essa bandeira, e nenhum cronista fala dela. Na crise de 2019, uns a defenderam como símbolo da identidade indígena, e outros a ligaram a um partido."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g12ba-pishtaco-vampiro",
+      "c-v4-g12ba-jemmy-button-darwin"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Pigafetta conta que, no porto que chamaram de San Julián, onde a frota ficou cerca de cinco meses, apareceu gente muito alta, que ele chama de gigantes, vestida de pele de guanaco, sem casas além de tendas da mesma pele, com que andava de um lugar para outro; o capitão-general chamou esse povo de patagões. O capitão ficou com dois dos mais moços para levá-los à Espanha, com um truque: encheu as mãos deles de facas, tesouras, espelhos, guizos e contas e mostrou dois pares de grilhões de ferro, como se fosse dá-los; quando os dois aceitaram, mandou prendê-los nos pés deles. Ao verem o engano, bufaram como touros e chamaram Setebos para que os ajudasse. Nas notas, o editor de 1906 dá a chegada ao porto em 1520, explica o nome patagões por homens de pés grandes, pelo calçado de pele cheio de palha, e cita Brinton: eles se chamam chonek, tzoneca ou inaken (homens, gente), e os vizinhos os chamam tehuel-che, os do sul. Cita também Ramón Lista, para quem a altura média deles é de 1,854 metro: os relatos antigos de grande estatura são muito exagerados.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Molina escreve que no ano de 1560, e não antes, os índios, como ele os chama, passaram a crer que da Espanha se mandara buscar um unguento tirado do corpo deles, para curar uma doença que lá não tinha remédio. Por isso, naquele tempo, fugiam dos espanhóis e não levavam lenha, capim nem nada à casa de um espanhol, com medo de serem levados para dentro e mortos para que lhes tirassem esse unguento. Para Molina, tudo nasceu de uma vilania, feita para pôr indígenas e espanhóis em inimizade.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "disputa",
+   "texto": "O que é o pishtaco? Quem conta e quem estuda contam de jeitos diferentes.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "vendedores dos mercados de Arequipa e Yunguyo e os antropólogos que estudam a figura, segundo Blaisdell e Ødegaard (2014)",
+   "lados": [
+    {
+     "texto": "Kharisiri é o nome em aimará, no sudeste do Peru e na Bolívia; nakaq, entre os falantes de quíchua; pishtaco, no Peru de língua espanhola e entre os falantes de quíchua do centro do Peru. Ele tira gordura e sangue de quem está desprevenido. Alguns participantes usam os nomes como iguais; outros distinguem: o kharisiri faz pacto com o diabo, o pishtaco é um assassino de faca. Pode ser padre católico, político, engenheiro ou médico, e muitos disseram que a gordura é vendida para fora, aos Estados Unidos e à Europa, para fazer sabão e velas, ou óleo para máquinas.",
+     "de_quem": "vendedores dos mercados de Arequipa e Yunguyo ouvidos em 2011 e 2013, segundo Blaisdell e Ødegaard (2014)",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Para Joseph Bastien, a perda da gordura nas mãos de estrangeiros simboliza as desigualdades sociais e políticas. Mary Weismantel lê o pishtaco como uma expressão indígena da violência racial, que mostra a brancura e a masculinidade como poder ameaçador.",
+     "de_quem": "Joseph Bastien e Mary Weismantel, resumidos por Blaisdell e Ødegaard (2014)",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Stirling escreve que os chamados jívaros se chamam a si mesmos shuara, e que o ouro das cabeceiras do rio Santiago provavelmente atraiu primeiro os incas e depois os espanhóis. A série de revoltas acabou no grande levante de 1599, que destruiu o domínio espanhol na terra jívara e deixou os shuar voltarem aos seus costumes. Pelo relato do jesuíta Juan de Velasco, que Stirling reproduz numa tradução inglesa de William Bollaert (1863), o governador de Macas mandou que indígenas e espanhóis dessem uma doação para as festas da coroação de Filipe III. Quirruba, um dos chefes, pediu segredo e mandou juntar ainda mais ouro do que a ordem pedia. À meia-noite, os shuar cercaram Logroño, prenderam o governador e, dizendo que veriam se ele se fartava de ouro uma vez, derramaram ouro derretido na garganta dele. Depois atacaram Sevilla del Oro.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "O relato do levante é de Juan de Velasco, jesuíta, na Historia del reino de Quito (1789), quase dois séculos depois, e chega aqui pela tradução de Bollaert (1863) que Stirling reproduz (1938); nem Velasco nem Bollaert foram abertos direto. Os números de mortos e de atacantes que Velasco dá ficaram de fora. A voz dos shuar de hoje (a federação deles, de 1964) não foi aberta.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Darwin conta que, na viagem de 1826 a 1830, o capitão FitzRoy prendeu alguns fueguinos como reféns pela perda de um bote roubado e comprou um menino por um botão de madrepérola, e levou-os para a Inglaterra para educá-los e ensinar-lhes religião. No Beagle voltavam York Minster, Jemmy Button, cujo nome dizia o preço da compra, e Fuegia Basket. Em 5 de março de 1834, em Woollya, Darwin reencontrou Jemmy magro, de cabelo comprido e quase nu. Jemmy disse que tinha comida demais, que não sentia frio, que os parentes eram gente muito boa e que não queria voltar para a Inglaterra; e contou, orgulhoso, que sabia falar um pouco da própria língua.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "A wiphala, uma bandeira quadrada de 7 por 7 quadrados com as sete cores do arco-íris, é muito usada nas marchas indígenas e camponesas da Bolívia, e a Constituição boliviana de 2009 a reconheceu como símbolo nacional, ao lado da bandeira tricolor. De onde ela vem é discutido.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o texto da Constituição, a fala de Rostworowski e as reportagens de 2019 que ela cita não foram abertos.",
+   "de_quem": "o movimento katarista e as autoridades bolivianas de um lado, historiadores como María Rostworowski do outro, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "O movimento katarista dá um sentido a cada cor, e as autoridades bolivianas promovem essa leitura. Há quem aponte, como antecedentes, quadrados coloridos parecidos em tecidos e cerâmicas de Tiwanaku. Na crise de 2019, quem a defendeu a mostrou como símbolo da identidade indígena.",
+     "de_quem": "o movimento katarista, as autoridades bolivianas e os defensores da wiphala, segundo a Wikipedia em inglês",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Historiadores como María Rostworowski dizem que os incas não tinham essa bandeira e que nenhum cronista fala dela; por isso há quem a veja como tradição inventada. Na crise de 2019, os opositores a ligaram a um partido, o MAS.",
+     "de_quem": "María Rostworowski e outros historiadores e os opositores da wiphala, segundo a Wikipedia em inglês",
+     "fonte": "s6"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-andes-menores-c1",
+   "tipo": "pergunta",
+   "frente": "Por que o rapaz da Terra do Fogo que voltou no Beagle se chamava Jemmy Button?",
+   "verso": "Porque FitzRoy o comprou por um botão de madrepérola: o nome dizia o preço."
+  },
+  {
+   "id": "v-andes-menores-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo os vendedores ouvidos em Arequipa e Yunguyo, para onde vai a gordura que o kharisiri ou o pishtaco tira?",
+   "verso": "Para fora, aos Estados Unidos e à Europa, para virar sabão, vela ou óleo de máquina."
+  },
+  {
+   "id": "v-andes-menores-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ba-magalhaes-patagoes"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Losing fat, gaining treatments (Journal of Ethnobiology and Ethnomedicine, 2014), no PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4096414/",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O estudo aberto sobre o kharisiri e o pishtaco nos mercados do sul do Peru, com o que os vendedores contam."
+  },
+  {
+   "site": {
+    "titulo": "Charles Darwin, The Voyage of the Beagle, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/944",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O capítulo 10 traz Jemmy Button, contado por Darwin, com o olhar e os preconceitos dele."
+  },
+  {
+   "site": {
+    "titulo": "Matthew W. Stirling, Historical and ethnographical material on the Jivaro Indians (1938), no Internet Archive",
+    "url": "https://archive.org/details/historicalethnog00stir",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Os relatos coloniais sobre a terra shuar, com o levante de 1599 na versão de Juan de Velasco."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém dos povos shuar, aimará, quíchua, aonikenk ou yagán."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Antonio Pigafetta, Magellan's voyage around the world, volume 1, tradução de James Alexander Robertson (Cleveland, Arthur H. Clark, 1906), páginas 49 a 63 e notas, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/magellansvoyagea01piga",
+   "autor": "Antonio Pigafetta",
+   "ano": 1906,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Cristóbal de Molina, An account of the fables and rites of the Yncas, em Narratives of the rites and laws of the Yncas, tradução de Clements R. Markham (Londres, Hakluyt Society, 1873), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/narrativesofrite00moli",
+   "autor": "Cristóbal de Molina",
+   "ano": 1873,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Amy Blaisdell e Cecilie Vindal Ødegaard, Losing fat, gaining treatments: the use of biomedicine as a cure for folk illnesses in the Andes, Journal of Ethnobiology and Ethnomedicine 10 (2014), no PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4096414/",
+   "autor": "Amy Blaisdell e Cecilie Vindal Ødegaard",
+   "ano": 2014,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Matthew W. Stirling, Historical and ethnographical material on the Jivaro Indians (Washington, Bureau of American Ethnology, boletim 117, 1938), páginas 1 a 18, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/historicalethnog00stir",
+   "autor": "Matthew W. Stirling",
+   "ano": 1938,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "Charles Darwin, The Voyage of the Beagle (Journal of Researches, 2.ª edição, 1845), capítulo 10, Terra do Fogo, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/944",
+   "autor": "Charles Darwin",
+   "ano": 1845,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Wiphala",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Wiphala",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g12ba (G12, faixa I), etapa 4, no molde episódio: o nó passou de tema para periodo (1520 a 2009). Cada uma das cinco partes tem uma afirmação e aponta o ponto vizinho que a desenvolve (vasco-gama-magalhaes, taki-onqoy, povos-terra-fogo, darwin, aimaras). Conferido em 25/12/2026: Pigafetta (1906), Molina (1873), Stirling (1938), Darwin (Gutenberg), Blaisdell e Ødegaard (2014) e a Wikipedia (Wiphala) foram reabertos. Correções: o inglês do relato de Velasco é de Bollaert (1863), que Stirling reproduz, não tradução de Stirling; o ouro \"provavelmente\" atraiu os incas; o governador pediu uma doação. Sem imagem: o Commons respondeu 429. Nas fontes de época, os patagões são gigantes, e Darwin usa para Jemmy palavras de desprezo da época: aqui, gente alta e o que Darwin viu. Na fonte de Stirling, os shuar são jívaros e índios; aqui, shuar, salvo quando se fala do nome. O texto da Constituição boliviana (constituteproject.org, oas.org) não abriu daqui."
+}

@@ -1,0 +1,277 @@
+{
+  "v": 1,
+  "no": "romance-moderno",
+  "lote": "g17ca",
+  "molde": "episodio",
+  "tamanho": "curto",
+  "nomes": [
+    "romance moderno",
+    "the novel",
+    "le roman",
+    "novela",
+    "Madame Bovary",
+    "Memórias póstumas de Brás Cubas",
+    "processo de Madame Bovary"
+  ],
+  "secoes": [
+    {
+      "id": "em-uma-frase",
+      "titulo": "Em uma frase",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b1",
+          "texto": [
+            "Três momentos contam a história do romance: um fidalgo espanhol que enlouquece de tanto ler livros de cavalaria, um romance francês levado a julgamento em Paris e um defunto autor que narra a própria vida no Rio de Janeiro."
+          ],
+          "afirma": [
+            "f1",
+            "f3",
+            "f5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comeco-meio-fim",
+      "titulo": "Começo, meio e fim",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b2",
+          "titulo": "Começo: um fidalgo que lê demais",
+          "texto": [
+            "Em Dom Quixote, um fidalgo lê tanto livro de cavalaria que vende terras para comprar mais. Dormindo pouco e lendo muito, perde o juízo e passa a crer que encantamentos, batalhas e amores dos livros são verdade.",
+            "O livro, diz o prólogo, quer derrubar a autoridade e a influência dos livros de cavalaria."
+          ],
+          "afirma": [
+            "f1"
+          ],
+          "margem": {
+            "fios": [
+              "c-v4-g17ca-quixote-romance"
+            ]
+          }
+        },
+        {
+          "t": "texto",
+          "id": "b3",
+          "titulo": "Meio: à maneira de Cervantes",
+          "texto": [
+            "Na Inglaterra, em 1742, Henry Fielding publicou Joseph Andrews e disse que o escreveu à maneira de Cervantes. No prefácio, chama o romance cômico de poema épico cômico em prosa."
+          ],
+          "afirma": [
+            "f2"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b4",
+          "titulo": "Meio: um romance no tribunal",
+          "texto": [
+            "Em 1856, Madame Bovary, de Gustave Flaubert, saiu em partes numa revista de Paris. Em 1857, o autor foi a julgamento por ofensa à moral pública e religiosa. O tribunal achou o realismo do livro vulgar e chocante, mas o absolveu."
+          ],
+          "afirma": [
+            "f3"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b5",
+          "titulo": "Fim: um defunto autor no Rio",
+          "texto": [
+            "Em 1881, no Rio de Janeiro, Machado de Assis abriu as Memórias póstumas de Brás Cubas com um narrador que não é um autor defunto, mas um defunto autor. Ele diz que adotou a forma livre de Sterne e de outros, com a pena da galhofa e a tinta da melancolia, e avisa que a gente frívola não vai achar ali o seu romance usual."
+          ],
+          "afirma": [
+            "f5"
+          ],
+          "margem": {
+            "fios": [
+              "c-v4-g17ca-romance-machado"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "quem-conta",
+      "titulo": "Quem conta (cada lado)",
+      "blocos": [
+        {
+          "t": "texto",
+          "id": "b6",
+          "titulo": "A acusação",
+          "texto": [
+            "Em 1857, o promotor Ernest Pinard leu Madame Bovary como um quadro. Perguntou qual era a cor do pintor e respondeu: a cor geral do autor é a cor lasciva, antes, durante e depois das quedas da heroína."
+          ],
+          "afirma": [
+            "f4"
+          ]
+        },
+        {
+          "t": "texto",
+          "id": "b7",
+          "titulo": "A defesa e a sentença",
+          "texto": [
+            "O advogado Senard respondeu que Flaubert tinha feito um livro honesto, de ideia moral e religiosa do começo ao fim: incitar à virtude pelo horror do vício. A sentença ficou no meio. Criticou o realismo vulgar e chocante, mas disse que o livro não foi escrito só para agradar às paixões, e absolveu os acusados."
+          ],
+          "afirma": [
+            "f4",
+            "f3"
+          ]
+        },
+        {
+          "t": "fios",
+          "conexoes": [
+            "c-v4-g17ca-quixote-romance",
+            "c-v4-g17ca-romance-machado",
+            "c-v4-g09eg-genji-romance"
+          ]
+        }
+      ]
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "f1",
+      "tipo": "fato",
+      "texto": "No primeiro capítulo de Dom Quixote, o fidalgo se entrega a ler livros de cavalaria com tanto gosto que esquece a caça e a fazenda, e vende terras para comprar mais livros. Dormindo pouco e lendo muito, o cérebro lhe seca e ele perde o juízo. A imaginação se enche de encantamentos, brigas, batalhas, desafios e amores, e ele acredita que tudo é verdade: para ele, não havia história no mundo mais real. No prólogo, o amigo do autor diz que o livro não quer mais do que derrubar a autoridade e a influência dos livros de cavalaria.",
+      "fonte": "s1",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-25"
+    },
+    {
+      "id": "f2",
+      "tipo": "fato",
+      "texto": "Joseph Andrews, de Henry Fielding, saiu em fevereiro de 1742. Segundo George Saintsbury, o próprio Fielding disse que o livro foi escrito à maneira de Cervantes e queria ser uma espécie de epopeia cômica; no prefácio, Fielding chama o romance cômico de poema épico cômico em prosa.",
+      "fonte": "s4",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-25"
+    },
+    {
+      "id": "f3",
+      "tipo": "fato",
+      "texto": "Madame Bovary saiu primeiro em seis partes na Revue de Paris, de 1º de outubro a 15 de dezembro de 1856; os trechos acusados estavam nos números de 1º e 15 de dezembro. O diretor da revista, Laurent-Pichat, Flaubert e o impressor Pillet foram processados por ofensa à moral pública e religiosa e aos bons costumes, no tribunal correcional de Paris, nas audiências de 31 de janeiro e 7 de fevereiro de 1857. A sentença diz que o livro pinta os personagens com um realismo vulgar e muitas vezes chocante, mas que não foi escrito só para agradar às paixões sensuais; como o crime não ficou bem provado, os três foram absolvidos.",
+      "fonte": "s2",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-25"
+    },
+    {
+      "id": "f4",
+      "tipo": "disputa",
+      "texto": "No processo de Madame Bovary, a acusação e a defesa leram o mesmo romance de jeitos opostos.",
+      "fonte": "s2",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "o promotor Ernest Pinard e o advogado Senard, nas audiências de 1857",
+      "lados": [
+        {
+          "texto": "A acusação: a cor geral do autor é a cor lasciva, antes, durante e depois das quedas da heroína.",
+          "de_quem": "o substituto do procurador imperial, Pinard, no requisitório",
+          "fonte": "s2"
+        },
+        {
+          "texto": "A defesa: Flaubert fez um livro honesto, cuja ideia, do começo ao fim, é moral e religiosa, e se resume em incitar à virtude pelo horror do vício.",
+          "de_quem": "o advogado Senard, na defesa",
+          "fonte": "s2"
+        }
+      ],
+      "conferido_em": "2026-12-25"
+    },
+    {
+      "id": "f5",
+      "tipo": "fato",
+      "texto": "No prólogo Ao leitor das Memórias póstumas de Brás Cubas, de 1881, o narrador diz que adotou a forma livre de um Sterne, de um Lamb ou de um de Maistre, que escreveu com a pena da galhofa e a tinta da melancolia, e que a gente grave vai achar no livro aparências de puro romance, enquanto a gente frívola não vai achar o seu romance usual. No primeiro capítulo, explica que não é propriamente um autor defunto, mas um defunto autor, para quem a campa foi outro berço.",
+      "fonte": "s3",
+      "certeza": "alta",
+      "ressalva": "",
+      "de_quem": "",
+      "conferido_em": "2026-12-25"
+    }
+  ],
+  "cartoes": [
+    {
+      "id": "v-romance-moderno-c1",
+      "tipo": "pergunta",
+      "frente": "Por que Dom Quixote perde o juízo, no primeiro capítulo?",
+      "verso": "De tanto ler livros de cavalaria, dormindo pouco: o cérebro lhe seca, e ele passa a crer que tudo o que leu é verdade."
+    },
+    {
+      "id": "v-romance-moderno-c2",
+      "tipo": "pergunta",
+      "frente": "Que cor o promotor Pinard viu em Madame Bovary, no processo de 1857, e como terminou o julgamento?",
+      "verso": "A cor lasciva. Flaubert foi absolvido, mas a sentença criticou o realismo vulgar e chocante do livro."
+    },
+    {
+      "id": "v-romance-moderno-c3",
+      "tipo": "conexao",
+      "conexao": "c-v4-g17ca-romance-machado"
+    }
+  ],
+  "vozes": [],
+  "ver_e_ler": [
+    {
+      "site": {
+        "titulo": "Machado de Assis, Memórias póstumas de Brás Cubas, na edição de 1881, no Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/54829",
+        "visto_em": "2026-12-25"
+      },
+      "por_que": "O romance inteiro, com o prólogo Ao leitor e o defunto autor."
+    },
+    {
+      "site": {
+        "titulo": "Gustave Flaubert, Madame Bovary, com o processo de 1857, em francês, no Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/48359",
+        "visto_em": "2026-12-25"
+      },
+      "por_que": "O romance e, no fim do volume, o requisitório, a defesa e a sentença."
+    }
+  ],
+  "perguntas": [
+    "quem-sou-eu",
+    "o-que-e-real"
+  ],
+  "revisao_externa": null,
+  "fontes": [
+    {
+      "id": "s1",
+      "titulo": "Miguel de Cervantes, Don Quixote, tradução de John Ormsby, prólogo e parte 1, capítulo 1, no Project Gutenberg (livro 996)",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/996",
+      "autor": "Miguel de Cervantes",
+      "visto_em": "2026-12-25"
+    },
+    {
+      "id": "s2",
+      "titulo": "Gustave Flaubert, Oeuvres complètes, tomo 1: Madame Bovary, com Réquisitoire, plaidoirie et jugement (audiências de 31 de janeiro e 7 de fevereiro de 1857), no Project Gutenberg (livro 48359)",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/48359",
+      "autor": "Gustave Flaubert",
+      "visto_em": "2026-12-25"
+    },
+    {
+      "id": "s3",
+      "titulo": "Machado de Assis, Memorias posthumas de Braz Cubas (Rio de Janeiro, 1881), prólogo Ao leitor e capítulo 1, no Project Gutenberg (livro 54829)",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/54829",
+      "autor": "Machado de Assis",
+      "ano": 1881,
+      "visto_em": "2026-12-25"
+    },
+    {
+      "id": "s4",
+      "titulo": "Henry Fielding, Joseph Andrews, volume 1, com a introdução de George Saintsbury, no Project Gutenberg (livro 9611)",
+      "tipo": "primaria",
+      "url": "https://www.gutenberg.org/ebooks/9611",
+      "autor": "Henry Fielding",
+      "visto_em": "2026-12-25"
+    }
+  ],
+  "sobre": "Verbete curto do lote g17ca (etapa 4): o nó era esqueleto, com o pino no meio da França; o pino foi para Paris. É a porta para dom-quixote (lote g02eb), conto-de-genji (a leitura c-v4-g09eg-genji-romance), tolstoi e machado. Robinson Crusoe ficou de fora: a edição do Gutenberg aberta aqui não traz o prefácio de 1719."
+}

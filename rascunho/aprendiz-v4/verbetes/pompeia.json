@@ -1,0 +1,292 @@
+{
+ "v": 1,
+ "no": "pompeia",
+ "lote": "g01ba",
+ "molde": "povo",
+ "tamanho": "curto",
+ "nomes": [
+  "Pompeii",
+  "Pompei",
+  "Villa dei Misteri",
+  "Villa of the Mysteries",
+  "Vila Item",
+  "Vesúvio",
+  "Vesuvius"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Pompeia era uma cidade romana da Campânia, soterrada pela erupção do Vesúvio em 79 d.C. Ali fica a Vila dos Mistérios, com uma sala pintada inteira com cenas que muitos leem como uma iniciação nos mistérios de Baco."
+     ],
+     "afirma": [
+      "f6",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-vive",
+   "titulo": "Como vive e crê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Uma cidade que já tremia",
+     "texto": [
+      "Pompeia já sabia o que era a terra tremer. No tempo de Nero, Sêneca escreveu a um amigo que a cidade, famosa na Campânia, tinha sido atingida em cheio por um terremoto num 5 de fevereiro. O abalo atingiu a Campânia inteira, e houve quem fosse embora jurando nunca mais pôr os pés ali."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-pompeia-vila"
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A sala dos afrescos",
+     "texto": [
+      "Numa das salas da vila, os afrescos, de cerca de 70 a 60 a.C., ocupam as paredes inteiras. As cenas, uma depois da outra: um menino lê um rolo, uma moça leva uma bandeja de bolos, um velho Sileno toca a lira. Baco aparece deitado no colo de uma deusa, talvez Ariadne ou Sêmele. Uma mulher ajoelhada parece receber chicotadas de uma figura com asas. No fim, uma moça é vestida, e um pequeno Cupido segura o espelho."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O dia do fogo",
+     "texto": [
+      "Plínio, o Jovem, viu a erupção de longe, de Miseno. O tio dele, Plínio, o Velho, comandava a frota ali. Viu subir do Vesúvio uma nuvem em forma de pinheiro, saiu de barco para ajudar quem estava ao pé do monte e morreu na praia, sufocado. O sobrinho conta a escuridão de um quarto fechado, os gritos, e muitos que achavam que já não havia deuses e que a última noite do mundo tinha chegado."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje, na voz deles",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O que se vê",
+     "texto": [
+      "A voz que chega de Pompeia é a das paredes e a das cinzas. A vila foi achada em 1909 e escavada em 1909 e 1910. Entre 2013 e 2015, os afrescos foram limpos com laser, que tirou a cera e o petróleo passados neles no começo do século 20.",
+      "Em Pompeia e Herculano já se acharam restos de mais de 1.500 pessoas. Quantos morreram de fato, não se sabe: as duas cidades, juntas, tinham mais de 20 mil moradores."
+     ],
+     "afirma": [
+      "f3",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Iniciação, casamento ou retrato?",
+     "texto": [
+      "O que as cenas da vila querem dizer? A leitura mais comum é a de uma moça preparada para o casamento por meio dos mistérios de Baco. Outros estudiosos veem nas figuras os retratos de uma família, com a dona da casa, a filha noiva e o dono no papel de Baco. Há quem diga que a sala não era um lugar de culto, e há quem lembre que ela pode ter servido para muita coisa."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Agosto ou outubro?",
+     "texto": [
+      "Até a data da erupção se discute. A maioria das cópias medievais da carta de Plínio diz 24 de agosto. Mas frutas de outono, roupas pesadas e uma inscrição a carvão achada em 2018, com a data de 17 de outubro, fazem outros estudiosos pensar no outono. A inscrição, porém, não tem ano, e escrita a carvão pode durar mais de um ano no lugar."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Plínio, o Jovem, conta que o tio, Plínio, o Velho, estava em Miseno com a frota quando apareceu uma nuvem enorme, parecida com um pinheiro, que depois se viu que vinha do Vesúvio. O tio saiu de barco para socorrer quem morava ao pé do monte e morreu na praia, sufocado, segundo o sobrinho. Em Miseno, o sobrinho e a mãe viram uma escuridão como a de um quarto fechado, ouviram gritos, e muitos achavam que não havia mais deuses e que a noite final do mundo tinha chegado.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Sêneca escreve que Pompeia, cidade famosa da Campânia, foi atingida em cheio por um terremoto que sacudiu toda a região, num 5 de fevereiro, no consulado de Régulo e Virgínio. E pede que não se dê ouvidos a quem deixou a Campânia depois do desastre, jurando nunca mais pôr os pés ali.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "A Vila dos Mistérios foi construída no século 2 a.C., ou, para estudos recentes, no começo do século 1 a.C. Os afrescos da sala 5 são de cerca de 70 a 60 a.C. A vila foi achada em 1909 e escavada em 1909 e 1910. As cenas mostram, entre outras, um menino que lê um rolo, uma moça com uma bandeja de bolos, um Sileno com a lira, Baco no colo de uma deusa, talvez Ariadne ou Sêmele, uma mulher ajoelhada sob o chicote de uma figura alada e uma moça sendo vestida enquanto um Cupido segura o espelho. Os afrescos foram restaurados entre 2013 e 2015, com laser para tirar a cera e o petróleo passados neles no começo do século 20.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos que ela cita, as publicações da escavação e do parque arqueológico não foram abertos. O site do parque arqueológico de Pompeia recusou a conexão.",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "disputa",
+   "texto": "O sentido dos afrescos é discutido.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que resume estudos de Gazda, Swetnam-Burland e Longfellow, que não foram abertos.",
+   "de_quem": "estudiosos da pintura de Pompeia, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "A leitura mais comum: as cenas mostram a iniciação de uma mulher no casamento por meio dos mistérios de Baco.",
+     "de_quem": "a leitura mais comum, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "As figuras são retratos: a matrona do fim seria a dona da casa, a noiva a filha dela e Baco o dono da casa.",
+     "de_quem": "Elaine Gazda, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "O Baco desta sala é diferente do Baco dos lugares de culto de Pompeia, e a sala não era um espaço religioso; ela pode ter tido vários usos na vida da família.",
+     "de_quem": "Molly Swetnam-Burland e Brenda Longfellow, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "A data da erupção de 79 d.C. é discutida.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as cartas de Plínio na tradução de Melmoth dizem 24 de agosto, mas os manuscritos, os estudos e a inscrição de 2018 não foram abertos.",
+   "de_quem": "historiadores e arqueólogos, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "A grande maioria das cópias medievais da carta de Plínio dá 24 de agosto, e uma análise de 2022 diz que só essa data se apoia no que Plínio escreveu. A inscrição de 2018 não tem ano, e um estudo do parque arqueológico mostrou que escrita a carvão pode durar mais de um ano no lugar.",
+     "de_quem": "quem defende 24 de agosto, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Frutas de outono, vítimas com roupas pesadas, a direção dos ventos e uma inscrição a carvão achada em 2018, com a data de 17 de outubro, apontam para o outono. Um estudo de 2022 pôs a erupção entre 24 de outubro e 1º de novembro, e essa conclusão também foi contestada.",
+     "de_quem": "quem defende o outono, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "A erupção do Vesúvio em 79 d.C. soterrou Pompeia e Herculano. Já se acharam restos de mais de 1.500 pessoas nas duas cidades; o total de mortos não se sabe, e as duas, juntas, tinham mais de 20 mil moradores.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os relatórios das escavações não foram abertos.",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-pompeia-c1",
+   "tipo": "pergunta",
+   "frente": "Com que árvore Plínio, o Jovem, compara a nuvem que saiu do Vesúvio?",
+   "verso": "Com um pinheiro: um tronco alto que se abre em galhos no alto."
+  },
+  {
+   "id": "v-pompeia-c2",
+   "tipo": "pergunta",
+   "frente": "Que deus aparece deitado no colo de uma deusa nos afrescos da Vila dos Mistérios?",
+   "verso": "Baco, o Dioniso dos romanos."
+  },
+  {
+   "id": "v-pompeia-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ba-isis-pompeia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Plínio, o Jovem, cartas, tradução de William Melmoth, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2811",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "As duas cartas a Tácito sobre a erupção: a morte do tio e a fuga de Miseno."
+  },
+  {
+   "site": {
+    "titulo": "Sêneca, Questões naturais, livro 6, tradução de John Clarke (1910), no Internet Archive",
+    "url": "https://archive.org/details/physicalsciencei00seneuoft",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O terremoto que atingiu Pompeia antes da erupção, e o que Sêneca pensava dos tremores de terra."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma arqueóloga ou um arqueólogo que trabalhe em Pompeia."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Plínio, o Jovem, cartas 6.16 e 6.20 (65 e 66 nesta edição), tradução inglesa de William Melmoth, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2811",
+   "autor": "Plínio, o Jovem",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Sêneca, Physical Science in the Time of Nero (Questões naturais), livro 6, capítulo 1, tradução inglesa de John Clarke (1910), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/stream/physicalsciencei00seneuoft/physicalsciencei00seneuoft_djvu.txt",
+   "autor": "Sêneca",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Villa of the Mysteries",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Villa_of_the_Mysteries",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Eruption of Mount Vesuvius in 79 AD",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g01ba (etapa 4), conferido por um segundo agente em 25/12/2026, que reabriu Plínio, Sêneca e os dois verbetes da Wikipedia. O nó é um lugar e usa o molde povo, como Delfos. O site do parque arqueológico de Pompeia e o da UNESCO recusaram a conexão; por isso a vila, os afrescos e a data da erupção ficam com a Wikipedia em inglês e certeza média. Não entra foto de corpo nem de molde de vítima."
+}

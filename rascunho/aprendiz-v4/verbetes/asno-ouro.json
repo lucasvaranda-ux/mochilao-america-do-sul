@@ -1,0 +1,335 @@
+{
+ "v": 1,
+ "no": "asno-ouro",
+ "lote": "g01ba",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "The Golden Ass",
+  "Asinus aureus",
+  "Metamorfoses de Apuleio",
+  "Lúcio",
+  "Cupido e Psiquê",
+  "Eros e Psiquê",
+  "Apuleio",
+  "Apuleius"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "No romance de Apuleio, Lúcio quer tanto conhecer a magia que vira asno por engano. Como asno, passa de dono em dono, ouve a história de Cupido e Psiquê e só volta a ser homem quando Ísis o salva, numa procissão em honra dela."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A curiosidade de Lúcio",
+     "texto": [
+      "Lúcio, um rapaz curioso, viaja pela Tessália e se hospeda na casa de Milão, em Hípata. A dona da casa, Pânfila, que o livro chama de feiticeira, passa um unguento no corpo e vira coruja. Lúcio pede o mesmo unguento à criada Fótis. Ela pega a caixa errada: em vez de penas, nascem nele pelos, cascos e orelhas compridas. O remédio, diz Fótis, é comer rosas. Mas naquela mesma noite ladrões invadem a casa e levam o asno embora."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A velha da caverna",
+     "texto": [
+      "Na caverna dos ladrões há uma moça raptada no dia do casamento, que acorda chorando de um sonho ruim. Para consolá-la, a velha que cuida da caverna conta uma história. O asno ouve tudo, a poucos passos dali, e lamenta não ter pena e tinta para escrever um conto tão bom."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Psiquê e a lâmpada",
+     "texto": [
+      "Era uma vez uma princesa, Psiquê, tão bela que o povo a adorava como se fosse Vênus, e a deusa se enfureceu. Um oráculo de Apolo mandou deixá-la no alto de um rochedo. Ela é levada a um palácio, onde um marido invisível a visita de noite e proíbe que ela veja o rosto dele. As irmãs, com inveja, a convencem a olhar. Psiquê acende uma lâmpada e vê Cupido. Uma gota de óleo quente cai no ombro do deus, e ele foge."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A caixa de Prosérpina",
+     "texto": [
+      "Vênus dá a Psiquê tarefas impossíveis. A última é descer ao mundo dos mortos e pedir a Prosérpina, numa caixa, um pouco da beleza dela. Na volta, Psiquê abre a caixa por curiosidade e cai num sono de morte. Cupido, já curado, a acorda com a ponta de uma flecha. Júpiter dá a ela a bebida da imortalidade, os deuses fazem a festa de casamento, e nasce a filha dos dois, que se chama Prazer."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "As rosas de Ísis",
+     "texto": [
+      "O asno passa por muitos donos: ladrões, sacerdotes da deusa síria, um padeiro, um hortelão, um soldado. Um dia ele foge e chega a Cêncreas, um grande porto entre o mar Egeu e o golfo Sarônico. Dorme na praia, acorda à meia-noite e reza à rainha do céu. Ísis aparece e diz que o mundo inteiro a adora com muitos nomes. Manda que ele coma a coroa de rosas que o sacerdote leva na procissão dela. Lúcio come e volta a ser homem. Depois se faz iniciado nos mistérios de Ísis e, em Roma, também nos de Osíris."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Lúcio",
+        "outros_nomes": [
+         "Lucius"
+        ],
+        "linha": "O narrador. Quer ver magia de perto e paga por isso com o corpo de um asno.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Fótis",
+        "linha": "Criada de Pânfila e namorada de Lúcio. Troca a caixa do unguento.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Pânfila",
+        "linha": "A dona da casa em Hípata, que vira coruja com um unguento.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Velha da caverna",
+        "linha": "Cuida da casa dos ladrões e conta à moça raptada a história de Psiquê.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Psiquê",
+        "outros_nomes": [
+         "Psyche"
+        ],
+        "linha": "Princesa bela demais, casada com um marido que ela não pode ver.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Cupido",
+        "outros_nomes": [
+         "Eros",
+         "Amor"
+        ],
+        "linha": "Filho de Vênus e marido invisível de Psiquê.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Vênus",
+        "outros_nomes": [
+         "Afrodite"
+        ],
+        "linha": "A deusa que não aceita ser trocada por uma mortal.",
+        "no": "afrodite",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Ísis",
+        "linha": "A rainha do céu, de muitos nomes, que devolve a Lúcio a forma de homem.",
+        "no": "isis",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Oito nomes, um por linha: Lúcio, o narrador que vira asno; Fótis, a criada que troca a caixa; Pânfila, que vira coruja; Velha da caverna, a que conta a história; Psiquê, a princesa; Cupido, o marido invisível; Vênus, a deusa enciumada; e Ísis, que salva Lúcio."
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Lúcio ou Apuleio?",
+     "texto": [
+      "Lúcio é o próprio Apuleio? Agostinho, na Cidade de Deus, lembra que Apuleio, nos livros chamados O Asno de Ouro, contou, ou inventou, que tomou um veneno e virou asno, mas com a mente de homem. E, no fim do romance, Lúcio aparece como um homem de Madauros, a cidade de Apuleio. Asno de Ouro é o nome que Agostinho usa; o título que o livro traz é Metamorfoses."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Quando foi escrito",
+     "texto": [
+      "A data também é discutida. Uns estudiosos veem nele uma obra de juventude, anterior à defesa que Apuleio fez num tribunal em 158 ou 159; outros, o ponto mais alto da carreira, já nos anos 170 ou 180. É o único romance romano em latim que chegou inteiro até nós."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "No romance, Lúcio, curioso por magia, se hospeda em Hípata, na Tessália, na casa de Milão. Vê pela fresta de uma porta a mulher do dono, Pânfila, passar um unguento no corpo e virar coruja. Pede o unguento à criada Fótis, que pega a caixa errada, e ele vira asno. Fótis diz que o remédio é comer uma rosa. Na mesma noite, ladrões levam o asno.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Na caverna dos ladrões, uma moça raptada no dia do casamento acorda de um sonho ruim, e a velha da casa conta a ela, para consolá-la, a história de Cupido e Psiquê. Lúcio, como asno, escuta perto dali e lamenta não ter pena e tinta para escrever um conto tão bom.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "No conto da velha, o povo adora a princesa Psiquê como se fosse Vênus, e a deusa se irrita. Um oráculo de Apolo manda deixá-la num rochedo. Um marido invisível a visita de noite. As irmãs a convencem a pegar uma lâmpada e uma navalha; uma gota de óleo cai no ombro de Cupido, e ele foge. Vênus a manda pedir a Prosérpina uma caixa com um pouco de beleza; Psiquê abre a caixa e cai num sono de morte. Cupido a acorda com a ponta de uma flecha. Júpiter dá a ela a bebida da imortalidade, há o casamento dos deuses, e nasce uma filha chamada Prazer.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O asno passa por ladrões, pelos sacerdotes da deusa síria, por um padeiro, um hortelão e um soldado, entre outros. No livro 11, ele foge para Cêncreas, um porto entre o mar Egeu e o golfo Sarônico, dorme na praia e reza à rainha do céu. Ísis aparece a Lúcio, diz que o mundo a adora com muitos nomes, como Minerva, Vênus, Diana, Prosérpina, Ceres, Juno, Belona e Hécate, e que os egípcios a chamam de rainha Ísis. Manda que ele coma a coroa de rosas levada pelo sacerdote na procissão dela. Lúcio volta a ser homem, é iniciado nos mistérios de Ísis e, em Roma, nos de Osíris.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Na Cidade de Deus, livro 18, capítulo 18, Agostinho escreve que Apuleio, nos livros que intitulou O Asno de Ouro, contou, ou inventou, que tomando um veneno virou asno, mantendo a mente humana. Para Agostinho, essas histórias são falsas ou obra dos demônios, que só mudam a aparência das coisas.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "O título original do livro é Metamorfoses; Asno de Ouro é o nome que Agostinho usa. No fim do romance, Lúcio aparece como natural de Madauros, a cidade de Apuleio. A data é discutida, e o livro é o único romance romano em latim que sobreviveu inteiro.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os estudos que ela resume não foram abertos. A tradução de Adlington, de 1566, não traz o nome de Madauros no livro 11, só no prefácio sobre a vida de Apuleio.",
+   "de_quem": "estudiosos de Apuleio, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "É uma obra de juventude, escrita antes da Apologia, a defesa de Apuleio num tribunal, de 158 ou 159.",
+     "de_quem": "parte dos estudiosos, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "É o ponto mais alto da carreira dele e pode ser dos anos 170 ou 180.",
+     "de_quem": "outra parte dos estudiosos, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-asno-ouro-c1",
+   "tipo": "pergunta",
+   "frente": "Por que Lúcio vira asno, e não pássaro?",
+   "verso": "A criada Fótis pega a caixa errada de unguento."
+  },
+  {
+   "id": "v-asno-ouro-c2",
+   "tipo": "pergunta",
+   "frente": "O que faz Lúcio voltar a ser homem?",
+   "verso": "Comer a coroa de rosas que o sacerdote leva na procissão de Ísis, como a deusa mandou."
+  },
+  {
+   "id": "v-asno-ouro-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ba-asno-ouro-agostinho"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Apuleio, The Golden Asse, tradução de William Adlington, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/1666",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O romance inteiro, na tradução inglesa de 1566, com a história de Cupido e Psiquê nos livros 4 a 6."
+  },
+  {
+   "site": {
+    "titulo": "Agostinho, A Cidade de Deus, volume 2, tradução de Marcus Dods, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/45305",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O livro 18, capítulo 18, onde Agostinho discute o asno de Apuleio."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Apuleio, The Golden Asse, tradução inglesa de William Adlington (1566), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/1666",
+   "autor": "Apuleio",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Agostinho, The City of God, volume 2, livro 18, capítulo 18, tradução inglesa de Marcus Dods, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/45305",
+   "autor": "Agostinho",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete The Golden Ass",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/The_Golden_Ass",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g01ba (etapa 4), conferido por um segundo agente em 25/12/2026, que reabriu Adlington, Agostinho e a Wikipedia. Como o nó é do tipo obra, o enredo vai como fato, com o livro como fonte primária. A tradução de Adlington é de 1566 e às vezes resume o latim; nos títulos dos capítulos, ela chama o narrador de Apuleio, e no livro 10 chama Cêncreas de a cidade mais famosa dos cartagineses, o que não bate com o porto no golfo Sarônico que ela mesma descreve (por isso o texto não diz de quem é o porto; o latim não foi aberto). A estatueta de Eros e Psiquê do Met (06.1062) ficou de fora porque o Commons respondeu 429 no dia."
+}

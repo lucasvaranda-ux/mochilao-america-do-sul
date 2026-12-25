@@ -1,0 +1,293 @@
+{
+ "v": 1,
+ "no": "democrito",
+ "lote": "g01ca",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Democritus",
+  "Demócrito de Abdera",
+  "Δημόκριτος",
+  "Démocrite",
+  "O filósofo que ri"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Demócrito, de Abdera, pensou com o mestre Leucipo que tudo é feito de átomos, pedaços que não se cortam, e de vazio. O doce, o amargo e a cor, dizia ele, são convenção; na realidade, só há átomos e vazio."
+     ],
+     "afirma": [
+      "f1",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "c. 460 a.C.: nasce em Abdera, cidade grega no norte da Grécia de hoje. Outra conta antiga põe o nascimento em 470 ou 469 a.C.",
+      "Moço: é quarenta anos mais novo que Anaxágoras e convive com Leucipo, seu companheiro ou mestre, de quem pouco se sabe.",
+      "Viagens: dizem que foi ao Egito aprender geometria com os sacerdotes, à Pérsia e ao mar Vermelho. Alguns falam até dos sábios nus da Índia e da Etiópia.",
+      "Em Atenas: teria passado pela cidade sem querer fama, e dito: vim a Atenas e ninguém me conheceu.",
+      "No fim: morre muito velho. Hiparco diz que chegou ao 109º ano de vida. Hermipo conta que ele segurou a morte com o cheiro de pães quentes, para a irmã não perder a festa das Tesmofórias."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "texto": [
+      "Quase tudo isso vem de autores muito posteriores, juntados por Diógenes Laércio. Das obras de Demócrito só restam relatos de segunda mão, e as histórias da vida dele não têm autenticidade garantida."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Átomos e vazio",
+     "texto": [
+      "Parmênides dizia que nada vem do que não é. Leucipo e Demócrito responderam sem negar a regra. O que existe são pedaços tão sólidos que não se cortam, os átomos, infinitos em número e de muitas formas e tamanhos, e o vazio entre eles.",
+      "Os átomos não nascem nem morrem. Só mudam de lugar, e é isso que faz o mundo mudar. O vazio é o que não é, e para eles o que não é existe tanto quanto o que é."
+     ],
+     "afirma": [
+      "f4",
+      "f3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01ca-parmenides-democrito"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Como as letras",
+     "texto": [
+      "Aristóteles explica a ideia com o alfabeto. As coisas diferem pela forma, pela ordem e pela posição dos átomos. A difere de N pela forma. AN difere de NA pela ordem. Z difere de N pela posição: é o N deitado."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Doce por convenção",
+     "texto": [
+      "Uma frase do próprio Demócrito chegou até nós: por convenção o doce, por convenção o amargo, por convenção o quente, o frio, a cor; na realidade, átomos e vazio.",
+      "O doce e a cor não estão nos átomos. Neles só há forma e tamanho, e talvez peso."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Viver tranquilo",
+     "texto": [
+      "Demócrito também pensou a vida boa. O fim de tudo o que se faz, para ele, é a tranquilidade: a alma calma e forte, que nenhum medo perturba. Não é o mesmo que o prazer, avisa Diógenes Laércio, contra quem lia assim."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-democrito-que-ri"
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "De Epicuro a Marx",
+     "texto": [
+      "O atomismo não acabou com ele. Por volta de 306 a.C., Epicuro abriu em Atenas uma escola atomista e mudou partes da teoria. Muito depois, o jovem Karl Marx escreveu a sua tese de doutorado sobre Demócrito.",
+      "E como várias frases dele elogiam o bom ânimo, Demócrito às vezes aparece como o filósofo que ri."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g01ca-democrito-epicuro",
+      "c-v4-g01ca-democrito-escolas-india"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Segundo relatos antigos, Demócrito nasceu por volta de 460 a.C. e era cidadão de Abdera, embora alguns relatos falem de Mileto. Teve Leucipo, de quem pouco se sabe, como companheiro ou mestre, e teria conhecido Anaxágoras, quarenta anos mais velho. Várias histórias tratam da vida dele, mas a autenticidade delas é incerta. As obras só chegaram em relatos de segunda mão, às vezes pouco confiáveis ou contraditórios, e boa parte das melhores notícias vem de Aristóteles, que o via como um rival importante.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Diógenes Laércio junta histórias sobre Demócrito. Segundo Demétrio e Antístenes, ele foi ao Egito aprender geometria com os sacerdotes, à Pérsia visitar os caldeus e ao mar Vermelho; alguns dizem que esteve com os gimnosofistas na Índia e foi à Etiópia. Demétrio conta que ele foi a Atenas sem querer ser reconhecido, porque desprezava a fama, e que dizia: vim a Atenas e ninguém me conheceu. Ele mesmo escreveu que era moço quando Anaxágoras era velho, quarenta anos mais novo. Pela conta de Apolodoro, nasceu na 80ª Olimpíada, de 460 a 457 a.C.; pela de Trasilo, no terceiro ano da 77ª, em 470 ou 469 a.C. Hermipo conta que, muito velho, ele adiou a morte com o cheiro de pães quentes até passarem os três dias das Tesmofórias, para a irmã poder honrar a deusa; segundo Hiparco, chegou ao seu 109º ano de vida.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Aristóteles escreve que Leucipo e o seu discípulo Demócrito põem como elementos o cheio e o vazio, e chamam um de o que é e o outro de o que não é; por isso dizem que o que não é não é menos real do que o que é. As diferenças entre as coisas vêm de três: forma, ordem e posição. Assim, A difere de N pela forma, AN de NA pela ordem, e Z de N pela posição.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Fontes antigas descrevem o atomismo como uma das respostas dos primeiros filósofos gregos ao desafio de Parmênides, e é assim que a maioria dos estudiosos o entende hoje: um jeito de explicar a mudança sem que nada venha do nada. Para os atomistas, há átomos, do grego atomos, que não se pode dividir, e vazio. Os átomos são infinitos em número, de muitos tamanhos e formas, inteiramente sólidos; não nascem, não se destroem e só mudam de lugar, e toda mudança do mundo é um rearranjo deles. Demócrito nega que as qualidades que se sentem, fora a forma e o tamanho, e talvez o peso, estejam nos próprios átomos. Uma frase dele diz: por convenção o doce, por convenção o amargo, por convenção o quente, o frio, a cor; na realidade, átomos e vazio.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Segundo Diógenes Laércio, para Demócrito o fim da ação é a tranquilidade, que não é o mesmo que o prazer, como alguns entenderam por engano: é um estado em que a alma segue calma e forte, sem se perturbar por medo nem por nenhuma outra emoção. Ele chama isso de bem-estar e de muitos outros nomes.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "O atomismo de Demócrito voltou no começo do período helenístico: Epicuro, que conheceu a doutrina por Nausífanes, seguidor de Demócrito, fundou uma escola atomista em Atenas por volta de 306 a.C. e fez mudanças importantes na teoria. Muito depois, o jovem Karl Marx escreveu a sua tese de doutorado sobre Demócrito. E, como várias máximas dele elogiam o bom ânimo, Demócrito às vezes é retratado como o filósofo que ri.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-democrito-c1",
+   "tipo": "pergunta",
+   "frente": "Como Aristóteles explica, com letras, as três diferenças entre os átomos de Demócrito?",
+   "verso": "Pela forma, como A e N; pela ordem, como AN e NA; e pela posição, como Z e N."
+  },
+  {
+   "id": "v-democrito-c2",
+   "tipo": "pergunta",
+   "frente": "Para Demócrito, o que existe por convenção e o que existe na realidade?",
+   "verso": "Por convenção, o doce, o amargo, o quente, o frio e a cor. Na realidade, átomos e vazio."
+  },
+  {
+   "id": "v-democrito-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ca-democrito-escolas-india"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Sylvia Berryman, Democritus, na Stanford Encyclopedia of Philosophy (em inglês)",
+    "url": "https://plato.stanford.edu/entries/democritus/",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Os átomos, a percepção, a alma, a ética e o que é incerto em cada parte."
+  },
+  {
+   "site": {
+    "titulo": "Diógenes Laércio, vida de Demócrito (Vidas dos filósofos 9.34 a 9.49), em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=9:chapter=7",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "As viagens, os pães quentes e a lista inteira dos livros que ele teria escrito, quase todos perdidos."
+  },
+  {
+   "site": {
+    "titulo": "Aristóteles, Metafísica 1.985b, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Aristot.+Met.+1.985b",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O trecho das letras A, N e Z, em que Aristóteles resume os atomistas."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-real",
+  "como-viver-bem"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Sylvia Berryman, verbete Democritus, Stanford Encyclopedia of Philosophy, seções 1 e 2",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/democritus/",
+   "autor": "Sylvia Berryman",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Diógenes Laércio, Vidas dos filósofos 9.34 a 9.45, tradução de R. D. Hicks (1925), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=9:chapter=7",
+   "autor": "Diógenes Laércio",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Aristóteles, Metafísica 1.985b, tradução de Hugh Tredennick (1933), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Aristot.+Met.+1.985b",
+   "autor": "Aristóteles",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Sylvia Berryman, verbete Ancient Atomism, Stanford Encyclopedia of Philosophy, seções 2.1, 2.5 e 3",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/atomism-ancient/",
+   "autor": "Sylvia Berryman",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g01ca, pesquisa de 25/12/2026. O ponto já existia como esqueleto. A frase do doce e do amargo vem da tradução de C. C. W. Taylor citada na Stanford Encyclopedia (Diels e Kranz, 68B9), passada ao português pelo Aprendiz. Sobre a tese de Marx, o verbete diz só o que a Stanford Encyclopedia diz: marxists.org recusou a conexão nesta pesquisa, e o título da tese não foi conferido. A imagem do Art Institute é uma foto antiga em preto e branco da pintura. Conferência de 25/12/2026: as fontes foram reabertas; os outros nomes ficaram só com os do próprio Demócrito (Leucipo é outra pessoa, e atomismo é a doutrina); a idade que Hiparco dá é o 109º ano de vida, como diz a tradução de Hicks."
+}

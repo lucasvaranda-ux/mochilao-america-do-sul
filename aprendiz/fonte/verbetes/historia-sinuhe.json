@@ -1,0 +1,335 @@
+{
+ "v": 1,
+ "no": "historia-sinuhe",
+ "lote": "g05ba",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Sanehat",
+  "Sa-nehat",
+  "Sinouhé",
+  "Story of Sinuhe",
+  "Conto de Sinuhe"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A história de Sinuhe é um conto do Egito escrito há uns 4 mil anos. Um servidor do palácio foge quando o rei morre, faz a vida entre estrangeiros a leste e, já velho, só quer uma coisa: voltar para ser enterrado no Egito. Nenhuma outra história egípcia chegou até nós em tantas cópias."
+     ],
+     "afirma": [
+      "a1",
+      "a2",
+      "a4",
+      "a6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O rei voa para o céu",
+     "texto": [
+      "No ano 30 do reinado, o velho rei Amenemhat I morre: voou para o céu e se juntou ao disco do sol, diz o conto. O palácio se cala. O filho, Senusret, volta de uma guerra na Líbia, e um mensageiro corre para lhe dar a notícia. Sinuhe, servidor do palácio, está perto e ouve.",
+      "Treme inteiro e foge. Atravessa o Nilo numa balsa sem leme e passa de noite pelos Muros do Príncipe, feitos para barrar os asiáticos. No deserto, a sede aperta a garganta: este é o gosto da morte, diz. Um dos asiáticos, amigo do Egito, o reconhece e lhe dá água e leite fervido."
+     ],
+     "afirma": [
+      "a1",
+      "a6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Um egípcio em Retjenu",
+     "texto": [
+      "De clã em clã, Sinuhe chega a Edom. Meio ano depois, Amunenshi, príncipe do Alto Retjenu, o chama: fique comigo, aqui você vai ouvir a língua do Egito. Pergunta por que ele veio. Sinuhe desconversa e faz um longo elogio ao novo rei.",
+      "Amunenshi casa Sinuhe com a filha mais velha e lhe dá a melhor terra da fronteira, Iaa: figos, uvas, mais vinho que água, mel, azeitonas, trigo e gado sem fim. Os filhos de Sinuhe crescem, e cada um chefia um clã. Ele vira o general do príncipe."
+     ],
+     "afirma": [
+      "a2",
+      "a6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O campeão de Retjenu",
+     "texto": [
+      "Um campeão da terra, que já vencera todos, vem à tenda de Sinuhe e o desafia: quer o gado dele. Sinuhe se deita, descansa e depois prepara o arco, as flechas e o punhal. De manhã, o povo inteiro se junta para ver a luta. O rival traz escudo, machado de guerra e um monte de dardos.",
+      "Sinuhe desvia as flechas dele, que caem no chão, e acerta uma flecha no pescoço do rival. O homem cai de cara. Sinuhe crava nele a lança do próprio rival, grita a vitória em cima das suas costas e agradece ao deus Montu. Depois leva o gado e os bens do vencido."
+     ],
+     "afirma": [
+      "a3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A carta do rei",
+     "texto": [
+      "Rico e já velho, Sinuhe pede ao rei perdão pela fuga e uma graça: que o seu corpo seja embalsamado na terra onde nasceu. O rei responde com um decreto. Pergunta que mal ele fez, manda que deixe tudo o que tem e volte.",
+      "Promete um enterro egípcio: caixão dourado, cortejo com cantores e a dança dos mortos, e uma pirâmide de pedra branca entre as dos filhos do rei. Assim você não vai morrer em terra estranha, nem ser enterrado pelos asiáticos numa pele de carneiro. Sinuhe se joga no pó de alegria e passa os bens ao filho mais velho."
+     ],
+     "afirma": [
+      "a4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "De volta ao palácio",
+     "texto": [
+      "Na fronteira, um enviado do rei o recebe com barcos cheios de presentes. No palácio, Sinuhe se joga de barriga no chão diante do trono e perde a fala de medo. O rei diz à rainha: olhe, Sinuhe voltou como um asiático. Ela grita, e os filhos do rei dizem: não é verdade, rei, meu senhor. É ele, sim, responde o rei.",
+      "Os filhos cantam com os sistros e pedem bem para o viajante. Sinuhe é barbeado, corta o cabelo, veste linho e se unta com o óleo do Egito. Ganha uma casa, comida do palácio e uma pirâmide de pedra entre as pirâmides, com uma estátua de ouro incrustado."
+     ],
+     "afirma": [
+      "a5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O rei voa para o céu"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Um egípcio em Retjenu"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O campeão de Retjenu"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A carta do rei"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "De volta ao palácio"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros da história de Sinuhe, na ordem do conto: o rei Amenemhat I morre, Sinuhe ouve a notícia e foge pelo deserto; o príncipe Amunenshi o acolhe em Retjenu e lhe dá a filha e a terra de Iaa; Sinuhe vence o campeão de Retjenu com uma flecha no pescoço; o rei Senusret manda um decreto prometendo um enterro egípcio; Sinuhe volta ao palácio, ninguém o reconhece, e ele ganha casa e pirâmide."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Sinuhe",
+        "outros_nomes": [
+         "Sanehat"
+        ],
+        "linha": "Servidor do palácio, de título alto, que foge quando ouve que o rei morreu.",
+        "afirma": "a1"
+       },
+       {
+        "nome": "Amenemhat I",
+        "outros_nomes": [
+         "Sehotepabra"
+        ],
+        "linha": "O velho rei, fundador da 12ª dinastia, cuja morte abre o conto.",
+        "afirma": "a1"
+       },
+       {
+        "nome": "Senusret I",
+        "outros_nomes": [
+         "Usertesen",
+         "Kheperkare"
+        ],
+        "linha": "O filho e herdeiro, que volta da guerra na Líbia para ser rei.",
+        "afirma": "a1"
+       },
+       {
+        "nome": "Amunenshi",
+        "outros_nomes": [
+         "Amu-an-shi"
+        ],
+        "linha": "Príncipe do Alto Retjenu, que quer um egípcio por perto e acolhe o fugitivo.",
+        "afirma": "a2"
+       },
+       {
+        "nome": "O campeão de Retjenu",
+        "linha": "Guerreiro que venceu a terra inteira e quer o gado de Sinuhe.",
+        "afirma": "a3"
+       },
+       {
+        "nome": "A rainha",
+        "linha": "A senhora do palácio, de quem Sinuhe pede notícias dos filhos, de longe.",
+        "afirma": "a4"
+       }
+      ]
+     },
+     "descricao": "Seis personagens da história de Sinuhe. Sinuhe, que Petrie escrevia Sanehat, o servidor do palácio que foge. Amenemhat I, o velho rei que morre no começo. Senusret I, que Petrie escrevia Usertesen, o filho e herdeiro. Amunenshi, príncipe do Alto Retjenu, que acolhe o fugitivo. O campeão de Retjenu, que desafia Sinuhe. A rainha, de quem Sinuhe pede notícias."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Copiado por séculos",
+     "texto": [
+      "Hoje se escreve Sinuhe, e não Sanehat, como na tradução de Petrie, de 1895. O conto foi escrito, provavelmente, no começo da 12ª dinastia, depois de 1971 a.C. Nenhuma outra narrativa do Egito chegou em tantas cópias: pelo menos cinco papiros e uns 30 óstracos, lascas de pedra e cacos em que se escrevia, do Médio Império ao Novo Império.",
+      "Uma das cópias mais antigas saiu em 1896 de túmulos atrás do Ramesseum, em Tebas. No século 20, o conto inspirou o romance Sinuhe, o Egípcio, de Mika Waltari, publicado em 1945, que depois virou filme."
+     ],
+     "afirma": [
+      "a6"
+     ]
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-historia-sinuhe-waltari"
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "a1",
+   "tipo": "fato",
+   "texto": "O conto começa com os títulos do seguidor real Sinuhe, que Petrie diz serem de posto muito alto. No ano 30, mês de Paofi, dia 7, o rei Sehotepabra, que Petrie identifica como Amenemhat I, fundador da 12ª dinastia, voa para o céu e se junta ao disco do sol. O palácio fica em silêncio e de luto. O filho e herdeiro, Usertesen, volta de uma guerra na terra dos Temehu, a Líbia, com prisioneiros e gado. Um mensageiro vai ao encontro dele com a notícia. Sinuhe está perto, ouve, foge com o coração disparado e se esconde entre dois arbustos. Vai para o sul, atravessa o rio numa balsa sem leme, passa de noite pelos Muros do Príncipe, feitos para barrar os Sati, os asiáticos, e quase morre de sede: este é o gosto da morte, diz. Um homem dos Sati, amigo do Egito, o reconhece, dá a ele água e leite fervido e o leva ao seu acampamento.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a2",
+   "tipo": "fato",
+   "texto": "De clã em clã, Sinuhe chega à terra de Adim, que Petrie lê como Edom. Meio ano depois, Amu-an-shi, príncipe do Alto Tenu, o chama: fique comigo, para ouvir a língua do Egito. Pergunta por que ele veio. Sinuhe responde de modo encoberto e faz um longo elogio ao novo rei. O príncipe casa Sinuhe com a filha mais velha e lhe dá a escolha da melhor terra, na fronteira, chamada Iaa: figos e uvas, vinho mais comum que água, mel, muitas azeitonas, cevada, trigo e gado sem fim. Os filhos de Sinuhe crescem e cada um chefia o seu clã. Por muitos anos, o príncipe faz dele o general dos seus soldados.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a3",
+   "tipo": "fato",
+   "texto": "Um campeão do Tenu, homem ousado que vencera a terra inteira, vai à tenda de Sinuhe para desafiá-lo, porque quer o gado dele para o seu clã. Sinuhe se deita, descansa e depois arma o arco, prepara as flechas, solta o punhal e lustra as armas. De madrugada, a terra do Tenu se junta para ver a luta. O rival traz escudo, machado de guerra e um monte de dardos. Sinuhe desvia as flechas dele, que caem no chão, e o acerta com uma flecha no pescoço. O homem grita e cai de cara. Sinuhe crava nele a lança do próprio rival, solta o grito de vitória em cima das suas costas e agradece ao deus Mentu, o Montu. Depois leva os bens e o gado do vencido.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a4",
+   "tipo": "fato",
+   "texto": "Sinuhe pede o perdão da fuga e diz: que grande coisa seria o meu corpo ser embalsamado na terra onde nasci. A velhice chega, os olhos pesam, as pernas não andam. Manda também lembranças à senhora do palácio e pede notícias dos filhos dela. O rei Kheperkare, que Petrie identifica como Usertesen I, responde com um decreto: que mal você fez, ou que mal lhe fizeram? Deixe todas as riquezas que tem e volte. Promete um enterro egípcio: caixão dourado, a cabeça pintada de azul, bois puxando o cortejo, cantores na frente, a dança dos mortos e uma pirâmide de pedra branca entre os filhos do rei. Assim você não vai morrer em terra estranha, nem ser enterrado pelos Amu, nem posto numa pele de carneiro. Ao ouvir o decreto, Sinuhe se joga no pó, põe pó no cabelo e roda a tenda de alegria. Numa festa em Iaa, passa os bens aos filhos: tudo vai para o mais velho, que já chefia o clã.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a5",
+   "tipo": "fato",
+   "texto": "Na fronteira, nos Caminhos de Hórus, o rei manda um enviado com barcos cheios de presentes. No palácio, diante do rei no grande trono, Sinuhe se joga de barriga no chão e fica como cego, sem forças, sem fala. O rei manda que o levantem e pergunta se é o medo que o cala. Depois diz à rainha: olhe, Sinuhe voltou como um asiático. Ela grita, e os filhos do rei dizem a uma voz: não é verdade, rei, meu senhor. É ele, sim, diz o rei. Os filhos trazem colares e sistros e cantam, pedindo coisas boas para esse viajante. O rei faz dele um Amigo Real. Sinuhe é barbeado, corta o cabelo, veste linho fino e se unta com o óleo fino do Egito. Ganha a casa de um filho do rei, comida do palácio três ou quatro vezes por dia e uma pirâmide de pedra entre as pirâmides, com uma estátua de ouro incrustado.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a6",
+   "tipo": "fato",
+   "texto": "Hoje os estudiosos escrevem Sinuhe, Senusret I, Amunenshi e Retjenu. O conto foi escrito provavelmente no começo da 12ª dinastia, depois da morte de Amenemhat I e da subida de Senusret I como único rei, ou seja, depois de 1971 a.C. É a narrativa egípcia com mais cópias antigas: pelo menos cinco papiros e uns 30 óstracos, do Médio Império e do Novo Império. Uma das versões mais antigas saiu em 1896 de túmulos do Médio Império atrás do Ramesseum, em Tebas. O conto inspirou o romance Sinuhe, o Egípcio (1945), de Mika Waltari, e um filme baseado nele.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, verbete Story of Sinuhe, que cita Baines (1982) e Parkinson (1997); essas obras não foram abertas. Em 1895, Petrie conhecia só três cópias. As páginas do conto no site Digital Egypt, da University College London, não abriram nesta pesquisa (o proxy recusou).",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-historia-sinuhe-c1",
+   "tipo": "pergunta",
+   "frente": "Na história de Sinuhe, o que o rei promete para que ele volte ao Egito?",
+   "verso": "Um enterro egípcio, com pirâmide de pedra, para que ele não morra em terra estranha nem seja enterrado numa pele de carneiro."
+  },
+  {
+   "id": "v-historia-sinuhe-c2",
+   "tipo": "pergunta",
+   "frente": "Como Sinuhe vence o campeão de Retjenu?",
+   "verso": "Desvia as flechas dele e acerta uma flecha no pescoço do rival."
+  },
+  {
+   "id": "v-historia-sinuhe-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g05ba-sinuhe-odisseia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "W. M. Flinders Petrie, Egyptian Tales (1895), com The Adventures of Sanehat, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7386",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O conto inteiro em inglês, com as notas de Petrie sobre a fuga, a terra de Retjenu e o duelo."
+  },
+  {
+   "livro": "l-v4-historia-sinuhe-waltari",
+   "por_que": "O romance de Mika Waltari, inspirado neste conto, dá o nome Sinuhe a um médico que vive muitos séculos depois, por volta de 1350 a.C."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um egiptólogo."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "W. M. Flinders Petrie (org.), Egyptian Tales, Translated from the Papyri: First Series, IVth to XIIth Dynasty (Londres, 1895), The Adventures of Sanehat e as notas, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/7386",
+   "autor": "W. M. Flinders Petrie",
+   "ano": 1895,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Story of Sinuhe",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Story_of_Sinuhe",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto da faixa I do G5 (etapa 4). O nó passou do tipo historia para obra: é um conto escrito, não uma narrativa sagrada; por isso as cenas são fatos com a tradução de Petrie como fonte primária. Sem imagem: o Commons respondeu 429 nas tentativas de baixar, e as imagens do Met (images2.metmuseum.org) não abrem no proxy. Candidata para depois: File:Lintel of Amenemhat I and Deities MET DP322051.jpg (CC0). O site Digital Egypt, da University College London, foi recusado pelo proxy: pedido de host."
+}

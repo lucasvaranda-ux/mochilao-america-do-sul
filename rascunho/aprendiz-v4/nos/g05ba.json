@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g05ba",
- "sobre": "Faixa B do G5: três pontos só com o nó aberto (resumo e fonte), sem verbete.",
+ "sobre": "Faixa I do G5 (etapa 4): três pontos com o nó aberto e o verbete curto. Na etapa 3 eram só resumo.",
  "nos": [
   {
    "novo": true,
@@ -17,7 +17,7 @@
    "regiao": "africa-norte",
    "lat": 25.738,
    "lon": 32.6065,
-   "resumo": "Filha de Tutmés I e viúva de Tutmés II, foi regente do pequeno Tutmés III e depois se coroou rei. Mandou barcos a Punt. Uns 20 anos após a morte dela, Tutmés III apagou as imagens dela como rei.",
+   "resumo": "Filha de Tutmés I e viúva de Tutmés II, foi regente do pequeno Tutmés III e depois se coroou rei. Mandou barcos a Punt. Pelo menos 20 anos após ela morrer, Tutmés III apagou as imagens dela como rei.",
    "perguntas": [
     "quem-sou-eu",
     "como-viver-junto"
@@ -28,12 +28,12 @@
     {
      "titulo": "Catharine H. Roehrig (org.), Hatshepsut: From Queen to Pharaoh (Nova York, The Metropolitan Museum of Art, 2005), catálogo da exposição, no Internet Archive",
      "url": "https://archive.org/details/bub_gb_pvhNq307q9gC",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "The Metropolitan Museum of Art, Seated Statue of Hatshepsut (29.3.2), ficha da coleção aberta",
      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/544450",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
@@ -45,7 +45,7 @@
    "titulo": "A história de Sinuhe",
    "curto": "Sinuhe",
    "dominio": "letras",
-   "tipo": "historia",
+   "tipo": "obra",
    "inicio": -1970,
    "fim": -1800,
    "quando_txt": "escrita no Médio Império, na 12ª dinastia, entre a morte do rei Amenemhat I (c. 1970 a.C.) e a cópia mais antiga que se conhece (c. 1800 a.C.)",
@@ -64,16 +64,16 @@
     {
      "titulo": "W. M. Flinders Petrie (org.), Egyptian Tales, Translated from the Papyri: First Series, IVth to XIIth Dynasty (Londres, 1895), The Adventures of Sanehat e as notas dele, no Project Gutenberg",
      "url": "https://www.gutenberg.org/ebooks/7386",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Story of Sinuhe",
      "url": "https://en.wikipedia.org/wiki/Story_of_Sinuhe",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
-   "ressalva": "O enredo segue a tradução de Petrie (1895), antiga, que escreve Sanehat, Usertesen e Tenu (hoje se escreve Sinuhe, Senusret e Retjenu). Petrie diz só que o conto é da 12ª dinastia. As datas em anos vêm da Wikipedia em inglês: escrito depois de 1971 a.C., com a cópia mais antiga do reinado de Amenemhat III, por volta de 1800 a.C., segundo Parkinson (1999); essas fontes não foram abertas. O pino fica no Ramesseum, onde a cópia achada em 1896 estava, não no lugar em que o conto foi escrito, que não se sabe."
+   "ressalva": "O enredo segue a tradução de Petrie (1895), antiga, que escreve Sanehat, Usertesen e Tenu (hoje se escreve Sinuhe, Senusret e Retjenu). Petrie diz só que o conto é da 12ª dinastia. As datas em anos vêm da Wikipedia em inglês: escrito depois de 1971 a.C., com a cópia mais antiga do reinado de Amenemhat III, por volta de 1800 a.C., segundo Parkinson (1999); essas fontes não foram abertas. O pino fica no Ramesseum, onde a cópia achada em 1896 estava, não no lugar em que o conto foi escrito, que não se sabe. O tipo passou de história contada para obra: é um conto escrito, de autor que não se conhece, e não uma narrativa sagrada."
   },
   {
    "novo": true,
@@ -83,13 +83,13 @@
    "dominio": "fe",
    "tipo": "divindade",
    "inicio": -2490,
-   "fim": 400,
-   "quando_txt": "o testemunho mais antigo visto aqui é um selo do reinado de Menkaure, na 4ª dinastia (c. 2490 a.C.), com Hathor sentada; cultuada até o tempo de Roma (c. 400 d.C.)",
+   "fim": null,
+   "quando_txt": "o testemunho mais antigo visto aqui é um selo do reinado de Menkaure, na 4ª dinastia (c. 2490 a.C.), com Hathor sentada; cultuada até o tempo de Roma; honrada de novo no kemetismo, desde o fim do século 20",
    "lugar": "Egito; um grande templo dela fica em Dendera, no Alto Egito; Bastet era a deusa de Bubástis, no Delta",
    "regiao": "africa-norte",
    "lat": 26.1419,
    "lon": 32.6699,
-   "resumo": "Deusa egípcia do céu, do amor, da música, da dança e da cerveja, ora vaca, ora mulher com chifres. Na lenda da destruição dos homens, sai como Olho de Rá e mata como a leoa Sekhmet.",
+   "resumo": "Deusa egípcia do céu, vaca ou mulher com chifres e o disco do sol. Como Olho de Rá, vira a leoa Sekhmet e mata os homens. Foi unida a Bastet, a gata de Bubástis, de grande festa.",
    "perguntas": [
     "o-que-e-belo",
     "o-que-acontece-quando-morro"
@@ -98,18 +98,34 @@
    "estado": "aberto",
    "fontes": [
     {
-     "titulo": "E. A. Wallis Budge, The Gods of the Egyptians, volume 1 (Londres, 1904), capítulos sobre Rá (a revolta dos homens), Hathor, Bast e Sekhet, no Internet Archive",
+     "titulo": "E. A. Wallis Budge, The Gods of the Egyptians, volume 1 (Londres, 1904), capítulos sobre Hathor, Bast e Sekhet, no Internet Archive",
      "url": "https://archive.org/details/godsofegyptianso00budg",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "The Metropolitan Museum of Art, Cylinder seal with an image of seated Hathor (10.130.1613), reinado de Menkaure, ficha da coleção aberta",
      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/561719",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
+    },
+    {
+     "titulo": "Heródoto, Histórias, livro 2, capítulos 59, 60 e 137, tradução inglesa de A. D. Godley (1920), no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=2:chapter=60",
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
-   "ressalva": "Budge (1904) diz que ela já era cultuada como vaca no começo da história do Egito, por uma cabeça de vaca de sílex do fim da pré-história; mas ele mesmo diz que a vaca só depois virou o símbolo dela, e a Wikipedia em inglês diz que o nome e a imagem dela só aparecem sem dúvida na 4ª dinastia. Por isso o ponto começa no selo do Met. O fim, c. 400 d.C., é aproximado: nenhuma fonte aberta dá o ano em que o culto acabou, e Budge diz só que a forma de vaca durou até o começo do tempo de Roma. Na lenda, contada nos túmulos de Seti I e Ramsés IV, o Olho de Rá desce como Hathor e o texto depois a chama de Sekhet (Sekhmet); Budge é antigo, e as uniões dela com Sekhmet e Bastet vêm de textos de várias épocas."
+   "ressalva": "Budge (1904) diz que ela já era cultuada como vaca no começo da história do Egito, por uma cabeça de vaca de sílex do fim da pré-história; mas o nome e a imagem dela só aparecem sem dúvida na 4ª dinastia, segundo a Wikipedia em inglês. Por isso o ponto começa no selo do Met. Nenhuma fonte aberta dá o ano em que o culto antigo acabou; Budge diz só que a forma de vaca durou até o começo do tempo de Roma. O culto de hoje é uma reconstrução (o kemetismo), vista só pela Wikipedia em inglês. Na história da destruição dos homens, escrita num quarto do túmulo de Seti I (há uma segunda cópia muito estragada), o Olho de Rá desce como Hathor e o texto depois a chama de Sekhet (Sekhmet); Budge é antigo, e as uniões dela com Sekhmet e Bastet vêm de textos de várias épocas."
+  }
+ ],
+ "pedidos": [
+  {
+   "tipo": "host",
+   "texto": "Hosts recusados pelo proxy nesta pesquisa: kemet.org (a voz de dentro da Ortodoxia Kemética, para o Hoje de Hathor), www.ucl.ac.uk (o Digital Egypt, com a tradução de Sinuhe e a lista das cópias), images2.metmuseum.org (as imagens do Met; images.metmuseum.org leva a ele) e os servidores de download do archive.org (o texto do catálogo do Met abriu pela página de leitura). Na conferência de 25/12/2026, a foto da estátua sentada de Hatshepsut veio do Commons; a do sistro de Hathor recebeu 429 duas vezes, com pausa de minutos, e Hathor e Sinuhe seguem sem imagem, com as candidatas no sobre de cada verbete.",
+   "ids": [
+    "hathor",
+    "historia-sinuhe",
+    "hatshepsut"
+   ]
   }
  ]
 }

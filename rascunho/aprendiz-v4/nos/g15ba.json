@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g15ba",
- "sobre": "Lote g15ba (faixa B do G15, Oceania e os povos do mar): nove pontos novos abertos só com o nó, o resumo e uma ou duas fontes cada, sem verbete. Mudanças de propósito em relação à lista: kanak vai para a região oceania (a lista dizia japao-coreia); mauna-kea vai para o domínio terra, como Uluru (a lista dizia arte); margaret-mead-derek-freeman vai para o domínio lente, porque o ponto é a briga sobre a lente da cultura (a lista dizia historia). Faixa B não tem imagem. Conferência de 24/12/2026: todas as fontes foram reabertas; bunyip desceu para media (1852 não é o registro mais antigo, e Tiddalik é só a rã de Port Albert); os resumos de qat, bunyip, chamorros-guam, margaret-mead-derek-freeman e mauna-kea foram acertados ao que as fontes dizem.",
+ "sobre": "Lote g15ba (faixa B do G15, Oceania e os povos do mar): nove pontos novos abertos só com o nó, o resumo e uma ou duas fontes cada, sem verbete. Mudanças de propósito em relação à lista: kanak vai para a região oceania (a lista dizia japao-coreia); mauna-kea vai para o domínio terra, como Uluru (a lista dizia arte); margaret-mead-derek-freeman vai para o domínio lente, porque o ponto é a briga sobre a lente da cultura (a lista dizia historia). Faixa B não tem imagem. Conferência de 24/12/2026: todas as fontes foram reabertas; bunyip desceu para media (1852 não é o registro mais antigo, e Tiddalik é só a rã de Port Albert); os resumos de qat, bunyip, chamorros-guam, margaret-mead-derek-freeman e mauna-kea foram acertados ao que as fontes dizem. Etapa 4 (25/12/2026): os cinco pontos ganharam verbete curto; sina passou a alta com a versão de Samoa de George Turner (1884) e o pino foi para Laloata, em Upolu; nareau foi para Beru, o atol de onde veio o texto de Grimble; kanak ganhou o documento da ONU de 1991. Conferência da etapa 4 (25/12/2026): um segundo leitor reabriu todas as fontes dos cinco verbetes; o dia do acordo de Matignon saiu do nó kanak, e o pino de sina passou a dizer que a posição de Laloata é aproximada.",
  "pedidos": [
   {
    "tipo": "host",
@@ -37,12 +37,12 @@
    "tipo": "historia",
    "inicio": 1876,
    "fim": 1876,
-   "quando_txt": "contada de cor em muitas ilhas da Polinésia; a versão de Mangaia, nas ilhas Cook, saiu em inglês em 1876, no livro do missionário William Wyatt Gill",
-   "lugar": "Samoa e outras ilhas da Polinésia, como Mangaia, nas ilhas Cook; o ponto fica em Savaiʻi, em Samoa",
+   "quando_txt": "contada de cor em muitas ilhas da Polinésia; a versão de Mangaia, nas ilhas Cook, saiu em inglês em 1876, no livro do missionário William Wyatt Gill, e uma de Samoa, em 1884, no de George Turner",
+   "lugar": "Samoa e outras ilhas da Polinésia, como Mangaia, nas ilhas Cook; o ponto fica terra adentro de Apia, na ilha de Upolu, onde George Turner põe a aldeia de Laloata, cujo nome a história explica (posição aproximada)",
    "regiao": "oceania",
-   "lat": -13.6,
-   "lon": -172.4,
-   "resumo": "Em Samoa, Sina cria uma enguia, que é o rei de Fiji encantado. Velho, ele pede que ela plante a cabeça dele. Dali nasce o primeiro coqueiro, e cada coco mostra os olhos e a boca da enguia.",
+   "lat": -13.88,
+   "lon": -171.78,
+   "resumo": "Em Samoa, Sina cria uma enguia que cresce e a segue por toda a ilha. Ao morrer, a enguia pede que ela enterre a cabeça. Dali nasce o primeiro coqueiro, e cada coco mostra os olhos e a boca da enguia.",
    "perguntas": [
     "de-onde-veio-o-mundo"
    ],
@@ -50,18 +50,23 @@
    "estado": "aberto",
    "fontes": [
     {
+     "titulo": "George Turner, Samoa, a Hundred Years Ago and Long Before (1884), capítulo 21, a origem do nome Laloata e dos coqueiros, no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/14224",
+     "visto_em": "2026-12-25"
+    },
+    {
      "titulo": "William Wyatt Gill, Myths and Songs from the South Pacific (1876), capítulo 5, The myth of the cocoa-nut tree, e a nota sobre Ina e Sina, no Internet Archive",
      "url": "https://archive.org/details/mythssongsfromso00gill",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Sina and the Eel",
      "url": "https://en.wikipedia.org/wiki/Sina_and_the_Eel",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
-   "certeza": "media",
-   "ressalva": "A versão de Samoa, com Sina e o rei de Fiji, vem só da Wikipedia em inglês; as fontes dela não foram abertas. Gill, que foi lido, conta a de Mangaia: lá a moça se chama Ina, a enguia é Tuna, o deus das enguias, e da cabeça enterrada nascem dois coqueiros, um vermelho e um verde, com os dois olhos e a boca de Tuna em cada coco. Gill também diz que o nome Ina vira Sina em Samoa."
+   "certeza": "alta",
+   "ressalva": ""
   },
   {
    "novo": true,
@@ -72,11 +77,11 @@
    "tipo": "historia",
    "inicio": 1922,
    "fim": 1922,
-   "quando_txt": "contada de cor nas ilhas Gilbert; um velho cronista a ditou ao neto, e o inglês Arthur Grimble a traduziu e publicou em 1922",
-   "lugar": "ilhas Gilbert, hoje em Kiribati, no Pacífico central; o ponto fica em Tarawa, a primeira terra feita depois de Samoa nesta versão",
+   "quando_txt": "contada de cor nas ilhas Gilbert; um velho cronista de Beru a ditou ao neto, e Arthur Grimble a traduziu para o inglês e publicou em 1922",
+   "lugar": "ilhas Gilbert, hoje em Kiribati, no Pacífico central; o ponto fica em Beru, o atol de onde veio o texto",
    "regiao": "oceania",
-   "lat": 1.42,
-   "lon": 173.0,
+   "lat": -1.33,
+   "lon": 176.0,
    "resumo": "Criação das ilhas Gilbert, hoje Kiribati. No escuro, Na Areau, o Senhor Aranha, acha o céu colado à terra. Um Na Areau mais novo manda a enguia Riiki erguer o céu e faz dos olhos do pai o Sol e a Lua.",
    "perguntas": [
     "de-onde-veio-o-mundo"
@@ -87,7 +92,7 @@
     {
      "titulo": "Arthur Grimble, Myths from the Gilbert Islands, Folk-Lore, volume 33 (1922), páginas 91 a 112, no Internet Archive",
      "url": "https://archive.org/details/folkloreaquarterlyreview33",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "alta",
@@ -117,7 +122,7 @@
     {
      "titulo": "R. H. Codrington, The Melanesians: Studies in their Anthropology and Folk-lore (1891), capítulo 10, Story of Qat, páginas 154 a 168, no Internet Archive",
      "url": "https://archive.org/details/melanesiansstudi00codruoft",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "alta",
@@ -145,12 +150,12 @@
     {
      "titulo": "R. Brough Smyth, The Aborigines of Victoria (1878), volume 1, páginas 429 a 436 (How Water was first Obtained, The Bun-yip) e 477 a 478 (The Port Albert Frog), no Internet Archive",
      "url": "https://archive.org/details/aboriginesofvict01smyt",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "Australian Museum, Save our Ngatyi (Rainbow Serpents), com as palavras de Badger Bates",
      "url": "https://australian.museum/learn/first-nations/barka/save-our-ngatyi/",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
@@ -178,155 +183,23 @@
    "estado": "aberto",
    "fontes": [
     {
+     "titulo": "Nações Unidas, Comitê Especial de Descolonização, New Caledonia: working paper prepared by the Secretariat, documento A/AC.109/1079 (30 de julho de 1991), no Internet Archive",
+     "url": "https://archive.org/details/micro_IA41948419_0348",
+     "visto_em": "2026-12-25"
+    },
+    {
      "titulo": "Moury e colegas, Colonial transition as a major mediator of global health transition: lessons from the 2024 New Caledonia crisis, Journal of Global Health (2025), no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11781806/",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Kanak people",
      "url": "https://en.wikipedia.org/wiki/Kanak_people",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
-   "ressalva": "A data da chegada de gente, com a cultura lapita (c. 1000 a.C.), e o ano dos acordos de Matignon (1988) vêm só da Wikipedia em inglês, cujas fontes não foram abertas. O artigo de 2025 confirma a colônia de 1853, o acordo de Nouméa de 1998, os três votos e a revolta de maio de 2024. A voz dos próprios kanak, como a de Jean-Marie Tjibaou, não foi aberta."
-  },
-  {
-   "novo": true,
-   "id": "chamorros-guam",
-   "titulo": "Os chamorros e Guam",
-   "curto": "Chamorros",
-   "dominio": "historia",
-   "tipo": "povo",
-   "inicio": -1500,
-   "fim": null,
-   "quando_txt": "nas Marianas há c. 3.500 anos; as casas sobre pilares de pedra, as latte, de uns mil anos atrás; Magalhães chegou em 1521; a missão espanhola, em 1668; vivos hoje",
-   "lugar": "ilhas Marianas, no oeste do Pacífico, com Guam a maior e a mais ao sul; o ponto fica em Guam",
-   "regiao": "oceania",
-   "lat": 13.45,
-   "lon": 144.79,
-   "resumo": "Povo das ilhas Marianas, como Guam. Os antepassados vieram pelo mar aberto há uns 3.500 anos; depois, fizeram casas sobre pilares de pedra, as latte. A missão espanhola de 1668 trouxe guerra e doença.",
-   "perguntas": [],
-   "unidade": null,
-   "estado": "aberto",
-   "fontes": [
-    {
-     "titulo": "Pugach e colegas, Ancient DNA from Guam and the peopling of the Pacific, PNAS (2021), no PubMed Central",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817125/",
-     "visto_em": "2026-12-24"
-    },
-    {
-     "titulo": "Joseph Wheeler, Report on the island of Guam, Departamento de Guerra dos Estados Unidos (1900), páginas 17 a 19, no Internet Archive",
-     "url": "https://archive.org/details/reportonislandof00whee",
-     "visto_em": "2026-12-24"
-    }
-   ],
-   "certeza": "media",
-   "ressalva": "As datas são aproximadas: os sítios mais antigos têm c. 3.500 anos, e sinais no ambiente sugerem gente desde 4.300 anos atrás; o tempo das latte, uns mil anos atrás, é o da grande mudança que o artigo de 2021 marca nessa época. A guerra de 1668 a 1695 é contada por um relatório do exército dos Estados Unidos, de 1900, que não ouve os chamorros. A voz chamorro (CHamoru) e o Guam de hoje, território dos Estados Unidos, não foram abertos aqui."
-  },
-  {
-   "novo": true,
-   "id": "marae-wharenui",
-   "titulo": "Marae e wharenui: a casa que é um antepassado",
-   "curto": "Marae e wharenui",
-   "dominio": "arte",
-   "tipo": "lugar",
-   "inicio": 1845,
-   "fim": null,
-   "quando_txt": "casas de reunião entalhadas do século 19 em diante: Te Hau-ki-Turanga foi feita em Tūranga, a atual Gisborne, em 1845, pelo relato do chefe Tareha em 1868; Hotunui, em 1878; em uso hoje",
-   "lugar": "Aotearoa, a Nova Zelândia; as casas citadas são sobretudo da costa leste da Ilha Norte; o ponto fica em Gisborne, onde se fez Te Hau-ki-Turanga",
-   "regiao": "oceania",
-   "lat": -38.66,
-   "lon": 178.02,
-   "resumo": "O marae é o pátio diante da casa grande de reunião, a wharenui, que tem o nome de um antepassado. A cumeeira é a espinha dele e guarda a genealogia; os painéis da parede são os antepassados do grupo.",
-   "perguntas": [
-    "quem-sou-eu"
-   ],
-   "unidade": null,
-   "estado": "aberto",
-   "fontes": [
-    {
-     "titulo": "D. R. Simmons, The significance of decoration in a Maori meeting house, Records of the Auckland Institute and Museum, volume 21 (1984), páginas 61 a 67, no Internet Archive",
-     "url": "https://archive.org/details/biostor-279755",
-     "visto_em": "2026-12-24"
-    },
-    {
-     "titulo": "Augustus Hamilton, The Art Workmanship of the Maori Race in New Zealand (1896), sobre Te Hau-ki-Turanga e Hotunui, no Internet Archive",
-     "url": "https://archive.org/details/cu31924029890153",
-     "visto_em": "2026-12-24"
-    }
-   ],
-   "certeza": "media",
-   "ressalva": "As datas são as das casas citadas: Te Hau-ki-Turanga em 1845, segundo o chefe Tareha em 1868, e Hotunui em 1878; quando a casa grande entalhada se espalhou não foi conferido. A leitura da casa como corpo vem de um manuscrito do informante Te Whare Turuwhenua, da costa leste e da região de Tūhoe, publicado por Simmons em 1984; o próprio Simmons nota que fora dali o pai da gente é Tiki, e não Tāne. Te Ara e os museus de hoje não foram abertos, e por isso o uso das casas hoje não foi conferido em fonte."
-  },
-  {
-   "novo": true,
-   "id": "margaret-mead-derek-freeman",
-   "titulo": "Margaret Mead e Derek Freeman em Samoa",
-   "curto": "Mead e Freeman",
-   "dominio": "lente",
-   "tipo": "evento",
-   "inicio": 1925,
-   "fim": 1983,
-   "quando_txt": "Mead pesquisou na ilha de Taʻū entre 1925 e 1926, por nove meses, e publicou Coming of Age in Samoa em 1928; Freeman atacou o livro em 1983; o debate segue",
-   "lugar": "ilha de Taʻū, no arquipélago de Manuʻa, na Samoa Americana",
-   "regiao": "oceania",
-   "lat": -14.23,
-   "lon": -169.47,
-   "resumo": "Em 1928, Margaret Mead escreveu que, em Samoa, a adolescência não era tempo de tormenta: a cultura pesaria mais que a natureza. Em 1983, Derek Freeman atacou o método dela, e a briga durou décadas.",
-   "perguntas": [
-    "como-sei-que-sei",
-    "quem-sou-eu"
-   ],
-   "unidade": null,
-   "estado": "aberto",
-   "fontes": [
-    {
-     "titulo": "Margaret Mead, Coming of Age in Samoa (1928), introdução e capítulo Education for Choice, numa edição de 1934, no Internet Archive",
-     "url": "https://archive.org/details/in.ernet.dli.2015.216002",
-     "visto_em": "2026-12-24"
-    },
-    {
-     "titulo": "Suparna Choudhury, Culturing the adolescent brain: what can neuroscience learn from anthropology?, Social Cognitive and Affective Neuroscience (2010), no PubMed Central",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2894667/",
-     "visto_em": "2026-12-24"
-    }
-   ],
-   "certeza": "media",
-   "ressalva": "Os anos da pesquisa (1925 e 1926) e as décadas de briga vêm só da Wikipedia em inglês; o livro de Mead, lido numa edição de 1934, diz nove meses na ilha de Taʻū, com cinquenta moças de três aldeias. O livro de Freeman (1983) não foi aberto: o que ele criticou vem de um artigo de 2010, que fala de método e do peso dado à cultura. A acusação de que Mead foi enganada, que Freeman fez num segundo livro, de 1998, e as respostas de Martin Orans (1996) e Paul Shankman (2009), ficaram de fora porque só a Wikipedia foi vista. Nenhuma voz samoana foi aberta."
-  },
-  {
-   "novo": true,
-   "id": "mauna-kea",
-   "titulo": "Mauna Kea: montanha sagrada e telescópio",
-   "curto": "Mauna Kea",
-   "dominio": "terra",
-   "tipo": "lugar",
-   "inicio": 1100,
-   "fim": null,
-   "quando_txt": "pedreiras de pedra para enxós no alto da montanha desde c. 1100; telescópios no cume desde c. 1970 (a estrada é de 1964); protestos contra o Telescópio de Trinta Metros desde 2014; uma autoridade nova, com havaianos no conselho, desde 2022",
-   "lugar": "ilha do Havaí, a maior do arquipélago; o ponto fica no cume, a 4.207 metros",
-   "regiao": "oceania",
-   "lat": 19.8207,
-   "lon": -155.4681,
-   "resumo": "O vulcão mais alto do Havaí, a montanha branca. Para os havaianos, o cume é sagrado, casa de Poliʻahu, a deusa da neve. Tem telescópios desde c. 1970; um novo, gigante, enfrenta protestos desde 2014.",
-   "perguntas": [],
-   "unidade": null,
-   "estado": "aberto",
-   "fontes": [
-    {
-     "titulo": "W. D. Westervelt, Hawaiian Legends of Volcanoes (1916), capítulo Pele and the Snow-goddess, no Project Gutenberg",
-     "url": "https://www.gutenberg.org/ebooks/66516",
-     "visto_em": "2026-12-24"
-    },
-    {
-     "titulo": "Wikipedia em inglês, verbete Mauna Kea",
-     "url": "https://en.wikipedia.org/wiki/Mauna_Kea",
-     "visto_em": "2026-12-24"
-    }
-   ],
-   "certeza": "media",
-   "ressalva": "A pedreira de c. 1100, os telescópios, os protestos e a lei de 2022 vêm só da Wikipedia em inglês, cujas fontes não foram abertas. Westervelt (1916), lido, confirma Poliʻahu, a deusa da neve do Mauna Kea, a lagoa Waiau no alto e o nome montanha branca. A voz dos havaianos que protestam, a dos que apoiam o telescópio e a das organizações de astronomia não foram abertas."
+   "ressalva": "A data da chegada de gente, com a cultura lapita (c. 1000 a.C.), vem só da Wikipedia em inglês, cujas fontes não foram abertas; o dia da assinatura do acordo de Matignon ficou de fora, porque as páginas vistas não concordam. O documento da ONU de 1991 confirma o acordo e o voto previsto para 1998. O artigo de 2025 confirma a colônia de 1853, o acordo de Nouméa de 1998, os três votos e a revolta de maio de 2024. Os livros dos próprios kanak, como os de Jean-Marie Tjibaou, não foram abertos."
   }
  ]
 }

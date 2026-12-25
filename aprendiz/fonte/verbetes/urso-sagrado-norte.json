@@ -1,0 +1,313 @@
+{
+ "v": 1,
+ "no": "urso-sagrado-norte",
+ "lote": "g10bb",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "bear ceremonialism",
+  "bear cult",
+  "culto do urso",
+  "festa do urso",
+  "iyomante",
+  "Otso",
+  "karhunpeijaiset",
+  "медвежий праздник"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Do norte da Europa ao Japão e ao Canadá, caçadores falam com o urso, pedem desculpas a ele e cuidam do que sobra do bicho. Em 1926, o antropólogo A. Irving Hallowell juntou tudo o que se tinha anotado. E perguntou: esses costumes nasceram cada um no seu canto, ou vêm de uma raiz comum?"
+     ],
+     "afirma": [
+      "f4",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Por que tratar o urso como parente?",
+      "linhas": [
+       {
+        "povo": "Finlandeses, no Kalevala",
+        "no": "kalevala",
+        "afirma": "f1",
+        "parecido": "o urso é tratado com honra, como alguém da família",
+        "diferente": "o canto conta que o urso nasceu no céu",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g10ba-urso-kalevala"
+       },
+       {
+        "povo": "Ainos",
+        "no": "ainu-ryukyu",
+        "afirma": "f2",
+        "parecido": "o urso morto não acaba: a alma dele volta",
+        "diferente": "o urso é da gente do senhor do monte, que é homem e urso",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g09ig-ainu-urso"
+       },
+       {
+        "povo": "Caçadores da Sibéria",
+        "no": "povos-siberia",
+        "afirma": "f3",
+        "parecido": "chamam o urso de avô e pedem desculpas",
+        "diferente": "põem a culpa da morte nos russos",
+        "contato": "nao-se-sabe",
+        "conexao": "c-v4-g10bb-urso-siberia"
+       },
+       {
+        "povo": "Ojíbuas",
+        "afirma": "f3",
+        "parecido": "também tiram a culpa de si",
+        "diferente": "dizem ao urso que quem o matou foi um inglês",
+        "contato": "nao-se-sabe"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com quatro linhas. Finlandeses: no Kalevala, o urso Otso nasceu no céu e é tratado com honra. Ainos: o urso é da gente do senhor do monte, e a alma dele volta. Caçadores da Sibéria: chamam o urso de avô, pedem desculpas e põem a culpa nos russos. Ojíbuas: dizem ao urso que quem o matou foi um inglês. Em nenhum par se provou contato."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O urso que nasceu no céu",
+     "texto": [
+      "No canto 46 do Kalevala, Väinämöinen conta que Otso não nasceu mendigo. Nasceu no céu, na terra da Lua, nos ombros de Otava. Uma moça do céu jogou lã no mar, e as águas a levaram até uma ilha. Mielikki, a dona da floresta, costurou a lã num cesto de casca de bétula, pendurou-o no alto de um pinheiro e embalou ali o filhote."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O senhor do monte",
+     "texto": [
+      "O etnógrafo Lev Sternberg anotou, e Hallowell resumiu em 1926: para os ainos, o senhor do monte é também o senhor dos ursos. De um lado é homem, do outro é um urso enorme, e todos os ursos são da gente dele. Matar um urso é mandar a alma dele de volta ao seu senhor, e espera-se que ela volte à terra."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Não fui eu, avô",
+     "texto": [
+      "Na Sibéria, Maria Czaplicka anotou uma fala que dá como típica do caçador diante do urso morto: não fui eu, avô; foram os russos que te mataram por meio de mim; não te zangues comigo. Coriacos, kamchadais e iucaguires dizem isso. Do outro lado do mundo, entre os ojíbuas, o viajante Henry ouviu dizerem ao urso que quem o matou foi um inglês."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Entre os finlandeses, os povos da Sibéria e os ojíbuas, nada prova contato: é semelhança, e a explicação é uma hipótese. A de Hallowell, em 1926, é a de uma raiz comum. Os costumes do urso se espalham pelos mesmos lugares que outros traços antigos, como a vida em torno da rena e do caribu e o sapato de neve. Para ele, um culto do urso fazia parte de uma antiga cultura do Norte, nascida no Velho Mundo e ligada à caça da rena.",
+      "Entre vizinhos, a pergunta é outra. O japonês Ryuzo Torii achou que a grande festa do urso passou dos guiliaques (nivkhs) para os ainos. Hallowell achou difícil dizer em que direção foi o empréstimo."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Parecer não é provar. Hallowell mesmo avisou que é ingênuo achar que o que ficou do Paleolítico mostra as atitudes mais antigas da gente diante dos bichos.",
+      "O caso dos ossos de urso nas grutas da Europa mostra o risco. Emil Bächler e outros viram crânios arrumados de propósito, num culto dos neandertais. Para Ina Wunn, os ursos hibernam e morrem nas grutas, e o vento, a água e o sedimento explicam a arrumação: não há prova clara de culto."
+     ],
+     "afirma": [
+      "f4",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "No canto 46 do Kalevala, Väinämöinen conta de onde veio Otso, o urso: não nasceu mendigo nem foi embalado numa manjedoura. Nasceu no céu, na terra da Lua, nos ombros de Otava, com as filhas da criação. Uma moça que andava pelo céu jogou lã no mar e pelo nos rios; as águas os levaram até uma ilha de mata. Mielikki, a dona da floresta, costurou a lã e o pelo, pôs a trouxa num cesto de casca de bétula, pendurou-o com correntes de ouro no alto de um pinheiro e ali embalou o filhote até ele ganhar vida.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Kalevala, canto 46, na tradução inglesa de John Martin Crawford (1888)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Para os ainos, o senhor do monte é o senhor dos ursos: de um lado é homem, do outro é um urso de verdade, só que muito grande, e todos os outros ursos são da gente dele. Por isso o urso merece o maior respeito. Matar um urso é mandar a alma dele de volta para o seu senhor, e espera-se que ela volte à terra, num ciclo de enorme importância.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os ainos, como Lev Sternberg anotou e A. Irving Hallowell resumiu em Bear Ceremonialism in the Northern Hemisphere (1926)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Muitos caçadores do Norte pedem desculpas ao urso e jogam a culpa em outro. Uma fala que Maria Czaplicka dá como típica na Sibéria diz: não fui eu, avô; foram os russos que te mataram por meio de mim; estou triste, estou muito triste, não te zangues comigo. Os coriacos, os kamchadais e os iucaguires dizem isso. Entre os ojíbuas, no relato de Henry, o urso ouve que quem o matou foi um inglês, não eles.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "caçadores da Sibéria e ojíbuas, nas falas anotadas por Maria Czaplicka e por Henry e citadas por Hallowell (1926)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "leitura",
+   "texto": "Hallowell comparou, em 1926, os costumes do urso do nordeste da América ao norte da Europa e perguntou se eram desenvolvimentos paralelos, sem ligação, ou se tinham uma raiz histórica comum. Ficou com a segunda: os costumes do urso se espalham pelos mesmos lugares que outros traços antigos dos dois continentes, como a vida em torno da rena e do caribu e o sapato de neve. Concluiu que era mais do que provável que um culto do urso fizesse parte de uma antiga cultura do Norte, nascida no Velho Mundo e ligada à caça da rena. No começo do mesmo estudo, avisa que é ingênuo achar que o que ficou do Paleolítico mostra as atitudes mais antigas da gente diante dos bichos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A. Irving Hallowell, Bear Ceremonialism in the Northern Hemisphere (1926)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Os ainos de Hokkaido e de Sacalina faziam uma grande festa do urso, com um filhote criado na aldeia, mas os ainos das Curilas não a conheciam. De onde veio essa festa?",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Ryuzo Torii e A. Irving Hallowell, em Hallowell (1926)",
+   "lados": [
+    {
+     "texto": "O japonês Ryuzo Torii concluiu que a festa não era costume dos ainos antigos e que passou dos guiliaques (nivkhs) para os ainos de Hokkaido e de Sacalina, e não o contrário.",
+     "de_quem": "Ryuzo Torii, citado por Hallowell (1926)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Hallowell achou difícil dizer quem passou a festa a quem. Para ele, a festa feita de tempos em tempos é provavelmente mais nova que os ritos da caçada, que se espalham muito mais, e a direção do empréstimo só se resolve sabendo mais sobre os ritos simples de toda a região.",
+     "de_quem": "A. Irving Hallowell (1926)",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Houve um culto do urso entre os neandertais, no Paleolítico Médio? A ideia veio de ossos de urso das cavernas achados em grutas da Europa e ainda se discute.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os trabalhos de Emil Bächler, de André Leroi-Gourhan e de Ina Wunn (2000) que ela cita não foram abertos.",
+   "de_quem": "Emil Bächler e Ina Wunn, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "Emil Bächler achou ossos de urso na Suíça e na Eslovênia, e André Leroi-Gourhan achou crânios de urso em círculo na Borgonha. Para os defensores da ideia, os ossos foram arrumados de propósito, numa cerimônia.",
+     "de_quem": "Emil Bächler e os defensores do culto do urso, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Para Ina Wunn, se os neandertais cultuassem ursos, haveria sinais nos acampamentos deles, mas os ossos estão quase todos em grutas, onde os ursos hibernam e morrem. A arrumação seria obra do vento, da água e do sedimento: não há prova clara de culto.",
+     "de_quem": "Ina Wunn (2000), segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-urso-sagrado-norte-c1",
+   "tipo": "pergunta",
+   "frente": "No Kalevala, onde nasceu Otso, o urso?",
+   "verso": "No céu, na terra da Lua, nos ombros de Otava. Mielikki, a dona da floresta, o embalou no alto de um pinheiro."
+  },
+  {
+   "id": "v-urso-sagrado-norte-c2",
+   "tipo": "pergunta",
+   "frente": "Que hipótese Hallowell propôs em 1926 para os costumes do urso?",
+   "verso": "Uma raiz comum: um culto do urso que fazia parte de uma antiga cultura do Norte, nascida no Velho Mundo e ligada à caça da rena."
+  },
+  {
+   "id": "v-urso-sagrado-norte-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10bb-urso-sami"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "A. Irving Hallowell, Bear Ceremonialism in the Northern Hemisphere (1926), no Internet Archive",
+    "url": "https://archive.org/details/IA41547301_0065",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O estudo que juntou os costumes do urso do Norte inteiro, povo por povo."
+  },
+  {
+   "site": {
+    "titulo": "Kalevala, tradução inglesa de John Martin Crawford (1888), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/5186",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O canto 46, Otso the Honey-eater, inteiro."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém dos povos aino, sámi, nivkh ou anishinaabe."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "A. Irving Hallowell, Bear Ceremonialism in the Northern Hemisphere, American Anthropologist 28 (1926), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/IA41547301_0065",
+   "autor": "A. Irving Hallowell",
+   "ano": 1926,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Kalevala, canto 46 (Otso the Honey-eater), tradução inglesa de John Martin Crawford (1888), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/5186",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Bear worship (seção sobre o Paleolítico)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Bear_worship",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Etapa 4 (25/12/2026). O animismo já usa Hallowell para os nomes do urso (avô, velho); aqui ele entra pela pergunta da convergência, pelas falas de desculpa e pela hipótese da raiz comum. Que os costumes seguem vivos hoje não foi conferido numa fonte aberta. Conferido em 25/12/2026: Hallowell, o Kalevala de Crawford e a Wikipedia relidos; os blocos dos ainos e da Sibéria agora dizem quem anotou."
+}
