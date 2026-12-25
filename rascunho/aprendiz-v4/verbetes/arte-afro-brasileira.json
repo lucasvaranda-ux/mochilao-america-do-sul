@@ -25,7 +25,7 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Na arte afro-brasileira, duas histórias se cruzam no século 20. Esculturas e objetos de terreiro, apreendidos pela polícia como prova de crime, ficaram quase sempre sem o nome de quem os fez. Ao mesmo tempo, artistas como Mestre Didi, sacerdote e escultor, e Rubem Valentim, artista de Salvador, levaram as ferramentas dos orixás para a Bienal e para a praça."
+      "Na arte afro-brasileira, duas histórias se cruzam. Esculturas e objetos de terreiro, levados pela polícia como prova de crime, ficaram quase sempre sem o nome de quem os fez. No século 20, artistas como Mestre Didi, sacerdote e escultor, e Rubem Valentim, de Salvador, levaram a arte nascida desse mundo sagrado para a Bienal de São Paulo e para uma praça."
      ],
      "afirma": [
       "f1",
@@ -45,8 +45,8 @@
      "id": "b2",
      "titulo": "As peças apreendidas",
      "texto": [
-      "Nas primeiras décadas da República, mães e pais de santo eram acusados de curandeiros e charlatães, crimes do Código Penal de 1890. Os objetos dos rituais iam para a polícia como prova. Muitos se perderam; os que restaram viraram coleções de museu, sem o nome de quem os esculpiu.",
-      "Em 1938, o serviço federal do patrimônio, hoje Iphan, mandou registrar 519 dessas peças. Foi o primeiro registro etnográfico do país, e a coleção recebeu o nome que a época lhe deu: Museu de Magia Negra."
+      "Nas primeiras décadas da República, mães e pais de santo eram acusados de curandeiros e charlatães, crimes do Código Penal de 1890. No Rio de Janeiro, os objetos dos rituais iam para a polícia como prova de crime. Já no tempo da monarquia, a Polícia da Corte levava esculturas dos cultos africanos. Muitas se perderam; as que restaram viraram coleções de museu, sem o nome de quem as esculpiu.",
+      "Em 1938, o serviço federal do patrimônio, hoje Iphan, mandou registrar as peças sagradas apreendidas no Rio, que então eram cerca de 200. Foi o primeiro registro etnográfico do país, e a coleção recebeu um nome carregado de preconceito: Museu de Magia Negra. Em 1945, ela passou a fazer parte do que hoje é o Museu da Polícia Civil do Rio de Janeiro. Segundo o Museu da República, hoje são 519 peças."
      ],
      "afirma": [
       "f1",
@@ -58,7 +58,8 @@
      "id": "b3",
      "titulo": "O sacerdote-escultor e a riscadura",
      "texto": [
-      "Rubem Valentim, de Salvador, trabalhou desde os anos 1950 com as ferramentas de Ogum, Oxóssi e Oxumaré, reorganizadas numa linguagem plástica própria, em que a geometria era só um meio. Chamou essa língua de riscadura brasileira. Em 1978 ergueu na praça da Sé, em São Paulo, um marco de concreto com mais de oito metros, feito do oxê de Xangô e do tridente de Exu.",
+      "Rubem Valentim nasceu em Salvador e frequentava terreiros de candomblé. Em 1953 ou 1954, quando fazia coisas abstratas, começou a trabalhar com os ferros de Ossaim e as ferramentas de Ogum, Oxóssi e Oxumaré. Por volta de 1960, passou a adaptar e reorganizar esses emblemas numa linguagem plástica própria, que chamou de riscadura brasileira.",
+      "Em 1978 ergueu na praça da Sé, no centro de São Paulo, o Marco sincrético da cultura afro-brasileira: mais de oito metros de concreto armado, feitos a partir do oxê de Xangô e do tridente de Exu.",
       "Na Bienal de São Paulo de 1996, a sala de Mestre Didi o apresentava como sacerdote-escultor: ele esculpe e faz objetos para os rituais, e as obras se leem dentro do mito de onde vêm."
      ],
      "afirma": [
@@ -67,16 +68,93 @@
      ]
     },
     {
+     "t": "citacao",
+     "texto": "passei a ver nos instrumentos simbólicos, nas ferramentas do candomblé, nos abebês, nos paxorôs, nos oxês, um tipo de “fala”, uma poética visual brasileira capaz de configurar e sintetizar adequadamente todo o núcleo do meu interesse como artista.",
+     "obra": "Manifesto ainda que tardio",
+     "onde": "1976, citado por Rafael Marino (2021)",
+     "autor": "Rubem Valentim",
+     "fonte": "s3"
+    },
+    {
      "t": "texto",
      "id": "b4",
      "titulo": "Nosso Sagrado",
      "texto": [
-      "Em 2017, o povo de santo lançou a campanha Liberte Nosso Sagrado. No fim de 2018, uma comitiva liderada por Mãe Meninazinha de Oxum propôs levar os objetos da polícia para o Museu da República, desde que lideranças de santo e técnicos do museu cuidassem juntos do acervo.",
-      "As peças chegaram ao museu em 21 de setembro de 2020. O grupo trocou o nome da coleção: agora é Acervo Nosso Sagrado."
+      "Em 2017, o povo de santo juntou autoridades, artistas e movimentos sociais na campanha Liberte Nosso Sagrado. No fim de 2018, uma comitiva liderada por Mãe Meninazinha de Oxum, autoridade do candomblé, propôs levar os objetos para o Museu da República, desde que lideranças de santo e técnicos do museu cuidassem juntos do acervo.",
+      "As peças chegaram ao museu em 21 de setembro de 2020. O grupo de trabalho que cuida delas trocou o nome da coleção: agora é Acervo Nosso Sagrado."
      ],
      "afirma": [
       "f2"
      ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1890,
+      "ate": 2020,
+      "marcos": [
+       {
+        "ano": 1890,
+        "titulo": "Código Penal: mães e pais de santo viram réus",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1938,
+        "titulo": "Registro de cerca de 200 peças, com o nome de magia negra",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1945,
+        "titulo": "A coleção vai para o atual Museu da Polícia Civil",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1953,
+        "data": "1953 ou 1954",
+        "titulo": "Valentim começa com as ferramentas dos orixás",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1976,
+        "titulo": "Valentim escreve o Manifesto ainda que tardio",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1978,
+        "titulo": "O Marco sincrético na praça da Sé",
+        "afirma": "f4"
+       },
+       {
+        "ano": 1983,
+        "titulo": "Sai o texto de Marianno Carneiro da Cunha",
+        "afirma": "f6"
+       },
+       {
+        "ano": 1996,
+        "titulo": "Mestre Didi na 23ª Bienal de São Paulo",
+        "afirma": "f3"
+       },
+       {
+        "ano": 2017,
+        "titulo": "Campanha Liberte Nosso Sagrado",
+        "afirma": "f2"
+       },
+       {
+        "ano": 2018,
+        "data": "fim do ano",
+        "titulo": "Mãe Meninazinha propõe o Museu da República",
+        "afirma": "f2"
+       },
+       {
+        "ano": 2020,
+        "data": "21 de setembro",
+        "titulo": "O acervo chega ao Museu da República",
+        "afirma": "f2"
+       }
+      ]
+     },
+     "descricao": "Linha do tempo de 1890 a 2020: o Código Penal de 1890; o registro de cerca de 200 peças em 1938, com o nome Museu de Magia Negra; a coleção no atual Museu da Polícia Civil em 1945; Valentim e as ferramentas dos orixás em 1953 ou 1954; o Manifesto ainda que tardio em 1976; o Marco sincrético na praça da Sé em 1978; o texto de Marianno Carneiro da Cunha em 1983; Mestre Didi na Bienal de 1996; a campanha Liberte Nosso Sagrado em 2017; a proposta de Mãe Meninazinha de Oxum no fim de 2018; e a chegada do acervo ao Museu da República em 21 de setembro de 2020."
     }
    ]
   },
@@ -89,7 +167,7 @@
      "id": "b5",
      "titulo": "Os nomes que faltam",
      "texto": [
-      "Quem estuda essas coleções tenta achar as mãos por trás das peças. Em 1983, o pesquisador Marianno Carneiro da Cunha viu nelas uma tradição nagô-iorubana criada no Brasil e um ateliê baiano de grande renome, que deve ter trabalhado até os anos 1930. A historiadora Marta Heloísa Leuba Salum segue essa pista: a maioria desses artistas continua sem nome.",
+      "Quem estuda essas coleções tenta achar as mãos por trás das peças. A historiadora Marta Heloísa Leuba Salum lembra que a grande maioria dos artistas africanos e afro-brasileiros do passado continua sem nome. Ela segue a pista de Marianno Carneiro da Cunha: num texto publicado em 1983, depois da sua morte, ele viu nessas esculturas uma tradição estética nagô-iorubana criada no Brasil e um ateliê baiano de grande renome, que deve ter trabalhado até os anos 1930.",
       "Na rua, o que ficou à vista é o marco de Valentim na praça da Sé, com o oxê de Xangô no centro de São Paulo."
      ],
      "afirma": [
@@ -114,7 +192,7 @@
      "id": "b6",
      "titulo": "A polícia e o povo de santo",
      "texto": [
-      "Para a polícia da Primeira República, os objetos eram prova de crime, e o registro de 1938 os chamou de magia negra. Para o povo de santo, eram e são sagrados. Mãe Meninazinha de Oxum resume assim: não houve crime, o que houve foi desrespeito, ignorância e racismo religioso."
+      "Para a polícia da Primeira República, os objetos eram prova de crime, e o registro de 1938 os chamou de magia negra. Para o povo de santo, eram e são sagrados. Mãe Meninazinha de Oxum repete com firmeza: não houve crime, o que houve foi desrespeito, ignorância e racismo religioso."
      ],
      "afirma": [
       "f1",
@@ -126,7 +204,7 @@
      "id": "b7",
      "titulo": "Os críticos diante de Valentim",
      "texto": [
-      "Valentim dizia que nunca foi concreto e que a geometria era só um meio. Mesmo assim, os críticos brigam sobre o resultado. Para Paulo Sergio Duarte, juntar os sinais do candomblé e a arte abstrata não deu certo. Para Rafael Marino, Valentim não era folclórico: buscou uma língua universal a partir dos sinais afro-brasileiros."
+      "Valentim escreveu que a geometria é apenas um meio e disse que nunca foi concreto. Mesmo assim, os críticos discutem o resultado. Para Paulo Sergio Duarte, o esforço de toda a vida de Valentim para juntar os símbolos das religiões afro-brasileiras e a arte abstrata não deu certo. Para Rafael Marino, essa crítica não tem fundamento: Valentim fugiu das visões folclóricas e caricatas e buscou, nas palavras dele, uma linguagem universal, mas de caráter brasileiro."
      ],
      "afirma": [
       "f4",
@@ -140,7 +218,7 @@
   {
    "id": "f1",
    "tipo": "fato",
-   "texto": "Nas primeiras décadas da República, mães e pais de santo foram acusados de curandeiros, charlatães e outros crimes do Código Penal de 1890, e os objetos dos seus rituais, apreendidos como prova de crime, foram para o que hoje é o Museu da Polícia Civil. Em 1938, o Serviço do Patrimônio Histórico e Artístico Nacional, hoje Iphan, mandou registrar essas peças sagradas, no primeiro registro etnográfico do país, com o nome de Coleção Museu de Magia Negra. São 519 peças.",
+   "texto": "Nas primeiras décadas da República, mães e pais de santo foram acusados de curandeiros, charlatães e outros crimes do Código Penal de 1890, e os objetos dos seus rituais foram apreendidos como prova de crime. Em 1938, o Serviço do Patrimônio Histórico e Artístico Nacional, hoje Iphan, mandou registrar essas peças sagradas, que então eram cerca de 200: foi o primeiro registro etnográfico do país. Elas receberam o nome de Coleção Museu de Magia Negra, que o museu lê como sinal do preconceito contra a cultura afro-brasileira. Em 1945, a coleção passou a fazer parte do que hoje é o Museu da Polícia Civil do Estado do Rio de Janeiro. Segundo o Museu da República, ela reúne 519 peças, apreendidas pela polícia em casas de santo da cidade do Rio de Janeiro.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
@@ -149,7 +227,7 @@
   {
    "id": "f2",
    "tipo": "fato",
-   "texto": "Em 2017, o povo de santo juntou autoridades, artistas e movimentos sociais na campanha Liberte Nosso Sagrado. No fim de 2018, uma comitiva liderada por Mãe Meninazinha de Oxum, autoridade do candomblé, propôs levar os objetos ao Museu da República, com uma condição: um grupo de lideranças de santo e de técnicos do museu cuidaria junto do acervo. As peças chegaram ao museu em 21 de setembro de 2020, e uma das primeiras medidas do grupo foi trocar o nome para Acervo Nosso Sagrado. Mãe Meninazinha repete que não houve crime: o que houve foi desrespeito, ignorância e racismo religioso.",
+   "texto": "Em 2017, o povo de santo juntou autoridades políticas, artistas e movimentos sociais na campanha Liberte Nosso Sagrado. No fim de 2018, uma comitiva liderada por Mãe Meninazinha de Oxum, autoridade do candomblé, propôs levar os objetos sagrados ao Museu da República, com uma condição: um grupo de lideranças de santo e de técnicos do museu cuidaria junto do acervo. As peças chegaram ao museu em 21 de setembro de 2020, e uma das primeiras medidas do Grupo de Trabalho de Santo foi trocar o nome para Acervo Nosso Sagrado. Mãe Meninazinha repete com firmeza que não houve crime: o que houve foi desrespeito, ignorância e racismo religioso.",
    "fonte": "s1",
    "certeza": "alta",
    "ressalva": "",
@@ -167,7 +245,7 @@
   {
    "id": "f4",
    "tipo": "fato",
-   "texto": "Rubem Valentim nasceu e passou boa parte da vida em Salvador. Desde o começo dos anos 1950 trabalhou com as ferramentas de Ogum, Oxóssi e Oxumaré, reorganizadas numa linguagem plástica e simbólica própria, que chamou de riscadura brasileira. No Manifesto ainda que tardio, de 1976, recusou os tropicalismos do nefando kitsch. Em 1978 fez o Marco sincrético da cultura afro-brasileira, uma estrutura de concreto armado com mais de oito metros, na praça da Sé, em São Paulo, a partir do oxê de Xangô e do tridente de Exu. Dizia: nunca fui concreto, sempre fui um construtivo, e a geometria é apenas um meio.",
+   "texto": "Rubem Valentim, artista negro e autodidata, de origem pobre, nasceu e passou boa parte da vida em Salvador, e também frequentava terreiros de candomblé. Em 1953 ou 1954, quando fazia coisas abstratas, começou a trabalhar com os ferros de Ossaim e as ferramentas de Ogum, Oxóssi e Oxumaré, entre outros emblemas dos orixás. Por volta de 1959 e 1960, esses emblemas passaram a ser adaptados e reorganizados numa linguagem plástica e simbólica própria, e ele chamou o que fazia de riscadura brasileira. No Manifesto ainda que tardio, de 1976, escreveu que passou a ver nas ferramentas do candomblé um tipo de fala, que a geometria é apenas um meio e que evitava cair nos tropicalismos, no nefando kitsch. Também disse que nunca foi concreto e que sempre foi um construtivo. Em 1978 fez o Marco sincrético da cultura afro-brasileira, com mais de oito metros de altura em concreto armado, na praça da Sé, no centro de São Paulo, estruturado a partir do oxê de Xangô e do tridente de Exu.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
@@ -176,7 +254,7 @@
   {
    "id": "f5",
    "tipo": "disputa",
-   "texto": "Os críticos discutem se Rubem Valentim conseguiu juntar os sinais do candomblé e a arte abstrata.",
+   "texto": "Os críticos discutem se Rubem Valentim conseguiu juntar os símbolos das religiões afro-brasileiras e a arte abstrata.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
@@ -184,12 +262,12 @@
    "conferido_em": "2026-12-25",
    "lados": [
     {
-     "texto": "Para o crítico Paulo Sergio Duarte, o esforço de Valentim para unir a simbologia religiosa afro-brasileira e a arte abstrata não deu certo.",
-     "de_quem": "Paulo Sergio Duarte, citado por Rafael Marino (2021)",
+     "texto": "Para o crítico Paulo Sergio Duarte, no ensaio Moderno fora dos eixos (1998), o esforço de toda a vida de Valentim para promover o encontro do universo simbólico das religiões afro-brasileiras com a arte abstrata não teve sucesso.",
+     "de_quem": "Paulo Sergio Duarte (1998), citado por Rafael Marino (2021)",
      "fonte": "s3"
     },
     {
-     "texto": "Para Rafael Marino, essa crítica não tem fundamento: Valentim não era folclórico nem buscava o exótico, e procurou uma linguagem universal a partir da iconografia afro-brasileira, dando forma abstrata às fontes da diáspora africana.",
+     "texto": "Para Rafael Marino, essa crítica carece de fundamento e parece mais uma recusa do que uma análise. Ele lê a obra de Valentim como fuga das visões folclóricas e caricatas e dos tropicalismos exotizantes, em busca do que o próprio artista chamou de linguagem universal, mas de caráter brasileiro.",
      "de_quem": "Rafael Marino (2021)",
      "fonte": "s3"
     }
@@ -198,7 +276,7 @@
   {
    "id": "f6",
    "tipo": "leitura",
-   "texto": "A grande maioria dos artistas africanos e afro-brasileiros do passado continua anônima. Peças dos cultos africanos vinham sendo apreendidas pela polícia; muitas não existem mais ou não se sabe onde estão, e as poucas estatuetas que restam formam coleções de museus. Em 1983, num texto publicado depois da sua morte, Arte afro-brasileira, Marianno Carneiro da Cunha traçou uma tradição estética nagô-iorubana criada no Brasil e atribuiu um grupo de esculturas a um ateliê baiano de grande renome, que deve ter durado até a década de 1930.",
+   "texto": "A grande maioria dos artistas africanos e afro-brasileiros do passado permanece no anonimato. Esculturas dos cultos africanos vinham sendo apreendidas pela Polícia da Corte já no Brasil da monarquia; muitas não existem mais ou não se sabe onde estão, e as poucas estatuetas que restam formam coleções de museus. Num texto publicado em 1983, depois da sua morte, Marianno Carneiro da Cunha traçou uma tradição estética nagô-iorubana criada no Brasil e atribuiu um grupo de esculturas a um ateliê baiano de grande renome, que deve ter durado até a década de 1930.",
    "fonte": "s4",
    "certeza": "alta",
    "ressalva": "",
@@ -242,6 +320,14 @@
     "visto_em": "2026-12-25"
    },
    "por_que": "Um artigo aberto sobre Valentim, com as falas dele e o que os críticos disseram."
+  },
+  {
+   "site": {
+    "titulo": "Marta Heloísa Leuba Salum, Vistas sobre arte africana no Brasil (Anais do Museu Paulista, 2017)",
+    "url": "https://www.scielo.br/j/anaismp/a/6BQDpJ55tHbSYmvKWYQHFDv/?lang=pt",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Um artigo aberto que segue a pista dos escultores sem nome das peças afro-brasileiras guardadas em museus."
   }
  ],
  "perguntas": [
@@ -290,5 +376,5 @@
    "url": "https://www.scielo.br/j/anaismp/a/6BQDpJ55tHbSYmvKWYQHFDv/?lang=pt"
   }
  ],
- "sobre": "Molde episódio, tipo periodo. Sem imagem: as obras de Mestre Didi e de Rubem Valentim ainda têm direito autoral, e não se fotografa aqui o acervo sagrado. Hosts que recusaram a conexão: museudarepublica.museus.gov.br (o artigo do museu de 2021) e agenciabrasil.ebc.com.br; a história do acervo vem da página que o próprio Museu da República publicou no Google Arts & Culture, em inglês, traduzida pelo Aprendiz. A Enciclopédia Itaú Cultural respondeu 403. Ficaram de fora: as datas de vida de Mestre Didi, Magiciens de la terre (1989), o Museu Afro Brasil e Emanoel Araujo, Abdias Nascimento e o Museu de Arte Negra."
+ "sobre": "Molde episódio, tipo periodo. Sem imagem: as obras de Mestre Didi e de Rubem Valentim ainda têm direito autoral, e não se fotografa aqui o acervo sagrado. A história do acervo vem da página que o próprio Museu da República publicou no Google Arts & Culture, em inglês, traduzida pelo Aprendiz. Conferência de 25/12/2026: todas as fontes foram reabertas. Corrigido: o registro de 1938 foi de cerca de 200 peças, não de 519 (519 é o total que o museu conta hoje); entrou o ano de 1945, quando a coleção passou ao atual Museu da Polícia Civil; Valentim começou com as ferramentas em 1953 ou 1954 (não \"desde o começo dos anos 1950\"); as frases dele deixaram de ser juntadas numa só (nunca fui concreto vem de uma fala citada por Marino, a geometria é apenas um meio vem do manifesto de 1976); o segundo lado da disputa foi reescrito com as palavras de Marino; a conexão candomblé para arte afro-brasileira trocou a fonte (o artigo de Paiva não liga Mestre Didi ao candomblé) pelo artigo de Marino; a conexão dos orixás passou de tecnica para influencia. Entraram a citação do manifesto e a linha do episódio. Divergência anotada: Duarte Cândido e Rosa (Boletim do Museu Paraense Emílio Goeldi, 2021, na SciELO) contam 523 objetos e chamam a campanha de Libertem nosso sagrado; o nome mais usado, Liberte Nosso Sagrado, não pôde ser conferido numa página em português do museu. Hosts que recusaram a conexão: museudarepublica.museus.gov.br, agenciabrasil.ebc.com.br, periodicos.ufrn.br (o artigo de Alexandre Fernandes Corrêa sobre a Coleção Museu de Magia Negra) e www.brasildefato.com.br. A Enciclopédia Itaú Cultural respondeu 403. Ficaram de fora: as datas de vida de Mestre Didi, Magiciens de la terre (1989), o Museu Afro Brasil e Emanoel Araujo, Abdias Nascimento e o Museu de Arte Negra."
 }
