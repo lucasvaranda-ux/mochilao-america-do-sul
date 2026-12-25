@@ -11,7 +11,7 @@
 // respostas, "E você?" e a volta à U1); os fios da última sessão recolhidos e os dois lados da U28; os brinquedos
 // Troque a lente e Advogado do outro lado (o outro lado só depois da resposta); Lição de casa, Caderno e busca com a
 // volta 3; as 8 cenas novas no banco de prova (exemplo e args de verdade, 390 e 1440, claro e escuro, com e sem
-// movimento reduzido); sem internet nos dois endereços (service worker v6, as unidades, as lentes e as fotos
+// movimento reduzido); sem internet nos dois endereços (service worker v7, as unidades, as lentes e as fotos
 // guardadas); exportar, apagar e importar o Caderno com as respostas do jl; e todas as sessões das quatro voltas abrindo.
 // K (volta 4, verbetes e entrada livre; tudo pelos dados, com 2 ou com 1.030 verbetes): a rota #/p/<id> e com seção em
 // 390, 1280, 1440 e 1920, claro e escuro (painel ao lado do atlas no computador); o Voltar e o Esc de um ponto a outro;
@@ -177,7 +177,7 @@ if (faz('modos')) await seguro('modos', async () => {
   ok(r.status === 200 && /<title>Aprendiz<\/title>/.test(html) && /manifest-app\.webmanifest/.test(html), 'aprendiz.localhost/: o middleware serve a casca com o título e o manifesto do app');
   ok(meta && r.headers.get('content-security-policy') === meta + "; frame-ancestors 'none'" && r.headers.get('x-robots-tag') === 'noindex', 'a CSP do cabeçalho é a do <meta> mais frame-ancestors, e noindex');
   const sw = await pede(APP + '/aprendiz/sw.js');
-  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v6'/.test(await sw.text()), 'sw.js na versão v6, com Service-Worker-Allowed: /');
+  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v7'/.test(await sw.text()), 'sw.js na versão v7, com Service-Worker-Allowed: /');
   const red = await pede(APP + '/peru');
   ok([307, 308].includes(red.status) && red.headers.get('location') === '/', 'no endereço do app, /peru volta para /');
   const m = await pede(MOCH + '/aprendiz');
@@ -608,7 +608,7 @@ if (faz('banco')) await seguro('banco', async () => {
 
 // =====================================================================================================================
 if (faz('offline')) await seguro('offline', async () => {
-  secao('H. Sem internet: service worker v6 nos dois endereços');
+  secao('H. Sem internet: service worker v7 nos dois endereços');
   const s2 = await inicia({ porta: 0 });
   const BASE2 = 'http://aprendiz.localhost:' + s2.porta, MOCH2 = 'http://localhost:' + s2.porta;
   // as fotos que as unidades pedem (as dos verbetes só entram com o ponto aberto: seção K)
@@ -635,7 +635,7 @@ if (faz('offline')) await seguro('offline', async () => {
       const im = await caches.open('aprendiz-img'); out.img = (await im.keys()).filter(q => /-640\.webp$/.test(q.url)).length;
       return out;
     });
-    ok(cx.ks.includes('aprendiz-casca-v6') && cx.unidades === UNIDADES.length && cx.lentes, nome + ': casca v6, as ' + UNIDADES.length + ' unidades e as lentes guardadas (' + cx.unidades + ')');
+    ok(cx.ks.includes('aprendiz-casca-v7') && cx.unidades === UNIDADES.length && cx.lentes, nome + ': casca v7, as ' + UNIDADES.length + ' unidades e as lentes guardadas (' + cx.unidades + ')');
     ok(cx.img >= imagens, nome + ': as ' + imagens + ' fotos de 640 px das unidades guardadas (' + cx.img + ')');
     // sem rede: a casca, uma unidade da volta 3 nunca aberta (com foto e cena), os brinquedos das lentes e a tabela
     await A.ctx.setOffline(true);
@@ -1390,7 +1390,7 @@ if (faz('verbetes')) await seguro('verbetes-offline', async () => {
     let guardou = false;
     try { await A.p.waitForFunction(async id => { const c = await caches.open('aprendiz-verbetes'); return (await c.keys()).some(q => new URL(q.url).pathname.endsWith('/dados/v/' + id + '.json')); }, V0b.id, { timeout: 8000, polling: 300 }); guardou = true; } catch { /* conta abaixo */ }
     const ks = await A.p.evaluate(() => caches.keys());
-    ok(guardou && ks.includes('aprendiz-casca-v6') && ks.includes('aprendiz-verbetes'), nome + ': casca v6, e o verbete aberto guardado no cache aprendiz-verbetes');
+    ok(guardou && ks.includes('aprendiz-casca-v7') && ks.includes('aprendiz-verbetes'), nome + ': casca v7, e o verbete aberto guardado no cache aprendiz-verbetes');
     ok(!!(await guarda(A.p, 'ponto', V0b.id)), nome + ': abrir o ponto o registra no aparelho (entra em "os pontos que abri")');
     // "Guardar a trilha inteira e os pontos que abri", pelo botão (no celular, pelo menu Mais)
     await vaiA(A.p, '#/trilha'); await pronto(A.p, 'trilha');

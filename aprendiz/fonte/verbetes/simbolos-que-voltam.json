@@ -1,0 +1,316 @@
+{
+ "v": 1,
+ "no": "simbolos-que-voltam",
+ "lote": "g18ig",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Ankh",
+  "Cruz ansata",
+  "Olho de Hórus",
+  "Wedjat",
+  "Dharmachakra",
+  "Roda do Dharma",
+  "Mãos em negativo"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Por que as mesmas formas voltam em tantos povos? Os cristãos dizem que a cruz é o sinal da paixão de Cristo. Os egípcios tinham o olho de Hórus, arrancado e curado. Os budistas contam que o Buda pôs a rodar, em Benares, a roda da verdade. E na Patagônia há mais de duas mil mãos pintadas numa caverna.",
+      "A pergunta é se a forma traz o sentido junto, ou se cada povo põe na forma o seu."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "O que quer dizer a forma, para quem a usa?",
+      "linhas": [
+       {
+        "povo": "Cristãos (a cruz)",
+        "no": "coptas",
+        "afirma": "f1",
+        "parecido": "um sinal que dá vida",
+        "diferente": "a cruz é a paixão salvadora de Cristo",
+        "contato": "provado",
+        "conexao": "c-v4-g18ig-simbolos-serapeu"
+       },
+       {
+        "povo": "Egípcios (o olho de Hórus)",
+        "no": "religiao-egipcia",
+        "afirma": "f2",
+        "parecido": "um sinal ligado à vida",
+        "diferente": "o olho é de um deus, arrancado e curado",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Budistas (a roda)",
+        "no": "budismo",
+        "afirma": "f3",
+        "parecido": "o círculo que roda",
+        "diferente": "a roda é a do carro de um rei: a verdade posta em marcha",
+        "contato": "leitura"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com três linhas. Cristãos: a cruz é o sinal da paixão salvadora de Cristo, e no templo de Serápis, em Alexandria, um hieróglifo em forma de cruz foi lido como vida que virá. Egípcios: o olho de Hórus, arrancado por Set e curado por Thoth, deu vida a Osíris. Budistas: a roda da verdade, posta a rodar pelo Buda em Benares, que ninguém pode fazer voltar. Contato provado só na linha dos cristãos, que leram como seu o sinal egípcio; nas outras, só semelhança."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Cristãos: a cruz do Serapeu",
+     "texto": [
+      "Quando o templo de Serápis, em Alexandria, foi derrubado, acharam pedras com hieróglifos em forma de cruz. Os cristãos, para quem a cruz é o sinal da paixão salvadora de Cristo, tomaram o sinal como seu. Os que cultuavam Serápis diziam que ele servia aos dois. Alguns convertidos que liam hieróglifos disseram que o sinal queria dizer vida que virá.",
+      "Sócrates de Constantinopla, que conta a história, não acreditava que os sacerdotes egípcios soubessem de Cristo quando gravaram a cruz."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Egípcios: o olho de Hórus",
+     "texto": [
+      "Hórus lutou com Set, o assassino do pai dele. Set foi vencido, mas arrancou o olho direito de Hórus. Thoth obrigou Set a devolver o olho, recolocou-o no rosto de Hórus e o curou cuspindo nele.",
+      "Hórus deu esse olho a Osíris morto. Ao comê-lo, Osíris ganhou alma e força de vida, levantou-se e se tornou o senhor dos mortos."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-simbolos-que-voltam-wedjat"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Budistas: a roda da verdade",
+     "texto": [
+      "No sermão de Benares, quando o Buda termina de expor as quatro verdades, os deuses da terra gritam: a roda suprema da verdade foi posta a rodar pelo Bem-aventurado, e ninguém no universo, nem deus, nem Brahma, nem Mara, poderá fazê-la voltar."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Contato provado, um: no Serapeu de Alexandria, um sinal egípcio em forma de cruz foi lido pelos cristãos como seu, com o sentido de vida que virá. A forma ficou; o dono e o sentido mudaram.",
+      "Entre a cruz, o olho de Hórus e a roda do Buda, sem contato provado nestes textos. E as mãos da Cueva de las Manos mostram o outro lado: mais de duas mil, quase todas esquerdas, de crianças, jovens e adultos, pintadas por caçadores ao longo de milhares de anos. Delas temos a forma, as cores e as datas."
+     ],
+     "afirma": [
+      "f1",
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ig-simbolos-serapeu",
+      "c-v4-g18ig-simbolos-maos"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "A forma não carrega o sentido sozinha. Em 1896, Thomas Wilson escreveu que a linha reta, o círculo, a cruz e o triângulo são formas tão simples que podem ter sido inventadas e reinventadas em toda época e em todo lugar, cada vez com um sentido diferente, ou sem sentido nenhum. A suástica, achava ele, foi talvez a primeira forma feita com um sentido que passou de povo em povo; e mesmo dela o sentido do começo se perdeu.",
+      "Até o sentido de um sinal conhecido se discute. Rhys Davids, que traduziu o sermão de Benares, avisou que a roda do Buda é a roda do carro de um rei, a verdade posta em marcha, e não um círculo de causas sem começo, como outros leram."
+     ],
+     "afirma": [
+      "f6",
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Sócrates de Constantinopla conta que, quando o templo de Serápis, em Alexandria, foi derrubado, acharam pedras com hieróglifos em forma de cruz. Os cristãos, que dizem que a cruz é o sinal da paixão salvadora de Cristo, tomaram o sinal como seu; os que cultuavam Serápis diziam que ele servia a Cristo e a Serápis, porque quer dizer uma coisa para uns e outra para outros. Alguns convertidos que conheciam os hieróglifos disseram que o sinal em forma de cruz queria dizer vida que virá, e os cristãos o receberam com alegria. Sócrates escreve que não consegue imaginar que os sacerdotes egípcios soubessem de Cristo quando gravaram a cruz.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Sócrates de Constantinopla, História eclesiástica, livro 5, capítulo 17, na tradução inglesa de A. C. Zenos (1890)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "O mito de Osíris, como Budge o resume, conta que Hórus, já adulto, foi atrás de Set, o assassino do pai, e lutou com ele. Set foi vencido, mas arrancou o olho direito de Hórus e ficou com ele. Thoth obrigou Set a devolver o olho, recolocou-o no rosto de Hórus e lhe devolveu a vista cuspindo nele. Hórus deu esse olho a Osíris morto; ao comê-lo, Osíris ganhou alma e força de vida, levantou-se e se tornou o senhor dos mortos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o mito egípcio de Osíris, Hórus e Set, como E. A. Wallis Budge o resume na introdução a The Book of the Dead",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No sermão de Benares, depois que o Buda expõe as quatro verdades, os deuses da terra gritam: em Benares, no eremitério de Migadaya, a roda suprema do império da verdade foi posta a rodar pelo Bem-aventurado, e ninguém, nem asceta, nem brâmane, nem deus, nem Brahma, nem Mara, nem ninguém no universo poderá fazê-la voltar.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Dhammacakkappavattana Sutta, o sermão de Benares, na tradução inglesa de T. W. Rhys Davids (Sacred Books of the East, volume 11, 1881)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Na Cueva de las Manos, no rio Pinturas, em Santa Cruz, na Patagônia argentina, a sequência de pinturas começa há 9.300 anos e dura mais de oito mil. Entre antes de 7.000 e 3.300 anos atrás, os caçadores deixaram grandes conjuntos de mãos em negativo, sobrepostas, em vermelho, roxo, laranja, ocre, amarelo, branco, preto e um pouco de verde. São mais de duas mil mãos, quase todas esquerdas, de crianças, jovens e adultos, homens e mulheres. O sítio entrou na lista do Patrimônio Mundial em 1999.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "leitura",
+   "texto": "T. W. Rhys Davids, que traduziu o sermão de Benares, escreveu que o nome dado a ele pelos primeiros budistas quer dizer pôr em marcha a roda do carro real do domínio da verdade, a fundação do reino da justiça, e não girar a roda da lei. Criticou quem leu a roda como o círculo de causas sem começo nem fim: para saber o que a figura queria dizer, é preciso olhar como a palavra era usada quando foi usada pela primeira vez.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "T. W. Rhys Davids, introdução ao Dhammacakkappavattana Sutta, Buddhist Suttas (Oxford, 1881)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Em 1896, Thomas Wilson, do Museu Nacional dos Estados Unidos, escreveu para o Instituto Smithsoniano que a linha reta, o círculo, a cruz e o triângulo são formas simples, fáceis de fazer, que podem ter sido inventadas e reinventadas em toda época e em todo canto do mundo, cada vez como invenção independente, com sentidos diferentes entre povos diferentes, ou sem sentido nenhum. Para ele, a suástica foi talvez a primeira feita com intenção e sentido contínuo, e passou de povo em povo, talvez mudando de sentido, até dar a volta ao mundo. Ele não tentou dizer onde nasceu nem o que queria dizer no começo, porque isso se perdeu.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Thomas Wilson, The Swastika, the Earliest Known Symbol, and Its Migration (Washington, Smithsonian, 1896)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-simbolos-que-voltam-c1",
+   "tipo": "pergunta",
+   "frente": "O que os convertidos de Alexandria disseram que queria dizer o hieróglifo em forma de cruz do Serapeu?",
+   "verso": "Vida que virá."
+  },
+  {
+   "id": "v-simbolos-que-voltam-c2",
+   "tipo": "pergunta",
+   "frente": "No mito resumido por Budge, quem cura o olho de Hórus?",
+   "verso": "Thoth: faz Set devolver o olho, recoloca-o e o cura cuspindo nele.",
+   "img": "i-v4-simbolos-que-voltam-wedjat"
+  },
+  {
+   "id": "v-simbolos-que-voltam-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ig-simbolos-serapeu"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Thomas Wilson, The Swastika (1896), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/40812",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O primeiro grande levantamento de uma forma que aparece em muitos povos, com a pergunta da viagem e da reinvenção."
+  },
+  {
+   "site": {
+    "titulo": "María Onetto e María Mercedes Podestá, Cueva de las Manos (2011), no Internet Archive",
+    "url": "https://archive.org/details/cueva-de-las-manos-an-outstanding-example-of-a-rock-art-site-in-south-america",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "As mãos da Patagônia, com as fases das pinturas e as datas."
+  }
+ ],
+ "perguntas": [
+  "como-falar-do-indizivel",
+  "o-que-e-belo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um cristão copta, um budista e um estudioso da arte rupestre da Patagônia."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Sócrates de Constantinopla, Ecclesiastical History, tradução de A. C. Zenos, em A Select Library of Nicene and Post-Nicene Fathers, segunda série, volume 2 (Nova York, 1890), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cu31924087124909",
+   "autor": "Sócrates de Constantinopla",
+   "ano": 1890,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "E. A. Wallis Budge, The Book of the Dead, introdução, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/7145",
+   "autor": "E. A. Wallis Budge",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "T. W. Rhys Davids (trad.), Buddhist Suttas, Sacred Books of the East, volume 11 (Oxford, 1881), Dhammacakkappavattana Sutta e introdução, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/buddhistsuttas00daviuoft",
+   "autor": "T. W. Rhys Davids",
+   "ano": 1881,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "María Onetto e María Mercedes Podestá, Cueva de las Manos: an outstanding example of a rock art site in South America, Adoranten (2011), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/cueva-de-las-manos-an-outstanding-example-of-a-rock-art-site-in-south-america",
+   "autor": "María Onetto e María Mercedes Podestá",
+   "ano": 2011,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Thomas Wilson, The Swastika, the Earliest Known Symbol, and Its Migration (Washington, Smithsonian Institution, 1896), prefácio, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/40812",
+   "autor": "Thomas Wilson",
+   "ano": 1896,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

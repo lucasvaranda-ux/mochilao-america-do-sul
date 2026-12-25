@@ -1,0 +1,288 @@
+{
+ "v": 1,
+ "no": "nome-deus-emprestado",
+ "lote": "g18ie",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Tupã",
+  "Dainichi",
+  "Tianzhu",
+  "Deusu",
+  "Pai Tupane",
+  "Questão dos termos",
+  "Term Question"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Quando os missionários chegaram ao Brasil, ao Japão e à China, a partir do século 16, precisavam de uma palavra para Deus na língua de quem ouvia.",
+      "A pergunta é que nome tomar emprestado, e o que vem junto com ele: o nome nunca chega vazio."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os tupis: o trovão vira Deus",
+     "texto": [
+      "Os tupinambás da Guanabara falavam ao frade franciscano André Thevet de um grande senhor, Toupan. Lá no alto, ele faz chover e trovejar; não para num lugar, vai de cá para lá e conta os seus segredos aos profetas deles. Thevet, que os chamava de bárbaros e soube disso por um intérprete francês, diz que não tinham nenhum jeito de rezar a ele.",
+      "Em 1549, o jesuíta Manuel da Nóbrega escreveu que os tupis só chamavam aos trovões Tupane, como quem diz coisa divina. Por isso, concluiu, os padres não tinham palavra mais conveniente para lhes falar de Deus do que Pai Tupane."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O Japão: de Dainichi a Deusu",
+     "texto": [
+      "No Japão, Francisco Xavier usou primeiro a palavra Dainichi, e os monges budistas da escola Shingon o receberam bem. Quando entendeu o que a palavra queria dizer para eles, trocou-a por Deusu, do português Deus. Os monges viram, então, que ele pregava outra religião."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A China: Tian, Shangdi e Tianzhu",
+     "texto": [
+      "Na China, Matteo Ricci escreveu um catecismo com Tianzhu, o Senhor do Céu, no título. Os jesuítas admitiam também Tian, o Céu, e Shangdi. Em 1693, o vigário apostólico Charles Maigrot proibiu esses dois nomes; em 1704, um decreto do papa Clemente XI também os proibiu e aprovou Tianzhu.",
+      "Em 1707, o legado do papa mandou os missionários responderem às autoridades chinesas que Shangdi e Tian não eram o verdadeiro Deus dos cristãos."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g13eb-tupa-nome-deus",
+      "c-v4-g18ie-nome-japao",
+      "c-v4-g18ie-nome-ricci"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Aqui a semelhança não é acaso: os três casos são da mesma Igreja católica, no mesmo século e no seguinte, diante do mesmo problema.",
+      "O que se repete é o problema, e as saídas são diferentes. No Brasil, o nome da terra ficou: Tupã. No Japão, foi trocado por uma palavra de fora. Na China, ficou um nome novo feito com palavras chinesas, e os nomes antigos foram proibidos."
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ie-nome-tonantzin"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Emprestar um nome é emprestar o que ele já diz. Os monges do Japão receberam bem quem falava de Dainichi, até perceberem que era outra religião; para os tupinambás, Toupan era um senhor do alto a quem não se rezava.",
+      "E não houve um acordo nem entre os cristãos. Entre os missionários protestantes da China, a briga se chamou questão do termo: propuseram-se Shin, Tianzhu e Shangdi, e Shangdi parecia ter a aprovação da maioria. A Igreja católica ficou com Tianzhu."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Os tupinambás falavam de um grande senhor, que chamavam em sua língua Toupan, e diziam que ele, estando lá no alto, faz chover e trovejar; que não para num lugar, mas vai de cá para lá, e que conta os seus grandes segredos aos profetas deles. Mas, segundo Thevet, não tinham nenhum modo de rezar a ele nem de o honrar, nem lugar feito para isso. Thevet, que os chama de bárbaros, diz que soube disso por um intérprete francês que vivia entre eles havia dez anos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os tupinambás da baía de Guanabara, segundo o frade franciscano André Thevet, Les singularitez de la France antarctique (1558), capítulo 28, na edição de Paul Gaffarel (1878)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Em 1549, o jesuíta Manuel da Nóbrega escreveu que os tupis da costa não adoravam coisa nenhuma nem conheciam a Deus: somente aos trovões chamavam Tupane, que é como quem diz coisa divina. E concluiu que os padres não tinham outro vocábulo mais conveniente para os trazer ao conhecimento de Deus do que chamá-lo Pai Tupane.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "No Japão, onde chegou em 1549, Francisco Xavier foi bem recebido pelos monges da escola budista Shingon porque usava a palavra Dainichi, ligada ao Buda Vairocana, para o Deus cristão. Quando aprendeu melhor as nuances religiosas da palavra, passou a usar Deusu, do latim e do português Deus. Os monges perceberam depois que ele pregava uma religião rival.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as cartas de Xavier e a história de Luís Fróis não foram abertas aqui. A ligação de Dainichi ao Buda Vairocana vem só do link da página, não do texto.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "A Catholic Encyclopedia diz que o livro de maior influência de Matteo Ricci foi o T’ien-chu-she-i, que ela traduz por O verdadeiro ensino de Deus. Conta que, em 26 de março de 1693, Charles Maigrot, vigário apostólico de Fujian, proibiu aos missionários os nomes Tian e Shangdi, e que, em 15 de janeiro de 1707, o legado do papa, Tournon, mandou os missionários responderem às autoridades chinesas que Shangdi e Tian não eram o verdadeiro Deus dos cristãos.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O nome geralmente aceito para Deus entre os católicos da China era Tianzhu, o Senhor do Céu, mas os jesuítas admitiam que os cristãos chineses usassem também Tian, o Céu, ou Shangdi. O decreto Cum Deus optimus, do papa Clemente XI, de 1704, proibiu Tian e Shangdi e aprovou Tianzhu.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o texto do decreto de 1704 não foi aberto aqui.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Entre os missionários protestantes da China, a questão dos ritos apareceu como a questão do termo, pela falta de acordo sobre a palavra para Deus: propuseram-se Shin, Tianzhu e outros, e Shangdi parecia ter a aprovação da maioria.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-nome-deus-emprestado-c1",
+   "tipo": "pergunta",
+   "frente": "Por que Nóbrega, em 1549, achou que Tupã era a melhor palavra para Deus?",
+   "verso": "Porque os tupis só chamavam aos trovões Tupane, como quem diz coisa divina; não havia outro vocábulo mais conveniente."
+  },
+  {
+   "id": "v-nome-deus-emprestado-c2",
+   "tipo": "pergunta",
+   "frente": "Que nomes para Deus foram proibidos aos católicos da China, e qual ficou?",
+   "verso": "Tian, o Céu, e Shangdi foram proibidos em 1693 e em 1704; ficou Tianzhu, o Senhor do Céu."
+  },
+  {
+   "id": "v-nome-deus-emprestado-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ie-nome-japao"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Manuel da Nóbrega, Cartas do Brasil (1886), no Internet Archive",
+    "url": "https://archive.org/details/cartaaaapdrmnelnobrg",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A Informação das terras do Brasil, de 1549, com o Pai Tupane."
+  },
+  {
+   "site": {
+    "titulo": "André Thevet, Les singularitez de la France antarctique, edição de 1878, no Internet Archive",
+    "url": "https://archive.org/details/singularitezdela00thevrich",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo 28, sobre Toupan, em francês do século 16."
+  }
+ ],
+ "perguntas": [
+  "como-falar-do-indizivel",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um guarani, por um budista da escola Shingon nem por um católico chinês."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "André Thevet, Les singularitez de la France antarctique (1558), edição de Paul Gaffarel (Paris, 1878), capítulo 28, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/singularitezdela00thevrich",
+   "autor": "André Thevet",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Manuel da Nóbrega, Informação das terras do Brasil (1549), em Cartas do Brasil (Rio de Janeiro, Imprensa Nacional, 1886), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cartaaaapdrmnelnobrg",
+   "autor": "Manuel da Nóbrega",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Francis Xavier (seção sobre o Japão)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Francis_Xavier",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "The Catholic Encyclopedia, volume 13 (Nova York, Robert Appleton, 1912; edição especial dos Cavaleiros de Colombo, 1913), verbete Ricci, Matteo, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/V13CatholicEncyclopediaKOfC",
+   "ano": 1913,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Chinese Rites controversy",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Chinese_Rites_controversy",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "The Catholic Encyclopedia, volume 3 (edição especial dos Cavaleiros de Colombo, 1913), verbete China, as missões protestantes, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/V03CatholicEncyclopediaKOfC",
+   "ano": 1913,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

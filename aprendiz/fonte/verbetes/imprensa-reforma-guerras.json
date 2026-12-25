@@ -1,0 +1,406 @@
+{
+ "v": 1,
+ "no": "imprensa-reforma-guerras",
+ "lote": "g16id",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Guerras de religião na França",
+  "Guerra dos Trinta Anos",
+  "Paz de Vestfália",
+  "Noite de São Bartolomeu",
+  "Édito de Nantes",
+  "Defenestração de Praga",
+  "Massacre de Vassy",
+  "Thirty Years’ War",
+  "Peace of Westphalia",
+  "Guerres de religion",
+  "Dreißigjähriger Krieg",
+  "Westfälischer Friede"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Entre 1562 e 1648, católicos e protestantes guerreiam por causa da fé: na França, do massacre de Vassy ao Édito de Nantes, em 1598; no Império, na Guerra dos Trinta Anos, de 1618 até a paz de Vestfália. As duas pazes acabam dando lugar às duas fés."
+     ],
+     "afirma": [
+      "g1",
+      "g5",
+      "g6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o celeiro de Vassy (1562)",
+     "texto": [
+      "Em 1º de março de 1562, o duque de Guise passava por Vassy, na França. A comitiva dele encontrou protestantes rezando num celeiro fora da cidade, como a lei de janeiro daquele ano permitia. Os homens do duque caíram sobre eles. O massacre jogou o país na guerra civil."
+     ],
+     "afirma": [
+      "g1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: a Noite de São Bartolomeu (1572)",
+     "texto": [
+      "Em 24 de agosto de 1572, dia de São Bartolomeu, começa em Paris a matança dos protestantes, que segue pelas províncias nas semanas seguintes. Ninguém sabe ao certo quantos morreram."
+     ],
+     "afirma": [
+      "g3",
+      "g4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Uma paz na França (1598)",
+     "texto": [
+      "Em abril de 1598, em Nantes, o rei Henrique 4 assina um édito. Ele manda apagar a memória do que passou e que todos vivam em paz, juntos, como irmãos, amigos e concidadãos. Os da religião reformada podem morar em qualquer cidade do reino, sem ser interrogados nem forçados contra a consciência. Mas o culto deles só pode ser feito nos lugares que o édito permite, e nunca na corte, nem em Paris e cinco léguas em volta."
+     ],
+     "afirma": [
+      "g6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A janela de Praga e a paz de Vestfália (1618 e 1648)",
+     "texto": [
+      "Em 23 de maio de 1618, em Praga, nobres armados, chefiados por Thurn, jogam pela janela dois regentes do rei e um secretário, de uns vinte metros de altura. Os três escapam sem ferimento grave, e os católicos veem nisso a mão de Deus. É o primeiro dia de trinta anos de guerra, que termina com a paz de Vestfália, assinada em 24 de outubro de 1648."
+     ],
+     "afirma": [
+      "g5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1562,
+      "ate": 1648,
+      "marcos": [
+       {
+        "ano": 1562,
+        "data": "1º de março",
+        "titulo": "O massacre de Vassy abre a guerra na França",
+        "afirma": "g1"
+       },
+       {
+        "ano": 1572,
+        "data": "24 de agosto",
+        "titulo": "A Noite de São Bartolomeu, em Paris",
+        "afirma": "g3"
+       },
+       {
+        "ano": 1598,
+        "data": "abril",
+        "titulo": "O Édito de Nantes",
+        "afirma": "g6"
+       },
+       {
+        "ano": 1618,
+        "data": "23 de maio",
+        "titulo": "Os regentes jogados pela janela em Praga",
+        "afirma": "g5"
+       },
+       {
+        "ano": 1648,
+        "data": "24 de outubro",
+        "titulo": "A paz de Vestfália",
+        "afirma": "g5"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Vassy: quem provocou",
+        "afirma": [
+         "g2"
+        ]
+       },
+       {
+        "titulo": "Roma e a Noite de São Bartolomeu",
+        "afirma": [
+         "g3"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha de 1562 a 1648: o massacre de Vassy em 1562, a Noite de São Bartolomeu em 1572, o Édito de Nantes em 1598, a janela de Praga em 1618 e a paz de Vestfália em 1648. Embaixo, os dois lados de Vassy e de Roma diante do massacre de 1572."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "O que a paz de 1648 decidiu",
+     "texto": [
+      "Em Vestfália, o calvinismo ficou no mesmo pé que o luteranismo. O dia 1º de janeiro de 1624 virou a régua: o que era da Igreja e estava com os católicos nessa data ficava com eles para sempre, e o que estava com os protestantes ficava com os protestantes. A guerra deixou a terra vazia: num distrito da Turíngia, das 1.773 famílias de antes da guerra só se acharam 316 em 1649."
+     ],
+     "afirma": [
+      "g5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16id-calvino-guerras",
+      "c-v4-g16id-utopia-guerras"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Vassy: pedras ou não?",
+     "texto": [
+      "Quanto os protestantes provocaram o ataque de Vassy é discutido desde então. O duque e os católicos sempre disseram que primeiro jogaram pedras nele. O historiador Leopold von Ranke resumiu: se o duque quis o massacre ou não, basta que não o impediu."
+     ],
+     "afirma": [
+      "g2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Roma e a Noite de São Bartolomeu",
+     "texto": [
+      "Henry White, num livro de 1868 que diz querer lembrar os reformados perseguidos, conta que em Roma a notícia de 1572 foi festejada com canhões, sinos, fogueiras, um Te Deum e uma medalha, e chama isso de prova pesada contra a Igreja de Roma.",
+      "Georges Goyau, no verbete da Enciclopédia Católica de 1912, conta que as cartas que chegaram ao papa Gregório 13 falavam de uma conspiração protestante contra o rei, e que a medalha festejava a matança de conspiradores. Em outubro de 1572, diz ele, o papa se recusou a receber o homem que tinha atirado em Coligny: é um assassino."
+     ],
+     "afirma": [
+      "g3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Quantos",
+     "texto": [
+      "Até a conta tem lados. White reúne as contas só de Paris: de mil, segundo Caveyrac e La Popelinière, a dez mil, segundo Davila e outros. Ele acha que foram uns seis mil e chama de absurda a conta de Lingard, de 1.600 para a França inteira. Quase não há dois historiadores com o mesmo número, escreve, e nenhum diz de onde o tirou.",
+      "Goyau, na Enciclopédia Católica, conta que os coveiros do cemitério dos Inocentes foram pagos para enterrar 1.100 corpos, mas que muitos foram jogados no Sena. Ranke e Henri Martin estimam 2.000 mortos em Paris; para as províncias, as contas vão de 2.000 a 100.000."
+     ],
+     "afirma": [
+      "g4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16id-guerras-franca-antartica"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "g1",
+   "tipo": "fato",
+   "texto": "Thompson conta que foi o massacre de Vassy, em 1º de março de 1562, que jogou a França na guerra civil. O duque de Guise passava por Vassy quando a comitiva dele encontrou uma congregação huguenote rezando num celeiro fora da cidade, num culto de acordo com o Édito de Janeiro; a cena irritou o duque, e os seus homens caíram sobre os fiéis.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g2",
+   "tipo": "disputa",
+   "texto": "Quanto os protestantes provocaram o ataque de Vassy é discutido desde 1562.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o duque de Guise e os católicos, e Ranke, segundo Thompson (1909)",
+   "lados": [
+    {
+     "texto": "O duque de Guise e os partidários católicos sempre afirmaram que primeiro jogaram pedras nele.",
+     "de_quem": "o duque de Guise e os católicos, segundo Thompson (1909)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para o historiador Leopold von Ranke, se o duque quis o massacre ou não, basta que não o impediu; Thompson acha que a verdade nunca será sabida.",
+     "de_quem": "Leopold von Ranke, citado por Thompson (1909)",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g3",
+   "tipo": "disputa",
+   "texto": "O massacre de protestantes começou em Paris em 24 de agosto de 1572, dia de São Bartolomeu, e seguiu pelas províncias nas semanas seguintes. Como Roma recebeu a notícia, e o que isso diz da Igreja, é contado de dois jeitos.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Henry White, num livro de 1868 do lado dos reformados, e Georges Goyau, na Enciclopédia Católica (1912)",
+   "lados": [
+    {
+     "texto": "Em Roma, o cardeal de Lorena deu mil coroas ao mensageiro, os canhões do castelo de Santo Ângelo atiraram, os sinos tocaram, houve fogueiras e um Te Deum, cunhou-se uma medalha e Vasari pintou três afrescos do massacre no Vaticano; para White, que no prefácio diz escrever pela memória dos reformados perseguidos, é prova pesada contra a Igreja de Roma.",
+     "de_quem": "Henry White, The massacre of St. Bartholomew (1868)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "As notícias que chegaram ao papa Gregório 13 diziam que o rei e a família tinham escapado de uma conspiração protestante, e a medalha, Hugonottorum strages, festejava a matança de conspiradores; em outubro de 1572, já mais bem informado, o papa se recusou a receber Maurevel, que tinha atirado em Coligny, dizendo que era um assassino.",
+     "de_quem": "Georges Goyau, verbete Saint Bartholomew’s Day, The Catholic Encyclopedia, volume 13 (1912)",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g4",
+   "tipo": "disputa",
+   "texto": "Quantos morreram em 1572 não se sabe, e cada lado conta de um jeito.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Henry White (1868) e Georges Goyau, na Enciclopédia Católica (1912)",
+   "lados": [
+    {
+     "texto": "White escreve que não se chega a uma conta certa: quase não há dois historiadores com o mesmo número, e nenhum diz de onde o tirou. Só para Paris, a tabela dele vai de 1.000, segundo Caveyrac e La Popelinière, a 10.000, segundo Davila e outros. Ele acha provável que tenham sido uns 6.000 e chama de absurda a conta de Lingard, de 1.600 para a França inteira. O que se sabe de certo, diz, é que um certo número de corpos foi enterrado.",
+     "de_quem": "Henry White, The massacre of St. Bartholomew (1868), capítulo 15",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Goyau escreve que o número de vítimas não se sabe. Os coveiros do cemitério dos Inocentes, em Paris, foram pagos para enterrar 1.100 corpos, mas muitos foram jogados no Sena; Ranke e Henri Martin estimam 2.000 mortos em Paris. Nas províncias, as contas vão de 2.000 a 100.000.",
+     "de_quem": "Georges Goyau, verbete Saint Bartholomew’s Day, The Catholic Encyclopedia, volume 13 (1912)",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g5",
+   "tipo": "fato",
+   "texto": "Gardiner conta que, na manhã de 23 de maio de 1618, em Praga, Thurn e um grupo de nobres armados arrastaram os regentes Martinitz e Slawata até uma janela a uns setenta pés do fosso e os jogaram, e depois o secretário Fabricius; os três escaparam sem ferimento grave, e os católicos viram nisso a mão de Deus. Foi o primeiro dia de trinta anos de guerra. A paz de Vestfália foi assinada em 24 de outubro de 1648: o calvinismo ficou no mesmo pé que o luteranismo, e o dia 1º de janeiro de 1624 virou a data de teste dos bens da Igreja, que ficavam com católicos ou protestantes conforme estavam naquele dia. Num distrito da Turíngia, das 1.717 casas de antes da guerra sobravam 627 em 1649, e das 1.773 famílias, 316.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "g6",
+   "tipo": "fato",
+   "texto": "O Édito de Nantes, dado em Nantes em abril de 1598 por Henrique 4, manda apagar a memória de tudo o que passou nos tumultos (artigo 1), proíbe os súditos de renovar essa memória e de se atacar ou provocar por isso, e manda que vivam em paz, juntos, como irmãos, amigos e concidadãos (artigo 2). No artigo 6, permite aos da religião que chama de pretensa reformada viver e morar em todas as cidades e lugares do reino, sem ser interrogados, vexados nem forçados a fazer coisa alguma contra a consciência por causa da religião. Mas o artigo 7 proíbe o culto reformado fora dos lugares que o édito permite, e o artigo 14 o proíbe na corte, em Paris e até cinco léguas em volta da cidade.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-imprensa-reforma-guerras-c1",
+   "tipo": "pergunta",
+   "frente": "Como o Édito de Nantes, de 1598, manda que católicos e reformados vivam?",
+   "verso": "Em paz, juntos, como irmãos, amigos e concidadãos, sem renovar a memória do que passou."
+  },
+  {
+   "id": "v-imprensa-reforma-guerras-c2",
+   "tipo": "pergunta",
+   "frente": "O que a paz de Vestfália, de 1648, decidiu sobre o calvinismo no Império?",
+   "verso": "Que ficava no mesmo pé que o luteranismo."
+  },
+  {
+   "id": "v-imprensa-reforma-guerras-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16id-guerras-franca-antartica"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "O Édito de Nantes (1598), no francês da época, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/71298",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O texto que o rei mandou ler em todo o reino: os artigos 1, 2 e 6 dizem como as duas fés deviam viver juntas."
+  },
+  {
+   "site": {
+    "titulo": "Samuel Rawson Gardiner, The Thirty Years’ War, 1618 to 1648, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/40082",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A guerra inteira em um livro curto, da janela de Praga à paz de Vestfália."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "James Westfall Thompson, The Wars of Religion in France, 1559 to 1576 (1909), capítulos 2 a 6, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/49266",
+   "autor": "James Westfall Thompson",
+   "ano": 1909,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Henry White, The massacre of St. Bartholomew (1868), capítulos 14 e 15, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/75970",
+   "autor": "Henry White",
+   "ano": 1868,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Georges Goyau, verbete Saint Bartholomew’s Day, em The Catholic Encyclopedia, volume 13 (1912), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/V13CatholicEncyclopediaKOfC",
+   "autor": "Georges Goyau",
+   "ano": 1912,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Samuel Rawson Gardiner, The Thirty Years’ War, 1618 to 1648 (1874), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/40082",
+   "autor": "Samuel Rawson Gardiner",
+   "ano": 1874,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Henrique 4, Édito de Nantes (abril de 1598), edição de Paris, 1599, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/71298",
+   "autor": "Henrique 4",
+   "ano": 1598,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "O nó mudou de foco: era Imprensa e guerras de religião (1450 a 1648) e agora é o das guerras, como pede a lista; a parte da prensa já mora em papel-imprensa e reforma. Ver o pedido em nos/g16id.json."
+}

@@ -1,0 +1,344 @@
+{
+ "v": 1,
+ "no": "lobo-azul",
+ "lote": "g10id",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Borte Cino",
+  "Qo'ai Maral",
+  "Börte Chino",
+  "Blue-grey wolf",
+  "Alan Qo'a",
+  "Alan Gua"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "É a história de origem que abre a História Secreta dos Mongóis. Um lobo azul-acinzentado e uma corça começam a linhagem. Muitas gerações depois, Alan Qo'a tem filhos do Céu, por uma luz que entra pela tenda, e ensina com cinco flechas que, juntos, ninguém quebra os filhos dela. O caçula, Bodoncar, começa o clã de Gengis Khan."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O lobo e a corça"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O olho no alto do monte"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "Cinco filhos e cinco flechas"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A luz que entra pela tenda"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Bodoncar, o bobo"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem da História Secreta: o lobo azul-acinzentado e a corça chegam ao monte Burqan Qaldun; Du'a Soqor vê Alan Qo'a lá de cima; os cinco filhos tentam quebrar as flechas; Alan Qo'a conta da luz que entra pela tenda e ensina o feixe; Bodoncar sai sozinho e volta para fundar o clã Borjigin."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O lobo e a corça",
+     "texto": [
+      "No começo havia um lobo azul-acinzentado, nascido com o destino dado pelo Céu lá de cima. A mulher dele era uma corça fulva. Os dois atravessaram um grande mar, talvez o lago Baikal, e foram morar no monte Burqan Qaldun, onde nasce o rio Onan. Ali nasceu o filho deles, Bataciqan. Dele desce, de pai para filho, a fila de antepassados que o livro conta nome por nome."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O olho no alto do monte",
+     "texto": [
+      "Muitas gerações depois, Du'a Soqor, que tinha um olho só no meio da testa e enxergava à distância de três acampamentos, subiu o Burqan Qaldun com o irmão mais novo, Dobun Mergen. Lá de cima viu um povo que se mudava e, no banco da frente de um carro coberto de feltro preto, uma moça bonita. Mandou o irmão ver. Era Alan Qo'a, ainda sem marido. Dobun Mergen casou com ela, e ela lhe deu dois filhos."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Cinco filhos e cinco flechas",
+     "texto": [
+      "Dobun Mergen morreu. Sem marido, Alan Qo'a teve mais três filhos, e os dois mais velhos cochicharam que eram do servo de outro clã que morava na casa. A mãe soube. Num dia de primavera, sentou os cinco filhos em fila e deu uma haste de flecha a cada um. Quebrem, disse. Todos quebraram. Depois amarrou cinco hastes num feixe e passou de mão em mão. Nenhum conseguiu quebrar."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A luz que entra pela tenda",
+     "texto": [
+      "Então ela falou aos mais velhos. Toda noite, um homem amarelo e brilhante entrava pela luz da abertura de cima da tenda, esfregava a barriga dela, e o brilho dele entrava no ventre. Ia embora num raio de lua ou de sol, com a forma de um cão amarelo. Os três eram filhos do Céu. E ensinou: nascidos de um ventre só, sozinhos qualquer um os quebra; juntos e de um só pensamento, ninguém pode com eles. Pouco depois, ela morreu."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Bodoncar, o bobo",
+     "texto": [
+      "Os irmãos repartiram o gado e não deram nada a Bodoncar, a quem chamavam de bobo. Ele desceu o rio Onan num cavalo branco de lombo ferido, fez uma cabana de capim, pegou um falcão com um laço de crina e viveu de caça. Um irmão foi buscá-lo, e no caminho Bodoncar disse que o povo vizinho não tinha chefe, todos iguais, e seria fácil de tomar. Os cinco atacaram e ganharam gado, servos e terra. De Bodoncar nasceu o clã Borjigin."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Borte Cino",
+        "outros_nomes": [
+         "o lobo azul-acinzentado"
+        ],
+        "linha": "O primeiro antepassado, nascido com o destino dado pelo Céu.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Qo'ai Maral",
+        "outros_nomes": [
+         "a corça fulva"
+        ],
+        "linha": "A mulher do lobo; com ele, atravessa o grande mar até o Burqan Qaldun.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Bataciqan",
+        "linha": "O filho do lobo e da corça, nascido no monte.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Du'a Soqor",
+        "linha": "O irmão de um olho só, que enxerga longe e quer uma esposa para o irmão.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Dobun Mergen",
+        "linha": "O irmão mais novo, que vai ver a moça do carro preto e casa com ela.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Alan Qo'a",
+        "linha": "A mãe que cria cinco filhos sozinha e quer que eles fiquem unidos.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "homem amarelo e brilhante",
+        "linha": "Quem entra de noite pela abertura da tenda e sai como um cão amarelo.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Belgunutei e Bugunutei",
+        "linha": "Os dois filhos de Dobun Mergen, que desconfiam da mãe.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Buqu Qatagi e Buqatu Salji",
+        "linha": "Dois dos três filhos nascidos sem pai; Buqu Qatagi vai buscar o irmão.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Bodoncar",
+        "linha": "O caçula chamado de bobo, que sai com um cavalo ruim e um falcão.",
+        "afirma": "f5"
+       }
+      ]
+     },
+     "descricao": "Quem é quem na história: o lobo azul-acinzentado, Borte Cino; a corça fulva, Qo'ai Maral; o filho deles, Bataciqan; Du'a Soqor, o irmão de um olho só; Dobun Mergen; Alan Qo'a; o homem amarelo e brilhante que entra pela tenda; Belgunutei e Bugunutei; Buqu Qatagi e Buqatu Salji; e Bodoncar."
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Em que Ano do Rato?",
+     "texto": [
+      "O livro diz quando terminou de ser escrito: no Ano do Rato em que se reuniu a Grande Assembleia, no mês do Corço. Mas o Rato volta a cada doze anos. Primeiro se aceitou 1240, embora nenhuma fonte fale de assembleia naquele ano. Outros preferem 1228, quando uma assembleia foi marcada para escolher quem sucederia Gengis Khan, morto um ano antes; ela só se reuniu em agosto de 1229."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "O livro abre com o título \"A origem de Cinggis Qa'an\". No começo havia um lobo azul-acinzentado, nascido com o destino dado pelo Céu lá de cima, e a mulher dele era uma corça fulva. Os dois atravessaram o Tenggis, palavra que quer dizer mar ou grande lago, talvez o Baikal, e foram morar no monte Burqan Qaldun, onde nasce o rio Onan. Ali nasceu deles Bataciqan, e o texto segue de pai para filho até Dobun Mergen.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "História Secreta dos Mongóis, parágrafos 1 a 3, na tradução inglesa de Igor de Rachewiltz (versão abreviada editada por John C. Street, 2015)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Du'a Soqor tinha um olho só, no meio da testa, e enxergava à distância de três acampamentos. Do alto do Burqan Qaldun, com o irmão mais novo, Dobun Mergen, viu um povo que se mudava e, no banco da frente de um carro coberto de feltro preto, uma moça bonita. Mandou o irmão ver. Era Alan Qo'a, filha de Qorilartai Mergen, ainda não dada a nenhum homem. Dobun Mergen casou com ela, e ela lhe deu dois filhos, Belgunutei e Bugunutei.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "História Secreta dos Mongóis, parágrafos 4 a 11, na tradução inglesa de Igor de Rachewiltz (versão abreviada editada por John C. Street, 2015)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Depois da morte de Dobun Mergen, Alan Qo'a, sem marido, teve mais três filhos: Buqu Qatagi, Buqatu Salji e Bodoncar. Os dois mais velhos cochicharam que os três eram filhos do homem do clã Ma'aliq Baya'ut que vivia na casa como servo. Num dia de primavera, ela deu uma haste de flecha a cada um dos cinco e mandou quebrar, e todos quebraram; depois deu um feixe de cinco hastes amarradas, e nenhum conseguiu. Então contou que, toda noite, um homem amarelo e brilhante entrava pela luz da abertura de cima ou do alto da porta da tenda, esfregava a barriga dela, e o brilho dele entrava no ventre. Ao sair, ia embora num raio de lua ou de sol, com a forma de um cão amarelo. Os três eram filhos do Céu, disse, e o povo entenderia quando eles fossem senhores de todos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "História Secreta dos Mongóis, parágrafos 17 a 21, na tradução inglesa de Igor de Rachewiltz (versão abreviada editada por John C. Street, 2015)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Alan Qo'a disse aos cinco filhos: vocês nasceram de um ventre só; se cada um ficar por si, como as hastes soltas, qualquer um quebra vocês; se ficarem juntos e de um só pensamento, como as hastes amarradas, ninguém pode com vocês tão fácil. Pouco tempo depois, ela morreu.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "História Secreta dos Mongóis, parágrafo 22, na tradução inglesa de Igor de Rachewiltz (versão abreviada editada por John C. Street, 2015)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Quando a mãe morreu, os irmãos repartiram o gado e não deram parte a Bodoncar, a quem chamavam de bobo. Ele montou um cavalo branco de lombo ferido e rabo pelado e desceu o rio Onan. Fez uma cabana de capim, pegou com um laço de crina um falcão e viveu de caça. Ia beber kumis com um povo que acampava no riacho Tunggelik. Um irmão foi buscá-lo, e no caminho Bodoncar disse: um corpo precisa de cabeça e um casaco, de gola; aquele povo não separa grande de pequeno, todos são iguais, e é fácil de tomar. Os cinco irmãos atacaram e ganharam gado, gente para servir e um lugar para viver. De Bodoncar nasceu o clã Borjigin.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "História Secreta dos Mongóis, parágrafos 23 a 42, na tradução inglesa de Igor de Rachewiltz (versão abreviada editada por John C. Street, 2015)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "O livro termina dizendo que a escrita acabou quando se reuniu a Grande Assembleia, num Ano do Rato, no mês do Corço, o sétimo mês lunar. O Rato volta a cada doze anos no ciclo dos animais, e os estudiosos discutem há décadas qual é o ano.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os estudiosos citados por John C. Street na introdução de 2015",
+   "lados": [
+    {
+     "texto": "Primeiro se aceitou 1240, embora as fontes não falem de nenhuma Grande Assembleia naquele ano.",
+     "de_quem": "a leitura mais antiga, segundo John C. Street",
+     "fonte": "s2"
+    },
+    {
+     "texto": "O Ano do Rato anterior foi 1228. Naquele ano estava marcada uma Grande Assembleia para escolher o sucessor de Gengis Khan, morto um ano antes, e ela só se reuniu de fato em agosto de 1229.",
+     "de_quem": "os estudiosos que preferem 1228, segundo John C. Street",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-lobo-azul-c1",
+   "tipo": "pergunta",
+   "frente": "Na História Secreta dos Mongóis, quem está no começo da linhagem de Gengis Khan?",
+   "verso": "Um lobo azul-acinzentado, nascido com o destino dado pelo Céu, e a mulher dele, uma corça."
+  },
+  {
+   "id": "v-lobo-azul-c2",
+   "tipo": "pergunta",
+   "frente": "O que Alan Qo'a ensina aos filhos com as hastes de flecha?",
+   "verso": "Uma haste sozinha quebra fácil; cinco amarradas, ninguém quebra. Juntos e de um só pensamento, ninguém pode com eles."
+  },
+  {
+   "id": "v-lobo-azul-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10id-lobo-turcos"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-lobo-azul-historia-secreta",
+   "por_que": "O primeiro capítulo inteiro, do lobo e da corça até Bodoncar, em poucas páginas."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém da Mongólia nem por um estudioso do mongol antigo."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "A História Secreta dos Mongóis, tradução inglesa de Igor de Rachewiltz, versão abreviada editada por John C. Street (Western Washington University, 2015), capítulo 1, parágrafos 1 a 42, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/the-secret-history-of-the-mongols-a-mongolian-epic-chronicle-of",
+   "autor": "Igor de Rachewiltz (tradução) e John C. Street (edição)",
+   "ano": 2015,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "John C. Street, introdução à versão abreviada da tradução de Igor de Rachewiltz da História Secreta dos Mongóis (2015), seção 1, sobre a origem e a data do texto, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/the-secret-history-of-the-mongols-a-mongolian-epic-chronicle-of",
+   "autor": "John C. Street",
+   "ano": 2015,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Lote g10id. A tradução de 2015 tem licença CC BY-NC-ND e está no Internet Archive; o site da universidade (cedar.wwu.edu) não abriu nesta rede. Nomes em transcrição simples, sem sinais (Bodoncar, Belgunutei), como na edição."
+}

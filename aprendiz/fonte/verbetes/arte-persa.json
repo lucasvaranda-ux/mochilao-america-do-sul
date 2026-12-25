@@ -1,0 +1,288 @@
+{
+ "v": 1,
+ "no": "arte-persa",
+ "lote": "g07ib",
+ "molde": "cosmovisao",
+ "tamanho": "curto",
+ "fe_hoje": "viva",
+ "nomes": [
+  "Persian art",
+  "jardim persa",
+  "chahar bagh",
+  "charbagh",
+  "tapete persa",
+  "miniatura persa",
+  "pairidaeza",
+  "Bagh-e Irani"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Três artes do Irã viajaram o mundo. O jardim murado, cortado por canais, deu a palavra paraíso. O tapete é tecido à mão com lã e tintas de plantas. E a pintura dos livros, a miniatura, floresceu sob os safávidas."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-ve",
+   "titulo": "Como vê o mundo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O jardim prometido",
+     "texto": [
+      "O Corão descreve o jardim prometido a quem teme a Deus. Nele correm rios de água que não se estraga e rios de leite de sabor que não muda. Correm também rios de vinho delicioso e rios de mel puro, e há frutos de toda espécie."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O cercado",
+     "texto": [
+      "A palavra persa antiga pairidaeza quer dizer cercado: um jardim murado. Passou ao grego como parádeisos, ao latim como paradisus e daí ao português paraíso. O jardim de quatro partes, o chahar bagh, é dividido em quatro por canais de água ou caminhos que se cruzam, muitas vezes com um tanque no meio."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-arte-persa-tapete-tabriz"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O tapete de Fars",
+     "texto": [
+      "Em Fars, no sudoeste do Irã, as mulheres nômades escolhem as cores, desenham e tecem os tapetes, e põem neles cenas da própria vida; os homens tosquiam a lã e armam o tear. Não usam desenho prévio, por isso não há dois tapetes iguais. As cores vêm de plantas: garança, índigo, casca de noz, casca de romã. Tudo se aprende de boca e vendo fazer, de mãe para filha e de pai para filho. A UNESCO pôs esse saber na sua lista em 2010."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Os jardins",
+     "texto": [
+      "Nove jardins históricos do Irã, entre eles o de Pasárgada, estão desde 2011 na lista do patrimônio mundial da UNESCO, com o nome de O Jardim Persa."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontros",
+   "titulo": "Encontros com outras visões",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Um grego no paraíso de Ciro",
+     "texto": [
+      "No Econômico, de Xenofonte, Sócrates conta que o general espartano Lisandro visitou Ciro, um príncipe persa, em Sardes, e se encantou com o paraíso dele: árvores em fileiras retas, ângulos certos, perfumes no ar. Ciro disse que tinha medido e planejado tudo e plantado algumas árvores com as próprias mãos."
+     ],
+     "afirma": [
+      "f2"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g07ib-paraiso-socrates"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O jardim que foi à Índia",
+     "texto": [
+      "O imperador Babur conta que queria fazer um chahar bagh em Agra. Achou a terra tão feia que desistiu. Sem lugar melhor perto de Agra, acabou plantando ali mesmo: em cada canto, jardins, com rosas e narcisos em canteiros que se correspondem. No Taj Mahal, a inscrição do portão convida os puros de coração a entrar nos Jardins do Paraíso."
+     ],
+     "afirma": [
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g07ib-jardim-taj"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "O Corão descreve o Jardim prometido aos que temem a Deus: nele há rios de água que não se estraga, rios de leite cujo sabor não muda, rios de vinho delicioso para quem bebe e rios de mel puro, e todo tipo de fruto, com o perdão do Senhor.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "O Corão, sura 47, verso 15, nas traduções inglesas de Yusuf Ali, Pickthall e Shakir",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "No Econômico, de Xenofonte, Sócrates conta que Lisandro, levando presentes dos aliados a Ciro, foi levado por ele ao seu paraíso em Sardes e admirou a beleza das árvores, o espaçamento exato, as fileiras retas, os ângulos regulares e os perfumes. Ciro respondeu que as medidas e o arranjo eram obra dele e que tinha plantado algumas árvores com as próprias mãos.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "O jardim persa nasceu no Império Aquemênida. A palavra avéstica pairidaeza, cercado em volta, passou ao grego parádeisos, ao latim paradisus e às línguas da Europa como paraíso. O chahar bagh tem quatro partes divididas por canais de água ou caminhos, às vezes ligados a um tanque central. Nove jardins históricos do Irã, entre eles o de Pasárgada, estão desde 2011 na lista do patrimônio mundial da UNESCO como O Jardim Persa.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, verbete Persian gardens; as fontes dela, entre elas a página do patrimônio mundial da UNESCO, não foram abertas (o site whc.unesco.org recusou a conexão).",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Em Fars, no sudoeste do Irã, as mulheres cuidam do desenho, da escolha das cores e da tecelagem dos tapetes, e levam para eles cenas da vida nômade; os homens tosquiam a lã e fazem o tear horizontal. Sem desenho prévio, nenhuma tecelã faz dois tapetes iguais. As cores são quase todas naturais, de garança, índigo, folha de alface, casca de noz, cabo de cereja e casca de romã. O saber passa de boca e pelo exemplo, das mães às filhas e dos pais aos filhos. A UNESCO o inscreveu em 2010.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Para Browne, sob os safávidas a arquitetura, a pintura de miniaturas e outras artes floresceram muito, e os artistas de Herat, como Bihzad, tiveram herdeiros à altura em Riza Abbasi e nos colegas dele.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Havell traz o relato de Babur: em Agra, procurou lugar para um chahar bagh, achou a terra feia e desistiu, mas, sem lugar melhor perto de Agra, fez o melhor com o mesmo lugar e, em cada jardim, plantou rosas e narcisos em canteiros que se correspondem. No Taj Mahal, a inscrição em mármore negro com passagens do Corão, no portão, convida os puros de coração a entrar nos Jardins do Paraíso, e o jardim fazia parte de um só desenho com o túmulo.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-arte-persa-c1",
+   "tipo": "pergunta",
+   "frente": "De que palavra persa vem paraíso?",
+   "verso": "Do avéstico pairidaeza, cercado: o jardim murado. Passou ao grego como parádeisos."
+  },
+  {
+   "id": "v-arte-persa-c2",
+   "tipo": "pergunta",
+   "frente": "Por que não há dois tapetes iguais em Fars?",
+   "verso": "Porque as tecelãs não usam desenho prévio: cada tapete sai da cabeça e das mãos de quem tece."
+  },
+  {
+   "id": "v-arte-persa-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g07ib-jardim-taj"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Xenofonte, Econômico, capítulo 4, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0212:text=Ec.:chapter=4:section=20",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O paraíso de Ciro em Sardes, a descrição grega mais antiga de um jardim persa."
+  },
+  {
+   "site": {
+    "titulo": "UNESCO, a tecelagem de tapetes em Fars",
+    "url": "https://ich.unesco.org/en/RL/traditional-skills-of-carpet-weaving-in-fars-00382",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Como as nômades de Fars tecem, com fotos e vídeo."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-belo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um artesão ou um historiador da arte do Irã."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "O Corão, sura 47, verso 15, em Three translations of the Koran side by side (Yusuf Ali, Pickthall e Shakir), no Project Gutenberg",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/16955",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Xenofonte, Econômico, capítulo 4, seções 20 a 25, tradução inglesa de E. C. Marchant (1923), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0212:text=Ec.:chapter=4:section=20",
+   "autor": "Xenofonte",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Persian gardens",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Persian_gardens",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial: Traditional skills of carpet weaving in Fars (inscrito em 2010)",
+   "tipo": "secundaria",
+   "url": "https://ich.unesco.org/en/RL/traditional-skills-of-carpet-weaving-in-fars-00382",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Edward G. Browne, A Literary History of Persia, volume 4: Modern Times, 1500 a 1924 (Cambridge, 1928), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.59667",
+   "autor": "Edward G. Browne",
+   "ano": 1928,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "E. B. Havell, A Handbook to Agra and the Taj (1904), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/12006",
+   "autor": "E. B. Havell",
+   "ano": 1904,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Ponto da lista SEM_FIGURA: nenhuma miniatura (quase todas têm figuras e algumas mostram o Profeta). A imagem é um tapete de Tabriz sem figuras. A miniatura fica só no texto."
+}

@@ -1,0 +1,334 @@
+{
+ "v": 1,
+ "no": "fes-novas-seculos-19",
+ "lote": "g17ig",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "novos movimentos religiosos",
+  "novas religiões",
+  "new religious movements",
+  "religiões novas do século 19"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Por que tantas fés novas nascem ou ganham força entre 1830 e 1960, dos Estados Unidos ao Japão, da Jamaica ao Vietnã? Os estudiosos chamam esses grupos de novos movimentos religiosos: fés de origem moderna, que ficam à margem da religião dominante do seu lugar.",
+      "Não há um critério único para dizer o que é novo. Uns contam a partir de 1945; outros voltam até 1830, quando nasce a igreja dos santos dos últimos dias. O nome foi adotado justamente para fugir de palavras que ofendem, e os estudiosos ligam o surgimento dessas fés a processos do mundo moderno, como a secularização e a globalização."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "O que cada fé nova diz ter recebido, e de quem?",
+      "linhas": [
+       {
+        "povo": "Santos dos Últimos Dias (Estados Unidos, 1830)",
+        "no": "santos-ultimos-dias",
+        "afirma": "f1",
+        "parecido": "uma revelação nova, que promete o evangelho completo",
+        "diferente": "um livro novo, gravado em placas, conta israelitas nas Américas",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Bahá'ís (Irã, século 19)",
+        "no": "fe-baha-i",
+        "afirma": "f2",
+        "parecido": "todos os mensageiros de Deus são uma só alma",
+        "diferente": "a revelação vem por um profeta, não por médiuns",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Espíritas (França, século 19)",
+        "no": "espiritismo",
+        "afirma": "f3",
+        "parecido": "um Deus justo, que deixa sempre uma porta aberta",
+        "diferente": "a doutrina vem dos espíritos, por muitos médiuns",
+        "contato": "provado",
+        "conexao": "c-v4-g17ig-espiritismo-cao-dai"
+       },
+       {
+        "povo": "Caodaístas (Vietnã, 1926)",
+        "no": "cao-dai",
+        "afirma": "f4",
+        "parecido": "Deus junta num só caminho as religiões que fundou",
+        "diferente": "Deus fala por médiuns, e Victor Hugo é um dos mestres",
+        "contato": "provado",
+        "conexao": "c-v4-g17ig-espiritismo-cao-dai"
+       },
+       {
+        "povo": "Vale do Amanhecer (Brasil, fim dos anos 1950)",
+        "no": "vale-amanhecer",
+        "afirma": "f5",
+        "parecido": "a preparação para um tempo novo, o terceiro milênio",
+        "diferente": "um guia espiritual que foi tupinambá e São Francisco",
+        "contato": "provado",
+        "conexao": "c-v4-g17ig-espiritismo-vale"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com cinco linhas. Santos dos Últimos Dias, Estados Unidos, 1830: Joseph Smith vê dois personagens gloriosos e recebe a promessa do evangelho completo, depois um livro gravado em placas. Bahá'ís, Irã, século 19: todos os mensageiros de Deus são uma só alma, e a revelação vem por um profeta. Espíritas, França, século 19: os espíritos ensinam, por médiuns, que Deus deixa sempre uma porta aberta ao arrependimento. Caodaístas, Vietnã, 1926: Deus diz, por médiuns, que junta num só caminho as religiões que fundou. Vale do Amanhecer, Brasil: Tia Neiva vê Pai Seta Branca, e o Vale prepara o terceiro milênio. Entre o espiritismo, o Cao Dai e o Vale, contato provado; nas outras linhas, só semelhança."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Uma voz que volta a falar",
+     "texto": [
+      "Nos Estados Unidos, a tradição dos santos dos últimos dias conta que o jovem Joseph Smith, sem saber que igreja seguir, foi rezar num bosque, viu dois personagens gloriosos e ouviu que nenhuma igreja seguia a doutrina certa, mas que a plenitude do evangelho lhe seria mostrada.",
+      "Nos escritos bahá'ís, Bahá'u'lláh diz que os mensageiros de Deus aparecem aos povos da Terra trazendo uma causa nova e uma mensagem nova, mas que todos descem da mesma vontade de Deus. Por isso são uma só alma e uma só pessoa."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os espíritos e os médiuns",
+     "texto": [
+      "Na França, O Livro dos Espíritos, de Allan Kardec, traz as respostas que diz receber dos espíritos. Por que a reencarnação? Porque Deus é justo: um bom pai sempre deixa aos filhos uma porta aberta ao arrependimento.",
+      "No Vietnã, numa mensagem recebida pelos médiuns do Cao Dai, Deus diz que fundou, em tempos diferentes, cinco ramos do mesmo caminho, e que agora vem juntá-los. No Brasil, Tia Neiva começa a ver Pai Seta Branca, e o Vale do Amanhecer se dá a tarefa de preparar a humanidade para o terceiro milênio."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Espiritismo e Cao Dai: contato provado. A fé vietnamita nasceu em sessões espíritas de Saigon, e os seus médiuns recebem mensagens que dizem vir de Kardec e de Victor Hugo. Espiritismo e Vale do Amanhecer: contato provado. Os estudiosos mostram o quanto a doutrina de Tia Neiva deve ao espiritismo e à umbanda.",
+      "Santos dos últimos dias e bahá'ís: só semelhança, sem contato provado entre eles nem com as outras linhas. Os dois falam de um Deus que volta a se revelar, mas cada um por um caminho próprio: um livro gravado em placas, de um lado, e os escritos de um profeta, do outro."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17ig-espiritismo-cao-dai",
+      "c-v4-g17ig-espiritismo-vale",
+      "c-v4-g17ig-james-fes-novas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Chamar essas fés de novas é olhar de fora. Por dentro, quase todas dizem que não são novas. Os santos dos últimos dias falam na volta do evangelho completo, perdido nas igrejas. Os bahá'ís dizem que o mensageiro novo é a mesma alma dos antigos. O Cao Dai diz que só junta o que Deus já tinha fundado.",
+      "E os próprios estudiosos não concordam sobre o que conta como novo, nem a partir de quando começar a contar."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17ig-fes-novas-john-frum"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Aos 14 ou 15 anos, Joseph Smith não sabia qual das muitas igrejas era a de Cristo, porque cada uma ensinava uma doutrina. Foi rezar num bosque, viu dois personagens gloriosos e soube que todas as igrejas seguiam doutrinas erradas e que nenhuma era reconhecida por Deus como a sua igreja; recebeu a promessa de que a verdadeira doutrina, a plenitude do evangelho, lhe seria mostrada. Anos depois, um anjo lhe entregou registros gravados em placas com aparência de ouro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Orson Pratt, que assina como ministro do evangelho entre os santos dos últimos dias, An Interesting Account of Several Remarkable Visions (1840)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Os portadores da confiança de Deus se mostram aos povos da Terra como os anunciadores de uma causa nova e de uma mensagem nova. Como todos descem do céu da vontade de Deus e proclamam a mesma fé, são considerados uma só alma e a mesma pessoa: bebem todos do mesmo cálice do amor de Deus e comem do fruto da mesma árvore da unidade.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Bahá'u'lláh, Kitáb-i-Íqán (o Livro da Certeza), na tradução inglesa publicada pelos bahá'ís, no Project Gutenberg",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Pergunta: sobre o que se funda o dogma da reencarnação? Resposta: sobre a justiça de Deus e a revelação, porque um bom pai sempre deixa aos filhos uma porta aberta ao arrependimento; não seria justo privar para sempre da felicidade eterna todos aqueles que não puderam se melhorar.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "resposta que Allan Kardec atribui aos espíritos, em O Livro dos Espíritos, questão 171, segunda edição (Paris, 1860)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Gobron conta que o Cao Dai veio de sessões espíritas no sul do Vietnã: segundo um artigo de 1932 que ele cita, no começo de 1926 jovens letrados budistas de Saigon praticavam o espiritismo nas horas vagas. Entre as mensagens em francês recebidas pelos médiuns, há as que dizem vir de Allan Kardec, de Léon Denis e sobretudo de Victor Hugo. Numa das suas mensagens, citada por Gobron, o Mestre Supremo explica por que juntar as religiões: antes, os povos não se conheciam e não tinham meios de transporte; por isso fundei, em épocas diferentes, cinco ramos do Grande Caminho, o confucionismo, o culto dos gênios, o cristianismo, o taoismo e o budismo, cada um conforme os costumes do povo chamado a praticá-lo. Hoje todas as partes do mundo são exploradas, e os povos, conhecendo-se melhor, querem a paz; mas, por causa da multiplicidade das religiões, os homens nem sempre vivem em harmonia. Por isso decidi unir todas numa só, para levá-las à unidade primordial; e, como a santa doutrina delas foi desfigurada por quem devia espalhá-la, resolvi vir eu mesmo mostrar o caminho.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "mensagem do Mestre Supremo citada por Gabriel Gobron, convertido ao Cao Dai, History and Philosophy of Caodaism (tradução inglesa, 1950)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Tia Neiva, aos 33 anos, passou a ter visões de Pai Seta Branca, que teria sido um indígena tupinambá e, em vidas anteriores, São Francisco de Assis. Para os adeptos, o Vale do Amanhecer foi fundado para preparar a humanidade para o terceiro milênio, com curas espirituais e o desenvolvimento dos médiuns. Galinkin mostra o quanto o Vale deve ao espiritismo e à umbanda.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a tradição do Vale do Amanhecer, como a resume Amurabi Pereira de Oliveira (2011) a partir de Ana Lúcia Galinkin",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Novo movimento religioso é um grupo religioso ou espiritual de origem moderna, à margem da cultura religiosa dominante da sua sociedade. Não há um critério único para defini-lo, e se discute como entender o novo: uns estudiosos tomam 1945 ou os anos 1950 como marco, outros voltam até a fundação do movimento dos santos dos últimos dias, em 1830. Em 1838 começa no Japão a Tenrikyo; nos anos 1930 ganham força o rastafári, na Jamaica, e o Cao Đài, no Vietnã. Desde o começo dos anos 2000, a maioria dos sociólogos da religião usa o termo para evitar o tom ofensivo de palavras mais antigas, e os estudiosos ligam o surgimento dessas fés à secularização e à globalização.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros de Eileen Barker, Peter Clarke e Paul Oliver que ela cita não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-fes-novas-seculos-19-c1",
+   "tipo": "pergunta",
+   "frente": "Que fé nova nasceu em sessões espíritas de Saigon e tem Victor Hugo entre os seus mestres?",
+   "verso": "O Cao Dai, no Vietnã, fundado em 1926."
+  },
+  {
+   "id": "v-fes-novas-seculos-19-c2",
+   "tipo": "pergunta",
+   "frente": "Que objeção se faz ao rótulo de fé nova?",
+   "verso": "Que é um olhar de fora: quase todas dizem não ser novas, e sim a volta, a soma ou o novo capítulo de uma verdade antiga."
+  },
+  {
+   "id": "v-fes-novas-seculos-19-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17ig-espiritismo-vale"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Bahá'u'lláh, The Kitáb-i-Íqán, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/16983",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O Livro da Certeza, onde os mensageiros de Deus são uma só alma."
+  },
+  {
+   "site": {
+    "titulo": "Allan Kardec, Le Livre des Esprits (segunda edição, 1860), no Internet Archive",
+    "url": "https://archive.org/details/philosophiespir00kardgoog",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro do espiritismo, em francês, com as perguntas e as respostas atribuídas aos espíritos."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "como-sei-que-sei"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por fiéis das fés deste mapa."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Orson Pratt, An Interesting Account of Several Remarkable Visions (1840; terceira edição americana, Nova York, 1842), Project Gutenberg (ebook 44907)",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/44907",
+   "autor": "Orson Pratt",
+   "ano": 1840,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Bahá'u'lláh, The Kitáb-i-Íqán, Project Gutenberg (ebook 16983)",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/16983",
+   "autor": "Bahá'u'lláh",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Allan Kardec, Le Livre des Esprits, segunda edição (Paris, 1860), questão 171, no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/philosophiespir00kardgoog",
+   "autor": "Allan Kardec",
+   "ano": 1860,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Gabriel Gobron, History and Philosophy of Caodaism, tradução inglesa de Pham Xuan Thai (Saigon, 1950), no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/history-and-philosophy-of-caodaism",
+   "autor": "Gabriel Gobron",
+   "ano": 1950,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Amurabi Pereira de Oliveira, Tia Neiva e sua magia: cura e ritual no Vale do Amanhecer, resenha do livro de Ana Lúcia Galinkin, A cura no Vale do Amanhecer (2008), Religião e Sociedade 31 (2), 2011, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rs/a/XLx8QSnSDRMBV6XRy8K3qZh/?lang=pt",
+   "autor": "Amurabi Pereira de Oliveira",
+   "ano": 2011,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete New religious movement",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/New_religious_movement",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G17 (lote g17ig), no molde convergência (o tipo do nó virou tema, e a região, mundo: o mapa corta quatro continentes). Ficaram de fora da tabela, por falta de lugar no curto, a Tenrikyo (Japão, 1838), a Ciência Cristã, a teosofia, a umbanda e o rastafári; eles aparecem citados no texto ou têm ponto próprio. A objeção do fim, de que a pergunta certa talvez seja outra, é do Aprendiz e se apoia no que as próprias tradições dizem de si. Segunda conferência (24/12/2026): Pratt, o Kitáb-i-Íqán, o Livro dos Espíritos (questão 171 e o aviso da segunda edição), o livro de Gobron, a resenha da SciELO e a Wikipedia reabertos; tudo confere. O texto sobre as causas passou a dizer secularização e globalização, como a fonte. Primeira conferência: Pratt, o Kitáb-i-Íqán e o Livro dos Espíritos reabertos, palavra por palavra; no livro de Gobron, a mensagem dos cinco ramos está (sem data) e a data de 1927 saiu; a resenha da SciELO confere."
+}

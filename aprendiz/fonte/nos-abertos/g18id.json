@@ -1,0 +1,329 @@
+{
+ "v": 1,
+ "lote": "g18id",
+ "porta": [
+  "imigracao-japonesa-brasil",
+  "descida-aos-mortos",
+  "portugueses-japao"
+ ],
+ "sobre": "Lote g18id do G18 (faixa I): oito verbetes curtos. Fontes abertas no Project Gutenberg, no Internet Archive, no Perseus, no Wikisource em português, no Planalto, na SciELO (pelo WebFetch), na UNESCO (patrimônio imaterial, pelo WebFetch) e na Agência FAPESP. Imagens do Art Institute of Chicago e do Commons, baixadas uma por vez e com pausas; o Commons respondeu 429 várias vezes. Macau e golem ficaram sem imagem (para Macau, a foto Ruins of Saint Paul's, Macau (Ank Kumar) 01.jpg, CC BY-SA 4.0, serviria; o Commons recusou a miniatura três vezes). Parry-lord e descida-aos-mortos usam imagens já fichadas por outros lotes (i-v4-kosovo-1389-guslares-kobilca e i-v4-hades-persefone-orfeu-tapecaria). Conferência de 24/12/2026 (outro agente reabriu as fontes): a gravura de Ramsund foi refeita no tamanho do original do Commons (512 por 768), porque a cópia que estava aqui tinha sido ampliada; a fonte do Kojiki passou a ser a reprodução de Horne (1917), porque o volume antes citado não traz a tradução; algumas frases foram ajustadas ao que as fontes dizem.",
+ "pedidos": [
+  {
+   "tipo": "host",
+   "texto": "Barraram nesta sessão e fariam falta: sefaria.org (o Talmude em tradução nova), ndl.go.jp/brasil (a exposição da Biblioteca Nacional do Japão sobre os 100 anos da imigração, em português), bunkyo.org.br e museudaimigracao.org.br (a voz da comunidade nipo-brasileira), whc.unesco.org (os sítios dos cristãos escondidos de Nagasaki, de 2018), chs.harvard.edu e mpc.chs.harvard.edu (a coleção Milman Parry), wals.info (a palavra chá nas línguas do mundo), revistas.usp.br e periodicos.ufsc.br (artigos sobre as religiões japonesas no Brasil), www12.senado.leg.br, images2.metmuseum.org (as fotos de Macau de John Thomson, CC0) e sacred-texts.com. Na conferência também não abriram: www.npr.org (a reportagem sobre os cristãos escondidos de hoje) e www.kenren.org.br (a federação das associações de província nipo-brasileiras)."
+  },
+  {
+   "tipo": "outro",
+   "texto": "O domínio de quatro itens mudou em relação à lista: macau, cha-porcelana e portugueses-japao ficaram em historia (a lista dava lente), imigracao-japonesa-brasil ficou em fe (a lista dava lente) e parry-lord ficou em letras (a lista dava fe). A região de portugueses-japao ficou japao-coreia (a lista dava china), e a de nibelungos e golem, europa-oeste (a lista dava mundo).",
+   "ids": [
+    "macau",
+    "cha-porcelana",
+    "portugueses-japao",
+    "imigracao-japonesa-brasil",
+    "parry-lord",
+    "nibelungos",
+    "golem"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "texto": "O par cha-porcelana e cerimonia-cha já tem a conexão c-v4-g09if-cha-porcelana (tipo reacao, Rikyu contra a porcelana cara). Se a costura quiser, ela pode ganhar em tipos2 o tipo rota: Okakura (The Book of Tea, 1906, capítulo 2, Project Gutenberg 769) conta que em 1191 o monge Eisai levou da China ao Japão o chá batido da dinastia Song e sementes novas, e que a cerimônia do chá se formou no século 15.",
+   "ids": [
+    "cha-porcelana",
+    "cerimonia-cha"
+   ]
+  },
+  {
+   "tipo": "outro",
+   "texto": "Três fontes deste lote são cópias no Internet Archive de livros ainda protegidos: Scholem, On the Kabbalah and Its Symbolism (1965), Lord, The Singer of Tales (1960; a cópia é da edição de 1981) e o ANET de Pritchard (1969). O texto foi lido nelas, mas talvez a costura prefira apontar para a página da editora ou de uma biblioteca.",
+   "ids": [
+    "golem",
+    "parry-lord",
+    "descida-aos-mortos"
+   ]
+  }
+ ],
+ "nos": [
+  {
+   "novo": true,
+   "id": "macau",
+   "titulo": "Macau e os portugueses na China",
+   "curto": "Macau",
+   "dominio": "historia",
+   "tipo": "periodo",
+   "inicio": 1557,
+   "fim": 1999,
+   "quando_txt": "de 1557, quando os mandarins deixam os portugueses morar na península, a 20 de dezembro de 1999, quando a China volta a exercer a soberania",
+   "lugar": "Macau, na costa sul da China, perto de Cantão",
+   "regiao": "china",
+   "lat": 22.1975,
+   "lon": 113.5409,
+   "resumo": "Por mais de 400 anos, Macau foi um porto português na China. De quem era a terra? Os portugueses falavam em posse; os chineses, em aluguel. Em 1999 voltou à China, com um país e dois sistemas.",
+   "perguntas": [
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Anders Ljungstedt, An Historical Sketch of the Portuguese Settlements in China (Boston, 1836), no Internet Archive",
+     "url": "https://archive.org/details/anhistoricalske00ljungoog",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Declaração Conjunta do Governo da República Portuguesa e do Governo da República Popular da China sobre a Questão de Macau (1987), no Wikisource em português",
+     "url": "https://pt.wikisource.org/wiki/Declara%C3%A7%C3%A3o_Conjunta_do_Governo_da_Rep%C3%BAblica_Portuguesa_e_do_Governo_da_Rep%C3%BAblica_Popular_da_China_sobre_a_Quest%C3%A3o_de_Macau",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "novo": true,
+   "id": "cha-porcelana",
+   "titulo": "Chá e porcelana: o que a China vendeu ao mundo",
+   "curto": "Chá e porcelana",
+   "dominio": "historia",
+   "tipo": "rota",
+   "inicio": 760,
+   "fim": 1851,
+   "quando_txt": "do Clássico do Chá de Lu Yu, c. 760, às mudas de chá que Robert Fortune levou da China para o Himalaia, de 1848 a 1851",
+   "lugar": "Cantão (Guangzhou), no sul da China, único porto onde os europeus podiam comprar chá, seda e porcelana no século 18",
+   "regiao": "china",
+   "lat": 23.1291,
+   "lon": 113.2644,
+   "resumo": "A China ensinou o mundo a beber chá e a comer em porcelana. Lu Yu escreveu o Clássico do Chá; o imperador Qianlong disse que a China não precisava de nada; Fortune levou o chá para a Índia.",
+   "perguntas": [
+    "como-viver-junto",
+    "o-que-e-belo"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Kakuzo Okakura, The Book of Tea (1906), no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/769",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Robert Fortune, A Journey to the Tea Countries of China (Londres, John Murray, 1852), prefácio, no Internet Archive",
+     "url": "https://archive.org/details/journeytoteacoun00fort",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data do Clássico do Chá vem de Okakura, que fala do meio do século 8 sem dar o ano; c. 760 é a data dos manuais."
+  },
+  {
+   "novo": true,
+   "id": "portugueses-japao",
+   "titulo": "Os portugueses no Japão e os cristãos escondidos",
+   "curto": "Portugueses no Japão",
+   "dominio": "historia",
+   "tipo": "periodo",
+   "inicio": 1542,
+   "fim": 1873,
+   "quando_txt": "da chegada de três portugueses à ilha de Tanegashima, em 1542 ou 1543, ao fim da perseguição aos cristãos, em 1873",
+   "lugar": "Nagasaki, no sul do Japão, porto dos navios de Macau e terra dos cristãos que rezaram escondidos",
+   "regiao": "japao-coreia",
+   "lat": 32.7343,
+   "lon": 129.8697,
+   "resumo": "Em 1542 ou 1543, os portugueses chegam ao Japão com armas de fogo; em 1549, Francisco Xavier, com a fé. Vêm a proibição, os mártires e os cristãos que rezaram escondidos por mais de dois séculos.",
+   "perguntas": [
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "James Murdoch, A History of Japan, volume 2 (Kobe, 1903), no Internet Archive",
+     "url": "https://archive.org/details/historyofjapan02murd",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "The Catholic Encyclopedia, volume 8 (Nova York, 1910), verbete Japan, seção Christianity in Japan, no Internet Archive",
+     "url": "https://archive.org/details/07470918.8.emory.edu",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data da chegada se discute: os jesuítas seguiam António Galvão, que dá 1542; outros dão 1543."
+  },
+  {
+   "novo": true,
+   "id": "imigracao-japonesa-brasil",
+   "titulo": "Imigração japonesa no Brasil e as fés que vieram",
+   "curto": "Japoneses no Brasil",
+   "dominio": "fe",
+   "tipo": "povo",
+   "inicio": 1908,
+   "fim": null,
+   "quando_txt": "desde 18 de junho de 1908, quando o navio Kasato Maru chega a Santos com os primeiros imigrantes japoneses",
+   "lugar": "o porto de Santos, onde o Kasato Maru chegou, e as fazendas de café de São Paulo",
+   "regiao": "brasil",
+   "lat": -23.9608,
+   "lon": -46.3336,
+   "resumo": "Os nipo-brasileiros chegaram em 1908 para colher café. Trouxeram o budismo de Terra Pura, o zen e novas religiões, como a Messiânica e a Seicho-no-Ie, que hoje têm mais fiéis sem ascendência japonesa.",
+   "perguntas": [
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Lei nº 11.142, de 25 de julho de 2005, que institui o Dia Nacional da Imigração Japonesa, no Planalto",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11142.htm",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Frank Usarski, Declínio do budismo amarelo no Brasil, Tempo Social, volume 20, número 2 (2008), na SciELO",
+     "url": "https://www.scielo.br/j/ts/a/4stW7nKgcMrs46qzH9Ndpqj/?lang=pt",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "novo": true,
+   "id": "nibelungos",
+   "titulo": "Os Nibelungos e Sigurd, o matador do dragão",
+   "curto": "Nibelungos",
+   "dominio": "letras",
+   "tipo": "historia",
+   "inicio": 1190,
+   "fim": 1204,
+   "quando_txt": "a Canção dos Nibelungos, posta em verso por um poeta austríaco sem nome entre c. 1190 e 1204; a Saga dos Volsungos, escrita na Islândia no século 12 ou 13",
+   "lugar": "a história se passa em Worms, no Reno, e na corte de Átila, rei dos hunos; o poema alemão foi escrito na Áustria",
+   "regiao": "europa-oeste",
+   "lat": 49.6341,
+   "lon": 8.3507,
+   "resumo": "Siegfried mata um dragão, ganha um tesouro e é traído por Hagen; a viúva, Kriemhild, se vinga na corte de Átila. Na versão do Norte, Sigurd mata o dragão Fáfnir e prova o sangue do coração dele.",
+   "perguntas": [
+    "por-que-existe-o-mal"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "The Nibelungenlied, tradução inglesa de Daniel B. Shumway (Nova York, Houghton Mifflin, 1909), no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/1151",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "The Story of the Volsungs (Volsunga Saga), tradução inglesa de Eiríkr Magnússon e William Morris (1888), no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/1152",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data do poema, entre 1190 e 1204, é a que Shumway dava em 1909; a da saga, Morris punha no século 12 e a nota do Project Gutenberg no século 13. Estudos mais novos não foram abertos."
+  },
+  {
+   "novo": true,
+   "id": "golem",
+   "titulo": "O Golem",
+   "curto": "Golem",
+   "dominio": "letras",
+   "tipo": "historia",
+   "inicio": 500,
+   "fim": 1909,
+   "quando_txt": "do Talmude da Babilônia, redigido c. 500, às lendas da Polônia (anotadas em 1674) e de Praga (impressas no século 19), até a versão de Judá Rosenberg, de c. 1909",
+   "lugar": "Praga, onde a lenda põe os restos do golem no sótão da sinagoga; a ideia nasce no Talmude, na Babilônia, e passa pela Polônia",
+   "regiao": "europa-oeste",
+   "lat": 50.0903,
+   "lon": 14.4185,
+   "resumo": "Uma figura de barro que ganha vida pelo nome de Deus. Do homem mudo de Rava, no Talmude, ao golem de Praga, que trabalha a semana toda e precisa descansar no sábado.",
+   "perguntas": [
+    "quem-sou-eu"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "The Jewish Encyclopedia, volume 6 (Nova York, Funk and Wagnalls, 1904), verbete Golem, no Internet Archive",
+     "url": "https://archive.org/details/jewishencycloped06sing",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Gershom Scholem, On the Kabbalah and Its Symbolism (Nova York, Schocken, 1965), capítulo 5, The Idea of the Golem, no Internet Archive",
+     "url": "https://archive.org/details/OnTheKabbalahAndItsSymbolismGershomScholem",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A redação do Talmude da Babilônia por volta de 500 é a data dos manuais; nenhuma fonte aberta aqui dá o ano."
+  },
+  {
+   "novo": true,
+   "id": "parry-lord",
+   "titulo": "Como se canta uma epopeia: aedos, griôs e guslares",
+   "curto": "Cantar uma epopeia",
+   "dominio": "letras",
+   "tipo": "tema",
+   "inicio": -700,
+   "fim": null,
+   "quando_txt": "dos aedos da Odisseia (c. 700 a.C.) aos guslares que Milman Parry e Albert Lord gravaram na Iugoslávia nos anos 1930, e aos griôs e manaschis de hoje",
+   "lugar": "Novi Pazar, na Sérvia de hoje, onde a equipe de Parry ouviu guslares; e também a Grécia antiga, a Guiné e o Mali dos griôs e o Quirguistão",
+   "regiao": "mundo",
+   "lat": 43.1367,
+   "lon": 20.5122,
+   "resumo": "Como alguém canta milhares de versos sem livro? Parry e Lord ouviram os guslares e acharam a fórmula. Aedos, guslares, griôs e manaschis contam, cada um, de onde vem o seu canto.",
+   "perguntas": [
+    "como-sei-que-sei"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Albert B. Lord, The Singer of Tales (Harvard University Press, 1960), introdução e capítulo 2, no Internet Archive",
+     "url": "https://archive.org/details/AlbertB.LordTheSingerOfTalesHarvardStudiesInComparativeLiterature19811",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Homero, Odisseia, canto 8, tradução inglesa de A. T. Murray (1919), no Perseus",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=8:card=1",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data da Odisseia, c. 700 a.C., é a dos manuais; nenhuma fonte aberta aqui a confirma."
+  },
+  {
+   "novo": true,
+   "id": "descida-aos-mortos",
+   "titulo": "A descida ao mundo dos mortos",
+   "curto": "Descida aos mortos",
+   "dominio": "lente",
+   "tipo": "tema",
+   "inicio": -1900,
+   "fim": null,
+   "quando_txt": "das tabuinhas sumérias da descida de Inanna, escritas na primeira metade do 2º milênio a.C., à Eneida, ao Kojiki (712), ao Popol Vuh e à Divina Comédia",
+   "lugar": "Nippur, no Iraque de hoje, onde foram achadas as tabuinhas de Inanna; e também a Grécia, Roma, o Japão e a Guatemala",
+   "regiao": "mundo",
+   "lat": 32.1272,
+   "lon": 45.2297,
+   "resumo": "Inanna, Orfeu, Eneias, Izanagi e os Gêmeos do Popol Vuh descem ao reino dos mortos e voltam, ou quase. Por que tantos povos contam essa viagem?",
+   "perguntas": [
+    "o-que-acontece-quando-morro"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "James B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament, 3ª edição (Princeton, 1969), Inanna's Descent to the Nether World, tradução e introdução de S. N. Kramer, no Internet Archive",
+     "url": "https://archive.org/details/ancient-near-eastern-texts-relating-to-the-old-testament",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Virgílio, Eneida, tradução inglesa em prosa de J. W. Mackail (1885), livro 6, no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/22456",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "Kramer diz que as tabuinhas foram escritas na primeira metade do 2º milênio a.C.; o ano de início, c. 1900 a.C., é aproximação do Aprendiz."
+  }
+ ]
+}

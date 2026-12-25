@@ -1,0 +1,290 @@
+{
+ "v": 1,
+ "no": "camaleao",
+ "lote": "g11ie",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Unwaba e Intulo",
+  "o camaleão e a lagartixa",
+  "a origem da morte",
+  "a mensagem trocada",
+  "The perverted message"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Um conto zulu explica por que se morre: Unkulunkulu mandou o camaleão dizer que os homens não morressem, mas o camaleão se demorou, e o lagarto, mandado depois com a palavra da morte, chegou antes."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O recado de Unkulunkulu"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O camaleão se demora"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "O lagarto corre"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A palavra que chega primeiro"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "Tarde demais"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, na ordem do conto: Unkulunkulu manda o camaleão com o recado de vida; o camaleão para e come frutinhas no caminho; Unkulunkulu manda o lagarto com o recado de morte; o lagarto chega primeiro e dá o recado; o camaleão chega tarde, e os homens ficam com a palavra do lagarto."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O recado de Unkulunkulu",
+     "texto": [
+      "No começo, Unkulunkulu chama o camaleão e lhe dá um recado para os homens: vai, camaleão, vai e diz que os homens não morram. O camaleão sai."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O camaleão se demora",
+     "texto": [
+      "O camaleão anda devagar. Para no caminho e come os frutos do ubukwebezane, um arbusto de cachos de bagas roxas e doces, de que as crianças gostam muito. Por isso, entre os zulus, andar como o camaleão quer dizer andar devagar."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O lagarto corre",
+     "texto": [
+      "Quando o camaleão já tinha saído havia tempo, Unkulunkulu manda atrás dele o intulo, um lagarto, com outro recado: quando chegar, diz que os homens morram. O lagarto corre, com muita pressa."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A palavra que chega primeiro",
+     "texto": [
+      "O lagarto chega e diz aos homens: eu lhes digo, dizem que os homens morram. Depois volta para Unkulunkulu. O camaleão, que tinha saído primeiro, ainda não chegou."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Tarde demais",
+     "texto": [
+      "Por fim o camaleão chega e grita: dizem que os homens não morram! Mas os homens respondem: já ouvimos a palavra do lagarto. Não podemos ouvir a sua. Pela palavra do lagarto, os homens vão morrer. No tempo de Callaway, os zulus não gostavam do camaleão e matavam o lagarto sempre que podiam."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "O mesmo desenho aparece em muitos povos da África, com outros bichos e outros deuses. Entre os khoikhoi, a Lua manda a lebre dizer: assim como eu morro e volto a viver, vocês também vão morrer e voltar. A lebre troca o recado e diz que os homens morrem e não voltam; a Lua, com raiva, racha o lábio dela.",
+      "Entre os akamba, da África oriental, o camaleão e o tordo levam a notícia, e o tordo diz aos mortos que eles vão continuar mortos. Entre os luyi, do alto Zambeze, Nyambe, o Sol, e a mulher dele, Nasilele, a Lua, mandam o camaleão com a vida e a lebre com a morte; a lebre corre e chega antes."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b8",
+     "texto": [
+      "Em 1918, o antropólogo James George Frazer juntou esses contos sob o nome de a mensagem trocada. Ele propôs que a história do Éden, no Gênesis, teve antes essa forma: Deus mandou a serpente dizer aos homens que comessem da árvore da vida e não da árvore da morte, e a serpente trocou o recado. Frazer chegou a isso comparando os contos, não por um texto antigo do Gênesis."
+     ],
+     "afirma": [
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g11ie-camaleao-genesis"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Unkulunkulu mandou o camaleão, dizendo: vai, camaleão, vai e diz que os homens não morram. O camaleão saiu, foi devagar, demorou-se no caminho e, enquanto ia, comeu o fruto de uma árvore chamada ubukwebezane, um arbusto de cachos de bagas roxas e doces de que as crianças gostam. Daí o dito zulu andar como o camaleão, isto é, andar devagar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Uguaise Mdunga, narrador ilala, a Henry Callaway, The Religious System of the Amazulu, parte 1, páginas 3 e 4, em zulu com tradução inglesa e as notas 8 e 9",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Quando o camaleão já tinha saído havia algum tempo, Unkulunkulu mandou atrás dele o intulo, um lagarto, dizendo: quando chegar, diz que os homens morram. O lagarto correu, com muita pressa, chegou e disse: eu lhes digo, dizem que os homens morram. Depois voltou para Unkulunkulu antes de o camaleão chegar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Uguaise Mdunga, narrador ilala, a Henry Callaway, The Religious System of the Amazulu, parte 1, páginas 3 e 4, em zulu com tradução inglesa",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Por fim o camaleão chegou e gritou: dizem que os homens não morram! Mas os homens responderam: já ouvimos a palavra do lagarto; ela nos disse que os homens morram. Não podemos ouvir a sua. Pela palavra do lagarto, os homens vão morrer.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Uguaise Mdunga, narrador ilala, a Henry Callaway, The Religious System of the Amazulu, parte 1, página 4, em zulu com tradução inglesa",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Callaway anota que a tradição vive entre os zulus e se vê na antipatia pelo camaleão, que é muitas vezes morto. O lagarto é ainda mais odiado: é morto sempre que alguém consegue, e quem o mata diz que ele é a coisinha feia que correu no começo para dizer que os homens morressem.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Entre os khoikhoi, a Lua mandou a lebre dizer aos homens: assim como eu morro e volto a viver, vocês também vão morrer e voltar a viver. A lebre trocou o recado e disse que eles morreriam e não voltariam; a Lua, com raiva, jogou um pau nela e rachou o seu lábio. Entre os akamba, da África oriental, o camaleão e o tordo levam a notícia, e o tordo diz aos mortos que continuarão mortos. Entre os luyi, do alto Zambeze, Nyambe, o Sol, e a mulher, Nasilele, a Lua, mandam o camaleão dizer que os homens vivam e a lebre dizer que morram de uma vez; a lebre corre e chega primeiro.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "versões khoikhoi, akamba e luyi, resumidas por James George Frazer a partir de Bleek e de missionários, Folk-lore in the Old Testament, volume 1 (1918), páginas 52 a 62",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Frazer reuniu esses contos sob o título a história da mensagem trocada e propôs que a história do Éden teve antes essa forma: Deus mandou a serpente dizer aos homens que não comessem da árvore da morte e comessem da árvore da vida, e a serpente trocou o recado. Para ele, a comparação com os contos é o que torna provável essa forma antiga.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "James George Frazer, Folk-lore in the Old Testament, volume 1 (1918), capítulo 2, páginas 51 a 53",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-camaleao-c1",
+   "tipo": "pergunta",
+   "frente": "No conto zulu, por que os homens morrem?",
+   "verso": "Porque o lagarto, com a palavra da morte, chegou antes do camaleão, que levava a palavra da vida, e os homens ficaram com a primeira palavra que ouviram."
+  },
+  {
+   "id": "v-camaleao-c2",
+   "tipo": "pergunta",
+   "frente": "Na versão khoikhoi, quem troca o recado da Lua?",
+   "verso": "A lebre. A Lua, com raiva, racha o lábio dela."
+  },
+  {
+   "id": "v-camaleao-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g11ie-camaleao-genesis"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Henry Callaway, The Religious System of the Amazulu, parte 1, no Internet Archive",
+    "url": "https://archive.org/details/relamazulu00calluoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O conto nas palavras do narrador, em zulu e em inglês, com as notas de Callaway."
+  },
+  {
+   "site": {
+    "titulo": "James George Frazer, Folk-lore in the Old Testament, volume 1, no Internet Archive",
+    "url": "https://archive.org/details/folkloreintheol01frazuoft",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O capítulo sobre a queda do homem junta dezenas de versões africanas da mensagem trocada."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém zulu que conte esta história em casa."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Rev. Canon Henry Callaway, The Religious System of the Amazulu, parte 1, Unkulunkulu (Springvale, Natal, 1868 a 1870), em zulu com tradução inglesa, na reedição da Folk-Lore Society (1884), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/relamazulu00calluoft",
+   "autor": "Henry Callaway",
+   "ano": 1870,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "James George Frazer, Folk-lore in the Old Testament, volume 1 (Londres, Macmillan, 1918), capítulo 2, The Fall of Man, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/folkloreintheol01frazuoft",
+   "autor": "James George Frazer",
+   "ano": 1918,
+   "visto_em": "2026-12-24"
+  }
+ ]
+}

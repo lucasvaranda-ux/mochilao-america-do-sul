@@ -1,0 +1,222 @@
+{
+ "v": 1,
+ "no": "vale-amanhecer",
+ "lote": "g17ig",
+ "molde": "cosmovisao",
+ "tamanho": "curto",
+ "fe_hoje": "viva",
+ "nomes": [
+  "Valley of the Dawn",
+  "Tia Neiva",
+  "Neiva Chaves Zelaya",
+  "Pai Seta Branca",
+  "União Espiritualista Seta Branca",
+  "Cidade do Amanhecer"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Vale do Amanhecer é uma doutrina nascida perto de Brasília, das visões de Tia Neiva. Os seus médiuns fazem curas espirituais, e os fiéis contam que o Vale existe para preparar a humanidade para o terceiro milênio."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-ve",
+   "titulo": "Como vê o mundo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Pai Seta Branca",
+     "texto": [
+      "A tradição do Vale conta que Neiva Chaves Zelaya, a Tia Neiva, começou aos 33 anos a ter visões de um espírito chamado Pai Seta Branca. Na última vida na Terra, ele teria sido um indígena tupinambá. Antes disso, teria sido São Francisco de Assis, um jaguar e, mais atrás ainda, um ser vindo de outro planeta, numa nave espacial."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Médiuns que curam",
+     "texto": [
+      "Para os adeptos, que preferem dizer doutrina em vez de religião, a função do Vale é curar e desenvolver médiuns. Há dois tipos de médium: o apará, que recebe os espíritos no próprio corpo, e o doutrinador, que faz o resto do trabalho com eles.",
+      "Os espíritos de luz, como pretos velhos, caboclos e médicos espirituais, ajudam os médiuns. Os espíritos das trevas, como os obsessores e os cobradores, causam as doenças espirituais. As doenças do corpo vão para o médico comum; as do espírito, para o Vale; e muitas pedem os dois. O carma não é destino fechado: pode ser aliviado pelo trabalho dos médiuns e pela caridade."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "Hoje o Vale tem mais de 600 templos, sete deles fora do Brasil; quando ela morreu, eram só quatro fora de Brasília. Em volta do templo de Planaltina, construído em pedra, em forma de elipse, cresceu a Cidade do Amanhecer, com uns 22 mil moradores pelo inventário do IPHAN de 2007 a 2009. Nos dias de trabalhos espirituais, três vezes por semana, uns 4 mil visitantes passam por ali.",
+      "Tia Neiva, que nasceu em Propriá, em Sergipe, em 1925, e morreu em Brasília em 1985, foi motorista de caminhão e, em 1957, foi convidada a trabalhar na construção de Brasília. Ela resumia a doutrina em três princípios, humildade, tolerância e amor, e numa regra seguida por todos os médiuns: não beber álcool."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontros",
+   "titulo": "Encontros com outras visões",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Os estudiosos veem no Vale uma mistura de catolicismo, espiritismo, umbanda e Nova Era. Ana Lúcia Galinkin, que fez a pesquisa de campo em 1977, chama essa mistura de bricolagem; outros autores preferem sincretismo. José Jorge de Carvalho escreveu que o Vale talvez tenha o universo religioso mais complexo de que já se teve notícia.",
+      "O sociólogo Amurabi Pereira de Oliveira acrescenta que a espera do terceiro milênio põe o Vale entre os movimentos que esperam um tempo novo e, ao mesmo tempo, dentro da Nova Era."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17ig-umbanda-vale",
+      "c-v4-g17ig-espiritismo-vale"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "O Vale do Amanhecer foi fundado em Planaltina, cidade satélite de Brasília, no fim dos anos 1960, por Neiva Chaves Zelaya, a Tia Neiva, que aos 33 anos passou a ter visões de uma entidade chamada Pai Seta Branca. Ele teria sido, na última vida, um indígena tupinambá; em vidas anteriores, São Francisco de Assis e um jaguar; e, antes ainda, teria vindo de outro planeta, numa espaçonave.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a tradição do Vale do Amanhecer, como a resume Amurabi Pereira de Oliveira (2011) a partir da etnografia de Ana Lúcia Galinkin",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Para os adeptos, que preferem chamar o movimento de doutrina, a função do Vale são as curas espirituais e o desenvolvimento dos médiuns, e ele foi fundado para preparar a humanidade para o terceiro milênio. Os médiuns são de dois tipos: o apará, ligado à incorporação, e o doutrinador, ligado às outras atividades. Os espíritos de luz (pretos velhos, caboclos, médicos espirituais, capelinos) ajudam os médiuns; os espíritos das trevas (entre eles obsessores, cobradores e sofredores) causam as doenças espirituais. As doenças materiais são tratadas por médicos comuns, as espirituais pelo Vale, e algumas pedem os dois. O carma perde o sentido de destino e pode ser aliviado pelo desenvolvimento mediúnico, pelo ingresso na doutrina e pela caridade.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a doutrina do Vale do Amanhecer, como a descrevem Ana Lúcia Galinkin (A cura no Vale do Amanhecer, 2008) e a resenha de Amurabi Pereira de Oliveira (2011)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Neiva Chaves Zelaya nasceu em Propriá, em Sergipe, em 30 de outubro de 1925, numa família católica, e morreu em Brasília em 15 de novembro de 1985. Casou-se em 1943, trabalhou como costureira e agricultora e depois como motorista de caminhão. Em 1957, foi convidada a trabalhar na construção de Brasília. Fundou a União Espiritualista Seta Branca e resumia a doutrina em três princípios, humildade, tolerância e amor, e num preceito seguido por todos os médiuns, a recusa do álcool.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipédia em português; as fontes que ela cita não foram abertas. A Wikipédia também diz que ela foi a primeira caminhoneira do Brasil, com base em reportagens; o verbete não repete isso, porque não foi conferido fora dela.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O Vale do Amanhecer tem mais de 600 templos, sete deles em outros países; no ano da morte de Tia Neiva havia só quatro templos fora de Brasília. Pelo Inventário Nacional de Referências Culturais feito pelo IPHAN de 2007 a 2009, a Cidade do Amanhecer tinha cerca de 22 mil moradores, entre médiuns e vizinhos sem ligação com a doutrina. Cerca de 4 mil pessoas passam pelo lugar nos dias de trabalhos espirituais oficiais, três vezes por semana. O templo central é de pedra, em forma de elipse, com cerca de 2.400 metros quadrados cobertos.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipédia em português; o inventário do IPHAN e os estudos que ela cita não foram abertos. Os números de templos variam entre as fontes (a página de Tia Neiva fala em mais de mil).",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "leitura",
+   "texto": "O Vale do Amanhecer é uma bricolagem de elementos do catolicismo, do espiritismo, da umbanda e da Nova Era. Galinkin, que fez a pesquisa em 1977, usa a palavra bricolagem; outros autores preferem sincretismo. José Jorge de Carvalho (1999) escreveu que o movimento formula possivelmente o universo religioso mais complexo de que já se teve notícia. Para Oliveira, a preparação para o terceiro milênio dá ao Vale um caráter milenarista e o põe dentro da Nova Era, o que Galinkin deixou de lado ao destacar só o espiritismo e a umbanda.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Amurabi Pereira de Oliveira, resenha de 2011, com Ana Lúcia Galinkin (2008) e José Jorge de Carvalho (1999)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-vale-amanhecer-c1",
+   "tipo": "pergunta",
+   "frente": "No Vale do Amanhecer, qual é a diferença entre o médium apará e o doutrinador?",
+   "verso": "O apará recebe os espíritos no corpo (incorporação); o doutrinador faz as outras atividades do trabalho espiritual."
+  },
+  {
+   "id": "v-vale-amanhecer-c2",
+   "tipo": "pergunta",
+   "frente": "Para os adeptos do Vale do Amanhecer, para que o Vale foi fundado?",
+   "verso": "Para preparar a humanidade para o terceiro milênio, com curas espirituais e o desenvolvimento dos médiuns."
+  },
+  {
+   "id": "v-vale-amanhecer-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17ig-umbanda-vale"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Amurabi Pereira de Oliveira, Tia Neiva e sua magia: cura e ritual no Vale do Amanhecer (Religião e Sociedade, 2011), na SciELO",
+    "url": "https://www.scielo.br/j/rs/a/XLx8QSnSDRMBV6XRy8K3qZh/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Uma resenha curta, em português, do livro de Ana Lúcia Galinkin sobre a cura no Vale."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "como-viver-bem"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um médium do Vale do Amanhecer."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Amurabi Pereira de Oliveira, Tia Neiva e sua magia: cura e ritual no Vale do Amanhecer, resenha do livro de Ana Lúcia Galinkin, A cura no Vale do Amanhecer (2008), Religião e Sociedade 31 (2), 2011, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/rs/a/XLx8QSnSDRMBV6XRy8K3qZh/?lang=pt",
+   "autor": "Amurabi Pereira de Oliveira",
+   "ano": 2011,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipédia em português, verbete Tia Neiva",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Tia_Neiva",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipédia em português, verbete Vale do Amanhecer",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Vale_do_Amanhecer",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G17 (lote g17ig). Região corrigida para brasil (a lista dizia mundo). Falta a voz de dentro em fonte própria: o site do Vale não foi aberto (fica fora dos hosts liberados), e a SciELO passou a pedir verificação de robô no segundo artigo (O apará e seu corpo, 2014), que não foi contornada. Nada de ritual fechado entra aqui: só o que a etnografia publicou. Sem imagem: a foto do portal de entrada (Agência Brasília, CC BY 2.0) foi escolhida, mas o Commons respondeu 429. Segunda conferência (24/12/2026): a resenha da SciELO (aberta de novo, sem verificação de robô) e as duas páginas da Wikipédia reabertas; tudo confere. Saíram as profissões que a resenha não dá (Galinkin, Carvalho). O portal dos templos do Vale (valedoamanhecer.net.br), que seria a voz de dentro, recusa a conexão no proxy. Primeira conferência: a resenha da SciELO reaberta (confere f1, f2 e f5, inclusive o jaguar, a espaçonave, o apará, o doutrinador e a frase de José Jorge de Carvalho); as duas páginas da Wikipédia também."
+}

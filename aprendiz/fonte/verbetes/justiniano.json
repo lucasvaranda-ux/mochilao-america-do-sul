@@ -1,0 +1,306 @@
+{
+ "v": 1,
+ "no": "justiniano",
+ "lote": "g16ic",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Justinian",
+  "Iustinianus",
+  "Justiniano I",
+  "Theodora",
+  "Revolta de Nika",
+  "Nika riots",
+  "Peste de Justiniano",
+  "Plague of Justinian",
+  "Procópio",
+  "Procopius",
+  "Belisário"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Justiniano governa em Constantinopla ao lado de Teodora. Quase cai na revolta de Nika, ergue uma nova Santa Sofia sobre as cinzas da antiga e vê a peste matar milhares por dia na cidade."
+     ],
+     "afirma": [
+      "j1",
+      "j3",
+      "j4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: Nika",
+     "texto": [
+      "As duas torcidas do hipódromo se unem, soltam os presos e põem fogo na cidade. Queimam a igreja de Sofia, os banhos e parte do palácio. O grito delas, Nika, dá nome à revolta.",
+      "Justiniano pensa em fugir de navio. Teodora diz que não: para quem foi imperador, ser fugitivo é insuportável, e a realeza é uma boa mortalha. Belisário e Mundo atacam a multidão no hipódromo, e morrem ali mais de 30 mil pessoas, segundo Procópio."
+     ],
+     "afirma": [
+      "j1",
+      "j2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: a nova Sofia",
+     "texto": [
+      "Sobre as cinzas, Justiniano manda refazer a igreja de Sofia sem olhar o custo, com os arquitetos Antêmio de Trales e Isidoro de Mileto. Procópio diz que, se os cristãos de antes a vissem, pediriam que a velha queimasse para ganhar esta."
+     ],
+     "afirma": [
+      "j3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g16ic-justiniano-santa-sofia"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: a peste",
+     "texto": [
+      "A peste sai de Pelúsio, no Egito, e chega a Bizâncio. Dura quatro meses. Os mortos, diz Procópio, chegam a cinco mil por dia, depois a dez mil e mais."
+     ],
+     "afirma": [
+      "j4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-justiniano-teodora"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "A peste de Justiniano abre a primeira grande pandemia da bactéria da peste, que volta por dois séculos. Quanto ela mudou o mundo é discutido.",
+      "Muitos estudiosos falam em dezenas de milhões de mortos, de 15 a 100 milhões. Outros, como Mordechai e colegas, dizem que essas contas se apoiam em poucos textos e que moedas, papiros, leis e pólen não mostram a queda esperada."
+     ],
+     "afirma": [
+      "j5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ic-justiniano-peste-negra",
+      "c-v4-g16ic-justiniano-filosofos-persia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Quase tudo vem de um só homem, Procópio, conselheiro do general Belisário. Nas Guerras e nos Edifícios, ele conta o reinado com admiração.",
+      "Na História secreta, o mesmo Procópio diz que Justiniano e Teodora eram demônios em forma humana, que só queriam destruir. A peste também tem dois lados: o número enorme dos textos e o pouco que outras pistas mostram."
+     ],
+     "afirma": [
+      "j6",
+      "j5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "j1",
+   "tipo": "fato",
+   "texto": "Procópio conta que, na revolta chamada Nika, pela palavra de ordem que o povo passava, as duas facções do hipódromo se uniram, soltaram os presos e puseram fogo na cidade: queimaram a igreja de Sofia, os banhos de Zeuxipo e parte do palácio. O imperador pensou em fugir de navio. A imperatriz Teodora disse que não era hora de fugir: quem foi imperador não suporta ser fugitivo; que nunca a separassem da púrpura; e que ela aprovava um velho ditado, o de que a realeza é uma boa mortalha. A edição de Dewing data a revolta de 532.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "j2",
+   "tipo": "fato",
+   "texto": "Procópio conta que Belisário e Mundo entraram no hipódromo, onde a multidão se juntava em volta de Hipácio, sentado no trono do imperador, e atacaram por dois lados. Morreram ali naquele dia, segundo ele, mais de 30 mil pessoas do povo. Hipácio foi arrancado do trono e levado ao imperador.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "j3",
+   "tipo": "fato",
+   "texto": "Procópio conta que a multidão de Nika queimou a igreja que o povo de Bizâncio chama de Sofia, a Sabedoria, e que Justiniano a refez sem olhar o custo, reunindo trabalhadores de toda parte, com os arquitetos Antêmio de Trales e Isidoro de Mileto. Se mostrassem a igreja nova aos cristãos de antes, escreve ele, eles teriam pedido que a velha fosse destruída para ver esta.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "j4",
+   "tipo": "fato",
+   "texto": "Procópio conta que a peste começou entre os egípcios de Pelúsio, foi para Alexandria e para a Palestina e de lá se espalhou pelo mundo. Em Bizâncio durou quatro meses, três deles no auge. Os mortos, diz ele, chegaram a cinco mil por dia e depois a dez mil e mais. Na margem da tradução de Dewing, o trecho é datado de 542; a introdução do tradutor fala na peste de 540.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "j5",
+   "tipo": "disputa",
+   "texto": "Quanto a peste mudou o mundo? Os estudiosos de hoje discordam. Mordechai e colegas chamam de primeira pandemia a que começa com a peste de Justiniano, por volta de 541 a 544, e volta ao oeste da Eurásia e ao norte da África nos dois séculos seguintes.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Mordechai e colegas (2019), que resumem a posição que combatem",
+   "lados": [
+    {
+     "texto": "A posição mais comum, que Mordechai e colegas chamam de maximalista, estima que a peste de Justiniano, de cerca de 541 a 750, matou dezenas de milhões, de 15 a 100 milhões, ou de 25 a 60 por cento da população, e ajudou a acabar com a Antiguidade.",
+     "de_quem": "o consenso resumido por Mordechai e colegas",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Mordechai e colegas dizem que essas contas se apoiam em poucos textos, que Procópio dá à peste menos de um por cento da sua obra, e que papiros, moedas, inscrições, leis e pólen não mostram a queda esperada. Para eles, as provas não sustentam que a peste tenha sido uma das causas principais das mudanças do mundo mediterrâneo entre os séculos 6 e 8.",
+     "de_quem": "Lee Mordechai e colegas, PNAS, 2019",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "j6",
+   "tipo": "disputa",
+   "texto": "O mesmo Procópio, que a introdução de Dewing apresenta como conselheiro jurídico e secretário de Belisário desde 527, deixou dois retratos opostos de Justiniano e Teodora.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Procópio",
+   "lados": [
+    {
+     "texto": "No livro dos edifícios, Procópio diz que Deus deu ao imperador os homens certos para as suas obras e que somos obrigados a admirar a inteligência de Justiniano ao escolhê-los.",
+     "de_quem": "Procópio, Dos edifícios, livro 1",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Na História secreta, ele escreve que ele e muitos da sua posição nunca acreditaram que os dois fossem seres humanos, e sim demônios maus em forma humana, flagelos da humanidade, que combinavam como destruir mais depressa a raça e as obras dos homens.",
+     "de_quem": "Procópio, História secreta, capítulo 12",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-justiniano-c1",
+   "tipo": "pergunta",
+   "frente": "Que velho ditado Teodora cita, quando Justiniano pensa em fugir na revolta de Nika?",
+   "verso": "Que a realeza é uma boa mortalha: para quem foi imperador, ser fugitivo é insuportável."
+  },
+  {
+   "id": "v-justiniano-c2",
+   "tipo": "pergunta",
+   "frente": "Que dois retratos de Justiniano Procópio deixou?",
+   "verso": "Nos Edifícios, um imperador a admirar; na História secreta, um demônio em forma humana."
+  },
+  {
+   "id": "v-justiniano-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ic-justiniano-filosofos-persia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Procópio, História das guerras, livros 1 e 2, tradução de H. B. Dewing, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/16764",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A revolta de Nika está no livro 1, capítulo 24; a peste, no livro 2, capítulos 22 e 23."
+  },
+  {
+   "site": {
+    "titulo": "Procópio, História secreta, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/12916",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O outro lado do mesmo autor."
+  },
+  {
+   "site": {
+    "titulo": "Mordechai e colegas, The Justinianic Plague: an inconsequential pandemic?, na Europe PMC",
+    "url": "https://europepmc.org/article/PMC/PMC6926030",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O artigo que pôs em dúvida o tamanho da peste."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Procópio, História das guerras, livros 1 e 2 (a guerra persa), tradução inglesa de H. B. Dewing (1914), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/16764",
+   "autor": "Procópio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Procópio, Dos edifícios de Justiniano, livro 1, tradução inglesa de Aubrey Stewart, Palestine Pilgrims' Text Society, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/65404",
+   "autor": "Procópio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Procópio, História secreta (Anedota), tradução inglesa da Athenian Society (Atenas, 1896), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/12916",
+   "autor": "Procópio",
+   "ano": 1896,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Lee Mordechai, Merle Eisenberg, Timothy P. Newfield, Adam Izdebski, Janet E. Kay e Hendrik Poinar, The Justinianic Plague: an inconsequential pandemic?, PNAS 116 (51), 2019, texto aberto na Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://europepmc.org/article/PMC/PMC6926030",
+   "autor": "Lee Mordechai e outros",
+   "ano": 2019,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G16, lote g16ic. O título da lista fala em peste de 541: o ano vem de Mordechai e colegas (2019), que datam o começo da pandemia em cerca de 541; a edição de Dewing marca 542 para a peste em Constantinopla. A imagem de Teodora é do Commons (Petar Milošević, CC BY-SA 4.0). O texto de João de Éfeso sobre a peste não foi aberto. Conferido em 24/12/2026: Procópio (as três obras) relido no Project Gutenberg, Mordechai e colegas na Europe PMC e a ficha da imagem no Commons. A ficha da imagem dizia \"Teodora com a sua corte\", mas a foto é um detalhe do rosto: a legenda e o alt foram corrigidos."
+}

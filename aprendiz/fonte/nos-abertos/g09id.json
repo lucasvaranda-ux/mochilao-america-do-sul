@@ -1,0 +1,300 @@
+{
+ "v": 1,
+ "lote": "g09id",
+ "sobre": "Lote g09id (G9, faixa I): oito verbetes curtos, todos de pontos novos. Pesquisa de 24/12/2026 em textos abertos: Giles, Doolittle, de Visser, Werner, os textos chineses do Kanseki Repository e do Project Gutenberg, as fichas da UNESCO e do Art Institute de Chicago. Conferência no mesmo dia: cada fonte reaberta (Gutenberg, Internet Archive, Kanseki, UNESCO pelo WebFetch, Art Institute pela API, os resumos científicos pela Europe PMC). Segunda conferência, também de 24/12/2026: as fontes primárias e secundárias reabertas de novo (Gutenberg, Internet Archive, Kanseki, UNESCO pelo WebFetch, Art Institute pela API, Europe PMC) e os verbetes da Wikipedia usados como media lidos de novo; acertos pequenos, contados no sobre de cada verbete.",
+ "porta": [
+  "dragao-chines",
+  "mazu"
+ ],
+ "pedidos": [
+  {
+   "tipo": "trocar-id",
+   "texto": "O id chang, do ponto Chang'e, Hou Yi e a festa da Lua, corta o nome no apóstrofo e pode confundir com outros nomes chineses (Chang'an, por exemplo). Se ainda der tempo, sugiro change ou change-hou-yi. O lote manteve chang.",
+   "ids": [
+    "chang"
+   ]
+  },
+  {
+   "tipo": "host",
+   "texto": "Faltaram nesta pesquisa: www.britannica.com, ctext.org, afe.easia.columbia.edu, sourcebooks.fordham.edu, www.marxists.org, www.worldhistory.org e whc.unesco.org (o proxy recusa), e ich.unesco.org pelo curl (desafio de navegador; a página foi lida pelo WebFetch). A Wikipedia respondeu com erro por excesso de pedidos várias vezes. O Met (collectionapi) respondeu 403. Na conferência, também não abriram: theme.npm.edu.tw (o Museu do Palácio de Taipé, que daria a data do templo de Jehol), www.nber.org, europepmc.org (a API da Europe PMC em www.ebi.ac.uk abriu) e o PubMed (verificação de navegador)."
+  }
+ ],
+ "nos": [
+  {
+   "novo": true,
+   "id": "qing",
+   "titulo": "Qing: os manchus, Kangxi e Qianlong",
+   "curto": "Qing",
+   "dominio": "historia",
+   "tipo": "periodo",
+   "inicio": 1644,
+   "fim": 1912,
+   "quando_txt": "de 1644, quando os manchus entraram em Pequim, a 12 de fevereiro de 1912, quando o menino imperador abdicou",
+   "lugar": "Pequim e todo o império chinês, do nordeste manchu ao Tibete e ao Turquestão",
+   "regiao": "china",
+   "lat": 39.916,
+   "lon": 116.397,
+   "resumo": "A última dinastia da China, a dos manchus. Entrou em Pequim em 1644, ficou maior do que nunca com Kangxi e Qianlong e acabou em 1912, quando o menino imperador abdicou.",
+   "perguntas": [
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Herbert A. Giles, China and the Manchus (Cambridge, 1912), no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/2156",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Herbert A. Giles, A History of Chinese Literature (1901), livro 8, capítulo 2, no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/43711",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "alta",
+   "ressalva": ""
+  },
+  {
+   "novo": true,
+   "id": "lu-xun",
+   "titulo": "Lu Xun e o 4 de Maio",
+   "curto": "Lu Xun",
+   "dominio": "historia",
+   "tipo": "pessoa",
+   "inicio": 1881,
+   "fim": 1936,
+   "quando_txt": "de 25 de setembro de 1881 a 19 de outubro de 1936; o Movimento de 4 de Maio é de 1919",
+   "lugar": "nasceu em Shaoxing (Zhejiang), escreveu o Diário de um louco em Pequim e morreu em Xangai",
+   "regiao": "china",
+   "lat": 39.889,
+   "lon": 116.367,
+   "resumo": "Escritor chinês (1881 a 1936). Largou a medicina pela literatura e, em 1918, publicou o Diário de um louco na língua falada, às vésperas do Movimento de 4 de Maio de 1919.",
+   "perguntas": [
+    "quem-sou-eu",
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Selected Works of Lu Hsun, volume 1 (Pequim, Foreign Languages Press), com a apresentação de Feng Hsueh-feng e o prefácio de Grito (1922), no Internet Archive",
+     "url": "https://archive.org/details/dli.ernet.51693",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O pino é aproximado: fica no velho bairro sudoeste de Pequim, onde ficava a Casa de Shaoxing, em que ele copiava inscrições antigas antes de escrever o Diário de um louco."
+  },
+  {
+   "novo": true,
+   "id": "chang",
+   "titulo": "Chang'e, Hou Yi e a festa da Lua",
+   "curto": "Chang'e e a Lua",
+   "dominio": "letras",
+   "tipo": "historia",
+   "inicio": -139,
+   "fim": -139,
+   "quando_txt": "contada no Huainanzi, levado à corte dos Han em c. 139 a.C.; lembrada até hoje na festa do meio do outono",
+   "lugar": "a corte do rei de Huainan, em Shouchun (hoje Shouxian, Anhui, China)",
+   "regiao": "china",
+   "lat": 32.57,
+   "lon": 116.78,
+   "resumo": "A tradição conta que o arqueiro Yi atirou nos sóis que queimavam a terra e que a mulher dele, Chang'e, tomou o remédio de não morrer e fugiu para a Lua. A festa da Lua a lembra.",
+   "perguntas": [
+    "o-que-acontece-quando-morro"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Liu An (org.), Huainanzi, capítulos 6 e 8, com o comentário de Gao You, texto chinês no Kanseki Repository",
+     "url": "https://raw.githubusercontent.com/kanripo/KR3j0010/master/KR3j0010_006.txt",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Huainanzi",
+     "url": "https://en.wikipedia.org/wiki/Huainanzi",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O ano de 139 a.C., em que Liu An teria levado o livro ao imperador Wu, vem da Wikipedia em inglês; as fontes dela não foram abertas. O pino é aproximado: que a capital de Huainan ficava em Shouchun não vem das fontes abertas."
+  },
+  {
+   "novo": true,
+   "id": "calendario-chines",
+   "titulo": "O calendário chinês, os 12 animais e o feng shui",
+   "curto": "Calendário chinês",
+   "dominio": "fe",
+   "tipo": "tradicao",
+   "inicio": -1100,
+   "fim": null,
+   "quando_txt": "o ciclo de 60 dias aparece nos ossos de oráculo dos Shang, no fim do segundo milênio a.C. (c. 1100 a.C.); conta os anos desde c. 250 a.C.; usado até hoje",
+   "lugar": "Anyang (Henan), a última capital dos Shang, e toda a China",
+   "regiao": "china",
+   "lat": 36.12,
+   "lon": 114.31,
+   "resumo": "O ciclo de 60, de dez troncos e doze ramos, conta os dias desde os Shang e, depois, os anos; cada ramo tem um animal. O feng shui lê o vento e a água para achar o lugar bom.",
+   "perguntas": [
+    "como-viver-bem",
+    "como-sei-que-sei"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Justus Doolittle, Social Life of the Chinese, volume 2 (Nova York, Harper, 1865), páginas 337 a 342, no Internet Archive",
+     "url": "https://archive.org/details/sociallifeofchin02dool",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Sexagenary cycle",
+     "url": "https://en.wikipedia.org/wiki/Sexagenary_cycle",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data dos ossos de oráculo (c. 1100 a.C., no fim do segundo milênio a.C.) e a do começo da conta dos anos vêm da Wikipedia em inglês; as fontes dela não foram abertas. O pino é o de Anyang, onde estão os ossos de oráculo."
+  },
+  {
+   "novo": true,
+   "id": "mazu",
+   "titulo": "Mazu, a deusa do mar",
+   "curto": "Mazu",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": 1123,
+   "fim": null,
+   "quando_txt": "pela tradição, Lin Moniang viveu de 960 a 987; templo honrado pelo imperador em 1123; culto vivo hoje",
+   "lugar": "ilha de Meizhou, em Putian (Fujian, China); cultuada no litoral da China, em Taiwan, em Macau e onde há chineses de além-mar",
+   "regiao": "china",
+   "lat": 25.08,
+   "lon": 119.13,
+   "resumo": "Deusa do mar, cultuada no litoral da China, em Taiwan e onde há chineses de além-mar. Os devotos contam que foi uma moça da ilha de Meizhou, no século 10, que salvava quem estava no mar.",
+   "perguntas": [
+    "como-viver-junto",
+    "o-que-acontece-quando-morro"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "UNESCO, Mazu belief and customs, Lista Representativa do Patrimônio Cultural Imaterial (2009)",
+     "url": "https://ich.unesco.org/en/RL/mazu-belief-and-customs-00227",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Mazu",
+     "url": "https://en.wikipedia.org/wiki/Mazu",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "As datas de 960 e 987 são da tradição e só aparecem em fontes tardias; a de 1123, o templo renomeado pelo imperador Huizong, vem da Wikipedia em inglês, cujas fontes não foram abertas."
+  },
+  {
+   "novo": true,
+   "id": "dragao-chines",
+   "titulo": "O dragão chinês",
+   "curto": "Dragão chinês",
+   "dominio": "fe",
+   "tipo": "divindade",
+   "inicio": -4500,
+   "fim": null,
+   "quando_txt": "figuras desde o quinto milênio a.C. (o dragão de conchas de Xishuipo); no Livro das Mutações, o texto mais antigo que fala dele; reis-dragões e festas até hoje",
+   "lugar": "Xishuipo, em Puyang (Henan, China), onde está o dragão de conchas; o dragão está em toda a China",
+   "regiao": "china",
+   "lat": 35.76,
+   "lon": 115.03,
+   "resumo": "O long, o dragão chinês, é o bicho da água, da chuva e do trovão, ligado ao imperador. Aparece em figuras desde o quinto milênio a.C. e tem templos, festas e barcos até hoje.",
+   "perguntas": [
+    "o-que-e-real",
+    "de-onde-veio-o-mundo"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "M. W. de Visser, The Dragon in China and Japan (Amsterdã, 1913), no Internet Archive",
+     "url": "https://archive.org/details/cu31924021444728",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Chinese dragon",
+     "url": "https://en.wikipedia.org/wiki/Chinese_dragon",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "A data do dragão de conchas de Xishuipo vem da Wikipedia em inglês, que fala do quinto milênio a.C. sem dar o ano; o ano de início é só o meio desse milênio. As fontes da Wikipedia não foram abertas."
+  },
+  {
+   "novo": true,
+   "id": "quatro-lendas-populares-mulan",
+   "titulo": "As quatro lendas populares e Mulan",
+   "curto": "Mulan e as lendas",
+   "dominio": "letras",
+   "tipo": "historia",
+   "inicio": 557,
+   "fim": 589,
+   "quando_txt": "a balada de Mulan, registrada no século 6 no Gujin yuelu, do monge Zhijiang, na dinastia Chen (557 a 589); as quatro lendas, de raízes mais antigas, contadas até hoje",
+   "lugar": "o norte da China, entre o rio Amarelo e os montes Yan, onde a balada se passa",
+   "regiao": "china",
+   "lat": 40.08,
+   "lon": 113.3,
+   "resumo": "A balada de Mulan conta a moça que foi à guerra no lugar do pai. As quatro grandes lendas populares são a Cobra Branca, os amantes borboleta, Meng Jiangnü e o vaqueiro e a tecelã.",
+   "perguntas": [
+    "quem-sou-eu",
+    "como-viver-junto"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Guo Maoqian (org.), Yuefu shiji, livro 25, Mulan shi, texto chinês no Kanseki Repository",
+     "url": "https://raw.githubusercontent.com/kanripo/KR4h0034/master/KR4h0034_025.txt",
+     "visto_em": "2026-12-24"
+    },
+    {
+     "titulo": "Wikipedia em inglês, verbete Ballad of Mulan",
+     "url": "https://en.wikipedia.org/wiki/Ballad_of_Mulan",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O registro no Gujin yuelu, do monge Zhijiang, na dinastia Chen, e a ligação da balada com os Wei do Norte vêm da Wikipedia em inglês, cujas fontes não foram abertas; o início e o fim marcam só os anos da dinastia Chen. O pino fica em Datong, no norte da China, e é só indicativo."
+  },
+  {
+   "novo": true,
+   "id": "sonho-pavilhao-vermelho",
+   "titulo": "O Sonho do Pavilhão Vermelho",
+   "curto": "Pavilhão Vermelho",
+   "dominio": "letras",
+   "tipo": "obra",
+   "inicio": 1750,
+   "fim": 1792,
+   "quando_txt": "escrito por Cao Xueqin nos arredores de Pequim, antes de 1763; circulou em cópias à mão desde c. 1765 e saiu impresso com 120 capítulos em 1792",
+   "lugar": "Pequim, nos arredores do oeste, onde Cao Xueqin viveu pobre",
+   "regiao": "china",
+   "lat": 39.99,
+   "lon": 116.19,
+   "resumo": "Romance de Cao Xueqin sobre a queda de uma grande família de Pequim e o amor de Baoyu e Daiyu. Ficou com 80 capítulos; a versão de 120 saiu impressa em 1792.",
+   "perguntas": [
+    "o-que-e-real",
+    "quem-sou-eu"
+   ],
+   "unidade": null,
+   "estado": "aberto",
+   "fontes": [
+    {
+     "titulo": "Lu Xun, Zhongguo xiaoshuo shilüe (Breve história do romance chinês), capítulo 24, texto chinês no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/25559",
+     "visto_em": "2026-12-24"
+    }
+   ],
+   "certeza": "media",
+   "ressalva": "O começo da escrita, por volta de 1750, é aproximado: Lu Xun diz só que Cao Xueqin escreveu o livro na meia-idade, pobre, nos arredores de Pequim, que morreu por volta de 1763 e que o livro apareceu em Pequim por volta de 1765. O pino é aproximado."
+  }
+ ]
+}

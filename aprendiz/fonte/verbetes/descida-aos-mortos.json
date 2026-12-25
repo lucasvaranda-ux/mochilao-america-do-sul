@@ -1,0 +1,335 @@
+{
+ "v": 1,
+ "no": "descida-aos-mortos",
+ "lote": "g18id",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "catábase",
+  "katábasis",
+  "nekyia",
+  "descida aos infernos",
+  "Orfeu e Eurídice",
+  "Izanagi em Yomi",
+  "Xibalbá"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Alguém desce vivo ao lugar dos mortos e tenta voltar. Às vezes vai buscar quem perdeu; às vezes vai saber o futuro; às vezes vai vencer os donos da morte. A de Inanna foi copiada em tabuinhas sumérias na primeira metade do 2º milênio a.C. Por que tantos povos, tão longe uns dos outros, contam essa viagem?"
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-hades-persefone-orfeu-tapecaria"
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Inanna, entre os sumérios",
+     "texto": [
+      "Inanna, rainha do céu, decide descer ao mundo de baixo, onde reina a irmã mais velha, Ereshkigal. Avisa o mensageiro Ninshubur: se eu não voltar em três dias, peça socorro aos deuses. Em cada uma das sete portas tiram dela uma veste ou uma joia, e ela chega nua diante da irmã. Os sete juízes a olham com o olhar da morte, e ela vira um cadáver pendurado numa estaca. Enki, o deus da sabedoria, manda duas criaturas com o alimento e a água da vida, e Inanna revive. Ao sair, os demônios que a acompanham ameaçam levar quem a recebe. Ela poupa os que estão de luto por ela e entrega aos demônios Dumuzi, que estava sentado num trono, sem luto nenhum."
+     ],
+     "afirma": [
+      "f1",
+      "f6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Orfeu e Eneias, entre gregos e romanos",
+     "texto": [
+      "Orfeu desce para buscar Eurídice, morta por uma serpente. Canta para Perséfone e Plutão, e até as Eumênides choram. Eles a devolvem com uma condição: não olhar para trás antes de chegar à luz. Perto da saída, com medo de perdê-la, Orfeu olha, e ela escorrega de volta para os mortos.",
+      "Eneias, na Eneida, desce guiado pela Sibila, com um ramo de ouro para Prosérpina. Descer é fácil, diz a Sibila; voltar é que é difícil. Lá embaixo ele encontra Dido, morta depois que ele a deixou. Ele diz que partiu contra a vontade, e ela vira o rosto. O pai, Anquises, lhe mostra os romanos que ainda vão nascer."
+     ],
+     "afirma": [
+      "f3",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Izanagi, no Japão, e os Gêmeos, entre os quichés",
+     "texto": [
+      "No Kojiki, Izanagi desce ao mundo dos mortos atrás de Izanami, com quem tinha feito as terras. Ela diz que já comeu da comida de lá e pede: não olhe para mim. Ele acende um dente do pente e olha: ela está cheia de vermes. Izanagi foge, perseguido, e fecha a passagem com uma pedra enorme. Ela promete matar mil pessoas por dia; ele promete fazer nascer mil e quinhentas.",
+      "No Popol Vuh, os gêmeos Hunahpu e Xbalanque descem a Xibalbá e passam por casas de provas: das navalhas, do frio, das onças, dos morcegos. Um morcego corta a cabeça de Hunahpu. Os dois deixam que os queimem; os ossos, moídos, são jogados no rio, e eles voltam. Disfarçados de dançarinos pobres, fazem prodígios, e os senhores de Xibalbá pedem para ser sacrificados também. Os gêmeos sacrificam os dois e não os trazem de volta."
+     ],
+     "afirma": [
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Quem desce ao mundo dos mortos, e volta?",
+      "linhas": [
+       {
+        "povo": "Os sumérios",
+        "no": "descida-de-inanna",
+        "afirma": "f1",
+        "parecido": "uma deusa desce viva, morre lá embaixo e volta",
+        "diferente": "para sair, entrega outro no seu lugar",
+        "contato": "provado",
+        "conexao": "c-v4-g18id-descida-inanna"
+       },
+       {
+        "povo": "Os gregos (Orfeu, em Ovídio)",
+        "no": "metamorfoses-ovidio",
+        "afirma": "f3",
+        "parecido": "desce para buscar a mulher morta",
+        "diferente": "perde tudo por olhar para trás",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Os romanos (Eneias)",
+        "no": "eneida",
+        "afirma": "f2",
+        "parecido": "desce vivo e encontra os mortos que amou",
+        "diferente": "vai para saber o futuro de Roma",
+        "contato": "provado",
+        "conexao": "c-v4-g18id-descida-dante"
+       },
+       {
+        "povo": "Os japoneses (Izanagi)",
+        "no": "kojiki-izanagi-izanami",
+        "afirma": "f4",
+        "parecido": "desce atrás da mulher e a perde por olhar",
+        "diferente": "vê a morte de perto e foge",
+        "contato": "leitura",
+        "conexao": "c-v4-g18id-descida-izanagi"
+       },
+       {
+        "povo": "Os quichés (os Gêmeos)",
+        "no": "popol-vuh",
+        "afirma": "f5",
+        "parecido": "descem, passam por provas, morrem e voltam",
+        "diferente": "vencem os senhores da morte",
+        "contato": "leitura"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com cinco linhas: Inanna, entre os sumérios, que morre e volta deixando Dumuzi no seu lugar; Orfeu, que perde Eurídice ao olhar para trás; Eneias, que vai saber o futuro de Roma; Izanagi, que olha para Izanami e foge; e os Gêmeos do Popol Vuh, que vencem os senhores de Xibalbá. Só duas linhas têm contato provado: Inanna com a versão acádia de Ishtar e Eneias com Dante."
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Inanna e Ishtar: contato provado. Para Kramer, a história suméria é o modelo da descida de Ishtar, em acádio, um caso antigo de empréstimo de uma literatura para outra.",
+      "Orfeu e Izanagi: os dois perdem quem amam por olhar quando não deviam. Sem contato provado entre a Grécia e o Japão. Os Gêmeos do Popol Vuh também não têm contato provado com nenhum dos outros."
+     ],
+     "afirma": [
+      "f6",
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18id-descida-inanna",
+      "c-v4-g18id-descida-dante",
+      "c-v4-g18id-descida-izanagi",
+      "c-v4-g11ig-mwindo-descida"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Juntar as histórias pode fazer a gente ler uma pela outra. Por muito tempo, quase todos acharam que Inanna descia para salvar Dumuzi, como Orfeu desce para buscar Eurídice. Kramer mostrou que não: o motivo da descida não se sabe, e no fim é ela quem entrega Dumuzi aos demônios. A semelhança que se espera pode esconder a história que está escrita."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Inanna, rainha do céu, decide visitar o mundo de baixo, a terra sem volta, onde reina a irmã mais velha, Ereshkigal. Junta os decretos divinos, se veste de rainha e avisa o mensageiro Ninshubur: se não voltar em três dias, peça socorro a Enlil, a Nanna e a Enki. O porteiro a leva pelas sete portas, e em cada uma tiram uma peça da roupa ou uma joia; ela chega nua diante de Ereshkigal e dos sete juízes, que a olham com o olhar da morte, e vira um cadáver pendurado numa estaca. Passados três dias, Enlil e Nanna recusam ajuda, mas Enki faz duas criaturas e lhes dá o alimento e a água da vida; elas os espalham sobre o corpo, e Inanna revive.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A descida de Inanna ao mundo de baixo, poema sumério, no resumo e na tradução inglesa de S. N. Kramer",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "A Sibila diz a Eneias que descer ao inferno é fácil, porque a porta de Dis fica aberta noite e dia, mas que voltar ao ar de cima é a tarefa e o trabalho. Para entrar, ele precisa arrancar um ramo de ouro, presente para Prosérpina. Lá embaixo, Eneias vê Dido, com a ferida de morte ainda fresca, e lhe diz que a deixou contra a vontade; ela vira o rosto. O pai, Anquises, lhe mostra as almas dos romanos que ainda vão nascer, e o despede pela porta de marfim.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Virgílio, Eneida, livro 6, na tradução inglesa em prosa de J. W. Mackail",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Eurídice morre picada por uma serpente. Orfeu desce pela porta do Tênaro, canta com a lira para Perséfone e Plutão, e até as Eumênides choram. Eles chamam Eurídice e deixam que ele a leve, com uma condição: se ele virar os olhos para vê-la antes de sair dos vales do Averno, perde o presente. Quase chegando à superfície, com medo de perdê-la, ele olha, e ela escorrega de volta; ele só abraça o ar.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Ovídio, Metamorfoses, livro 10, versos 1 a 63, na tradução inglesa de Brookes More",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Izanagi vai ao mundo dos mortos buscar Izanami e pede que ela volte, porque as terras que fizeram não estão prontas. Ela diz que já comeu da comida de lá, mas que vai falar com os deuses do lugar, e pede: não olhe para mim. Ele quebra um dente do pente, acende uma luz e olha: ela está apodrecendo, cheia de vermes, com oito deuses do trovão no corpo. Ele foge, perseguido, joga para trás o enfeite de cabeça e o pente, que viram uvas e brotos de bambu, e no fim fecha a passagem com uma rocha tão pesada que só mil homens a puxariam. Ela diz que matará mil pessoas da terra dele por dia; ele responde que fará nascer mil e quinhentas.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Kojiki, livro 1, a terra de Yomi, na tradução inglesa de Basil Hall Chamberlain (1882), reproduzida por Charles F. Horne em 1917",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Hunahpu e Xbalanque descem a Xibalbá e passam pelas casas de provas, a das navalhas, a do frio, a das onças e a dos morcegos; nesta, um morcego vindo do céu corta a cabeça de Hunahpu. Depois os gêmeos se deixam morrer numa fogueira; os de Xibalbá moem os ossos e os jogam no rio, e no quinto dia eles aparecem de novo, primeiro como homens-peixe, depois como dois pobres que dançam e fazem prodígios: queimam uma casa e a refazem, matam e ressuscitam um cão e um homem. Os senhores Hun-Camé e Vucub-Camé pedem que os despedacem também; os gêmeos os despedaçam e não os ressuscitam.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Popol Vuh, na versão espanhola de Francisco Ximénez, edição de Karl Scherzer (Viena, 1857), páginas 66 a 75",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Kramer escreve que o mito sumério da descida de Inanna é o antecessor e o modelo do mito semita da descida de Ishtar, um exemplo antigo de empréstimo e transformação literária. Avisa também que quase todos supunham que Inanna descia para salvar Dumuzi, preso lá embaixo; isso estava errado, e o motivo da descida continua desconhecido. As tabuinhas foram escritas na primeira metade do 2º milênio a.C. Numa tabuinha nova, ao sair do mundo de baixo, Inanna poupa os que se jogam aos pés dela vestidos de luto e entrega aos demônios Dumuzi, que está sentado num assento alto, sem luto nenhum.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Samuel Noah Kramer, introdução e notas à tradução, em Ancient Near Eastern Texts (3ª edição, 1969)",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-descida-aos-mortos-c1",
+   "tipo": "pergunta",
+   "frente": "O que Orfeu e Izanagi fazem de igual, e o que acontece depois?",
+   "verso": "Os dois olham quando não deviam. Eurídice escorrega de volta para os mortos; Izanagi vê Izanami apodrecendo, foge e fecha a passagem com uma pedra."
+  },
+  {
+   "id": "v-descida-aos-mortos-c2",
+   "tipo": "pergunta",
+   "frente": "Por que Inanna desce ao mundo dos mortos, segundo Kramer?",
+   "verso": "Não se sabe. Por muito tempo se achou que era para salvar Dumuzi, mas no fim é ela quem o entrega aos demônios."
+  },
+  {
+   "id": "v-descida-aos-mortos-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18id-descida-dante"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-v4-descida-aos-mortos-orfeu-negro",
+   "por_que": "Orfeu e Eurídice no Rio de Janeiro, no carnaval, a partir da peça de Vinicius de Moraes."
+  },
+  {
+   "livro": "l-v4-kojiki-izanagi-izanami-chamberlain",
+   "por_que": "A descida de Izanagi a Yomi, na tradução de 1882."
+  },
+  {
+   "site": {
+    "titulo": "Ovídio, Metamorfoses, livro 10, tradução inglesa de Brookes More, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028:book=10:card=1",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Orfeu e Eurídice, do casamento à segunda morte."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um maia quiché nem por quem pratica o xintoísmo."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "James B. Pritchard (org.), Ancient Near Eastern Texts Relating to the Old Testament, 3ª edição (Princeton, 1969), Inanna's Descent to the Nether World, tradução e notas de S. N. Kramer, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/ancient-near-eastern-texts-relating-to-the-old-testament",
+   "autor": "tradução de Samuel Noah Kramer",
+   "ano": 1969,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Virgílio, Eneida, livro 6, tradução inglesa em prosa de J. W. Mackail (1885), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/22456",
+   "autor": "Virgílio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Ovídio, Metamorfoses, livro 10, tradução inglesa de Brookes More (1922), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0028:book=10:card=1",
+   "autor": "Ovídio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Charles F. Horne (org.), The Sacred Books and Early Literature of the East, volume 13, Japan (Nova York, Parke, Austin and Lipscomb, 1917), com o Kojiki na tradução de Basil Hall Chamberlain (1882), parte 2, The Land of Hades, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/sacredbooksearly13hornuoft",
+   "visto_em": "2026-12-24",
+   "autor": "Charles F. Horne (org.); tradução de Basil Hall Chamberlain",
+   "ano": 1917
+  },
+  {
+   "id": "s5",
+   "titulo": "Francisco Ximénez, Las historias del origen de los indios de esta provincia de Guatemala, edição de Karl Scherzer (Viena, 1857), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lashistoriasdelo00xim",
+   "autor": "Francisco Ximénez",
+   "ano": 1857,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Conferência de 24/12/2026: o volume que estava citado para o Kojiki (Transactions of the Asiatic Society of Japan, volume 10, no Internet Archive) não traz a tradução de Chamberlain; ela foi lida na reprodução de Horne (1917), que passou a ser a fonte s4."
+}

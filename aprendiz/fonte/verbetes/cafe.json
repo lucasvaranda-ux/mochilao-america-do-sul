@@ -1,0 +1,271 @@
+{
+ "v": 1,
+ "no": "cafe",
+ "lote": "g18if",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "coffee",
+  "qahwa",
+  "cahuha",
+  "Coffea arabica"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O café veio da Abissínia para o Iêmen, onde os dervixes o tomavam para rezar a noite inteira; dali passou a Meca e ao Cairo, cruzou o mundo e chegou às fazendas do Brasil, onde por muito tempo foi plantado e colhido por gente escravizada."
+     ],
+     "afirma": [
+      "c1",
+      "c2",
+      "c5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: Áden, c. 1454",
+     "texto": [
+      "Por volta de 1454, o xeque Gemaleddin, mufti de Áden, conhece o café numa viagem à Abissínia. De volta, doente, lembra da bebida que via os conterrâneos tomarem lá, manda buscá-la e sara. Então aprova o café entre os dervixes, os sufis, para que passem a noite em oração com mais atenção. Advogados, estudantes, viajantes e artesãos da noite logo o adotam."
+     ],
+     "afirma": [
+      "c1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: Meca, 1511",
+     "texto": [
+      "Entre 1470 e 1500, os dervixes levam o café a Meca e a Medina; por volta de 1510, ao Cairo. Em 1511, Kair Bey, governador de Meca para o sultão do Egito, sai da mesquita à noite e vê um grupo tomando café para passar a noite em oração. Reúne juristas, médicos e notáveis, condena a bebida e a proíbe. O sultão do Cairo depois manda revogar a proibição."
+     ],
+     "afirma": [
+      "c2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: o Brasil",
+     "texto": [
+      "O café cruza o oceano e chega ao Brasil pelo Pará, vindo da Guiana Francesa, no século 18; em 1760, um pé vindo de Goa chega ao Rio de Janeiro. Por três séculos, nas Índias holandesas, nas Antilhas e no Brasil, a produção do café ficou em grande parte nas mãos de escravizados ou de trabalho forçado. A escravidão no Brasil acaba em 1888."
+     ],
+     "afirma": [
+      "c4",
+      "c5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Em 1922, quando Ukers escreve, o Brasil é o maior produtor de café do mundo, seguido pela Colômbia, e, nas maiores fazendas, os trabalhadores são na maior parte de origem italiana.",
+      "Dos escravizados ficou, entre outras coisas, o jongo, dança e canto que africanos bantos trouxeram ao Brasil. Logo depois da abolição, muitos ex-escravizados vindos das fazendas de café do Vale do Paraíba o levaram para o Rio de Janeiro. Os pontos do jongo usam metáforas cujo sentido os de fora não alcançam, e o jongo é patrimônio cultural do Brasil."
+     ],
+     "afirma": [
+      "c5",
+      "c6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18if-cafe-trafico"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O pastor ou o mufti",
+     "texto": [
+      "Na Europa se contava outra origem. O pastor de cabras Kaldi vê os bichos dançando depois de comer uns frutos, prova e fica feliz; um monge que passa leva os frutos para não dormir nas orações. Faustus Nairon, professor maronita em Roma, aceitou essa lenda no primeiro tratado impresso só sobre o café, em 1671.",
+      "Antoine Galland, que estudou o manuscrito árabe, achou as lendas indignas de fé como história. Via nelas só um fundo verdadeiro: o abade e os monges eram o mufti Gemaleddin e os dervixes, e os cristãos do Oriente queriam para si a honra da invenção."
+     ],
+     "afirma": [
+      "c3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Palheta ou o Pará de 1723",
+     "texto": [
+      "Sobre a chegada ao Brasil também há duas versões. Uma história muito contada diz que Francisco de Melo Palheta plantou o primeiro pé de café no Pará em 1727, com sementes que a mulher do governador de Caiena lhe deu escondidas num ramalhete. William Ukers, em 1922, põe a primeira plantação no Pará em 1723, com plantas da Guiana Francesa, e diz que ela não deu certo; o cultivo forte começou em 1752."
+     ],
+     "afirma": [
+      "c4"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "c1",
+   "tipo": "fato",
+   "texto": "Para William Ukers, a primeira data segura do café é por volta de 1454: o xeque Gemaleddin Abou Muhammad Bensaid, mufti de Áden, chamado Aldhabani por ter nascido em Dhabhan, conheceu as virtudes do café numa viagem à Abissínia. De volta a Áden e doente, lembrou-se do café que via os conterrâneos tomarem na Abissínia, mandou buscá-lo e sarou; por o café espantar o sono, aprovou a bebida entre os dervixes, para que passassem a noite em orações com mais atenção. Advogados, estudantes, viajantes e artesãos que trabalhavam à noite passaram a tomá-lo. Ukers tira isso do manuscrito árabe de Abd al-Qadir al-Jaziri, de 1587, que tem pela fonte mais confiável sobre a origem do café.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "A data é a de Ukers, que escreve por volta de 1454 e resume o manuscrito árabe de 1587 pela análise de Antoine Galland; o manuscrito e a tradução de Galland não foram abertos, e o livro de Ukers é de 1922, escrito para o comércio do café.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c2",
+   "tipo": "fato",
+   "texto": "Segundo Ukers, entre 1470 e 1500 o café chegou a Meca e a Medina, levado como em Áden pelos dervixes e com o mesmo fim religioso; por volta de 1510 chegou ao Cairo, onde os dervixes do Iêmen o tomavam nas noites de devoção. Em 1511, Kair Bey, governador de Meca para o sultão do Egito, ao sair da mesquita à noite, viu num canto um grupo que tomava café para passar a noite em oração; depois de ouvir um conselho de juristas, médicos e notáveis, condenou o café e proibiu a bebida. O sultão do Cairo mandou depois revogar a proibição.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c3",
+   "tipo": "disputa",
+   "texto": "A origem do café se conta de dois jeitos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "as lendas europeias e a crítica de Galland, como Ukers as resume",
+   "lados": [
+    {
+     "texto": "Na versão que os franceses guardaram, o pastor de cabras Kaldi vê as cabras dançando depois de comer uns frutos, prova e fica feliz, e um monge leva os frutos para não dormir nas orações. Antoine Faustus Nairon, professor maronita de línguas orientais em Roma, autor do primeiro tratado impresso só sobre o café (1671), aceitou as lendas de Omar e do pastor da Abissínia.",
+     "de_quem": "a lenda de Kaldi e Faustus Nairon (1671), segundo Ukers",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Antoine Galland, na análise do manuscrito árabe, achou essas lendas indignas de fé como fatos da história, mas viu nelas algo de verdade: os cristãos do Oriente queriam a honra da invenção do café, e o abade e os monges da lenda seriam só o mufti Gemaleddin, Muhammad Alhadrami e os dervixes.",
+     "de_quem": "Antoine Galland, segundo Ukers",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c4",
+   "tipo": "disputa",
+   "texto": "A chegada do café ao Brasil tem duas versões.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "O lado de Palheta vem da Wikipedia em inglês, que chama a história do ramalhete de lenda; as fontes dela não foram abertas.",
+   "de_quem": "Ukers e a história de Palheta",
+   "lados": [
+    {
+     "texto": "Para Ukers, a primeira plantação de café no Brasil começou no Pará em 1723, com plantas trazidas da Guiana Francesa, e não deu certo; o cultivo intenso data dos esforços começados no Pará e no Amazonas em 1752, e em 1760 João Alberto Castelo Branco levou ao Rio de Janeiro um pé de café de Goa.",
+     "de_quem": "William H. Ukers, All About Coffee (1922)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "O primeiro pé de café do Brasil foi plantado por Francisco de Melo Palheta no Pará em 1727. Mandado à Guiana Francesa numa missão diplomática, ele teria conseguido as sementes da mulher do governador, que lhe deu em segredo um ramalhete com sementes escondidas, porque o governador não deixava exportá-las.",
+     "de_quem": "a história de Palheta, que a Wikipedia em inglês chama de lenda",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c5",
+   "tipo": "fato",
+   "texto": "Ukers escreve, em 1922, que a produção de café nas Índias Orientais holandesas, nas Índias Ocidentais e no Brasil esteve, por três séculos, em grande parte nas mãos de escravizados ou de trabalho forçado. No Brasil, a escravidão foi abolida em 1888; nas grandes fazendas de então, os trabalhadores eram sobretudo de origem italiana, que quase tinham substituído os trabalhadores indígenas e negros dos primeiros tempos. Naquele ano de 1922, a Colômbia era o segundo maior produtor do mundo, depois do Brasil.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "c6",
+   "tipo": "fato",
+   "texto": "O jongo foi trazido ao Brasil por africanos bantos sequestrados para serem vendidos como escravos, e, logo depois da abolição, muitos ex-escravizados vindos das fazendas de café do Vale do Paraíba levaram o jongo para Madureira e Oswaldo Cruz, no Rio de Janeiro. Os pontos do jongo são feitos com metáforas cujo sentido fica inacessível para quem não é jongueiro. O jongo foi registrado pelo IPHAN como Patrimônio Cultural Imaterial do Brasil.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português; o dossiê do IPHAN sobre o Jongo no Sudeste (2005), que ela cita, não foi aberto, e o ano do registro não está na página.",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-cafe-c1",
+   "tipo": "pergunta",
+   "frente": "Por que os dervixes do Iêmen tomavam café, segundo o manuscrito que Ukers resume?",
+   "verso": "Para passar a noite em oração com mais atenção, porque o café espanta o sono."
+  },
+  {
+   "id": "v-cafe-c2",
+   "tipo": "pergunta",
+   "frente": "Quem proibiu o café em Meca, em 1511?",
+   "verso": "Kair Bey, governador de Meca para o sultão do Egito. O sultão do Cairo depois revogou a proibição."
+  },
+  {
+   "id": "v-cafe-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18if-cafe-sufismo"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "William H. Ukers, All About Coffee (1922), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/28500",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Os primeiros capítulos contam as lendas, o manuscrito árabe, Meca em 1511 e a viagem do café pelo mundo."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um estudioso do sufismo do Iêmen nem por um jongueiro do Vale do Paraíba."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "William H. Ukers, All About Coffee (Nova York, The Tea and Coffee Trade Journal Company, 1922), capítulos 1 a 3 e cronologia, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/28500",
+   "autor": "William H. Ukers",
+   "ano": 1922,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Coffee production in Brazil",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipédia em português, verbete Jongo",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Jongo",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "O portal do IPHAN não se abriu nesta rodada; o jongo ficou pela Wikipedia (media). Sem imagem livre que se pudesse baixar (as do Met não baixam; a API do Commons deu erro)."
+}

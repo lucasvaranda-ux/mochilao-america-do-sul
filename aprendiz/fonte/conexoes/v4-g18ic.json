@@ -1,0 +1,335 @@
+{
+ "v": 1,
+ "lote": "g18ic",
+ "conexoes": [
+  {
+   "id": "c-v4-g18ic-casa-minas-portos",
+   "de": "portos-trafico",
+   "para": "casa-minas-sao-luis",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O nome que veio de um forte",
+   "texto": "Mina era o nome dado aos escravizados vindos da antiga Costa do Ouro e, mais amplamente, do golfo de Benim. Para Arthur Ramos, o nome vem do Forte de São Jorge da Mina, ou Elmina, do século 15, que virou o principal empório de escravos da região sob os portugueses. Nos papéis do tráfico, outro nome dizia a origem: mina-nagô, mina-jeje. A Casa das Minas Jeje, de São Luís, leva no nome essa marca.",
+   "aposta": "De onde vem o nome Mina, na Casa das Minas de São Luís?",
+   "fonte": {
+    "titulo": "Maria Laura Cavalcanti, A Casa das Minas de São Luís do Maranhão e a saga de Nã Agontimé (2019), seção Casa das Minas, na SciELO",
+    "url": "https://www.scielo.br/j/sant/a/6k43brLBj9VmSx5Qypqjt6n/?lang=pt"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-casa-minas-divino",
+   "de": "casa-minas-sao-luis",
+   "para": "festa-do-divino",
+   "tipo": "mesmo-lugar",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O Divino na casa dos voduns",
+   "texto": "A festa do Divino Espírito Santo e as festas juninas são tradicionais no calendário da Casa das Minas. Em 2019, elas continuavam, mesmo depois que os ritos aos voduns tinham cessado na casa.",
+   "fonte": {
+    "titulo": "Maria Laura Cavalcanti, A Casa das Minas de São Luís do Maranhão e a saga de Nã Agontimé (2019), na SciELO",
+    "url": "https://www.scielo.br/j/sant/a/6k43brLBj9VmSx5Qypqjt6n/?lang=pt"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-bolsas-trafico",
+   "de": "trafico-atlantico",
+   "para": "bolsas-mandinga",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A bolsa que chegou com os escravizados",
+   "texto": "Do fim do século 17 em diante, as bolsas de mandinga se espalharam em Lisboa por meio de escravizados e forros vindos direto da África ou depois de passar pelo Brasil. Um dos mandingueiros processados, José Francisco Pereira, nasceu na Costa da Mina e foi escravizado no Brasil antes de vir para Portugal com o seu senhor, e uma erva da bolsa apreendida no processo dele vinha do Brasil.",
+   "aposta": "Por que caminho as bolsas de mandinga chegaram a Lisboa?",
+   "fonte": {
+    "titulo": "Didier Lahon, Inquisição, pacto com o demônio e magia africana em Lisboa no século XVIII, Topoi (2004), pp. 27 a 30, na SciELO",
+    "url": "https://www.scielo.br/j/topoi/a/gbCLPZFjzSWFTtxddPgw6Cj/?lang=pt"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-bolsas-inquisicao",
+   "de": "bolsas-mandinga",
+   "para": "inquisicao",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "A Inquisição contra as bolsas",
+   "texto": "O primeiro processo conhecido pelo uso de bolsa de mandinga é de 1690, na Inquisição de Lisboa, contra um forro de Cabo Verde; vieram outros 23. Para os inquisidores, qualquer mandinga só podia ser obra do diabo. Um dos acusados, José Francisco Pedroso, foi condenado a cinco anos nas galés, depois de sair num auto de fé e de ser açoitado.",
+   "fonte": {
+    "titulo": "Didier Lahon, Inquisição, pacto com o demônio e magia africana em Lisboa no século XVIII, Topoi (2004), na SciELO",
+    "url": "https://www.scielo.br/j/topoi/a/gbCLPZFjzSWFTtxddPgw6Cj/?lang=pt"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-bolsas-magia",
+   "de": "magia",
+   "para": "bolsas-mandinga",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "São Cipriano dentro da bolsa",
+   "texto": "Nas bolsas de mandinga apreendidas em Lisboa, os papéis seguiam a carta de tocar, uma proteção muito usada em Portugal: traziam os sinais da Paixão de Cristo e orações. Muitas vezes, como em outras práticas mágicas portuguesas, as orações chamavam São Cipriano e São Marcos.",
+   "fonte": {
+    "titulo": "Didier Lahon, Inquisição, pacto com o demônio e magia africana em Lisboa no século XVIII, Topoi (2004), p. 28, na SciELO",
+    "url": "https://www.scielo.br/j/topoi/a/gbCLPZFjzSWFTtxddPgw6Cj/?lang=pt"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-mascaras-cubismo",
+   "de": "mascaras-africanas",
+   "para": "cubismo-vanguardas",
+   "tipo": "releitura",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "A arte nova relê a escultura africana",
+   "texto": "Em 1915, Carl Einstein escreveu que alguns problemas da arte nova levaram a olhar com menos leviandade a arte dos povos africanos: o que antes parecia sem sentido ganhou sentido para os artistas, e passou-se a colecionar essa arte como arte. No mesmo livro, conta que poucos anos antes, na França, alguns pintores deixaram o ofício de sempre para estudar como se mostra o espaço e, ao mesmo tempo, descobriram a escultura negra.",
+   "aposta": "Quem levou a Europa a olhar as esculturas africanas como arte, segundo Carl Einstein?",
+   "fonte": {
+    "titulo": "Carl Einstein, Negerplastik (Leipzig, 1915), Anmerkungen zur Methode, no Internet Archive",
+    "url": "https://archive.org/details/negerplasti00eins"
+   },
+   "certeza": "media",
+   "ressalva": "Einstein não diz o nome do cubismo nem dos pintores; a ligação desses pintores da França com o cubismo é a leitura comum, que não foi conferida numa segunda fonte aberta.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-mascaras-gauguin",
+   "de": "pos-impressionismo",
+   "para": "mascaras-africanas",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "De Gauguin às máscaras",
+   "texto": "As retrospectivas de Gauguin em Paris, em 1903 e sobretudo em 1906, marcaram Picasso. Por volta de 1906, em parte por causa de Gauguin, Picasso, Matisse, Derain e outros artistas de Paris se interessaram pela escultura ibérica, pela arte africana e pelas máscaras. A estátua Oviri, de Gauguin, mostrada em 1906, é tida como uma provável influência de As senhoritas de Avignon.",
+   "fonte": {
+    "titulo": "Wikipedia em inglês, verbete Les Demoiselles d'Avignon, seção sobre Gauguin",
+    "url": "https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon"
+   },
+   "certeza": "media",
+   "ressalva": "Vem só da Wikipedia em inglês; os livros que ela cita, como a biografia de Gauguin por David Sweetman, não foram abertos.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-geomancia-madagascar",
+   "de": "geomancia",
+   "para": "madagascar",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Os nomes árabes do sikidy",
+   "texto": "Em 1658, Étienne de Flacourt anotou em Madagascar a geomancia da ilha, squili, hoje sikidy, e os nomes das figuras. O orientalista Gabriel Ferrand mostrou em 1905 que esses nomes vêm do árabe: Alahotsy é al-hut, os Peixes; Alakarabo é al-aqrab, o Escorpião; Alahomora é al-humra, o vermelho.",
+   "aposta": "Que língua dá os nomes das figuras do sikidy de Madagascar?",
+   "fonte": {
+    "titulo": "Étienne de Flacourt, Dictionnaire de la langue de Madagascar (1658), edição de Gabriel Ferrand (1905), verbetes Divination e Géomancie, no Internet Archive",
+    "url": "https://archive.org/details/dictionnairedel00flacgoog"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-geomancia-astrologia",
+   "de": "astrologia-no-isla",
+   "para": "geomancia",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "As casas do céu na areia",
+   "texto": "Para Ibn Khaldun, os adivinhos da areia criaram uma arte paralela à astrologia: deram 16 casas às suas figuras, ligadas aos 12 signos do zodíaco e aos quatro pontos cardeais do céu, e chamaram as figuras de felizes, infelizes ou mistas, como os planetas. Deixaram as estrelas de lado porque era difícil medir a posição delas.",
+   "fonte": {
+    "titulo": "Ibn Khaldun, The Muqaddimah, tradução de Franz Rosenthal (1958), volume 1, capítulo 1, sexta discussão preliminar, no Internet Archive",
+    "url": "https://archive.org/details/in.gov.ignca.16173"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-geomancia-ifa",
+   "de": "geomancia",
+   "para": "ifa-ori",
+   "tipo": "forma",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "Dezesseis figuras, dois nomes",
+   "texto": "O Ifá usa as mesmas 16 figuras da geomancia árabe e da europeia, com outros nomes e sentidos, e em 1943 o etnógrafo Bernard Maupoil chamou o Fá do Daomé de geomancia. Os iorubás contam o Ifá como o saber de Orunmilá. É uma semelhança de forma, sem contato provado: nenhuma fonte aberta mostra o caminho de uma para a outra.",
+   "fonte": {
+    "titulo": "Wikipedia em inglês, verbete Geomancy, seção African geomancy",
+    "url": "https://en.wikipedia.org/wiki/Geomancy"
+   },
+   "certeza": "media",
+   "ressalva": "A semelhança das figuras vem da Wikipedia em inglês, que não diz quem a estudou; o título de Maupoil vem de Didier Lahon (2004). Nenhum estudo sobre a origem do Ifá foi aberto.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-elesbao-kebra",
+   "de": "kebra-nagast",
+   "para": "santo-elesbao-santa-efigenia",
+   "tipo": "releitura",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O rei Kaleb, do livro etíope ao altar carioca",
+   "texto": "No fim do Kebra Nagast, uma profecia anuncia que Kaleb, rei da Etiópia, encontraria o rei de Roma em Jerusalém, voltaria para casa, entraria num mosteiro e deixaria o filho mais novo como rei. Uma nota da edição de Cosmas diz que o rei Elesbaan, de Axum, também se chamava Caleb e entrou no número dos santos. É esse rei que os carmelitas levaram aos altares do Brasil como Santo Elesbão.",
+   "aposta": "Em que livro etíope aparece o rei que virou Santo Elesbão?",
+   "fonte": {
+    "titulo": "E. A. Wallis Budge, The Queen of Sheba and her only son Menyelek (Kebra Nagast), capítulo 117, no Internet Archive",
+    "url": "https://archive.org/details/queenofshebahero00kebr"
+   },
+   "certeza": "media",
+   "ressalva": "A fonte mostra o Kaleb do Kebra Nagast; que ele é o Elesbaan de Cosmas vem da nota de Montfaucon na edição de McCrindle (1897), e que é o Santo Elesbão dos carmelitas, de Caio Boschi (2019). As três foram abertas, mas nenhuma sozinha mostra a ligação inteira.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-elesbao-irmandades",
+   "de": "santo-elesbao-santa-efigenia",
+   "para": "irmandades-negras",
+   "tipo": "influencia",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Santos pretos para as irmandades",
+   "texto": "Entre 1735 e 1738, o frei carmelita José Pereira de Santana publicou Os dois atlantes de Etiópia, que apresenta Elesbão e Efigênia como santos pretos para a devoção dos negros. Cultuados primeiro nas igrejas do Carmo, os dois passaram a dar nome a irmandades leigas de negros.",
+   "fonte": {
+    "titulo": "Caio C. Boschi, Confraternidades negras na América portuguesa do Setecentos, Estudos Avançados (2019), na SciELO",
+    "url": "https://www.scielo.br/j/ea/a/Qw4sdR6yrvtH4JXZTgTTcBt/?lang=pt"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-elesbao-daome",
+   "de": "daome",
+   "para": "santo-elesbao-santa-efigenia",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Os cativos das guerras do Daomé",
+   "texto": "Na irmandade de Santo Elesbão e Santa Efigênia, no Rio, os minas se dividiam entre um rei mahi e um rei provavelmente dagomé. Para Mariza de Carvalho Soares, os mahis traficados para o Brasil eram provavelmente prisioneiros de guerra vendidos pelos daomeanos, cujas guerras com os mahis se acentuaram a partir dos anos 1730.",
+   "fonte": {
+    "titulo": "Mariza de Carvalho Soares, O Império de Santo Elesbão na cidade do Rio de Janeiro, no século XVIII, Topoi (2002), pp. 68 e 69, na SciELO",
+    "url": "https://www.scielo.br/j/topoi/a/Mkgkw3mj3KtjBJMKJf78jNL/?lang=pt"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-qoyllur-inti",
+   "de": "qoyllur-rit-i",
+   "para": "inti-raymi",
+   "tipo": "mesmo-lugar",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "Duas festas no mesmo ciclo de Cusco",
+   "texto": "A festa de Qoyllur Rit'i cai no fim de maio ou no começo de junho, na lua cheia, uma semana antes de Corpus Christi. Para a historiadora Carolyn Dean, os padres de Cusco achavam que ritos católicos como o Corpus Christi, que no fim do século 17 teve desfiles de nobres incas em roupas de cerimônia, podiam tomar o lugar dos ritos indígenas; ela estuda a ligação do Corpus com a festa indígena da colheita, no solstício de junho.",
+   "fonte": {
+    "titulo": "Wikipedia em inglês, verbete Quyllurit'i",
+    "url": "https://en.wikipedia.org/wiki/Quyllurit%27i"
+   },
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita Molinié Fioravanti para a data e o livro de Carolyn Dean; nenhum dos dois foi aberto. A página não usa o nome Inti Raymi: fala da festa indígena da colheita no solstício de junho, e ligá-la ao Inti Raymi é do Aprendiz.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-qoyllur-terra",
+   "de": "qoyllur-rit-i",
+   "para": "terra-crise",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O gelo que não desce mais",
+   "texto": "Em Qoyllur Rit'i, os ukukus traziam das geleiras blocos de gelo nas costas, e a água servia de remédio e de água benta. Com o derretimento da geleira, o gelo deixou de ser trazido para baixo.",
+   "fonte": {
+    "titulo": "Wikipedia em inglês, verbete Quyllurit'i, que cita GlacierHub (2018)",
+    "url": "https://en.wikipedia.org/wiki/Quyllurit%27i"
+   },
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a reportagem de 2018 que ela cita não foi aberta, e não se diz desde quando o gelo não desce.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-oruro-potosi",
+   "de": "oruro",
+   "para": "potosi",
+   "tipo": "mesmo-lugar",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O Tío das minas do altiplano",
+   "texto": "O Tío, senhor do mundo de baixo e protetor da mina, é cultuado nas minas da Bolívia, sobretudo no Cerro Rico do Potosí, e em todo o altiplano, Oruro inclusive. No Carnaval de Oruro, os dançarinos de Lúcifer e Satanás representam o Tío.",
+   "fonte": {
+    "titulo": "Wikipedia em inglês, verbete El Tío",
+    "url": "https://en.wikipedia.org/wiki/El_T%C3%ADo"
+   },
+   "certeza": "media",
+   "ressalva": "Vem só da Wikipedia em inglês, que resume etnografias não abertas.",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-changan-laozi",
+   "de": "laozi-zhuangzi",
+   "para": "chang-an-muitas-fes",
+   "tipo": "palavra",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "O cristianismo com palavras do Tao",
+   "texto": "Para James Legge, o trecho em que a pedra cristã de Chang'an, de 781, dá nome à sua doutrina é moldado no capítulo 25 do Tao Te King: como Lao-tsé se esforça e chama o seu sistema de Grande Tao, o autor da pedra se esforça e chama o seu de Ensino Ilustre. Ilustre, na pedra, quer dizer cristão.",
+   "aposta": "Em que livro chinês a pedra cristã de Chang'an foi buscar o seu jeito de falar?",
+   "fonte": {
+    "titulo": "James Legge, The Nestorian Monument of Hsî-an Fû (1888), nota à seção 6 da inscrição, no Internet Archive",
+    "url": "https://archive.org/details/nestorianmonumen00legg"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-changan-budismo",
+   "de": "chang-an-muitas-fes",
+   "para": "budismo",
+   "tipo": "choque",
+   "base": "documentada",
+   "dirigida": false,
+   "titulo": "O édito de 845",
+   "texto": "Em 845, o imperador Wu Tsung mandou destruir os mosteiros budistas e devolver monges e monjas à vida comum; antes, contaram-se 44.600 mosteiros e mais de 265 mil monges e monjas. O mesmo édito mandou os mestres das religiões estrangeiras, os de Ta Ts'in, os cristãos, e os de Mu-hu-pi, voltarem à vida comum.",
+   "fonte": {
+    "titulo": "James Legge, The Nestorian Monument of Hsî-an Fû (1888), conferência, pp. 47 a 50, no Internet Archive",
+    "url": "https://archive.org/details/nestorianmonumen00legg"
+   },
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": ""
+  },
+  {
+   "id": "c-v4-g18ic-changan-maniqueus",
+   "de": "maniqueismo",
+   "para": "chang-an-muitas-fes",
+   "tipo": "rota",
+   "base": "documentada",
+   "dirigida": true,
+   "titulo": "Os seguidores de Mani na China",
+   "texto": "Ao comentar o édito de 845, James Legge escreve que havia então na China seguidores de Mani e outros mestres vindos da Pérsia, e que os de Mu-hu-pi, calados junto com os cristãos, talvez fossem os adoradores do fogo, os zoroastristas.",
+   "fonte": {
+    "titulo": "James Legge, The Nestorian Monument of Hsî-an Fû (1888), conferência, p. 50, no Internet Archive",
+    "url": "https://archive.org/details/nestorianmonumen00legg"
+   },
+   "certeza": "media",
+   "ressalva": "Legge diz isso de passagem, sem citar fonte chinesa; quem eram os de Mu-hu-pi ele mesmo diz que não se pode saber ao certo.",
+   "de_quem": ""
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "v": 1,
+ "no": "barbaro",
+ "lote": "g10if",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Barbarian",
+  "βάρβαρος",
+  "barbaros",
+  "barbarus",
+  "nanban",
+  "南蛮",
+  "夷"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Por que tantos povos dividiram o mundo entre nós e os bárbaros? Os gregos deram esse nome a quem falava outra língua; os chineses tinham os seus Yi; os japoneses chamaram os portugueses de bárbaros do sul.",
+      "A pergunta é se é a mesma ideia em lugares diferentes, e o que ela diz de quem dá o nome."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Gregos: quem fala bar-bar",
+     "texto": [
+      "Para o geógrafo grego Estrabão, a palavra bárbaro foi inventada para um jeito de falar: uma pronúncia embaraçada, áspera e dura, como as palavras que imitam o som que nomeiam. Ele nota que Homero, que conhecia tantos povos, só chama os cários de gente de fala bárbara, e nunca chama ninguém de bárbaro.",
+      "Heródoto abre as suas Histórias para que não se apaguem os grandes feitos de helenos e de bárbaros, e as causas da guerra entre eles. Quem não é grego já é o outro lado."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Chineses: mudar os Yi",
+     "texto": [
+      "O filósofo chinês Mêncio diz: ouvi falar de quem usou os costumes do Xia, a China, para mudar os Yi; nunca ouvi falar de quem foi mudado pelos Yi.",
+      "Na mesma conversa, ele elogia Chen Liang, um homem nascido em Chu, que amou o caminho do duque de Zhou e de Confúcio e foi estudar no norte, no país do centro. Nenhum estudioso do norte, diz Mêncio, chegou à frente dele. E chama outro mestre vindo de Chu, Xu Xing, de bárbaro do sul com língua de picanço, uma ave, porque o que ele ensina não é o caminho dos antigos reis. Os dois vieram do mesmo lugar: o que separa um do outro é o caminho que seguem."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-barbaro-namban"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Japoneses: os bárbaros do sul",
+     "texto": [
+      "No Japão do século 17, os biombos que mostram a chegada dos portugueses a Nagasaki se chamam biombos namban, dos bárbaros do sul. O nome vem de quando eles chegaram, das suas bases no Sudeste Asiático, algumas tão longe quanto Malaca.",
+      "Num desses biombos, hoje em Chicago, um grande navio português cheio de marinheiros chega ao porto, e na terra japoneses e estrangeiros esperam. Para dar mais brilho à cena, os portugueses foram pintados como seres bem estranhos."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Entre gregos e chineses, sem contato provado: as duas ideias nasceram longe uma da outra. Nas duas, o bárbaro tem uma fala estranha: para Estrabão, uma pronúncia áspera; para Mêncio, uma língua de pássaro. Mas na China a linha entre Hua, os chineses, e Yi, os bárbaros, era de cultura e de poder, não de raça.",
+      "Já a palavra grega viajou. Passou ao árabe como barbar, de onde vem o nome berbere. E tem parentes: o sânscrito barbara quer dizer cruel e também gago, de uma raiz que as línguas indo-europeias têm em comum. Aí não é empréstimo, é parentesco."
+     ],
+     "afirma": [
+      "f6",
+      "f1",
+      "f3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g10if-barbaro-medicas",
+      "c-v4-g10if-barbaro-mencio",
+      "c-v4-g10ec-hunos-barbaro"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "O bárbaro diz mais de quem fala do que de quem é falado. O romano Tácito elogia os germanos: lá, diz, os bons costumes valem mais do que as boas leis em outros lugares. E põe na boca de Calgaco, chefe dos bretões, a acusação mais famosa contra Roma: roubar, matar e usurpar com falsos títulos, eles chamam de império; onde fazem um deserto, chamam de paz.",
+      "E a linha se atravessa. Mêncio elogia um homem de Chu que foi estudar no centro e ali ninguém o superou. No Japão, os bárbaros eram os europeus. Cada um é o bárbaro de alguém."
+     ],
+     "afirma": [
+      "f4",
+      "f3",
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Estrabão escreve que a palavra bárbaro foi inventada, no começo, para designar um modo de pronunciar embaraçado, áspero e rude, como se nomeiam os sons com palavras que os imitam; que os cários, espalhados pela Grécia como mercenários, eram muito ouvidos com a sua pronúncia errada do grego; e pergunta por que Homero, que conhecia tantos povos estrangeiros, só diz dos cários que usavam língua bárbara e nunca chama ninguém de bárbaros.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Heródoto de Halicarnasso abre as Histórias dizendo que as escreve para que os feitos dos homens não se apaguem com o tempo, nem percam a fama as obras grandes e maravilhosas feitas umas por helenos e outras por bárbaros, e sobretudo para que se lembrem as causas pelas quais guerrearam uns contra os outros.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Mêncio diz: ouvi falar de quem usou o Xia para mudar os Yi; nunca ouvi falar de quem foi mudado pelos Yi. Logo depois, diz que Chen Liang, nascido em Chu, gostou do caminho do duque de Zhou e de Zhongni, foi estudar no norte, no país do centro, e que nenhum estudioso do norte o superou. Na mesma fala, chama Xu Xing, que tinha vindo de Chu, de bárbaro do sul com língua de picanço (南蠻鴃舌之人), porque o que ele ensina não é o caminho dos antigos reis.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Tácito escreve dos germanos que ali os bons costumes têm mais força do que as boas leis em outros lugares. No Agrícola, põe na boca de Calgaco, chefe dos bretões, o discurso contra os romanos, saqueadores do mundo: roubar, matar e usurpar com falsos títulos, eles chamam de império; onde fazem um deserto, chamam de paz.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O Art Institute of Chicago diz que biombos como o seu par do século 17, que mostra um grande navio português chegando ao porto de Nagasaki enquanto japoneses e ocidentais esperam, se chamam biombos namban, dos bárbaros do sul, nome dado a esses visitantes desde que chegaram ao Japão das suas bases no Sudeste Asiático, algumas tão longe quanto Malaca. Para valorizar a cena, os portugueses foram pintados como seres bastante estranhos.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Segundo a Wikipedia em inglês, a palavra grega barbaros seria uma imitação da fala que não se entende; passou ao árabe como barbar, e o nome berbere é parente dela; o sânscrito barbara quer dizer cruel e também gago, e a palavra grega é parente dela pela mesma raiz indo-europeia. Na China, a distinção entre Hua e Yi se baseava na cultura e no poder, e não na raça; os quatro bárbaros eram os Yi do leste, os Man do sul, os Rong do oeste e os Di do norte.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que chama a origem por imitação de suposta; os dicionários de grego, de sânscrito e de árabe e os estudos sobre Hua e Yi que ela cita não foram abertos.",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-barbaro-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo Estrabão, de onde vem a palavra bárbaro?",
+   "verso": "De um jeito de falar: imitava o som de uma pronúncia embaraçada e áspera."
+  },
+  {
+   "id": "v-barbaro-c2",
+   "tipo": "pergunta",
+   "frente": "Como se chamam os biombos japoneses que mostram a chegada dos portugueses a Nagasaki?",
+   "verso": "Biombos namban, dos bárbaros do sul."
+  },
+  {
+   "id": "v-barbaro-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g10if-barbaro-mencio"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Tácito, A Germânia e o Agrícola, tradução inglesa de Oxford revista, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/7524",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A Germânia é um retrato dos bárbaros feito para falar de Roma; o capítulo 30 do Agrícola traz o discurso de Calgaco."
+  },
+  {
+   "site": {
+    "titulo": "Art Institute of Chicago, Bárbaros do sul, biombo de seis folhas (Japão, século 17)",
+    "url": "https://www.artic.edu/artworks/23481",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O biombo em tamanho grande: o navio, os marinheiros e quem espera no cais."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Estrabão, Geografia, livro 14, capítulo 2, seção 28, tradução inglesa de H. C. Hamilton e W. Falconer (1903), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0239:book=14:chapter=2:section=28",
+   "autor": "Estrabão",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Heródoto, Histórias, abertura do livro 1, tradução inglesa de G. C. Macaulay, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/2707",
+   "autor": "Heródoto",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Mêncio (孟子), livro 3, parte 1 (Teng Wen Gong I), capítulo 4, texto chinês no Project Gutenberg; tradução do Aprendiz a partir do chinês",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/24178",
+   "autor": "Mêncio",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Tácito, Germânia, capítulo 19, e Agrícola, capítulo 30, tradução de Oxford revista, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/7524",
+   "autor": "Tácito",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Art Institute of Chicago, ficha do par de biombos Southern Barbarians (1965.400-401), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://api.artic.edu/api/v1/artworks/198899",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "Wikipedia em inglês, verbete Barbarian",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Barbarian",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G10, lote g10if, 24/12/2026. O domínio na lista era fe; a ideia do bárbaro é de história e de política, por isso o nó vai como historia. A frase de Mêncio foi traduzida pelo Aprendiz do texto chinês do Gutenberg; a tradução de Legge não estava aberta. Conferência de 24/12/2026: Estrabão 14.2.28 (Perseus), a abertura de Heródoto, Germânia 19 e Agrícola 30 (Gutenberg) e o texto chinês de Mêncio 3A4 relidos; a frase sobre os portugueses pintados como seres estranhos está no texto japonês da ficha do Art Institute; a menção à Wikipedia saiu do texto do bloco b5. Segunda conferência de 24/12/2026: Estrabão 14.2.28 e a Ilíada 2.867 relidos no Perseus, a abertura de Heródoto, Germânia 19 e Agrícola 30 no Gutenberg, o texto chinês de Mêncio 3A4 relido inteiro, e a ficha 198899 do Art Institute (o texto japonês diz que os portugueses foram pintados como seres bem estranhos). Entrou, de Mêncio 3A4, o bárbaro do sul com língua de picanço (南蠻鴃舌之人), tradução do Aprendiz."
+}

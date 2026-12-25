@@ -1,0 +1,323 @@
+{
+ "v": 1,
+ "no": "chilam-balam",
+ "lote": "g14ic",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Livros de Chilam Balam",
+  "Books of Chilam Balam",
+  "Chilam Balam de Chumayel",
+  "Chilan Balam",
+  "Profeta Balam"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Os Livros de Chilam Balam são os livros sagrados dos maias de Iucatã, escritos em língua maia com as letras que os frades ensinaram. Muitos povoados do norte de Iucatã tinham o seu, como Chumayel, Tizimín e Maní. O nome vem do último grande profeta maia, Chilam Balam, que anunciou estrangeiros vindos do leste. Dentro há profecias, crônicas, a criação do mundo, almanaques e remédios."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O céu que caiu",
+     "texto": [
+      "Num katun 11 Ahau, os Treze Deuses, Oxlahun-ti-ku, são pegos pelos Nove Deuses, Bolon-ti-ku. Batem nele, cospem nele e tiram as suas insígnias. Vem uma enxurrada de água, e o céu cai sobre a terra.",
+      "Quatro deuses, os quatro Bacabs, são postos de pé. Depois da destruição, levantam-se as árvores da fartura: a branca no norte, a preta no oeste, a amarela no sul e a verde no centro do mundo. Então a criação amanhece de novo."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O homem que saiu do poço",
+     "texto": [
+      "Em Chichén, os senhores jogavam gente no poço sagrado para que a profecia dela chegasse a eles. A profecia não vinha. Então Hunac Ceel, da família Cauich, pôs a cabeça para fora na boca do poço, do lado sul. Saiu de lá trazendo a profecia.",
+      "Foi feito senhor e posto na casa do alto, no topo de uma escadaria. O livro diz que o lugar se chamou Chichén Itzá porque os itzás foram para lá."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A profecia de Chilam Balam",
+     "texto": [
+      "Chilam Balam, o cantor de Maní, anuncia: num dia 13 Ahau, o katun vai acabar. Aparece no alto o sinal de Hunab-ku, um estandarte de madeira levantado. Recebam os seus hóspedes, diz ele, os homens de barba, os homens do leste, que trazem o sinal de Deus.",
+      "Na voz que o livro lhe dá, o profeta manda os itzás adorarem o sinal no alto e se converterem à palavra de Hunab-ku, que veio do céu, o único Deus que os criou."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Quando não havia doença",
+     "texto": [
+      "Antes, conta o livro, as pessoas sabiam a medida dos seus dias. Rezavam na hora certa e esperavam os dias de boa sorte. Não havia doença, nem dor nos ossos, nem febre alta, nem varíola.",
+      "Os estrangeiros mudaram tudo quando chegaram. Trouxeram coisas vergonhosas e o trono de dois dias. Desde então não houve mais dias de sorte. Mas esse trecho dá nome aos estrangeiros: diz que eram os itzás."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "As charadas de Zuyua",
+     "texto": [
+      "No fim de um katun, o chefe maior examina os chefes dos povoados para ver se são mesmo de linhagem de senhores. Pergunta na língua de Zuyua, uma língua de charadas.",
+      "Traga o sol, meu filho, diz ele, na palma da mão, até o meu prato. Uma lança está fincada no meio do coração dele, e uma onça verde está sentada em cima, bebendo o seu sangue. Quem sabe responde: o sol é um ovo frito bem grande, a lança é a bênção, e a onça verde é uma pimenta verde."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O céu que caiu"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "O homem que saiu do poço"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A profecia de Chilam Balam"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Quando não havia doença"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "As charadas de Zuyua"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros do Livro de Chilam Balam de Chumayel: os Treze Deuses pegos pelos Nove, o céu que cai e as árvores das quatro cores; Hunac Ceel, que sai do poço de Chichén com a profecia; Chilam Balam, que anuncia os homens de barba vindos do leste; o tempo em que não havia doença; e as charadas da língua de Zuyua, em que o sol é um ovo frito."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Chilam Balam",
+        "outros_nomes": [
+         "Chilan Balam"
+        ],
+        "linha": "O profeta de Maní. Chilam quer dizer a boca dos deuses; Balam, onça, e é também sobrenome em Iucatã.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Oxlahun-ti-ku",
+        "outros_nomes": [
+         "os Treze Deuses"
+        ],
+        "linha": "Os Treze Deuses, que perdem as insígnias quando são pegos.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Bolon-ti-ku",
+        "outros_nomes": [
+         "os Nove Deuses"
+        ],
+        "linha": "Os Nove Deuses, que pegam os Treze.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Bacabs",
+        "linha": "Os quatro deuses postos de pé quando o céu cai.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Hunac Ceel",
+        "linha": "Sai vivo do poço de Chichén com a profecia e vira senhor.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Itzás",
+        "outros_nomes": [
+         "Itzá"
+        ],
+        "linha": "O povo que dá nome a Chichén Itzá.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Juan Josef Hoil",
+        "linha": "O maia de Chumayel que copiou o livro e assinou uma nota de 1782.",
+        "afirma": "f6"
+       }
+      ]
+     },
+     "descricao": "Quem é quem no livro: Chilam Balam, o profeta de Maní; Oxlahun-ti-ku, os Treze Deuses; Bolon-ti-ku, os Nove Deuses; os quatro Bacabs; Hunac Ceel, que sai do poço; os Itzás, que dão nome a Chichén Itzá; e Juan Josef Hoil, que copiou o livro de Chumayel em 1782."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "texto": [
+      "Não há um Chilam Balam só. Há os de Chumayel, Tizimín, Kaua, Ixil, Tekax e Nah, e trechos dos de Maní e Oxkutzcab copiados no século 19. Nenhum dos que chegaram até nós foi reunido antes do fim do século 17. Mas a língua mostra que muitos trechos foram copiados de originais do século 16.",
+      "O de Chumayel foi copiado por Juan Josef Hoil e tem a data de 1782. Ralph Roys, que o traduziu para o inglês em 1933, só chegou a ver a capa de couro, com um buraco de queimado: o livro tinha sumido. A tradução se fez a partir de fotografias e de cópias antigas.",
+      "Os livros têm a ver com uma perda. Os frades ensinaram os filhos dos chefes a escrever maia com letras latinas, e o frade Diego de Landa, que depois foi bispo, queimou 27 livros de glifos em Maní, em 1562. Os livros dos povoados guardaram, com as letras novas, parte do que estava nos livros pintados."
+     ],
+     "afirma": [
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g14ic-chilam-balam-codices"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Os Livros de Chilam Balam são os livros sagrados dos maias de Iucatã. Levam o nome do último e maior profeta deles: chilam, ou chilan, quer dizer a boca ou o intérprete dos deuses; balam quer dizer onça e é também um sobrenome comum em Iucatã. O profeta Balam viveu no fim do século 15 e talvez no começo do 16 e anunciou estrangeiros vindos do leste que trariam uma religião nova. Muitos povoados do norte de Iucatã tinham o seu livro, chamado pelo nome do povoado. Foram escritos em maia, com a escrita europeia adaptada pelos missionários, e cada um é uma pequena biblioteca: profecias, crônicas, relatos da criação do mundo, rituais, almanaques e tratados de medicina.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Num katun 11 Ahau, Oxlahun-ti-ku é pego por Bolon-ti-ku: ferem a cabeça dele, batem no seu rosto, cospem nele e tiram as suas insígnias. Vem uma enxurrada de água, e o céu cai sobre a terra quando são postos os quatro Bacabs. Depois da destruição, levantam-se as árvores da fartura: a branca no norte, a preta no oeste, a amarela no sul e a verde no centro do mundo. Então a criação amanhece sobre o mundo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro de Chilam Balam de Chumayel, na tradução inglesa de Ralph L. Roys (Carnegie Institution, 1933), capítulo 10, A criação do mundo",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Em Chichén, os senhores jogavam gente no poço para que a profecia dela chegasse a eles, e a profecia não vinha. Hunac Ceel, de nome Cauich, pôs a cabeça para fora na boca do poço, do lado sul, e saiu declarando a profecia. Foi declarado senhor e posto na casa do alto, com uma escadaria. O lugar se chamou Chichén Itzá porque os itzás foram para lá.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro de Chilam Balam de Chumayel, na tradução inglesa de Ralph L. Roys (Carnegie Institution, 1933), capítulo 2, A subida de Hunac Ceel ao poder",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Na profecia de Chilam Balam, o cantor de Cabal-chen, em Maní, num dia 13 Ahau o katun acaba, e aparece no alto o sinal de Hunab-ku, um estandarte de madeira levantado. O profeta manda os itzás receberem os hóspedes, os homens de barba, os homens do leste, que trazem o sinal de Deus, adorarem o sinal no alto e se converterem à palavra de Hunab-ku, que veio do céu. Em outro trecho, o livro conta que antes não havia doença, nem dor nos ossos, nem febre alta, nem varíola, e que os estrangeiros mudaram isso quando chegaram e trouxeram o trono de dois dias; e diz que esses estrangeiros eram os itzás.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro de Chilam Balam de Chumayel, na tradução inglesa de Ralph L. Roys (Carnegie Institution, 1933), capítulos 24 e 5",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "No fim do katun 3 Ahau, o chefe maior examina os chefes dos povoados, na língua de Zuyua, para ver se são de linhagem de senhores. A primeira pergunta pede o sol: que o tragam na palma da mão até o prato, com uma lança e uma cruz alta fincadas no meio do coração dele e uma onça verde sentada em cima, bebendo o seu sangue. A resposta: o sol é um ovo frito muito grande, a lança e a cruz são a bênção, e a onça verde é uma pimenta verde.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Livro de Chilam Balam de Chumayel, na tradução inglesa de Ralph L. Roys (Carnegie Institution, 1933), capítulo 9, O interrogatório dos chefes",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Os missionários espanhóis ensinaram os filhos dos chefes a escrever maia com letras europeias, e Diego de Landa, que depois foi bispo de Iucatã, queimou 27 manuscritos de glifos no auto de fé de Maní, em 1562. Muitos trechos dos Livros de Chilam Balam são transcrições dos velhos livros pintados. Nenhum dos que chegaram até nós foi reunido antes do fim do século 17, mas trechos foram copiados palavra por palavra de originais do século 16 e do começo do 17. Há reproduções fotográficas dos livros de Chumayel, Tizimín, Kaua, Ixil, Tekax e Nah, e extratos dos de Maní e Oxkutzcab copiados por Hermann Berendt. O de Chumayel foi reunido por Juan Josef Hoil, que assinou uma nota de 1782; Roys viu só a capa de couro, com um buraco de queimado, porque o livro tinha desaparecido.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-chilam-balam-c1",
+   "tipo": "pergunta",
+   "frente": "Na língua de Zuyua do Livro de Chumayel, o que é o sol que o chefe pede na palma da mão?",
+   "verso": "Um ovo frito bem grande. A onça verde sentada em cima é uma pimenta verde."
+  },
+  {
+   "id": "v-chilam-balam-c2",
+   "tipo": "pergunta",
+   "frente": "O que quer dizer Chilam Balam?",
+   "verso": "Chilam é a boca, o intérprete dos deuses; Balam é onça, e também um sobrenome de Iucatã. É o nome do profeta que anunciou estrangeiros vindos do leste."
+  },
+  {
+   "id": "v-chilam-balam-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g14ic-chilam-balam-codices"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Ralph L. Roys, The Book of Chilam Balam of Chumayel (1933), em inglês, no Internet Archive",
+    "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro inteiro na tradução de Roys, com a introdução que conta de onde vieram os livros."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém maia de Iucatã nem por quem estuda os livros coloniais maias."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Ralph L. Roys, The Book of Chilam Balam of Chumayel (Washington, Carnegie Institution, 1933), introdução e capítulos 2, 5, 9, 10 e 24, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/book-of-chilam-balam-the-of-chumayel",
+   "autor": "Ralph L. Roys (tradução)",
+   "ano": 1933,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Faixa I do G14. Tudo relido no texto de Roys (1933), no Internet Archive, na conferência de 24/12/2026. Corrigido: a ordem de deixar os deuses que passam é da profecia de Natzin Yabun Chan, logo antes; a de Chilam Balam manda adorar o sinal e se converter à palavra de Hunab-ku. Landa ainda não era bispo em 1562. A devolução do manuscrito de Chumayel ao México, que se lê em notícias, não foi conferida e ficou de fora. A imagem escolhida, as páginas do Chilam Balam de Ticul no Commons (File:Paginaschilam.JPG, CC BY-SA 3.0, de Adamcastforth), não baixou; o verbete fica sem imagem até a próxima passagem."
+}

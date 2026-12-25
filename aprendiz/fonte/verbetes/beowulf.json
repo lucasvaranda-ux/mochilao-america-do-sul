@@ -1,0 +1,348 @@
+{
+ "v": 1,
+ "no": "beowulf",
+ "lote": "g02ib",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Beovulfo",
+  "Grendel",
+  "Heorot"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Beowulf é o poema em inglês antigo sobre um herói dos geatas. Moço, ele livra de dois monstros o salão de um rei dinamarquês. Velho, morre matando um dragão para defender o próprio povo."
+     ],
+     "afirma": [
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "O salão de Hrothgar",
+     "texto": [
+      "Hrothgar, rei dos dinamarqueses, manda erguer o maior salão de festas já visto e o chama de Heorot. Lá ele reparte anéis e tesouros. Mas num pântano vive Grendel, um monstro da raça de Caim, banido por Deus desde que Caim matou Abel. Grendel começa a atacar o salão de noite e a matar os homens do rei. Heorot fica vazio, e o sofrimento dura doze anos."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "A luta sem espada",
+     "texto": [
+      "Do outro lado do mar, entre os geatas, Beowulf, filho de Ecgtheow e homem de Hygelac, ouve falar de Grendel e vem com seus companheiros. Promete lutar sozinho. Quando o monstro entra no salão, Beowulf o agarra com as mãos. Na luta, Grendel recebe uma ferida mortal no ombro: os tendões estalam e os ossos se partem. Ele foge para morrer no pântano, e Beowulf pendura sob o teto o braço e o ombro do monstro."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A mãe no fundo do lago",
+     "texto": [
+      "A mãe de Grendel, que vive nas águas frias desde o tempo de Caim, vem vingar o filho. Beowulf mergulha no lago dela. Lá embaixo, no meio das armas, vê uma espada antiga, feita por gigantes, tão pesada que outro homem não a ergueria. Com ela, golpeia o pescoço da mãe de Grendel, que cai morta. Uma luz clara enche a caverna."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "A taça roubada",
+     "texto": [
+      "Beowulf volta para casa e, depois da morte de Hygelac e do filho dele, vira rei dos geatas. Reina bem por cinquenta invernos. Então, num túmulo de pedra no alto de um morro, um dragão guarda um tesouro antigo. Um homem entra ali por acaso e leva uma taça de ouro enquanto o guardião dorme. O dragão acorda furioso e queima as casas da terra dos geatas."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O último combate",
+     "texto": [
+      "Velho, Beowulf vai enfrentar o dragão. Os companheiros fogem; só o jovem Wiglaf fica e o ajuda. Wiglaf fere o dragão por baixo, e o rei, com uma faca, corta o bicho ao meio. É a última vitória dele: a ferida do dragão o mata. Os geatas o queimam numa pira e erguem, num cabo à beira-mar, um túmulo alto que se vê de longe. Doze guerreiros cavalgam em volta e dizem que ele foi, dos reis da terra, o mais brando, o mais amado e o mais ávido de fama."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "O salão de Hrothgar"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "A luta sem espada"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A mãe no fundo do lago"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "A taça roubada"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O último combate"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros, em ordem: o salão Heorot atacado por Grendel, a luta em que Beowulf arranca o braço do monstro, a morte da mãe de Grendel no fundo do lago, o dragão acordado pela taça roubada e a morte de Beowulf com o túmulo à beira-mar."
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Beowulf",
+        "linha": "Herói dos geatas, filho de Ecgtheow; vem ajudar um rei estrangeiro e depois reina no próprio povo.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Hrothgar",
+        "linha": "Rei dos dinamarqueses, o construtor do salão Heorot.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Grendel",
+        "linha": "Monstro do pântano, da raça de Caim; ataca o salão de noite.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "A mãe de Grendel",
+        "linha": "Mora nas águas frias; quer vingar o filho.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Hygelac",
+        "linha": "Rei dos geatas e senhor de Beowulf; o único do poema que aparece numa crônica.",
+        "afirma": "f5"
+       },
+       {
+        "nome": "Wiglaf",
+        "linha": "Jovem guerreiro, filho de Weohstan; o único que fica ao lado do rei velho.",
+        "afirma": "f4"
+       },
+       {
+        "nome": "O dragão",
+        "linha": "Guarda um tesouro antigo num túmulo de pedra; acorda quando lhe roubam uma taça.",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Os personagens de Beowulf, um por linha: Beowulf, Hrothgar, Grendel, A mãe de Grendel, Hygelac, Wiglaf e O dragão que guarda o tesouro."
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "História ou lenda?",
+     "texto": [
+      "Quase tudo no poema é lenda. Uma coisa se confere fora dele: o ataque de Hygelac, rei dos geatas, a uma terra dos francos perto da foz do Reno, onde ele morre. Gregório de Tours e outros cronistas latinos contam esse ataque, que foi entre 512 e 520. Os geatas seriam os gautar, do sul da Suécia. O poema chegou até nós num manuscrito só."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Quando foi composto?",
+     "texto": [
+      "O manuscrito é de perto do ano 1000, mas o poema pode ser bem mais velho. Tolkien achava que ele guarda uma lembrança viva demais do tempo antes do cristianismo para ser muito posterior ao ano 700, e outros estudiosos defendem o século 8. Outros acham que o poema foi feito perto da época do manuscrito."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g02ib-beowulf-tolkien"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Hrothgar, senhor dos scyldings, manda os homens erguerem um salão de hidromel maior que todos os já vistos e o chama de Heorot; lá distribui anéis e tesouros. Então começa a fazer o mal Grendel, um monstro que vive nos pântanos, da raça de Caim, que Deus baniu pelo assassinato de Abel. Ele ataca o salão de noite, e Heorot fica vazio; o rei sofre doze anos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Beowulf, partes I e II, na tradução inglesa de F. B. Gummere (1910)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Beowulf, filho de Ecgtheow e homem de Hygelac, vem do país dos geatas e promete enfrentar Grendel em combate singular; diz que não usará espada e vai lutar sem armas. Na luta dentro do salão, ele agarra o monstro com as mãos; as espadas dos companheiros não o cortam, porque um encanto o protege. Grendel recebe uma ferida mortal no ombro, os tendões estalam e o osso se parte; ele foge para morrer na toca do pântano, e o herói deixa sob o teto de Heorot a mão, o braço e o ombro de Grendel.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Beowulf, partes VI a XII, na tradução inglesa de F. B. Gummere (1910)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "A mãe de Grendel, condenada a viver nas águas frias desde que Caim matou o irmão, chora o filho e vem vingá-lo. No lago dela, entre as armas, Beowulf vê uma espada antiga dos gigantes, que outros homens não aguentariam erguer; com ela golpeia o pescoço da mãe de Grendel, que cai morta, e uma luz clara se acende lá dentro.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Beowulf, partes XIX a XXIII, na tradução inglesa de F. B. Gummere (1910)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Depois da morte de Hygelac e de Heardred, Beowulf reina sobre os geatas cinquenta invernos, até que um dragão começa a se enfurecer: guarda um tesouro num túmulo de pedra no alto, e um homem leva dali uma taça de ouro enquanto ele dorme. O dragão queima as casas da terra. Na luta, os companheiros fogem para o bosque, e só Wiglaf, filho de Weohstan, ajuda o rei; Wiglaf fere o dragão por baixo, e Beowulf o corta ao meio com uma faca, mas morre da ferida. Os geatas queimam o corpo numa pira e erguem no cabo um túmulo largo e alto, visto de longe pelos navegantes, e doze nobres cavalgam em volta dizendo que, de todos os reis da terra, ele foi o mais brando e o mais amado, o mais bondoso com os seus e o mais ávido de louvor.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Beowulf, partes XXIX a XLIII, na tradução inglesa de F. B. Gummere (1910)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Os geatas do poema são, com forte evidência, os gautar, que viviam no que hoje é o sul da Suécia, ao sul dos lagos Vänern e Vättern. Gregório de Tours e dois escritores anônimos contam um ataque pirata de um rei com o nome de Hygelac aos atuários, que viviam perto da foz do Reno, sob os francos, entre 512 e 520, em que ele foi morto pelo exército que o rei franco Teodorico mandou com o filho; o ataque é citado várias vezes em Beowulf. O poema existe num manuscrito único.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "O único manuscrito foi feito entre c. 975 e 1025; a data do poema é discutida, entre o século 8 e a época do manuscrito.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês (verbete Beowulf); os estudos que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "estudiosos do inglês antigo, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "J. R. R. Tolkien achava que o poema guarda uma memória viva demais do paganismo anglo-saxão para ter sido composto mais que poucas gerações depois da conversão da Inglaterra, completa por volta de 700; Tom Shippey, Leonard Neidorf e R. D. Fulk defendem o século 8.",
+     "de_quem": "Tolkien e os que o seguem, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Outros estudiosos acham que o poema é quase da mesma época do manuscrito, do século 11.",
+     "de_quem": "estudiosos de uma data tardia, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-beowulf-c1",
+   "tipo": "pergunta",
+   "frente": "Em Beowulf, por quantos anos Grendel atormentou o salão de Hrothgar?",
+   "verso": "Doze anos, até Beowulf chegar dos geatas."
+  },
+  {
+   "id": "v-beowulf-c2",
+   "tipo": "pergunta",
+   "frente": "Que acontecimento de Beowulf aparece também numa crônica latina?",
+   "verso": "O ataque de Hygelac, rei dos geatas, a uma terra dos francos perto da foz do Reno, em que ele morre. Gregório de Tours conta esse ataque, que foi entre 512 e 520."
+  },
+  {
+   "id": "v-beowulf-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g02ib-beowulf-sigemund"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Beowulf, em inglês, na tradução de F. B. Gummere, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/981",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O poema inteiro, numa tradução que imita o verso aliterado do inglês antigo."
+  },
+  {
+   "site": {
+    "titulo": "R. W. Chambers, Beowulf: An Introduction to the Study of the Poem, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/34117",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O que é história e o que é lenda no poema, com os textos de Gregório de Tours."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "como-viver-bem"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Beowulf, tradução de Francis B. Gummere (1910), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/981",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "R. W. Chambers, Beowulf: An Introduction to the Study of the Poem (Cambridge, 1921), no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/34117",
+   "autor": "R. W. Chambers",
+   "ano": 1921,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Beowulf",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Beowulf",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G2. Conferido em 24/12/2026: Gummere e Chambers reabertos no Gutenberg; a data do poema segue pela Wikipedia (media). A tradução de Gummere não traz números de verso; as citações vão pelas partes (fitts) numeradas do texto."
+}

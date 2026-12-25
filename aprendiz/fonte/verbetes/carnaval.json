@@ -1,0 +1,353 @@
+{
+ "v": 1,
+ "no": "carnaval",
+ "lote": "g13ie",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Entrudo",
+  "Carnival",
+  "Escolas de samba",
+  "Desfile das escolas de samba",
+  "Deixa Falar"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O Carnaval são os três dias antes da Quarta-feira de Cinzas. No Brasil ele foi primeiro o entrudo, uma guerra de água e farinha herdada de Portugal; no século 19 vieram cordões, ranchos e clubes, e no século 20 as escolas de samba do Rio de Janeiro."
+     ],
+     "afirma": [
+      "f1",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1812,
+      "ate": 1933,
+      "marcos": [
+       {
+        "ano": 1812,
+        "data": "começo de 1812",
+        "titulo": "Koster brinca o entrudo em Pernambuco",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1830,
+        "titulo": "Começam as proibições do entrudo",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1880,
+        "titulo": "Em Mipibu, até o vigário sai molhado",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1928,
+        "data": "12 de agosto",
+        "titulo": "Nasce a Deixa Falar, no Estácio",
+        "afirma": "f5"
+       },
+       {
+        "ano": 1932,
+        "titulo": "O primeiro desfile de escolas de samba",
+        "afirma": "f5"
+       },
+       {
+        "ano": 1933,
+        "data": "29 de março",
+        "titulo": "A Deixa Falar acaba",
+        "afirma": "f5"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "O entrudo: proibido ou igualitário?",
+        "afirma": [
+         "f3"
+        ]
+       },
+       {
+        "titulo": "Quem foi a primeira escola de samba?",
+        "afirma": [
+         "f6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha de 1812 a 1933: o entrudo que Koster brincou no interior de Pernambuco, no começo de 1812; as proibições a partir de 1830; o entrudo de 1880 em São José de Mipibu; a fundação da Deixa Falar em 12 de agosto de 1928; o primeiro desfile de escolas de samba, em 1932; e o fim da Deixa Falar, em 29 de março de 1933. Embaixo, os dois lados: o entrudo proibido ou igualitário, e quem foi a primeira escola."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o entrudo",
+     "texto": [
+      "Entrudo era o nome dos três dias antes da Quarta-feira de Cinzas, e a palavra vem de introito, entrada. Em Lisboa se jogavam água e pó nas pessoas, e laranjas e ovos em quem passava na rua. No Brasil, até o meio do século 19, foi igual de norte a sul: água, farinha, fuligem e goma ensopavam quem passasse. Criados, antes escravizados, carregavam bilhas e latas de água para os patrões em guerra.",
+      "O inglês Henry Koster brincou o entrudo no interior de Pernambuco em 1812. Mal acabou o jantar, a farinha, as bananas e o arroz da mesa voaram de uma cabeça para outra. De noite, um capitão acordou todos jogando a água de um jarro. Em 1815, na ilha de Itamaracá, a guerra de água começou depois da missa, e os padres entraram nela.",
+      "Depois o entrudo ficou mais doce, com laranjinhas de cheiro e borrachas com água perfumada. Em 1880, em São José de Mipibu, no Rio Grande do Norte, todo mundo se molhou no último dia, até o vigário e o juiz."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: cordões, ranchos e clubes",
+     "texto": [
+      "No século 19, segundo Câmara Cascudo, as cantigas e as danças do Carnaval se multiplicaram ano a ano com os cordões, os ranchos, os grupos, os clubes, os carros alegóricos e as canções e ritmos de cada época."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: as escolas de samba",
+     "texto": [
+      "Em 12 de agosto de 1928 nasceu a Deixa Falar, na Rua do Estácio, no Rio de Janeiro. Foi o sambista Ismael Silva quem a batizou de escola. Ela desfilou na Praça Onze nos carnavais de 1929, 1930 e 1931. Em 1932, o jornal Mundo Sportivo organizou o primeiro desfile de escolas de samba. Em 29 de março de 1933 a Deixa Falar se juntou ao bloco União das Cores, e daí saiu a União do Estácio de Sá."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Setenta horas para ver um povo",
+     "texto": [
+      "Para Câmara Cascudo, o Carnaval é um retrato anual do povo. Em setenta horas aparecem a música, a roupa, a comida, as palavras, o que se aprendeu e o que se esqueceu.",
+      "Ele também separa os carnavais. O dos grupos, dos ranchos e das escolas de samba do Rio de Janeiro, escreve, não é o do Recife, onde a multidão inteira se move junto no frevo, ao mesmo tempo cada um e todos."
+     ],
+     "afirma": [
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g13ie-carnaval-saturnais"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O entrudo: proibido ou igualitário?",
+     "texto": [
+      "As autoridades quiseram acabar com o entrudo. A partir de 1830 veio uma proibição atrás da outra, sem resultado, e ele foi reprimido a partir de 1854, quando deu lugar ao Carnaval moderno.",
+      "Câmara Cascudo o conta de outro jeito. Ele lembra que o viajante Henry Koster viu, no interior de Pernambuco, o mesmo entusiasmo nas senzalas e nas casas-grandes, e chama o entrudo de alegria igualitária, que nivelava senhores e servos. No livro de Koster, as senhoras e as pessoas que elas escravizavam entram juntas na brincadeira. Mas o mesmo verbete de Cascudo mostra quem carregava a água."
+     ],
+     "afirma": [
+      "f3",
+      "f2",
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Quem foi a primeira escola de samba?",
+     "texto": [
+      "Ismael Silva contou que deu o nome de escola por causa da Escola Normal que funcionava no Largo do Estácio, perto da sede, e a Deixa Falar é considerada a primeira escola de samba.",
+      "Pesquisadores de hoje contestam essa história: acharam a palavra escola usada antes de 1928. O título de primeira também tem senões. A Portela foi fundada antes, e a Deixa Falar nunca se inscreveu nos concursos de escolas de samba: em 1932 entrou no desfile dos ranchos."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Entrudo é o tempo de divertimento dos três dias que precedem a Quarta-feira de Cinzas, e a palavra vem de introito. Até meados do século 19, o carnaval foi no Brasil o entrudo, igual no norte, no centro e no sul: água, farinha do reino, fuligem e goma ensopando os transeuntes, e criados, outrora escravos, carregando bilhas, latas e cântaros para o suprimento dos patrões empenhados na guerra. Era a herança fiel do entrudo português: um livro inglês de 1826 resume o de Lisboa como jogar pó e água no rosto e na roupa uns dos outros e atirar laranjas, ovos e outras coisas em quem passava na rua. Depois o entrudo admitiu formas mais doces, com as laranjinhas de cheiro e borrachas com água perfumada. Em 1880, em São José de Mipibu, no Rio Grande do Norte, no último dia do entrudo, toda gente se molhou, inclusive o vigário e o juiz de direito.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Henry Koster conta que, em 1812, numa viagem pelo interior de Pernambuco que começou no fim de janeiro, o grupo brincou o entrudo uma semana antes da data: mal acabou o jantar, a farinha, as bananas e o arroz da mesa voaram de uma cabeça para outra, e de noite um capitão acordou todos jogando a água de um jarro grande. Numa casa seguinte, até as panelas pretas da cozinha entraram no jogo, e as senhoras e as pessoas que elas escravizavam participaram de boa vontade. Em nota, ele diz que os dias próprios do entrudo são a segunda e a terça antes da Quarta-feira de Cinzas, com água e pó de cabelo, mas que muitas vezes se joga qualquer coisa, limpa ou suja. Em 1815, em Pilar, na ilha de Itamaracá, o entrudo começou depois da missa: as senhoras entraram com vontade, e os padres foram tão animados quanto os outros.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "disputa",
+   "texto": "O entrudo foi contado de jeitos diferentes por quem queria acabar com ele e por quem o estudou depois.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "O lado das autoridades vem da Wikipedia em português; as fontes dela e os textos das proibições não foram abertos nesta pesquisa.",
+   "de_quem": "as autoridades do século 19, segundo a Wikipedia em português, e Câmara Cascudo, a partir de Henry Koster",
+   "lados": [
+    {
+     "texto": "A partir de 1830, uma série de proibições tentou, sempre sem sucesso, acabar com o entrudo; no Império ele foi reprimido desde 1854, quando deu lugar ao Carnaval moderno.",
+     "de_quem": "as autoridades do Império, segundo a Wikipedia em português (verbetes Carnaval do Brasil e Entrudo)",
+     "fonte": "s2"
+    },
+    {
+     "texto": "O entrudo era a alegria igualitária que, nas senzalas e nas casas-grandes de Pernambuco, nivelava amos e servos, uma explosão de vida furiosa e brutal na sua espontaneidade.",
+     "de_quem": "Luís da Câmara Cascudo, a partir de Henry Koster, no verbete Carnaval do Dicionário do folclore brasileiro",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "leitura",
+   "texto": "Cascudo crê que as cantigas e danças do carnaval se afirmaram, multiplicando-se ano a ano, no século 19, com os cordões, ranchos, grupos, clubes, carros alegóricos, canções e ritmos de cada época. Para ele, o carnaval é um índice anual da psicologia coletiva: música, roupa, comida, vocabulário, adiantamento ou atraso educacional aparecem nas setenta horas carnavalescas. E o carnaval dos grupos, dos ranchos e das escolas de samba do Rio de Janeiro não é o carnaval do Recife, da participação coletiva popular na onda humana que se move no frevo, a um tempo pessoal e geral.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Luís da Câmara Cascudo, Dicionário do folclore brasileiro, verbete Carnaval",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "A Deixa Falar foi fundada em 12 de agosto de 1928, na Rua do Estácio, número 27, no Rio de Janeiro, e foi o sambista Ismael Silva quem a batizou. Desfilou na Praça Onze nos carnavais de 1929, 1930 e 1931. Em 1932, o jornal Mundo Sportivo organizou o primeiro desfile de escolas de samba. Em 29 de março de 1933 a Deixa Falar se fundiu ao bloco União das Cores, formando o União do Estácio de Sá.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português, verbete Deixa Falar, que se apoia no livro Escolas de samba do Rio de Janeiro, de Sérgio Cabral, não aberto nesta pesquisa; as frases sobre o desfile de 1932 e o fim em 1933 não têm nota. O verbete Carnaval do Brasil, da mesma Wikipedia, dá 1929 para a criação da primeira escola.",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "Não há acordo sobre a origem do nome escola de samba, nem sobre o lugar da Deixa Falar como a primeira.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Os dois lados vêm da Wikipedia em português. A frase sobre os pesquisadores que acharam o termo antes de 1928 tem ali o aviso de que falta fonte, e nem o depoimento de Ismael Silva nem os estudos que o contestam foram abertos nesta pesquisa.",
+   "de_quem": "Ismael Silva, de um lado; pesquisadores de hoje, do outro; segundo a Wikipedia em português",
+   "lados": [
+    {
+     "texto": "Segundo Ismael Silva, o nome escola veio da Escola Normal que funcionava no Largo do Estácio, perto da sede. A Deixa Falar é considerada a primeira escola de samba e a criadora do termo.",
+     "de_quem": "Ismael Silva e os autores citados pela Wikipedia em português (verbete Deixa Falar: André Diniz e Sérgio Cabral)",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Pesquisadores de hoje contestam a versão de Ismael: acharam a expressão escola de samba usada antes de 1928. E o título de primeira tem senões: a Portela foi fundada antes, e a Deixa Falar nunca se inscreveu nos concursos de escolas de samba; em 1932 entrou no desfile dos ranchos.",
+     "de_quem": "pesquisadores contemporâneos sem nome e o livro de Sérgio Cabral, segundo a Wikipedia em português (verbete Deixa Falar)",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-carnaval-c1",
+   "tipo": "pergunta",
+   "frente": "O que se jogava no entrudo, o carnaval do Brasil antes do meio do século 19?",
+   "verso": "Água, farinha, fuligem e goma; depois, laranjinhas de cheiro e borrachas com água perfumada."
+  },
+  {
+   "id": "v-carnaval-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo Ismael Silva, de onde veio o nome escola de samba?",
+   "verso": "Da Escola Normal que funcionava no Largo do Estácio, perto da sede da Deixa Falar. Pesquisadores de hoje acharam a palavra usada antes de 1928."
+  },
+  {
+   "id": "v-carnaval-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g13ie-carnaval-saturnais"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Câmara Cascudo, Dicionário do folclore brasileiro, no Internet Archive (verbetes Carnaval, Entrudo e Frevo)",
+    "url": "https://archive.org/details/cascudo-1988-dicionario-do-folclore-brasileiro-ocr",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O entrudo contado com os versos de Filinto Elísio e o carnaval do Recife."
+  },
+  {
+   "site": {
+    "titulo": "Henry Koster, Travels in Brazil (1816), no Internet Archive",
+    "url": "https://archive.org/details/travelsinbrazil00kost",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O entrudo de 1812 e de 1815 contado por quem estava lá, em inglês."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "o-que-e-belo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém de escola de samba nem por uma historiadora do Carnaval."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Luís da Câmara Cascudo, Dicionário do folclore brasileiro, 6ª edição (Itatiaia e Edusp, 1988; 1ª edição de 1954), verbetes Carnaval e Entrudo, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/cascudo-1988-dicionario-do-folclore-brasileiro-ocr",
+   "autor": "Luís da Câmara Cascudo",
+   "ano": 1988,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em português, verbetes Carnaval do Brasil e Entrudo",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Carnaval_do_Brasil",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em português, verbete Deixa Falar",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Deixa_Falar",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Henry Koster, Travels in Brazil (Londres, Longman, 1816), páginas 203 a 205 e 331 e 332, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/travelsinbrazil00kost",
+   "autor": "Henry Koster",
+   "ano": 1816,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G13, no molde episódio: do entrudo às escolas de samba. Conferido em 24/12/2026: o entrudo ganhou o relato do próprio Koster (1816), e a disputa da Deixa Falar foi corrigida pelo que a Wikipedia diz de fato. Os estudos acadêmicos sobre as proibições do entrudo e sobre as escolas de samba (UFU, UFF, USP, UERJ) não abriram daqui; as datas das escolas ficam media, pela Wikipedia. Sem imagem: a prancha de Debret, Cena de Carnaval (1823), faria falta, mas a API do Commons respondeu 429 de novo."
+}

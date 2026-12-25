@@ -1,0 +1,326 @@
+{
+ "v": 1,
+ "no": "milho",
+ "lote": "g14ic",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Maize",
+  "Corn",
+  "Zea mays",
+  "Theobroma cacao",
+  "Chicomecoatl",
+  "Zaramama",
+  "Saramama",
+  "Axomama",
+  "Gente de milho"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O milho, a batata e o cacau nasceram nas Américas, cada um num lugar. O milho foi domesticado no México há uns 9 mil anos. A batata, nos Andes do Peru. O cacau, no alto Amazonas: o uso mais antigo achado, de uns 5.300 anos, é no sudeste do Equador.",
+      "Em volta dessas plantas, os povos contaram histórias e fizeram ritos. Para os quichés, a carne das primeiras pessoas foi feita de milho. Para os mexicas, havia uma deusa dos mantimentos. Nos Andes, guardavam-se as mães do milho e da batata. A pergunta é: por que a comida de todo dia vira gente, mãe ou deusa? E isso passou de um povo para outro junto com as plantas?"
+     ],
+     "afirma": [
+      "f4",
+      "f6",
+      "f5",
+      "f1",
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-popol-vuh-vaso-milho"
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os quichés: gente feita de milho",
+     "texto": [
+      "O Popol Vuh, o livro dos quichés da Guatemala, conta que os criadores, Tepeu e Cucumatz, procuraram do que fazer a carne do homem. Quatro animais, que a tradução de Ximénez chama de gato-do-mato, lobo, chocoy e corvo, mostraram o caminho para Paxil e Cayalá, de onde vinham as espigas amarelas e brancas. Lá havia também muito pataxte e cacau, zapotes, anonas e mel.",
+      "Xmucané moeu o milho amarelo e o branco e fez nove bebidas. Disso se fez a gordura e a força do homem. A carne dos quatro primeiros pais foi só espiga amarela e branca, e os braços e as pernas deles foram só comida."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Os mexicas: a deusa dos mantimentos",
+     "texto": [
+      "Os anciãos nahuas contaram ao frade Sahagún que Chicomecoatl era a deusa dos mantimentos, de tudo o que se come e se bebe. Vestia saia e blusa vermelhas e levava uma coroa. Talvez tenha sido a primeira mulher a fazer pão.",
+      "Na festa de Huey Tozoztli, as moças levavam nas costas espigas de milho do ano anterior, em procissão, até o templo dela. Depois as levavam de volta para casa como coisa bendita e dali tiravam a semente do ano seguinte. Sahagún a chama de outra Ceres, a deusa romana do trigo."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Os Andes: as mães do milho e da batata",
+     "texto": [
+      "Nos Andes do Peru, o jesuíta Pablo José de Arriaga, que fazia campanha contra a religião andina, anotou em 1621 as zaramamas. Uma era uma boneca de canas de milho vestida de mulher, com manta e alfinetes de prata. Diziam que, como mãe, ela tinha o poder de gerar e parir muito milho. Outras eram pedras talhadas como espigas, ou pés de milho que tinham dado espigas grandes, ou duas espigas nascidas juntas.",
+      "Penduravam esses pés de milho em ramos de salgueiro e dançavam com eles a dança ayrihua; depois os queimavam como oferta ao raio, Libiac, para ter boa colheita. Do mesmo jeito guardavam as axomamas, as batatas que nasciam grudadas, para ter boa colheita de batata, e as cocamamas, as mães da coca. Também punham espigas pintadas e espigas de grãos em espiral nos montes de milho. No dia em que tudo era mostrado ao padre visitador, juntavam-se tantas que as mulas tinham bem o que comer."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "A comida de todo dia vira gente, mãe ou deusa?",
+      "linhas": [
+       {
+        "povo": "Quichés (maias da Guatemala)",
+        "no": "popol-vuh",
+        "afirma": "f1",
+        "parecido": "O milho está no começo da vida humana.",
+        "diferente": "O milho não é um deus: é a carne de que as pessoas são feitas.",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Mexicas (nahuas do México)",
+        "afirma": "f2",
+        "parecido": "A semente do ano vem das espigas abençoadas.",
+        "diferente": "Há uma deusa com templo e festa no calendário.",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Povos dos Andes do Peru",
+        "no": "religiao-andina",
+        "afirma": "f3",
+        "parecido": "O milho e a batata têm mães.",
+        "diferente": "As mães são objetos guardados em casa: bonecas, pedras, espigas.",
+        "contato": "nao-se-sabe"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com três povos. Os quichés do Popol Vuh: a carne das primeiras pessoas foi feita de milho amarelo e branco. Os mexicas: Chicomecoatl é a deusa dos mantimentos, e a semente do ano vem das espigas levadas ao templo dela. Os Andes do Peru: as zaramamas e as axomamas são as mães do milho e da batata, guardadas para ter boa colheita. Nos três, não se sabe se o costume viajou junto com a planta."
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "As plantas viajaram, e isso está provado. O milho saiu do México, atravessou a América Central há uns 7.500 anos e chegou à América do Sul há uns 6.500. Na Amazônia do sudoeste ele foi melhorado de novo. O cacau mais antigo achado é de uns 5.300 anos, no alto Amazonas, no sudeste do Equador; antes se pensava que ele tinha sido domesticado primeiro na Mesoamérica.",
+      "A batata é outra história. Ela vem de um só lugar, no norte do grupo de espécies silvestres que vai do Peru à Argentina, e esse lugar fica no Peru.",
+      "Par a par, o que se sabe é isto. Quichés e mexicas: os dois são da Mesoamérica, perto de onde o milho foi domesticado, no México; se a carne de milho do Popol Vuh e a deusa Chicomecoatl são parentes, as fontes lidas aqui não dizem. Mesoamérica e Andes: o milho passou de uma para os outros, mas não há prova de que a ideia de uma mãe ou de uma deusa da comida tenha passado com ele."
+     ],
+     "afirma": [
+      "f4",
+      "f5",
+      "f6"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g14ic-milho-pueblos"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Chamar tudo isso de comida que é deus junta coisas diferentes. No Popol Vuh, o milho é a carne das pessoas, não um deus. Chicomecoatl é uma deusa, com templo e festa. As zaramamas e as axomamas são mães guardadas em casa, e quem as descreve é um padre que fazia campanha contra elas e as juntava para destruir.",
+      "E a palavra deus muitas vezes é de quem anotou. Sahagún via em Chicomecoatl outra Ceres. Arriaga via nas mães do milho superstição. Antes de dizer que os povos pensavam o mesmo, é preciso ler o que cada um disse, com as palavras dele."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g14ic-milho-demeter"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Os criadores, Tepeu e Cucumatz, buscaram o que seria a carne do homem. De Paxil e Cayalá vieram as espigas amarelas e brancas; quatro animais, o gato-do-mato, o lobo, o chocoy e o corvo, mostraram o caminho e trouxeram a comida. Era uma terra cheia de espigas amarelas e brancas, muito pataxte e cacau, zapotes, anonas, jocotes, nances, matasanos e mel. Xmucané moeu as espigas amarelas e brancas e fez nove bebidas, e delas se criou a gordura e a grossura do homem. A carne dos primeiros pais, que foram quatro, foi só espiga amarela e branca, e os braços e as pernas deles foram só comida.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Popol Vuh, na tradução espanhola de Francisco Ximénez (começo do século 18), edição de Karl Scherzer (Viena, 1857), páginas 79 e 80",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Chicomecoatl era a deusa dos mantimentos, tanto do que se come como do que se bebe; pintavam-na com uma coroa, um vaso na mão direita e um escudo com uma flor na esquerda, com saia, blusa e sandálias vermelhas, e diziam que ela devia ter sido a primeira mulher a fazer pão e outros alimentos. Sahagún intitula o capítulo dela como o de outra deusa Ceres. Na festa de Huey Tozoztli, todas as moças levavam nas costas espigas de milho do ano anterior, em procissão, para apresentá-las a ela no seu templo, e depois as levavam de volta para casa como coisa bendita e delas tiravam a semente do ano seguinte.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o que os anciãos nahuas contaram a Bernardino de Sahagún, Historia general de las cosas de Nueva España, livro 1, capítulo 7, e livro 2, festa de Huey Tozoztli, edição de Bustamante (México, 1829), tomo 1",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "As zaramamas eram de três jeitos: uma boneca feita de canas de milho, vestida como mulher, com anaco, lliclla e alfinetes de prata, que, entendiam eles, tinha como mãe o poder de gerar e parir muito milho; pedras talhadas como espigas; e pés de milho que deram muitas espigas grandes, ou duas espigas nascidas juntas, que reverenciavam como mães do milho. Penduravam esses pés de milho em ramos de salgueiro, dançavam com eles a dança ayrihua e depois os queimavam como oferta ao raio, Libiac, para ter boa colheita. Com a mesma superstição, escreve Arriaga, tinham cocamamas para a coca e guardavam as axomamas, as batatas que nascem grudadas, para ter boa colheita de batata. Punham espigas muito pintadas e espigas de grãos em espiral nos montes de milho e nos depósitos, e no dia das exibições aos visitadores juntavam-se tantas que as mulas tinham bem o que comer.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o que o jesuíta Pablo José de Arriaga, que fazia as visitas para extirpar a religião andina, anotou em Extirpación de la idolatría del Pirú (Lima, 1621), capítulo das conopas e zaramamas",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "O milho domesticado nasceu do teosinte silvestre, sob influência humana, no México, a partir de cerca de 9 mil anos atrás; atravessou a América Central por volta de 7.500 anos atrás e chegou à América do Sul por volta de 6.500 anos atrás. O milho da América do Sul descende de uma população levada do centro de domesticação, no México, antes de os traços do milho domesticado se fixarem, e a Amazônia do sudoeste foi um segundo centro de melhoramento. Várias ondas de dispersão feitas por gente explicam a variedade do milho sul-americano de hoje.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Três linhas independentes de prova arqueológica, grãos de amido de cacau, restos de teobromina e DNA antigo, mostram uso de cacau há cerca de 5.300 anos no sítio de Santa Ana-La Florida, no sudeste do Equador. É a prova mais antiga de uso do cacau nas Américas e mostra o alto Amazonas como o centro mais antigo de domesticação do cacau achado até agora; a ideia tradicional era que ele tinha sido domesticado primeiro na Mesoamérica.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "A batata cultivada vem das variedades crioulas dos Andes e do Chile desenvolvidas por agricultores antes de Colombo. Os parentes silvestres dela formam um grupo de cerca de 20 espécies muito parecidas, do centro do Peru ao norte da Argentina. Os dados genéticos apoiam uma origem única das batatas cultivadas, a partir da parte norte desse grupo, no Peru, e não várias origens independentes.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-milho-c1",
+   "tipo": "pergunta",
+   "frente": "No Popol Vuh, de que foi feita a carne dos quatro primeiros pais?",
+   "verso": "De espigas de milho amarelo e branco, trazidas de Paxil e Cayalá e moídas por Xmucané."
+  },
+  {
+   "id": "v-milho-c2",
+   "tipo": "pergunta",
+   "frente": "O que eram as zaramamas e as axomamas que Arriaga anotou nos Andes em 1621?",
+   "verso": "As mães do milho e da batata: bonecas de canas de milho, pedras em forma de espiga, espigas e batatas nascidas juntas, guardadas para ter boa colheita."
+  },
+  {
+   "id": "v-milho-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g14ic-milho-pueblos"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Pablo José de Arriaga, Extirpación de la idolatría del Pirú (1621), em espanhol, no Internet Archive",
+    "url": "https://archive.org/details/extirpaciondelai00arri",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro do padre que descreveu as mães do milho e da batata para destruí-las: um bom exemplo de quem anotou e com que olho."
+  }
+ ],
+ "perguntas": [
+  "de-onde-veio-o-mundo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém maia, nahua, quéchua ou aimará."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Francisco Ximénez, Las historias del origen de los indios de esta provincia de Guatemala (o Popol Vuh), edição de Karl Scherzer (Viena, 1857), páginas 79 e 80, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/lashistoriasdelo00xim",
+   "autor": "Francisco Ximénez",
+   "ano": 1857,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Bernardino de Sahagún, Historia general de las cosas de Nueva España, tomo 1, livro 1, capítulo 7, e livro 2, edição de Carlos María de Bustamante (México, 1829), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/historiagenerald01saha",
+   "autor": "Bernardino de Sahagún",
+   "ano": 1829,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Pablo José de Arriaga, Extirpación de la idolatría del Pirú (Lima, 1621), exemplar da John Carter Brown Library, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/extirpaciondelai00arri",
+   "autor": "Pablo José de Arriaga",
+   "ano": 1621,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Logan Kistler e outros, Multiproxy evidence highlights a complex evolutionary legacy of maize in South America, Science 362 (2018), resumo na base Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1126/science.aav0207&format=json&resultType=core",
+   "autor": "Logan Kistler e outros",
+   "ano": 2018,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Sonia Zarrillo e outros, The use and domestication of Theobroma cacao during the mid-Holocene in the upper Amazon, Nature Ecology and Evolution 2 (2018), resumo na base Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41559-018-0697-x&format=json&resultType=core",
+   "autor": "Sonia Zarrillo e outros",
+   "ano": 2018,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s6",
+   "titulo": "David M. Spooner e outros, A single domestication for potato based on multilocus amplified fragment length polymorphism genotyping, PNAS 102 (2005), resumo na base Europe PMC",
+   "tipo": "secundaria",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1073/pnas.0507400102&format=json&resultType=core",
+   "autor": "David M. Spooner e outros",
+   "ano": 2005,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Faixa I do G14, molde convergência (tipo tema), porque o ponto cruza três povos e três plantas. Conferência de 24/12/2026: o Popol Vuh de Ximénez e Scherzer, Sahagún (1829) e Arriaga (1621) relidos no Internet Archive, palavra por palavra nos trechos usados, e os resumos de Kistler, Zarrillo e Spooner na API aberta da Europe PMC. Corrigido: os quatro animais do Popol Vuh agora com os nomes da tradução de Ximénez (lobo e chocoy, não coiote e periquito), as espigas que davam de comer às mulas (eram as pintadas e as de grãos em espiral, no dia das exibições), e o lugar do cacau mais antigo (o sítio fica no Equador; o alto Amazonas é a região). A seção do contato agora fala par a par. A imagem é a do vaso dos deuses do milho, fichada pelo lote g14ea."
+}

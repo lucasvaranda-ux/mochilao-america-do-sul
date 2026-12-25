@@ -1,0 +1,247 @@
+{
+ "v": 1,
+ "no": "guarani-paraguai",
+ "lote": "g12ie",
+ "molde": "povo",
+ "tamanho": "curto",
+ "nomes": [
+  "Avañe'ẽ",
+  "Paraguayan Guarani",
+  "guaraní paraguayo",
+  "jopara",
+  "idioma guaraní"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "No Paraguai, uma língua indígena não ficou só com os indígenas: em 1982, quase nove em cada dez paraguaios falavam guarani, e desde 1992 ele é língua oficial, junto com o castelhano."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-e-quando",
+   "titulo": "Onde e quando",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Os missionários puseram a língua no papel. O jesuíta Antonio Ruiz de Montoya publicou em Madrid, em 1639, o Tesoro de la lengua guaraní, um dicionário. Nas reduções, saiu em 1727 o único livro de sermões em guarani que chegou a ser impresso, de Nicolás Yapuguay, o cacique músico do povoado de Santa María."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Da guerra à escola",
+     "texto": [
+      "Na guerra do Chaco, nos anos 1930, as conversas e as senhas secretas do exército paraguaio tinham de ser só em guarani. Em 1939, um jornal de Assunção ainda chamava a língua de grande inimiga do progresso. A Constituição de 1967 dizia que o guarani e o espanhol eram as línguas nacionais, mas que o espanhol seria o de uso oficial. Desde 1979 as notas de dinheiro trazem palavras em guarani, e em 1990 as duas línguas entraram, por obrigação, no currículo da escola."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-vive",
+   "titulo": "Como vive e crê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "texto": [
+      "No censo de 1982, entre os paraguaios de 5 anos ou mais, 40% falavam só guarani, 49% falavam guarani e castelhano e 6% só castelhano. Na cidade, a maioria era bilíngue; no campo, 60% falavam só guarani.",
+      "Muita gente fala o jopara, o guarani misturado com palavras do castelhano. Marcos Morínigo achava que era castelhano falado em guarani. Bartomeu Melià discorda: para ele, o jopara ainda é guarani, porque a gramática continua guarani."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g12ie-guarani-tupi",
+      "c-v4-g12ie-guarani-jesuitas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje, na voz deles",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "A Constituição de 1992 diz: o Paraguai é um país pluricultural e bilíngue; são idiomas oficiais o castelhano e o guarani; as línguas indígenas, como as de outras minorias, fazem parte do patrimônio cultural da nação.",
+      "Na rua, o guarani de todo dia é muitas vezes o jopara, cheio de palavras do castelhano. E quem fala o jopara costuma julgar a si mesmo com uma frase: já não falamos bem o guarani."
+     ],
+     "afirma": [
+      "f1",
+      "f3"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Melià transcreve a Constituição do Paraguai sancionada e promulgada em 20 de junho de 1992, artigo 140, Dos idiomas: o Paraguai é um país pluricultural e bilíngue; são idiomas oficiais o castelhano e o guarani; a lei estabelecerá as modalidades de uso de um e outro; as línguas indígenas, assim como as de outras minorias, fazem parte do patrimônio cultural da nação.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Pelo censo paraguaio de 1982, citado por Melià, da população de 5 anos e mais (2.565.850 pessoas), 40,13% falavam só guarani, 48,63% castelhano e guarani, 6,49% só castelhano e 4,75% outras línguas. Na zona urbana, os monolíngues em guarani eram 14,50% e os bilíngues 70,82%; na rural, 60,25% falavam só guarani e só 31,21% eram bilíngues.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "disputa",
+   "texto": "O jopara, o guarani cheio de palavras do castelhano, é julgado de jeitos diferentes.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcos Morínigo (1959 e 1990) e Bartomeu Melià (1992), e a fala dos próprios falantes que Melià registra",
+   "lados": [
+    {
+     "texto": "Para Morínigo, citado por Melià, a oração já não é guarani: é espanhol falado em guarani, porque a estrutura da língua foi trocada por uma nova, calcada no espanhol.",
+     "de_quem": "Marcos Morínigo (1959 e 1990), citado por Melià",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Para Melià, o jopara não é espanhol com palavras guaranis, mas guarani com muitos empréstimos do castelhano; a gramática continua ancorada no guarani.",
+     "de_quem": "Bartomeu Melià (1992)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Na consciência dos próprios falantes, o jopara é julgado e de certo modo condenado, na frase: já não falamos bem o guarani.",
+     "de_quem": "os falantes paraguaios, segundo Melià",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Melià escreve que na guerra do Chaco, de 1932 a 1935, o governo, por segurança, proibiu o espanhol no campo de batalha, e a ordem geral número 51 do Comando em Chefe do Exército do Chaco mandava que as conversas e as senhas secretas fossem só em guarani; que o jornal El País, em 3 de março de 1939, escreveu que o Paraguai tinha no guarani um grande inimigo do seu progresso; que a Constituição de 1967 dizia, no artigo 5, que as línguas nacionais eram o guarani e o espanhol e que o espanhol seria de uso oficial; que desde 1979 as notas de dinheiro levam inscrições em guarani; e que em 1990 se tornou obrigatória a inclusão das duas línguas nacionais no currículo escolar.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O Tesoro de la lengua guaraní, do padre Antonio Ruiz, da Companhia de Jesus, saiu em Madrid, impresso por Juan Sánchez, em 1639, com privilégio de 25 de março de 1639. Melià escreve que, de todos os sermonários em guarani, o único publicado foi o de Nicolás Yapuguay, o cacique músico de Santa María; o livro, Sermones y exemplos en lengua guaraní, foi impresso no povoado de São Francisco Xavier, nas reduções, em 1727.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-guarani-paraguai-c1",
+   "tipo": "pergunta",
+   "frente": "O que diz o artigo 140 da Constituição paraguaia de 1992?",
+   "verso": "Que o Paraguai é um país pluricultural e bilíngue e que são idiomas oficiais o castelhano e o guarani."
+  },
+  {
+   "id": "v-guarani-paraguai-c2",
+   "tipo": "pergunta",
+   "frente": "Quem foi Nicolás Yapuguay?",
+   "verso": "O cacique músico de Santa María, nas reduções, autor do único livro de sermões em guarani impresso, em 1727."
+  },
+  {
+   "id": "v-guarani-paraguai-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ie-chaco-guarani"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Bartomeu Melià, La lengua guaraní del Paraguay (1992), no Internet Archive",
+    "url": "https://archive.org/details/melia-b.-lengua-guarani-del-paraguay-mapfre-1492-1992",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "A história inteira da língua, do tempo antes da conquista ao jopara, por quem mais a estudou."
+  },
+  {
+   "site": {
+    "titulo": "Nicolás Yapuguay, Sermones y exemplos en lengua guaraní (1727), no Internet Archive",
+    "url": "https://archive.org/details/sermonesyexemplo00yapu",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O livro de um autor guarani impresso nas reduções, para ver a língua escrita no século 18."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um falante de guarani do Paraguai."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Bartomeu Melià, La lengua guaraní del Paraguay: historia, sociedad y literatura (Madrid, MAPFRE, 1992), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/melia-b.-lengua-guarani-del-paraguay-mapfre-1492-1992",
+   "autor": "Bartomeu Melià",
+   "ano": 1992,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Antonio Ruiz de Montoya, Tesoro de la lengua guarani (Madrid, Juan Sánchez, 1639), página de rosto e privilégio, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/tesorodelalengua00ruiz",
+   "autor": "Antonio Ruiz de Montoya",
+   "ano": 1639,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Nicolás Yapuguay, Sermones y exemplos en lengua guarani (San Francisco Xavier, 1727), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/sermonesyexemplo00yapu",
+   "autor": "Nicolás Yapuguay",
+   "ano": 1727,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G12, lote g12ie. Molde povo para um nó do tipo língua. Os números de falantes são do censo de 1982, como Melià os dá; os censos de 2002, 2012 e 2022, a lei de línguas de 2010 e as páginas da Secretaria de Políticas Linguísticas não foram abertos (os sites do governo e da imprensa paraguaia, como abc.com.py e lanacion.com.py, ficaram fora da rede da sessão). Uma busca de 24/12/2026 indica que o censo de 2022 e as pesquisas de domicílio do INE dão números bem menores de quem fala só guarani; vale pôr esses números quando a fonte abrir. Na conferência, a história da língua no século 20 passou para Onde e quando, e Hoje ficou com a Constituição e o jopara. A ficha da Biblioteca John Carter Brown, no Internet Archive, diz que o livro de Yapuguay às vezes é atribuído ao padre Paulo Restivo, que pode ter sido o editor. A conexão com a Guerra do Paraguai já existe (c-v4-g17ea-paraguai-guarani)."
+}

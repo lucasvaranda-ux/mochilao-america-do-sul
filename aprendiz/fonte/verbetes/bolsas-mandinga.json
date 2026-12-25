@@ -1,0 +1,305 @@
+{
+ "v": 1,
+ "no": "bolsas-mandinga",
+ "lote": "g18ic",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "bolsa de mandinga",
+  "mandinga",
+  "mandingas",
+  "mandingueiro",
+  "nómina"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Uma bolsinha contra a faca e a bala",
+     "texto": [
+      "No começo do século 18, em Lisboa, escravizados e forros vindos da África ou do Brasil andavam com uma bolsinha junto ao corpo. Chamavam de bolsa de mandinga. Tinha fama de proteger das feridas de faca e de arma de fogo, numa cidade de brigas noturnas.",
+      "O nome vinha dos mandingas, povos da Alta Guiné. Mas, quando a Inquisição abria as bolsas, achava dentro orações a santos católicos. A pergunta é esta: a bolsa de mandinga era africana, portuguesa ou as duas coisas?"
+     ],
+     "afirma": [
+      "f3",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Uma bolsinha escrita pode proteger o corpo?",
+      "linhas": [
+       {
+        "povo": "Guerreiros da Guiné, descritos por um português em 1684",
+        "afirma": "f1",
+        "parecido": "Bolsinhas de couro com papéis escritos, levadas no corpo contra as armas.",
+        "diferente": "Os papéis tinham caracteres, e ninguém fala de santos.",
+        "contato": "nao-se-sabe"
+       },
+       {
+        "povo": "Um mandingueiro da Costa da Mina, preso em Lisboa no começo dos anos 1730",
+        "afirma": "f2",
+        "parecido": "A bolsa guarda orações e protege quem a traz.",
+        "diferente": "Para ele, a mandinga é coisa de Deus, e quem a usa entra na igreja.",
+        "contato": "provado",
+        "conexao": "c-v4-g18ic-bolsas-trafico"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com duas linhas. Primeira, os guerreiros da Guiné descritos por Francisco de Lemos Coelho em 1684: cobriam o corpo com camisões cheios de bolsinhas de couro, as nóminas, com papéis escritos, e diziam que isso os defendia das armas; contato com as bolsas de Lisboa não se sabe. Segunda, José Francisco Pedroso, da Costa da Mina, preso em Lisboa: a mandinga era coisa de Deus, porque a chamavam de oração; contato provado, porque as bolsas chegaram a Lisboa com escravizados vindos da África e do Brasil."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Na Guiné, camisões cheios de bolsinhas",
+     "texto": [
+      "Em 1684, o português Francisco de Lemos Coelho descreveu os guerreiros da Guiné. Cobriam o corpo até os pés com camisões feitos pelos feiticeiros, cheios de bolsinhas de couro que chamavam de nóminas. Dentro iam papéis com caracteres, e diziam que isso os defendia das armas dos inimigos."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Em Lisboa, a mandinga que é oração",
+     "texto": [
+      "No começo dos anos 1730, José Francisco Pedroso, natural da Costa da Mina, foi preso pela Inquisição de Lisboa. Na defesa, disse que a mandinga era coisa de Deus, porque a chamavam de oração e muita gente a trazia.",
+      "Ele separava dois tipos. A mandinga que usava servia para guardar a vida, e quem a trazia podia entrar na igreja e cumprir os deveres de cristão. A mandinga do campo, feita com o demônio, ele dizia nunca ter querido usar."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O que havia dentro de uma bolsa",
+     "texto": [
+      "O historiador Didier Lahon estudou o processo de José Francisco Pereira, nascido na Costa da Mina e escravizado no Brasil antes de chegar a Lisboa, e do companheiro dele, Pedroso. A bolsa apreendida era um pano branco com uma pedra de corisco, um olho-de-gato, enxofre, um pó, uma bala de chumbo, uma moedinha de prata e um osso de defunto.",
+      "As orações ficavam alguns dias debaixo da pedra de ara, a pedra do altar, para ganhar força com a missa. Os papéis chamavam São Marcos e São Cipriano e traziam a cruz, os sinais da Paixão de Cristo, o sinal de Salomão e as armas da coroa portuguesa. Na noite de São João, a bolsa ia para debaixo de um fogo."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Como as bolsas chegaram a Lisboa",
+     "texto": [
+      "O contato é provado. Desde o fim do século 17, e sobretudo nas primeiras décadas do 18, as bolsas se espalharam em Lisboa por escravizados e forros vindos direto da África ou passados pelo Brasil. O primeiro processo conhecido é de 1690, contra Patrício de Andrade, forro de Cabo Verde e guarda-costas. Vieram outros 23."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ic-bolsas-trafico",
+      "c-v4-g18ic-bolsas-magia"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Africana, portuguesa ou as duas?",
+     "texto": [
+      "Quem estuda a bolsa discute de onde ela vem. A terra dos mandingas, na Alta Guiné, era havia muito tempo influenciada pelo islã, e na Senegâmbia os mestres muçulmanos ensinavam a escrita árabe usada nas nóminas. Mas nenhuma descrição das bolsas apreendidas pela Inquisição fala de texto em árabe: os papéis eram cristãos, como as cartas de tocar que os portugueses já usavam.",
+      "Lahon conclui que, pelo que se achou dentro delas, nada permite dizer que era uma magia de origem especificamente africana. Mas ele mesmo vê uma leitura dupla. A pedra de raio, que na África simboliza Xangô, ia na bolsa. E a pedra de ara do altar lembra o nome iorubá da pedra de raio de Xangô, Edoun Ara. O mesmo objeto podia falar a dois mundos."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O que a Inquisição via",
+     "texto": [
+      "Para os inquisidores, qualquer mandinga só podia ser obra do diabo. A Pedroso perguntaram como ele podia achar boa uma coisa que só os pretos usavam. Ele levou quase um ano para confessar e foi condenado a cinco anos nas galés, depois de sair num auto de fé e de ser açoitado."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na Guiné, os guerreiros cobriam o corpo até os pés com camisões feitos pelos feiticeiros, que ali eram mais temidos e respeitados quanto maiores fossem. Os camisões eram cheios de bolsinhas de couro, chamadas nóminas, com papéis com caracteres dentro, e diziam que isso os defendia das armas dos inimigos.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "A descrição de Francisco de Lemos Coelho (1684) não foi aberta: o trecho vem da nota 52 de Didier Lahon (2004). Quem descreve é um português, de fora, e não diz de que povo da Guiné fala.",
+   "de_quem": "o que diziam os guerreiros da Guiné, segundo o português Francisco de Lemos Coelho (1684), citado por Didier Lahon (2004)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "José Francisco Pedroso, natural da Costa da Mina, preso pela Inquisição de Lisboa, disse na defesa que entendia que a mandinga era coisa de Deus, porque a chamavam de oração, e como muita gente a trazia não lhe parecia coisa do demônio. Separava a mandinga que trazia, feita para guardar a vida e que não impedia ninguém de entrar na igreja, da mandinga do campo, feita com o demônio, que dizia nunca ter querido usar.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Os processos da Inquisição de Lisboa não foram abertos: as palavras vêm de Didier Lahon (2004), que dá para o caso o processo nº 11.774, de 1731. É a fala de um preso diante dos juízes.",
+   "de_quem": "José Francisco Pedroso, nos processos da Inquisição de Lisboa, citados por Didier Lahon (2004)",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "A partir do fim do século 17, e sobretudo nas primeiras décadas do século 18, um tipo novo de bolsa se espalhou em Lisboa, levado por escravizados e forros vindos direto da África ou depois de passar pelo Brasil. Chamada bolsa de mandinga, tinha fama de proteger das feridas de armas brancas e de fogo e fez sucesso entre a gente negra por causa das brigas e dos acertos de contas que ensanguentavam as noites da capital. O primeiro processo conhecido é de 1690, contra Patrício de Andrade, forro natural de Cabo Verde e guarda-costas, e vieram outros 23 com essa acusação.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "A bolsa apreendida no processo de José Francisco Pereira, natural da Costa da Mina e escravizado no Brasil antes de vir para Portugal com o seu senhor, e do companheiro dele, José Francisco Pedroso, era um pedaço de pano branco com uma pedra de corisco, um olho-de-gato, enxofre, um pó, uma bala de chumbo, uma moeda de prata de pouco valor e um osso de defunto. As orações ficavam vários dias embaixo de uma pedra de ara, para ganhar poder com a missa. Os papéis citavam São Marcos e São Cipriano, traziam símbolos da Paixão de Cristo, o sinal de Salomão com uma cruz e as armas da coroa portuguesa. Na noite de São João, a bolsa era posta embaixo de um fogo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Quem estuda as bolsas de mandinga discute se elas eram uma prática africana, portuguesa ou as duas coisas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Didier Lahon (2004) e Thiago Mota (2017)",
+   "lados": [
+    {
+     "texto": "A origem da bolsa era atribuída aos mandingas, nome impreciso para vários povos da Alta Guiné, uma terra havia muito tempo influenciada pelo islã. Pela única descrição africana conhecida, a de 1684, o talismã de lá já trazia caracteres árabes.",
+     "de_quem": "Didier Lahon (2004), a partir de Francisco de Lemos Coelho (1684)",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Na Senegâmbia dos séculos 16 e 17, os bexerins, mestres muçulmanos, tinham escolas de ler e escrever a letra árabe, que usavam nas suas nóminas; nos relatos de europeus, os mandingas aparecem o tempo todo ligados ao islã.",
+     "de_quem": "Thiago Mota (2017), a partir do relato do padre Manuel Álvares",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Nenhuma descrição das bolsas apreendidas pela Inquisição fala de texto em árabe; os escritos usam o simbolismo cristão das cartas de tocar portuguesas. Pelo conteúdo, nada permite pensar, até aqui, que era uma magia de origem especificamente africana.",
+     "de_quem": "Didier Lahon (2004), pelo que a Inquisição apreendeu",
+     "fonte": "s1"
+    },
+    {
+     "texto": "A mesma bolsa admite uma leitura dupla. A pedra de corisco, a pedra de raio, é na África ligada aos deuses do céu e simboliza Xangô; e a pedra de ara do altar, onde as orações ganhavam força, lembra o nome iorubá da pedra de raio de Xangô, Edoun Ara. Para Lahon, não é difícil admitir que os mesmos símbolos se lessem dos dois jeitos.",
+     "de_quem": "Didier Lahon (2004), sobre a bolsa de José Francisco Pereira",
+     "fonte": "s1"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Os inquisidores queriam que os acusados reconhecessem que qualquer mandinga só podia ser obra do diabo, e perguntaram a Pedroso como ele podia achar a mandinga boa, se via que só os pretos a usavam. Pedroso levou quase um ano para confessar e foi condenado a cinco anos nas galés e ao uso perpétuo do sambenito, depois de sair num auto de fé público e de ser açoitado.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-bolsas-mandinga-c1",
+   "tipo": "pergunta",
+   "frente": "Contra o que uma bolsa de mandinga devia proteger, em Lisboa?",
+   "verso": "Contra as feridas de faca e de arma de fogo."
+  },
+  {
+   "id": "v-bolsas-mandinga-c2",
+   "tipo": "pergunta",
+   "frente": "Onde as orações da bolsa ficavam alguns dias antes de entrar nela?",
+   "verso": "Embaixo da pedra de ara, a pedra do altar, para ganhar força com a missa."
+  },
+  {
+   "id": "v-bolsas-mandinga-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ic-bolsas-inquisicao"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Didier Lahon, Inquisição, pacto com o demônio e magia africana em Lisboa no século XVIII (Topoi, 2004), na SciELO",
+    "url": "https://www.scielo.br/j/topoi/a/gbCLPZFjzSWFTtxddPgw6Cj/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O artigo que abre as bolsas de José Francisco Pereira e de Pedroso, papel por papel."
+  },
+  {
+   "site": {
+    "titulo": "Thiago Mota, Instrução islâmica na Senegâmbia e práticas de muçulmanos africanos em Portugal (Estudos Históricos, 2017), na SciELO",
+    "url": "https://www.scielo.br/j/eh/a/fHSbbM7KGQVCtWR7kGS8HQQ/?format=html&lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O outro lado: as escolas de letra árabe da Senegâmbia e os muçulmanos africanos diante da Inquisição."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da Inquisição portuguesa nem por alguém das religiões afro-brasileiras."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Didier Lahon, Inquisição, pacto com o demônio e magia africana em Lisboa no século XVIII, Topoi 5 (8), 2004, pp. 9 a 70, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/topoi/a/gbCLPZFjzSWFTtxddPgw6Cj/?lang=pt",
+   "autor": "Didier Lahon",
+   "ano": 2004,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Thiago Henrique Mota, Instrução Islâmica na Senegâmbia e práticas de Muçulmanos Africanos em Portugal: uma abordagem Atlântica (séculos XVI e XVII), Estudos Históricos 30 (60), 2017, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/eh/a/fHSbbM7KGQVCtWR7kGS8HQQ/?format=html&lang=pt",
+   "autor": "Thiago Henrique Mota",
+   "ano": 2017,
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do G18 (faixa I). O lado b de f5 que cita Mota usa a fonte s2. Conferência de 24/12/2026: o artigo de Lahon foi reaberto inteiro pelo PDF da SciELO e o de Mota pela página; todas as falas conferem. Entrou em f5 o quarto lado, a leitura dupla dos objetos (a pedra de raio e Xangô), que Lahon faz no mesmo artigo. Sem imagem: nenhuma bolsa de mandinga com licença livre foi vista."
+}

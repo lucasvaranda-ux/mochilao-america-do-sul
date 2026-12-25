@@ -1,0 +1,316 @@
+{
+ "v": 1,
+ "no": "lampiao-cangaco",
+ "lote": "g13id",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Virgulino Ferreira da Silva",
+  "Maria Bonita",
+  "cangaceiros",
+  "emboscada de Angico"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O cangaço foi o banditismo armado do sertão do Nordeste, e Lampião, Virgulino Ferreira da Silva, foi o seu chefe mais famoso, até morrer numa emboscada em Angico, Sergipe, em 28 de julho de 1938."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o pai morto",
+     "texto": [
+      "Virgulino nasceu em Vila Bela, hoje Serra Talhada, em Pernambuco, numa data que se discute, entre 1897 e 1900. Depois que uma tropa da polícia matou o pai dele, em 1920 ou 1921, ele e os irmãos entraram no bando do cangaceiro Sinhô Pereira, em junho de 1921."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: o bando e Maria Bonita",
+     "texto": [
+      "Nos anos 1920 e 1930, o bando de Lampião atacou vilas do sertão. Em 1930, Lampião se juntou a Maria Bonita, na Bahia; ela estaria com ele até o fim, em Angico."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: Angico",
+     "texto": [
+      "Na madrugada de 28 de julho de 1938, em Angico, Sergipe, a tropa do tenente João Bezerra cercou o bando. Morreram onze cangaceiros, duas mulheres entre eles, e um soldado, segundo André e André; Closs e outros também contam onze cangaceiros. Mais de vinte escaparam. Os mortos, Lampião e Maria Bonita entre eles, tiveram a cabeça cortada, e as cabeças foram mostradas pelo caminho até Maceió.",
+      "Depois, de 1944 a 1969, as cabeças dos dois ficaram expostas num museu de Salvador. Só foram enterradas em 1969, depois de debates nos anos 1950 e 1960."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1897,
+      "ate": 1969,
+      "marcos": [
+       {
+        "ano": 1897,
+        "titulo": "Nasce Virgulino, em Vila Bela (data discutida)",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1921,
+        "data": "junho",
+        "titulo": "Os irmãos Ferreira entram no bando de Sinhô Pereira",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1930,
+        "titulo": "Lampião se junta a Maria Bonita",
+        "afirma": "f2"
+       },
+       {
+        "ano": 1938,
+        "data": "28 de julho",
+        "titulo": "A emboscada de Angico",
+        "afirma": "f1"
+       },
+       {
+        "ano": 1969,
+        "titulo": "As cabeças de Lampião e Maria Bonita são enterradas",
+        "afirma": "f3"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "O bandido do povo, o vingador",
+        "afirma": [
+         "f4",
+         "f5"
+        ]
+       },
+       {
+        "titulo": "O bandido dos poderosos",
+        "afirma": [
+         "f4"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1897 a 1969: Virgulino nasce em Vila Bela, numa data que se discute; em junho de 1921, ele e os irmãos entram no bando de Sinhô Pereira; em 1930, Lampião se junta a Maria Bonita; em 28 de julho de 1938, a emboscada de Angico; em 1969, as cabeças de Lampião e Maria Bonita são enterradas. Embaixo, dois lados: o bandido do povo, o vingador, e o bandido dos poderosos."
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "O cordel guardou Lampião em folhetos como A vida de Lampião e Maria Bonita, de José da Costa Leite, e Lampião e Maria Bonita tentados por Satanás, de João de Barros. Neles, a mesma violência muda de nome: quem defende uma vítima é vingador e herói; quem ataca a lei é bandido cruel.",
+      "Os restos de Lampião e Maria Bonita foram exumados em 2002. Até 2021 ficaram com a filha e a neta dos dois, em Aracaju; depois, a pedido da família, foram estudados na Faculdade de Medicina da USP."
+     ],
+     "afirma": [
+      "f5",
+      "f3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g13id-lampiao-cordel"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "O historiador Eric Hobsbawm, em livros de 1959 e de 1969, pôs Lampião num tipo de bandido social, o vingador, ao lado do bandido nobre, como Robin Hood, e dos “guerrilheiros primitivos”.",
+      "Os críticos dele responderam com o outro lado. Anton Blok lembrou que o banditismo social muitas vezes foi antissocial; Peter Singelmann viu continuidade entre o cangaço e o poder dos coronéis; e Richard Slatta concluiu que os laços dos bandidos com as elites rurais dificultam que um bandido vire herói do povo."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Lampião, Virgulino Ferreira da Silva, foi o mais notório chefe do cangaço, o banditismo do sertão do Nordeste; o bando dele atacou vilas nos anos 1920 e 1930. Na madrugada de 28 de julho de 1938, em Angico, Sergipe, uma emboscada matou onze cangaceiros, duas mulheres entre eles, e um soldado, segundo a nota de André e André; mais de vinte escaparam. Lampião, Maria Bonita e os outros mortos tiveram a cabeça cortada, três deles ainda vivos, e as cabeças foram mostradas nas vilas no caminho até Maceió, onde a cabeça de Lampião passou por uma autópsia limitada, em 31 de julho.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Lampião nasceu em Vila Bela, hoje Serra Talhada, em Pernambuco, numa data que se discute, entre 1897 e 1900. Depois que o pai foi morto por uma tropa da polícia, em 1920 ou 1921, os irmãos Ferreira entraram no bando de Sinhô Pereira, em junho de 1921. Em 1930, Lampião se juntou a Maria Bonita, na Bahia. A tropa que o matou em Angico era a do tenente João Bezerra.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em português, que traz duas datas para a morte do pai; os livros que ela cita não foram abertos nesta pesquisa.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Closs e outros, a partir de Britto, também contam onze cangaceiros mortos em Angico. De 1944 a 1969, as cabeças de Lampião e de Maria Bonita ficaram expostas em Salvador, no Museu Antropológico Criminal do Instituto Nina Rodrigues. Em 1965, os descendentes conseguiram por projeto de lei o direito de enterrá-las, mas o projeto ficou parado; depois de debates nos anos 1950 e 1960, as cabeças foram enterradas em 1969, no cemitério Quinta dos Lázaros, em Salvador. Foram exumadas em 2002, e de 2002 a 2021 os crânios ficaram com a filha e a neta de Lampião e Maria Bonita, em Aracaju. Em 2021, a pedido da família, foram estudados na Faculdade de Medicina da USP.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "disputa",
+   "texto": "Os historiadores discutem se Lampião foi um bandido do povo ou um bandido a serviço dos poderosos.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "As posições foram lidas na revisão de Norberto Ferreras, não nos livros de Hobsbawm, Blok, Singelmann e Slatta.",
+   "de_quem": "Eric Hobsbawm e os seus críticos, segundo Norberto Ferreras (2003)",
+   "lados": [
+    {
+     "texto": "Em “Rebeldes primitivos” (1959) e Bandidos (1969), Eric Hobsbawm separou três tipos de bandido social: o bandido nobre, como Robin Hood; os “guerrilheiros primitivos”; e o vingador, como Lampião.",
+     "de_quem": "Eric Hobsbawm, segundo Norberto Ferreras",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Anton Blok respondeu que o banditismo social muitas vezes foi antissocial. Peter Singelmann viu continuidade entre o cangaço e o poder dos coronéis. E Richard Slatta concluiu que não dá para falar de banditismo social na América Latina: seguindo Blok, os laços dos bandidos com as elites rurais dificultam que um bandido vire herói do povo.",
+     "de_quem": "Anton Blok, Peter Singelmann e Richard Slatta, segundo Norberto Ferreras",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Os folhetos de cordel contaram o cangaço, como A vida de Lampião e Maria Bonita, de José da Costa Leite, e Lampião e Maria Bonita tentados por Satanás, de João de Barros. Neles, a mesma violência muda de nome conforme o caso: quem age para defender uma vítima é vingador, justiceiro, herói; quem ataca a lei é o bandido cruel.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-lampiao-cangaco-c1",
+   "tipo": "pergunta",
+   "frente": "Onde e quando Lampião morreu?",
+   "verso": "Na emboscada de Angico, em Sergipe, na madrugada de 28 de julho de 1938."
+  },
+  {
+   "id": "v-lampiao-cangaco-c2",
+   "tipo": "pergunta",
+   "frente": "Em que tipo de bandido social Hobsbawm pôs Lampião?",
+   "verso": "O vingador. Os outros dois tipos são o bandido nobre, como Robin Hood, e os “guerrilheiros primitivos”."
+  },
+  {
+   "id": "v-lampiao-cangaco-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g13id-lampiao-bandido"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-u28-deus-diabo",
+   "por_que": "O sertão dos beatos e dos cangaceiros no cinema de Glauber Rocha."
+  },
+  {
+   "site": {
+    "titulo": "A mortigrafia de Lampião e Maria Bonita (Estudos Avançados, 2026)",
+    "url": "https://www.scielo.br/j/ea/a/KqdpZgqsGJrC8rSfksyB6vG/?lang=pt",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "O que se fez com os restos de Lampião e Maria Bonita, de 1938 a 2023, e como as famílias lutaram por eles."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Charles André e Laura Minc Baumfeld André, Lampião, Lages, Lombroso: the autopsy of the bandit king of the Brazilian backlands, Arquivos de Neuro-Psiquiatria 77 (1), 2019, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/anp/a/nxrpkTWhvrHnWVWpFW5BqYt/?format=html&lang=en",
+   "autor": "Charles André e Laura Minc Baumfeld André",
+   "ano": 2019,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "Jô Veras Closs e outros, A mortigrafia de Lampião e Maria Bonita: considerações sobre a musealização do trágico (1938-2023), Estudos Avançados 40 (116), 2026, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/ea/a/KqdpZgqsGJrC8rSfksyB6vG/?lang=pt",
+   "autor": "Jô Veras Closs e outros",
+   "ano": 2026,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Norberto O. Ferreras, Bandoleiros, cangaceiros e matreiros: revisão da historiografia sobre o banditismo social na América Latina, História (São Paulo) 22 (2), 2003, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/scielo.php?pid=S0101-90742003000200012&script=sci_arttext",
+   "autor": "Norberto O. Ferreras",
+   "ano": 2003,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Renata Lira dos Santos Aléssio, A representação social da violência na literatura de cordel sobre cangaço, Psicologia: Ciência e Profissão 24 (4), 2004, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/pcp/a/TYSfmgDYfW7SvjmYcNVyBxM/",
+   "autor": "Renata Lira dos Santos Aléssio",
+   "ano": 2004,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em português, verbete Lampião (cangaceiro)",
+   "tipo": "secundaria",
+   "url": "https://pt.wikipedia.org/wiki/Lampi%C3%A3o_(cangaceiro)",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do lote g13id. Sem imagem: as fotos de Benjamin Abrahão (1936) no Commons não puderam ser conferidas (o Commons respondeu 429); e nenhuma imagem das cabeças, de jeito nenhum. Conferência de 24/12/2026: a guarda dos crânios pela família foi de 2002 a 2021 (depois, estudo na USP), e os nomes das parentes vivas saíram do texto; a contagem de onze cangaceiros mortos agora aparece por duas fontes."
+}

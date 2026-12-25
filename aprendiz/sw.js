@@ -9,7 +9,7 @@
 // No endereço do app (aprendiz.madeinbr.app) o escopo é "/"; em outro endereço, "/aprendiz".
 // Diferente do Estudos, aqui um 404 é só erro: a página mostra "Tentar de novo".
 // Ao mudar a lista de arquivos da casca ou a lógica deste arquivo, subir a VERSAO.
-var VERSAO = 'v6';
+var VERSAO = 'v7';
 var CASCA = 'aprendiz-casca-' + VERSAO;
 var DADOS = 'aprendiz-dados';
 var VERBETES = 'aprendiz-verbetes';

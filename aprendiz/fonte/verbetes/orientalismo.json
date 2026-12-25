@@ -1,0 +1,250 @@
+{
+ "v": 1,
+ "no": "orientalismo",
+ "lote": "g17ih",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Orientalism",
+  "Edward Said",
+  "Les mille et une nuits",
+  "Antoine Galland",
+  "Hanna Diyab",
+  "pintura orientalista",
+  "orientalist painting",
+  "Jean-Léon Gérôme"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Durante quase três séculos, a Europa contou, traduziu e pintou um Oriente seu, de As mil e uma noites de Galland, em 1704, à Oração na mesquita de Gérôme. Em 1978, no livro Orientalismo, Edward Said disse que esse saber servia ao poder sobre os povos que descrevia."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: Sherazade em francês",
+     "texto": [
+      "Em 1704, Antoine Galland publicou em francês os dois primeiros volumes das Mil e uma noites. O último saiu em 1717, depois da sua morte. Em 1709, um cristão maronita de Alepo, Hanna Diyab, lhe contou catorze histórias que sabia de cor, e Galland pôs sete no livro. Não se conhece versão árabe de Aladim nem de Ali Babá anterior à dele.",
+      "A tradução correu a Europa: inglês em 1706, alemão em 1712, italiano, holandês, russo e polonês depois. Virou moda o conto oriental. Borges sugeriu que o romantismo começou quando a leram pela primeira vez."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: o Oriente nas telas",
+     "texto": [
+      "O Oriente também foi pintado. Jean-Léon Gérôme pintou Oração na mesquita até 1874, e o quadro foi parar em Nova York, no Metropolitan, em 1887."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: o livro de 1978",
+     "texto": [
+      "Em 1978, Edward Said publicou Orientalismo, com um detalhe de outro quadro de Gérôme, O encantador de serpentes, na capa. Para Said, conhecer o Oriente fazia parte do projeto de dominá-lo. A Europa se definia por contraste: ela seria a razão e a ordem, o Oriente, o irracional e o caos."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Depois de Said, a palavra orientalismo passou a ter três sentidos: um campo de estudo, sobretudo a filologia; um jeito de a Europa se ver no espelho do outro; e um jeito de mandar, classificando o saber sobre os outros. Para ele, esse saber não só servia ao poder: era ele mesmo uma forma de poder. O livro abriu caminho para os estudos pós-coloniais."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17ih-orientalismo-mil-e-uma",
+      "c-v4-g17ih-orientalismo-muller"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Para muitos, Orientalismo é a base dos estudos pós-coloniais. Bernard Lewis chamou a tese de antiocidental.",
+      "Em 1981, Sadiq Jalal al-Azm disse que tratar o orientalismo como fruto natural da mente europeia repete o erro que Said queria combater, como se o Ocidente nunca pudesse entender o Oriente. Ernest Gellner lembrou que o Império Otomano foi uma ameaça real para a Europa até o fim do século 17."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Antoine Galland (1646 a 1715) publicou Les mille et une nuits, a sua versão francesa das Mil e uma noites, em doze volumes: os dois primeiros em 1704 e o último em 1717, depois da sua morte. A primeira parte veio só de um manuscrito sírio dos séculos 14 ou 15. Em 1709, Galland conheceu Hanna Diyab, um cristão maronita de Alepo, que lhe contou catorze histórias que sabia de cor, e Galland pôs sete no livro. Não há versão árabe de Aladim nem de Ali Babá anterior à edição de Galland: são as chamadas histórias órfãs. A tradução logo saiu em inglês (1706), alemão (1712), italiano (1722), holandês (1732), russo (1763) e polonês (1768), e criou no século 18 a moda dos contos orientais. Borges sugeriu que o romantismo começou quando ela foi lida pela primeira vez.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a edição de 1704 e os cadernos de Galland não foram abertos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Oração na mesquita, óleo de Jean-Léon Gérôme pintado até 1874, está no Metropolitan Museum de Nova York, que o recebeu em 1887, no legado de Catharine Lorillard Wolfe, e o põe hoje em domínio público.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f3",
+   "tipo": "leitura",
+   "texto": "No livro Orientalismo, Edward Said aplicou a análise do discurso de Michel Foucault ao saber sobre o Oriente Médio. Orientalismo, para ele, é um conjunto organizado de conceitos, suposições e práticas usado para produzir, interpretar e julgar o saber sobre os povos não europeus, e conhecer o Oriente fazia parte do projeto de dominá-lo. Said usa a palavra de três jeitos: um campo de estudo, sobretudo a filologia; um modo de a Europa se definir por contraste, com pares como racional e irracional, ordem e caos; e um modo de exercer autoridade organizando e classificando o saber. Seguindo Foucault, o discurso não é só usado a serviço do poder: ele mesmo é uma forma de poder. O livro abriu caminho e influenciou o campo dos estudos pós-coloniais.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Margaret Kohn e Kavita Reddy, na Stanford Encyclopedia of Philosophy, resumindo Edward Said",
+   "conferido_em": "2026-12-24"
+  },
+  {
+   "id": "f4",
+   "tipo": "disputa",
+   "texto": "Orientalismo saiu em 1978, nos Estados Unidos, com um detalhe de O encantador de serpentes, de Gérôme, na capa. O livro teve defensores e críticos fortes.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os textos de Lewis, al-Azm, Ahmad, Irwin e Gellner não foram abertos.",
+   "de_quem": "Edward Said e os seus críticos, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "O livro é considerado a base dos estudos pós-coloniais e mudou a teoria literária, os estudos culturais, a história e a geografia humana.",
+     "de_quem": "a recepção do livro, segundo a Wikipedia em inglês",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Bernard Lewis chamou a tese de Said de antiocidental.",
+     "de_quem": "Bernard Lewis",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Sadiq Jalal al-Azm, em 1981, disse que tratar o orientalismo como fruto natural de uma inclinação europeia antiga reforça a mesma essência fixa que Said queria combater, como se o Ocidente não pudesse nunca entender o Oriente.",
+     "de_quem": "Sadiq Jalal al-Azm",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Ernest Gellner, em 1993, lembrou que o Império Otomano foi uma ameaça militar, cultural e religiosa real para a Europa até o fim do século 17, o que desmente dois mil anos de domínio do Ocidente sobre o Oriente.",
+     "de_quem": "Ernest Gellner",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-24"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-orientalismo-c1",
+   "tipo": "pergunta",
+   "frente": "De quem Galland ouviu as histórias que pôs nas Mil e uma noites em 1709?",
+   "verso": "De Hanna Diyab, um cristão maronita de Alepo, que lhe contou catorze histórias que sabia de cor. Não se conhece versão árabe de Aladim nem de Ali Babá anterior à de Galland."
+  },
+  {
+   "id": "v-orientalismo-c2",
+   "tipo": "pergunta",
+   "frente": "Para Edward Said, o que era conhecer o Oriente?",
+   "verso": "Parte do projeto de dominá-lo: o saber sobre o Oriente servia ao poder sobre ele."
+  },
+  {
+   "id": "v-orientalismo-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17ih-orientalismo-mil-e-uma"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Stanford Encyclopedia of Philosophy, verbete Colonialism, seção 5 (em inglês)",
+    "url": "https://plato.stanford.edu/entries/colonialism/",
+    "visto_em": "2026-12-24"
+   },
+   "por_que": "Said, Fanon e as teorias da descolonização, explicados em poucas páginas."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Wikipedia em inglês, verbete Antoine Galland",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Antoine_Galland",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s2",
+   "titulo": "The Metropolitan Museum of Art, Jean-Léon Gérôme, Prayer in the Mosque, número 87.15.130, ficha na API aberta do museu (objeto 436482)",
+   "tipo": "museu",
+   "url": "https://www.metmuseum.org/art/collection/search/436482",
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s3",
+   "titulo": "Stanford Encyclopedia of Philosophy, verbete Colonialism (Margaret Kohn e Kavita Reddy, revisão de 2023), seção 5",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/colonialism/",
+   "autor": "Margaret Kohn e Kavita Reddy",
+   "ano": 2023,
+   "visto_em": "2026-12-24"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Orientalism (book)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Orientalism_(book)",
+   "visto_em": "2026-12-24"
+  }
+ ],
+ "sobre": "Verbete curto do lote g17ih. Domínio arte (a lista dizia fé): o ponto trata de como a Europa contou e pintou o Oriente. O quadro Oração na mesquita (Metropolitan, 87.15.130) é de domínio público, e a ficha da API aberta do museu foi conferida de novo em 24/12/2026 (por volta de 1874, legado de Catharine Lorillard Wolfe, 1887). Sem imagem: o servidor de imagens do museu (images2.metmuseum.org) recusa a conexão daqui, e o Commons (File:Prayer_in_the_Mosque.jpg, que dá 1871 como data) respondeu 429 à miniatura de 1280 px na pesquisa e de novo na conferência, com minutos entre os pedidos. Conferência: a Stanford Encyclopedia diz que Said influenciou os estudos pós-coloniais, não que os fez nascer; o texto foi ajustado. Segunda conferência, 24/12/2026: a ficha da API do Met (by 1874, 87.15.130, domínio público), a Stanford Encyclopedia (Said aplica Foucault; a filologia está no primeiro sentido) e os dois verbetes da Wikipedia conferem. A imagem tentou-se de novo, uma vez: o Met redireciona para images2.metmuseum.org, que não abre daqui, e o Commons respondeu 429 à miniatura de 1280 px; o verbete segue sem imagem, como o curto permite."
+}
