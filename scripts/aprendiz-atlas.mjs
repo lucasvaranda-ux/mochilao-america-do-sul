@@ -744,9 +744,11 @@ export function gera(F) {
   for (const n of nosSaida) itens.push({
     k: 'no', id: n.id, t: n.titulo, s: dom.get(n.dominio) + ' · ' + n.quando_txt + ' · ' + n.lugar, d: n.dominio, tp: n.tipo,
     ...(n.verbete ? { m: n.molde, vb: n.verbete, ...(n.nomes.length ? { o: n.nomes } : {}) } : {}),
+    // o nome curto vale como o título na ordem dos resultados ("Cruzadas" traz primeiro o ponto das Cruzadas)
+    ...(n.curto && norm(n.curto) !== norm(n.titulo) ? { c: n.curto } : {}),
     n: normU([n.titulo, n.curto, ...(n.nomes || []), n.lugar, n.quando_txt].join(' '))
   });
-  for (const u of resumoU) if (!u.exemplo) itens.push({ k: 'unidade', id: u.id, t: u.titulo, s: 'Unidade ' + u.n + ' · ' + u.pergunta, d: u.dominio, n: norm([u.titulo, u.curto, u.pergunta, u.ancora.lugar].join(' ')) });
+  for (const u of resumoU) if (!u.exemplo) itens.push({ k: 'unidade', id: u.id, t: u.titulo, s: 'Unidade ' + u.n + ' · ' + u.pergunta, d: u.dominio, ...(u.curto && norm(u.curto) !== norm(u.titulo) ? { c: u.curto } : {}), n: norm([u.titulo, u.curto, u.pergunta, u.ancora.lugar].join(' ')) });
   for (const m of midias.filmes) itens.push({ k: 'filme', id: m.id, t: m.titulo, s: 'Filme · ' + m.ano + ' · ' + m.direcao, n: norm([m.titulo, m.titulo_original, m.direcao, m.ano].join(' ')) });
   for (const m of midias.livros) itens.push({ k: 'livro', id: m.id, t: m.titulo, s: 'Livro · ' + m.autor + ' · ' + m.trecho, n: norm([m.titulo, m.autor, m.trecho].join(' ')) });
   for (const m of midias.videos) itens.push({ k: 'video', id: m.id, t: m.titulo, s: 'Vídeo · ' + m.canal, n: norm([m.titulo, m.canal].join(' ')) });

@@ -930,6 +930,35 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   }
   ok(probBu.length === 0, 'v4, busca: busca.json com um item por ponto (tipo, e molde, tamanho e outros nomes nos que têm verbete; acha por qualquer nome), busca-texto.json com o resumo de cada ponto' + (probBu.length ? '\n        ' + probBu.slice(0, 6).join('\n        ') : '') + (BU && BT ? ' (' + (JSON.stringify(BU).length / 1024).toFixed(0) + ' KB e ' + (JSON.stringify(BT).length / 1024).toFixed(0) + ' KB)' : ''));
 
+  // a ordem da busca, com o código da casca de verdade (as funções de app.js, sem navegador): o nome curto de cada
+  // ponto com verbete o traz entre os 3 primeiros (em 1º, salvo quando outro ponto tem o mesmo nome), e o nome
+  // curto vai no item como "c" quando é diferente do título
+  {
+    const probOr = [];
+    try {
+      const src = await le('aprendiz/app.js');
+      const corta = nome => { const i = src.indexOf('  function ' + nome + '('); const j = src.indexOf('\n  }\n', i); if (i < 0 || j < 0) throw new Error('sem a função ' + nome + ' em app.js'); return src.slice(i, j + 4); };
+      const normJs = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      const api = new Function('var U={norm:' + normJs.toString() + ',HOJE:2026};var EXEMPLO=false;var BUSCA={itens:null,porId:{},texto:null};var ORDEM_K={unidade:0,no:1,fio:2,filme:3,livro:3,video:3};' + ['umErro', 'casaPalavra', 'preparaItens', 'notaTexto', 'procura', 'limpaQ'].map(corta).join('\n') + ';return {procura:procura,preparaItens:preparaItens,BUSCA:BUSCA};')();
+      api.BUSCA.itens = api.preparaItens(BU.itens);
+      const itN = new Map(BU.itens.filter(i => i.k === 'no').map(i => [i.id, i]));
+      let em1 = 0, n = 0;
+      for (const p of NO.values()) {
+        if (!p.verbete || !p.curto) continue;
+        const it = itN.get(p.id);
+        if (normB(p.curto) !== normB(p.titulo) && (!it || it.c !== p.curto)) probOr.push(p.id + ': o nome curto fora do item da busca (c)');
+        n++;
+        const r = api.procura(p.curto), pos = r.findIndex(x => x.k === 'no' && x.it.id === p.id);
+        if (pos === 0) em1++;
+        else if (pos < 0 || pos > 2) probOr.push(p.id + ': "' + p.curto + '" dá ' + (pos < 0 ? 'fora da lista' : pos + 1 + 'º'));
+        else if (!r.slice(0, pos).some(x => x.k === 'no' && ((x.it.c && normB(x.it.c) === normB(p.curto)) || normB(x.it.t) === normB(p.curto) || (x.it.o || []).some(o => normB(o) === normB(p.curto)))))
+          probOr.push(p.id + ': "' + p.curto + '" dá ' + (pos + 1) + 'º sem outro ponto com o mesmo nome antes');
+      }
+      if (!probOr.length) console.log('      ' + em1 + ' de ' + n + ' em 1º pelo nome curto');
+    } catch (e) { probOr.push(String(e && e.message || e)); }
+    ok(probOr.length === 0, 'v4, ordem da busca (o código de app.js): o nome curto de cada ponto com verbete o traz em 1º, ou logo depois de outro ponto com o mesmo nome' + (probOr.length ? '\n        ' + probOr.slice(0, 8).join('\n        ') : ''));
+  }
+
   // a Estante
   const ES = await lerOuNada('aprendiz/dados/estante.json'), probE = [];
   if (!ES) probE.push('falta estante.json');
@@ -1144,8 +1173,9 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
     const probSw = [];
     // v5 desde a volta 4 na trilha (24/12/2026): a U35, o bloco "verbete" na unidade e os verbetes dela no "Guardar";
     // v6 com as 14 unidades da volta 4 (o Sobre diz qual é a porta e qual fecha a volta); v7 com a etapa 3 (os outros curtos e os resumos);
-    // v8 com a casca do iPhone (campos de 16 px, a busca como tela própria, a régua só onde filtra)
-    if (!/var VERSAO = 'v8'/.test(sw)) probSw.push("VERSAO 'v8'");
+    // v8 com a casca do iPhone (campos de 16 px, a busca como tela própria, a régua só onde filtra);
+    // v9 com a ordem nova da busca (o nome curto conta como o título; com um erro, título e nomes antes do texto)
+    if (!/var VERSAO = 'v9'/.test(sw)) probSw.push("VERSAO 'v9'");
     if (!/var VERBETES = 'aprendiz-verbetes'/.test(sw) || !/function ehVerbete\(p\) \{ return p\.indexOf\(R \+ 'dados\/v\/'\) === 0; \}/.test(sw)) probSw.push('cache aprendiz-verbetes para dados/v/');
     if (!/ehVerbete\(p\) \? VERBETES : DADOS/.test(sw)) probSw.push('o verbete vai para o cache próprio (rede primeiro, cópia sem rede)');
     if (!/caches\.delete\(VERBETES\)/.test(sw)) probSw.push('"esquece" apaga os verbetes também');

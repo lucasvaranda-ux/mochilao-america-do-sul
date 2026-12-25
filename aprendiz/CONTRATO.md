@@ -352,12 +352,14 @@ Com 1.260 pontos, a busca se parte em dois:
 { "v": 1, "versao", "itens": [
   { "k": "no", "id", "t": título, "s": "Domínio · quando · lugar", "d": domínio, "tp": tipo do nó,
     "m"?: molde, "vb"?: "completo" | "curto", "o"?: [nomes],            // só nos pontos com verbete
+    "c"?: nome curto, quando é diferente do título,                       // vale como o título na ordem
     "n": texto normalizado: título, curto, nomes, lugar, quando },
-  { "k": "unidade" | "filme" | "livro" | "video" | "fio", ... como antes }
+  { "k": "unidade", ..., "c"?: nome curto, como no ponto },
+  { "k": "filme" | "livro" | "video" | "fio", ... como antes }
 ]}
 ```
 
-`n` é minúsculo, sem acento, só `a-z0-9` e espaço (a função `norm` de sempre). O resumo **saiu** do `n` do ponto: está no arquivo abaixo. A busca de hoje continua funcionando (acha por título, nome, lugar e ano).
+`n` é minúsculo, sem acento, só `a-z0-9` e espaço (a função `norm` de sempre). O resumo **saiu** do `n` do ponto: está no arquivo abaixo. A busca de hoje continua funcionando (acha por título, nome, lugar e ano). Na ordem dos resultados (25/12/2026), o nome curto (`c`) conta como o título ("Cruzadas" traz primeiro o ponto das Cruzadas), e uma busca com uma letra errada que casa no título, no nome curto ou num outro nome vem antes da que casa só no resto do texto ("taihti" acha o Taiti antes das unidades que falam dele).
 
 **`dados/busca-texto.json`** (sob demanda, quando a busca por nome não basta):
 

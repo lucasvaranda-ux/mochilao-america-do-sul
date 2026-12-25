@@ -659,7 +659,7 @@
         if (it.k === 'unidade' || it.k === 'filme' || it.k === 'livro' || it.k === 'video') { if (!EXEMPLO && /^(u00-|[flv]-u00-)/.test(it.id)) return; }
         if (it.k === 'fio' && !EXEMPLO && /u00/.test(it.id)) return;
         var n = typeof it.n === 'string' ? it.n : limpaQ(it.t);
-        var x = { it: it, n: n, ws: n.split(' ').filter(function (w, i, l) { return w && l.indexOf(w) === i; }), t: limpaQ(it.t), o: Array.isArray(it.o) ? it.o.map(function (o) { return { cru: String(o), n: limpaQ(o) }; }).filter(function (o) { return o.n; }) : [] };
+        var x = { it: it, n: n, ws: n.split(' ').filter(function (w, i, l) { return w && l.indexOf(w) === i; }), t: limpaQ(it.t), c: typeof it.c === 'string' ? limpaQ(it.c) : '', o: Array.isArray(it.o) ? it.o.map(function (o) { return { cru: String(o), n: limpaQ(o) }; }).filter(function (o) { return o.n; }) : [] };
         out.push(x);
         if (it.k === 'no') BUSCA.porId[it.id] = x;
       } catch (e) { /* item estragado fica de fora */ }
@@ -689,8 +689,17 @@
           if (c < 0) return;
           if (c === 2) erros++; else if (c === 1) dentro++;
         }
+        // o nome curto ("Cruzadas", "Edison") vale como o título
         var nota = notaTexto(x.t, t), viaNome = null;
+        if (x.c) nota = Math.min(nota, notaTexto(x.c, t));
         x.o.forEach(function (o) { var k = notaTexto(o.n, t); if (k < nota) { nota = k; viaNome = o.cru; } });
+        // com um erro, o que casa no título (ou no nome curto, ou num outro nome) vem antes do que casa só no
+        // texto do item ("taihti" acha o Taiti antes das unidades que falam do Taiti)
+        if (nota === 3 && erros) {
+          var tc = x.c ? x.t + ' ' + x.c : x.t;
+          if (pal.every(function (p) { return casaPalavra(p, tc.split(' '), tc) >= 0; })) nota = 2.2;
+          else x.o.forEach(function (o) { if (nota > 2.2 && pal.every(function (p) { return casaPalavra(p, o.n.split(' '), o.n) >= 0; })) { nota = 2.2; viaNome = o.cru; } });
+        }
         if (nota === 3 && !erros && !dentro) nota = 2.5;   // todas as palavras começam palavras do item
         var it = x.it, vb = it.vb === 'completo' ? 0 : it.vb === 'curto' ? 1 : 2;
         var pontos = nota * 100 + erros * 60 + dentro * 10 + (ORDEM_K[it.k] || 0) * 3 + (it.k === 'no' ? vb : 0);
