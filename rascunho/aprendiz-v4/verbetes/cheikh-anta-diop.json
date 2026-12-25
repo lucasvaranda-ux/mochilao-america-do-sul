@@ -1,0 +1,239 @@
+{
+ "v": 1,
+ "no": "cheikh-anta-diop",
+ "lote": "g11ba",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Anta Diop",
+  "Shaykh Anta Diop"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Cheikh Anta Diop é o pesquisador senegalês que defendeu que o Egito antigo foi uma civilização negra africana, e que levou essa tese ao simpósio da UNESCO no Cairo, em 1974."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "1923: nasce no Senegal. 1946: vai estudar em Paris. 1954: apresenta a tese de que o Egito antigo foi povoado por negros; o doutorado sai em 1960.",
+      "1974: defende as ideias dele no simpósio da UNESCO no Cairo, ao lado de Théophile Obenga. Em Dacar, dirige o laboratório de radiocarbono, que data restos antigos. 1986: morre em Dacar."
+     ],
+     "afirma": [
+      "f4",
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O Nilo visto do sul",
+     "texto": [
+      "A humanidade nasceu na África, perto das nascentes do Nilo. Daí Diop tira a ideia central: os primeiros humanos tinham a pele escura, e o Nilo foi povoado do sul para o norte. O Egito, então, é filho da África, e não um vizinho de fora."
+     ],
+     "afirma": [
+      "f1"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g11ba-diop-nilo"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O simpósio do Cairo",
+     "texto": [
+      "No Cairo, em 1974, o desacordo sobre quem era o povo do Egito foi total. Mas na língua houve muito acordo: o simpósio recusou a ideia de que o egípcio dos faraós fosse uma língua semita e achou normal esperar línguas parentes na África. A própria UNESCO publicou o capítulo dele, com a nota de que nem todos aceitavam aquelas ideias."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Para a filosofia africana, Diop é um mestre. Para os críticos, as provas dele não aguentam o peso da tese: cópias antigas que se mostraram erradas, autores gregos pouco confiáveis, e escritores egípcios que nem falam de raça."
+     ],
+     "afirma": [
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g11ba-diop-filosofia"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "leitura",
+   "texto": "Diop parte da origem africana da humanidade, aceita depois de Leakey: há mais de 150 mil anos, gente igual à de hoje vivia perto dos grandes lagos, nas nascentes do Nilo. Pela lei de Gloger, quem evolui em clima quente e úmido tem pele escura; logo, os primeiros humanos eram negros, e as outras cores vieram depois, em outros climas. Para ele, o vale do Nilo foi povoado do sul para o norte.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Cheikh Anta Diop, Origem dos antigos egípcios, capítulo 1 da História Geral da África, volume 2 (UNESCO, 1981), em inglês",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "O simpósio da UNESCO sobre o povoamento do Egito antigo e a escrita meroítica se reuniu no Cairo de 28 de janeiro a 3 de fevereiro de 1974, com vinte estudiosos, entre eles Diop e Théophile Obenga. Houve muitas objeções às ideias de Diop, e na discussão entre a população homogênea, que ele defendia, e a população misturada, defendida por outros, ficou claro que o desacordo era total. Na língua, ao contrário, houve muita concordância: o simpósio recusou a ideia de que o egípcio dos faraós fosse uma língua semita, disse que a origem dele não se explica só pelo semita e que é normal esperar línguas parentes na África. A conclusão diz que nem todos levaram trabalhos comparáveis aos de Diop e Obenga, pesquisados com cuidado, e que por isso houve falta de equilíbrio na discussão.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Relatório do simpósio do Cairo de 1974, anexo ao capítulo 1 da História Geral da África, volume 2 (UNESCO, 1981)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Na lista de autores da História Geral da África, Diop aparece como especialista em ciências humanas, autor de muitas obras sobre a África e a origem do homem, e diretor do Laboratório de Radiocarbono da Universidade de Dacar. Uma nota do editor diz que as opiniões do capítulo são as que ele apresentou no Cairo e que não foram aceitas por todos os especialistas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "História Geral da África, volume 2 (UNESCO, 1981), nota do editor Gamal Mokhtar e lista de autores",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Diop nasceu em 29 de dezembro de 1923 em Thieytou, na região de Diourbel, no Senegal. Foi para Paris em 1946, estudou filosofia e química, apresentou em 1954 a tese de que o Egito antigo foi povoado por negros e se doutorou em 1960. Morreu em Dacar em 7 de fevereiro de 1986. A universidade de Dacar hoje tem o nome dele.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as fontes dela não foram abertas. A Wikipedia dá Nations nègres et culture em 1954, e a bibliografia da Stanford, em 1955. O ano em que a universidade recebeu o nome dele não está ali.",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Diop é visto como pioneiro por uns e criticado pelas provas por outros.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Lucius T. Outlaw Jr., na Stanford, e Luca Bussotti e Laura António Nhaueleque, na revista História, que resumem Frank Yurco e Mary Lefkowitz",
+   "lados": [
+    {
+     "texto": "Para a filosofia africana e afro-americana, a obra e a pessoa de Diop seguem como um grande recurso e um mentor; as pesquisas dele têm grandes consequências para a história das origens da filosofia ocidental.",
+     "de_quem": "Lucius T. Outlaw Jr., Stanford Encyclopedia of Philosophy",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Os críticos dizem que Diop se apoiou em cópias de pinturas feitas por Lepsius em 1840, que se mostraram erradas, e que Heródoto, muito citado pelos afrocentristas, não é um historiador de confiança. Os próprios escritores egípcios não falam de raça. Para Bussotti e Nhaueleque, o afrocentrismo inventa uma tradição histórica e usa as fontes de um jeito que choca com as regras básicas da história.",
+     "de_quem": "Frank Yurco e Mary Lefkowitz, segundo Luca Bussotti e Laura António Nhaueleque, que dão também a própria conclusão",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-cheikh-anta-diop-c1",
+   "tipo": "pergunta",
+   "frente": "No simpósio do Cairo, em 1974, em que ponto houve acordo com Diop e Obenga?",
+   "verso": "Na língua: o simpósio recusou que o egípcio dos faraós fosse uma língua semita e achou normal esperar línguas parentes na África. Sobre o povo do Egito, o desacordo foi total."
+  },
+  {
+   "id": "v-cheikh-anta-diop-c2",
+   "tipo": "pergunta",
+   "frente": "Para Diop, de que lado o vale do Nilo foi povoado?",
+   "verso": "Do sul para o norte, a partir das nascentes do Nilo, onde a humanidade teria nascido."
+  },
+  {
+   "id": "v-cheikh-anta-diop-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g11ba-diop-filosofia"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "História Geral da África, volume 2 (UNESCO, 1981), em inglês, no Internet Archive",
+    "url": "https://archive.org/details/unesco_general_history_africa_ii",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O capítulo 1 é do próprio Diop, e o anexo traz o relatório do simpósio do Cairo, com as objeções."
+  },
+  {
+   "livro": "l-v4-cheikh-anta-diop-origem",
+   "por_que": "O livro em que ele junta as provas, na tradução inglesa de 1974."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Cheikh Anta Diop, Origin of the ancient Egyptians, capítulo 1 de G. Mokhtar (org.), General History of Africa, volume 2: Ancient Civilizations of Africa (UNESCO, 1981), com o anexo Report of the symposium on The Peopling of Ancient Egypt, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/unesco_general_history_africa_ii",
+   "autor": "Cheikh Anta Diop",
+   "ano": 1981,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Lucius T. Outlaw Jr., Africana Philosophy, Stanford Encyclopedia of Philosophy",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/africana/",
+   "autor": "Lucius T. Outlaw Jr.",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Luca Bussotti e Laura António Nhaueleque, A invenção de uma tradição: as fontes históricas no debate entre afrocentristas e seus críticos, História (São Paulo) 37, 2018, na SciELO",
+   "tipo": "secundaria",
+   "url": "https://www.scielo.br/j/his/a/6nxr4VZpQnyZr6Whptt8V7P/?lang=pt",
+   "ano": 2018,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Cheikh Anta Diop",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+   "visto_em": "2026-12-25"
+  }
+ ]
+}

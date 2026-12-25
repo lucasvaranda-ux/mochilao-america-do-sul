@@ -1,0 +1,368 @@
+{
+ "v": 1,
+ "no": "revolucao-cientifica",
+ "lote": "g16ca",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Scientific Revolution",
+  "Nicolau Copérnico",
+  "Nicolaus Copernicus",
+  "Galileo Galilei",
+  "Francis Bacon",
+  "De revolutionibus",
+  "Sidereus nuncius",
+  "Mensageiro das Estrelas",
+  "Novum Organum",
+  "heliocentrismo"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em cem anos, de 1543 a 1642, muda o jeito de saber sobre a natureza. Copérnico põe o Sol parado no centro e a Terra girando em volta dele. Galileu aponta um telescópio para o céu e diz que o livro do universo está escrito em matemática. Bacon pede um novo instrumento para pensar, feito de experimentos, no lugar da lógica de Aristóteles."
+     ],
+     "afirma": [
+      "r1",
+      "r2",
+      "r3",
+      "r4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o livro no leito de morte (1543)",
+     "texto": [
+      "Nicolau Copérnico era cônego em Frombork. No livro Sobre as revoluções, ele diz que o Sol está parado no centro do universo e que a Terra gira em volta dele. Rheticus, que veio da Universidade de Wittenberg para estudar com ele, o convenceu a publicar e cuidou de quase toda a impressão, em Nuremberg. Em 24 de maio de 1543, Copérnico teve nas mãos, no leito de morte, um exemplar pronto.",
+      "Quem terminou a impressão foi Osiander, um pastor luterano. Ele pôs no começo um prefácio sem assinatura: aquilo seria só uma hipótese para fazer contas, que nem precisava ser verdadeira nem provável. O resto do livro diz o contrário."
+     ],
+     "afirma": [
+      "r1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: o telescópio de Pádua (1609 e 1610)",
+     "texto": [
+      "Galileu ensinava matemática na Universidade de Pádua, na república de Veneza, desde 1592. Em 1609, ouviu falar da luneta inventada na Holanda e fez uma melhor: as holandesas aumentavam duas ou três vezes, a dele, vinte. No fim do outono, apontou-a para o céu. A Lua tinha montanhas e vales, como a Terra. Manchas que pareciam nuvens eram muitas estrelas juntas. E Júpiter tinha quatro luas.",
+      "Ele correu para publicar tudo em março de 1610, no Mensageiro das Estrelas, e deu às luas de Júpiter o nome da família que governava a Toscana: estrelas Medíceas. Logo voltou para Florença, como matemático e filósofo do grão-duque. No mesmo ano, viu que Vênus tem fases, sinal de que gira em volta do Sol."
+     ],
+     "afirma": [
+      "r2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-revolucao-cientifica-lua"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Bacon: o novo instrumento (1620)",
+     "texto": [
+      "Na Inglaterra, Francis Bacon, que era lorde chanceler desde 1618, publicou em outubro de 1620 o Novum Organum, o novo instrumento. O nome vem do Organon, os livros de lógica de Aristóteles, que ele queria substituir.",
+      "Para Bacon, a mente se engana de quatro jeitos, que ele chamou de ídolos. Os \"ídolos da tribo\", no nome que ele deu, vêm da natureza humana, como achar que os sentidos mostram o mundo como ele é. Os da caverna são de cada um, pela educação e pela vida. Os do mercado vêm das palavras. Os do teatro vêm das doutrinas dos filósofos. O remédio era o experimento: os sentidos julgam só o experimento, e o experimento julga a coisa."
+     ],
+     "afirma": [
+      "r3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: o julgamento e o último livro (1632 a 1642)",
+     "texto": [
+      "O Diálogo sobre os dois máximos sistemas do mundo, de Galileu, saiu em Florença em 1632. Os dois sistemas são o de Ptolomeu e o de Copérnico, e o livro favorece o segundo sem dizer. A Inquisição proibiu a venda e chamou Galileu a Roma. Em junho de 1633, ele foi condenado por veemente suspeita de heresia, e a prisão virou prisão domiciliar perpétua, na casa dele em Arcetri, perto de Florença.",
+      "Lá ele escreveu o último livro, as Duas novas ciências, sobre a matéria e o movimento. O manuscrito saiu escondido da Itália e foi impresso na Holanda em 1638. Galileu morreu em 8 de janeiro de 1642."
+     ],
+     "afirma": [
+      "r5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17ee-fe-galileu",
+      "c-v4-g16ca-galileu-descartes",
+      "c-v4-g04ib-copernico-kepler"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1543,
+      "ate": 1642,
+      "marcos": [
+       {
+        "ano": 1543,
+        "data": "24 de maio",
+        "titulo": "Copérnico vê pronto o livro Sobre as revoluções",
+        "afirma": "r1"
+       },
+       {
+        "ano": 1610,
+        "data": "março",
+        "titulo": "Galileu publica o Mensageiro das Estrelas",
+        "afirma": "r2"
+       },
+       {
+        "ano": 1620,
+        "data": "outubro",
+        "titulo": "Bacon publica o Novum Organum",
+        "afirma": "r3"
+       },
+       {
+        "ano": 1623,
+        "titulo": "O ensaiador: o universo escrito em matemática",
+        "afirma": "r4"
+       },
+       {
+        "ano": 1633,
+        "data": "junho",
+        "titulo": "Galileu condenado pela Inquisição",
+        "afirma": "r5"
+       },
+       {
+        "ano": 1638,
+        "titulo": "As Duas novas ciências saem na Holanda",
+        "afirma": "r5"
+       },
+       {
+        "ano": 1642,
+        "data": "8 de janeiro",
+        "titulo": "Morre Galileu, em Arcetri",
+        "afirma": "r5"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "Houve mesmo uma revolução?",
+        "afirma": [
+         "r6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha de 1543 a 1642: o livro de Copérnico pronto em 24 de maio de 1543, o Mensageiro das Estrelas de Galileu em março de 1610, o Novum Organum de Bacon em outubro de 1620, O ensaiador em 1623, a condenação de Galileu em junho de 1633, as Duas novas ciências em 1638 e a morte de Galileu em 8 de janeiro de 1642. Embaixo, a pergunta dos historiadores: houve mesmo uma revolução?"
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O livro escrito em matemática",
+     "texto": [
+      "Em 1623, no livro O ensaiador, Galileu escreveu a frase que ficou como a marca da nova ciência. A filosofia está escrita no grande livro do universo, sempre aberto diante dos olhos. Mas só o entende quem aprende a língua em que ele foi escrito. Essa língua é a matemática, e as letras são triângulos, círculos e outras figuras da geometria. Sem elas, anda-se perdido num labirinto escuro.",
+      "A matemática de Galileu vinha, com algumas mudanças, da geometria das proporções do livro 6 dos Elementos de Euclides e de Arquimedes."
+     ],
+     "afirma": [
+      "r4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g16ca-euclides-galileu",
+      "c-v4-g16ca-aristoteles-bacon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Houve mesmo uma revolução?",
+     "texto": [
+      "Para o historiador Herbert Butterfield, em 1949, a revolução científica brilha mais do que tudo o que aconteceu desde o nascimento do cristianismo. Perto dela, o Renascimento e a Reforma viram episódios dentro da cristandade medieval.",
+      "Outros contam diferente. Pierre Duhem, em 1914, e outros depois dele viram continuidade: é difícil achar o corte com a Idade Média, porque os supostos revolucionários tinham um pé nas tradições antigas. Steven Shapin abriu um livro de 1996 assim: não existiu essa coisa chamada Revolução Científica, e este é um livro sobre ela."
+     ],
+     "afirma": [
+      "r6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "r1",
+   "tipo": "fato",
+   "texto": "Nicolau Copérnico (1473 a 1543), cônego do cabido de Frombork, propôs que o Sol está parado no centro do universo e que a Terra gira em volta dele. Rheticus, da Universidade de Wittenberg, foi estudar com ele, o convenceu a publicar Sobre as revoluções e cuidou de quase toda a impressão, na oficina de Johann Petreius, em Nuremberg; em 24 de maio de 1543, Copérnico teve nas mãos, no leito de morte, um exemplar pronto. Andreas Osiander, pastor luterano, terminou a impressão e pôs um prefácio sem assinatura dizendo que o livro oferecia uma hipótese, não um relato verdadeiro dos céus, e que essas hipóteses nem precisavam ser verdadeiras nem prováveis, o que contradiz o corpo da obra.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "r2",
+   "tipo": "fato",
+   "texto": "Em 1592, Galileu ganhou a cátedra de matemática da Universidade de Pádua, na república de Veneza. Em 1609 ouviu falar da luneta recém-inventada; as holandesas aumentavam duas ou três vezes, e ele logo fez uma que aumentava vinte. No fim do outono, já a usava para observar o céu: a superfície da Lua parecia montanhosa, as nebulosas eram muitas estrelas, e Júpiter tinha quatro satélites. Publicou tudo às pressas em março de 1610, no Sidereus nuncius (Mensageiro das Estrelas), e chamou as luas de Júpiter de estrelas Medíceas, em honra da família Médici, que governava a Toscana; voltou depois para Florença como matemático e filósofo-chefe do grão-duque. Ainda em 1610 viu que Vênus tem fases, sinal de que gira em volta do Sol.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "r3",
+   "tipo": "fato",
+   "texto": "Francis Bacon (1561 a 1626) foi feito lorde chanceler em janeiro de 1618. O Novum Organum, publicado em outubro de 1620 como parte da Instauratio magna, tirou o nome do Organon, as obras de lógica de Aristóteles, que ele queria substituir. Nele, Bacon descreve quatro ídolos que enganam a mente: os \"ídolos da tribo\", como ele os chamou, que vêm da natureza humana, como supor que os sentidos espelham o mundo; os da caverna, de cada indivíduo, pela educação e pelas circunstâncias; os do mercado, das palavras; e os do teatro, das doutrinas dos filósofos, entre elas a de Aristóteles. O caminho eram os experimentos: os sentidos julgam só o experimento, e o experimento julga a coisa.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "r4",
+   "tipo": "fato",
+   "texto": "Em O ensaiador (1623), Galileu escreve que a filosofia está escrita no grande livro do universo, que fica sempre aberto diante dos olhos, mas que só se entende quem aprende a língua e as letras em que ele está escrito: a língua é a matemática, e as letras são triângulos, círculos e outras figuras geométricas, sem as quais não se entende uma palavra e se anda perdido num labirinto escuro. A matemática com que Galileu descreveu a matéria e o movimento vinha, um pouco mudada, da geometria das proporções do livro 6 dos Elementos de Euclides e de Arquimedes.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "r5",
+   "tipo": "fato",
+   "texto": "Os dois sistemas do Diálogo de Galileu são o de Ptolomeu e o de Copérnico, e o texto favorece claramente, mas não abertamente, o segundo. A impressão terminou em Florença em fevereiro de 1632; logo depois a Inquisição proibiu a venda e chamou Galileu a Roma. Em junho de 1633 ele foi condenado por veemente suspeita de heresia, e a pena de prisão foi trocada na hora por prisão domiciliar perpétua, na casa dele em Arcetri, perto de Florença. Ali escreveu as Duas novas ciências, cujo manuscrito saiu escondido da Itália e foi impresso na Holanda pelos Elzevier em 1638. Galileu morreu em 8 de janeiro de 1642.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "r6",
+   "tipo": "disputa",
+   "texto": "Os historiadores não concordam que tenha existido uma Revolução Científica, no singular.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Herbert Butterfield, Pierre Duhem e Steven Shapin, segundo Thomas Nickles, no verbete Scientific Revolutions da Stanford Encyclopedia of Philosophy",
+   "lados": [
+    {
+     "texto": "Para Herbert Butterfield, em The Origins of Modern Science (1949), a revolução científica brilha mais do que tudo desde o nascimento do cristianismo e reduz o Renascimento e a Reforma a episódios dentro da cristandade medieval.",
+     "de_quem": "Herbert Butterfield (1949)",
+     "fonte": "s4"
+    },
+    {
+     "texto": "Para os que defendem a continuidade, como Pierre Duhem (1914), é difícil achar um corte com as práticas da Idade Média e do Renascimento, porque os supostos revolucionários tinham um pé nas tradições antigas e se apoiavam muito no trabalho de quem veio antes. Steven Shapin abriu o livro The Scientific Revolution, de 1996, assim: não existiu essa coisa chamada Revolução Científica, e este é um livro sobre ela.",
+     "de_quem": "Pierre Duhem (1914) e Steven Shapin (1996)",
+     "fonte": "s4"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-revolucao-cientifica-c1",
+   "tipo": "pergunta",
+   "frente": "O que Galileu viu pelo telescópio e contou no Mensageiro das Estrelas, em 1610?",
+   "verso": "Montanhas e vales na Lua, muitas estrelas onde se viam manchas de nuvem e quatro luas em volta de Júpiter.",
+   "img": "i-v4-revolucao-cientifica-lua"
+  },
+  {
+   "id": "v-revolucao-cientifica-c2",
+   "tipo": "pergunta",
+   "frente": "Para Galileu, em que língua está escrito o grande livro do universo?",
+   "verso": "Na matemática. As letras são triângulos, círculos e outras figuras da geometria."
+  },
+  {
+   "id": "v-revolucao-cientifica-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g16ca-galileu-descartes"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Galileu, The Sidereal Messenger, tradução de Edward Stafford Carlos (1880), no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/46036",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O livrinho de 1610 inteiro, em inglês, com as observações da Lua e das luas de Júpiter noite a noite."
+  },
+  {
+   "site": {
+    "titulo": "Francis Bacon, Novum Organum, em inglês, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/45988",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O livro dos quatro ídolos; eles estão no começo do primeiro livro de aforismos."
+  },
+  {
+   "site": {
+    "titulo": "Francis Bacon, New Atlantis, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/2434",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A utopia de Bacon, publicada depois da morte dele, com a Casa de Salomão, uma casa de sábios que estudam a natureza juntos."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "de-onde-veio-o-mundo"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Sheila Rabin, Nicolaus Copernicus, Stanford Encyclopedia of Philosophy (revisão de 2023)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/copernicus/",
+   "autor": "Sheila Rabin",
+   "ano": 2023,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "David Marshall Miller e Peter Machamer, Galileo Galilei, Stanford Encyclopedia of Philosophy (revisão de 2025)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/galileo/",
+   "autor": "David Marshall Miller",
+   "ano": 2025,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Markku Peltonen, Francis Bacon, Stanford Encyclopedia of Philosophy (2025)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/francis-bacon/",
+   "autor": "Markku Peltonen",
+   "ano": 2025,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Thomas Nickles, Scientific Revolutions, Stanford Encyclopedia of Philosophy (revisão de 2017)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/scientific-revolutions/",
+   "ano": 2017,
+   "visto_em": "2026-12-25",
+   "autor": "Thomas Nickles"
+  }
+ ],
+ "sobre": "Lote g16ca (G16), 25/12/2026: verbete curto, molde episodio, de um esqueleto antigo. É uma porta: o julgamento de Galileu está contado no verbete ciencia-e-fe, Kepler tem verbete próprio, e as ligações com o hermetismo, a alquimia de Newton, a Atlântida de Bacon e o universo da ciência já existem em outros lotes. Fontes: os verbetes da Stanford Encyclopedia sobre Copérnico, Galileu, Bacon e as revoluções científicas. A Lua vem do Commons pela miniatura de 500 px, porque o Special:FilePath respondeu 429 duas vezes. A imagem do frontispício do Diálogo (Stefano della Bella, 1632) no Met ficou de fora: o servidor de imagens do Met redireciona para images2.metmuseum.org, que o proxy desta sessão recusa."
+}

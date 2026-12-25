@@ -1,0 +1,240 @@
+{
+ "v": 1,
+ "no": "san-agustin",
+ "lote": "g12ba",
+ "molde": "povo",
+ "tamanho": "curto",
+ "nomes": [
+  "San Agustín Archaeological Park",
+  "Parque Arqueológico de San Agustín",
+  "cultura de San Agustín",
+  "Mesitas",
+  "Alto de los Ídolos",
+  "Alto de las Piedras"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "San Agustín é o lugar, no alto rio Magdalena, no sul da Colômbia, onde, entre 1 e 900 d.C., gente que vivia em sítios espalhados pelas encostas fez túmulos grandes e os guardou com estátuas de pedra, com traços de gente e de bichos."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-vive",
+   "titulo": "Como vive e crê",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-san-agustin-mesita-a"
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Casas espalhadas, túmulos no alto",
+     "texto": [
+      "No alto Magdalena, entre 1 e 900 d.C., apareceram em vários lugares túmulos elaborados com escultura monumental. É o sinal de que ali nasciam chefias, com gente acima de gente. O conjunto mais impressionante fica em Mesitas, perto da cidade de San Agustín.",
+      "Em volta dos túmulos de Mesitas, os arqueólogos contaram 75 casas, espalhadas por 2,7 quilômetros quadrados. Cada família plantava a terra junto da própria casa. Não havia aldeias com limites: eram sítios soltos pela serra."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Prestígio sem riqueza",
+     "texto": [
+      "Para Berrey, Drennan e Peterson, quem mandava ali não juntou riqueza. As diferenças de padrão de vida não se espalharam pelas casas, como em Oaxaca, no México. O poder, quando veio, andou com a crença e com o rito: os grandes túmulos são de gente de prestígio, não de gente rica."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "As estátuas",
+     "texto": [
+      "As estátuas têm corpo de gente, pernas curtas e, muitas vezes, traços de bichos, como jacaré, morcego e onça. Eram pintadas de amarelo, vermelho, preto e branco; hoje só algumas guardam a cor. A mais alta, no Alto de los Ídolos, em Isnos, tem 7 metros. No Alto de las Piedras fica a estátua chamada Doble Yo, o Eu Duplo."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "encontro",
+   "titulo": "O encontro com os de fora",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "O primeiro a descrever as estátuas foi um frade espanhol, Juan de Santa Gertrudis, que passou por San Agustín em 1756 e as pôs no livro Maravillas de la naturaleza.",
+      "Em 1913, o etnólogo alemão Konrad Theodor Preuss escavou ali a pedido do Museu Etnológico de Berlim. Levou 21 das esculturas menores, que chegaram a Berlim em 1919 e entraram na coleção do museu."
+     ],
+     "afirma": [
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje, na voz deles",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "O parque fica junto da cidade de San Agustín, no maciço de onde saem as três cordilheiras da Colômbia, e é patrimônio mundial desde 1995. Os restos dos povos antigos se espalham por mais de 300 quilômetros quadrados, dos dois lados do cânion do Magdalena.",
+      "As 21 estátuas continuam em Berlim. Em 2022, o governo da Colômbia anunciou que pediria formalmente a volta delas ao Humboldt Forum, que sucedeu o Museu Etnológico."
+     ],
+     "afirma": [
+      "f6",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g12ba-san-agustin-rapa-nui"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Nas montanhas íngremes do alto Magdalena, na Colômbia, durante o período Clássico Regional (de 1 a 900 d.C.), apareceram em vários lugares numerosos túmulos elaborados acompanhados de escultura monumental, anunciando o surgimento de uma organização social hierárquica. Os mais impressionantes e conhecidos ficam em Mesitas, perto da cidade de San Agustín.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Entre os túmulos de Mesitas e em volta deles havia 75 casas do Clássico Regional, espalhadas por uma área de 2,7 quilômetros quadrados, uma densidade de 1,4 pessoa por hectare. Esse espaçamento deixava cada família viver da lavoura da terra junto da casa. O alto Magdalena é um exemplo arqueológico de sítios espalhados em que não existiam aldeias ou comunidades locais separadas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "leitura",
+   "texto": "No alto Magdalena, a troca de bens entre as casas era muito pequena, e quase não havia como desviar bens para uma elite. As diferenças no padrão de vida não se espalharam pelas casas, como em Oaxaca, embora a região tivesse ofícios especializados ligados à elite, na forma de estátuas monumentais. Quando surgiu uma economia política, ela foi movida pela crença religiosa e pelo rito, e se materializou em lugares de cerimônia e em túmulos de pessoas de prestígio, mas não ricas.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "C. Adam Berrey, Robert D. Drennan e Christian E. Peterson (2021), que comparam o alto Magdalena com Oaxaca, Barinas e outros lugares",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "As estátuas de San Agustín têm traços de gente e de bichos (como jacarés, morcegos e onças) e pernas curtas. Foram achadas cerca de 300, e o parque tem mais de 600. Eram pintadas de cores vivas, sobretudo amarelo, vermelho, preto e branco, e hoje poucas guardam a cor. A mais alta, de 7 metros, fica no Alto de los Ídolos, a 4 quilômetros da cidade de Isnos; no Alto de las Piedras fica a estátua conhecida como Doble Yo.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os livros e reportagens que ela cita não foram abertos. Os números de estátuas variam conforme a passagem (cerca de 300 achadas, mais de 600 no parque), e a medida da mais alta aparece também como 23 pés.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "As estátuas foram descritas pela primeira vez por um frade espanhol, Juan de Santa Gertrudis (1724 a 1799), que passou por San Agustín em meados de 1756 e escreveu sobre elas na obra Maravillas de la naturaleza. Em 1913, o etnólogo alemão Konrad Theodor Preuss dirigiu uma escavação na área a pedido do Museu Etnológico de Berlim; levou 21 esculturas menores, que chegaram a Berlim em 1919 e entraram nas coleções do museu. Em 2022, o governo da Colômbia anunciou formalmente que pediria a volta das estátuas ao Humboldt Forum, o sucessor do Museu Etnológico de Berlim.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o artigo de Verónica Montero Fayad (2016) e as reportagens que ela cita não abriram daqui. Outras reportagens, vistas só pelo resumo da busca, dão outras datas para a saída das estátuas (1914, 1915 a 1923) e falam em mais peças; também contam que moradores de San Agustín pediram a volta em 2012 e protestaram em 2013 contra a ida de outras estátuas a Bogotá. Nada disso entrou no texto sem a fonte aberta.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "O Parque Arqueológico de San Agustín fica perto da cidade de San Agustín, no departamento de Huila, na bacia alta do rio Magdalena, no sopé do Maciço Colombiano, de onde saem as três cordilheiras dos Andes que cruzam o país. Os restos dos grupos antigos estão espalhados por mais de 300 quilômetros quadrados, em platôs dos dois lados do cânion do Magdalena. O parque foi declarado Patrimônio Mundial da Unesco em 1995.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; a ficha da Unesco, que ela cita, respondeu 403 daqui. A voz de quem mora em San Agustín e em Isnos sobre o parque não está nesta fonte.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-san-agustin-c1",
+   "tipo": "pergunta",
+   "frente": "Em Mesitas, perto de San Agustín, os chefes antigos juntaram riqueza?",
+   "verso": "Pelo que as casas mostram, não. Os grandes túmulos são de gente de prestígio, e o poder andou com a crença e o rito."
+  },
+  {
+   "id": "v-san-agustin-c2",
+   "tipo": "pergunta",
+   "frente": "Quem levou 21 estátuas de San Agustín para Berlim, e quando elas chegaram lá?",
+   "verso": "O etnólogo alemão Konrad Theodor Preuss, que escavou ali em 1913. As estátuas chegaram a Berlim em 1919."
+  },
+  {
+   "id": "v-san-agustin-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ba-san-agustin-megalitos"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Local economies and household spacing in early chiefdom communities (PLOS One, 2021)",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0252532",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O artigo aberto que compara as casas de Mesitas com as de Oaxaca, da Venezuela, da China, da Anatólia e do Níger."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "o-que-e-belo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém de San Agustín ou de Isnos nem por uma arqueóloga do alto Magdalena."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "C. Adam Berrey, Robert D. Drennan e Christian E. Peterson, Local economies and household spacing in early chiefdom communities, PLOS One 16 (2021)",
+   "tipo": "secundaria",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0252532",
+   "autor": "C. Adam Berrey, Robert D. Drennan e Christian E. Peterson",
+   "ano": 2021,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete San Agustín Archaeological Park",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/San_Agust%C3%ADn_Archaeological_Park",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g12ba (G12, faixa I), etapa 4. A voz de hoje dos moradores de San Agustín (o pedido de 2012 e o protesto de 2013 contra a ida de estátuas a Bogotá) e o artigo de Montero Fayad (2016) ficaram de fora: elespectador.com, cancilleria.gov.co, hyperallergic.com, lasillavacia.com e revistas.icanh.gov.co não abriram daqui; vale pedir esses hosts e completar a seção Hoje. Foto: Mesita A, de Bernard Gagnon (Commons, CC BY-SA 4.0)."
+}

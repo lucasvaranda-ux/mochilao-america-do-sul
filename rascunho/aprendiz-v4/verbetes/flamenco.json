@@ -1,0 +1,350 @@
+{
+ "v": 1,
+ "no": "flamenco",
+ "lote": "g10bb",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "cante jondo",
+  "duende",
+  "cante flamenco",
+  "baile flamenco",
+  "Juego y teoría del duende",
+  "Teoría y juego del duende",
+  "Concurso de Cante Jondo",
+  "café cantante"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "O flamenco junta canto, dança e violão: o cante, o baile e o toque. Vem da Andaluzia, no sul da Espanha, com raízes em Múrcia e na Estremadura, e os gitanos tiveram papel essencial na sua formação. Passa de pais para filhos, em famílias e em clubes. Desde 2010 está na lista do patrimônio da humanidade da UNESCO."
+     ],
+     "afirma": [
+      "f1"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10ed-rom-flamenco"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Uma noite com as gitanas",
+     "texto": [
+      "Nas Cartas marruecas, de José Cadalso, um moço conta uma noite num cortijo, uma casa de fazenda. Os amigos se juntaram para uma caçada e passam a noite jogando, jantando, cantando e dançando, com umas gitanas e as famílias delas. O tio Gregorio faz cigarros e anima com palmas quem dança.",
+      "A noite acaba num barulho de fumaça, gritos e palmas. O violão está desafinado, e as gitanas brigam para saber qual delas vai tocar o polo para Preciosilla dançar. É o registro mais antigo dessa música."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1774,
+      "ate": 2010,
+      "marcos": [
+       {
+        "ano": 1774,
+        "titulo": "O registro mais antigo, nas Cartas marruecas",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1847,
+        "titulo": "Um jornal chama o gênero gitano de flamenco",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1881,
+        "titulo": "Silverio abre o café cantante em Sevilha",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1922,
+        "titulo": "O concurso de cante jondo de Granada",
+        "afirma": "f3"
+       },
+       {
+        "ano": 1933,
+        "titulo": "Lorca fala do duende em Buenos Aires",
+        "afirma": "f4"
+       },
+       {
+        "ano": 2010,
+        "titulo": "A UNESCO inscreve o flamenco",
+        "afirma": "f1"
+       }
+      ],
+      "lados": [
+       {
+        "titulo": "De onde vem o nome",
+        "afirma": [
+         "f5"
+        ]
+       },
+       {
+        "titulo": "Pureza ou mistura",
+        "afirma": [
+         "f6"
+        ]
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1774 a 2010. 1774: o registro mais antigo, nas Cartas marruecas. 1847: um jornal chama de flamenco o gênero gitano. 1881: Silverio Franconetti abre o café cantante em Sevilha. 1922: o concurso de cante jondo de Granada. 1933: Lorca fala do duende em Buenos Aires. 2010: a UNESCO inscreve o flamenco. Embaixo, dois debates: de onde vem o nome, e pureza ou mistura."
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Do café cantante ao concurso",
+     "texto": [
+      "Em 1847, um jornal chama de flamenco o gênero gitano. Em 1881, o cantor Silverio Franconetti abre em Sevilha o primeiro café cantante, e ali nasce o cantor profissional. De 1920 a 1955, o flamenco enche teatros e praças de touros com o nome de ópera flamenca.",
+      "Em 1922, o poeta Federico García Lorca e o compositor Manuel de Falla fazem em Granada um concurso de cante jondo, o canto fundo, só para amadores. Ganham El Tenazas, um cantor aposentado, e um menino de oito anos de Sevilha, que vai ficar famoso como Manolo Caracol."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "O duende",
+     "texto": [
+      "Em 1933, numa conferência em Buenos Aires, Lorca pensou o duende, o encanto misterioso que a Andaluzia vê no flamenco. Ele o definiu com palavras de Goethe: um poder misterioso que todos sentem e nenhum filósofo explica.",
+      "Lorca cita o cantor Manuel Torre: tudo o que tem sons negros tem duende. E diz que o duende não está na garganta. Sobe por dentro, da planta dos pés."
+     ],
+     "afirma": [
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10bb-flamenco-blues"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Gitano, árabe ou flamengo?",
+     "texto": [
+      "Flamenco também quer dizer flamengo, e ninguém sabe ao certo por quê. O viajante George Borrow ouviu, nos anos 1830, que os gitanos eram chamados de flamencos; uma linha liga o nome ao preconceito contra eles. Blas Infante via na palavra o árabe fellah mengu, o lavrador fugido. Felipe Pedrell a ligava aos cantores flamengos que Carlos I trouxe em 1516."
+     ],
+     "afirma": [
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g10bb-flamenco-al-andalus"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A pureza que nunca houve?",
+     "texto": [
+      "Falla e Lorca viam o flamenco como folclore e temiam que o sucesso nos palcos matasse as raízes mais puras. Por isso o concurso de 1922 só aceitou amadores.",
+      "Outros contam diferente: o concurso teve pouco eco, e os dois buscaram uma pureza que nunca existiu numa arte feita de mistura e da invenção de cada artista."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "A UNESCO inscreveu o flamenco em 2010 na lista do patrimônio imaterial da humanidade, a pedido da Espanha. A ficha o descreve como uma arte que junta canto (cante), dança (baile) e violão (toque). A Andaluzia é o coração do flamenco, com raízes em Múrcia e na Estremadura. O canto é de homens e de mulheres, de preferência sentados e sem coro; o violão há muito deixou de ser só acompanhamento. O flamenco é tocado em festas religiosas, ritos, cerimônias de igreja e festas de família. É marca de identidade de muitos grupos, sobretudo da comunidade gitana, que teve papel essencial na sua formação, e passa por famílias, grupos e clubes de flamenco.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Na carta 7 das Cartas marruecas de José Cadalso (edição de 1796), um moço conta uma noite num cortijo, uma casa de fazenda, onde os amigos se juntaram para uma caçada e passavam a noite jogando, jantando, cantando e dançando, com umas gitanas e as famílias delas. O tio Gregorio fazia cigarros, animava com palmas quem dançava e brindava com vinho. A noite acaba num barulho de fumaça, gritos e palmas, com o violão desafinado e as gitanas brigando sobre qual delas tocaria o polo para Preciosilla dançar.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "O registro mais antigo da música flamenca é de 1774, nas Cartas marruecas de José Cadalso. A palavra flamenco para essa música aparece num jornal em 1847, que a chama de gênero gitano. Em 1881, Silverio Franconetti abriu em Sevilha o primeiro café cantante, onde nasceu o cantor profissional. De 1920 a 1955, o flamenco foi aos teatros e às praças de touros como ópera flamenca. Em 1922, o poeta Federico García Lorca e o compositor Manuel de Falla fizeram em Granada um concurso de cante jondo só para amadores, com o júri presidido por Antonio Chacón; ganharam El Tenazas, cantor aposentado de Morón de la Frontera, e Manuel Ortega, um menino de oito anos de Sevilha, que ficaria famoso como Manolo Caracol.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, numa seção marcada como discutida; as fontes dela não foram abertas nesta pesquisa. A edição das Cartas marruecas lida aqui é de 1796; o ano de 1774 vem da Wikipedia.",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Numa conferência em Buenos Aires, em 1933, Federico García Lorca pensou o duende, a palavra da Andaluzia para o encanto misterioso da arte. Ele o definiu com palavras de Goethe: um poder misterioso que todos sentem e nenhum filósofo explica. Lorca cita o cantor Manuel Torre: tudo o que tem sons negros tem duende. Para ele, o duende não está na garganta: sobe por dentro, da planta dos pés.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês: o verbete Flamenco dá a frase de Goethe citada por Lorca; o verbete Duende dá Buenos Aires, 1933, Manuel Torre e a planta dos pés. A conferência de Lorca não foi aberta nesta pesquisa. O título vem nas duas ordens, Juego y teoría del duende e Teoría y juego del duende.",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "De onde vem o nome flamenco, que em espanhol também quer dizer flamengo? Há três explicações.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, numa seção marcada como discutida; as fontes dela não foram abertas nesta pesquisa.",
+   "de_quem": "George Borrow, Cristina Cruces-Roldán, Blas Infante, Felipe Pedrell e Carlos Almendros, segundo a Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "O viajante inglês George Borrow, nos anos 1830, ouviu que os gitanos da Espanha também eram chamados de flamencos, porque alemão e flamengo eram tidos, por engano, como a mesma coisa. A flamencóloga Cristina Cruces-Roldán acha, um ano antes, uma festa gitana em Madri chamada de flamenca. Para essa linha, a origem do nome está no preconceito contra os gitanos.",
+     "de_quem": "George Borrow e Cristina Cruces-Roldán, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Blas Infante, em Orígenes de lo flamenco, via na palavra uma deformação do árabe fellah mengu, o lavrador fugido. Essa ideia tem pouca aceitação.",
+     "de_quem": "Blas Infante, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Felipe Pedrell e Carlos Almendros ligavam a palavra aos cantores flamengos que o rei Carlos I trouxe para a Espanha em 1516. Essa hipótese teve menos sucesso.",
+     "de_quem": "Felipe Pedrell e Carlos Almendros, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "disputa",
+   "texto": "O concurso de cante jondo de Granada, em 1922, salvou a raiz do flamenco ou buscou uma pureza que não existia?",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, numa seção marcada como discutida; as fontes dela não foram abertas nesta pesquisa.",
+   "de_quem": "Manuel de Falla e Federico García Lorca, e a leitura que a Wikipedia em inglês resume",
+   "lados": [
+    {
+     "texto": "Falla e Lorca viam o flamenco como folclore, não como espetáculo, e temiam que o sucesso nos palcos acabasse com as raízes mais puras e fundas. Por isso o concurso só aceitou amadores e deixou de fora os cantos de festa, que eles não achavam jondos.",
+     "de_quem": "Manuel de Falla e Federico García Lorca, segundo a Wikipedia em inglês",
+     "fonte": "s3"
+    },
+    {
+     "texto": "O concurso teve pouco eco. Falla e Lorca não entenderam que o flamenco já era uma arte profissional e buscaram em vão uma pureza que nunca existiu numa arte feita de mistura e de invenção de cada artista.",
+     "de_quem": "a leitura que a Wikipedia em inglês resume, sem dizer de quem",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-flamenco-c1",
+   "tipo": "pergunta",
+   "frente": "O que são o cante, o baile e o toque?",
+   "verso": "O canto, a dança e o violão: as três partes do flamenco."
+  },
+  {
+   "id": "v-flamenco-c2",
+   "tipo": "pergunta",
+   "frente": "Como Lorca definiu o duende, com palavras de Goethe?",
+   "verso": "Um poder misterioso que todos sentem e nenhum filósofo explica."
+  },
+  {
+   "id": "v-flamenco-c3",
+   "tipo": "pergunta",
+   "frente": "Quem ganhou o concurso de cante jondo de Granada, em 1922?",
+   "verso": "El Tenazas, um cantor aposentado de Morón de la Frontera, e um menino de oito anos, Manuel Ortega, depois famoso como Manolo Caracol."
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "UNESCO, Flamenco (patrimônio imaterial, 2010)",
+    "url": "https://ich.unesco.org/en/RL/flamenco-00363",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A ficha do flamenco, com o cante, o baile e o toque."
+  },
+  {
+   "site": {
+    "titulo": "José Cadalso, Cartas marruecas (edição de 1796), no Internet Archive",
+    "url": "https://archive.org/details/cartasmarruecas00cadagoog",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A carta 7, com a noite no cortijo e as gitanas."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-belo",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um artista ou estudioso do flamenco, gitano ou não."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial: Flamenco (inscrito em 2010)",
+   "tipo": "secundaria",
+   "url": "https://ich.unesco.org/en/RL/flamenco-00363",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "José Cadalso, Cartas marruecas (Madri, edição de 1796), carta 7, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/cartasmarruecas00cadagoog",
+   "autor": "José Cadalso",
+   "ano": 1796,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Flamenco (seções Etymology e History)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Flamenco",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Wikipedia em inglês, verbete Duende (art)",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Duende_(art)",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Etapa 4 (25/12/2026). Molde episódio, porque o nó é um período (do fim do século 18 até hoje). A carta 7 de Cadalso foi lida no Internet Archive (o texto digitalizado é ruim, mas legível). A conferência de Lorca e os estudos de flamencologia não foram abertos: es.wikipedia e os sites espanhóis estão fora da rede desta sessão. Sem imagem: a foto do café cantante de Emilio Beauchy (Commons, CC BY-SA) não baixou, porque o Commons respondeu 429 duas vezes e a miniatura sai por thumb.wikimedia.org, fora da rede desta sessão. Conferido em 25/12/2026: UNESCO, a carta 7 de Cadalso e as duas páginas da Wikipedia relidas; ajustada a origem do nome (a Wikipedia não diz que a ligação com o preconceito é a mais aceita)."
+}

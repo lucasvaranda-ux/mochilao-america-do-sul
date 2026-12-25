@@ -1,0 +1,311 @@
+{
+ "v": 1,
+ "no": "arte-romana",
+ "lote": "g01ca",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Roman art",
+  "Arte da Roma antiga",
+  "Retrato romano",
+  "Imagines",
+  "Retratos do Faium",
+  "Fayum portraits",
+  "Concreto romano",
+  "Pozolana",
+  "Opus caementicium"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "A arte romana começa num rosto: a máscara do antepassado, fiel na forma e na cor, guardada em casa e levada nos funerais. Depois vieram as estátuas gregas tomadas na guerra, e uma cidade de tijolo que Augusto se gabou de deixar de mármore."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o rosto do antepassado",
+     "texto": [
+      "Políbio descreve um costume das grandes famílias de Roma. Quando morre um homem ilustre, um filho ou parente faz o elogio dele na tribuna do fórum. Depois do enterro, a imagem do morto vai para o lugar mais visível da casa, num nicho de madeira.",
+      "A imagem é uma máscara feita com fidelidade extraordinária, na forma e na cor. Nos funerais seguintes, as máscaras saem de novo, no rosto de homens da mesma altura e do mesmo porte, vestidos com a toga do cargo de cada antepassado. Para Políbio, nada inspira mais um jovem do que ver juntos os homens que ganharam glória, como se estivessem vivos."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: as estátuas de Siracusa",
+     "texto": [
+      "O general Marcelo tomou Siracusa, na Sicília, e levou para Roma as estátuas e as pinturas que enfeitavam a cidade. Tito Lívio diz que daí nasceu o entusiasmo de Roma pelas obras de arte gregas, e com ele o costume de saquear qualquer edifício, sagrado ou não.",
+      "Antes disso, conta Plutarco, Roma não tinha nem conhecia obras tão finas. Estava cheia de armas tomadas aos inimigos, de despojos de sangue e de troféus."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01ib-arte-grega-roma"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: uma cidade de mármore",
+     "texto": [
+      "Mais tarde, Augusto embelezou tanto a cidade, que antes sofria com enchentes e incêndios e não tinha a beleza devida a um império, que pôde se gabar, conta Suetônio, de deixar de mármore a Roma que tinha recebido de tijolo.",
+      "A força não estava só no mármore. Vitrúvio, num tratado de arquitetura, fala de um pó que se acha perto de Baias e das cidades em volta do Vesúvio. Misturado com cal e pedra miúda, ele dá força às construções, e até os pilares erguidos dentro do mar endurecem debaixo da água."
+     ],
+     "afirma": [
+      "f5",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-arte-romana-retrato-faium"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Os rostos do Faium",
+     "texto": [
+      "No Egito governado por Roma, o clima seco guardou retratos pintados em madeira. São os retratos do Faium, nome da região do norte do Egito onde muitos foram achados. O do Art Institute de Chicago, do século 2, mostra um homem com uma coroa de hera dourada.",
+      "O pintor usou encáustica, pigmento misturado com cera, que dá relevo e não desbota no clima seco. Também aqui o que importa é o rosto de uma pessoa: o museu fala de retratos muito individuais e vivos, que mostram a riqueza de quem foi pintado pela roupa e pelas joias."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g01ca-arte-romana-faium",
+      "c-v4-g01ca-arte-romana-renascimento"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Siracusa em Roma: dois lados",
+     "texto": [
+      "Plutarco conta que as estátuas de Siracusa dividiram Roma. O povo gostou mais de Marcelo, que enfeitou a cidade com obras de graça e beleza gregas. E Marcelo se orgulhava, até diante dos gregos, de ter ensinado os romanos ignorantes a admirar e honrar as obras da Grécia.",
+      "Os mais velhos preferiam Fábio Máximo. Ao tomar Tarento, ele levou o dinheiro, mas deixou as estátuas no lugar, dizendo: deixemos aos tarentinos os seus deuses irados. Para esses romanos, Marcelo fazia até os deuses desfilarem como cativos nos triunfos, e deixava ocioso e falador, a discutir arte e artistas, um povo acostumado só à guerra e à lavoura."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "Políbio conta que, quando morre em Roma um homem ilustre, o filho ou um parente faz o elogio dele na tribuna do fórum. Depois do enterro, a família põe a imagem do morto no lugar mais visível da casa, num nicho de madeira. A imagem é uma máscara feita com fidelidade extraordinária, na forma e na cor. Nos funerais da família, essas máscaras vão no rosto de homens que se parecem com os mortos na altura e no porte, vestidos com a toga do cargo que cada um teve. Para Políbio, não há espetáculo que inspire mais um jovem do que ver juntas as imagens dos homens que ganharam glória, como se vivessem e respirassem.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "Tito Lívio conta que Marcelo, depois de tomar Siracusa, levou para Roma os enfeites da cidade, as estátuas e as pinturas que ela tinha em abundância. Eram despojos de guerra, diz ele, mas daí veio o começo do entusiasmo pelas obras de arte gregas e, por consequência, a licença de saquear todo tipo de edifício, sagrado ou profano.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "disputa",
+   "texto": "Plutarco conta que, antes de Marcelo trazer as obras de Siracusa, Roma não tinha nem conhecia obras tão finas e estava cheia de armas bárbaras, despojos de sangue e troféus. E registra que a novidade teve dois lados em Roma.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Marcelo e o povo de um lado, os romanos mais velhos e Fábio Máximo do outro, segundo Plutarco",
+   "lados": [
+    {
+     "texto": "O povo gostou mais de Marcelo, porque ele enfeitou a cidade com obras de graça, encanto e fidelidade gregas. Marcelo se orgulhava, até diante dos gregos, de ter ensinado os romanos ignorantes a admirar e honrar as obras belas e maravilhosas da Grécia.",
+     "de_quem": "Marcelo e o povo de Roma, segundo Plutarco, Vida de Marcelo 21.3 e 21.5",
+     "fonte": "s3"
+    },
+    {
+     "texto": "Os mais velhos preferiam Fábio Máximo, que ao tomar Tarento levou o dinheiro mas deixou as estátuas no lugar, dizendo: deixemos aos tarentinos os seus deuses irados. Eles culpavam Marcelo por fazer até os deuses desfilarem como cativos nos triunfos, e por deixar ocioso e falador, a discutir arte e artistas boa parte do dia, um povo acostumado só à guerra e à lavoura.",
+     "de_quem": "os romanos mais velhos e Fábio Máximo, segundo Plutarco, Vida de Marcelo 21.3 a 21.5",
+     "fonte": "s3"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Vitrúvio descreve um pó que se acha perto de Baias e das cidades em volta do monte Vesúvio. Misturado com cal e pedra miúda, ele dá força às construções, e até os pilares feitos com ele dentro do mar endurecem debaixo da água. Para Vitrúvio, a razão é o fogo debaixo daquelas montanhas, que deixa a terra leve e seca.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Suetônio escreve que Augusto embelezou tanto a cidade, que não tinha a beleza devida à grandeza do império e sofria com enchentes e incêndios, que pôde se gabar com razão de deixar de mármore a cidade que tinha recebido de tijolo.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "O Art Institute de Chicago guarda o retrato de um homem com uma coroa de hera, pintado no Egito no período romano, no começo ou em meados do século 2, em cera, pigmentos e ouro sobre madeira de tília. Ele pertence ao grupo dos retratos do Faium, nome da região do norte do Egito onde muitos foram achados. O pintor usou encáustica, pigmento misturado com cera, que dá a impressão de relevo e resiste ao desbotamento no clima seco do Egito. São retratos muito individuais e vivos, que mostram a riqueza e a posição de quem foi pintado pela roupa, pelas joias e por enfeites como a coroa de ouro.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-arte-romana-c1",
+   "tipo": "pergunta",
+   "frente": "Segundo Políbio, o que as famílias ilustres de Roma guardavam no lugar mais visível da casa?",
+   "verso": "A máscara do antepassado, fiel na forma e na cor, num nicho de madeira. Nos funerais, ela ia no rosto de um homem parecido com o morto."
+  },
+  {
+   "id": "v-arte-romana-c2",
+   "tipo": "pergunta",
+   "frente": "Do que Augusto se gabava, segundo Suetônio?",
+   "verso": "De deixar de mármore a cidade que tinha recebido de tijolo."
+  },
+  {
+   "id": "v-arte-romana-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ca-arte-romana-renascimento"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Políbio, Histórias 6.53, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plb.+6.53",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O funeral romano visto por um grego: o elogio no fórum e as máscaras dos antepassados que voltam a desfilar."
+  },
+  {
+   "site": {
+    "titulo": "Plutarco, Vida de Marcelo, capítulo 21, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Marc.+21.1",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A briga sobre as estátuas de Siracusa, com Marcelo de um lado e Fábio Máximo do outro."
+  },
+  {
+   "site": {
+    "titulo": "Vitrúvio, Dez livros de arquitetura 2.6, em inglês, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Vitr.+2.6.1",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O pó vulcânico que faz a argamassa endurecer debaixo da água, explicado por um arquiteto romano."
+  },
+  {
+   "site": {
+    "titulo": "Art Institute of Chicago, Retrato de um homem com coroa de hera (1922.4798)",
+    "url": "https://www.artic.edu/artworks/5519",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A ficha do retrato do Faium, com a foto grande e os materiais."
+  }
+ ],
+ "perguntas": [
+  "o-que-e-belo"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Políbio, Histórias 6.53, tradução de Evelyn S. Shuckburgh (1889), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plb.+6.53",
+   "autor": "Políbio",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Tito Lívio, História de Roma 25.40, tradução inglesa da coleção Loeb (1940), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+25.40",
+   "autor": "Tito Lívio",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Plutarco, Vida de Marcelo 21.1 a 21.5, tradução de Bernadotte Perrin (1917), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Marc.+21.1",
+   "autor": "Plutarco",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Vitrúvio, Dez livros de arquitetura 2.6.1, tradução de Morris Hicky Morgan (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Vitr.+2.6.1",
+   "autor": "Vitrúvio",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "Suetônio, Vida de Augusto 28.3, texto latino de Maximilian Ihm, no Perseus (tradução do Aprendiz)",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0061:life=aug.:chapter=28",
+   "autor": "Suetônio",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s6",
+   "titulo": "Art Institute of Chicago, ficha do Retrato de um homem com coroa de hera (1922.4798), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://api.artic.edu/api/v1/artworks/5519",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g01ca, pesquisa de 25/12/2026. O ponto já existia como esqueleto. A ligação com a arte grega (as cópias romanas da Afrodite de Cnido) já tem a conexão c-v4-g01ib-arte-grega-roma, citada e não repetida. O site do Met e o servidor de imagens dele estão fora da rede da sessão; a imagem é do Art Institute. A data da tomada de Siracusa e as de Augusto e Vitrúvio não estão nas páginas abertas, por isso o texto não dá anos."
+}

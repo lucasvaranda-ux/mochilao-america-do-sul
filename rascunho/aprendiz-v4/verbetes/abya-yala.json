@@ -1,0 +1,301 @@
+{
+ "v": 1,
+ "no": "abya-yala",
+ "lote": "g12ba",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Abiayala",
+  "Abia Yala",
+  "Ilha da Tartaruga",
+  "Grande Ilha",
+  "nome da América",
+  "palavra índio"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "titulo": "Dois nomes que vieram de fora",
+     "texto": [
+      "Colombo saiu em 1492 para as partes da Índia, pelo caminho do oeste. Em 12 de outubro chegou a uma ilha pequena que, na língua dos moradores, se chamava Guanahani. No diário, daí em diante, os moradores são índios: o nome veio de um engano de lugar.",
+      "Em 1507, um livro impresso em Saint-Dié, na Lorena, junto com os mapas de Martin Waldseemüller, propôs um nome para a quarta parte do mundo. A Europa e a Ásia tinham nomes de mulheres; esta podia se chamar terra de Américo, ou América, por Américo Vespúcio."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "Índio e América pegaram. A pergunta é outra: como os povos que já viviam aqui chamavam a terra inteira? E o que acontece quando um desses nomes volta, cinco séculos depois, para responder aos nomes de fora?"
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Que nome a terra recebe de dentro, de uma história do próprio povo?",
+      "linhas": [
+       {
+        "povo": "Gunas do Panamá",
+        "afirma": "f3",
+        "parecido": "um nome de dentro para a terra inteira",
+        "diferente": "o nome diz a idade da terra, em plena maturidade",
+        "contato": "leitura"
+       },
+       {
+        "povo": "Tuscaroras e as Seis Nações haudenosaunee",
+        "no": "mulher-ceu",
+        "afirma": "f4",
+        "parecido": "um nome de dentro para a terra inteira",
+        "diferente": "o nome vem de uma história: a terra cresce nas costas de uma tartaruga",
+        "contato": "leitura"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com duas linhas. Gunas do Panamá: Abya Yala, terra em plena maturidade, é o nome do continente inteiro. Tuscaroras e as Seis Nações: a Grande Ilha nasce nas costas de uma tartaruga que recebe a mulher caída do mundo de cima. Nas duas, um nome tirado de dentro para a terra toda, sem contato provado entre os dois povos."
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Gunas: Abya Yala",
+     "texto": [
+      "Abya Yala é o nome que os gunas, um povo da costa caribe do Panamá, dão ao continente inteiro. Quer dizer terra em plena maturidade.",
+      "Pedro Ceinos, que não é guna, escreveu em 1992 que o nome se espalhou depressa entre os povos indígenas da América: usá-lo é recusar que a identidade de cada povo dependa da vontade dos invasores e dos seus herdeiros."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Tuscaroras: a Grande Ilha",
+     "texto": [
+      "David Cusick, tuscarora, quis escrever a história antiga das Seis Nações. Esperou que alguém do seu povo, com estudo inglês, o fizesse; ninguém fez, e ele mesmo juntou o material e o traduziu para o inglês. O prefácio é de 1825.",
+      "No começo, havia dois mundos: o de baixo, escuro e coberto de água, e o de cima, onde vivia gente. Uma mulher grávida de gêmeos dormia num colchão quando o lugar afundou na direção do mundo escuro. Os bichos da água se reuniram. Um deles mergulhou e trouxe terra. Uma tartaruga grande se ofereceu para aguentar o peso da mulher, e a terra foi posta nas costas dela. A mulher pousou ali, e a tartaruga cresceu a cada momento, até virar a Grande Ilha. No título, Cusick escreve ao lado: hoje América do Norte."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Entre os gunas e os tuscaroras, nestes nomes, não há contato provado: são povos distantes, com histórias diferentes, e a semelhança é só a de tirar de dentro o nome da terra.",
+      "O contato que se prova é mais novo. Em 1992, Ceinos já via o nome espalhado entre os povos indígenas do continente. O boliviano Takir Mamani defendeu que as declarações oficiais dos povos indígenas usassem Abya Yala, e o primeiro uso político explícito foi na 2ª Cúpula Continental dos Povos e Nacionalidades Indígenas de Abya Yala, em Quito, em 2004."
+     ],
+     "afirma": [
+      "f3",
+      "f4",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g12ba-colombo-indios",
+      "c-v4-g12ba-mulher-ceu-abya-yala",
+      "c-v4-g12ba-hinduismo-indios"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Duas linhas não fazem uma regra. E as duas não estão longe dos de fora. Cusick escreve em inglês, para o público, e põe a Grande Ilha ao lado do nome que os de fora deram. Abya Yala é a palavra de um povo que outros povos escolheram, depois, para falar do continente inteiro, como resposta a índio e a América.",
+      "Os dois nomes, então, não provam um jeito indígena único de nomear a terra. Mostram outra coisa: quem foi nomeado de fora pode escolher, de dentro, com que nome responder."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "fato",
+   "texto": "No prólogo do diário, Colombo escreve que os reis resolveram mandá-lo às ditas partes da Índia, não por terra para o leste, como era costume, mas pelo caminho do oeste. Na entrada de 11 e 12 de outubro de 1492, o resumo do diário conta que, na sexta-feira, a frota chegou a uma pequena ilha dos lucaios, chamada, na língua dos índios, Guanahani. Daí em diante, o diário chama os moradores de índios.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "A Cosmographiae introductio, de 1507, diz que uma quarta parte da terra foi descoberta por Américo Vespúcio e que, como a Europa e a Ásia receberam seus nomes de mulheres, não vê razão para que alguém se oponha a chamá-la Amerige, isto é, terra de Américo, ou América. A quarta parte é uma ilha, cercada de oceano por todos os lados. Na edição de 1907, os editores escrevem que Martin Waldseemüller publicou em Saint-Dié, na Lorena, dois mapas do mundo, os primeiros a dar ao novo mundo o nome América, e ao mesmo tempo esse livro de quarenta páginas para explicá-los.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Abya Yala é o nome com que os gunas (cunas) do Panamá chamam o continente americano inteiro. Quer dizer terra em plena maturidade, e o uso do nome se espalhou depressa entre os povos indígenas, como sinal de que não aceitam submeter a sua identidade à vontade dos invasores e dos seus herdeiros.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem de Ceinos (1992), um livro de divulgação escrito por quem não é guna; nenhum texto de um guna sobre o nome foi aberto aqui. A Wikipedia em inglês dá também terra madura, terra do sangue vital e terra nobre que acolhe a todos. Ceinos escreve cuna; o nome de hoje, guna, não está na fonte.",
+   "de_quem": "os gunas do Panamá, segundo Pedro Ceinos, Abya-Yala: escenas de una historia india de América (1992), apresentação",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Cusick conta que esperou que alguém do seu povo, com educação inglesa, escrevesse a história antiga das Seis Nações; como ninguém o fez, ele mesmo juntou o material e o traduziu para o inglês. A primeira parte é a fundação da Grande Ilha, hoje América do Norte. Havia dois mundos: o de baixo, em grande escuridão, e o de cima, habitado. Uma mulher que ia ter gêmeos dormia num colchão quando o lugar afundou na direção do mundo escuro. Os bichos da grande água se reuniram onde ela ia cair; um deles desceu ao fundo e voltou com terra; uma tartaruga grande se ofereceu para aguentar o peso dela, e um pouco de terra foi posto nas costas da tartaruga. A mulher pousou ali; a tartaruga cresceu a cada momento e virou uma ilha de terra coberta de arbustos, e depois a Grande Ilha.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "David Cusick, tuscarora, Sketches of Ancient History of the Six Nations, prefácio datado da aldeia tuscarora em 10 de junho de 1825 e parte 1, na edição de Lockport, 1848",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "O indigenista boliviano Takir Mamani defende o uso de Abya Yala nas declarações oficiais dos governos indígenas, porque aceitar os nomes estrangeiros seria submeter a identidade à vontade dos invasores e dos seus herdeiros. O primeiro uso político explícito do nome foi na 2ª Cúpula Continental dos Povos e Nacionalidades Indígenas de Abya Yala, em Quito, em 2004.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; os artigos que ela cita (Marc Becker, 2008, e outros) não foram abertos. Ela não dá o ano em que Takir Mamani propôs o nome; outros textos, não abertos, falam em 1975, 1977 ou nos anos 1980.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "leitura",
+   "texto": "Os dois nomes de dentro não são independentes do encontro com os de fora. Cusick escreve em inglês, para o público, e põe a Grande Ilha ao lado do nome dado pelos de fora, hoje América do Norte. Abya Yala é a palavra de um povo que outros povos indígenas escolheram, nas últimas décadas, para o continente inteiro, como resposta a índio e a América. Por isso a semelhança não prova um jeito indígena único de nomear a terra; mostra a escolha de quem foi nomeado de fora.",
+   "fonte": "s4",
+   "certeza": "media",
+   "ressalva": "É uma leitura do Aprendiz, feita com Cusick (1825) e Ceinos (1992), e não de um estudo aberto aqui. Nenhum texto de um guna ou de um haudenosaunee sobre essa objeção foi aberto.",
+   "de_quem": "Leitura do Aprendiz, a partir de Cusick (1825) e de Ceinos (1992)",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-abya-yala-c1",
+   "tipo": "pergunta",
+   "frente": "Que livro de 1507 propôs chamar a quarta parte do mundo de América, e com que argumento?",
+   "verso": "A Cosmographiae introductio, que acompanhava os mapas de Martin Waldseemüller: a Europa e a Ásia tinham nomes de mulheres, e esta podia ser a terra de Américo, ou América."
+  },
+  {
+   "id": "v-abya-yala-c2",
+   "tipo": "pergunta",
+   "frente": "Na história que David Cusick, tuscarora, escreveu, de onde vem a Grande Ilha?",
+   "verso": "Das costas de uma tartaruga, que recebe a mulher caída do mundo de cima e cresce até virar a Grande Ilha, hoje América do Norte."
+  },
+  {
+   "id": "v-abya-yala-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g12ba-colombo-indios"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "David Cusick, Sketches of Ancient History of the Six Nations (edição de 1848), no Internet Archive",
+    "url": "https://archive.org/details/davidcusickssket00cusi",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A história antiga das Seis Nações escrita por um tuscarora, com a fundação da Grande Ilha logo no começo."
+  },
+  {
+   "site": {
+    "titulo": "The Cosmographiae introductio of Martin Waldseemüller in facsimile (1907), no Internet Archive",
+    "url": "https://archive.org/details/MonographSeriesV4",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O livro de 1507 que deu o nome América, em fac-símile, com a tradução inglesa."
+  }
+ ],
+ "perguntas": [
+  "quem-sou-eu",
+  "como-viver-junto",
+  "de-onde-veio-o-mundo"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por alguém do povo guna nem por alguém das Seis Nações haudenosaunee."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "The Journal of Christopher Columbus (during his first voyage, 1492-93), tradução de Clements R. Markham (Londres, Hakluyt Society, 1893), prólogo e entrada de 11 de outubro, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/journalofchristo00colu_0",
+   "autor": "Cristóvão Colombo",
+   "ano": 1893,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "The Cosmographiae introductio of Martin Waldseemüller in facsimile, ed. Charles G. Herbermann, com Joseph Fischer e Franz von Wieser (Nova York, United States Catholic Historical Society, 1907), prefácio e capítulos 7 e 9, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/MonographSeriesV4",
+   "ano": 1907,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Pedro Ceinos, Abya-Yala: escenas de una historia india de América (Madrid, Miraguano, 1992), apresentação, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/ceinos-abya-yala-escenas-de-una-historia-india-de-america",
+   "autor": "Pedro Ceinos",
+   "ano": 1992,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "David Cusick, Sketches of Ancient History of the Six Nations (prefácio de 1825; edição de Lockport, Turner and McCollum, 1848), no Internet Archive",
+   "tipo": "de-dentro",
+   "url": "https://archive.org/details/davidcusickssket00cusi",
+   "autor": "David Cusick",
+   "ano": 1848,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "Wikipedia em inglês, verbete Abya Yala",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Abya_Yala",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g12ba (G12, faixa I), etapa 4, no molde convergência: dois nomes de dentro para a terra inteira (Abya Yala, dos gunas, e a Grande Ilha, de Cusick) contra os dois de fora (índio e América). Falta uma voz guna publicada sobre o nome; sites.usp.br e www.lai.fu-berlin.de não abriram daqui. A ilha da tartaruga tem ponto próprio, mulher-ceu (G13), ligado pela conexão c-v4-g12ba-mulher-ceu-abya-yala. Sem imagem: o mapa de Waldseemüller de 1507 (Commons, Waldseemuller_map_2.jpg, domínio público) era a escolha, mas o Commons respondeu 429 três vezes; vale tentar de novo na costura."
+}

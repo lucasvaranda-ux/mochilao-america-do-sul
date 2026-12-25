@@ -1,0 +1,355 @@
+{
+ "v": 1,
+ "no": "sete-adormecidos-antar",
+ "lote": "g07ba",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Sete Dormentes de Éfeso",
+  "Seven Sleepers",
+  "Companheiros da Caverna",
+  "Ashab al-Kahf",
+  "Antara ibn Shaddad",
+  "Sirat Antar",
+  "Abu Zayd al-Hilali",
+  "Sirat Bani Hilal",
+  "Al-Sirah al-Hilaliyyah",
+  "أصحاب الكهف",
+  "سيرة عنترة",
+  "السيرة الهلالية"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Três histórias que o mundo árabe conta e o Egito ouvia na mesquita e nos cafés: os jovens que dormem mais de trezentos anos numa caverna, e os romances de Antar e de Abu Zayd, dois heróis do deserto que o próprio povo demorou a reconhecer."
+     ],
+     "afirma": [
+      "f1",
+      "f3",
+      "f4",
+      "f5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "cinco-cenas",
+     "args": {
+      "cenas": [
+       {
+        "bloco": "b2",
+        "titulo": "Os jovens fogem para a caverna"
+       },
+       {
+        "bloco": "b3",
+        "titulo": "Um dia, ou parte de um dia"
+       },
+       {
+        "bloco": "b4",
+        "titulo": "A moeda de Décio"
+       },
+       {
+        "bloco": "b5",
+        "titulo": "Ataca, tu és livre"
+       },
+       {
+        "bloco": "b6",
+        "titulo": "O filho do pássaro negro"
+       }
+      ]
+     },
+     "descricao": "Cinco quadros: os jovens de Éfeso fogem para a caverna; acordam sem saber quanto dormiram; um deles paga o pão com a moeda de Décio e tudo se revela; Antar ouve do pai que é livre; Abu Zayd, o filho do pássaro negro, enfrenta o pai sem saber quem ele é."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Os jovens fogem para a caverna",
+     "texto": [
+      "A Legenda Áurea conta que, em Éfeso, o imperador Décio mandava todos sacrificarem aos deuses antigos e caçava os cristãos. Sete jovens cristãos deram os bens aos pobres e se esconderam numa caverna do monte Célio. Um deles, Malco, ia à cidade vestido de mendigo para buscar pão. Uma noite, depois de comer e chorar, todos dormiram. Décio mandou fechar a boca da caverna com pedras, para que morressem de fome.",
+      "O Corão conta a fuga com outras palavras. Os jovens pedem a misericórdia do Senhor e se refugiam na caverna. Deus sela os ouvidos deles por anos, e o cão fica de patas estendidas na entrada."
+     ],
+     "afirma": [
+      "f2",
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Um dia, ou parte de um dia",
+     "texto": [
+      "No Corão, o sol desvia da caverna ao nascer e ao se pôr. Quem visse os jovens pensaria que estavam acordados. Deus os acorda para que perguntem uns aos outros quanto tempo ficaram ali. Um dia, ou parte de um dia, dizem uns. Só o Senhor sabe, dizem outros.",
+      "Mandam um deles à cidade com a moeda de prata, para trazer a comida mais pura, com cuidado para que ninguém saiba deles: se forem descobertos, serão apedrejados ou levados de volta à religião do povo. O Corão diz que ficaram trezentos anos e mais nove, e que Deus sabe melhor quanto foi."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A moeda de Décio",
+     "texto": [
+      "Na Legenda Áurea, Malco chega à cidade e vê a cruz em todas as portas. Ouve os padeiros falarem de Cristo, coisa que ontem ninguém ousava, e acha que errou de cidade. Quando paga o pão, os vendedores pensam que ele achou um tesouro de imperadores antigos e o arrastam pela cidade com uma corda no pescoço.",
+      "O bispo sobe com ele ao monte e acha, entre as pedras, a carta selada que contava o martírio. O imperador Teodósio vem de Constantinopla. Maximiano lhe diz que Deus os levantou antes do grande dia, para que se creia na ressurreição dos mortos. Então os sete inclinam a cabeça e morrem."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Ataca, tu és livre",
+     "texto": [
+      "Antar, ou Antara, é filho de Shaddad, dos Abs, e de uma mulher negra escravizada. Ama a prima Abla e a pede em casamento, mas é recusado: o filho de mãe escravizada conta como escravizado enquanto o pai não o reconhece.",
+      "Um dia, inimigos levam os camelos dos Abs, e Antar fica de fora da luta: “um escravo não sabe lutar; o trabalho dele é ordenhar as camelas”. Ataca, grita o pai, tu és livre."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O filho do pássaro negro",
+     "texto": [
+      "No romance de Abu Zayd, Khadra, mulher do emir Rizq, dos Banu Hilal, vê um pássaro negro matar um bando de pássaros de todas as cores. Pede a Deus um filho como aquele pássaro, mesmo que seja negro. O menino nasce negro. Os amigos de Rizq dizem que a mulher o desonrou, e ele a manda embora com o filho. Outro chefe os acolhe e cria o menino, Barakat, como filho.",
+      "Anos depois, pai e filho se enfrentam sem saber quem é o outro. O filho derruba o pai do cavalo e só não o mata porque a mãe o proíbe. Ela conta a verdade, e os chefes dos Hilal o reconhecem como filho de Rizq."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-sete-adormecidos-antar-xilogravura"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Quantos eram e quanto dormiram",
+     "texto": [
+      "As versões não batem. O Corão deixa o número em aberto: uns dizem três, com o cão quatro; outros, cinco, com o cão seis; outros, sete, com o cão oito, e só Deus sabe. Conta trezentos anos e mais nove. No Cairo de Lane, dizia-se que eram jovens cristãos de Éfeso e que dormiram 300 anos do sol, ou 309 da lua.",
+      "A Legenda Áurea dá os sete nomes, Maximiano, Malco, Marciano, Dionísio, João, Serapião e Constantino, e diz 362 anos. Mas o próprio livro duvida da conta: se acordaram no ano 478 e Décio reinou no ano 270, dormiram só 208."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O romance lido e o romance de cor",
+     "texto": [
+      "No Cairo de 1833 a 1835, diz Lane, havia uns cinquenta poetas que só recitavam o romance de Abu Zayd, sempre de cor, cantando os versos e tocando, depois de cada um, uma rabeca de uma corda só. O romance tinha dez volumes pequenos ou mais, metade prosa, metade verso. Dizia-se que se baseava em fatos do século 3 da Hégira, mas foi composto bem mais tarde.",
+      "A parte mais querida era a expedição em busca de pasto: Abu Zayd e três sobrinhos, disfarçados de poetas, cruzam o norte da África. Os recitadores de Antar eram só uns seis, e liam do livro, que em geral tinha 45 volumes; os sábios zombavam de quem o dava como obra de al-Asmai."
+     ],
+     "afirma": [
+      "f5",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-tiraram",
+   "titulo": "O que cada povo tirou dela",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "Na mesquita, na bandeja e no casamento",
+     "texto": [
+      "No Egito de Lane, às sextas, enquanto o povo esperava a oração do meio-dia, um leitor recitava na mesquita a sura da Caverna, em geral sem o livro. Os nomes dos Companheiros da Caverna, com o nome do cão, eram um amuleto: iam gravados no fundo de um copo e, mais vezes, na bandeja redonda de cobre que servia de mesa.",
+      "O épico dos Banu Hilal segue vivo. Conta como esse povo beduíno saiu da Arábia para o norte da África no século 10. Os poetas o cantam desde o século 14, com um tambor ou com a rabab, uma rabeca de duas cordas, em casamentos e festas que podem durar dias. Para a UNESCO, é o único épico ainda cantado inteiro, com a música, e hoje vive só no Egito."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g07ba-caverna-corao",
+      "c-v4-g07ba-adormecidos-legenda",
+      "c-v4-g07ba-hilal-ibn-khaldun"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Na sura 18, a da Caverna, os jovens que creem no Senhor dos céus e da terra se refugiam na caverna e pedem misericórdia. Deus sela os ouvidos deles por anos. O sol, ao nascer, desvia da caverna para a direita e, ao se pôr, passa pela esquerda. Quem os visse os julgaria acordados; Deus os vira para um lado e para o outro, e o cão estende as patas na entrada. Acordados, perguntam quanto tempo ficaram: um dia, ou parte de um dia. Mandam um deles à cidade com a moeda de prata buscar a comida mais pura, sem que ninguém saiba deles, porque os apedrejariam ou os fariam voltar à religião do povo. Uns dirão que eram três, com o cão quatro; outros, cinco, com o cão seis; outros, sete, com o cão oito; o Senhor sabe melhor o número. Ficaram na caverna trezentos anos e mais nove, e Deus sabe melhor quanto tempo foi.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Corão, sura 18, versículos 9 a 26, na tradução inglesa de Marmaduke Pickthall",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "A Legenda Áurea conta que sete cristãos de Éfeso, Maximiano, Malco, Marciano, Dionísio, João, Serapião e Constantino, fugiram da perseguição do imperador Décio, deram os bens aos pobres e se esconderam no monte Célio. Malco ia à cidade vestido de mendigo buscar pão. Uma noite, depois de comer e chorar, todos dormiram, e Décio mandou fechar a caverna com pedras, para que morressem de fome. No tempo de Teodósio, pedreiros abriram a caverna e eles acordaram, pensando ter dormido uma noite. Malco foi comprar pão e viu a cruz nas portas da cidade; ouviu falar de Cristo, que na véspera ninguém ousava nomear, e pensou ter errado de cidade. Os vendedores acharam que a moeda dele era de um tesouro de imperadores antigos e o arrastaram pela cidade com uma corda no pescoço. O bispo subiu ao monte e achou a carta selada do martírio. Teodósio veio de Constantinopla; Maximiano lhe disse que Deus os levantara antes da grande ressurreição, para que se creia nela, e os sete morreram. O livro diz que dormiram 362 anos, mas duvida: acordaram no ano 478, e Décio reinou no ano 270, então seriam 208.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Jacopo de Varazze, Legenda Áurea, capítulo dos Sete Adormecidos, na tradução inglesa de William Caxton (1483), edição de 1900, volume 4, páginas 120 a 127",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Antara ibn Shaddad, cujo pai era dos Abs, era filho de uma mulher negra escravizada. Amava a prima Abla e a pediu em casamento, mas foi recusado, porque o filho de mãe escravizada era tido como escravizado enquanto o pai não o reconhecia. Até que, numa luta contra inimigos que tinham levado os camelos dos Abs, Antara se recusou a lutar: “um escravo não sabe lutar; o trabalho dele é ordenhar as camelas”. Ataca, gritou o pai, tu és livre. Hoje ele é lembrado menos como poeta e mais como herói de romance.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "a história de Antara como Reynold A. Nicholson a resume em A Literary History of the Arabs (1907), capítulo 3",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "No primeiro volume do romance de Abu Zayd, Khadra, mulher do emir Rizq, dos Banu Hilal, vê um pássaro negro matar um bando de pássaros de várias cores e pede a Deus um filho como ele, mesmo que seja negro. O filho nasce negro. Acusado pelos amigos de esconder uma desonra, Rizq manda a mulher e o filho embora. Fadl ibn Beysem, chefe de outro povo, os acolhe e cria o menino, Barakat, como filho. Anos depois, pai e filho lutam sem que o filho saiba quem é o pai; o filho vence, e só não o mata porque a mãe o proíbe. Ela conta o segredo, e os chefes dos Hilal o reconhecem como filho legítimo de Rizq. A parte mais querida do romance é a expedição em busca de pasto, em que Abu Zayd e três sobrinhos, disfarçados de poetas, cruzam o norte da África.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "o romance de Abu Zayd (Sirat Abu Zayd), volume 1, no resumo que Edward William Lane fez depois de lê-lo, em Modern Egyptians (1836), capítulo 21",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Lane, que viveu no Cairo entre 1833 e 1835, viu que às sextas um leitor recitava na mesquita, em geral sem o livro, a sura da Caverna, ou parte dela, enquanto o povo esperava a oração do meio-dia. Os nomes dos Companheiros da Caverna, com o do cão, serviam de amuleto, gravados no fundo de um copo ou na bandeja redonda de cobre que servia de mesa. Dizia-se que eram jovens cristãos de Éfeso que, fugindo de Décio, dormiram 300 anos do sol ou 309 da lua. No Cairo havia uns cinquenta poetas que só recitavam o romance de Abu Zayd, de cor, cantando os versos com uma rabeca de uma corda; o romance, em dez volumes pequenos ou mais, metade prosa e metade verso, se dizia baseado em fatos do meio do século 3 da Hégira, mas foi composto bem mais tarde. Os recitadores de Antar eram uns seis e liam do livro, que em geral tinha 45 volumes; os sábios zombavam de quem o dava como obra de al-Asmai.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "Al-Sirah al-Hilaliyyah, o épico dos Banu Hilal, conta a migração desse povo beduíno da península Arábica para o norte da África no século 10, onde dominou um território grande por mais de um século. Os poetas o cantam desde o século 14, com um tambor ou com a rabab, uma rabeca de duas cordas, em casamentos, circuncisões e reuniões, às vezes por dias. É o único épico ainda cantado inteiro, na forma musical, e hoje vive só no Egito. Foi proclamado pela UNESCO em 2003 e inscrito na lista do patrimônio imaterial em 2008.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "A página da UNESCO foi lida por uma ferramenta que resume e cita só trechos curtos; as frases foram conferidas por partes, não palavra por palavra. A data da migração é a da UNESCO; Ibn Khaldun põe a chegada ao Magrebe no século 11.",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-sete-adormecidos-antar-c1",
+   "tipo": "pergunta",
+   "frente": "No Corão, quanto tempo os jovens ficam na caverna?",
+   "verso": "Trezentos anos e mais nove. E o Corão diz que Deus sabe melhor quanto tempo foi."
+  },
+  {
+   "id": "v-sete-adormecidos-antar-c2",
+   "tipo": "pergunta",
+   "frente": "O que o pai de Antar grita quando o filho se recusa a lutar?",
+   "verso": "Ataca, tu és livre."
+  },
+  {
+   "id": "v-sete-adormecidos-antar-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g07ba-adormecidos-legenda"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-sete-adormecidos-antar-lane",
+   "por_que": "Os cafés do Cairo nos anos 1830, os recitadores e o resumo do primeiro volume do romance de Abu Zayd, livre no Project Gutenberg."
+  },
+  {
+   "site": {
+    "titulo": "Al-Sirah al-Hilaliyyah epic, na lista do patrimônio imaterial da UNESCO",
+    "url": "https://ich.unesco.org/en/RL/al-sirah-al-hilaliyyah-epic-00075",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A página do épico dos Banu Hilal, com fotos e um vídeo dos poetas que ainda o cantam no Egito."
+  },
+  {
+   "site": {
+    "titulo": "The Golden Legend, volume 4, na tradução de William Caxton, no Internet Archive",
+    "url": "https://archive.org/details/TheGoldenLegendV4",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O capítulo dos Sete Adormecidos inteiro, nas páginas 120 a 127."
+  }
+ ],
+ "perguntas": [
+  "o-que-acontece-quando-morro",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um muçulmano praticante nem por um estudioso da poesia popular árabe."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "O Corão em três traduções inglesas: Abdullah Yusuf Ali, Marmaduke Pickthall e M. H. Shakir, sura 18, versículos 9 a 26, Project Gutenberg (ebook 16955)",
+   "tipo": "de-dentro",
+   "url": "https://www.gutenberg.org/ebooks/16955",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Jacopo de Varazze, The Golden Legend, or Lives of the Saints, as Englished by William Caxton, volume 4 (Londres, J. M. Dent, 1900), páginas 120 a 127, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/TheGoldenLegendV4",
+   "autor": "Jacopo de Varazze",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Reynold A. Nicholson, A Literary History of the Arabs (1907), capítulo 3, sobre Antara, e capítulo 10, sobre o romance de Antar, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/37985",
+   "autor": "Reynold A. Nicholson",
+   "ano": 1907,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Edward William Lane, An Account of the Manners and Customs of the Modern Egyptians (1836; edição de Londres, Ward, Lock and Co., 1890), capítulos 3, 11, 21 e 23, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/70796",
+   "autor": "Edward William Lane",
+   "ano": 1836,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "UNESCO, Patrimônio Cultural Imaterial, Al-Sirah al-Hilaliyyah epic (Egito; proclamada em 2003, inscrita em 2008)",
+   "tipo": "dados",
+   "url": "https://ich.unesco.org/en/RL/al-sirah-al-hilaliyyah-epic-00075",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto da etapa 4 (faixa I), escrito em 25/12/2026. O ponto junta três histórias, como a lista: as cinco cenas contam os Sete Adormecidos em três (pela Legenda Áurea e pelo Corão), Antar em uma e Abu Zayd em outra. Fica o pedido de separar em dois ou três pontos. A data de c. 500 (Jacó de Sarug) e a tradução latina de Gregório de Tours, que Gibbon dá, ficaram só no nó. Hosts que não abriram: sourcebooks.fordham.edu (a Legenda Áurea foi lida no archive.org), images2.metmuseum.org (a folha do Falnama do Met, com os Adormecidos, não pôde ser baixada) e a API do Commons (429). A página da UNESCO barra o curl com um teste de robô e foi lida pelo WebFetch."
+}

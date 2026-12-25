@@ -1,0 +1,254 @@
+{
+ "v": 1,
+ "no": "pico-adao",
+ "lote": "g08ba",
+ "molde": "povo",
+ "tamanho": "curto",
+ "nomes": [
+  "Adam's Peak",
+  "Sri Pada",
+  "Sri Padaya",
+  "Samanalakanda",
+  "Sivanolipaathamalai"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "No alto de uma montanha do Sri Lanka há uma marca na rocha com a forma de um pé. Cada fé que passou pela ilha leu nela um dono: o Buda, Shiva, Adão, São Tomé. E os peregrinos sobem até ela, sobretudo de dezembro a maio."
+     ],
+     "afirma": [
+      "f2",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "como-vive",
+   "titulo": "Como vive e crê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A pegada do Buda",
+     "texto": [
+      "A tradição budista do Sri Lanka conta que Saman, o deus que guarda a montanha, ouviu que o Buda tinha chegado à ilha e pediu que ele deixasse ali a marca do pé. Diante dos deuses reunidos, olhando para o leste, o Buda pisou a rocha. A marca ficou como um selo: o Sri Lanka é herança do Buda, e a religião dele vai florescer ali."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Um pé, muitos donos",
+     "texto": [
+      "Os outros leram outra coisa. Para os brâmanes, a marca é de Shiva. Para os muçulmanos, de Adão. Entre os portugueses, uns diziam que era de São Tomé, outros do eunuco da rainha Candace, da Etiópia. O inglês James Emerson Tennent achava que a montanha já era venerada pelos primeiros moradores da ilha, antes de todos eles.",
+      "Um viajante chinês, Ma Huan, ouviu que a pegada era do antepassado da humanidade, um homem santo chamado A-tan, também chamado P'an-Ku. Adão e Pangu, no mesmo pé."
+     ],
+     "afirma": [
+      "f2",
+      "f3"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08ba-pico-pangu"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "historias",
+   "titulo": "Histórias",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A subida de Ibn Battuta",
+     "texto": [
+      "Em 1344, Ibn Battuta saiu das Maldivas e, nove dias depois, viu do mar a montanha de Sarandib, subindo ao céu como uma coluna de fumaça. Em Battala, a atual Puttalam, pediu ao sultão da terra para visitar o pé abençoado de Adão. Ali, conta ele, chamam Adão de Baba e Eva de Mama.",
+      "Há dois caminhos. O de Mama é fácil, mas quem sobe por ele não conta como peregrino. O de Baba é difícil, com degraus cortados na pedra e correntes presas a estacas de ferro. São dez correntes, e a décima se chama corrente da profissão de fé: quem olha dali para baixo recita a fé, com medo de cair. No alto, numa rocha preta, a marca tem onze palmos. Ibn Battuta ouviu ainda que, em tempos antigos, chineses cortaram da rocha a marca do dedão e a levaram para um templo em Zaytun, na China."
+     ],
+     "afirma": [
+      "f4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08ba-pico-ibn-battuta"
+      ]
+     }
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O túmulo e os dentes",
+     "texto": [
+      "Marco Polo não fala de pegada, e sim de túmulo. Os muçulmanos, diz ele, contam que ali está enterrado Adão; os que ele chama de idólatras, os budistas, que está Sagamoni Borcan, o Buda. Em 1284, o Grande Khan mandou uma embaixada à ilha e conseguiu dois dentes, cabelos e a tigela em que aquele homem comia, que ele achava serem de Adão."
+     ],
+     "afirma": [
+      "f5"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g08ba-pico-marco-polo"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "titulo": "Hoje, na voz deles",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "A montanha tem 2.243 metros. Em cingalês, chama-se Sri Pada, a pegada sagrada; em tâmil, Sivanolipaathamalai, a montanha da luz de Shiva. Os peregrinos sobem sobretudo de dezembro a maio, com o pico em abril, e a maioria sobe por Hatton e desce por Ratnapura.",
+      "Perto da pegada há um santuário de Saman, o deus que mora na montanha. Para os budistas, a marca é do Buda; para os hindus do Sri Lanka, de Hanuman ou de Shiva; para algumas tradições muçulmanas e cristãs, de Adão ou de São Tomé."
+     ],
+     "afirma": [
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Samana, o deus de Samantakuta, o Pico de Adão, soube que o Buda tinha chegado ao Sri Lanka e pediu que ele deixasse a marca do pé na montanha que ele guardava. No meio dos deuses reunidos, olhando para o leste, o Buda fez a marca, com três polegadas a menos que o côvado do carpinteiro. Ela ficou como selo de que o Sri Lanka é herança do Buda e de que a religião dele ali vai florescer.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "tradição budista do Sri Lanka, no manual de R. Spence Hardy, citado por Henry Yule nas notas a Marco Polo",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "James Emerson Tennent, citado por Yule, escreve que a veneração da montanha começou, com toda a probabilidade, entre os primeiros moradores do Ceilão. Depois, a cavidade na rocha do cume foi dita pegada de Shiva pelos brâmanes, do Buda pelos budistas, de Ieu pelos gnósticos e de Adão pelos muçulmanos, enquanto os portugueses se dividiam entre São Tomé e o eunuco de Candace, rainha da Etiópia.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "fato",
+   "texto": "Ma Huan, citado por Henri Cordier nas notas a Marco Polo, conta que no alto da montanha há a marca de um pé de homem, afundada dois pés na rocha e com oito pés ou mais de comprimento, e que se diz ser do antepassado da humanidade, um homem santo chamado A-tan, também chamado P'an-Ku.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Ibn Battuta sai das Maldivas em 22 de agosto de 1344 e, depois de nove dias de mar, vê a montanha de Sarandib, subindo ao céu como uma coluna de fumaça. Em Battala, a atual Puttalam, pede ao sultão Ayri Shakarwati para visitar o pé abençoado de Adão; lá, diz ele, chamam Adão de Baba e Eva de Mama. Há dois caminhos: o de Mama é fácil, mas quem vai por ele não conta como peregrino; o de Baba é difícil, com degraus cortados na montanha e correntes presas a estacas de ferro. São dez correntes, e a décima se chama corrente da profissão de fé, porque quem chega a ela e olha o pé do monte recita a profissão de fé com medo de cair. No alto, numa rocha preta, a marca do pé tem onze palmos. Ele conta também que, em tempos antigos, os chineses cortaram da rocha a marca do dedão e a levaram para um templo em Zaytun.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Marco Polo conta que, numa montanha do Ceilão tão íngreme que só se sobe com correntes de ferro, os sarracenos dizem estar o túmulo de Adão, e os que ele chama de idólatras, o de Sagamoni Borcan, nome que Yule explica como Sakyamuni, o Buda. Em 1284, o Grande Khan mandou uma embaixada à ilha e conseguiu dois dentes, cabelos e a tigela daquele homem, que ele foi levado a crer que eram de Adão.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "O Pico de Adão tem 2.243 metros. Em cingalês se chama Sri Pada, a pegada sagrada; em tâmil, Sivanolipaathamalai, a montanha da luz de Shiva. É subido sobretudo de dezembro a maio, com o auge da peregrinação em abril; o caminho que a maioria dos peregrinos faz sobe por Hatton e desce por Ratnapura. A montanha é a morada do deus Saman, que tem um santuário perto da pegada. Para os budistas, a marca é do Buda; para os hindus do Sri Lanka, de Hanuman ou de Shiva; para algumas tradições muçulmanas e cristãs, de Adão ou de São Tomé.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; as obras que ela cita não foram abertas nesta pesquisa, e as partes sobre os caminhos e as lendas estão marcadas lá como carentes de fonte. As páginas da UNESCO e de jornais do Sri Lanka sobre a temporada de peregrinação não abriram nesta sessão.",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-pico-adao-c1",
+   "tipo": "pergunta",
+   "frente": "No Pico de Adão, de quem é a pegada para os budistas, para os brâmanes e para os muçulmanos?",
+   "verso": "Do Buda, de Shiva e de Adão."
+  },
+  {
+   "id": "v-pico-adao-c2",
+   "tipo": "pergunta",
+   "frente": "Como se chama a décima corrente da subida, segundo Ibn Battuta?",
+   "verso": "Corrente da profissão de fé: quem olha o abismo dali recita a fé com medo de cair."
+  },
+  {
+   "id": "v-pico-adao-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g08ba-pico-pangu"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Marco Polo na tradução de Yule e Cordier, volume 2, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/12410",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O capítulo do Ceilão e as notas, com Hardy, Tennent, Ma Huan e Marignolli."
+  },
+  {
+   "site": {
+    "titulo": "Ibn Battuta, Travels in Asia and Africa, tradução de H. A. R. Gibb, no Internet Archive",
+    "url": "https://archive.org/details/in.ernet.dli.2015.62617",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A subida de 1344, contada por quem subiu."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um budista, um hindu, um muçulmano e um cristão do Sri Lanka."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Marco Polo, The Book of Ser Marco Polo, tradução de Henry Yule revista por Henri Cordier (3ª edição, 1903), volume 2, livro 3, capítulo 15 e notas, no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/12410",
+   "autor": "Henry Yule e Henri Cordier",
+   "ano": 1903,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Ibn Battuta, Travels in Asia and Africa 1325-1354, tradução de H. A. R. Gibb (Londres, 1929), capítulo 8, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/in.ernet.dli.2015.62617",
+   "autor": "H. A. R. Gibb (tradutor)",
+   "ano": 1929,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Wikipedia em inglês, verbete Adam's Peak",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Adam%27s_Peak",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g08ba, 25/12/2026. Molde povo porque o nó é um lugar. Conferência no mesmo dia: o capítulo 15 de Marco Polo e as notas de Yule e Cordier (Hardy, Tennent, Ma Huan, Ibn Khordadbeh) no Gutenberg, o capítulo 8 de Ibn Battuta na tradução de Gibb (páginas 253 a 259) e a Wikipedia reabertos frase a frase; Ibn Battuta saiu das Maldivas em 22 de agosto de 1344 e chegou nove dias depois, por isso o mês saiu do texto. Sem imagem: a foto de 1890 do Commons (File:Sripada_in_1890.jpg, domínio público) recebeu 429 duas vezes, com pausa de quatro minutos; não se insistiu. Os sites sundayobserver.lk e adaderana.lk, que noticiam o começo da temporada, não abriram nesta sessão."
+}

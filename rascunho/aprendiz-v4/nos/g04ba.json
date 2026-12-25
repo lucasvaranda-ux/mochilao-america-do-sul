@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g04ba",
- "sobre": "Faixa B do G4: um ponto só com o nó aberto (resumo e fonte), sem verbete. O ponto junta duas coisas do céu lido na Europa: o astrolábio, que chega ao latim pelo árabe e que Chaucer ensina ao filho em 1391, e Nostradamus, médico e astrólogo da Provença.",
+ "sobre": "Faixa I do G4: um ponto com verbete curto (molde episódio). O ponto junta duas coisas do céu lido na Europa: o astrolábio, que chega ao latim por um tratado com nome árabe e que Chaucer ensina ao filho em 1391, e Nostradamus, médico e astrólogo da Provença, que publica as Centúrias em 1555.",
  "nos": [
   {
    "novo": true,
@@ -25,18 +25,23 @@
    "estado": "aberto",
    "fontes": [
     {
-     "titulo": "Geoffrey Chaucer, A Treatise on the Astrolabe, addressed to his son Lowys (1391), edição de Walter W. Skeat (Londres, Early English Text Society, série extra 16, 1872; reimpressão de 1968), prólogo, parte 2, conclusões 3 e 4, notas e glossário, no Internet Archive",
+     "titulo": "Geoffrey Chaucer, A Treatise on the Astrolabe, addressed to his son Lowys (1391), edição de Walter W. Skeat (Londres, Early English Text Society, série extra 16, 1872), prólogo, prefácio, descrição do instrumento e parte 2, no Internet Archive",
      "url": "https://archive.org/details/onastrol00chautreatiserich",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
-     "titulo": "Charles A. Ward, Oracles of Nostradamus (Londres, Leadenhall Press, 1891), a vida de Nostradamus e as notas, no Project Gutenberg",
-     "url": "https://www.gutenberg.org/ebooks/79378",
-     "visto_em": "2026-12-24"
+     "titulo": "The Encyclopaedia Britannica, 11ª edição (1911), volume 19, verbete Nostradamus, no Internet Archive",
+     "url": "https://archive.org/details/encyclopaediabri0019vari_v2l7",
+     "visto_em": "2026-12-25"
+    },
+    {
+     "titulo": "Jean-Aimé de Chavigny, Commentaires du Sr de Chavigny sur les Centuries et prognostications de feu M. Michel de Nostradamus (Paris, Gilles Robinot, 1596), a vida resumida do autor, exemplar da Boston Public Library no Internet Archive",
+     "url": "https://archive.org/details/commentairesdvsr00chav",
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
-   "ressalva": "Chaucer diz ao filho que essas regras já se ensinavam em grego, em árabe, em hebraico e em latim. Skeat mostra que ele seguiu um tratado latino que leva o nome de Messahala, que ele chama de astrônomo árabe, judeu de religião, do fim do século 8; por isso a data de 800 é aproximada. A Wikipedia em inglês diz que, em 1981, Paul Kunitzsch atribuiu esse tratado a Ibn al-Saffar; as fontes dela não foram abertas. As datas de Nostradamus (1503 a 1566), o estudo de medicina em Montpellier, os almanaques, a vida em Salon e a primeira edição das Profecias (Lyon, Macé Bonhomme, 1555) vêm de Charles Ward, de 1891, um admirador das profecias que segue a vida escrita por Garencières em 1672; nenhum estudo recente foi aberto. O pino, em Salon, marca Nostradamus."
+   "ressalva": "Chaucer diz ao filho que essas regras já se ensinavam em grego, em árabe, em hebraico e em latim. Skeat mostra que ele seguiu um tratado latino que leva o nome de Messahala, que ele chama de astrônomo árabe, judeu de religião, do fim do século 8; por isso a data de 800 é aproximada. A Wikipedia em inglês diz que, em 1981, Paul Kunitzsch atribuiu esse tratado a Ibn al-Saffar; as fontes dela não foram abertas. As datas de Nostradamus (1503 a 1566) e a edição de Lyon de 1555 vêm da Britannica de 1911 e da vida escrita por Chavigny, que esteve com ele, em 1596; os estudos de depois dos anos 1980 não foram abertos. A Britannica e Chavigny dizem que ele se doutorou em Montpellier; a Wikipedia em inglês diz que ele foi expulso logo depois de entrar, em 1529. O pino, em Salon, marca Nostradamus."
   }
  ],
  "pedidos": [
@@ -45,7 +50,7 @@
    "ids": [
     "astrolabio-nostradamus"
    ],
-   "texto": "Nesta sessão não abriram: www.metmuseum.org (o ensaio do Heilbrunn Timeline sobre astronomia e astrologia no Islã medieval e as fichas dos astrolábios do Met), www.hsm.ox.ac.uk (o Museu de História da Ciência de Oxford, com a maior coleção de astrolábios), www.adlerplanetarium.org, www.britannica.com (403) e ouj.repo.nii.ac.jp (um estudo filológico sobre a primeira edição das Profecias, Lyon, 1555). Com eles, o começo do astrolábio no Islã e as datas de Nostradamus podem subir de grau. Na conferência de 24/12/2026, a Britannica de 1911 no Internet Archive não pôde ser reaberta (o arquivo de texto do volume 19 passa do tamanho que a ferramenta lê, e os servidores de arquivos do Internet Archive não abrem nesta sessão); a fonte de Nostradamus passou a ser o livro de Charles Ward (1891), no Project Gutenberg."
+   "texto": "Nesta sessão não abriram: www.metmuseum.org e images2.metmuseum.org (a ficha do astrolábio de Regiomontanus de 1462, objeto 2025.347, abre pela API, mas a imagem não baixa), www.hsm.ox.ac.uk (o Museu de História da Ciência de Oxford), www.adlerplanetarium.org, www.britannica.com (403), ouj.repo.nii.ac.jp, www.h-france.net (a resenha do livro de Stéphane Gerson sobre a lenda de Nostradamus, 2012), www.salondeprovence.fr (a biografia da cidade de Salon), shareok.org (a edição crítica do tratado do Pseudo-Masha'allah, de Ron B. Thomson, 2022), www.encyclopedia.com e www.snopes.com. Com eles, a origem do tratado latino do astrolábio e a vida de Nostradamus podem subir de grau. O servidor de imagens do Art Institute só entrega a gravura de Vespúcio com 843 px de largura."
   }
  ]
 }

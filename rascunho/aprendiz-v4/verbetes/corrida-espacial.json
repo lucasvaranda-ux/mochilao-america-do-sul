@@ -1,0 +1,236 @@
+{
+ "v": 1,
+ "no": "corrida-espacial",
+ "lote": "g17ba",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "Space Race",
+  "Corrida ao espaço",
+  "Космическая гонка",
+  "Sputnik",
+  "Apollo 11",
+  "Vostok 1",
+  "Iuri Gagarin"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Em doze anos, a União Soviética e os Estados Unidos foram do primeiro satélite ao primeiro passo na Lua. O Sputnik subiu em outubro de 1957, num foguete feito para ser arma. Gagarin voou em 1961. Em julho de 1969, Armstrong e Aldrin pousaram o Apollo 11 no Mar da Tranquilidade."
+     ],
+     "afirma": [
+      "e1",
+      "e3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Começo: o bip-bip do Sputnik",
+     "texto": [
+      "Às 22h28 de 4 de outubro de 1957, hora de Moscou, um foguete R-7 subiu da base de Tyura-Tam e pôs em órbita uma esfera de metal de 83,6 quilos. Era o primeiro objeto feito por gente a dar a volta na Terra. Quando o bip-bip-bip chegou pelo rádio, a multidão de engenheiros comemorou.",
+      "O R-7 tinha nascido como o primeiro míssil intercontinental do mundo, uma arma de destruição em massa. Dele saiu a era espacial."
+     ],
+     "afirma": [
+      "e1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Meio: Gagarin e a meta da Lua",
+     "texto": [
+      "Nos Estados Unidos, o Sputnik assustou: o primeiro satélite era russo, não americano. Um ano depois nasceu a NASA. Em 12 de abril de 1961, com o mesmo foguete, Iuri Gagarin deu a volta na Terra na Vostok 1. Dois dias depois, o presidente da comissão de ciência da Câmara disse: o meu objetivo é vencer os russos.",
+      "Em 25 de maio de 1961, Kennedy pediu ao Congresso a meta de pousar um homem na Lua e trazê-lo de volta são e salvo antes do fim da década."
+     ],
+     "afirma": [
+      "e2",
+      "e1"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-corrida-espacial-aldrin"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Fim: a Águia pousou",
+     "texto": [
+      "O Apollo 11 deixou a Terra em 16 de julho de 1969. Em 20 de julho, quase sem combustível, Armstrong desviou o módulo lunar de um campo de pedras e o pousou de leve. Disse: Houston, aqui Base da Tranquilidade. A Águia pousou.",
+      "Ao pisar na Lua, disse: é um pequeno passo para um homem, um salto gigante para a humanidade. Aldrin desceu dezoito minutos depois. Michael Collins esperava em órbita. A Águia decolou no dia seguinte, 21 horas e 36 minutos depois do pouso."
+     ],
+     "afirma": [
+      "e3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Na perna do módulo lunar ficou uma placa com os dois lados da Terra, sem fronteiras de país, e a frase: aqui homens do planeta Terra pisaram pela primeira vez na Lua, julho de 1969 d.C. Viemos em paz, por toda a humanidade. Para ninguém dizer que os Estados Unidos queriam a Lua para si, a NASA lembrou o tratado de 1967 sobre o espaço, que eles tinham assinado."
+     ],
+     "afirma": [
+      "e4"
+     ],
+     "margem": {
+      "fios": [
+       "c-v4-g01ea-apolo-corrida-espacial"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Do lado americano, a corrida foi dita em voz alta: vencer os russos, chegar primeiro.",
+      "Do lado soviético, ela foi negada. Em outubro de 1968, num congresso em Nova York, o acadêmico Sedov disse que mandar astronautas à Lua não estava na agenda. O historiador Asif Siddiqi chama isso de começo do encobrimento. Só em julho de 1989, com a abertura da glasnost, um jornal publicou trechos do diário do general Nikolai Kamanin: a União Soviética tinha tido, sim, um programa para pôr gente na Lua, feito para competir com o Apollo."
+     ],
+     "afirma": [
+      "e2",
+      "e5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "e1",
+   "tipo": "fato",
+   "texto": "Às 22h28min34s de 4 de outubro de 1957, hora de Moscou, um foguete R-7 subiu da base de Tyura-Tam, e o satélite PS-1, de 83,6 quilos, entrou em órbita: o primeiro objeto feito por gente a dar a volta na Terra. Quando o bip-bip-bip do satélite chegou claro pelo rádio, a multidão de engenheiros comemorou. O R-7 foi o primeiro míssil balístico intercontinental do mundo, uma arma de destruição em massa; nas mãos de Serguei Korolev, abriu a era espacial. Menos de quatro anos depois, com o mesmo foguete, a União Soviética pôs Iuri Gagarin no espaço, por 108 minutos.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "e2",
+   "tipo": "fato",
+   "texto": "O Sputnik I, de outubro de 1957, assustou os Estados Unidos, porque o primeiro satélite era russo, e não americano. A NASA foi criada no fim de 1958. Em 12 de abril de 1961, Iuri Gagarin deu a volta na Terra na Vostok I. Em 14 de abril, Overton Brooks, presidente da comissão de ciência e astronáutica da Câmara, disse: o meu objetivo é vencer os russos. Em 25 de maio de 1961, Kennedy pediu ao Congresso que o país se comprometesse a pousar um homem na Lua e trazê-lo de volta são e salvo antes do fim da década.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "e3",
+   "tipo": "fato",
+   "texto": "O Apollo 11 deixou a Terra em 16 de julho de 1969. Em 20 de julho, com o combustível no fim, Neil Armstrong passou por cima de um campo de pedras e pousou o módulo lunar Eagle de leve; disse: Houston, aqui Base da Tranquilidade, a Águia pousou. Ao pisar na Lua, disse: é um pequeno passo para um homem, um salto gigante para a humanidade. Buzz Aldrin desceu 18 minutos e 12 segundos depois; Michael Collins ficou sozinho em órbita no módulo de comando. A Águia decolou em 21 de julho, 21 horas e 36 minutos depois do pouso.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "e4",
+   "tipo": "fato",
+   "texto": "O Apollo 11 deixou na perna do módulo lunar uma placa com os dois hemisférios da Terra, sem fronteiras de país, e a frase: aqui homens do planeta Terra pisaram pela primeira vez na Lua, julho de 1969 d.C.; viemos em paz, por toda a humanidade. Para afastar a acusação de que os Estados Unidos queriam a soberania da Lua, a NASA preparou uma nota com o resumo do tratado de 1967 sobre a exploração do espaço, que o país tinha assinado.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "e5",
+   "tipo": "fato",
+   "texto": "Em 14 de outubro de 1968, num congresso da Federação Astronáutica Internacional em Nova York, o acadêmico Sedov disse que mandar astronautas à Lua não estava na agenda soviética; Siddiqi chama isso de primeiro passo do encobrimento dos programas lunares tripulados. Falar desse programa era admitir que a União Soviética tinha disputado a Lua com os Estados Unidos e perdido. Em julho de 1989, depois da morte do engenheiro Glushko, que o mantinha em silêncio,, o jornal Poisk publicou trechos do diário do general Nikolai Kamanin: a União Soviética tinha tido um programa lunar tripulado, feito para competir com o Apollo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-corrida-espacial-c1",
+   "tipo": "pergunta",
+   "frente": "Que foguete levou o Sputnik ao espaço, e para que ele tinha sido feito?",
+   "verso": "O R-7, o primeiro míssil intercontinental do mundo: uma arma de destruição em massa, que abriu a era espacial."
+  },
+  {
+   "id": "v-corrida-espacial-c2",
+   "tipo": "pergunta",
+   "frente": "O que diz a placa que o Apollo 11 deixou na Lua?",
+   "verso": "Aqui homens do planeta Terra pisaram pela primeira vez na Lua, julho de 1969 d.C. Viemos em paz, por toda a humanidade."
+  },
+  {
+   "id": "v-corrida-espacial-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17ba-guerra-fria-corrida"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Brooks, Grimwood e Swenson, Chariots for Apollo (NASA, 1979), no Internet Archive",
+    "url": "https://archive.org/details/NASA_NTRS_Archive_19790020032",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A história oficial da nave Apollo, com o pouso de 1969 contado minuto a minuto."
+  },
+  {
+   "site": {
+    "titulo": "Asif A. Siddiqi, Challenge to Apollo (NASA, 2000), no Internet Archive",
+    "url": "https://archive.org/details/nasa_techdoc_20000088626",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O lado soviético da corrida, escrito a partir dos arquivos abertos depois de 1989."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Asif A. Siddiqi, Challenge to Apollo: the Soviet Union and the space race, 1945-1974 (NASA SP-2000-4408, 2000), capítulos sobre o Sputnik e o programa lunar e epílogo, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/nasa_techdoc_20000088626",
+   "autor": "Asif A. Siddiqi",
+   "ano": 2000,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Courtney G. Brooks, James M. Grimwood e Loyd S. Swenson Jr., Chariots for Apollo: a history of manned lunar spacecraft (NASA SP-4205, 1979), capítulos 1, 2 e 14, no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/NASA_NTRS_Archive_19790020032",
+   "autor": "Courtney G. Brooks, James M. Grimwood e Loyd S. Swenson Jr.",
+   "ano": 1979,
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto da etapa 4 (25/12/2026). Os dois livros são da série de história da NASA e trazem as falas e os relatórios da época; foram lidos no texto completo do Internet Archive."
+}

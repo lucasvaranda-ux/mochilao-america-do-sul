@@ -1,0 +1,314 @@
+{
+ "v": 1,
+ "no": "jasao",
+ "lote": "g01ba",
+ "molde": "historia",
+ "tamanho": "curto",
+ "nomes": [
+  "Jason",
+  "Ἰάσων",
+  "Argonautas",
+  "Argonáuticas",
+  "Medea",
+  "Μήδεια",
+  "velocino de ouro",
+  "tosão de ouro",
+  "nau Argo"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Jasão parte na nau Argo, com heróis como Orfeu, para buscar o velocino de ouro na Cólquida, no fim do mar Negro. Só consegue porque Medeia, filha do rei de lá, o ajuda. Depois, em Corinto, ele a troca por outra, e ela se vinga matando a noiva, o rei e os próprios filhos."
+     ],
+     "afirma": [
+      "f1",
+      "f2",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cinco-cenas",
+   "titulo": "A história em cinco cenas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "A sandália perdida",
+     "texto": [
+      "Pelias, rei de Iolco, ouviu de um oráculo que morreria por causa de um homem que aparecesse com uma sandália só. Pouco depois chega Jasão: ao atravessar a pé o rio Anauro, deixou uma sandália na lama. Pelias inventa para ele uma viagem perigosa, atrás do velocino de ouro, para que ele se perca no mar ou entre estranhos. Argos constrói a nau Argo com a ajuda de Atena, e embarcam heróis como Orfeu."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "As rochas que se chocam",
+     "texto": [
+      "Na entrada do mar Negro, duas rochas se chocam sem parar. O adivinho Fineu ensina: soltem antes uma pomba; se ela passar, passem também. A pomba passa e perde só a ponta das penas da cauda. A nau quase fica presa entre as rochas, e Atena a empurra com a mão. Desde então as rochas ficaram paradas, presas uma na outra para sempre."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Os touros de fogo",
+     "texto": [
+      "Na Cólquida, o rei Eetes promete o velocino se Jasão fizer num dia o que ele faz: pôr o jugo em dois touros de pés de bronze que soltam fogo, arar o campo de Ares e semear dentes de serpente, dos quais nascem homens armados. Eros acerta uma flecha em Medeia, filha do rei e sacerdotisa de Hécate. Ela dá a Jasão um unguento que o deixa forte por um dia e ensina: jogue uma pedra no meio dos homens nascidos da terra, e eles se matarão uns aos outros."
+     ],
+     "afirma": [
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "O velocino e a fuga",
+     "texto": [
+      "De noite, Medeia faz dormir a serpente que guarda o velocino, com um canto e um ramo de zimbro molhado numa poção. Jasão tira o velocino do carvalho, e ele brilha tanto que o rosto do herói fica vermelho como fogo. Na fuga, os colcos os perseguem. Medeia atrai o próprio irmão, Apsirto, para uma emboscada, e Jasão o mata na entrada de um templo de Ártemis."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "Corinto",
+     "texto": [
+      "Em Corinto, onde vivem com os filhos, Jasão deixa Medeia para se casar com a filha do rei Creonte. Medeia manda à noiva um vestido e uma coroa de ouro envenenados. A princesa morre, e o pai morre agarrado ao corpo dela. Medeia mata os próprios filhos e foge num carro de dragões alados, mandado pelo Sol, o avô dela."
+     ],
+     "afirma": [
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-e-quem",
+   "titulo": "Quem é quem",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Jasão",
+        "outros_nomes": [
+         "Jason"
+        ],
+        "linha": "Filho de Esão, herdeiro de Iolco. Aceita a viagem para provar o seu valor e voltar com o velocino.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Pelias",
+        "linha": "Rei de Iolco. Teme o homem de uma sandália só e manda Jasão para longe, esperando que não volte.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Fineu",
+        "linha": "Adivinho que ensina os Argonautas a passar pelas rochas que se chocam.",
+        "afirma": "f1"
+       },
+       {
+        "nome": "Eetes",
+        "linha": "Rei da Cólquida e dono do velocino. Só o entrega a quem vencer a prova dos touros.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Medeia",
+        "outros_nomes": [
+         "Medea"
+        ],
+        "linha": "Filha de Eetes e sacerdotisa de Hécate. Sabe preparar ervas e poções, e quer Jasão a qualquer preço.",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Hécate",
+        "linha": "A deusa que Medeia serve. Jasão faz para ela um sacrifício à meia-noite antes da prova.",
+        "no": "hecate",
+        "afirma": "f2"
+       },
+       {
+        "nome": "Apsirto",
+        "linha": "Irmão de Medeia. Comanda a perseguição aos Argonautas.",
+        "afirma": "f3"
+       },
+       {
+        "nome": "Creonte",
+        "linha": "Rei de Corinto. Quer casar a filha com Jasão.",
+        "afirma": "f4"
+       }
+      ]
+     },
+     "descricao": "Oito nomes, um por linha. Jasão, o herdeiro de Iolco; Pelias, o rei que teme o homem de uma sandália só; Fineu, o adivinho das rochas; Eetes, rei da Cólquida e dono do velocino; Medeia, filha de Eetes e sacerdotisa de Hécate; Hécate, a deusa que ela serve; Apsirto, o irmão que comanda a perseguição; e Creonte, o rei de Corinto."
+    }
+   ]
+  },
+  {
+   "id": "versoes",
+   "titulo": "Versões e recontos",
+   "blocos": [
+    {
+     "t": "foto",
+     "img": "i-v4-jasao-cratera"
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Da Odisseia ao teatro",
+     "texto": [
+      "A viagem já era famosa quando a Odisseia foi composta. Ali, Circe avisa Ulisses que só uma nau passou pelas Rochas Errantes, a Argo, conhecida de todos, na volta da terra de Eetes, e só porque Hera amava Jasão.",
+      "O poema inteiro da viagem é bem mais tardio: as Argonáuticas, de Apolônio de Rodes. O fim da história foi para o teatro de Atenas com a Medeia de Eurípides, encenada em 431 a.C. Naquele concurso, Eurípides ficou em terceiro lugar, atrás de Eufórion e de Sófocles."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Pelias ouviu de um oráculo que morreria por obra do homem que visse chegar com uma sandália só. Jasão atravessou a pé o rio Anauro, salvou uma sandália da lama e perdeu a outra, e veio ao banquete de Pelias. O rei inventou para ele uma viagem difícil, para que perdesse a volta para casa. A nau Argo foi feita por Argos, com a orientação de Atena, e Orfeu está entre os heróis. Antes das rochas Cianeias, que se chocam sem parar, Fineu manda soltar uma pomba; ela passa e perde a ponta das penas da cauda. Atena empurra a nau com a mão, e as rochas ficam presas para sempre.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolônio de Rodes, Argonáuticas, começo do livro 1 e livro 2, na tradução inglesa de R. C. Seaton (1912)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Medeia, filha de Eetes, passava os dias no templo de Hécate, de quem era sacerdotisa. Eros a acerta com uma flecha. Eetes impõe a Jasão a prova: pôr o jugo em dois touros de pés de bronze que soltam fogo, arar o campo de Ares e semear dentes de serpente, dos quais nascem homens armados, tudo num dia. Medeia dá a Jasão um unguento que o deixa invencível por aquele dia, manda que ele faça à meia-noite um sacrifício a Hécate e ensina a jogar uma pedra entre os homens nascidos da terra, para que se matem entre si.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolônio de Rodes, Argonáuticas, livro 3, na tradução inglesa de R. C. Seaton (1912)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "Medeia faz dormir a serpente que guarda o velocino com um canto e com uma poção espalhada nos olhos dela por um ramo de zimbro. Jasão tira o velocino do carvalho; o brilho da lã põe no rosto dele um vermelho de chama. Na fuga, Medeia e Jasão armam uma emboscada para Apsirto, irmão dela, e Jasão o mata na entrada de um templo de Ártemis.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Apolônio de Rodes, Argonáuticas, livro 4, na tradução inglesa de R. C. Seaton (1912)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "tradicao",
+   "texto": "Em Corinto, Jasão deixa Medeia para se casar com a filha do rei Creonte. Medeia manda à noiva um vestido e uma coroa de ouro envenenados, presentes do Sol, avô dela. A princesa morre, e Creonte morre preso ao corpo da filha. Medeia mata os filhos e aparece no alto da casa num carro de dragões alados, mandado pelo Sol.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Eurípides, Medeia, na tradução inglesa de Gilbert Murray (1910)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "fato",
+   "texto": "Na Odisseia, Circe diz a Ulisses que só uma nau passou pelas Rochas Errantes: a Argo, conhecida de todos, na volta da terra de Eetes. E passou porque Hera a mandou adiante, por amor a Jasão. A Odisseia, portanto, já trata a viagem como história que todos conhecem.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "A Medeia de Eurípides foi encenada pela primeira vez em 431 a.C. No concurso daquele ano, Eufórion ficou em primeiro lugar, Sófocles em segundo e Eurípides em terceiro, com a Medeia e outras três peças.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-jasao-c1",
+   "tipo": "pergunta",
+   "frente": "Por que Pelias desconfia de Jasão assim que o vê?",
+   "verso": "Um oráculo disse que ele morreria por obra de um homem com uma sandália só, e Jasão chega com um pé descalço."
+  },
+  {
+   "id": "v-jasao-c2",
+   "tipo": "pergunta",
+   "frente": "Como Medeia ajuda Jasão contra os homens nascidos dos dentes de serpente?",
+   "verso": "Manda jogar uma pedra no meio deles: eles brigam por ela e se matam entre si.",
+   "img": "i-v4-jasao-cratera"
+  },
+  {
+   "id": "v-jasao-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ba-jasao-hecate"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Apolônio de Rodes, The Argonautica, tradução de R. C. Seaton, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/830",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O poema inteiro da viagem, da sandália perdida à volta com o velocino."
+  },
+  {
+   "site": {
+    "titulo": "Eurípides, Medea, tradução de Gilbert Murray, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/35451",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A tragédia de Corinto, com a introdução do tradutor sobre a história inteira."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Apolônio de Rodes, The Argonautica, tradução inglesa de R. C. Seaton (1912), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/830",
+   "autor": "Apolônio de Rodes",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Eurípides, Medea, tradução inglesa de Gilbert Murray (1910), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/35451",
+   "autor": "Eurípides",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Homero, Odisseia, canto 12, versos 69 a 72, tradução inglesa de A. T. Murray (1919), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0136:book=12:card=59",
+   "autor": "Homero",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g01ba (etapa 4). As Argonáuticas foram lidas na tradução de Seaton no Gutenberg; a quarta ode pítica de Píndaro, que também conta a viagem, não foi aberta. Filmes (Jasão e os Argonautas, de 1963, e a Medeia de Pasolini, de 1969) ficaram de fora porque o Wikidata respondeu 429 e as fichas não puderam ser conferidas."
+}

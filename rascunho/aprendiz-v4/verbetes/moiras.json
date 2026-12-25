@@ -1,0 +1,319 @@
+{
+ "v": 1,
+ "no": "moiras",
+ "lote": "g01ba",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Moirai",
+  "Μοῖραι",
+  "Parcae",
+  "Fates",
+  "Nornir",
+  "Norns",
+  "Cloto, Láquesis e Átropos",
+  "Urd, Verdandi e Skuld",
+  "Nona, Décima e Morta"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Quem decide o que vai acontecer com uma pessoa, e quando? Em mais de um povo da Europa antiga, a resposta é: mulheres que estão lá no nascimento. Na Teogonia de Hesíodo, as Moiras dão a cada um, ao nascer, o bem e o mal. Num poema da Edda, as nornas chegam na noite em que o herói nasce e tecem o fio da vida dele."
+     ],
+     "afirma": [
+      "f1",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "Quem marca o destino de alguém, e quando?",
+      "linhas": [
+       {
+        "povo": "Gregos (Hesíodo e Homero)",
+        "no": "religiao-grega",
+        "afirma": "f1",
+        "parecido": "três mulheres que dão o bem e o mal na hora do nascimento",
+        "diferente": "são filhas da Noite e, mais adiante, de Zeus e de Têmis; perseguem quem erra",
+        "contato": "provado",
+        "conexao": "c-v4-g01ba-moiras-religiao-romana"
+       },
+       {
+        "povo": "Romanos (as Parcas)",
+        "no": "religiao-romana",
+        "afirma": "f3",
+        "parecido": "velhas que fiam e cantam o destino num nascimento e num casamento",
+        "diferente": "os nomes romanos vêm do parto: Nona e Décima, os meses da gravidez",
+        "contato": "provado",
+        "conexao": "c-v4-g01ba-moiras-religiao-romana"
+       },
+       {
+        "povo": "Povos do Norte (a Edda)",
+        "no": "eddas",
+        "afirma": "f5",
+        "parecido": "três donzelas que fazem as leis e marcam a vida dos homens",
+        "diferente": "moram junto à árvore Yggdrasil e gravam sinais na madeira",
+        "contato": "leitura",
+        "conexao": "c-v4-g01ba-moiras-eddas"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com três linhas, cada uma começando pelo que a tradição conta. Gregos: na Teogonia, Cloto, Láquesis e Átropos dão a cada um, ao nascer, o bem e o mal. Romanos: as Parcas fiam e cantam o destino no casamento de Peleu e Tétis, e os nomes delas vêm do parto. Povos do Norte: na Edda, Urd, Verdandi e Skuld vêm da morada sob a árvore do mundo e marcam a vida dos homens. Entre gregos e romanos, contato provado; com o Norte, só semelhança."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Na Grécia: o bem e o mal de cada um",
+     "texto": [
+      "Hesíodo dá às Moiras duas origens no mesmo poema. Primeiro, são filhas da Noite: Cloto, Láquesis e Átropos, que dão aos homens, ao nascer, o bem e o mal e perseguem os erros de homens e deuses. Mais adiante, são filhas de Zeus e de Têmis, a quem Zeus deu a maior honra.",
+      "Na Ilíada, quando Hécuba chora o filho Heitor, diz que a Moira fiou com o seu fio, no dia em que ele nasceu, o fim que ele teria."
+     ],
+     "afirma": [
+      "f1",
+      "f2"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Em Roma: as que fiam cantando",
+     "texto": [
+      "Catulo, poeta de Roma, conta o casamento de Peleu e Tétis, os pais de Aquiles. Antes da festa, as Parcas começam a cantar. São velhas de vestido branco com barra roxa. Cada uma segura na mão esquerda uma roca com lã e, com a direita, puxa o fio e gira o fuso. O refrão do canto delas é: corram, fusos, puxando o fio.",
+      "Varrão, citado por Aulo Gélio, explica o nome: Parca viria de parta, a mulher que deu à luz, e duas das três se chamavam Nona e Décima, por causa do nono e do décimo mês da gravidez."
+     ],
+     "afirma": [
+      "f3",
+      "f4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "No Norte: as que moram junto à árvore",
+     "texto": [
+      "No começo da Edda poética, a vidente conta que da morada sob o freixo Yggdrasil vêm três donzelas de grande sabedoria: Urd, Verdandi e Skuld. Elas gravam na madeira, fazem as leis, dão a vida aos filhos dos homens e marcam o destino deles.",
+      "Num poema sobre o herói Helgi, as nornas chegam na noite em que ele nasce e tecem com força o fio do destino, com fios de ouro."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Entre gregos e romanos, o contato está provado e deixou rastro na própria língua. A Odisseia em latim de Lívio Andronico, o poeta mais antigo de Roma, já fala de Morta, que anuncia um dia. O tradutor inglês de Aulo Gélio anota a leitura de que ali Morta está no lugar de Moira, a palavra grega. E Catulo põe as Parcas fiando numa festa da história grega.",
+      "Entre gregos e povos do Norte, não há contato provado. Henry Adams Bellows, o tradutor da Edda, diz em nota que as três nornas correspondem às três fates, a palavra inglesa para as Moiras e as Parcas. Isso é comparação de quem traduz, não prova de que uma história veio da outra."
+     ],
+     "afirma": [
+      "f4",
+      "f3",
+      "f5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g01ba-moiras-religiao-romana",
+      "c-v4-g01ba-moiras-eddas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "texto": [
+      "Três fiandeiras em três povos parecem uma ideia só. Mas o número três não é a regra nem dentro de cada povo. Na Ilíada, quem fia é uma Moira só. Em Roma, os nomes falam de parto, não de fio. E na Edda, o dragão Fáfnir diz que as nornas são muitas, de famílias diferentes: umas são parentes dos deuses, outras dos elfos, outras filhas de anões, e ajudam a mãe a dar à luz.",
+      "Bellows ainda avisa que os versos com os nomes das três nornas talvez tenham vindo de outro relato. A semelhança é real, mas boa parte dela aparece quando se olha de longe."
+     ],
+     "afirma": [
+      "f2",
+      "f4",
+      "f6",
+      "f5"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "A Noite gera as Moiras, Cloto, Láquesis e Átropos, que dão aos homens, ao nascerem, o bem e o mal, e perseguem as faltas de homens e deuses até punir quem errou. Mais adiante no mesmo poema, as Moiras são filhas de Zeus e de Têmis, e Zeus lhes dá a maior honra.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Hesíodo, Teogonia, versos 211 a 222 e 901 a 906, na tradução inglesa de H. G. Evelyn-White (1914)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "tradicao",
+   "texto": "Hécuba, chorando Heitor, diz que foi assim que a poderosa Moira fiou com o seu fio, no nascimento dele, quando ela o deu à luz: que ele morreria longe dos pais, como comida de cães.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Homero, Ilíada, canto 24, versos 209 a 211, na tradução inglesa de A. T. Murray (1924)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "No casamento de Peleu e Tétis, as Parcas cantam o destino. São velhas de corpo trêmulo, com vestidos brancos de barra roxa e fitas brancas na cabeça. Cada uma tem na mão esquerda uma roca com lã; com a direita puxa o fio e faz girar o fuso. O refrão do canto pede aos fusos que corram, puxando o fio.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Catulo, poema 64, versos 305 a 327, na tradução inglesa de Richard Burton e Leonard Smithers (1894)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "fato",
+   "texto": "Aulo Gélio conta que, segundo Varrão, os romanos davam nomes às três Parcas a partir do parto: Parca viria de parta, a que deu à luz, e Nona e Décima, do nono e do décimo mês da gravidez. Cita também Césélio Víndex, para quem os nomes eram Nona, Décuma e Morta, com um verso da Odisseia de Lívio Andronico: quando virá o dia que Morta anunciou? A nota do tradutor inglês registra a leitura de que Lívio usou Morta no lugar de Moira.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "tradicao",
+   "texto": "Do freixo Yggdrasil, junto ao poço de Urd, vêm três donzelas de grande sabedoria, da morada sob a árvore: Urd, Verdandi e Skuld. Gravaram na madeira, fizeram as leis, deram a vida aos filhos dos homens e marcaram o seu destino. O tradutor, Bellows, diz nas notas que os versos com os nomes das três talvez tenham vindo de outro relato das nornas, e que as nornas correspondem às três fates.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A Edda poética, na tradução inglesa de Henry Adams Bellows (1923), Völuspá, estrofes 19 e 20, com as notas do tradutor",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "tradicao",
+   "texto": "Na noite em que Helgi nasce, as nornas chegam à casa, dão forma à vida dele e tecem com força o fio do destino, com fios de ouro. Em outro poema, o dragão Fáfnir diz que as nornas são de muitos nascimentos: umas parentes dos deuses, outras dos elfos, outras filhas de Dvalin, um anão; e são elas que ajudam a mãe a trazer o bebê.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "A Edda poética, na tradução inglesa de Henry Adams Bellows (1923), Helgakviða Hundingsbana I, estrofes 2 e 3, e Fáfnismál, estrofes 12 e 13",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-moiras-c1",
+   "tipo": "pergunta",
+   "frente": "Na Teogonia, o que as Moiras dão a cada pessoa, e quando?",
+   "verso": "O bem e o mal, ao nascer."
+  },
+  {
+   "id": "v-moiras-c2",
+   "tipo": "pergunta",
+   "frente": "Segundo Varrão, de onde vêm os nomes romanos Nona e Décima?",
+   "verso": "Do nono e do décimo mês da gravidez: as Parcas eram ligadas ao parto."
+  },
+  {
+   "id": "v-moiras-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g01ba-moiras-eddas"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Hesíodo, Teogonia, tradução de H. G. Evelyn-White, no Perseus",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=211",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "As duas origens das Moiras no mesmo poema."
+  },
+  {
+   "site": {
+    "titulo": "A Edda poética, tradução de Henry Adams Bellows, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/73533",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A Völuspá, os poemas de Helgi e de Fáfnir, com as notas do tradutor sobre as nornas."
+  },
+  {
+   "site": {
+    "titulo": "Catulo, poemas, tradução de Richard Burton e Leonard Smithers, no Project Gutenberg",
+    "url": "https://www.gutenberg.org/ebooks/20732",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O poema 64, com o canto das Parcas no casamento de Peleu e Tétis."
+  }
+ ],
+ "perguntas": [
+  "por-que-existe-o-mal",
+  "quem-sou-eu"
+ ],
+ "revisao_externa": null,
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Hesíodo, Teogonia, versos 211 a 222 e 901 a 906, tradução inglesa de H. G. Evelyn-White (1914), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0130:card=211",
+   "autor": "Hesíodo",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Homero, Ilíada, canto 24, tradução inglesa de A. T. Murray (1924), no Perseus",
+   "tipo": "primaria",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0134:book=24:card=200",
+   "autor": "Homero",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Catulo, The Carmina of Caius Valerius Catullus, poema 64, tradução inglesa de Richard Burton e Leonard Smithers (1894), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/20732",
+   "autor": "Catulo",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Aulo Gélio, The Attic Nights, volume 1, livro 3, capítulo 16, tradução inglesa de William Beloe (1795), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/stream/atticnights01gelluoft/atticnights01gelluoft_djvu.txt",
+   "autor": "Aulo Gélio",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "A Edda poética, tradução inglesa de Henry Adams Bellows (1923), no Project Gutenberg",
+   "tipo": "primaria",
+   "url": "https://www.gutenberg.org/ebooks/73533",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Verbete curto do lote g01ba (etapa 4). Sem imagem: nenhuma imagem livre foi baixada no dia (o Commons respondia 429). O texto de Gélio veio de um OCR do Internet Archive; a nota sobre Morta e Moira é a do tradutor Beloe."
+}

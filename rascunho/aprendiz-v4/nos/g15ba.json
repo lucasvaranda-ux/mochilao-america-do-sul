@@ -1,7 +1,7 @@
 {
  "v": 1,
  "lote": "g15ba",
- "sobre": "Lote g15ba (faixa B do G15, Oceania e os povos do mar): nove pontos novos abertos só com o nó, o resumo e uma ou duas fontes cada, sem verbete. Mudanças de propósito em relação à lista: kanak vai para a região oceania (a lista dizia japao-coreia); mauna-kea vai para o domínio terra, como Uluru (a lista dizia arte); margaret-mead-derek-freeman vai para o domínio lente, porque o ponto é a briga sobre a lente da cultura (a lista dizia historia). Faixa B não tem imagem. Conferência de 24/12/2026: todas as fontes foram reabertas; bunyip desceu para media (1852 não é o registro mais antigo, e Tiddalik é só a rã de Port Albert); os resumos de qat, bunyip, chamorros-guam, margaret-mead-derek-freeman e mauna-kea foram acertados ao que as fontes dizem.",
+ "sobre": "Lote g15ba (faixa B do G15, Oceania e os povos do mar): nove pontos novos abertos só com o nó, o resumo e uma ou duas fontes cada, sem verbete. Mudanças de propósito em relação à lista: kanak vai para a região oceania (a lista dizia japao-coreia); mauna-kea vai para o domínio terra, como Uluru (a lista dizia arte); margaret-mead-derek-freeman vai para o domínio lente, porque o ponto é a briga sobre a lente da cultura (a lista dizia historia). Faixa B não tem imagem. Conferência de 24/12/2026: todas as fontes foram reabertas; bunyip desceu para media (1852 não é o registro mais antigo, e Tiddalik é só a rã de Port Albert); os resumos de qat, bunyip, chamorros-guam, margaret-mead-derek-freeman e mauna-kea foram acertados ao que as fontes dizem. Etapa 4 (25/12/2026): os cinco pontos ganharam verbete curto; sina passou a alta com a versão de Samoa de George Turner (1884) e o pino foi para Laloata, em Upolu; nareau foi para Beru, o atol de onde veio o texto de Grimble; kanak ganhou o documento da ONU de 1991. Conferência da etapa 4 (25/12/2026): um segundo leitor reabriu todas as fontes dos cinco verbetes; o dia do acordo de Matignon saiu do nó kanak, e o pino de sina passou a dizer que a posição de Laloata é aproximada.",
  "pedidos": [
   {
    "tipo": "host",
@@ -37,12 +37,12 @@
    "tipo": "historia",
    "inicio": 1876,
    "fim": 1876,
-   "quando_txt": "contada de cor em muitas ilhas da Polinésia; a versão de Mangaia, nas ilhas Cook, saiu em inglês em 1876, no livro do missionário William Wyatt Gill",
-   "lugar": "Samoa e outras ilhas da Polinésia, como Mangaia, nas ilhas Cook; o ponto fica em Savaiʻi, em Samoa",
+   "quando_txt": "contada de cor em muitas ilhas da Polinésia; a versão de Mangaia, nas ilhas Cook, saiu em inglês em 1876, no livro do missionário William Wyatt Gill, e uma de Samoa, em 1884, no de George Turner",
+   "lugar": "Samoa e outras ilhas da Polinésia, como Mangaia, nas ilhas Cook; o ponto fica terra adentro de Apia, na ilha de Upolu, onde George Turner põe a aldeia de Laloata, cujo nome a história explica (posição aproximada)",
    "regiao": "oceania",
-   "lat": -13.6,
-   "lon": -172.4,
-   "resumo": "Em Samoa, Sina cria uma enguia, que é o rei de Fiji encantado. Velho, ele pede que ela plante a cabeça dele. Dali nasce o primeiro coqueiro, e cada coco mostra os olhos e a boca da enguia.",
+   "lat": -13.88,
+   "lon": -171.78,
+   "resumo": "Em Samoa, Sina cria uma enguia que cresce e a segue por toda a ilha. Ao morrer, a enguia pede que ela enterre a cabeça. Dali nasce o primeiro coqueiro, e cada coco mostra os olhos e a boca da enguia.",
    "perguntas": [
     "de-onde-veio-o-mundo"
    ],
@@ -50,18 +50,23 @@
    "estado": "aberto",
    "fontes": [
     {
+     "titulo": "George Turner, Samoa, a Hundred Years Ago and Long Before (1884), capítulo 21, a origem do nome Laloata e dos coqueiros, no Project Gutenberg",
+     "url": "https://www.gutenberg.org/ebooks/14224",
+     "visto_em": "2026-12-25"
+    },
+    {
      "titulo": "William Wyatt Gill, Myths and Songs from the South Pacific (1876), capítulo 5, The myth of the cocoa-nut tree, e a nota sobre Ina e Sina, no Internet Archive",
      "url": "https://archive.org/details/mythssongsfromso00gill",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Sina and the Eel",
      "url": "https://en.wikipedia.org/wiki/Sina_and_the_Eel",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
-   "certeza": "media",
-   "ressalva": "A versão de Samoa, com Sina e o rei de Fiji, vem só da Wikipedia em inglês; as fontes dela não foram abertas. Gill, que foi lido, conta a de Mangaia: lá a moça se chama Ina, a enguia é Tuna, o deus das enguias, e da cabeça enterrada nascem dois coqueiros, um vermelho e um verde, com os dois olhos e a boca de Tuna em cada coco. Gill também diz que o nome Ina vira Sina em Samoa."
+   "certeza": "alta",
+   "ressalva": ""
   },
   {
    "novo": true,
@@ -72,11 +77,11 @@
    "tipo": "historia",
    "inicio": 1922,
    "fim": 1922,
-   "quando_txt": "contada de cor nas ilhas Gilbert; um velho cronista a ditou ao neto, e o inglês Arthur Grimble a traduziu e publicou em 1922",
-   "lugar": "ilhas Gilbert, hoje em Kiribati, no Pacífico central; o ponto fica em Tarawa, a primeira terra feita depois de Samoa nesta versão",
+   "quando_txt": "contada de cor nas ilhas Gilbert; um velho cronista de Beru a ditou ao neto, e Arthur Grimble a traduziu para o inglês e publicou em 1922",
+   "lugar": "ilhas Gilbert, hoje em Kiribati, no Pacífico central; o ponto fica em Beru, o atol de onde veio o texto",
    "regiao": "oceania",
-   "lat": 1.42,
-   "lon": 173.0,
+   "lat": -1.33,
+   "lon": 176.0,
    "resumo": "Criação das ilhas Gilbert, hoje Kiribati. No escuro, Na Areau, o Senhor Aranha, acha o céu colado à terra. Um Na Areau mais novo manda a enguia Riiki erguer o céu e faz dos olhos do pai o Sol e a Lua.",
    "perguntas": [
     "de-onde-veio-o-mundo"
@@ -87,7 +92,7 @@
     {
      "titulo": "Arthur Grimble, Myths from the Gilbert Islands, Folk-Lore, volume 33 (1922), páginas 91 a 112, no Internet Archive",
      "url": "https://archive.org/details/folkloreaquarterlyreview33",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "alta",
@@ -117,7 +122,7 @@
     {
      "titulo": "R. H. Codrington, The Melanesians: Studies in their Anthropology and Folk-lore (1891), capítulo 10, Story of Qat, páginas 154 a 168, no Internet Archive",
      "url": "https://archive.org/details/melanesiansstudi00codruoft",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "alta",
@@ -145,12 +150,12 @@
     {
      "titulo": "R. Brough Smyth, The Aborigines of Victoria (1878), volume 1, páginas 429 a 436 (How Water was first Obtained, The Bun-yip) e 477 a 478 (The Port Albert Frog), no Internet Archive",
      "url": "https://archive.org/details/aboriginesofvict01smyt",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "Australian Museum, Save our Ngatyi (Rainbow Serpents), com as palavras de Badger Bates",
      "url": "https://australian.museum/learn/first-nations/barka/save-our-ngatyi/",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
@@ -178,18 +183,23 @@
    "estado": "aberto",
    "fontes": [
     {
+     "titulo": "Nações Unidas, Comitê Especial de Descolonização, New Caledonia: working paper prepared by the Secretariat, documento A/AC.109/1079 (30 de julho de 1991), no Internet Archive",
+     "url": "https://archive.org/details/micro_IA41948419_0348",
+     "visto_em": "2026-12-25"
+    },
+    {
      "titulo": "Moury e colegas, Colonial transition as a major mediator of global health transition: lessons from the 2024 New Caledonia crisis, Journal of Global Health (2025), no PubMed Central",
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11781806/",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     },
     {
      "titulo": "Wikipedia em inglês, verbete Kanak people",
      "url": "https://en.wikipedia.org/wiki/Kanak_people",
-     "visto_em": "2026-12-24"
+     "visto_em": "2026-12-25"
     }
    ],
    "certeza": "media",
-   "ressalva": "A data da chegada de gente, com a cultura lapita (c. 1000 a.C.), e o ano dos acordos de Matignon (1988) vêm só da Wikipedia em inglês, cujas fontes não foram abertas. O artigo de 2025 confirma a colônia de 1853, o acordo de Nouméa de 1998, os três votos e a revolta de maio de 2024. A voz dos próprios kanak, como a de Jean-Marie Tjibaou, não foi aberta."
+   "ressalva": "A data da chegada de gente, com a cultura lapita (c. 1000 a.C.), vem só da Wikipedia em inglês, cujas fontes não foram abertas; o dia da assinatura do acordo de Matignon ficou de fora, porque as páginas vistas não concordam. O documento da ONU de 1991 confirma o acordo e o voto previsto para 1998. O artigo de 2025 confirma a colônia de 1853, o acordo de Nouméa de 1998, os três votos e a revolta de maio de 2024. Os livros dos próprios kanak, como os de Jean-Marie Tjibaou, não foram abertos."
   }
  ]
 }

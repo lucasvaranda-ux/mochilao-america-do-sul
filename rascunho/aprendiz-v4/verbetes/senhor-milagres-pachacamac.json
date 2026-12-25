@@ -1,0 +1,286 @@
+{
+ "v": 1,
+ "no": "senhor-milagres-pachacamac",
+ "lote": "g18ba",
+ "molde": "convergencia",
+ "tamanho": "curto",
+ "nomes": [
+  "Señor de los Milagros",
+  "Cristo de Pachacamilla",
+  "Cristo Moreno",
+  "Cristo Morado",
+  "Lord of Miracles",
+  "Pachacamac",
+  "Pacha Kamaq",
+  "Santuário das Nazarenas"
+ ],
+ "secoes": [
+  {
+   "id": "pergunta",
+   "titulo": "A pergunta",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Na costa do Peru, perto de Lima, ficava Pachacámac, o grande oráculo dos Andes, cuja imagem os espanhóis quebraram em 1533. Em Lima, mais de um século depois, um Cristo pintado num muro ficou de pé no terremoto de 1655 e virou um símbolo do Peru, o Senhor dos Milagres.",
+      "Há quem veja no Cristo dos tremores o velho deus que mexe a terra. Esta página pergunta: o que cada devoção conta de si? Houve contato? E o que se perde quando se faz de uma a outra?"
+     ],
+     "afirma": [
+      "f2",
+      "f3",
+      "f6",
+      "f4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uma-linha-por-povo",
+   "titulo": "Uma linha por povo",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "uma-linha-por-povo",
+     "args": {
+      "pergunta": "O que cada devoção conta do seu senhor?",
+      "linhas": [
+       {
+        "povo": "Incas e povos da costa do Peru (Pachacámac)",
+        "no": "religiao-andina",
+        "afirma": "f1",
+        "parecido": "um senhor que dá vida e sustenta o mundo",
+        "diferente": "para os incas, um deus que ninguém viu, adorado no coração",
+        "contato": "provado",
+        "conexao": "c-v4-g18ba-pachacamac-pizarro"
+       },
+       {
+        "povo": "Lima, devotos do Cristo de Pachacamilla",
+        "no": "catolicismo-popular",
+        "afirma": "f3",
+        "parecido": "um senhor que protege quando a terra treme",
+        "diferente": "o Cristo crucificado, pintado por um africano escravizado",
+        "contato": "leitura",
+        "conexao": "c-v4-g18ba-pachacamac-fusao"
+       }
+      ]
+     },
+     "descricao": "Uma tabela com duas linhas. Pachacámac, para os incas, segundo Garcilaso: quem anima o mundo como a alma anima o corpo, um deus que não se via e que se adorava no coração. O Senhor dos Milagres, para os devotos de Lima: o Cristo pintado num muro em 1651, que ficou de pé no terremoto de 1655. O contato provado é o da conquista; a passagem de um culto ao outro é uma hipótese."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Pachacámac, o que anima o mundo",
+     "texto": [
+      "O Inca Garcilaso, que escreve em 1609 e diz entender a língua melhor que os espanhóis, conta que os incas buscaram o Deus supremo e o chamaram Pachacámac: de pacha, o mundo, e camac, o que anima. Quer dizer quem faz ao universo o que a alma faz ao corpo.",
+      "Não diziam o nome sem se curvar, erguer os olhos e beijar o ar. Perguntados, respondiam que ele dava vida ao mundo e o sustentava, mas que não o conheciam, porque nunca o tinham visto. Por isso, diz Garcilaso, não lhe faziam templo nem sacrifício: adoravam-no no coração."
+     ],
+     "afirma": [
+      "f1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "O Cristo do muro, em Lima",
+     "texto": [
+      "A devoção conta que, em 1651, um angolano escravizado pintou um Cristo crucificado no muro da sede da sua irmandade, no bairro de Pachacamilla, em Lima. No terremoto de 1655, que arrasou Lima, a pintura foi a única imagem que restou entre os escombros. O lugar virou ponto de oração dos negros da vizinhança, e a primeira procissão saiu em 1687.",
+      "Hoje a procissão sai todo outubro no centro histórico de Lima, onde fica o santuário das Nazarenas, e a devoção existe em umas 77 cidades dos cinco continentes. A imagem é chamada também de Cristo de Pachacamilla, Cristo Moreno e Cristo Morado."
+     ],
+     "afirma": [
+      "f3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contato",
+   "titulo": "Contato provado ou só semelhança",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b4",
+     "texto": [
+      "O contato provado é o da conquista. O santuário de Pachacámac, na foz do rio Lurín, tem gente desde cerca de 200 a.C. e virou oráculo do império inca. Em 1533, Hernando Pizarro mandou desfazer a abóbada onde estava a imagem do deus e quebrá-la diante de todos. Um poste de madeira entalhada achado lá em 1938, que os arqueólogos chamam de Ídolo de Pachacámac, é de 760 a 876 d.C.",
+      "Para a historiadora María Rostworowski, é possível que a tradição andina do deus dos tremores tenha se juntado ao culto do Cristo de Lima. O parecido é um senhor ligado à terra que treme. A fonte aberta não mostra devotos que passaram de um culto ao outro."
+     ],
+     "afirma": [
+      "f2",
+      "f4"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g18ba-pachacamac-pizarro",
+      "c-v4-g18ba-pachacamac-fusao"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objecao",
+   "titulo": "A objeção",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "texto": [
+      "Pachacámac de quem? Garcilaso fala de um deus dos incas que ninguém via e a quem não se faziam templos, e põe na conta do diabo o oráculo da costa. Os espanhóis de 1533 acharam na costa um templo, com uma imagem de madeira num quarto escuro, e um oráculo que recebia ouro de longe. Não são a mesma coisa.",
+      "E o Cristo não nasceu entre andinos. A devoção começou entre africanos e afrodescendentes de Lima, fora das regras da Igreja, como resistência dos pobres da cidade colonial, e só depois virou símbolo do Peru. Fazer dele o velho deus disfarçado apaga quem o pintou e quem rezou primeiro diante dele."
+     ],
+     "afirma": [
+      "f5",
+      "f6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "f1",
+   "tipo": "tradicao",
+   "texto": "Os reis incas e os seus sábios buscaram pela luz natural o Deus supremo e o chamaram Pachacámac, de pacha, o mundo, e camac, do verbo cama, animar: quem dá vida ao universo, quem faz ao universo o que a alma faz ao corpo. Não diziam o nome sem sinais de grande reverência: curvar a cabeça e o corpo, erguer os olhos ao céu, abrir as mãos e beijar o ar. Perguntados quem era Pachacámac, respondiam que era quem dava vida ao universo e o sustentava, mas que não o conheciam, porque nunca o tinham visto; por isso não lhe faziam templos nem sacrifícios, e o adoravam no coração, como um Deus desconhecido. Garcilaso diz entender a língua melhor que Cieza de León, por ser ele mesmo inca.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "os incas, segundo o Inca Garcilaso de la Vega, Comentários reais (1609), livro 2, capítulo 2, na tradução inglesa de C. R. Markham (1869)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f2",
+   "tipo": "fato",
+   "texto": "O complexo de Pachacámac fica na foz do vale do Lurín, 31 km ao sul de Lima, cobre perto de 450 hectares e tem ocupação desde cerca de 200 a.C. Sob os incas, virou um dos grandes lugares de peregrinação do império, com devotos de todos os Andes que vinham consultar o oráculo e deixavam ouro, prata e roupa. Em 1533, Hernando Pizarro, que ligava a imagem ao diabo, mandou desfazer a abóbada onde ela estava e quebrá-la diante de todos. Em 1938, Albert Giesecke achou no Templo Pintado um poste de madeira entalhada com mais de 2,34 m, chamado de Ídolo de Pachacámac; o radiocarbono deu 760 a 876 d.C., e a análise achou nele restos de vermelho, amarelo e branco.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f3",
+   "tipo": "tradicao",
+   "texto": "A história da devoção conta que o culto ao Senhor dos Milagres começou em 1651, quando um angolano escravizado pintou um Cristo crucificado num muro da sede da sua irmandade. Em 1655, um terremoto devastou Lima, e entre os escombros, a única imagem que restou foi a pintura do Cristo crucificado; o lugar virou espaço de oração para os negros da área de Pachacamilla. A primeira procissão saiu em 1687. Em 1720 e 1727, o rei Filipe V e o papa Bento XIII aprovaram o mosteiro das Carmelitas Descalças, as Nazarenas, com o uso do hábito roxo. Hoje a procissão sai em outubro, no centro histórico de Lima, onde fica o santuário das Nazarenas, no distrito do Cercado; a imagem é chamada também de Cristo de Pachacamilla, Cristo Moreno e Cristo Morado, e a devoção existe em umas 77 cidades dos cinco continentes.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem do resumo histórico de um estudo de turismo religioso, que cita outras obras, não abertas; documentos da época não foram vistos. O nome do pintor, que outras páginas dão como Benito ou Pedro Dalcón, não foi conferido.",
+   "de_quem": "a história da devoção, como a resumem Carvache-Franco e colegas (2024)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f4",
+   "tipo": "leitura",
+   "texto": "É possível que a tradição andina tenha se juntado ao culto do deus pré-hispânico dos tremores, Pachacámac, cujo santuário era o mais importante da costa central do Peru.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "O livro de Rostworowski, Pachacamac y el Señor de los Milagros: una trayectoria milenaria (1992), não foi aberto; a hipótese vem do estudo de 2024, que a dá como possível.",
+   "de_quem": "María Rostworowski (1992), segundo Carvache-Franco e colegas (2024)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f5",
+   "tipo": "disputa",
+   "texto": "Pachacámac tinha templo e imagem?",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Garcilaso (1609) e os relatos espanhóis de 1534, citados por Sepúlveda e colegas (2020)",
+   "lados": [
+    {
+     "texto": "Os incas diziam não conhecer Pachacámac, porque nunca o tinham visto; por isso não lhe faziam templos nem sacrifícios e o adoravam no coração. O próprio Garcilaso lembra o grande templo erguido a esse Deus desconhecido no vale que leva o nome dele, e diz que quem falava ali, nos oráculos, era o diabo, que se fazia passar por Pachacámac.",
+     "de_quem": "Garcilaso, livro 2, capítulo 2",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Em 1534, Francisco de Xerez escreve que o ídolo estava numa casa bem pintada, num quarto muito escuro e fechado, e que era de madeira muito suja; os de lá diziam que era o deus que os criava, sustentava e aumentava a riqueza deles, e lhe faziam muitos sacrifícios.",
+     "de_quem": "Francisco de Xerez (1534), citado por Sepúlveda e colegas (2020)",
+     "fonte": "s2"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f6",
+   "tipo": "fato",
+   "texto": "A origem da procissão vem de um culto de africanos que virou símbolo da identidade peruana. No começo, o culto ficava fora das regras oficiais da Igreja católica e fazia parte da resistência cultural dos setores populares e marginalizados da sociedade colonial do Peru; só no começo do século 20 a aristocracia de Lima passou a participar dele.",
+   "fonte": "s3",
+   "certeza": "media",
+   "ressalva": "Vem de um estudo de turismo religioso que cita, para isso, uma publicação do Ministério da Cultura do Peru (2015) e outras obras, que não foram abertas.",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-senhor-milagres-pachacamac-c1",
+   "tipo": "pergunta",
+   "frente": "O que quer dizer o nome Pachacámac, segundo o Inca Garcilaso?",
+   "verso": "O que anima o mundo: quem faz ao universo o que a alma faz ao corpo."
+  },
+  {
+   "id": "v-senhor-milagres-pachacamac-c2",
+   "tipo": "pergunta",
+   "frente": "Por que o Cristo pintado no muro de Pachacamilla, em Lima, ganhou devotos?",
+   "verso": "No terremoto de 1655, que arrasou Lima, a pintura foi a única imagem que restou entre os escombros."
+  },
+  {
+   "id": "v-senhor-milagres-pachacamac-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g18ba-pachacamac-pizarro"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "site": {
+    "titulo": "Sepúlveda e colegas, a cor e a idade do Ídolo de Pachacámac (PLoS ONE, 2020)",
+    "url": "https://doi.org/10.1371/journal.pone.0226244",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O santuário, a imagem quebrada em 1533 e o poste de madeira achado em 1938, com fotos e mapa."
+  },
+  {
+   "site": {
+    "titulo": "Garcilaso, Comentários reais, volume 1, na tradução de Markham, no Internet Archive",
+    "url": "https://archive.org/details/firstpartofroyal01vega",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O capítulo em que Garcilaso explica o nome Pachacámac e a reverência dos incas por ele."
+  }
+ ],
+ "perguntas": [
+  "como-viver-junto",
+  "como-falar-do-indizivel"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um devoto do Senhor dos Milagres nem por um estudioso da religião andina."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Inca Garcilaso de la Vega, First part of the Royal Commentaries of the Yncas (1609), livro 2, capítulo 2, tradução inglesa de C. R. Markham, volume 1 (Hakluyt Society, 1869), no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/firstpartofroyal01vega",
+   "autor": "Inca Garcilaso de la Vega",
+   "ano": 1869,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "M. Sepúlveda, D. Pozzi-Escot e outros, Unraveling the polychromy and antiquity of the Pachacamac Idol, Pacific coast, Peru, PLoS ONE 15 (1), 2020",
+   "tipo": "secundaria",
+   "url": "https://doi.org/10.1371/journal.pone.0226244",
+   "ano": 2020,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "M. Carvache-Franco e outros, Segmentation by motivations in religious tourism: a study of the Christ of Miracles Pilgrimage, Peru, PLoS ONE 19 (5), 2024",
+   "tipo": "secundaria",
+   "url": "https://doi.org/10.1371/journal.pone.0303762",
+   "ano": 2024,
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Curto da faixa I. Sem imagem: fotos do santuário e da procissão no Commons não foram conferidas nesta rodada. Os hosts da Biblioteca Nacional do Peru, da ACI Prensa, do Redalyc e do Ministério da Cultura do Peru foram recusados pelo proxy; os dois artigos da PLoS ONE foram lidos na página da revista (journals.plos.org) na conferência de 25/12/2026."
+}
