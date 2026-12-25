@@ -11,7 +11,7 @@
 // respostas, "E você?" e a volta à U1); os fios da última sessão recolhidos e os dois lados da U28; os brinquedos
 // Troque a lente e Advogado do outro lado (o outro lado só depois da resposta); Lição de casa, Caderno e busca com a
 // volta 3; as 8 cenas novas no banco de prova (exemplo e args de verdade, 390 e 1440, claro e escuro, com e sem
-// movimento reduzido); sem internet nos dois endereços (service worker v7, as unidades, as lentes e as fotos
+// movimento reduzido); sem internet nos dois endereços (service worker v8, as unidades, as lentes e as fotos
 // guardadas); exportar, apagar e importar o Caderno com as respostas do jl; e todas as sessões das quatro voltas abrindo.
 // K (volta 4, verbetes e entrada livre; tudo pelos dados, com 2 ou com 1.030 verbetes): a rota #/p/<id> e com seção em
 // 390, 1280, 1440 e 1920, claro e escuro (painel ao lado do atlas no computador); o Voltar e o Esc de um ponto a outro;
@@ -25,7 +25,14 @@
 // previstas, "Hoje" levando à U35, depois à U36 e, no fim, dizendo que a trilha inteira foi feita, as sessões de todas
 // as unidades da volta 4 com as seções de verbete (390 e 1.440 px), o fim da U48, a Lição de casa, o Sobre e o fim da U34.
 //
-// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes,volta4,verbetes]
+// M (iPhone, 25/12/2026; --so=iphone): no celular emulado (390 px, toque, isMobile), claro e escuro, em 13 rotas: nada
+// passa da borda (getBoundingClientRect, fora das fileiras que rolam de propósito), todo campo com letra de 16 px ou mais
+// (com menos, o Safari amplia a página), a faixa dos anos só no Atlas (e --regua-h 0 nas outras), os nomes da barra de
+// baixo inteiros; a busca como tela própria (de 0 a 390, "Fechar", a janela de 470 px como com o teclado, a barra de baixo
+// escondida, "Fechar" volta ao mesmo ponto da rolagem); a folha do Mais de borda a borda; a Legenda do Atlas inteira na
+// tela; "Comparar com…" inteiro numa segunda linha; e, a 1.440 px, a faixa dos anos só na Trilha e no Atlas.
+//
+// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes,volta4,verbetes,iphone]
 // Capturas (PNG reduzidos, até 30) em docs/aprendiz/capturas/v3/, as da seção K (até 24) em v4/ e as da L (até 16) em
 // volta4/. Sai com código 1 se algo falhar.
 import { createRequire } from 'node:module';
@@ -104,7 +111,7 @@ async function abre(rota, o = {}) {
   const ctx = await nav.newContext({
     viewport: { width: largura, height: o.altura || (largura < 600 ? 844 : 900) }, deviceScaleFactor: 1,
     colorScheme: o.tema === 'escuro' ? 'dark' : 'light', reducedMotion: o.reduz ? 'reduce' : 'no-preference',
-    hasTouch: largura < 600, serviceWorkers: o.sw ? 'allow' : 'block', acceptDownloads: true
+    hasTouch: largura < 600, isMobile: !!o.movel, serviceWorkers: o.sw ? 'allow' : 'block', acceptDownloads: true
   });
   const erros = [], fora = [];
   ctx.on('request', r => { try { const u = new URL(r.url()); if (/^https?:$/.test(u.protocol) && !local(u) && !LETRAS.has(u.hostname)) fora.push(u.hostname); } catch { /* nada */ } });
@@ -177,7 +184,7 @@ if (faz('modos')) await seguro('modos', async () => {
   ok(r.status === 200 && /<title>Aprendiz<\/title>/.test(html) && /manifest-app\.webmanifest/.test(html), 'aprendiz.localhost/: o middleware serve a casca com o título e o manifesto do app');
   ok(meta && r.headers.get('content-security-policy') === meta + "; frame-ancestors 'none'" && r.headers.get('x-robots-tag') === 'noindex', 'a CSP do cabeçalho é a do <meta> mais frame-ancestors, e noindex');
   const sw = await pede(APP + '/aprendiz/sw.js');
-  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v7'/.test(await sw.text()), 'sw.js na versão v7, com Service-Worker-Allowed: /');
+  ok(sw.headers.get('service-worker-allowed') === '/' && /var VERSAO = 'v8'/.test(await sw.text()), 'sw.js na versão v8, com Service-Worker-Allowed: /');
   const red = await pede(APP + '/peru');
   ok([307, 308].includes(red.status) && red.headers.get('location') === '/', 'no endereço do app, /peru volta para /');
   const m = await pede(MOCH + '/aprendiz');
@@ -608,7 +615,7 @@ if (faz('banco')) await seguro('banco', async () => {
 
 // =====================================================================================================================
 if (faz('offline')) await seguro('offline', async () => {
-  secao('H. Sem internet: service worker v7 nos dois endereços');
+  secao('H. Sem internet: service worker v8 nos dois endereços');
   const s2 = await inicia({ porta: 0 });
   const BASE2 = 'http://aprendiz.localhost:' + s2.porta, MOCH2 = 'http://localhost:' + s2.porta;
   // as fotos que as unidades pedem (as dos verbetes só entram com o ponto aberto: seção K)
@@ -635,7 +642,7 @@ if (faz('offline')) await seguro('offline', async () => {
       const im = await caches.open('aprendiz-img'); out.img = (await im.keys()).filter(q => /-640\.webp$/.test(q.url)).length;
       return out;
     });
-    ok(cx.ks.includes('aprendiz-casca-v7') && cx.unidades === UNIDADES.length && cx.lentes, nome + ': casca v7, as ' + UNIDADES.length + ' unidades e as lentes guardadas (' + cx.unidades + ')');
+    ok(cx.ks.includes('aprendiz-casca-v8') && cx.unidades === UNIDADES.length && cx.lentes, nome + ': casca v8, as ' + UNIDADES.length + ' unidades e as lentes guardadas (' + cx.unidades + ')');
     ok(cx.img >= imagens, nome + ': as ' + imagens + ' fotos de 640 px das unidades guardadas (' + cx.img + ')');
     // sem rede: a casca, uma unidade da volta 3 nunca aberta (com foto e cena), os brinquedos das lentes e a tabela
     await A.ctx.setOffline(true);
@@ -1390,7 +1397,7 @@ if (faz('verbetes')) await seguro('verbetes-offline', async () => {
     let guardou = false;
     try { await A.p.waitForFunction(async id => { const c = await caches.open('aprendiz-verbetes'); return (await c.keys()).some(q => new URL(q.url).pathname.endsWith('/dados/v/' + id + '.json')); }, V0b.id, { timeout: 8000, polling: 300 }); guardou = true; } catch { /* conta abaixo */ }
     const ks = await A.p.evaluate(() => caches.keys());
-    ok(guardou && ks.includes('aprendiz-casca-v7') && ks.includes('aprendiz-verbetes'), nome + ': casca v7, e o verbete aberto guardado no cache aprendiz-verbetes');
+    ok(guardou && ks.includes('aprendiz-casca-v8') && ks.includes('aprendiz-verbetes'), nome + ': casca v8, e o verbete aberto guardado no cache aprendiz-verbetes');
     ok(!!(await guarda(A.p, 'ponto', V0b.id)), nome + ': abrir o ponto o registra no aparelho (entra em "os pontos que abri")');
     // "Guardar a trilha inteira e os pontos que abri", pelo botão (no celular, pelo menu Mais)
     await vaiA(A.p, '#/trilha'); await pronto(A.p, 'trilha');
@@ -1437,6 +1444,150 @@ if (faz('verbetes')) await seguro('verbetes-offline', async () => {
     await A.fecha();
   }
   await s3.fecha();
+});
+
+// =====================================================================================================================
+// M. iPhone: o vídeo do Lucas (25/12/2026) mostrava a página andando de lado, a busca ampliando a página e saindo da
+// tela, a faixa dos anos por cima do texto em toda tela e os nomes da barra de baixo cortados. O Chromium não repete o
+// zoom do Safari nem o teclado: aqui se confere a causa (campos de 16 px ou mais), a largura (nada além da borda) e o
+// desenho da busca com a janela encolhida como o teclado deixa.
+/** o que passa da borda da tela (fora o que está dentro de uma caixa que rola ou corta e que cabe na tela) */
+const foraDaBorda = p => p.evaluate(() => {
+  const W = document.documentElement.clientWidth, out = [];
+  for (const e of document.querySelectorAll('body *')) {
+    if (e.closest('.pula, .so-leitor, [hidden]')) continue;
+    const r = e.getBoundingClientRect();
+    if (r.width < 1 || r.height < 1 || (r.left >= -1 && r.right <= W + 1)) continue;
+    if (getComputedStyle(e).visibility === 'hidden') continue;
+    let a = e.parentElement, dentro = false;
+    while (a && a !== document.body) {
+      if (/(auto|scroll|hidden|clip)/.test(getComputedStyle(a).overflowX)) { const ar = a.getBoundingClientRect(); if (ar.left >= -1 && ar.right <= W + 1) { dentro = true; break; } }
+      a = a.parentElement;
+    }
+    if (!dentro) out.push((typeof e.className === 'string' && e.className ? e.className.split(' ')[0] : e.tagName.toLowerCase()) + ' ' + Math.round(r.left) + '..' + Math.round(r.right));
+  }
+  return out;
+});
+/** campos de escrever com letra menor que 16 px (o Safari amplia a página ao tocar neles) */
+const camposPequenos = p => p.evaluate(() => [...document.querySelectorAll('input:not([type="hidden"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]), textarea, select')]
+  .map(e => [e.id || (typeof e.className === 'string' && e.className) || e.tagName.toLowerCase(), parseFloat(getComputedStyle(e).fontSize)]).filter(x => !(x[1] >= 16)).map(x => x[0] + ' ' + x[1] + 'px'));
+const reguaAgora = p => p.evaluate(() => {
+  const rg = document.getElementById('regua'), r = rg.getBoundingClientRect();
+  return { vis: getComputedStyle(rg).display !== 'none' && r.height > 0, h: getComputedStyle(document.documentElement).getPropertyValue('--regua-h').trim(), base: document.documentElement.getAttribute('data-base') };
+});
+if (faz('iphone')) await seguro('iphone', async () => {
+  secao('M. iPhone: nada anda de lado, campos de 16 px, a busca como tela própria e a faixa dos anos só onde filtra');
+  const temNo = id => ATLAS.nos.some(n => n.id === id);
+  const ROTAS = [['#/trilha', 'trilha'], ['#/atlas', 'atlas'], ['#/atlas?v=estante', 'atlas'], ['#/p/hecate', 'p'], ['#/p/boitata', 'p'], ['#/p/etruscos', 'p'], ['#/u/u01-mao-na-parede', 'unidade'],
+    ['#/brincar', 'brincar'], ['#/brincar?j=acaso', 'brincar'], ['#/casa', 'casa'], ['#/revisar', 'revisar'], ['#/caderno', 'caderno'], ['#/sobre', 'sobre']]
+    .filter(([r]) => !/^#\/p\//.test(r) || temNo(r.slice(4)));
+  for (const tema of ['claro', 'escuro']) {
+    const largos = [], borda = [], campos = [], regua = [], barra = [], erros = [];
+    for (const [rota, modo] of ROTAS) {
+      const A = await abre(rota, { largura: 390, tema, movel: true });
+      if (modo === 'p') await prontoPonto(A.p, rota.slice(4)); else await pronto(A.p, modo);
+      await A.p.waitForTimeout(250);
+      const sw = await A.p.evaluate(() => document.documentElement.scrollWidth);
+      if (sw !== 390) largos.push(rota + ' ' + sw);
+      const fb = await foraDaBorda(A.p); if (fb.length) borda.push(rota + ': ' + fb.slice(0, 3).join(', '));
+      const cp = await camposPequenos(A.p); if (cp.length) campos.push(rota + ': ' + cp.slice(0, 3).join(', '));
+      const rg = await reguaAgora(A.p);
+      const querRegua = modo === 'atlas';
+      if (querRegua ? !(rg.vis && parseFloat(rg.h) > 0) : (rg.vis || rg.h !== '0px')) regua.push(rota + ' (à vista: ' + rg.vis + ', --regua-h ' + rg.h + ', base ' + rg.base + ')');
+      const bx = await A.p.evaluate(() => [...document.querySelectorAll('#barra a > span:not(.conta)')].filter(s => { const r = s.getBoundingClientRect(); return s.scrollWidth > s.clientWidth + 1 || r.bottom > innerHeight + 0.5 || r.height < 12; }).map(s => s.textContent));
+      if (bx.length) barra.push(rota + ': ' + bx.join(', '));
+      if (A.erros.length || A.fora.length) erros.push(rota + ': ' + (A.erros[0] || A.fora[0]));
+      await A.fecha();
+    }
+    const n = ROTAS.length;
+    ok(!largos.length, '390 px, ' + tema + ': scrollWidth igual a 390 nas ' + n + ' rotas' + (largos.length ? ' (' + largos.join('; ') + ')' : ''));
+    ok(!borda.length, '390 px, ' + tema + ': nenhum elemento passa da borda da tela (fora as fileiras que rolam de propósito)' + (borda.length ? ' (' + borda.slice(0, 3).join(' | ') + ')' : ''));
+    ok(!campos.length, '390 px, ' + tema + ': todo campo de escrever tem letra de 16 px ou mais' + (campos.length ? ' (' + campos.slice(0, 3).join(' | ') + ')' : ''));
+    ok(!regua.length, '390 px, ' + tema + ': a faixa dos anos aparece só no Atlas; no verbete, na unidade, no Revisar, no Caderno, na Lição de casa, no Brincar e no Sobre ela some e --regua-h é 0' + (regua.length ? ' (' + regua.slice(0, 3).join('; ') + ')' : ''));
+    ok(!barra.length, '390 px, ' + tema + ': os nomes da barra de baixo aparecem inteiros' + (barra.length ? ' (' + barra.slice(0, 2).join('; ') + ')' : ''));
+    ok(!erros.length, '390 px, ' + tema + ': sem erro e sem pedido a terceiros nas ' + n + ' rotas' + (erros.length ? ' (' + erros[0] + ')' : ''));
+  }
+
+  // a busca: tela própria de 0 a 390, do topo até embaixo; com a janela de 470 (o teclado), a lista termina acima dela
+  {
+    const A = await abre('#/p/hecate', { largura: 390, movel: true });
+    await prontoPonto(A.p, 'hecate');
+    await A.p.evaluate(() => window.scrollTo(0, 600));
+    await A.p.waitForTimeout(300);
+    const y0 = await A.p.evaluate(() => scrollY);
+    await A.p.tap('#bt-busca');
+    await A.p.waitForTimeout(300);
+    await A.p.keyboard.type('Hec');
+    try { await A.p.waitForFunction(() => document.querySelectorAll('#busca-res .busca-op').length >= 6, null, { timeout: 6000 }); } catch { /* conta abaixo */ }
+    const m1 = await A.p.evaluate(() => {
+      const c = document.querySelector('.busca-caixa').getBoundingClientRect(), f = document.getElementById('busca-fecha'), fr = f.getBoundingClientRect();
+      return { c: [c.left, c.top, c.right, c.bottom].map(Math.round), fecha: getComputedStyle(f).display !== 'none' && fr.right <= 390 && f.textContent.trim() === 'Fechar', n: document.querySelectorAll('#busca-res .busca-op').length, foco: document.activeElement && document.activeElement.id, fs: parseFloat(getComputedStyle(document.getElementById('busca')).fontSize) };
+    });
+    ok(m1.c.join() === '0,0,390,844' && m1.fecha && m1.foco === 'busca' && m1.fs >= 16, 'tocar na lupa abre a busca de 0 a 390 e do topo até embaixo, com o foco no campo (' + m1.fs + ' px) e "Fechar" (' + m1.c.join(',') + ')');
+    await captura(A.p, 'iphone-busca-390-claro');
+    await A.p.setViewportSize({ width: 390, height: 470 });
+    await A.p.waitForTimeout(400);
+    const m2 = await A.p.evaluate(() => {
+      const r = document.getElementById('busca-res'); r.scrollTop = r.scrollHeight;
+      const ops = r.querySelectorAll('.busca-op'), ult = ops.length ? ops[ops.length - 1].getBoundingClientRect() : null;
+      const pt = document.elementFromPoint(195, 462);
+      return { vvh: getComputedStyle(document.documentElement).getPropertyValue('--vvh').trim(), res: Math.round(r.getBoundingClientRect().bottom), ult: ult ? Math.round(ult.bottom) : 9999, barra: getComputedStyle(document.getElementById('barra')).visibility, regua: getComputedStyle(document.getElementById('regua')).visibility, embaixo: !!(pt && pt.closest('.busca-caixa')) };
+    });
+    ok(m2.vvh === '470px' && m2.res <= 470 && m2.ult <= 470 && m2.barra === 'hidden' && m2.embaixo, 'com a janela em 470 de altura (como com o teclado), a lista e o último resultado terminam acima de 470 e a barra de baixo não aparece por cima (lista até ' + m2.res + ', último até ' + m2.ult + ', --vvh ' + m2.vvh + ')');
+    await A.p.setViewportSize({ width: 390, height: 844 });
+    await A.p.waitForTimeout(300);
+    await A.p.tap('#busca-fecha');
+    await A.p.waitForTimeout(300);
+    const m3 = await A.p.evaluate(() => ({ aberta: document.documentElement.classList.contains('busca-aberta'), y: scrollY, vvh: document.documentElement.style.getPropertyValue('--vvh'), barra: getComputedStyle(document.getElementById('barra')).visibility, rota: location.hash }));
+    ok(!m3.aberta && Math.abs(m3.y - y0) <= 1 && !m3.vvh && m3.barra === 'visible' && /^#\/p\/hecate/.test(m3.rota), '"Fechar" volta ao verbete no mesmo ponto da rolagem (' + Math.round(m3.y) + ' de ' + Math.round(y0) + ') e a barra de baixo volta');
+    // a folha do Mais, de borda a borda (antes abria com 300 px)
+    await A.p.tap('#bt-mais');
+    await A.p.waitForTimeout(300);
+    const mais = await A.p.evaluate(() => { const r = document.querySelector('.sobretela.folha').getBoundingClientRect(); return [Math.round(r.left), Math.round(r.right)]; });
+    ok(mais[0] === 0 && mais[1] === 390, 'o menu dos três pontinhos abre como folha de 0 a 390 (' + mais.join('..') + ')');
+    await A.p.keyboard.press('Escape');
+    await A.p.waitForTimeout(200);
+    // a fileira "Ver no mapa · Ver no tempo · Puxar o fio · Comparar com" quebra em duas linhas, sem rolar de lado
+    await A.p.evaluate(() => window.scrollTo(0, 0));
+    await A.p.waitForTimeout(200);
+    const sai = await A.p.evaluate(() => [...document.querySelectorAll('#modo-ponto .pt-saidas > *')].map(e => { const r = e.getBoundingClientRect(); return { t: e.textContent.trim(), l: Math.round(r.left), r: Math.round(r.right), y: Math.round(r.top) }; }));
+    const cmp = sai.find(x => /^Comparar com/.test(x.t));
+    ok(cmp && cmp.l >= 0 && cmp.r <= 390 && cmp.y > sai[0].y, 'no verbete, "Comparar com…" aparece inteiro, numa segunda linha (' + (cmp ? cmp.l + '..' + cmp.r + ', linha em ' + cmp.y + ' e a primeira em ' + sai[0].y : 'sem o botão') + ')');
+    await captura(A.p, 'iphone-verbete-390-claro');
+    ok(!A.erros.length && !A.fora.length, 'busca, Mais e verbete no celular: sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+  // a Legenda do Atlas cabe inteira na tela, acima da faixa dos anos e da barra de baixo
+  for (const tema of ['claro', 'escuro']) {
+    const A = await abre('#/atlas', { largura: 390, tema, movel: true });
+    await pronto(A.p, 'atlas');
+    await A.p.evaluate(() => { const d = document.querySelector('.at-leg'); if (d && !d.open) d.querySelector('summary').click(); });
+    await A.p.waitForTimeout(300);
+    const lg = await A.p.evaluate(() => {
+      const c = document.querySelector('.at-leg-c'); if (!c) return null;
+      const r = c.getBoundingClientRect(), rg = document.getElementById('regua').getBoundingClientRect(), tp = document.getElementById('topo').getBoundingClientRect();
+      return { l: Math.round(r.left), r: Math.round(r.right), t: Math.round(r.top), b: Math.round(r.bottom), regua: Math.round(rg.top), topo: Math.round(tp.bottom) };
+    });
+    ok(lg && lg.l >= 0 && lg.r <= 390 && lg.t >= lg.topo && lg.b <= lg.regua, '390 px, ' + tema + ': a Legenda do Atlas cabe inteira na tela, acima da faixa dos anos (' + (lg ? lg.l + '..' + lg.r + ' × ' + lg.t + '..' + lg.b + ', régua em ' + lg.regua : 'sem legenda') + ')');
+    if (tema === 'escuro') await captura(A.p, 'iphone-atlas-legenda-390-escuro');
+    await A.fecha();
+  }
+  // no computador, a faixa dos anos aparece na Trilha e no Atlas e some no resto
+  {
+    const ruins = [];
+    for (const [rota, modo, quer] of [['#/trilha', 'trilha', true], ['#/atlas', 'atlas', true], ['#/revisar', 'revisar', false], ['#/caderno', 'caderno', false], ['#/casa', 'casa', false], ['#/sobre', 'sobre', false], ['#/brincar', 'brincar', false]]) {
+      const A = await abre(rota, { largura: 1440 });
+      await pronto(A.p, modo);
+      const rg = await reguaAgora(A.p);
+      if (quer ? !(rg.vis && parseFloat(rg.h) > 0) : (rg.vis || rg.h !== '0px')) ruins.push(rota + ' (à vista: ' + rg.vis + ', --regua-h ' + rg.h + ')');
+      if (rota === '#/trilha') {
+        await A.p.hover('.tr-caminho a[href="#/u/u30-durkheim"]');
+        if (!(await esperaTexto(A.p, '.rg-un-t', /Unidade 30/))) ruins.push('passar na U30 não acendeu a régua');
+      }
+      await A.fecha();
+    }
+    ok(!ruins.length, '1.440 px: a faixa dos anos aparece na Trilha (a U30 acende o trecho) e no Atlas, e some no Revisar, no Caderno, na Lição de casa, no Sobre e no Brincar' + (ruins.length ? ' (' + ruins.join('; ') + ')' : ''));
+  }
 });
 
 await nav.close();

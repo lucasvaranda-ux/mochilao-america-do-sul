@@ -1143,8 +1143,9 @@ if (DADOS.atlas && DADOS.conexoes && DADOS.midias) {
   {
     const probSw = [];
     // v5 desde a volta 4 na trilha (24/12/2026): a U35, o bloco "verbete" na unidade e os verbetes dela no "Guardar";
-    // v6 com as 14 unidades da volta 4 (o Sobre diz qual é a porta e qual fecha a volta); v7 com a etapa 3 (os outros curtos e os resumos)
-    if (!/var VERSAO = 'v7'/.test(sw)) probSw.push("VERSAO 'v7'");
+    // v6 com as 14 unidades da volta 4 (o Sobre diz qual é a porta e qual fecha a volta); v7 com a etapa 3 (os outros curtos e os resumos);
+    // v8 com a casca do iPhone (campos de 16 px, a busca como tela própria, a régua só onde filtra)
+    if (!/var VERSAO = 'v8'/.test(sw)) probSw.push("VERSAO 'v8'");
     if (!/var VERBETES = 'aprendiz-verbetes'/.test(sw) || !/function ehVerbete\(p\) \{ return p\.indexOf\(R \+ 'dados\/v\/'\) === 0; \}/.test(sw)) probSw.push('cache aprendiz-verbetes para dados/v/');
     if (!/ehVerbete\(p\) \? VERBETES : DADOS/.test(sw)) probSw.push('o verbete vai para o cache próprio (rede primeiro, cópia sem rede)');
     if (!/caches\.delete\(VERBETES\)/.test(sw)) probSw.push('"esquece" apaga os verbetes também');

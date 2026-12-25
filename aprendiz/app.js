@@ -106,7 +106,8 @@
       el.style.setProperty('left', Math.round(esq) + 'px');
       el.style.setProperty('max-height', Math.max(200, g.innerHeight - r.bottom - 24) + 'px');
     }
-    if (opcoes.largura) el.style.setProperty('width', opcoes.largura);
+    // a largura é da sobretela presa ao botão; a folha de baixo (celular) vai de borda a borda
+    if (opcoes.largura && !folha) el.style.setProperty('width', opcoes.largura);
     pos();
     function tecla(ev) {
       if (ev.key === 'Escape') { ev.preventDefault(); ev.stopPropagation(); fechaSobretela(); return; }
@@ -238,6 +239,7 @@
     var antes = est.rota;
     var ehU = noPainel(r);
     if (ehU && !r.partes[0]) { g.location.replace(r.modo === 'p' ? '#/atlas' : '#/trilha'); return; }
+    est.vez = (est.vez || 0) + 1;   // trocou de tela (a busca aberta não volta a rolagem de antes)
     est.rota = r;
     html.setAttribute('data-modo', r.modo);
     fechaSobretela(true);
@@ -272,6 +274,8 @@
       if (antes && antes.modo !== r.modo) g.scrollTo(0, 0);
     }
     if (!ehU) doc.title = (ROTULO[r.modo] || 'Aprendiz') + ' · Aprendiz';
+    // a tela de base (com o painel aberto, a de antes): o CSS mostra a régua só onde ela filtra ou acende
+    html.setAttribute('data-base', est.base);
     try { G().ultimo(g.location.hash); } catch (e) { /* nada */ }
     A.emite('aprendiz:modo', { modo: r.modo, antes: antes ? antes.modo : null });
     // foco para leitores de tela (não na primeira carga)
@@ -458,12 +462,52 @@
     return out.slice(0, 14).map(function (x) { return { k: x.it.k, it: x.it, via: x.via, erro: x.erro, texto: !!x.texto }; });
   }
   function caixaBusca() { return doc.getElementById('busca-res'); }
+  // No celular a busca aberta é uma tela própria. A altura dela segue a parte da página que está à vista
+  // (window.visualViewport): com o teclado aberto, a lista termina onde o teclado começa e não fica atrás dele.
+  // Guarda onde a página estava, para "Fechar" voltar ao mesmo ponto da rolagem.
+  var VV = { liga: false, fn: null, y: 0, vez: 0 };
+  function vvMede() {
+    try {
+      var v = g.visualViewport;
+      if (!v) return;
+      html.style.setProperty('--vvh', Math.round(v.height) + 'px');
+      html.style.setProperty('--vvt', Math.round(v.offsetTop) + 'px');
+    } catch (e) { /* sem visualViewport: a tela inteira (100dvh) */ }
+  }
+  function vvLiga() {
+    try {
+      if (VV.liga) { vvMede(); return; }
+      VV.liga = true; VV.y = g.scrollY || 0; VV.vez = est.vez;
+      VV.fn = function () { vvMede(); };
+      if (g.visualViewport) { g.visualViewport.addEventListener('resize', VV.fn); g.visualViewport.addEventListener('scroll', VV.fn); }
+      vvMede();
+    } catch (e) { /* segue sem acompanhar o teclado */ }
+  }
+  function vvDesliga() {
+    try {
+      if (!VV.liga) return;
+      VV.liga = false;
+      if (g.visualViewport && VV.fn) { g.visualViewport.removeEventListener('resize', VV.fn); g.visualViewport.removeEventListener('scroll', VV.fn); }
+      VV.fn = null;
+      html.style.removeProperty('--vvh'); html.style.removeProperty('--vvt');
+      // fechou sem trocar de tela: a página volta ao ponto em que estava
+      if (est.vez === VV.vez && Math.abs((g.scrollY || 0) - VV.y) > 1) g.scrollTo(0, VV.y);
+    } catch (e) { /* nada */ }
+  }
+  /** abre a busca como tela própria (celular) */
+  function abreTelaBusca() {
+    html.classList.add('busca-aberta');
+    var b = doc.getElementById('bt-busca'); if (b) b.setAttribute('aria-expanded', 'true');
+    vvLiga();
+  }
+  function focaBusca(i) { try { i.focus({ preventScroll: true }); } catch (e) { try { i.focus(); } catch (e2) { /* nada */ } } }
   function fechaBusca() {
     var c = caixaBusca(), i = doc.getElementById('busca');
     if (c) { c.hidden = true; U.limpa(c); }
     if (i) { i.setAttribute('aria-expanded', 'false'); i.removeAttribute('aria-activedescendant'); }
     html.classList.remove('busca-aberta');
     var b = doc.getElementById('bt-busca'); if (b) b.setAttribute('aria-expanded', 'false');
+    vvDesliga();
   }
   // ---------- sugestões com a busca vazia ----------
   var SUGESTOES = [
@@ -606,10 +650,10 @@
   function abreBusca(texto) {
     var i = doc.getElementById('busca');
     if (!i) return;
-    if (!ehComputador()) { html.classList.add('busca-aberta'); var b = doc.getElementById('bt-busca'); if (b) b.setAttribute('aria-expanded', 'true'); }
+    if (!ehComputador()) abreTelaBusca();
     carregaBusca();
     if (texto != null) i.value = String(texto);
-    try { i.focus(); } catch (e) { /* nada */ }
+    focaBusca(i);
     desenhaBusca();
   }
   function ligaBusca() {
@@ -630,12 +674,24 @@
       }
       else if (ev.key === 'Escape') { ev.preventDefault(); i.value = ''; fechaBusca(); i.blur(); }
     });
-    i.addEventListener('blur', function () { setTimeout(function () { if (doc.activeElement !== i) { var c = caixaBusca(); if (c) c.hidden = true; i.setAttribute('aria-expanded', 'false'); if (!i.value) html.classList.remove('busca-aberta'); } }, 150); });
+    i.addEventListener('blur', function () {
+      setTimeout(function () {
+        if (doc.activeElement === i) return;
+        // no celular a busca é uma tela própria: baixar o teclado (o "OK" do iPhone) não fecha a lista; quem fecha é "Fechar"
+        if (html.classList.contains('busca-aberta') && !ehComputador()) return;
+        var c = caixaBusca(); if (c) c.hidden = true; i.setAttribute('aria-expanded', 'false');
+        if (!i.value) html.classList.remove('busca-aberta');
+      }, 150);
+    });
     if (bt) bt.addEventListener('click', function () {
-      var abre = !html.classList.contains('busca-aberta');
-      html.classList.toggle('busca-aberta', abre);
-      bt.setAttribute('aria-expanded', abre ? 'true' : 'false');
-      if (abre) { carregaBusca(); i.focus(); desenhaBusca(); } else fechaBusca();
+      try {
+        if (html.classList.contains('busca-aberta')) { fechaBusca(); return; }
+        abreTelaBusca(); carregaBusca(); focaBusca(i); desenhaBusca();
+      } catch (e) { /* nada */ }
+    });
+    var fecha = doc.getElementById('busca-fecha');
+    if (fecha) fecha.addEventListener('click', function () {
+      try { i.value = ''; fechaBusca(); i.blur(); if (bt && !ehComputador()) bt.focus({ preventScroll: true }); } catch (e) { /* nada */ }
     });
   }
 
@@ -824,6 +880,8 @@
       html.style.setProperty('--regua-h', hgt + 'px');
     }
     try { if ('ResizeObserver' in g) new ResizeObserver(mede).observe(el); } catch (e) { /* nada */ }
+    // a régua some e volta conforme a tela (data-base, no CSS): mede de novo a cada troca, caso o observador não avise
+    g.addEventListener('aprendiz:modo', function () { try { g.requestAnimationFrame(mede); } catch (e) { mede(); } });
     mede();
   }
 

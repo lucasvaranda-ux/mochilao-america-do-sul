@@ -101,11 +101,13 @@
 
 /* ---------- base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fundo); }
+/* nada mais largo que a tela pode ser arrastado de lado. clip (e não hidden) no body: não cria caixa de rolagem,
+   então o #topo preso no alto (sticky) continua preso; hidden no html fica de reserva para quem não conhece clip. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--fundo); overflow-x: hidden; overflow-x: clip; }
 body {
   margin: 0; background: var(--fundo); color: var(--tinta);
   font: 400 17px/1.62 var(--sem); -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 @media (min-width: 900px) { body { font-size: 16px; } }
 h1, h2, h3, h4 { font-family: var(--serifa); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; margin: 0; }
@@ -114,6 +116,11 @@ img, svg, video { max-width: 100%; }
 img { display: block; height: auto; }
 a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 button, input, select, textarea { font: inherit; color: inherit; }
+/* o Safari do iPhone amplia a página ao tocar num campo com letra menor que 16 px, e não volta sozinho: a página
+   fica maior que a tela e anda de lado. No celular e em tela de toque, todo campo de escrever tem 16 px ou mais. */
+@media (max-width: 899px), (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), textarea, select { font-size: max(16px, 1em) !important; }
+}
 button { cursor: pointer; }
 [hidden] { display: none !important; }
 :focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; border-radius: 4px; }

@@ -31,7 +31,7 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 /* topo */
 #topo {
   position: sticky; top: 0; z-index: 50; height: var(--topo); display: flex; align-items: center; gap: 8px;
-  padding: 0 calc(var(--gut) - 4px) 0 var(--gut); background: var(--vidro); border-bottom: 1px solid var(--linha);
+  padding: 0 max(calc(var(--gut) - 4px), env(safe-area-inset-right)) 0 max(var(--gut), env(safe-area-inset-left)); background: var(--vidro); border-bottom: 1px solid var(--linha);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
 .marca { display: inline-flex; align-items: center; gap: 8px; min-height: var(--toque); text-decoration: none; font-family: var(--serifa); font-weight: 600; font-size: 20px; letter-spacing: -0.01em; flex: none; }
@@ -45,7 +45,7 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 .conta { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--tinta); color: var(--fundo); font-size: 12px; font-weight: 700; line-height: 1; }
 #bt-guardar { display: none; }
 @media (min-width: 900px) {
-  #topo { padding: 0 20px; gap: 12px; }
+  #topo { padding: 0 max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left)); gap: 12px; }
   #destinos { display: flex; gap: 2px; margin-left: 10px; }
   #destinos a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 15px; color: var(--tinta2); white-space: nowrap; }
   #destinos a:hover { color: var(--tinta); background: var(--s2); }
@@ -54,10 +54,12 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 }
 @media (min-width: 900px) and (max-width: 1099px) { #destinos a { padding: 0 9px; font-size: 14px; } .marca-nome { display: none; } }
 
-/* busca */
+/* busca (16 px no campo: com menos, o Safari do iPhone amplia a página ao tocar nele) */
 .busca-caixa { position: relative; display: none; align-items: center; }
+.busca-linha { position: relative; display: flex; align-items: center; gap: 8px; width: 100%; min-width: 0; }
 .busca-ic { position: absolute; left: 12px; top: 50%; width: 18px; height: 18px; margin-top: -9px; color: var(--tinta2); pointer-events: none; }
-#busca { width: 100%; min-height: 40px; padding: 0 34px 0 38px; border-radius: 999px; font-size: 15px; -webkit-appearance: none; appearance: none; }
+#busca { flex: 1 1 auto; width: 100%; min-width: 0; min-height: 40px; padding: 0 34px 0 38px; border-radius: 999px; font-size: 16px; -webkit-appearance: none; appearance: none; }
+.busca-fecha { flex: none; min-height: var(--toque); padding: 0 4px; }
 #busca::-webkit-search-cancel-button { display: none; }
 .busca-atalho { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font: 600 11px/1 var(--sem); padding: 3px 6px; border: 1px solid var(--linha); border-radius: 5px; color: var(--tinta2); pointer-events: none; }
 #busca:focus + .busca-atalho, #busca:not(:placeholder-shown) + .busca-atalho { display: none; }
@@ -73,25 +75,38 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 .busca-vazio { margin: 0; padding: 12px; color: var(--tinta2); font-size: 14px; }
 @media (min-width: 900px) {
   .busca-caixa { display: flex; width: clamp(200px, 20vw, 340px); }
-  #bt-busca { display: none; }
+  #bt-busca, .busca-fecha { display: none; }
 }
+/* no celular a busca aberta é uma tela própria, do topo até onde o teclado começa: --vvh e --vvt vêm da parte da
+   página que está à vista (window.visualViewport, em app.js); sem elas, a tela inteira. O topo perde o desfoque
+   enquanto isso, porque um pai com desfoque prende os filhos "fixed" dentro dele. */
 @media (max-width: 899px) {
-  html.busca-aberta .busca-caixa { display: flex; position: fixed; top: var(--topo); left: 0; right: 0; z-index: 60; padding: 8px var(--gut); background: var(--fundo); border-bottom: 1px solid var(--linha); }
-  html.busca-aberta .busca-ic { left: calc(var(--gut) + 12px); }
+  html.busca-aberta { overflow-y: hidden; }
+  html.busca-aberta #topo { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  html.busca-aberta .busca-caixa {
+    display: flex; flex-direction: column; align-items: stretch; position: fixed; top: var(--vvt, 0px); left: 0; right: 0; height: var(--vvh, 100dvh); z-index: 95;
+    padding: calc(8px + env(safe-area-inset-top)) max(var(--gut), env(safe-area-inset-right)) 8px max(var(--gut), env(safe-area-inset-left)); background: var(--fundo);
+  }
+  html.busca-aberta .busca-linha { flex: none; }
   html.busca-aberta .busca-atalho { display: none; }
-  html.busca-aberta .busca-res { left: var(--gut); right: var(--gut); width: auto; max-height: calc(100dvh - var(--topo) - 80px); }
+  html.busca-aberta .busca-res {
+    position: static; flex: 1 1 auto; min-height: 0; width: auto; max-width: none; max-height: none; margin-top: 8px;
+    overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  }
+  html.busca-aberta #barra, html.busca-aberta #regua { visibility: hidden; }
 }
 
 /* barra de baixo (celular) */
 #barra {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: grid; grid-template-columns: repeat(5, 1fr);
-  height: calc(var(--barra) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
+  height: calc(var(--barra) + env(safe-area-inset-bottom)); padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   background: var(--s1); border-top: 1px solid var(--linha);
 }
-#barra a { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none; color: var(--tinta2); font-size: 11.5px; font-weight: 600; }
-#barra a svg { width: 22px; height: 22px; }
+#barra a { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px; padding-top: 8px; min-width: 0; text-decoration: none; color: var(--tinta2); font-size: 12px; line-height: 1.2; font-weight: 600; }
+#barra a span:not(.conta) { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#barra a svg { width: 22px; height: 22px; flex: none; }
 #barra a[aria-current="page"] { color: var(--tinta); }
-#barra a[aria-current="page"] svg { background: var(--s2); border-radius: 999px; padding: 2px 12px; width: 48px; box-sizing: content-box; height: 22px; margin: -2px 0; }
+#barra a[aria-current="page"] svg { background: var(--s2); border-radius: 999px; padding: 2px 12px; width: 48px; box-sizing: content-box; height: 22px; margin: 0; }
 #barra .conta { position: absolute; top: 6px; left: calc(50% + 8px); min-width: 18px; height: 18px; font-size: 11px; }
 @media (min-width: 900px) { #barra { display: none; } body { padding-bottom: var(--regua-h, 0px); } }
 
@@ -102,6 +117,18 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 #regua.peca { margin: 0; }
 #regua.peca.carregando { min-height: 0; background: none; }
 @media (min-width: 900px) { #regua { bottom: 0; } }
+/* a régua filtra o Atlas (A.foco.anos) e, no computador, acende o trecho da unidade na Trilha. Nas outras telas
+   (verbete, unidade, Revisar, Caderno, Lição de casa, Brincar, Sobre) ela só cobria o texto: some, e --regua-h vira 0
+   (o ResizeObserver de montaRegua, em app.js). data-base é a tela de base, mesmo com o painel aberto. */
+@media (max-width: 899px) {
+  html:not([data-base="atlas"]) #regua, html.com-painel #regua { display: none; }
+}
+@media (min-width: 900px) {
+  html:not([data-base="trilha"]):not([data-base="atlas"]) #regua, html.com-painel.painel-cheio #regua { display: none; }
+}
+@media (min-width: 900px) and (max-width: 1099px) {
+  html.com-painel #regua { display: none; }
+}
 
 /* modos */
 .modo { padding: 16px var(--gut) 32px; }
@@ -129,7 +156,7 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
   padding: 8px; background: var(--s1); color: var(--tinta); border: 1px solid var(--linha); border-radius: var(--raio);
   box-shadow: 0 14px 44px rgba(0, 0, 0, .22);
 }
-.sobretela.folha { left: 0; right: 0; bottom: 0; top: auto; max-width: none; max-height: 82dvh; border-radius: 18px 18px 0 0; padding: 6px 16px calc(16px + env(safe-area-inset-bottom)); }
+.sobretela.folha { left: 0; right: 0; bottom: 0; top: auto; width: auto !important; max-width: none; max-height: 82dvh; border-radius: 18px 18px 0 0; padding: 6px 16px calc(16px + env(safe-area-inset-bottom)); }
 .sobretela:focus { outline: none; }
 .folha-pega { width: 40px; height: 4px; border-radius: 2px; background: var(--linha); margin: 4px auto 10px; }
 .sob-tit { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta2); margin: 6px 8px; }

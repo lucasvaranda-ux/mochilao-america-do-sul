@@ -14,9 +14,10 @@
 .pt-acoes { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
 .pt-acoes .bt { min-height: 40px; font-size: 14px; padding: 0 14px; }
 .pt-saidas .chip { font-size: 13px; flex: none; }
+/* no celular a fileira "Ver no mapa · Ver no tempo · Puxar o fio · Comparar com" quebra em duas linhas: antes ela
+   corria de lado sem sinal e "Comparar com…" ficava cortado na borda */
 @container ponto (max-width: 559px) {
-  .pt-saidas { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--gut)); padding: 2px var(--gut) 4px; }
-  .pt-saidas::-webkit-scrollbar { display: none; }
+  .pt-saidas { flex-wrap: wrap; overflow: visible; }
 }
 
 .pt-grade { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 0 var(--gut); }
@@ -29,8 +30,14 @@
 
 /* índice: no celular, uma fita que corre de lado, presa logo abaixo da barra do topo */
 .pt-indice { position: sticky; top: var(--pt-sob); z-index: 6; margin: 0 calc(-1 * var(--gut)); padding: 8px var(--gut); background: var(--vidro);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); overflow-x: auto; scrollbar-width: none; }
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); overflow-x: auto; scrollbar-width: none;
+  overscroll-behavior-x: contain; }
 .pt-indice::-webkit-scrollbar { display: none; }
+/* a fita do índice no celular: a borda direita esmaece (há mais seções para o lado); só transparência, nenhuma cor nova */
+@media (max-width: 899px) {
+  .pt-indice { -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) calc(100% - 28px), transparent); mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) calc(100% - 28px), transparent); }
+  .pt-ind-l { padding-right: 28px; }
+}
 .pt-ind-k { display: none; }
 .pt-ind-l { list-style: none; margin: 0; padding: 0; display: flex; gap: 6px; }
 .pt-ind-l li { flex: none; }
@@ -203,7 +210,7 @@ a.pt-ponto-b::before { content: ''; position: absolute; inset: -3px -2px; }
 .at-est-filtros .chip, .at-est-por .at-seg-b { font-size: 13px; }
 .at-est-por { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--linha); border-radius: 999px; background: var(--s1); }
 .at-est-por .at-seg-b { min-height: 34px; padding: 0 12px; }
-.at-est-busca { flex: 1 1 220px; min-width: 0; max-width: 360px; min-height: 40px; padding: 0 12px; border: 1px solid var(--linha); border-radius: 999px; background: var(--s1); color: var(--tinta); font: inherit; font-size: 15px; }
+.at-est-busca { flex: 1 1 220px; min-width: 0; max-width: 360px; min-height: 40px; padding: 0 12px; border: 1px solid var(--linha); border-radius: 999px; background: var(--s1); color: var(--tinta); font: inherit; font-size: 16px; }
 .at-est-conta { margin: 0 0 12px; }
 .at-est-cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; align-items: start; }
 .at-est-col { min-width: 0; padding: 14px 14px 10px; background: var(--s1); border: 1px solid var(--linha); border-radius: var(--raio); }
