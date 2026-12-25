@@ -1,0 +1,341 @@
+{
+ "v": 1,
+ "no": "ada-lovelace",
+ "lote": "g17dd",
+ "molde": "pessoa",
+ "tamanho": "curto",
+ "nomes": [
+  "Ada Byron",
+  "Augusta Ada King",
+  "Augusta Ada Byron",
+  "Condessa de Lovelace",
+  "Countess of Lovelace",
+  "Lady Lovelace",
+  "A. A. L.",
+  "Charles Babbage",
+  "máquina analítica",
+  "Analytical Engine",
+  "Nota G"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Ada Lovelace era filha do poeta Byron e estudou matemática desde menina. Em 1843 publicou a tradução de um artigo sobre a máquina analítica, um computador mecânico que Charles Babbage desenhou e nunca terminou de construir. Junto foram Notas dela, três vezes maiores que o artigo. Nelas está o passo a passo para a máquina calcular os números de Bernoulli e a ideia de que ela poderia lidar com mais do que números, até com música."
+     ],
+     "afirma": [
+      "a2",
+      "a4",
+      "a3",
+      "a1"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-ada-lovelace-retrato"
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "texto": [
+      "1815: nasce em Londres, em 10 de dezembro. Um mês depois, o pai se separa da mãe; em abril de 1816 deixa a Inglaterra para sempre e morre quando ela tem oito anos. A mãe faz questão de que a filha estude matemática, com professores como William Frend e a cientista Mary Somerville.",
+      "1833: em junho, por meio de Mary Somerville, conhece Charles Babbage. 1835: casa-se com William King, que em 1838 vira conde de Lovelace; ela vira condessa. 1843: saem a tradução e as Notas, assinadas só com as iniciais A. A. L. 1852: morre de câncer aos 36 anos, em 27 de novembro, e é enterrada, como pediu, ao lado do pai, em Hucknall."
+     ],
+     "afirma": [
+      "a2",
+      "a3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Uma máquina que só existiu no papel",
+     "texto": [
+      "Babbage desenhou primeiro a máquina diferencial, que faria sozinha tabelas de números, como as de logaritmos e de marés. A máquina analítica ia muito além. Teria uma memória, que ele chamava de armazém, e um moinho, onde as contas eram feitas. A ordem das operações viria em cartões perfurados, como um programa. E a máquina poderia escolher o passo seguinte conforme o resultado do anterior. Hoje isso tem nome: desvio condicional.",
+      "Lovelace explica a diferença nas Notas. A máquina diferencial só repete a soma. A analítica pode trabalhar qualquer função, porque segue as ordens que os cartões trazem. A ideia dos cartões veio do tear de Jacquard, que tecia desenhos em tecidos lendo cartões furados."
+     ],
+     "afirma": [
+      "a1",
+      "a3"
+     ]
+    },
+    {
+     "t": "citacao",
+     "texto": "Podemos dizer, com toda a justeza, que a máquina analítica tece padrões algébricos assim como o tear de Jacquard tece flores e folhas.",
+     "obra": "Notas da tradutora ao artigo de Menabrea sobre a máquina analítica",
+     "onde": "Nota A",
+     "autor": "Ada Lovelace, que assinou A. A. L.",
+     "tradutor": "tradução do Aprendiz a partir do inglês",
+     "fonte": "s3"
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "A Nota G e os números de Bernoulli",
+     "texto": [
+      "Os números de Bernoulli são números que aparecem com frequência nos cálculos, como o pi. A última nota, a G, segue em detalhe os passos pelos quais a máquina poderia calculá-los, e ela mesma o chama de um exemplo bem complicado do que a máquina sabe fazer.",
+      "Lovelace também foi além dos números. Se as relações entre os sons da harmonia pudessem ser escritas assim, escreveu, a máquina poderia compor peças de música de qualquer tamanho e complexidade. Ela chamava o próprio jeito de pensar de ciência poética."
+     ],
+     "afirma": [
+      "a3",
+      "a2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Quanto das Notas é dela?",
+     "texto": [
+      "Babbage contou em 1864 que foi ideia dele acrescentar as Notas. Os exemplos, disse, foram escolhidos só por ela, e a parte de álgebra também era dela, menos a dos números de Bernoulli, que ele se ofereceu para fazer. Ela a devolveu com um erro grave que tinha achado nas contas dele.",
+      "Em 1985, Dorothy Stein escreveu que Lovelace sabia pouca matemática para ter feito o programa dos números de Bernoulli. Allan Bromley disse em 1990 que Babbage já tinha preparado anos antes quase todos os programas das Notas, e que ela achou um erro no único que ele fez para ela. Em 2017, Christopher Hollings, Ursula Martin e Adrian Rice releram as cartas dela com o matemático Augustus De Morgan. Mostraram que Stein tinha posto cartas de 1840 em 1842 e que Lovelace aprendeu matemática de verdade."
+     ],
+     "afirma": [
+      "a4",
+      "a6"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A máquina pode criar?",
+     "texto": [
+      "Na Nota G, Lovelace avisa que a máquina não tem pretensão nenhuma de criar coisa alguma: faz o que soubermos mandar que faça. Em 1950, Alan Turing chamou essa frase de objeção de Lady Lovelace. Respondeu que o que ela tinha à mão não a encorajava a crer que a máquina tivesse essa capacidade, mas que a máquina analítica já era um computador universal: com memória e rapidez bastantes, imitaria qualquer outra máquina desse tipo."
+     ],
+     "afirma": [
+      "a3",
+      "a5"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17dd-ada-turing"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "a1",
+   "tipo": "fato",
+   "texto": "Charles Babbage foi professor lucasiano de matemática em Cambridge de 1828 a 1839. A máquina diferencial dele era uma máquina de cálculo para produzir sozinha tabelas de matemática, como as de logaritmos, de marés e de astronomia; ele mostrou um pequeno modelo em 1822 e nunca terminou a máquina inteira. A máquina analítica seria um computador digital mecânico de uso geral, com uma memória e uma unidade de cálculo (o moinho), capaz de escolher entre ações conforme o resultado da anterior (o que hoje se chama desvio condicional), e comandada por um programa em cartões perfurados, ideia que Babbage tirou do tear de Jacquard. Babbage trabalhou junto com Ada Lovelace, filha do poeta Byron, que dá nome à linguagem de programação Ada; ela previu que a máquina faria cálculo não numérico e poderia até compor música. Uma versão completa da máquina analítica nunca foi construída.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a2",
+   "tipo": "fato",
+   "texto": "Ada nasceu em Londres em 10 de dezembro de 1815, filha de Lord Byron e de Anne Isabella Milbanke. Byron se separou da mulher um mês depois do nascimento, assinou a separação em 21 de abril de 1816, deixou a Inglaterra para sempre dias depois e morreu quando Ada tinha oito anos; ela não teve relação com o pai. Um dos motivos para Ada estudar matemática desde cedo foi a vontade da mãe. Teve aulas de William Frend, de um médico chamado William King (sem parentesco com o futuro marido) e de Mary Somerville, e ajuda de Augustus De Morgan. Conheceu Charles Babbage em junho de 1833, por meio de Mary Somerville. Casou-se em 8 de julho de 1835 com William King, feito conde de Lovelace em 1838. A tradução com as Notas saiu em 1843, nas Scientific Memoirs de Taylor, com as iniciais AAL. Ela descrevia o seu jeito de pensar como ciência poética. Morreu de câncer aos 36 anos, em 27 de novembro de 1852, e foi enterrada, a pedido dela, ao lado do pai, na igreja de Santa Maria Madalena, em Hucknall.",
+   "fonte": "s2",
+   "certeza": "media",
+   "ressalva": "Vem só da Wikipedia em inglês; as fontes dela (as biografias citadas como Turney (1972), Stein (1985) e Woolley (1999), e a edição das cartas por Betty Toole, de 1998, para a ciência poética) não foram abertas. Que ela era filha de Byron confirmam também a Stanford Encyclopedia of Philosophy e o próprio Babbage (1864).",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a3",
+   "tipo": "fato",
+   "texto": "Nas Scientific Memoirs de 1843 saiu a tradução do artigo de L. F. Menabrea sobre a máquina analítica, seguida das Notas da tradutora, assinadas A. A. L. O artigo cita os números de Bernoulli, ao lado da razão entre a circunferência e o diâmetro, entre os números que aparecem com frequência nos cálculos. Na Nota A, a tradutora escreve que a máquina diferencial só faz seis repetições de uma soma, enquanto a analítica pode desenvolver e tabelar qualquer função; que a máquina poderia agir sobre outras coisas além de números e, se as relações entre os sons da harmonia e da composição musical pudessem ser expressas assim, compor peças de música elaboradas, de qualquer complexidade ou tamanho; que o que a distingue é o princípio que Jacquard criou para controlar, com cartões perfurados, os desenhos mais complicados dos tecidos; e que a máquina analítica tece padrões algébricos assim como o tear de Jacquard tece flores e folhas. A Nota G diz que a máquina não tem pretensão nenhuma de criar coisa alguma, e que pode fazer tudo o que soubermos mandar que ela faça; e termina seguindo em detalhe os passos pelos quais a máquina calcularia os números de Bernoulli, um exemplo bem complicado dos poderes dela.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a4",
+   "tipo": "fato",
+   "texto": "Em 1864, Babbage contou que Lady Lovelace lhe disse que tinha traduzido o artigo de Menabrea; ele perguntou por que ela não escrevia um artigo próprio e sugeriu que acrescentasse notas, ideia que ela adotou na hora. Os dois discutiram juntos os exemplos; ele sugeriu vários, mas a escolha foi inteiramente dela. Também foi dela a solução algébrica dos diferentes problemas, menos a dos números de Bernoulli, que ele se ofereceu para fazer; ela a devolveu para correção, porque tinha achado um erro grave que ele cometera. As notas, escreveu, têm cerca de três vezes o tamanho do artigo original, e a autora entrou em quase todas as questões difíceis e abstratas do assunto.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a5",
+   "tipo": "fato",
+   "texto": "No artigo Computing Machinery and Intelligence, de 1950, Alan Turing chama de objeção de Lady Lovelace a frase da memória dela segundo a qual a máquina analítica não tem pretensão de criar coisa alguma e faz o que soubermos mandar que faça. Turing escreve que o que ela tinha à mão não a encorajava a crer que as máquinas tivessem essa capacidade; que a máquina analítica era um computador digital universal e, com memória e rapidez bastantes, poderia ser programada para imitar qualquer máquina desse tipo; e que provavelmente esse argumento não ocorreu à condessa nem a Babbage.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "a6",
+   "tipo": "disputa",
+   "texto": "Quanto das Notas é obra de Ada, e quanto ela sabia de matemática, se discute desde os anos 1970 e 1980.",
+   "fonte": "s6",
+   "certeza": "media",
+   "ressalva": "Os livros de Dorothy Stein e de Allan Bromley e o artigo de Hollings, Martin e Rice não foram abertos: o que eles dizem vem do artigo de Suw Charman-Anderson, de 2020, que cita os três, e, para a frase de Bromley, da Wikipedia em inglês.",
+   "de_quem": "Dorothy Stein (1985) e Allan Bromley (1990), de um lado; Christopher Hollings, Ursula Martin e Adrian Rice (2017), do outro",
+   "lados": [
+    {
+     "texto": "Em 1985, Dorothy Stein escreveu que a fama de Ada cresceu a partir do generoso tributo de Babbage nas memórias e que a matemática dela era fraca demais para ter feito o programa dos números de Bernoulli. Outros autores, como Bruce Collier e Allan Bromley, seguiram a mesma linha.",
+     "de_quem": "Dorothy Stein, Ada: A Life and a Legacy (1985), segundo Suw Charman-Anderson (2020)",
+     "fonte": "s6"
+    },
+    {
+     "texto": "Allan Bromley escreveu em 1990 que todos os programas citados nas Notas, menos um, tinham sido preparados por Babbage de três a sete anos antes; a exceção ele preparou para ela, e ela achou nela um erro.",
+     "de_quem": "Allan Bromley (1990), citado pela Wikipedia em inglês",
+     "fonte": "s2"
+    },
+    {
+     "texto": "Em 2017, Christopher Hollings, Ursula Martin e Adrian Rice mostraram que o argumento de Stein dependia de cartas a De Morgan datadas errado: a dúvida de Ada sobre equações funcionais é de 1840, não de 1842. Pelo estudo das 63 cartas que sobraram, ela ganhou bases de matemática superior, espírito crítico e momentos de grande compreensão. De Morgan chegou a escrever que, se fosse homem, ela poderia ter sido uma pesquisadora original de primeira linha.",
+     "de_quem": "Christopher Hollings, Ursula Martin e Adrian Rice (2017), segundo Suw Charman-Anderson (2020)",
+     "fonte": "s6"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-ada-lovelace-c1",
+   "tipo": "pergunta",
+   "frente": "O que a Nota G, de 1843, mostra passo a passo?",
+   "verso": "Como a máquina analítica de Babbage calcularia os números de Bernoulli, números que aparecem com frequência nos cálculos, como o pi."
+  },
+  {
+   "id": "v-ada-lovelace-c2",
+   "tipo": "pergunta",
+   "frente": "Com que imagem Ada Lovelace explica os cartões perfurados da máquina analítica?",
+   "verso": "A máquina tece padrões algébricos assim como o tear de Jacquard tece flores e folhas."
+  },
+  {
+   "id": "v-ada-lovelace-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17dd-ada-turing"
+  }
+ ],
+ "vozes": [
+  {
+   "papel": "de_dentro",
+   "livro": "l-v4-ada-lovelace-notas",
+   "por_que": "As Notas de 1843, na voz da própria Ada: a máquina, os cartões de Jacquard, a música e a Nota G."
+  },
+  {
+   "papel": "de_fora",
+   "texto": {
+    "titulo": "The Modern History of Computing, Stanford Encyclopedia of Philosophy",
+    "autor": "B. Jack Copeland",
+    "url": "https://plato.stanford.edu/entries/computing-history/",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Um filósofo e historiador da computação põe a máquina de Babbage e as ideias de Ada na história dos computadores."
+  }
+ ],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-ada-lovelace-notas",
+   "por_que": "O texto de 1843 inteiro e aberto: as Notas A e G se leem em meia hora."
+  },
+  {
+   "site": {
+    "titulo": "Charles Babbage, Passages from the Life of a Philosopher (1864), capítulo sobre a máquina analítica, no Internet Archive",
+    "url": "https://archive.org/details/passagesfromlife00babb",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Babbage conta como nasceram as Notas e o que, nelas, era de Ada."
+  },
+  {
+   "site": {
+    "titulo": "Suw Charman-Anderson, Ada Lovelace: A Simple Solution to a Lengthy Controversy, Patterns (2020), na PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7660412/",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Um resumo curto da discussão sobre a matemática de Ada, do lado de quem a defende."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "o-que-e-real"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por uma historiadora da matemática nem por um historiador da computação."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "B. Jack Copeland, The Modern History of Computing, Stanford Encyclopedia of Philosophy (revisão de 2006)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/computing-history/",
+   "autor": "B. Jack Copeland",
+   "ano": 2006,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "Wikipedia em inglês, verbete Ada Lovelace",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "L. F. Menabrea, Sketch of the Analytical Engine invented by Charles Babbage, traduzido com Notas por A. A. L., Scientific Memoirs, volume 3 (Londres, 1843), páginas 666 a 731, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/india.history.resource.53369",
+   "autor": "Ada Lovelace (A. A. L.) e L. F. Menabrea",
+   "ano": 1843,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Charles Babbage, Passages from the Life of a Philosopher (Londres, 1864), capítulo 8, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/passagesfromlife00babb",
+   "autor": "Charles Babbage",
+   "ano": 1864,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "A. M. Turing, Computing Machinery and Intelligence, Mind, volume 59, número 236 (1950), seção 6, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE",
+   "autor": "Alan Turing",
+   "ano": 1950,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s6",
+   "titulo": "Suw Charman-Anderson, Ada Lovelace: A Simple Solution to a Lengthy Controversy, Patterns, volume 1, número 7 (2020), na PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7660412/",
+   "autor": "Suw Charman-Anderson",
+   "ano": 2020,
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g17dd, 25/12/2026. Conferência no mesmo dia: as Notas (Internet Archive), Babbage 1864, Turing 1950, a Stanford e o artigo da PubMed Central foram reabertos, e cada frase foi achada no texto (a Nota A começa na página 691 e a Nota G na 722; Babbage no capítulo 8, página 136; Turing na página 450). Fontes abertas: as Notas de 1843 e as memórias de Babbage de 1864 (Internet Archive), o artigo de Turing de 1950 (Internet Archive; a página da revista na Oxford pede verificação de navegador e não se contornou), a Stanford Encyclopedia of Philosophy e o artigo de 2020 na PubMed Central. A MacTutor (St Andrews) e a fourmilab, que tem as Notas em texto limpo, estão fora da rede da sessão; as datas da vida ficaram só com a Wikipedia em inglês. Sem vozes em vídeo: nenhuma conferida. O retrato veio do Commons na miniatura de 960 px, depois de algumas respostas 429 com espera de minutos, sem contornar."
+}

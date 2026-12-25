@@ -1,0 +1,364 @@
+{
+ "v": 1,
+ "no": "guerra-das-correntes",
+ "lote": "g17dc",
+ "molde": "episodio",
+ "tamanho": "curto",
+ "nomes": [
+  "War of the currents",
+  "Batalha das correntes",
+  "corrente alternada",
+  "corrente contínua",
+  "George Westinghouse",
+  "Westinghouse",
+  "cadeira elétrica",
+  "William Kemmler",
+  "Harold Brown",
+  "Topsy",
+  "Exposição de Chicago de 1893",
+  "Cataratas do Niágara"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Nos anos 1880, duas maneiras de levar eletricidade às casas brigaram nos Estados Unidos. Thomas Edison defendia a corrente contínua, que já corria embaixo das ruas de Nova York. George Westinghouse apostou na corrente alternada e ficou com as patentes do motor de Nikola Tesla. A briga foi parar nos jornais, em testes com animais, num tribunal e na primeira cadeira elétrica. Em 1893, a alternada iluminou a Exposição de Chicago e ganhou o contrato das Cataratas do Niágara."
+     ],
+     "afirma": [
+      "g1",
+      "g3",
+      "g4",
+      "g5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "por-que",
+   "titulo": "Por quê",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "Contínua e alternada, em palavras simples",
+     "texto": [
+      "Na corrente contínua, a eletricidade corre sempre no mesmo sentido. Na alternada, ela vai e volta, muito depressa. A pressão que empurra a corrente se chama tensão e se mede em volts. A contínua de Edison chegava às casas com pouco mais de cem volts, o que as lâmpadas aguentavam. Com pressão tão baixa, a corrente tinha de ser grande, e corrente grande pede muito cobre. Mesmo assim, não ia longe: achava o seu limite bem antes de uma milha, uns 1,6 quilômetro.",
+      "A alternada fazia de outro jeito. Saía da usina com tensão alta e corrente pequena, que leva a mesma força e passa por um fio fino. Viajava longe e, perto das casas, era trocada por uma corrente grande, de tensão baixa, boa para as lâmpadas.",
+      "Quem faz essa troca é o transformador: duas bobinas de fio que não se tocam. A corrente que vai e volta numa delas faz nascer corrente na outra, com outra tensão: 2.000 volts na rua viram 50 dentro de casa. Por isso, dizia Westinghouse, a alta tensão da rua nunca entrava na casa."
+     ],
+     "afirma": [
+      "g1",
+      "g2"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17dc-faraday-transformador"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-meio-fim",
+   "titulo": "Começo, meio e fim",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "Começo: 1886 a 1888",
+     "texto": [
+      "Em 1886, Westinghouse fundou a sua companhia elétrica, de olho num sistema trazido da Inglaterra, o de Gaulard e Gibbs, que levava a corrente longe e depois a transformava. Em 16 de março, em Great Barrington, no Massachusetts, William Stanley acendeu lâmpadas em casas e lojas com transformadores.",
+      "Faltavam duas coisas à alternada: um medidor, para cobrar a luz de cada cliente, e um motor, para mover máquinas. As duas chegaram em 1888. Shallenberger inventou o medidor no laboratório da Westinghouse, e em maio saíram as patentes de Tesla para um motor de corrente alternada, que ficaram com Westinghouse.",
+      "Em 1888, uma lei de Nova York trocou a forca pela morte por eletricidade, sem dizer que corrente usar. Em junho, Harold Brown escreveu a um jornal contra a alternada. Em junho e julho, fez testes com animais para comparar o perigo das duas correntes: primeiro no laboratório de Edison, em Nova Jersey, com o eletricista-chefe dele; depois numa sala da Columbia College, em Nova York, onde em 30 de julho fez uma demonstração pública."
+     ],
+     "afirma": [
+      "g1",
+      "g4",
+      "g5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "Meio: 1889 e 1890",
+     "texto": [
+      "Em 1889, William Kemmler, condenado por matar a companheira em Buffalo, foi à Justiça contra a morte na cadeira elétrica. Em julho, no processo, Brown jurou que não tinha ligação com a companhia de Edison, a não ser amizade e favores recebidos. Edison foi testemunha do Estado de Nova York e jurou que a corrente podia matar na hora e sem dor, e que para isso usaria a alternada, ou uma contínua muito interrompida.",
+      "Em agosto, um jornal de Nova York publicou cartas roubadas do escritório de Brown. Pelo jornal, elas mostravam que ele tinha recebido dinheiro da companhia de Edison para comprar, por meio de uma concorrente, a Thomson-Houston, geradores da Westinghouse para a cadeira. Em novembro, Edison escreveu que a alternada matava na hora e que o seu desejo era proibi-la. Em dezembro, Westinghouse respondeu que os testes feitos no laboratório de Edison nem usavam a alternada vendida às casas.",
+      "Westinghouse pagou o recurso de Kemmler, e em maio de 1890 a Suprema Corte dos Estados Unidos o negou. Em 6 de agosto de 1890, na prisão de Auburn, a cadeira foi usada pela primeira vez, com Kemmler."
+     ],
+     "afirma": [
+      "g5",
+      "g4",
+      "g3",
+      "g2"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-guerra-das-correntes-chicago"
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "Fim: Chicago e o Niágara",
+     "texto": [
+      "Em 1893, depois de uma luta comercial amarga, Westinghouse ganhou a iluminação da Exposição de Chicago. Doze alternadores de mil cavalos cada acenderam a cidade branca da feira. Ali ele mostrou um sistema inteiro: o gerador, os transformadores, uma linha de transmissão e os motores.",
+      "Em 20 de outubro de 1893, a companhia das Cataratas do Niágara fez o primeiro contrato com a Westinghouse, para dois alternadores. A força do Niágara foi vendida pela primeira vez em 26 de agosto de 1895, a uma fábrica de alumínio. Em 15 de novembro de 1896, chegou por fio a Buffalo, a uns 35 quilômetros dali."
+     ],
+     "afirma": [
+      "g1"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17da-tesla-guerra-das-correntes",
+      "c-v4-g17dc-correntes-industrial",
+      "c-v4-g17dc-correntes-parlamento"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-conta",
+   "titulo": "Quem conta (cada lado)",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "O lado de Edison",
+     "texto": [
+      "Em 1889, Edison escreveu que tinha tirado vidas nos testes, mas não vidas humanas, certo de que o fim justificava os meios. Para ele, a alternada era tão desnecessária quanto perigosa, e o melhor seria proibi-la.",
+      "Em 1910, a biografia escrita por amigos dele, com a ajuda dele, contou de outro jeito. Chamar Edison de inimigo da alternada seria injustiça: ele queria a alta tensão para levar a força longe e a contínua, em baixa tensão, para distribuir dentro das cidades. O mesmo livro conta que, em 1909, a maior parte das usinas americanas já usava a alternada."
+     ],
+     "afirma": [
+      "g3"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "O lado de Westinghouse",
+     "texto": [
+      "Westinghouse respondeu, em 1889, que nenhuma briga comercial do passado tinha sido tão amarga. Para ele, a alternada era a mais segura para quem estava dentro de casa, porque o transformador separava os fios da rua dos fios da casa.",
+      "A história da companhia do Niágara, de 1927, conta Chicago como vitória: depois de uma luta comercial amarga, Westinghouse e a sua corrente alternada ganharam a luz da Exposição."
+     ],
+     "afirma": [
+      "g2",
+      "g1"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17dc-correntes-edison"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "Topsy: o que se espalhou depois",
+     "texto": [
+      "Em 4 de janeiro de 1903, a elefanta Topsy foi morta em Luna Park, um parque de Coney Island, em Nova York, por decisão dos donos do parque. Uma equipe da companhia de cinema de Edison filmou, e o filme foi lançado para os cinetoscópios dele.",
+      "Daí nasceu a história de que Edison matou Topsy para provar que a alternada era perigosa. Não há prova disso: Edison não teve parte na morte, não estava lá, e ela veio dez anos depois do fim da guerra das correntes. Mesmo assim, a história foi repetida numa revista e num desenho animado da televisão."
+     ],
+     "afirma": [
+      "g6"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "g1",
+   "tipo": "fato",
+   "texto": "Segundo a história da Niagara Falls Power Company escrita por Edward Dean Adams (1927), George Westinghouse fundou a Westinghouse Electric Company em 1886, interessado no sistema de corrente alternada de Gaulard e Gibbs, em que uma corrente pequena, em alta tensão, viaja longe por fios finos e depois é transformada numa corrente grande, em baixa tensão, boa para as lâmpadas; comprou as patentes e trouxe aparelhos da Inglaterra. Em Great Barrington, no Massachusetts, William Stanley pôs para funcionar, em 16 de março de 1886, uma pequena rede assim, com transformadores em casas e lojas. A corrente contínua comum, para as lâmpadas, achava o seu limite bem dentro de uma milha. O sistema novo não tinha medidor para o consumo nem motor; em 1888, Shallenberger inventou o medidor no laboratório da Westinghouse, e as patentes de Nikola Tesla para o motor de indução polifásico saíram em maio e foram compradas por Westinghouse. Em 1893, depois de uma luta comercial amarga, Westinghouse e a sua corrente alternada ganharam a iluminação da Exposição de Chicago, a cidade branca, com doze alternadores polifásicos de mil cavalos cada, e mostraram lá um sistema completo: gerador, transformadores, uma linha de transmissão curta e motores. O primeiro contrato das Cataratas do Niágara com a Westinghouse, para dois alternadores, é de 20 de outubro de 1893. A força do Niágara foi entregue comercialmente pela primeira vez em 26 de agosto de 1895, a uma fábrica de alumínio, e chegou por fio a Buffalo, a cerca de 22 milhas (35 quilômetros), em 15 de novembro de 1896.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g2",
+   "tipo": "fato",
+   "texto": "Em dezembro de 1889, na North American Review, George Westinghouse respondeu a Edison. Escreveu que a briga pelo controle da luz e da força elétrica nunca tinha sido superada em amargura por nenhuma disputa comercial de antes, e que a corrente contínua de Edison, limitada a uma pressão, ou tensão, de cerca de 110 volts, que é o que as lâmpadas aguentavam, pedia quantidades enormes de cobre. Explicou o transformador: duas bobinas de fio, separadas e isoladas, uma ligada aos fios da rua e outra aos da casa; quando a corrente vai e volta muito depressa na bobina de fio fino, nasce na bobina vizinha, de fio grosso, uma corrente de tensão mais baixa, de 2.000 volts para 50, e por isso a alta tensão da rua não entra na casa. E disse que a corrente alternada dos testes com animais feitos no laboratório de Edison não era a alternada vendida às casas, mas uma corrente contínua de Edison invertida por um aparelho, mais perigosa que ela.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g3",
+   "tipo": "disputa",
+   "texto": "Edison era contra a corrente alternada? O próprio Edison, em 1889, e a biografia autorizada, de 1910, respondem de jeitos diferentes.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Thomas Edison (1889) e os biógrafos Frank Lewis Dyer e Thomas Commerford Martin (1910)",
+   "conferido_em": "2026-12-25",
+   "lados": [
+    {
+     "texto": "Em novembro de 1889, na North American Review, Edison escreveu que a passagem da corrente alternada por um corpo vivo significa morte instantânea; que, nos seus testes, tinha tirado vidas, mas não vidas humanas, na plena consciência de que o fim justificava os meios; que em Nova York muitas milhas de fios embaixo das ruas levavam a corrente contínua, sem perigo, a milhares de clientes; que a sua companhia tinha comprado as patentes de um sistema completo de corrente alternada, contra o protesto dele; e que o seu desejo pessoal era proibir de todo o uso da corrente alternada, tão desnecessária quanto perigosa.",
+     "de_quem": "Thomas Edison, The Dangers of Electric Lighting, North American Review, novembro de 1889",
+     "fonte": "s3"
+    },
+    {
+     "texto": "A biografia de 1910, escrita por amigos e sócios com a ajuda dele, diz que chamar Edison de inimigo da corrente alternada é injustiça: ele separava a alternada em alta tensão, para levar a força longe, da contínua em baixa tensão, para distribuir dentro das cidades, e era assim que as grandes cidades americanas faziam em 1910. O livro registra que, em abril de 1909, 4.164 das 5.780 usinas listadas usavam a alternada.",
+     "de_quem": "Frank Lewis Dyer e Thomas Commerford Martin, Edison: His Life and Inventions (1910)",
+     "fonte": "s4"
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "tipo": "fato",
+   "texto": "Segundo a Wikipedia em inglês (War of the currents): em 5 de junho de 1888, Harold P. Brown mandou uma carta ao New York Post culpando a corrente alternada pelo perigo dos fios; a lei de Nova York de 1888 que trocou a forca pela execução elétrica não dizia que tipo de corrente usar; em 30 de julho de 1888, Brown fez uma demonstração pública numa sala da Columbia College e teve espaço e aparelhos no laboratório de Edison, em West Orange, Nova Jersey. Em agosto de 1889, o New York Sun publicou 45 cartas roubadas do escritório de Brown, que mostravam que ele tinha recebido 5.000 dólares da Edison Electric para comprar, por meio da Thomson-Houston, geradores de corrente alternada da Westinghouse para a cadeira, numa compra feita por trás. O recurso de Kemmler foi pago pela Westinghouse, por meio do advogado W. Bourke Cockran, e a Suprema Corte dos Estados Unidos o negou em 23 de maio de 1890. A cadeira foi usada pela primeira vez em 6 de agosto de 1890.",
+   "fonte": "s5",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita os livros de Jill Jonnes, Mark Essig e Richard Moran; esses livros, os jornais de 1888 e 1889 e a decisão da Suprema Corte não foram abertos nesta pesquisa. Os autos do caso Kemmler, que foram abertos, confirmam os testes no laboratório de Edison e na Columbia College, a prisão de Auburn e o advogado Cockran, mas não as cartas do Sun nem quem pagou o recurso.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g5",
+   "tipo": "fato",
+   "texto": "Os autos do caso de William Kemmler na Corte de Apelação de Nova York (1889) trazem a acusação: em 29 de março de 1889, na cidade de Buffalo, ele matou Matilda Ziegler, também chamada Matilda Hort, pelo sobrenome que ele usava. Trazem também o recurso dele contra o diretor da prisão de Auburn, com W. Bourke Cockran como advogado, e os depoimentos tomados em julho de 1889. Neles, Harold P. Brown conta que em junho e julho de 1888 começou testes com animais para comparar o perigo das duas correntes; que a primeira série foi no laboratório de Edison, em Orange, Nova Jersey, com a ajuda do eletricista-chefe de Edison, A. E. Kennelly, e a segunda na sala de aulas da Escola de Minas da Columbia College; e, perguntado, diz que não tinha ligação com a companhia de Edison nem com Edison, a não ser uma amizade pessoal e muitos favores recebidos. Em 23 de julho de 1889, chamado como testemunha do Estado, Edison jurou que uma corrente elétrica aplicada ao corpo podia causar a morte em todos os casos, na hora e sem dor, e que para isso usaria a corrente alternada ou uma contínua muito interrompida.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "g6",
+   "tipo": "fato",
+   "texto": "Segundo a Wikipedia em inglês, a elefanta Topsy foi morta em 4 de janeiro de 1903 em Luna Park, em Coney Island, Nova York, por decisão dos donos do parque, Frederick Thompson e Elmer Dundy. Uma equipe da companhia de cinema de Edison filmou a morte, e o filme foi lançado para ser visto nos cinetoscópios de Edison. Edison não teve parte na morte de Topsy e não estava em Luna Park. A história de que ele a matou para mostrar o perigo da corrente alternada, na guerra das correntes, é falsa, porque a morte veio dez anos depois do fim dessa guerra; mesmo assim, foi repetida numa revista, em 2008, e num desenho animado da televisão, em 2013.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês, que cita o livro de Michael Daly (2013) e uma nota do Edison Papers, da Universidade Rutgers (2023); o site do Edison Papers ficou fora da rede desta pesquisa, e o filme e os jornais de 1903 não foram vistos.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-guerra-das-correntes-c1",
+   "tipo": "pergunta",
+   "frente": "Por que a corrente alternada podia ir mais longe que a contínua de Edison?",
+   "verso": "Porque o transformador sobe a tensão, para a corrente viajar longe por fios finos, e a baixa de novo perto das casas. A contínua de Edison não passava de uma milha, uns 1,6 quilômetro."
+  },
+  {
+   "id": "v-guerra-das-correntes-c2",
+   "tipo": "pergunta",
+   "frente": "Edison matou a elefanta Topsy para mostrar que a alternada era perigosa?",
+   "verso": "Não. Topsy foi morta em 1903, por decisão dos donos de Luna Park, dez anos depois do fim da guerra. A companhia de cinema de Edison filmou; ele não teve parte."
+  },
+  {
+   "id": "v-guerra-das-correntes-c3",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17dc-faraday-transformador"
+  }
+ ],
+ "vozes": [],
+ "ver_e_ler": [
+  {
+   "filme": "f-v4-guerra-das-correntes-batalha",
+   "por_que": "Edison, Westinghouse e Tesla num drama de 2017, lançado em 2019. É inspirado na briga, não é uma aula: compare com os artigos de 1889."
+  },
+  {
+   "site": {
+    "titulo": "Thomas Edison, The Dangers of Electric Lighting, e George Westinghouse, A Reply to Mr. Edison, na North American Review, volume 149 (1889), no Internet Archive",
+    "url": "https://archive.org/details/northamericanrev1491webs",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Os dois lados com as próprias palavras, com um mês de distância: o artigo de Edison, de novembro, e a resposta de Westinghouse, de dezembro."
+  },
+  {
+   "site": {
+    "titulo": "Edward Dean Adams, Niagara Power, volume 2 (1927), no Internet Archive",
+    "url": "https://archive.org/details/niagarapowerhist0002adam",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "A usina do Niágara contada pela própria companhia, com as datas, as máquinas e as fotos."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "como-viver-junto"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da eletricidade."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Edward Dean Adams, Niagara Power: History of the Niagara Falls Power Company, volume 2 (1927), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/niagarapowerhist0002adam",
+   "autor": "Edward Dean Adams",
+   "ano": 1927,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "George Westinghouse Jr., A Reply to Mr. Edison, North American Review, volume 149, dezembro de 1889, a partir da página 653, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/northamericanrev1491webs",
+   "autor": "George Westinghouse Jr.",
+   "ano": 1889,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Thomas A. Edison, The Dangers of Electric Lighting, North American Review, volume 149, novembro de 1889, a partir da página 625, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/northamericanrev1491webs",
+   "autor": "Thomas A. Edison",
+   "ano": 1889,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "Frank Lewis Dyer e Thomas Commerford Martin, Edison: His Life and Inventions (1910), capítulo sobre a usina central, no Project Gutenberg",
+   "tipo": "secundaria",
+   "url": "https://www.gutenberg.org/ebooks/820",
+   "autor": "Frank Lewis Dyer e Thomas Commerford Martin",
+   "ano": 1910,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "War of the currents, Wikipedia em inglês",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/War_of_the_currents",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s6",
+   "titulo": "The People of the State of New York against William Kemmler e The People ex rel. William Kemmler against Charles F. Durston, diretor da prisão de Auburn: autos da Corte de Apelação de Nova York (1889), com os depoimentos de Harold P. Brown e de Thomas A. Edison, no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/people-vs-william-kemmler",
+   "autor": "Corte de Apelação do Estado de Nova York",
+   "ano": 1889,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s7",
+   "titulo": "Topsy (elephant), Wikipedia em inglês",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Topsy_(elephant)",
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g17dc, 25/12/2026, conferido no mesmo dia por um segundo agente. Os dois lados vêm das próprias palavras de Edison e de Westinghouse na North American Review de 1889, da história da companhia do Niágara (1927) e dos autos do caso Kemmler (1889), com os depoimentos de Brown e de Edison, todos abertos no Internet Archive. As cartas do New York Sun, quem pagou o recurso, a data da execução e Topsy ficaram em media: vêm da Wikipedia em inglês, porque o Edison Papers (edison.rutgers.edu), a Library of Congress (loc.gov), a decisão da Suprema Corte (supreme.justia.com) e os jornais da época ficaram fora da rede desta sessão. Nenhum detalhe das mortes, de pessoa ou de animal; nenhum número de mortos. A foto é a metade esquerda de um cartão estereoscópico do Art Institute of Chicago."
+}

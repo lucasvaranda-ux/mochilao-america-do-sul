@@ -1,0 +1,783 @@
+{
+ "v": 1,
+ "no": "turing",
+ "lote": "g17db",
+ "molde": "pessoa",
+ "tamanho": "completo",
+ "nomes": [
+  "Alan Mathison Turing",
+  "A. M. Turing",
+  "máquina de Turing",
+  "teste de Turing",
+  "jogo da imitação",
+  "The Imitation Game",
+  "Enigma",
+  "Bletchley Park",
+  "On Computable Numbers",
+  "Computing Machinery and Intelligence"
+ ],
+ "secoes": [
+  {
+   "id": "em-uma-frase",
+   "titulo": "Em uma frase",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b1",
+     "texto": [
+      "Alan Turing foi um matemático inglês. Em 1936, para responder a uma pergunta da lógica, imaginou uma máquina simples que faz qualquer cálculo que siga regras. Essa ideia está na base da ciência da computação. Na Segunda Guerra, em Bletchley Park, ajudou a ler as mensagens da Enigma, a máquina de cifra alemã. Em 1950, perguntou se as máquinas podem pensar."
+     ],
+     "afirma": [
+      "t1",
+      "t2",
+      "t4",
+      "t5",
+      "t7"
+     ]
+    },
+    {
+     "t": "foto",
+     "img": "i-v4-turing-retrato"
+    }
+   ]
+  },
+  {
+   "id": "cinco-datas",
+   "titulo": "A vida em cinco datas",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "linha-do-episodio",
+     "args": {
+      "de": 1912,
+      "ate": 1954,
+      "marcos": [
+       {
+        "ano": 1912,
+        "data": "23 de junho",
+        "titulo": "Nasce em Londres",
+        "afirma": "t1"
+       },
+       {
+        "ano": 1935,
+        "titulo": "Membro do King's College, em Cambridge",
+        "afirma": "t1"
+       },
+       {
+        "ano": 1936,
+        "data": "28 de maio",
+        "titulo": "Entrega o artigo Sobre os números computáveis",
+        "afirma": "t2"
+       },
+       {
+        "ano": 1938,
+        "titulo": "Volta de Princeton para a Inglaterra",
+        "afirma": "t1"
+       },
+       {
+        "ano": 1939,
+        "data": "setembro",
+        "titulo": "Começa em Bletchley Park",
+        "afirma": "t5"
+       },
+       {
+        "ano": 1940,
+        "data": "agosto",
+        "titulo": "Chegam as primeiras bombas contra a Enigma",
+        "afirma": "t5"
+       },
+       {
+        "ano": 1945,
+        "titulo": "O plano do ACE, um computador com programa guardado",
+        "afirma": "t6"
+       },
+       {
+        "ano": 1948,
+        "titulo": "Vai para a Universidade de Manchester",
+        "afirma": "t1"
+       },
+       {
+        "ano": 1950,
+        "titulo": "O jogo da imitação, na revista Mind",
+        "afirma": "t7"
+       },
+       {
+        "ano": 1952,
+        "data": "31 de março",
+        "titulo": "Condenado; no mesmo ano, a morfogênese",
+        "afirma": "t13"
+       },
+       {
+        "ano": 1954,
+        "data": "7 de junho",
+        "titulo": "Morre em casa, em Wilmslow",
+        "afirma": "t1"
+       }
+      ]
+     },
+     "descricao": "Uma linha do tempo de 1912 a 1954 com onze marcos: o nascimento em Londres (1912), a eleição como membro do King's College, em Cambridge (1935), a entrega do artigo Sobre os números computáveis (1936), a volta de Princeton (1938), o começo em Bletchley Park (1939), a chegada das primeiras bombas contra a Enigma (1940), o plano do ACE, um computador com programa guardado (1945), a ida para Manchester (1948), o artigo do jogo da imitação (1950), a condenação e o artigo da morfogênese (1952) e a morte em Wilmslow (1954)."
+    },
+    {
+     "t": "texto",
+     "id": "b2",
+     "titulo": "1912 a 1936: Cambridge e a pergunta de Hilbert",
+     "texto": [
+      "Alan Mathison Turing nasceu em Londres em 23 de junho de 1912. Estudou matemática no King's College, em Cambridge, e foi eleito membro da casa em 1935.",
+      "Naquele ano, nas aulas de Max Newman, ouviu falar de duas coisas. Uma era a prova de Gödel, de 1931: os sistemas de lógica fortes o bastante para conter a aritmética são incompletos, isto é, há frases que eles não conseguem provar nem negar. A outra era o problema da decisão, de Hilbert: existe um método que diga, para qualquer frase da matemática, se ela pode ser provada? O difícil era dizer com exatidão o que é um método. Turing trabalhou sozinho nisso por um ano, até abril de 1936."
+     ],
+     "afirma": [
+      "t1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b3",
+     "titulo": "1939 a 1945: Bletchley Park",
+     "texto": [
+      "Turing fez o doutorado em Princeton, com Alonzo Church, e voltou em 1938. Quando a guerra começou, em setembro de 1939, foi para Bletchley Park, a mansão onde funcionava a escola de códigos e cifras do governo britânico. Lá ficou sabendo do que os poloneses tinham feito com a Enigma.",
+      "A máquina polonesa explorava o jeito como os alemães anunciavam, no começo de cada mensagem, a posição inicial dos rotores, e os alemães podiam mudar esse jeito a qualquer hora. Turing pensou numa máquina que não dependia disso. Ela partia de um trecho que se supunha estar na mensagem e descartava, aos milhares, as posições da Enigma que não davam aquele trecho. Gordon Welchman somou a ela um quadro de fios em diagonal, e o engenheiro Harold Keen a construiu. As primeiras bombas, como foram chamadas, chegaram em agosto de 1940. Turing virou a principal figura científica da casa e respondeu pela leitura das mensagens dos submarinos alemães."
+     ],
+     "afirma": [
+      "t1",
+      "t5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b4",
+     "titulo": "1945 a 1951: o ACE e Manchester",
+     "texto": [
+      "Em 1945, Turing foi para o Laboratório Nacional de Física, em Londres, para projetar um computador eletrônico com o programa guardado na memória. O chefe dele, John Womersley, chamou a máquina de ACE, em homenagem às máquinas de Babbage. O relatório de Turing foi a primeira descrição quase completa de um computador assim, com circuitos, programas de exemplo e até o custo.",
+      "Em 1948, Turing foi para a Universidade de Manchester. Lá, os engenheiros F. C. Williams e Tom Kilburn tinham posto para rodar, em 21 de junho de 1948, o primeiro computador de programa guardado que funcionou, o Baby. A versão maior, com o sistema de programação feito por Turing, virou o Ferranti Mark I, o primeiro computador à venda, instalado em fevereiro de 1951."
+     ],
+     "afirma": [
+      "t6",
+      "t1"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b5",
+     "titulo": "1952 a 1954: a condenação e a morte",
+     "texto": [
+      "Em 1952, Turing admitiu uma relação sexual com um rapaz de Manchester. Na época, relações sexuais entre homens eram crime no Reino Unido. Em 31 de março de 1952, foi condenado por atentado grave ao pudor, como a lei dizia. Para não ir para a prisão, teve de aceitar injeções de estrogênio, um hormônio, para apagar o desejo sexual: o que hoje se chama castração química. Perdeu o acesso ao trabalho secreto, mas continuou a pesquisar.",
+      "Turing morreu em casa, em Wilmslow, em 7 de junho de 1954, aos 41 anos."
+     ],
+     "afirma": [
+      "t1",
+      "t11",
+      "t13"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-fez",
+   "titulo": "O que fez ou pensou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b6",
+     "titulo": "A máquina de Turing",
+     "texto": [
+      "Turing comparou quem faz uma conta a uma máquina muito simples. Ela tem uma fita de papel dividida em casas. A cada momento, olha uma casa só. Pode escrever um símbolo nela, apagar o que está ali e andar uma casa para a direita ou para a esquerda. E tem um número limitado de estados, que funcionam como lembretes do que está fazendo. O que ela faz depende só do estado em que está e do símbolo que vê. Turing justificou o limite com uma frase: a memória humana é necessariamente limitada.",
+      "A regra que diz o que fazer em cada caso é a tabela da máquina. Hoje diríamos que a tabela é o programa."
+     ],
+     "afirma": [
+      "t2",
+      "t4"
+     ]
+    },
+    {
+     "t": "peca",
+     "peca": "passo-a-passo",
+     "args": {
+      "passos": [
+       {
+        "titulo": "Estado b",
+        "texto": "A fita começa em branco. No estado b, a máquina escreve 0, anda uma casa para a direita e passa ao estado c."
+       },
+       {
+        "titulo": "Estado c",
+        "texto": "No estado c, só anda uma casa para a direita, deixando uma casa vazia, e passa ao estado e."
+       },
+       {
+        "titulo": "Estado e",
+        "texto": "No estado e, escreve 1, anda uma casa para a direita e passa ao estado f."
+       },
+       {
+        "titulo": "Estado f",
+        "texto": "No estado f, anda mais uma casa para a direita e volta ao estado b."
+       },
+       {
+        "titulo": "E de novo",
+        "texto": "A volta recomeça. Na fita vai saindo 0 1 0 1 0 1, sem fim. Quatro estados e uma tabela de quatro linhas bastam."
+       }
+      ]
+     },
+     "descricao": "O primeiro exemplo do artigo de 1936, em cinco passos. A fita começa em branco. No estado b, a máquina escreve 0, anda uma casa para a direita e passa ao estado c. No estado c, só anda uma casa e passa ao estado e. No estado e, escreve 1, anda uma casa e passa ao estado f. No estado f, anda mais uma casa e volta ao estado b. E a volta recomeça: na fita sai 0 1 0 1 0 1, sem fim, com quatro estados e uma tabela de quatro linhas."
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "A máquina universal e o que não se calcula",
+     "texto": [
+      "Turing mostrou que dá para inventar uma única máquina que faz o trabalho de qualquer outra: basta escrever, no começo da fita, a descrição da outra máquina. É a máquina universal. Para o biógrafo Andrew Hodges, ela é o que hoje chamamos de computador, em que os programas também são dados, que outros programas leem.",
+      "Com a mesma ideia, Turing provou que há perguntas que nenhuma máquina resolve. Por exemplo, não há um processo geral que olhe a descrição de qualquer máquina e diga se ela vai seguir escrevendo algarismos sem fim ou se, em algum momento, vai parar de escrever. Daí ele tirou que o problema da decisão de Hilbert não tem solução: não existe um método geral que diga o que pode ser provado. Alonzo Church, em Princeton, tinha chegado a conclusões parecidas por outro caminho."
+     ],
+     "afirma": [
+      "t3",
+      "t4"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b8",
+     "titulo": "O jogo da imitação",
+     "texto": [
+      "Em 1950, na revista Mind, Turing propôs pensar na pergunta: as máquinas podem pensar? Em vez de definir pensar, trocou a pergunta por um jogo. Um homem e uma mulher ficam numa sala; um interrogador, em outra, faz perguntas por escrito e tenta descobrir quem é quem. Depois, uma máquina toma o lugar do homem. O interrogador vai errar tanto quanto errava antes?",
+      "Turing apostou que, em uns cinquenta anos, computadores com memória de cerca de 10 elevado a 9, um bilhão, jogariam tão bem que um interrogador médio teria no máximo 70 por cento de chance de acertar, depois de cinco minutos de perguntas."
+     ],
+     "afirma": [
+      "t7"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b9",
+     "titulo": "A objeção de Lady Lovelace",
+     "texto": [
+      "No mesmo artigo, Turing respondeu a quem dizia que a máquina só faz o que mandam. Citou Ada Lovelace, que escreveu sobre a Máquina Analítica de Babbage: ela não tem pretensão de criar nada, faz o que sabemos mandá-la fazer. Turing respondeu que as provas que Lovelace tinha não a animavam a crer que a máquina tivesse essa capacidade. Mas a Máquina Analítica, lembrou, era um computador universal."
+     ],
+     "afirma": [
+      "t7"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17dd-ada-turing"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b10",
+     "titulo": "Manchas e listras: a morfogênese",
+     "texto": [
+      "Nos últimos anos, Turing quis entender como um embrião, que começa quase igual por toda parte, ganha forma. Em 1952, propôs que bastam substâncias químicas, que chamou de morfógenos, reagindo entre si e se espalhando pelo tecido. Uma mistura que começa uniforme pode ficar instável e formar um desenho, disparado por pequenas perturbações ao acaso.",
+      "Ele sugeriu que isso explicaria os tentáculos da hidra, as folhas que nascem em roda em certas plantas e manchas como as de uma pelagem malhada."
+     ],
+     "afirma": [
+      "t8"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "com-quem",
+   "titulo": "Com quem conversou",
+   "blocos": [
+    {
+     "t": "peca",
+     "peca": "quem-e-quem",
+     "args": {
+      "pessoas": [
+       {
+        "nome": "Max Newman",
+        "linha": "Matemático de Cambridge. Nas aulas dele, em 1935, Turing conheceu o problema da decisão.",
+        "afirma": "t1"
+       },
+       {
+        "nome": "Kurt Gödel",
+        "linha": "Lógico. Em 1931, provou que os sistemas de lógica que contêm a aritmética são incompletos.",
+        "afirma": "t1"
+       },
+       {
+        "nome": "David Hilbert",
+        "linha": "Matemático. Perguntou se há um método que decida, para cada frase da matemática, se ela pode ser provada.",
+        "afirma": "t1"
+       },
+       {
+        "nome": "Alonzo Church",
+        "linha": "Lógico de Princeton. Chegou a conclusões parecidas por outro caminho e orientou o doutorado de Turing.",
+        "afirma": "t3"
+       },
+       {
+        "nome": "Ludwig Wittgenstein",
+        "linha": "Filósofo. Em 1939, em Cambridge, discutiu com Turing os fundamentos da matemática.",
+        "afirma": "t1",
+        "no": "wittgenstein"
+       },
+       {
+        "nome": "Marian Rejewski",
+        "linha": "Matemático polonês. A partir de 1932, descobriu a fiação dos rotores da Enigma e planejou a bomba polonesa.",
+        "afirma": "t5"
+       },
+       {
+        "nome": "Jerzy Różycki",
+        "outros_nomes": [
+         "Jerzy Rozycki"
+        ],
+        "linha": "Matemático polonês, contratado em 1932 pelo escritório de cifras da Polônia, com Rejewski e Zygalski.",
+        "afirma": "t5"
+       },
+       {
+        "nome": "Henryk Zygalski",
+        "linha": "Matemático polonês. Criou as folhas perfuradas que comparavam as mensagens da Enigma.",
+        "afirma": "t5"
+       },
+       {
+        "nome": "Gordon Welchman",
+        "linha": "Matemático de Cambridge. Inventou o quadro em diagonal, que reduziu de milhares para poucas as posições que a bomba deixava para testar.",
+        "afirma": "t5"
+       },
+       {
+        "nome": "Harold Keen",
+        "outros_nomes": [
+         "Doc Keen"
+        ],
+        "linha": "Engenheiro da British Tabulating Machines. Transformou as ideias de Turing e Welchman em máquinas que funcionavam.",
+        "afirma": "t5"
+       },
+       {
+        "nome": "as Wrens",
+        "linha": "Mulheres do serviço naval britânico. Operavam as bombas e anotavam cada parada para os decifradores.",
+        "afirma": "t5"
+       },
+       {
+        "nome": "Tom Kilburn",
+        "linha": "Engenheiro de Manchester. Com F. C. Williams, fez rodar o Baby, em 1948.",
+        "afirma": "t6"
+       },
+       {
+        "nome": "Ada Lovelace",
+        "linha": "Escreveu sobre a Máquina Analítica de Babbage. Em 1950, Turing respondeu à objeção dela.",
+        "afirma": "t7",
+        "no": "ada-lovelace"
+       },
+       {
+        "nome": "Andrew Hodges",
+        "linha": "Biógrafo de Turing. Escreveu Alan Turing: o enigma, de 1983, e o verbete sobre ele na Stanford Encyclopedia of Philosophy.",
+        "afirma": "t4"
+       }
+      ]
+     },
+     "descricao": "Quem é quem em volta de Alan Turing: Max Newman, em cujas aulas ele conheceu o problema da decisão; Kurt Gödel, da prova de 1931; David Hilbert, que fez a pergunta; Alonzo Church, que chegou a conclusões parecidas e orientou o doutorado dele; Ludwig Wittgenstein, com quem discutiu em 1939; os poloneses Marian Rejewski, Jerzy Różycki e Henryk Zygalski, que quebraram a Enigma primeiro; Gordon Welchman, do quadro em diagonal; Harold Keen, o engenheiro que construiu as bombas; as Wrens, que as operavam; Tom Kilburn, que com F. C. Williams fez rodar o Baby em Manchester; Ada Lovelace, cuja objeção ele respondeu em 1950; e Andrew Hodges, o biógrafo."
+    },
+    {
+     "t": "texto",
+     "id": "b11",
+     "titulo": "Quem quebrou a Enigma",
+     "texto": [
+      "A Enigma era uma máquina de cifra com rotores e um painel de fios, que os alemães achavam impossível de quebrar. Em 1932, o escritório de cifras da Polônia contratou três matemáticos: Marian Rejewski, Jerzy Różycki e Henryk Zygalski. Com a ajuda de documentos que um funcionário alemão vendeu ao serviço secreto francês, Rejewski descobriu a fiação dos rotores. Os poloneses construíram cópias da Enigma e uma máquina para testar posições, a bomba. Zygalski inventou folhas perfuradas para comparar as mensagens.",
+      "Em 25 e 26 de julho de 1939, com a invasão alemã à vista, os poloneses mostraram tudo a franceses e britânicos. Em Bletchley, a bomba redesenhada por Turing e Welchman foi feita em série: cerca de 210 durante a guerra, operadas por mulheres do serviço naval, as Wrens. No começo de 1942, umas 39 mil mensagens eram decifradas por mês, graças às bombas."
+     ],
+     "afirma": [
+      "t5",
+      "t6"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17db-segunda-guerra-turing",
+      "c-v4-g17db-turing-wittgenstein"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-que-ficou",
+   "titulo": "O que ficou",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b12",
+     "titulo": "O computador, a mente e a forma",
+     "texto": [
+      "Para Hodges, o artigo de 1936 é a obra que funda a ciência da computação, e a ideia de Turing de que um computador bem programado pode rivalizar com o cérebro começou o programa da inteligência artificial. A teoria da morfogênese foi retomada por outros nos anos 1970 e hoje é tida como central no estudo de como os seres vivos ganham forma.",
+      "Turing terminou o artigo de 1950 assim: só conseguimos ver um pouco à frente, mas dá para ver ali muita coisa que precisa ser feita. Desde 23 de junho de 2021, dia do aniversário dele, o rosto dele está na nota de 50 libras do Banco da Inglaterra."
+     ],
+     "afirma": [
+      "t4",
+      "t7",
+      "t13"
+     ]
+    },
+    {
+     "t": "fios",
+     "conexoes": [
+      "c-v4-g17db-turing-era-digital"
+     ]
+    },
+    {
+     "t": "filme",
+     "filme": "f-v4-turing-jogo-imitacao"
+    },
+    {
+     "t": "livro",
+     "livro": "l-v4-turing-1950"
+    }
+   ]
+  },
+  {
+   "id": "discute",
+   "titulo": "O que se discute",
+   "blocos": [
+    {
+     "t": "texto",
+     "id": "b13",
+     "titulo": "O pedido de desculpas e o perdão",
+     "texto": [
+      "Em 10 de setembro de 2009, depois de um abaixo-assinado, o primeiro-ministro britânico Gordon Brown pediu desculpas pelo tratamento dado a Turing. Chamou esse tratamento de terrível e disse: sentimos muito, você merecia coisa muito melhor.",
+      "O perdão demorou mais. Em 2012, o governo disse que não cabia perdoar, porque Turing tinha sido condenado conforme a lei da época. Quem pedia o perdão respondia que ele valeria também como desculpa aos outros homens condenados pelas mesmas leis. Em 24 de dezembro de 2013, a rainha Elizabeth II deu a Turing o perdão real. Em 2017, a chamada lei Alan Turing estendeu o perdão a esses outros homens."
+     ],
+     "afirma": [
+      "t11",
+      "t13"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b14",
+     "titulo": "Como ele morreu",
+     "texto": [
+      "Turing morreu envenenado por cianeto. O inquérito, em 9 de junho de 1954, concluiu que ele tirou a própria vida. O biógrafo Andrew Hodges acha que essa é a explicação mais provável: Turing tinha falado em suicídio, e pode ter arranjado tudo para que quem quisesse acreditasse num acidente, por causa do gosto dele por experiências de química.",
+      "A mãe dele nunca aceitou o veredito e acreditava num acidente com os produtos guardados sem cuidado. O filósofo Jack Copeland diz que as provas combinam mais com um acidente, pela inalação dos vapores de cianeto. E John Dawson acha que nem um assassinato pode ser excluído, por causa das pressões do trabalho secreto que Turing fazia."
+     ],
+     "afirma": [
+      "t12"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b15",
+     "titulo": "Turing inventou o computador?",
+     "texto": [
+      "Para o filósofo Jack Copeland, em 1936 Turing inventou o princípio do computador moderno: uma máquina cujo programa fica guardado na própria memória, como símbolos, e que por isso pode até mudar o próprio programa.",
+      "Historiadores da computação como Thomas Haigh discordam. Para eles, chamar Turing de inventor do computador dá uma imagem torta da história. Quando desenhou o ACE, ele já conhecia os projetos americanos ENIAC e EDVAC. Foi um entre muitos que contribuíram para o computador."
+     ],
+     "afirma": [
+      "t14"
+     ]
+    }
+   ]
+  }
+ ],
+ "afirmacoes": [
+  {
+   "id": "t1",
+   "tipo": "fato",
+   "texto": "Alan Mathison Turing nasceu em Londres em 23 de junho de 1912. Estudou matemática no King's College, em Cambridge, e foi eleito membro do college em 1935. Naquele ano, nas aulas de Max Newman, soube da prova de Gödel, de 1931, de que os sistemas de lógica ricos o bastante para incluir a aritmética são formalmente incompletos, e do problema da decisão de Hilbert: haveria um método que decidisse, para qualquer proposição matemática, se ela é demonstrável? A dificuldade era definir com exatidão o que é um método definido. Turing trabalhou nisso sozinho por um ano, até abril de 1936. O artigo o levou a Princeton, onde fez o doutorado orientado por Alonzo Church, e ele voltou à Inglaterra em 1938. Em 1939, encontrou Wittgenstein, e há registro completo das discussões dos dois sobre os fundamentos da matemática. De 1939 a 1945, dedicou-se quase só à Enigma em Bletchley Park, foi a principal figura científica e respondeu pela leitura das comunicações dos submarinos alemães. Em 1948 foi para a Universidade de Manchester e, em 1951, foi eleito para a Royal Society pelo trabalho de 1936. Em fevereiro de 1952, foi preso por um caso sexual com um jovem de Manchester e, para escapar da prisão, foi obrigado a se submeter a injeções de estrogênio destinadas a anular o desejo sexual; foi afastado do trabalho secreto, mas a individualidade intelectual dele seguiu viva. Morreu em 7 de junho de 1954, em casa, em Wilmslow, Cheshire.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t2",
+   "tipo": "fato",
+   "texto": "O artigo Sobre os números computáveis foi recebido pela Sociedade Matemática de Londres em 28 de maio de 1936. Nele, Turing compara um homem que calcula a uma máquina capaz só de um número finito de condições, que ele chama de configurações; a justificativa é que a memória humana é necessariamente limitada. A máquina recebe uma fita dividida em casas, cada uma capaz de ter um símbolo; a cada momento há uma só casa sob leitura, e o que a máquina faz depende só da configuração e do símbolo lido: pode escrever, apagar e andar uma casa para a direita ou para a esquerda. O primeiro exemplo é uma máquina de quatro configurações, b, c, e e f, que calcula a sequência 0 1 0 1: em b, escreve 0, anda para a direita e vai para c; em c, anda para a direita e vai para e; em e, escreve 1, anda para a direita e vai para f; em f, anda para a direita e volta a b.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t3",
+   "tipo": "fato",
+   "texto": "No mesmo artigo, Turing escreve que é possível inventar uma única máquina capaz de calcular qualquer sequência computável, se receber no começo da fita a descrição de outra máquina. Mostra também que não há um processo geral que diga, pela descrição de uma máquina, se ela vai escrever algarismos sem fim ou se vai parar de escrever (a máquina que trava, ou que segue andando sem escrever mais algarismos, ele chama de circular), e que o problema da decisão de Hilbert não pode ter solução. Ele cita Alonzo Church, que tinha introduzido uma ideia de calculabilidade efetiva equivalente à computabilidade dele, mas definida de outro jeito, e chegado a conclusões parecidas sobre o problema da decisão.",
+   "fonte": "s2",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t4",
+   "tipo": "leitura",
+   "texto": "Para Andrew Hodges, autor da biografia detalhada de 1983, o artigo de 1936 dá uma definição de computação e um limite absoluto do que ela pode fazer, e por isso é a obra fundadora da ciência da computação moderna. Em termos de hoje, a tabela de comportamento de uma máquina de Turing equivale a um programa, e a máquina universal ao computador, em que os programas são dados que outros programas manipulam. A tese de Turing de que o computador bem programado pode rivalizar com o cérebro fundou o programa da inteligência artificial das décadas seguintes. A teoria da morfogênese foi desenvolvida por outros nos anos 1970 e hoje é tida como central nesse campo.",
+   "fonte": "s1",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Andrew Hodges, verbete Alan Turing da Stanford Encyclopedia of Philosophy (revisão de 2013)",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t5",
+   "tipo": "fato",
+   "texto": "Em 1932, o escritório de cifras da Polônia contratou três matemáticos, Marian Rejewski, Jerzy Rozycki e Henryk Zygalski, para atacar a Enigma, máquina de cifra alemã de rotores e painel de fios que os alemães julgavam inquebrável. Com a ajuda de documentos que o funcionário alemão Hans-Thilo Schmidt vendeu ao serviço francês (eles não traziam a fiação dos rotores), Rejewski descobriu a fiação; os poloneses fizeram cópias da Enigma e a máquina chamada bomba, e Zygalski criou folhas perfuradas para comparar indicadores. Em 25 e 26 de julho de 1939, os poloneses mostraram o segredo a franceses e britânicos. Turing e Gordon Welchman chegaram no começo de setembro de 1939 a Bletchley Park, mansão vitoriana que era a nova sede da escola de códigos e cifras do governo britânico, e foram informados do trabalho polonês. A bomba polonesa procurava coincidências nos indicadores, a parte da mensagem que anunciava a posição inicial, e os alemães podiam mudar os indicadores. A máquina de Turing não dependia deles: partia de um texto que se supunha estar na mensagem e descartava, aos milhares, as posições que não o davam; Welchman criou o quadro diagonal, que reduziu as posições possíveis de milhares para poucas; o engenheiro Harold Keen, da British Tabulating Machines, as construiu. As primeiras máquinas operacionais chegaram em agosto de 1940, e cerca de 210 bombas foram feitas durante a guerra, operadas por mulheres do serviço naval, as Wrens.",
+   "fonte": "s3",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t6",
+   "tipo": "fato",
+   "texto": "No começo de 1942, cerca de 39 mil mensagens interceptadas da Enigma eram decifradas por mês, graças às bombas projetadas por Turing e Gordon Welchman a partir do trabalho dos poloneses. Em 1945, Turing entrou no Laboratório Nacional de Física, em Londres, para projetar um computador eletrônico digital com programa guardado; o chefe dele, John Womersley, deu à máquina o nome de ACE, em homenagem às máquinas de Babbage. O relatório de Turing de 1945 deu a primeira especificação relativamente completa de um computador assim, com circuitos, programas de exemplo em código de máquina e até uma estimativa de custo. Em Manchester, o Baby, construído pelos engenheiros F. C. Williams e Tom Kilburn, fez o primeiro cálculo em 21 de junho de 1948; a versão maior, com um sistema de programação projetado por Turing, virou o Ferranti Mark I, o primeiro computador à venda, instalado na universidade em fevereiro de 1951.",
+   "fonte": "s8",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t7",
+   "tipo": "fato",
+   "texto": "Em Máquinas de computação e inteligência, na revista Mind de 1950, Turing propõe considerar a pergunta se as máquinas podem pensar e a troca por um jogo da imitação, jogado por três pessoas: um homem, uma mulher e um interrogador, numa sala à parte, que faz perguntas e tenta descobrir quem é o homem e quem é a mulher; as respostas vão por escrito, de preferência datilografadas. Depois, uma máquina toma o lugar do homem: o interrogador vai errar tanto quanto quando o jogo é entre um homem e uma mulher? Turing aposta que, em uns cinquenta anos, computadores com memória de cerca de 10 elevado a 9 jogariam tão bem que um interrogador médio não teria mais de 70 por cento de chance de acertar depois de cinco minutos. Na objeção de Lady Lovelace, cita o texto dela, a Máquina Analítica não tem pretensão de criar nada, faz o que sabemos mandá-la fazer, e responde que as provas que ela tinha não a animavam a crer que a máquina tivesse essa capacidade, mas que a Máquina Analítica era um computador digital universal. O artigo termina: só conseguimos ver um pouco à frente, mas podemos ver ali muita coisa que precisa ser feita.",
+   "fonte": "s4",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t8",
+   "tipo": "fato",
+   "texto": "No artigo A base química da morfogênese, publicado em 14 de agosto de 1952 nas Philosophical Transactions da Royal Society, Turing sugere que um sistema de substâncias químicas, os morfógenos, reagindo entre si e se difundindo por um tecido, basta para explicar os principais fenômenos da morfogênese. Um sistema que começa homogêneo pode criar um desenho por instabilidade, disparada por perturbações ao acaso. Ele sugere que isso explicaria os tentáculos da hidra e as folhas em verticilo, e que um sistema em duas dimensões dá desenhos que lembram manchas de pelagem malhada.",
+   "fonte": "s5",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t11",
+   "tipo": "fato",
+   "texto": "Em 2009, o primeiro-ministro britânico Gordon Brown fez um pedido de desculpas inequívoco pelo tratamento dado a Turing, condenado em 1952 por atentado grave ao pudor (gross indecency). O artigo lembra Turing, matemático, decifrador de códigos da Segunda Guerra e pioneiro da computação, como o exemplo mais conhecido de homem gay submetido a um tratamento para mudar o desejo, no caso dele hormonal.",
+   "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t12",
+   "tipo": "disputa",
+   "texto": "Turing morreu envenenado por cianeto. Discute-se como: o inquérito e o biógrafo Andrew Hodges falam em suicídio; a mãe dele e Jack Copeland pensam num acidente; e John Dawson diz que não se deve excluir um assassinato.",
+   "fonte": "s1",
+   "certeza": "media",
+   "ressalva": "O inquérito de 1954, a opinião da mãe e o argumento de Copeland vêm da Wikipedia em inglês; o relatório do inquérito e os textos de Copeland e de Dawson não foram abertos.",
+   "de_quem": "Andrew Hodges, na Stanford Encyclopedia of Philosophy, e os autores resumidos pela Wikipedia em inglês",
+   "lados": [
+    {
+     "texto": "A morte, por cianeto, foi muito provavelmente pela mão dele mesmo, arranjada de um jeito que deixasse quem quisesse acreditar num acidente das experiências de química dele. Ele tinha falado em suicídio. Alguns, como Dawson, acham que um assassinato não deve ser descartado, por causa das pressões do trabalho secreto.",
+     "de_quem": "Andrew Hodges, verbete Alan Turing da Stanford Encyclopedia of Philosophy",
+     "fonte": "s1"
+    },
+    {
+     "texto": "Em 9 de junho de 1954, o inquérito concluiu que foi suicídio. A mãe de Turing nunca aceitou o veredito e acreditava num envenenamento por produtos de laboratório guardados sem cuidado. Jack Copeland argumentou que as provas combinam mais com a inalação acidental de cianeto.",
+     "de_quem": "Wikipedia em inglês, verbete Alan Turing, resumindo o inquérito, a mãe de Turing e Jack Copeland",
+     "fonte": "s7"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t13",
+   "tipo": "fato",
+   "texto": "Em 1952, depois de admitir uma relação sexual com outro homem, Turing foi processado por atentado grave ao pudor e condenado em 31 de março de 1952, pela seção 11 da Lei de Emenda Penal de 1885; recebeu liberdade condicional sob a condição de castração química e perdeu a habilitação de segurança. Em 10 de setembro de 2009, depois de um abaixo-assinado, o primeiro-ministro Gordon Brown pediu desculpas pela maneira terrível como Turing foi tratado e disse: sentimos muito, você merecia coisa muito melhor. Em 2012, o ministro Lord McNally disse que o perdão não era apropriado, porque Turing fora condenado de forma correta pelo que então era crime; a petição pelo perdão dizia que ele poderia valer como desculpa a muitos outros homens gays submetidos às mesmas leis. Em 24 de dezembro de 2013, a rainha Elizabeth II assinou o perdão pela condenação, pela prerrogativa real de clemência. A chamada lei Alan Turing, parte da Lei de Policiamento e Crime de 2017, perdoou retroativamente homens advertidos ou condenados por leis antigas contra atos homossexuais. O retrato de Turing está na nota de 50 libras do Banco da Inglaterra, lançada em 23 de junho de 2021, no aniversário dele.",
+   "fonte": "s7",
+   "certeza": "media",
+   "ressalva": "Vem da Wikipedia em inglês; o comunicado do governo britânico, o mandado real de 2013, a lei de 2017 e a página do Banco da Inglaterra não abriram nesta sessão.",
+   "de_quem": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "t14",
+   "tipo": "disputa",
+   "texto": "Discute-se se Turing inventou o computador moderno. Para Jack Copeland, sim, em 1936; para historiadores da computação como Thomas Haigh, Edgar Daylight e Pierre Mounier-Kuhn, essa ideia dá uma imagem distorcida, e Turing foi um entre muitos que contribuíram.",
+   "fonte": "s9",
+   "certeza": "alta",
+   "ressalva": "",
+   "de_quem": "Jack Copeland e Liesbeth De Mol, na Stanford Encyclopedia of Philosophy",
+   "lados": [
+    {
+     "texto": "Em 1936, em Cambridge, Turing inventou o princípio do computador moderno: uma máquina cujo programa de instruções fica guardado na memória, na forma de símbolos, o que traz a possibilidade de a máquina operar sobre o próprio programa e mudá-lo.",
+     "de_quem": "Jack Copeland, verbete The Modern History of Computing da Stanford Encyclopedia of Philosophy",
+     "fonte": "s8"
+    },
+    {
+     "texto": "As afirmações de que Turing é o inventor ou o pai do computador foram examinadas por historiadores da computação (Daylight, Haigh, Mounier-Kuhn), e delas sai uma imagem distorcida da história. Turing já conhecia os projetos do ENIAC e do EDVAC quando propôs o ACE como um aperfeiçoamento deles. No máximo, é um dos muitos que contribuíram para o computador moderno.",
+     "de_quem": "Liesbeth De Mol, verbete Turing Machines da Stanford Encyclopedia of Philosophy (revisão de 2025), resumindo esses historiadores",
+     "fonte": "s9"
+    }
+   ],
+   "conferido_em": "2026-12-25"
+  }
+ ],
+ "cartoes": [
+  {
+   "id": "v-turing-c1",
+   "tipo": "pergunta",
+   "frente": "O que faz a máquina do primeiro exemplo do artigo de Turing de 1936?",
+   "verso": "Escreve 0, pula uma casa, escreve 1, pula outra, e recomeça. Na fita sai 0 1 0 1, sem fim, com só quatro estados."
+  },
+  {
+   "id": "v-turing-c2",
+   "tipo": "pergunta",
+   "frente": "O que é a máquina universal de Turing?",
+   "verso": "Uma máquina que faz o trabalho de qualquer outra, se receber na fita a descrição dela. É a ideia do computador que roda programas."
+  },
+  {
+   "id": "v-turing-c3",
+   "tipo": "pergunta",
+   "frente": "Quem quebrou a Enigma primeiro, e quando passou o segredo aos aliados?",
+   "verso": "Os matemáticos poloneses Rejewski, Różycki e Zygalski, a partir de 1932. Mostraram tudo a franceses e britânicos em 25 e 26 de julho de 1939."
+  },
+  {
+   "id": "v-turing-c4",
+   "tipo": "pergunta",
+   "frente": "Como funciona o jogo da imitação de Turing?",
+   "verso": "Um interrogador faz perguntas por escrito a um homem e a uma mulher escondidos e tenta descobrir quem é quem. Depois, uma máquina toma o lugar do homem: o interrogador erra tanto quanto antes?"
+  },
+  {
+   "id": "v-turing-c5",
+   "tipo": "conexao",
+   "conexao": "c-v4-g17dd-ada-turing"
+  },
+  {
+   "id": "v-turing-c6",
+   "tipo": "pergunta",
+   "frente": "O que o governo britânico fez por Turing em 2009, e o que veio em 2013?",
+   "verso": "Em 2009, o primeiro-ministro Gordon Brown pediu desculpas pelo tratamento dado a ele. Em 24 de dezembro de 2013, veio o perdão real pela condenação de 1952."
+  }
+ ],
+ "vozes": [
+  {
+   "papel": "de_dentro",
+   "livro": "l-v4-turing-1950",
+   "por_que": "Turing explica com as próprias palavras o jogo da imitação e responde, uma por uma, às objeções de quem acha que máquina não pensa."
+  },
+  {
+   "papel": "de_fora",
+   "texto": {
+    "titulo": "Alan Turing, Stanford Encyclopedia of Philosophy",
+    "autor": "Andrew Hodges",
+    "url": "https://plato.stanford.edu/entries/turing/",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "O biógrafo de Turing, matemático, explica a obra inteira, da máquina de 1936 à morfogênese, para leitores de filosofia."
+  }
+ ],
+ "ver_e_ler": [
+  {
+   "livro": "l-v4-turing-1950",
+   "por_que": "O artigo do jogo da imitação, aberto e fácil de ler: a primeira seção cabe em duas páginas."
+  },
+  {
+   "livro": "l-v4-turing-1936",
+   "por_que": "O artigo que inventa a máquina de Turing. A seção 3 traz a tabela de quatro linhas deste verbete."
+  },
+  {
+   "filme": "f-v4-turing-jogo-imitacao",
+   "por_que": "Bletchley Park no cinema, com a pressa da guerra e o preço que Turing pagou depois. Veja sabendo que o filme muda fatos."
+  },
+  {
+   "livro": "l-v4-turing-hodges",
+   "por_que": "A biografia de referência, para quem quer a vida inteira, com as cartas e os documentos."
+  },
+  {
+   "site": {
+    "titulo": "Jennifer Wilcox, Solving the Enigma: History of the Cryptanalytic Bombe (NSA, 2006), no Internet Archive",
+    "url": "https://archive.org/details/solving_enigma-nsa",
+    "visto_em": "2026-12-25"
+   },
+   "por_que": "Um livreto curto do centro de história da NSA, com o trabalho dos poloneses, a bomba de Turing e Welchman e as Wrens."
+  }
+ ],
+ "perguntas": [
+  "como-sei-que-sei",
+  "quem-sou-eu",
+  "o-que-e-real"
+ ],
+ "revisao_externa": {
+  "pendente": true,
+  "texto": "Ainda não lida por um historiador da computação nem por uma matemática."
+ },
+ "fontes": [
+  {
+   "id": "s1",
+   "titulo": "Andrew Hodges, Alan Turing, Stanford Encyclopedia of Philosophy (revisão de 2013)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/turing/",
+   "autor": "Andrew Hodges",
+   "ano": 2013,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s2",
+   "titulo": "A. M. Turing, On Computable Numbers, with an Application to the Entscheidungsproblem, Proceedings of the London Mathematical Society, série 2, volume 42 (1936 e 1937), numa cópia no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/Turing1936OnCumputableNumbers",
+   "autor": "A. M. Turing",
+   "ano": 1936,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s3",
+   "titulo": "Jennifer Wilcox, Solving the Enigma: History of the Cryptanalytic Bombe, Center for Cryptologic History, National Security Agency (edição revista de 2006), no Internet Archive",
+   "tipo": "secundaria",
+   "url": "https://archive.org/details/solving_enigma-nsa",
+   "autor": "Jennifer Wilcox",
+   "ano": 2006,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s4",
+   "titulo": "A. M. Turing, Computing Machinery and Intelligence, Mind 59, número 236 (1950), numa cópia no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/MIND--COMPUTING-MACHINERY-AND-INTELLIGENCE",
+   "autor": "A. M. Turing",
+   "ano": 1950,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s5",
+   "titulo": "A. M. Turing, The Chemical Basis of Morphogenesis, Philosophical Transactions of the Royal Society B 237 (1952), numa reprodução no Internet Archive",
+   "tipo": "primaria",
+   "url": "https://archive.org/details/alan-turing.-the-chemical-basis-of-morphogenesis",
+   "autor": "A. M. Turing",
+   "ano": 1952,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s6",
+   "titulo": "Surveilling the Mind and Body: Medicalising and De-medicalising Homosexuality in 1970s New Zealand, Medical History 62 (2018), nota 104, na PubMed Central",
+   "tipo": "secundaria",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5883162/",
+   "ano": 2018,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s7",
+   "titulo": "Wikipedia em inglês, verbete Alan Turing",
+   "tipo": "secundaria",
+   "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s8",
+   "titulo": "B. Jack Copeland, The Modern History of Computing, Stanford Encyclopedia of Philosophy (revisão de 2006)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/computing-history/",
+   "autor": "B. Jack Copeland",
+   "ano": 2006,
+   "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s9",
+   "titulo": "Liesbeth De Mol, Turing Machines, Stanford Encyclopedia of Philosophy (revisão de 2025)",
+   "tipo": "secundaria",
+   "url": "https://plato.stanford.edu/entries/turing-machine/",
+   "autor": "Liesbeth De Mol",
+   "ano": 2025,
+   "visto_em": "2026-12-25"
+  }
+ ],
+ "sobre": "Lote g17db, 25/12/2026. Os três artigos de Turing (1936, 1950, 1952) foram lidos em cópias no Internet Archive; os verbetes de Hodges, Copeland e De Mol, na SEP; a história da bomba, no livreto da NSA. O artigo da Medical History foi lido pela API da Europe PMC (www.ebi.ac.uk); ele diz que o perdão real foi em 2012, mas foi em 24 de dezembro de 2013, por isso dele só se usou o pedido de desculpas. O Turing Archive do King's College, o site de Hodges (turing.org.uk), o gov.uk, o Banco da Inglaterra e o site de Bletchley Park não abriram nesta sessão (hosts fora da rede permitida): por isso a condenação com data, o perdão, a nota de 50 libras e o inquérito ficaram em media, pela Wikipedia. Imagem: o retrato aos 16 anos, do Commons; uma segunda imagem (a bomba reconstruída em Bletchley) não foi buscada, para não forçar o Commons, que respondeu 429 várias vezes nesta sessão. Conferência (25/12/2026): os três artigos de Turing, os verbetes de Hodges, Copeland e De Mol na SEP, o livreto da NSA e o artigo da Medical History foram reabertos. Corrigido: a máquina de Turing contra a bomba polonesa (os indicadores, não \"brechas\"), os documentos de Schmidt (sem a fiação), Hilbert e Hodges sem o que as fontes não dizem, \"em casa\" tirado do que Hodges escreve. Da Medical History saiu a frase de que o tratamento pesou na morte dele, que é leitura do autor e que o verbete de Hodges não sustenta. Acrescentado: um exemplo do que nenhuma máquina resolve (seção 8 do artigo de 1936) e a explicação de \"incompleto\"."
+}
