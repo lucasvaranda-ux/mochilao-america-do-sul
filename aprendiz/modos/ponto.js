@@ -112,7 +112,9 @@
       src: srcImg(im.arquivo, 640), srcset: srcImg(im.arquivo, 640) + ' 640w, ' + srcImg(im.arquivo, 1280) + ' 1280w',
       sizes: SIZES, width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async'
     });
-    if (hh > w * 1.05) img.classList.add('pt-alta');
+    // a foto em pé tem largura definida pela proporção (antes de carregar, dentro do botão de ver maior, ela ficava com
+    // altura zero e, ao carregar, crescia e empurrava o texto e as peças de baixo para fora da tela)
+    if (hh > w * 1.05) { img.classList.add('pt-alta'); img.style.setProperty('--ar', String(Math.round(w / hh * 10000) / 10000)); }
     var fig = h('figure', { class: 'bl-foto' });
     // a imagem vira o botão de ver maior (o visor, pelo leitor das unidades); legenda e crédito ficam fora dele
     fig.appendChild(dentro || (UI() && UI().fotoAbre ? UI().fotoAbre(im, img, fig) : img));

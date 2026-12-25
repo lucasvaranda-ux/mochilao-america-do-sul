@@ -77,7 +77,8 @@
     try { if (st.ro) st.ro.disconnect(); } catch (e) { /* segue */ }
     try { if (st.medidor) st.medidor.parar(); } catch (e) { /* segue */ }
     Object.keys(st.ctrls || {}).forEach(function (k) { try { if (st.ctrls[k] && st.ctrls[k].parar) st.ctrls[k].parar(); } catch (e) { /* segue */ } });
-    st.ro = null; st.medidor = null; st.ctrls = {}; st.montando = {};
+    try { if (st.legenda && st.legenda.fecha) st.legenda.fecha(); } catch (e) { /* segue */ }
+    st.ro = null; st.medidor = null; st.ctrls = {}; st.montando = {}; st.legenda = null;
     st.gen = (st.gen || 0) + 1;
   }
 
@@ -294,6 +295,24 @@
     });
     corpo.appendChild(h('p', { class: 'at-leg-l fraco' }, 'Ligação marcada "leitura do Aprendiz" é uma aproximação nossa, não história documentada.'));
     d.appendChild(corpo);
+    // aberta, ela fecha ao tocar fora dela e com Esc (o ouvinte só existe enquanto ela está aberta)
+    var fora = null, esc = null;
+    function solta() {
+      if (fora) { document.removeEventListener('pointerdown', fora, true); fora = null; }
+      if (esc) { document.removeEventListener('keydown', esc); esc = null; }
+    }
+    d.addEventListener('toggle', function () {
+      try {
+        solta();
+        if (!d.open) return;
+        fora = function (ev) { try { if (!d.isConnected) { solta(); return; } if (ev.target && !d.contains(ev.target)) d.open = false; } catch (e) { /* nada */ } };
+        esc = function (ev) { try { if (ev.key === 'Escape' && d.open && !ev.defaultPrevented) { ev.preventDefault(); d.open = false; var sm = d.querySelector('summary'); if (sm) sm.focus({ preventScroll: true }); } } catch (e) { /* nada */ } };
+        document.addEventListener('pointerdown', fora, true);
+        document.addEventListener('keydown', esc);
+      } catch (e) { /* nada */ }
+    });
+    d.fecha = function () { try { d.open = false; solta(); } catch (e) { /* nada */ } };
+    ST.legenda = d;
     return d;
   }
   function amostra(traco) {
@@ -306,6 +325,8 @@
   // ---------- rota e vistas ----------
   function aplicaRota() {
     if (!ST || !ST.pronto || !ST.lay) return;
+    // trocar de vista (ou de rota) fecha a Legenda
+    if (ST.legenda && ST.legenda.open && ST.legenda.fecha) ST.legenda.fecha();
     var q = (ST.rota && ST.rota.q) || {};
     var v = q.v;
     if (ST.lay === 'um') {
@@ -435,6 +456,7 @@
   function pausa() {
     if (!ST) return;
     ST.ativo = false;
+    try { if (ST.legenda && ST.legenda.fecha) ST.legenda.fecha(); } catch (e) { /* segue */ }
     window.removeEventListener('aprendiz:foco', aoFoco);
     window.removeEventListener('aprendiz:guarda', aoGuarda);
     animacoes('pause');

@@ -171,10 +171,12 @@
     });
     // o "cancel" do navegador (Esc sem foco dentro, o voltar do Android): fecha pelo mesmo caminho
     dlg.addEventListener('cancel', function (ev) { try { ev.preventDefault(); visorFecha(); } catch (e) { /* nada */ } });
+    // o arrasto que começa dentro da janela e termina no véu não fecha (o click cai no dialog, o ancestral comum)
+    dlg.addEventListener('pointerdown', function (ev) { VIS.baixoNoVeu = ev.target === dlg; });
     dlg.addEventListener('click', function (ev) {
       try {
         // o clique no véu cai no próprio dialog (a caixa de dentro ocupa tudo)
-        if (ev.target === dlg) { visorFecha(); return; }
+        if (ev.target === dlg) { if (VIS.baixoNoVeu !== false) visorFecha(); VIS.baixoNoVeu = null; return; }
         // link do app sem data-ir dentro do visor: o visor fecha antes de trocar de tela (data-ir passa por A.ir)
         var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="#/"]') : null;
         if (a && !a.hasAttribute('data-ir') && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.button) { ev.preventDefault(); A.ir(a.getAttribute('href')); }
@@ -283,8 +285,14 @@
   }
   g.addEventListener('popstate', function () {
     try {
+      if (BUSCA.ignora) { buscaVoltou(); return; }
       if (VIS.ignora) { visorVoltou(); return; }
-      if (VIS.aberto) visorFecha({ semHistoria: true });
+      if (VIS.aberto) { visorFecha({ semHistoria: true }); return; }
+      if (BUSCA.hist && html.classList.contains('busca-aberta')) { BUSCA.hist = false; fechaBusca(); return; }
+      // o Avançar (ou o gesto da borda) caiu numa entrada de visor ou de busca que já fechou: mesma tela, então volta
+      // na hora para a de baixo, sem deixar um passo morto no histórico
+      var st = g.history.state;
+      if (st && (st.visor || st.busca)) { try { g.history.back(); } catch (e) { /* nada */ } }
     } catch (e) { /* nada */ }
   });
   /** leva elementos já montados para o visor e os devolve ao fechar */
@@ -486,7 +494,7 @@
     est.rota = r;
     html.setAttribute('data-modo', r.modo);
     fechaSobretela(true);
-    fechaBusca();
+    fechaBusca(); BUSCA.hist = false;
     if (ehU) {
       // de uma tela de base para o painel: o Voltar do navegador fecha. Trocar de unidade para ponto (ou de um ponto
       // para outro) dentro do painel mantém o que havia: o Voltar volta ao anterior e, no fim, à base.
@@ -591,7 +599,7 @@
   // do seu n (texto normalizado), o título e os outros nomes normalizados: a busca de cada tecla só compara palavras.
   // Uma palavra da busca casa com uma palavra do item pelo começo, por dentro (como antes) ou, com 4 letras ou mais,
   // com uma letra errada, a mais, a menos ou trocada de lugar. O texto dos pontos (busca-texto.json) vem sob demanda.
-  var BUSCA = { itens: null, sel: -1, res: [], porId: {}, texto: null, pedindoTexto: false, q: '' };
+  var BUSCA = { itens: null, sel: -1, res: [], porId: {}, texto: null, pedindoTexto: false, q: '', hist: false, ignora: false, depois: null, t: null };
   var ORDEM_K = { unidade: 0, no: 1, fio: 2, filme: 3, livro: 3, video: 3 };
   var ROT_K = { unidade: 'Unidade', no: 'Atlas', fio: 'Fio', filme: 'Filme', livro: 'Livro', video: 'Vídeo' };
   // o rótulo curto do molde (o que a pessoa lê no resultado: deus, história, povo, pessoa, episódio, tema)
@@ -739,16 +747,54 @@
   }
   /** abre a busca como tela própria (celular) */
   function abreTelaBusca() {
+    var ja = html.classList.contains('busca-aberta');
     html.classList.add('busca-aberta');
     var b = doc.getElementById('bt-busca'); if (b) b.setAttribute('aria-expanded', 'true');
     vvLiga();
+    if (!ehComputador()) {
+      buscaInerte(true);
+      // a busca do celular é uma tela: entra no histórico na mesma URL, e o Voltar a fecha sem trocar a tela de baixo
+      if (!ja && !BUSCA.hist && !BUSCA.ignora) { try { g.history.pushState({ busca: 1 }, '', g.location.href); BUSCA.hist = true; } catch (e) { BUSCA.hist = false; } }
+    }
   }
+  /** com a busca em tela própria (celular), o resto da página fica inerte e a caixa vira um diálogo */
+  function buscaInerte(sim) {
+    try {
+      var lista = ['conteudo', 'painel', 'barra', 'regua'].map(function (id) { return doc.getElementById(id); });
+      lista.push(doc.querySelector('.pula'));
+      var topo = doc.getElementById('topo');
+      if (topo) Array.prototype.forEach.call(topo.querySelectorAll(':scope > .marca, :scope > #destinos, :scope > .topo-acoes > :not(.busca-caixa)'), function (e) { lista.push(e); });
+      lista.forEach(function (e) { if (!e) return; if (sim) e.setAttribute('inert', ''); else e.removeAttribute('inert'); });
+      var c = doc.querySelector('.busca-caixa');
+      if (c) {
+        if (sim) { c.setAttribute('role', 'dialog'); c.setAttribute('aria-modal', 'true'); c.setAttribute('aria-label', 'Buscar no Aprendiz'); }
+        else { c.setAttribute('role', 'search'); c.removeAttribute('aria-modal'); c.removeAttribute('aria-label'); }
+      }
+    } catch (e) { /* nada */ }
+  }
+  /** tira a entrada da busca do histórico (history.back) e roda depois o que vier */
+  function buscaSaiHistoria(depois) {
+    if (!BUSCA.hist) { if (depois) try { depois(); } catch (e) { /* nada */ } return; }
+    BUSCA.hist = false; BUSCA.ignora = true; BUSCA.depois = depois || null;
+    clearTimeout(BUSCA.t);
+    BUSCA.t = setTimeout(buscaVoltou, 700);
+    try { g.history.back(); } catch (e) { buscaVoltou(); }
+  }
+  function buscaVoltou() {
+    if (!BUSCA.ignora) return;
+    BUSCA.ignora = false; clearTimeout(BUSCA.t);
+    var d = BUSCA.depois; BUSCA.depois = null;
+    if (d) try { d(); } catch (e) { /* nada */ }
+  }
+  /** fechar pela própria busca (Fechar, Esc, a lupa de novo): também sai do histórico */
+  function fechaBuscaVolta() { fechaBusca(); buscaSaiHistoria(); }
   function focaBusca(i) { try { i.focus({ preventScroll: true }); } catch (e) { try { i.focus(); } catch (e2) { /* nada */ } } }
   function fechaBusca() {
     var c = caixaBusca(), i = doc.getElementById('busca');
     if (c) { c.hidden = true; U.limpa(c); }
     if (i) { i.setAttribute('aria-expanded', 'false'); i.removeAttribute('aria-activedescendant'); }
     html.classList.remove('busca-aberta');
+    buscaInerte(false);
     var b = doc.getElementById('bt-busca'); if (b) b.setAttribute('aria-expanded', 'false');
     vvDesliga();
   }
@@ -850,6 +896,11 @@
     var i = doc.getElementById('busca');
     if (i) { i.value = ''; i.blur(); }
     fechaBusca();
+    // a busca do celular entrou no histórico: sai dela antes de trocar de tela (senão sobra um passo morto no Voltar)
+    if (BUSCA.hist) { buscaSaiHistoria(function () { escolheVai(it); }); return; }
+    escolheVai(it);
+  }
+  function escolheVai(it) {
     try {
       if (it.k === 'sug') {
         if (it.id === 'estante') { A.ir({ modo: 'atlas', q: { v: 'estante' } }); return; }
@@ -915,7 +966,7 @@
         var it = BUSCA.res[BUSCA.sel >= 0 ? BUSCA.sel : 0];
         if (it) escolhe(it);
       }
-      else if (ev.key === 'Escape') { ev.preventDefault(); i.value = ''; fechaBusca(); i.blur(); }
+      else if (ev.key === 'Escape') { ev.preventDefault(); i.value = ''; fechaBuscaVolta(); i.blur(); }
     });
     i.addEventListener('blur', function () {
       setTimeout(function () {
@@ -928,13 +979,13 @@
     });
     if (bt) bt.addEventListener('click', function () {
       try {
-        if (html.classList.contains('busca-aberta')) { fechaBusca(); return; }
+        if (html.classList.contains('busca-aberta')) { fechaBuscaVolta(); return; }
         abreTelaBusca(); carregaBusca(); focaBusca(i); desenhaBusca();
       } catch (e) { /* nada */ }
     });
     var fecha = doc.getElementById('busca-fecha');
     if (fecha) fecha.addEventListener('click', function () {
-      try { i.value = ''; fechaBusca(); i.blur(); if (bt && !ehComputador()) bt.focus({ preventScroll: true }); } catch (e) { /* nada */ }
+      try { i.value = ''; fechaBuscaVolta(); i.blur(); if (bt && !ehComputador()) bt.focus({ preventScroll: true }); } catch (e) { /* nada */ }
     });
   }
 
@@ -1118,7 +1169,7 @@
       if (ev.defaultPrevented || ev.ctrlKey || ev.metaKey || ev.altKey) return;
       if (ev.key === 'Escape') {
         if (SOB) { fechaSobretela(); return; }
-        if (html.classList.contains('busca-aberta')) { fechaBusca(); return; }
+        if (html.classList.contains('busca-aberta')) { fechaBuscaVolta(); return; }
         if (!noCampo() && noPainel(est.rota)) { fechaUnidade(); }
         return;
       }

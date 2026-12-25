@@ -339,6 +339,10 @@
       if (!S.tecla) {
         S.tecla = function (ev) {
           if (!S.el || S.el.hidden || ev.ctrlKey || ev.metaKey || ev.altKey || ev.defaultPrevented) return;
+          // com o visor ou uma sobretela (o Mais) por cima, as teclas são deles, não do cartão de trás
+          if (A.visor && A.visor.aberto && A.visor.aberto()) return;
+          var t = ev.target;
+          if (t && t.closest && t.closest('dialog, .sobretela')) return;
           var a = document.activeElement;
           if (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) return;
           if (!S.fila[S.i]) return;
@@ -347,8 +351,24 @@
         };
         document.addEventListener('keydown', S.tecla);
       }
+      // os primeiros cartões entraram com o Revisar à vista (no computador, de base, com um ponto aberto ao lado):
+      // a tela vazia, com o exemplo, dá lugar à fila. Só quando a tela vazia está à mostra, para não mexer na revisão.
+      if (!S.guarda) {
+        S.guarda = function (ev) {
+          try {
+            var q = ev && ev.detail && ev.detail.o_que;
+            if (q !== 'cartoes' && q !== 'pontos' && q !== 'importa' && q !== 'apaga') return;
+            if (!S.el || S.el.hidden || !S.el.isConnected || S.fila.length) return;
+            comeca();
+          } catch (e) { /* nada */ }
+        };
+        window.addEventListener('aprendiz:guarda', S.guarda);
+      }
     },
     atualizar: function (el, ctx) { A.modos.revisar.montar(el, ctx); },
-    desmontar: function () { if (S.tecla) { document.removeEventListener('keydown', S.tecla); S.tecla = null; } }
+    desmontar: function () {
+      if (S.tecla) { document.removeEventListener('keydown', S.tecla); S.tecla = null; }
+      if (S.guarda) { window.removeEventListener('aprendiz:guarda', S.guarda); S.guarda = null; }
+    }
   });
 })();

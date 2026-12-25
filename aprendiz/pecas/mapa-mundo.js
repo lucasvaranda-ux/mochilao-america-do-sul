@@ -502,6 +502,8 @@
     palco.addEventListener('pointermove', function (ev) {
       var id = idDe(ev);
       if (!(id in toques)) { passa(ev); return; }
+      // o botão do mouse foi solto fora do palco antes de o arrasto começar (o pointerup não chegou): solta aqui
+      if (ev.pointerType === 'mouse' && !(ev.buttons & 1)) { delete toques[id]; if (arr && !arr.pinca && arr.id === id) arr = null; passa(ev); return; }
       toques[id] = [ev.clientX, ev.clientY, ev.pointerType];
       if (!arr || !vista) return;
       try {

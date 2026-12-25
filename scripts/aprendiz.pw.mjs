@@ -1546,6 +1546,14 @@ if (faz('iphone')) await seguro('iphone', async () => {
     await A.p.waitForTimeout(300);
     const m3 = await A.p.evaluate(() => ({ aberta: document.documentElement.classList.contains('busca-aberta'), y: scrollY, vvh: document.documentElement.style.getPropertyValue('--vvh'), barra: getComputedStyle(document.getElementById('barra')).visibility, rota: location.hash }));
     ok(!m3.aberta && Math.abs(m3.y - y0) <= 1 && !m3.vvh && m3.barra === 'visible' && /^#\/p\/hecate/.test(m3.rota), '"Fechar" volta ao verbete no mesmo ponto da rolagem (' + Math.round(m3.y) + ' de ' + Math.round(y0) + ') e a barra de baixo volta');
+    // a busca do celular é uma tela: o Voltar do navegador a fecha sem trocar a tela de baixo, e nada de trás é focável
+    await A.p.tap('#bt-busca');
+    await A.p.waitForTimeout(300);
+    const m4 = await A.p.evaluate(() => ({ inerte: document.getElementById('conteudo').inert && document.getElementById('bt-mais').inert, papel: document.querySelector('.busca-caixa').getAttribute('role') }));
+    await A.p.goBack();
+    await A.p.waitForTimeout(600);
+    const m5 = await A.p.evaluate(() => ({ aberta: document.documentElement.classList.contains('busca-aberta'), rota: location.hash, inerte: document.getElementById('conteudo').inert }));
+    ok(m4.inerte && m4.papel === 'dialog' && !m5.aberta && !m5.inerte && /^#\/p\/hecate/.test(m5.rota), 'com a busca aberta o resto fica inerte, e o Voltar do navegador fecha a busca e fica no verbete (' + m5.rota + ')');
     // a folha do Mais, de borda a borda (antes abria com 300 px)
     await A.p.tap('#bt-mais');
     await A.p.waitForTimeout(300);
@@ -1563,7 +1571,8 @@ if (faz('iphone')) await seguro('iphone', async () => {
     ok(!A.erros.length && !A.fora.length, 'busca, Mais e verbete no celular: sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
     await A.fecha();
   }
-  // a Legenda do Atlas cabe inteira na tela, acima da faixa dos anos e da barra de baixo
+  // a Legenda do Atlas abre na largura da coluna, logo abaixo do botão (não o cobre), rola com a página e fecha ao
+  // tocar fora (presa à tela, ela cobria o próprio botão no celular deitado e ficava por cima ao rolar)
   for (const tema of ['claro', 'escuro']) {
     const A = await abre('#/atlas', { largura: 390, tema, movel: true });
     await pronto(A.p, 'atlas');
@@ -1571,11 +1580,15 @@ if (faz('iphone')) await seguro('iphone', async () => {
     await A.p.waitForTimeout(300);
     const lg = await A.p.evaluate(() => {
       const c = document.querySelector('.at-leg-c'); if (!c) return null;
-      const r = c.getBoundingClientRect(), rg = document.getElementById('regua').getBoundingClientRect(), tp = document.getElementById('topo').getBoundingClientRect();
-      return { l: Math.round(r.left), r: Math.round(r.right), t: Math.round(r.top), b: Math.round(r.bottom), regua: Math.round(rg.top), topo: Math.round(tp.bottom) };
+      const r = c.getBoundingClientRect(), s = document.querySelector('.at-leg > summary').getBoundingClientRect();
+      return { l: Math.round(r.left), r: Math.round(r.right), t: Math.round(r.top), b: Math.round(r.bottom), sb: Math.round(s.bottom), pos: getComputedStyle(c).position };
     });
-    ok(lg && lg.l >= 0 && lg.r <= 390 && lg.t >= lg.topo && lg.b <= lg.regua, '390 px, ' + tema + ': a Legenda do Atlas cabe inteira na tela, acima da faixa dos anos (' + (lg ? lg.l + '..' + lg.r + ' × ' + lg.t + '..' + lg.b + ', régua em ' + lg.regua : 'sem legenda') + ')');
+    ok(lg && lg.l >= 0 && lg.r <= 390 && lg.t >= lg.sb && lg.pos === 'absolute', '390 px, ' + tema + ': a Legenda do Atlas abre na largura da tela, abaixo do botão, e rola com a página (' + (lg ? lg.l + '..' + lg.r + ' × ' + lg.t + '..' + lg.b + ', botão até ' + lg.sb + ', ' + lg.pos : 'sem legenda') + ')');
     if (tema === 'escuro') await captura(A.p, 'iphone-atlas-legenda-390-escuro');
+    const fora = await A.p.evaluate(() => { const c = document.querySelector('.at-leg-c').getBoundingClientRect(); return [6, Math.round(c.top + 20)]; });
+    await A.p.touchscreen.tap(fora[0], fora[1]);
+    await A.p.waitForTimeout(300);
+    ok(await A.p.evaluate(() => !document.querySelector('.at-leg').open), '390 px, ' + tema + ': tocar fora da Legenda a fecha');
     await A.fecha();
   }
   // no computador, a faixa dos anos aparece na Trilha e no Atlas e some no resto

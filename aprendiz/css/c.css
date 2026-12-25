@@ -573,14 +573,13 @@ html.com-painel .at[data-lay="um"] .at-seg { top: 6px; }
 html.com-painel .at-tl-corte { top: 58px; }
 html.com-painel .at-tl-h { top: 150px; }
 
-/* celular: a Legenda abre por cima da página, presa às bordas e acima da régua e da barra de baixo (antes ela abria
-   presa ao botão e saía pela esquerda da tela) */
-@media (max-width: 899px) {
-  .at-leg-c {
-    position: fixed; left: var(--gut); right: var(--gut); width: auto; top: auto; z-index: 46;
-    bottom: calc(var(--barra) + var(--regua-h, 0px) + env(safe-area-inset-bottom) + 8px); max-height: 60dvh; overflow: auto; overscroll-behavior: contain;
-  }
-}
+/* atlas estreito (celular, ou o computador com um ponto aberto ao lado): a Legenda abre logo abaixo da barra, na
+   largura da coluna, e rola com a página (antes abria presa ao botão e saía pela esquerda da tela; presa à tela, ela
+   cobria o próprio botão no celular deitado e ficava por cima ao rolar). Fecha também tocando fora, com Esc e ao
+   trocar de vista (atlas.js, legendaEl). */
+.at[data-lay="um"] .at-barra { position: relative; }
+.at[data-lay="um"] .at-barra-r, .at[data-lay="um"] .at-leg { position: static; }
+.at[data-lay="um"] .at-leg-c { left: 0; right: 0; width: auto; top: calc(100% + 8px); bottom: auto; z-index: 30; }
 /* as fileiras de chips que correm de lado (domínios, tipos, recortes): a borda direita esmaece, para dizer que
    há mais para o lado, e o arrasto não puxa a página junto. A máscara só mexe na transparência: nenhuma cor nova. */
 .at[data-lay="um"] .at-doms, .at[data-lay="um"] .at-tps, .at[data-lay="um"] .at-rec {
