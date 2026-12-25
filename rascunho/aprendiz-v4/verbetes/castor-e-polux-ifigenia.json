@@ -24,8 +24,8 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "Duas histórias gregas da mesma família. Castor e Pólux são os gêmeos de Leda: quando Castor morre, Pólux não aceita viver para sempre sem ele, e os dois passam a viver um dia entre os deuses e outro entre os mortos.",
-      "Ifigênia, filha de Agamêmnon, é levada ao altar em Áulis para que a frota grega possa partir. No último instante, Ártemis põe uma corça no lugar dela."
+      "Duas histórias gregas da mesma família. Castor e Pólux são os gêmeos de Leda: quando Castor morre, Pólux não aceita viver para sempre sem ele, e os dois passam a viver um dia entre os deuses e outro entre os mortais.",
+      "Ifigênia, filha de Agamêmnon, é levada ao altar em Áulis para que a frota grega possa partir. Numa das versões, no último instante, Ártemis põe uma corça no lugar dela."
      ],
      "afirma": [
       "f1",
@@ -70,10 +70,10 @@
     {
      "t": "texto",
      "id": "b4",
-     "titulo": "Sem vento em Áulis",
+     "titulo": "Presos em Áulis",
      "texto": [
-      "A frota grega está parada em Áulis: não há vento. O adivinho Calcas diz que ela só parte se a mais bela das filhas de Agamêmnon for sacrificada a Ártemis.",
-      "A deusa está irada. Agamêmnon acertou um cervo e disse que nem Ártemis faria melhor, e Atreu não lhe deu o cordeiro de ouro que devia. Agamêmnon manda Ulisses e Taltíbio pedir Ifigênia a Clitemnestra. A desculpa é um casamento: ele diz que prometeu a filha a Aquiles."
+      "A frota grega está presa em Áulis e não consegue partir. O adivinho Calcas diz que ela só parte se a mais bela das filhas de Agamêmnon for sacrificada a Ártemis.",
+      "A deusa está irada. Agamêmnon acertou um cervo e disse que nem Ártemis faria melhor, e Atreu não sacrificou a ela o cordeiro de ouro. Agamêmnon manda Ulisses e Taltíbio pedir Ifigênia a Clitemnestra. A desculpa é um casamento: ele diz que prometeu a filha a Aquiles."
      ],
      "afirma": [
       "f3"
@@ -96,8 +96,8 @@
      "id": "b6",
      "titulo": "A sacerdotisa e o irmão",
      "texto": [
-      "Orestes, irmão de Ifigênia, ouve do deus que se livrará do seu mal se levar a imagem de madeira que fica na terra dos tauros. Ali, os estrangeiros são mortos e jogados no fogo sagrado.",
-      "Orestes chega com o amigo Pílades. Os dois são presos e levados ao rei Toas, que os manda à sacerdotisa. A irmã reconhece o irmão. Eles fogem juntos com a imagem, que vai para Atenas e passa a se chamar imagem de Tauropolos."
+      "Quando cresce, Orestes, irmão de Ifigênia, vinga o pai: mata a mãe, Clitemnestra, e Egisto. Depois enlouquece, perseguido pelas Fúrias. O deus lhe diz que se livrará do seu mal se levar a imagem de madeira que fica na terra dos tauros. Ali, os estrangeiros são mortos e jogados no fogo sagrado.",
+      "Orestes chega com Pílades, criado junto com ele. Os dois são presos e levados ao rei Toas, que os manda à sacerdotisa. A irmã reconhece o irmão. Eles fogem juntos com a imagem, que vai para Atenas e passa a se chamar imagem de Tauropolos."
      ],
      "afirma": [
       "f4"
@@ -163,7 +163,7 @@
        },
        {
         "nome": "Agamêmnon",
-        "linha": "Chefe da frota parada em Áulis. Quer vento para partir.",
+        "linha": "Pai de Ifigênia. Ofendeu Ártemis ao se gabar numa caçada.",
         "afirma": "f3"
        },
        {
@@ -186,12 +186,12 @@
        },
        {
         "nome": "Orestes",
-        "linha": "Irmão de Ifigênia. Vai à terra dos tauros buscar a imagem da deusa.",
+        "linha": "Irmão de Ifigênia. Quer se livrar da loucura e vai à terra dos tauros buscar a imagem da deusa.",
         "afirma": "f4"
        },
        {
         "nome": "Pílades",
-        "linha": "O amigo que vai com Orestes.",
+        "linha": "Criado junto com Orestes, vai com ele à terra dos tauros.",
         "afirma": "f4"
        },
        {
@@ -204,7 +204,7 @@
        }
       ]
      },
-     "descricao": "Quem é quem nas duas histórias: Leda, mãe dos gêmeos, de Helena e de Clitemnestra; Zeus, que vira cisne, pai de Pólux e de Helena; Tíndaro, marido de Leda, pai de Castor e de Clitemnestra; Castor, o gêmeo da guerra; Pólux, o gêmeo do boxe; Helena; Clitemnestra, a quem Agamêmnon pede Ifigênia; Idas e Linceu, filhos de Afareu; Agamêmnon, chefe da frota; Calcas, o adivinho; Ártemis, a deusa irada; Ifigênia; Orestes, o irmão dela; Pílades, o amigo; e Toas, rei dos tauros."
+     "descricao": "Quem é quem nas duas histórias: Leda, mãe dos gêmeos, de Helena e de Clitemnestra; Zeus, que vira cisne, pai de Pólux e de Helena; Tíndaro, marido de Leda, pai de Castor e de Clitemnestra; Castor, o gêmeo da guerra; Pólux, o gêmeo do boxe; Helena; Clitemnestra, a quem Agamêmnon pede Ifigênia; Idas e Linceu, filhos de Afareu; Agamêmnon, pai de Ifigênia, que ofendeu Ártemis; Calcas, o adivinho; Ártemis, a deusa irada; Ifigênia; Orestes, o irmão dela; Pílades, criado com ele; e Toas, rei dos tauros."
     }
    ]
   },
@@ -270,7 +270,7 @@
   {
    "id": "f3",
    "tipo": "tradicao",
-   "texto": "Em Áulis, a frota grega fica presa sem vento. Calcas diz que ela não parte se a mais bela das filhas de Agamêmnon não for sacrificada a Ártemis, irada porque Agamêmnon, ao acertar um cervo, disse que nem Ártemis faria melhor, e porque Atreu não lhe sacrificou o cordeiro de ouro. Agamêmnon manda Ulisses e Taltíbio pedir Ifigênia a Clitemnestra, com a desculpa de que prometeu dá-la como mulher a Aquiles. Clitemnestra a manda, e Agamêmnon a põe junto do altar. Quando ele vai matá-la, Ártemis a leva para a terra dos tauros, faz dela a sua sacerdotisa e deixa uma corça no altar, no lugar dela. Alguns dizem que Ártemis a fez imortal.",
+   "texto": "Em Áulis, a frota grega fica presa, sem poder navegar. Calcas diz que ela não parte se a mais bela das filhas de Agamêmnon não for sacrificada a Ártemis, irada porque Agamêmnon, ao acertar um cervo, disse que nem Ártemis faria melhor, e porque Atreu não lhe sacrificou o cordeiro de ouro. Agamêmnon manda Ulisses e Taltíbio pedir Ifigênia a Clitemnestra, com a desculpa de que prometeu dá-la como mulher a Aquiles. Clitemnestra a manda, e Agamêmnon a põe junto do altar. Quando ele vai matá-la, Ártemis a leva para a terra dos tauros, faz dela a sua sacerdotisa e deixa uma corça no altar, no lugar dela. Alguns dizem que Ártemis a fez imortal.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
@@ -280,11 +280,11 @@
   {
    "id": "f4",
    "tipo": "tradicao",
-   "texto": "O deus diz a Orestes que ele se livra do seu mal se buscar a imagem de madeira que está na terra dos tauros, que matam os estrangeiros e os jogam no fogo sagrado do santuário. Orestes chega com Pílades, é descoberto, preso e levado ao rei Toas, que manda os dois à sacerdotisa. A irmã, que é a sacerdotisa, o reconhece, e ele foge com ela levando a imagem. A imagem vai para Atenas e passa a se chamar imagem de Tauropolos.",
+   "texto": "Electra esconde o irmão Orestes e o entrega a Estrófio, que o cria junto com o próprio filho, Pílades. Quando cresce, Orestes pergunta ao deus, em Delfos, se deve vingar os assassinos do pai; com a permissão, vai em segredo a Micenas com Pílades e mata a mãe e Egisto. Pouco depois, tomado pela loucura e perseguido pelas Fúrias, é julgado no Areópago, em Atenas, e absolvido. O deus diz a Orestes que ele se livra do seu mal se buscar a imagem de madeira que está na terra dos tauros, que matam os estrangeiros e os jogam no fogo sagrado do santuário. Orestes chega com Pílades, é descoberto, preso e levado ao rei Toas, que manda os dois à sacerdotisa. A irmã, que é a sacerdotisa, o reconhece, e ele foge com ela levando a imagem. A imagem vai para Atenas e passa a se chamar imagem de Tauropolos.",
    "fonte": "s4",
    "certeza": "alta",
    "ressalva": "",
-   "de_quem": "Apolodoro, Epítome, 6, 26 e 27, na tradução inglesa de J. G. Frazer",
+   "de_quem": "Apolodoro, Epítome, 6, 24 a 27, na tradução inglesa de J. G. Frazer",
    "conferido_em": "2026-12-25"
   },
   {
@@ -377,9 +377,9 @@
   },
   {
    "id": "s4",
-   "titulo": "Apolodoro, Epítome, capítulo 6, seções 26 e 27, tradução de J. G. Frazer (Loeb, 1921), no Perseus",
+   "titulo": "Apolodoro, Epítome, capítulo 6, seções 24 a 27, tradução de J. G. Frazer (Loeb, 1921), no Perseus",
    "tipo": "primaria",
-   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=6:section=26",
+   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0022:text=Epitome:book=E:chapter=6:section=24",
    "autor": "Apolodoro",
    "visto_em": "2026-12-25"
   },
@@ -400,5 +400,5 @@
    "visto_em": "2026-12-25"
   }
  ],
- "sobre": "Verbete curto do G2, lote g02ba (etapa 4). O nó é do tipo historia: as cinco cenas se apoiam em afirmações tradicao, pela Biblioteca e pelo Epítome de Apolodoro na tradução de Frazer, reabertos no Perseus em 25/12/2026, assim como a Odisseia (canto 11) e o Agamêmnon de Ésquilo. As duas histórias se ligam pela família de Leda: Clitemnestra, irmã dos gêmeos, é a quem Agamêmnon pede Ifigênia. A Ifigênia em Áulis e a Ifigênia em Táuris, de Eurípides, ficaram nas conexões (c-v4-g02ba-ifigenia-tragedia) e não no texto. Imagem: didracma da República romana com os Dioscuros, do Art Institute de Chicago (domínio público, CC0), que liga à conexão com Roma (Lívio, 2, 20 e 2, 42)."
+ "sobre": "Verbete curto do G2, lote g02ba (etapa 4). O nó é do tipo historia: as cinco cenas se apoiam em afirmações tradicao, pela Biblioteca e pelo Epítome de Apolodoro na tradução de Frazer, reabertos no Perseus em 25/12/2026, assim como a Odisseia (canto 11) e o Agamêmnon de Ésquilo. As duas histórias se ligam pela família de Leda: Clitemnestra, irmã dos gêmeos, é a quem Agamêmnon pede Ifigênia. A Ifigênia em Áulis e a Ifigênia em Táuris, de Eurípides, ficaram nas conexões (c-v4-g02ba-ifigenia-tragedia) e não no texto. Imagem: didracma da República romana com os Dioscuros, do Art Institute de Chicago (domínio público, CC0), que liga à conexão com Roma (Lívio, 2, 20 e 2, 42). Conferência de 25/12/2026: todas as fontes reabertas no Perseus, palavra por palavra. Corrigido: os gêmeos dividem os dias entre os deuses e os mortais (não os mortos); em Apolodoro a frota fica presa sem poder navegar (Frazer diz windbound, sem dizer se falta vento); Atreu não sacrificou o cordeiro de ouro, sem o 'que devia'; a corça é de uma das versões. A quinta cena ganhou o começo da história de Orestes (Epítome 6, 24 e 25), para que se saiba de que mal ele quer se livrar."
 }

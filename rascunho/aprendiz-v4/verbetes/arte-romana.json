@@ -6,14 +6,7 @@
  "tamanho": "curto",
  "nomes": [
   "Roman art",
-  "Arte da Roma antiga",
-  "Retrato romano",
-  "Imagines",
-  "Retratos do Faium",
-  "Fayum portraits",
-  "Concreto romano",
-  "Pozolana",
-  "Opus caementicium"
+  "Arte da Roma antiga"
  ],
  "secoes": [
   {
@@ -24,12 +17,13 @@
      "t": "texto",
      "id": "b1",
      "texto": [
-      "A arte romana começa num rosto: a máscara do antepassado, fiel na forma e na cor, guardada em casa e levada nos funerais. Depois vieram as estátuas gregas tomadas na guerra, e uma cidade de tijolo que Augusto se gabou de deixar de mármore."
+      "A arte romana pode ser contada por rostos. Primeiro, a máscara fiel do antepassado, guardada em casa e levada nos funerais. Depois, as estátuas gregas tomadas na guerra e a Roma de tijolo que Augusto se gabou de deixar de mármore. No fim, o rosto do imperador numa moeda, que já mostra mais o cargo do que a pessoa."
      ],
      "afirma": [
       "f1",
       "f2",
-      "f5"
+      "f5",
+      "f7"
      ]
     }
    ]
@@ -71,14 +65,24 @@
     {
      "t": "texto",
      "id": "b4",
-     "titulo": "Fim: uma cidade de mármore",
+     "titulo": "Depois: uma cidade de mármore",
      "texto": [
-      "Mais tarde, Augusto embelezou tanto a cidade, que antes sofria com enchentes e incêndios e não tinha a beleza devida a um império, que pôde se gabar, conta Suetônio, de deixar de mármore a Roma que tinha recebido de tijolo.",
-      "A força não estava só no mármore. Vitrúvio, num tratado de arquitetura, fala de um pó que se acha perto de Baias e das cidades em volta do Vesúvio. Misturado com cal e pedra miúda, ele dá força às construções, e até os pilares erguidos dentro do mar endurecem debaixo da água."
+      "Mais tarde, Augusto embelezou tanto a cidade, que antes sofria com enchentes e incêndios e não tinha a beleza devida a um império, que pôde se gabar, conta Suetônio, de deixar de mármore a Roma que tinha recebido de tijolo."
      ],
      "afirma": [
-      "f5",
-      "f4"
+      "f5"
+     ]
+    },
+    {
+     "t": "texto",
+     "id": "b7",
+     "titulo": "Fim: o rosto vira cargo",
+     "texto": [
+      "Muito depois de Augusto, uma moeda de ouro cunhada em Antioquia, no fim de 324 ou no começo de 325, mostra Constantino logo depois de ele ficar sozinho no poder. O rosto é jovem e sem barba, com mechas grossas na testa. Lembra de propósito Augusto e Trajano, imperadores admirados antes dele.",
+      "Para o Art Institute de Chicago, que guarda a moeda, esse é um dos últimos retratos da história da moeda romana. Cada vez mais, o que se mostrava não era a pessoa do imperador, mas o cargo. A história que começou na máscara fiel de um antepassado termina num rosto que vale pelo posto."
+     ],
+     "afirma": [
+      "f7"
      ]
     }
    ]
@@ -173,15 +177,6 @@
    "conferido_em": "2026-12-25"
   },
   {
-   "id": "f4",
-   "tipo": "fato",
-   "texto": "Vitrúvio descreve um pó que se acha perto de Baias e das cidades em volta do monte Vesúvio. Misturado com cal e pedra miúda, ele dá força às construções, e até os pilares feitos com ele dentro do mar endurecem debaixo da água. Para Vitrúvio, a razão é o fogo debaixo daquelas montanhas, que deixa a terra leve e seca.",
-   "fonte": "s4",
-   "certeza": "alta",
-   "ressalva": "",
-   "conferido_em": "2026-12-25"
-  },
-  {
    "id": "f5",
    "tipo": "fato",
    "texto": "Suetônio escreve que Augusto embelezou tanto a cidade, que não tinha a beleza devida à grandeza do império e sofria com enchentes e incêndios, que pôde se gabar com razão de deixar de mármore a cidade que tinha recebido de tijolo.",
@@ -195,6 +190,15 @@
    "tipo": "fato",
    "texto": "O Art Institute de Chicago guarda o retrato de um homem com uma coroa de hera, pintado no Egito no período romano, no começo ou em meados do século 2, em cera, pigmentos e ouro sobre madeira de tília. Ele pertence ao grupo dos retratos do Faium, nome da região do norte do Egito onde muitos foram achados. O pintor usou encáustica, pigmento misturado com cera, que dá a impressão de relevo e resiste ao desbotamento no clima seco do Egito. São retratos muito individuais e vivos, que mostram a riqueza e a posição de quem foi pintado pela roupa, pelas joias e por enfeites como a coroa de ouro.",
    "fonte": "s6",
+   "certeza": "alta",
+   "ressalva": "",
+   "conferido_em": "2026-12-25"
+  },
+  {
+   "id": "f7",
+   "tipo": "fato",
+   "texto": "O Art Institute de Chicago guarda um sólido, moeda de ouro cunhada em Antioquia, na Turquia de hoje, no fim de 324 ou no começo de 325, logo depois de Constantino I ficar sozinho no poder. O retrato o mostra jovem, sem barba e com mechas grossas sobre a testa, traços que lembravam de propósito imperadores admirados antes dele, como Augusto e Trajano. Para o museu, esse retrato está entre os últimos da história da moeda romana, porque cada vez mais o que se mostrava não era a pessoa do imperador, mas o cargo. Os contemporâneos diziam que os olhos brilhantes de Constantino, nesse retrato, mostravam a sua inspiração divina.",
+   "fonte": "s7",
    "certeza": "alta",
    "ressalva": "",
    "conferido_em": "2026-12-25"
@@ -269,7 +273,7 @@
   },
   {
    "id": "s2",
-   "titulo": "Tito Lívio, História de Roma 25.40, tradução inglesa da coleção Loeb (1940), no Perseus",
+   "titulo": "Tito Lívio, História de Roma 25.40, tradução de Frank Gardner Moore (coleção Loeb, 1940), no Perseus",
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Liv.+25.40",
    "autor": "Tito Lívio",
@@ -281,14 +285,6 @@
    "tipo": "primaria",
    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Plut.+Marc.+21.1",
    "autor": "Plutarco",
-   "visto_em": "2026-12-25"
-  },
-  {
-   "id": "s4",
-   "titulo": "Vitrúvio, Dez livros de arquitetura 2.6.1, tradução de Morris Hicky Morgan (1914), no Perseus",
-   "tipo": "primaria",
-   "url": "https://www.perseus.tufts.edu/hopper/text?doc=Vitr.+2.6.1",
-   "autor": "Vitrúvio",
    "visto_em": "2026-12-25"
   },
   {
@@ -305,7 +301,14 @@
    "tipo": "museu",
    "url": "https://api.artic.edu/api/v1/artworks/5519",
    "visto_em": "2026-12-25"
+  },
+  {
+   "id": "s7",
+   "titulo": "Art Institute of Chicago, ficha do Sólido (moeda) com o retrato do imperador Constantino I (1922.4903), pela API aberta do museu",
+   "tipo": "museu",
+   "url": "https://api.artic.edu/api/v1/artworks/96052",
+   "visto_em": "2026-12-25"
   }
  ],
- "sobre": "Lote g01ca, pesquisa de 25/12/2026. O ponto já existia como esqueleto. A ligação com a arte grega (as cópias romanas da Afrodite de Cnido) já tem a conexão c-v4-g01ib-arte-grega-roma, citada e não repetida. O site do Met e o servidor de imagens dele estão fora da rede da sessão; a imagem é do Art Institute. A data da tomada de Siracusa e as de Augusto e Vitrúvio não estão nas páginas abertas, por isso o texto não dá anos."
+ "sobre": "Lote g01ca, pesquisa de 25/12/2026. O ponto já existia como esqueleto. A ligação com a arte grega (as cópias romanas da Afrodite de Cnido) já tem a conexão c-v4-g01ib-arte-grega-roma, citada e não repetida. O site do Met e o servidor de imagens dele estão fora da rede da sessão; a imagem é do Art Institute. A data da tomada de Siracusa não está no texto aberto de Lívio (só numa nota da edição), por isso o texto não dá o ano. Conferência de 25/12/2026: as fontes foram reabertas. O fim da história parava em Augusto, num período que vai até 400 d.C.; entrou o retrato de Constantino numa moeda de 324 e 325 (ficha do Art Institute) como fim, e saiu, pelo limite de seis afirmações do curto, o pó de Vitrúvio (Dez livros de arquitetura 2.6.1, conferido no Perseus), que fica em Ver e ler. Os outros nomes ficaram só com os da própria arte romana (retratos do Faium, pozolana e concreto são partes, não nomes)."
 }
