@@ -103,15 +103,21 @@
     return h('span', { class: 'credito' }, txt(im.autor) || 'Autor desconhecido', im.licenca ? ' · ' : '', U.link(txt(im.licenca), im.licenca_url));
   }
   function imagem(id) { return por(P.v && P.v.midias && P.v.midias.imagens, id); }
+  // a coluna larga do computador pede a de 1280 (antes, 720px fazia a página ficar com a de 640 esticada)
+  var SIZES = '(min-width: 1100px) min(1100px, 60vw), 100vw';
   function foto(im, dentro) {
     if (!im || !U.idOk(im.arquivo)) return null;
     var w = +im.largura || 1280, hh = +im.altura || Math.round(w * 0.66);
     var img = h('img', {
       src: srcImg(im.arquivo, 640), srcset: srcImg(im.arquivo, 640) + ' 640w, ' + srcImg(im.arquivo, 1280) + ' 1280w',
-      sizes: '(min-width: 1100px) 720px, 100vw', width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async'
+      sizes: SIZES, width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async'
     });
     if (hh > w * 1.05) img.classList.add('pt-alta');
-    return h('figure', { class: 'bl-foto' }, dentro || img, h('figcaption', null, im.legenda ? h('span', { class: 'legenda' }, txt(im.legenda)) : null, ' ', credito(im)));
+    var fig = h('figure', { class: 'bl-foto' });
+    // a imagem vira o botão de ver maior (o visor, pelo leitor das unidades); legenda e crédito ficam fora dele
+    fig.appendChild(dentro || (UI() && UI().fotoAbre ? UI().fotoAbre(im, img, fig) : img));
+    fig.appendChild(h('figcaption', null, im.legenda ? h('span', { class: 'legenda' }, txt(im.legenda)) : null, ' ', credito(im)));
+    return fig;
   }
   function C() { return { u: P.pseudo, atlas: P.atlas }; }
   function midia(tipo, id) { var m = P.v && P.v.midias; return por(m && m[tipo], id); }
@@ -132,7 +138,7 @@
       if (!im || !U.idOk(im.arquivo) || !Array.isArray(b.pontos) || !b.pontos.length) return foto(im);
       var w = +im.largura || 1280, hh = +im.altura || 860;
       var quadro = h('div', { class: 'olhe-quadro' },
-        h('img', { src: srcImg(im.arquivo, 1280), srcset: srcImg(im.arquivo, 640) + ' 640w, ' + srcImg(im.arquivo, 1280) + ' 1280w', sizes: '(min-width: 1100px) 720px, 100vw', width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async' }));
+        h('img', { src: srcImg(im.arquivo, 1280), srcset: srcImg(im.arquivo, 640) + ' 640w, ' + srcImg(im.arquivo, 1280) + ' 1280w', sizes: SIZES, width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async' }));
       var fala = h('div', { class: 'olhe-fala', 'aria-live': 'polite' }, h('p', { class: 'pequeno fraco' }, 'Toque nos pontos numerados para olhar de perto.'));
       var lista = h('ol', { class: 'olhe-lista' }), bts = [];
       function mostra(i) {
@@ -151,7 +157,9 @@
         lista.appendChild(h('li', null, li));
         bts.push([pt, li]);
       });
-      return h('div', { class: 'bl-olhe' }, h('p', { class: 'k' }, 'Olhe de perto'), foto(im, quadro), fala, lista);
+      var caixaO = h('div', { class: 'bl-olhe' }, h('p', { class: 'k' }, 'Olhe de perto'), foto(im, quadro), fala, lista);
+      if (UI() && UI().olheMaior) UI().olheMaior(quadro, fala, caixaO);
+      return caixaO;
     },
     peca: function (b) {
       if (!U.idOk(b.peca)) return null;
@@ -159,9 +167,12 @@
       var caixa = h('div', { class: 'bl-peca' }, alvo,
         b.descricao ? h('details', { class: 'pc-texto' }, h('summary', null, 'Em texto'), h('p', null, txt(b.descricao))) : null);
       // peça que ainda não existe (ou que falhou): o quadro some e a descrição fica aberta, como texto
-      A.vigiaPeca(alvo, b.peca, b.args || {}, { atlas: P.atlas, verbete: P.v, unidade: P.pseudo }).then(function () {
+      var pr = A.vigiaPeca(alvo, b.peca, b.args || {}, { atlas: P.atlas, verbete: P.v, unidade: P.pseudo }).then(function () {
         if (alvo.classList.contains('vazia')) { caixa.classList.add('pt-peca-texto'); var d = caixa.querySelector('details'); if (d) d.open = true; }
       });
+      // "Ver maior": a peça já montada vai para o visor e volta ao fechar
+      var topo = UI() && UI().pecaTopo ? UI().pecaTopo(b.peca, alvo, caixa, b.titulo || (b.args && b.args.titulo), pr) : null;
+      if (topo) caixa.insertBefore(topo, alvo);
       return caixa;
     },
     citacao: function (b) {
@@ -691,18 +702,28 @@
     svg.appendChild(U.s('text', { class: 'pt-rg-l', x: 300, y: 44, 'text-anchor': 'end' }, 'hoje'));
     return h('div', { class: 'pt-regua-c' }, svg,
       h('p', { class: 'pequeno' }, h('strong', { class: 'num' }, n.quando_txt || U.ano(n.inicio)), h('span', { class: 'fraco' }, ' · ' + U.atras(n.inicio))),
-      h('button', { type: 'button', class: 'link-bt pequeno', onclick: function () {
-        var a = n.inicio, b = n.fim == null ? U.HOJE : n.fim, folga = Math.max(50, Math.round((b - a) * 0.5));
-        A.focar({ no: n.id, anos: [a - folga, Math.min(U.HOJE, b + folga)] }, 'ponto'); A.ir(A.montaRota({ modo: 'atlas', partes: [], q: { v: 'tempo' } }, A.foco));
-      } }, 'O que havia ao mesmo tempo ›'));
+      h('button', { type: 'button', class: 'link-bt pequeno', onclick: function () { mesmoTempo(n); } }, 'O que havia ao mesmo tempo ›'));
+  }
+  /** o Atlas no tempo, na janela de anos em volta do ponto */
+  function mesmoTempo(n) {
+    var a = n.inicio, b = n.fim == null ? U.HOJE : n.fim, folga = Math.max(50, Math.round((b - a) * 0.5));
+    A.focar({ no: n.id, anos: [a - folga, Math.min(U.HOJE, b + folga)] }, 'ponto'); A.ir(A.montaRota({ modo: 'atlas', partes: [], q: { v: 'tempo' } }, A.foco));
   }
   function margem(n, v, d) {
     var el = h('aside', { class: 'pt-margem', 'aria-label': 'Margem: onde, quando, ouvir, ligações e notas' });
     var onde = h('div', { class: 'mg-sec pt-mg-onde' }, h('p', { class: 'k' }, 'Onde e quando'), h('p', null, h('strong', null, txt(n.lugar))));
     if (isFinite(n.lat) && isFinite(n.lon)) {
       var mapa = h('div', { class: 'mg-mapa pt-mg-mapa' });
-      A.vigiaPeca(mapa, 'mapa-mundo', { nos: [n.id], recorte: 'auto', gemeo: false, rotulos: 'nenhum' }, { atlas: P.atlas });
-      onde.appendChild(mapa);
+      // tocar no mapa pequeno abre o grande, com + e −, no visor (antes levava ao Atlas e tirava a pessoa do verbete)
+      var abreM = function (bt) { mapaMaior(n, bt || sinalM, mapa); };
+      A.vigiaPeca(mapa, 'mapa-mundo', { nos: [n.id], recorte: 'auto', gemeo: false, rotulos: 'nenhum' }, { atlas: P.atlas, aoEscolher: function (id) { if (id) abreM(); } });
+      var sinalM = null;
+      if (typeof A.visor === 'function' && A.visor.botao) {
+        sinalM = A.visor.botao('Ver o mapa maior: ' + txt(n.lugar || n.titulo), function (bt) { abreM(bt); });
+        var caixaM = h('div', { class: 'pt-mg-mapa-c' }, mapa, sinalM);
+        caixaM.addEventListener('click', function (ev) { if (ev.target && ev.target.closest && ev.target.closest('.vm-bt')) return; abreM(); });
+        onde.appendChild(caixaM);
+      } else onde.appendChild(mapa);
     }
     var rg = regua(n);
     if (rg) onde.appendChild(rg);
@@ -714,6 +735,28 @@
     P.mgNotas = h('div', { class: 'mg-sec pt-mg-notas' });
     el.appendChild(P.mgNotas);
     return el;
+  }
+  /** o mapa grande do ponto, no visor: montado de novo, com + e − (o pequeno fica como estava) */
+  function mapaMaior(n, origem, de) {
+    var V = A.visor;
+    if (typeof V !== 'function' || (V.aberto && V.aberto())) return;
+    V({
+      titulo: 'Onde: ' + txt(n.lugar || n.titulo), origem: origem, de: de, classe: 'visor-de-mapa',
+      montar: function (palco) {
+        var alvo = h('div', { class: 'visor-mapa' });
+        palco.appendChild(h('p', { class: 'pequeno fraco visor-mapa-q' }, U.glifo(n.dominio), ' ', txt(n.titulo) + ((n.quando_txt || isFinite(n.inicio)) ? ' · ' + (n.quando_txt || U.ano(n.inicio)) : '') + '. Arraste para andar; + e − aproximam.'));
+        palco.appendChild(alvo);
+        A.montaPeca(alvo, 'mapa-mundo', { nos: [n.id], recorte: 'auto', zoom: true, gemeo: false }, {
+          atlas: P.atlas,
+          aoEscolher: function () { /* o ponto já está aceso; o Atlas fica no botão de baixo */ },
+          altura: function () { return Math.max(260, Math.round(palco.clientHeight - 90)); }
+        });
+      },
+      acoes: [
+        { rotulo: 'O que havia ao mesmo tempo', fn: function () { mesmoTempo(n); } },
+        { rotulo: 'Abrir no Atlas', pri: true, fn: function () { irAtlas({ v: 'mapa' }, n.id); } }
+      ]
+    });
   }
   function pintaNotasMargem() {
     var el = P.mgNotas; if (!el) return;

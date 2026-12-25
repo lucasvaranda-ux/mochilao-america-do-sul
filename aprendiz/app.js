@@ -1,6 +1,7 @@
 // Aprendiz: a casca viva. Rotas no # (o # vence o guardado), foco compartilhado, navegação
 // (barra de baixo no celular, destinos no topo no computador), tema Sistema · Claro · Escuro,
-// busca local, sobretelas presas ao botão, cronômetro de 30 minutos (5 / 15 / 10) e o service worker.
+// busca local, sobretelas presas ao botão, o visor (ver maior: foto, peça, mapa, ficha), cronômetro de 30 minutos
+// (5 / 15 / 10) e o service worker.
 // O painel ao lado (no computador) ou por cima (no celular) mostra a unidade (#/u/<id>[/<sessão>], modo "unidade")
 // ou o ponto do atlas com o verbete (#/p/<id>[/<seção>], modo "ponto"); os dois entram no histórico e o Voltar fecha.
 // A busca acha por título, outros nomes (busca.json > o), lugar e ano, sem acento e com uma letra errada; quando
@@ -126,6 +127,239 @@
     return el;
   }
 
+  // ---------- visor: ver maior ----------
+  // Uma janela só (dialog.visor), criada na primeira vez: no celular a tela inteira, no computador uma janela larga no
+  // meio. Abre com showModal (o resto da página fica inerte e o foco preso dentro) e entra no histórico na mesma URL
+  // (pushState): o Voltar do navegador fecha sem trocar de tela, porque o roteador só ouve hashchange. Fechar pelo X, Esc,
+  // véu ou "cancel" faz history.back() e ignora o popstate que vem. A página de trás fica parada e o foco volta à origem.
+  // visor({ titulo, montar(palco, fecha), aoFechar(), origem (o botão que abriu), de (elemento da página de onde vêm a cor
+  //   do domínio e a da era), classe, acoes: [{ rotulo, fn, pri }] (no rodapé; fn roda depois de o visor fechar) })
+  // visor.leva(els, opcoes): leva elementos já montados (a peça, o quadro do "Olhe de perto") para o visor e, ao fechar,
+  //   devolve cada um ao seu lugar (fica um espaço da mesma altura enquanto isso). A peça se redesenha pela largura.
+  // visor.foto({ src, largura, altura, alt, legenda, credito (nó), titulo, origem, de }): a imagem inteira; tocar nela
+  //   alterna entre inteira e o tamanho real (rola dentro do visor).
+  var VIS = { dlg: null, tit: null, palco: null, pe: null, aberto: false, op: null, hist: false, ignora: false, depois: null, t: null, y: 0, py: 0, focoPend: false };
+  function txtV(t) { return t == null ? '' : String(t); }
+  function sinalMaior() {
+    return U.s('svg', { class: 'vm-ic', viewBox: '0 0 24 24', 'aria-hidden': 'true', focusable: 'false' },
+      U.s('path', { d: 'M4 10V4h6M14 4h6v6M20 14v6h-6M10 20H4v-6' }));
+  }
+  function visorCria() {
+    if (VIS.dlg) return VIS.dlg;
+    VIS.tit = h('h2', { id: 'visor-t', class: 'visor-t' });
+    var fecha = h('button', { type: 'button', class: 'bt visor-fecha', onclick: function () { visorFecha(); } },
+      U.s('svg', { viewBox: '0 0 24 24', 'aria-hidden': 'true', focusable: 'false' }, U.s('path', { d: 'M6 6l12 12M18 6L6 18' })),
+      h('span', null, 'Fechar'));
+    VIS.palco = h('div', { class: 'visor-palco' });
+    VIS.pe = h('div', { class: 'visor-pe', hidden: true });
+    var dlg = h('dialog', { class: 'visor', 'aria-labelledby': 'visor-t' },
+      h('div', { class: 'visor-caixa' }, h('div', { class: 'visor-topo' }, VIS.tit, fecha), VIS.palco, VIS.pe));
+    dlg.addEventListener('keydown', function (ev) {
+      try {
+        if (ev.key === 'Escape') {
+          // o Esc é do visor: não chega ao app (que fecharia o painel do ponto). Se a peça usou o Esc, ela fica com ele.
+          ev.stopPropagation();
+          if (ev.defaultPrevented) return;
+          ev.preventDefault(); visorFecha(); return;
+        }
+        if (ev.key === 'Tab' && dlg.classList.contains('visor-sem')) {
+          var l = focaveis(dlg); if (!l.length) return;
+          if (ev.shiftKey && doc.activeElement === l[0]) { ev.preventDefault(); l[l.length - 1].focus(); }
+          else if (!ev.shiftKey && doc.activeElement === l[l.length - 1]) { ev.preventDefault(); l[0].focus(); }
+        }
+      } catch (e) { /* nada */ }
+    });
+    // o "cancel" do navegador (Esc sem foco dentro, o voltar do Android): fecha pelo mesmo caminho
+    dlg.addEventListener('cancel', function (ev) { try { ev.preventDefault(); visorFecha(); } catch (e) { /* nada */ } });
+    dlg.addEventListener('click', function (ev) {
+      try {
+        // o clique no véu cai no próprio dialog (a caixa de dentro ocupa tudo)
+        if (ev.target === dlg) { visorFecha(); return; }
+        // link do app sem data-ir dentro do visor: o visor fecha antes de trocar de tela (data-ir passa por A.ir)
+        var a = ev.target && ev.target.closest ? ev.target.closest('a[href^="#/"]') : null;
+        if (a && !a.hasAttribute('data-ir') && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.button) { ev.preventDefault(); A.ir(a.getAttribute('href')); }
+      } catch (e) { /* nada */ }
+    });
+    doc.body.appendChild(dlg);
+    VIS.dlg = dlg;
+    return dlg;
+  }
+  /** tira o conteúdo do visor (devolve o que foi levado) sem fechar */
+  function visorEsvazia() {
+    var op = VIS.op; VIS.op = null;
+    if (op && op.aoFechar) try { op.aoFechar(); } catch (e) { /* nada */ }
+    if (VIS.palco) U.limpa(VIS.palco);
+    if (VIS.pe) { U.limpa(VIS.pe); VIS.pe.hidden = true; }
+    return op;
+  }
+  function visor(op) {
+    op = op || {};
+    try {
+      var dlg = visorCria();
+      fechaSobretela(true);
+      var jaAberto = VIS.aberto;
+      if (jaAberto) visorEsvazia();
+      VIS.op = op;
+      VIS.tit.textContent = txtV(op.titulo) || 'Ver maior';
+      // a cor do domínio e a da era seguem a página de onde a coisa veio
+      var de = op.de || op.origem;
+      ['data-dominio', 'data-era'].forEach(function (k) {
+        var x = de && de.closest ? de.closest('[' + k + ']') : null;
+        if (x) dlg.setAttribute(k, x.getAttribute(k)); else dlg.removeAttribute(k);
+      });
+      dlg.setAttribute('class', 'visor' + (op.classe ? ' ' + op.classe : '') + (dlg.classList.contains('visor-sem') ? ' visor-sem' : ''));
+      var acoes = Array.isArray(op.acoes) ? op.acoes.filter(function (x) { return x && x.rotulo; }) : [];
+      acoes.forEach(function (x) {
+        VIS.pe.appendChild(h('button', { type: 'button', class: 'bt' + (x.pri ? ' pri' : ''), onclick: function () { visorFecha({ depois: typeof x.fn === 'function' ? x.fn : null, semFoco: true }); } }, txtV(x.rotulo)));
+      });
+      VIS.pe.hidden = !acoes.length;
+      if (!jaAberto) {
+        VIS.y = g.scrollY || 0; VIS.py = painel ? painel.scrollTop : 0;
+        var modal = false;
+        if (typeof dlg.showModal === 'function') { try { dlg.showModal(); modal = true; } catch (e) { modal = false; } }
+        if (!modal) { dlg.setAttribute('open', ''); dlg.classList.add('visor-sem'); }
+        VIS.aberto = true;
+        html.classList.add('visor-aberto');
+        // uma entrada no histórico na mesma URL: o Voltar fecha o visor (com um back pendente, não empilha outra)
+        if (!VIS.ignora) { try { g.history.pushState({ visor: 1 }, '', g.location.href); VIS.hist = true; } catch (e) { VIS.hist = false; } }
+        else VIS.hist = false;
+      }
+      try { if (typeof op.montar === 'function') op.montar(VIS.palco, function () { visorFecha(); }); }
+      catch (e) { if (g.console) console.warn('visor:', e); VIS.palco.appendChild(h('p', { class: 'fraco' }, 'Não deu para mostrar isto maior agora.')); }
+      VIS.palco.scrollTop = 0; VIS.palco.scrollLeft = 0;
+      var f = dlg.querySelector('.visor-fecha');
+      try { if (f) f.focus({ preventScroll: true }); } catch (e) { /* nada */ }
+      U.anuncia('Aberto maior: ' + (txtV(op.titulo) || 'ver maior') + '. Esc fecha.');
+      return { fecha: function () { visorFecha(); }, palco: VIS.palco };
+    } catch (e) {
+      if (g.console) console.warn('visor:', e);
+      return null;
+    }
+  }
+  /** fecha o visor. o = { depois (roda já fechado, com o histórico de volta), semHistoria (o Voltar já tirou a entrada,
+      ou a tela trocou), semFoco } */
+  function visorFecha(o) {
+    o = o || {};
+    if (!VIS.aberto) { if (o.depois) try { o.depois(); } catch (e) { /* nada */ } return; }
+    VIS.aberto = false;
+    var op = null, dlg = VIS.dlg;
+    try { op = visorEsvazia(); } catch (e) { /* nada */ }
+    try { if (!dlg.classList.contains('visor-sem') && typeof dlg.close === 'function') dlg.close(); else dlg.removeAttribute('open'); } catch (e) { dlg.removeAttribute('open'); }
+    dlg.classList.remove('visor-sem');
+    html.classList.remove('visor-aberto');
+    // a página de trás fica onde estava
+    try {
+      if (Math.abs((g.scrollY || 0) - VIS.y) > 1) g.scrollTo(0, VIS.y);
+      if (painel && Math.abs(painel.scrollTop - VIS.py) > 1) painel.scrollTop = VIS.py;
+    } catch (e) { /* nada */ }
+    var org = op && op.origem;
+    if (!o.semFoco && org && org.isConnected) try { org.focus({ preventScroll: true }); } catch (e) { /* nada */ }
+    var depois = typeof o.depois === 'function' ? o.depois : null;
+    if (VIS.hist && !o.semHistoria) {
+      VIS.hist = false; VIS.ignora = true; VIS.depois = depois;
+      clearTimeout(VIS.t);
+      // se o popstate não vier (navegador sem histórico), segue assim mesmo
+      VIS.t = setTimeout(visorVoltou, 700);
+      try { g.history.back(); } catch (e) { visorVoltou(); }
+    } else {
+      VIS.hist = false;
+      visorAcerta();
+      if (depois) try { depois(); } catch (e) { /* nada */ }
+    }
+  }
+  /** o back pedido ao fechar chegou (ou o tempo acabou) */
+  function visorVoltou() {
+    if (!VIS.ignora) return;
+    VIS.ignora = false; clearTimeout(VIS.t);
+    var d = VIS.depois; VIS.depois = null;
+    visorAcerta();
+    if (d) try { d(); } catch (e) { /* nada */ }
+  }
+  /** o foco mudou com o visor aberto: o # da tela é reescrito agora (antes, iria para a entrada do visor) */
+  function visorAcerta() {
+    if (!VIS.focoPend) return;
+    VIS.focoPend = false;
+    try { if (est.rota) { var hash = montaHash(est.rota, A.foco); if (hash !== g.location.hash) g.history.replaceState(g.history.state, '', hash); } } catch (e) { /* nada */ }
+  }
+  g.addEventListener('popstate', function () {
+    try {
+      if (VIS.ignora) { visorVoltou(); return; }
+      if (VIS.aberto) visorFecha({ semHistoria: true });
+    } catch (e) { /* nada */ }
+  });
+  /** leva elementos já montados para o visor e os devolve ao fechar */
+  function visorLeva(els, op) {
+    op = op || {};
+    var lista = (els || []).filter(function (e) { return e && e.parentNode; });
+    if (!lista.length) return null;
+    var lugares = [];
+    return visor({
+      titulo: op.titulo, origem: op.origem, de: op.de || lista[0], classe: op.classe, acoes: op.acoes,
+      montar: function (palco) {
+        lista.forEach(function (e) {
+          try {
+            var alto = Math.round(e.getBoundingClientRect().height);
+            var lugar = h('div', { class: 'visor-lugar', 'aria-hidden': 'true' });
+            lugar.style.setProperty('height', alto + 'px');
+            e.parentNode.insertBefore(lugar, e);
+            lugares.push([e, lugar]);
+            palco.appendChild(e);
+          } catch (x) { /* fica onde está */ }
+        });
+        if (typeof op.aoAbrir === 'function') try { op.aoAbrir(palco); } catch (x) { /* nada */ }
+      },
+      aoFechar: function () {
+        lugares.forEach(function (x) {
+          try { if (x[1].parentNode) x[1].parentNode.replaceChild(x[0], x[1]); else if (x[0].parentNode) x[0].parentNode.removeChild(x[0]); } catch (e) { /* nada */ }
+        });
+        lugares = [];
+        if (typeof op.aoFechar === 'function') try { op.aoFechar(); } catch (e) { /* nada */ }
+      }
+    });
+  }
+  /** a imagem inteira, com legenda e crédito; tocar nela alterna entre inteira e o tamanho real */
+  function visorFoto(o) {
+    o = o || {};
+    if (typeof o.src !== 'string' || !o.src) return null;
+    // o título é a primeira frase da legenda (a legenda inteira fica embaixo da imagem)
+    var tit = String(o.titulo || o.legenda || o.alt || 'Imagem'), ponto = tit.indexOf('. ');
+    if (ponto > 12) tit = tit.slice(0, ponto + 1);
+    if (tit.length > 90) tit = tit.slice(0, 88).replace(/\s+\S*$/, '') + '…';
+    return visor({
+      titulo: tit, origem: o.origem, de: o.de, classe: 'visor-de-foto',
+      montar: function (palco) {
+        var img = h('img', { src: o.src, alt: txtV(o.alt), width: String(+o.largura || 1280), height: String(+o.altura || 860), decoding: 'async' });
+        var q = h('button', { type: 'button', class: 'visor-foto-q', 'aria-pressed': 'false', 'aria-label': 'Ver no tamanho real' }, img);
+        var fig = h('figure', { class: 'visor-foto' }, q,
+          h('figcaption', null, o.legenda ? h('span', { class: 'legenda' }, txtV(o.legenda)) : null, o.credito || null));
+        q.addEventListener('click', function (ev) {
+          try {
+            var real = !fig.classList.contains('real');
+            // o ponto tocado fica perto do mesmo lugar ao ampliar
+            var r = img.getBoundingClientRect(), fx = r.width ? (ev.clientX - r.left) / r.width : 0.5, fy = r.height ? (ev.clientY - r.top) / r.height : 0.5;
+            fig.classList.toggle('real', real);
+            q.setAttribute('aria-pressed', real ? 'true' : 'false');
+            if (real) {
+              var w = img.getBoundingClientRect();
+              palco.scrollLeft = Math.max(0, fx * w.width - palco.clientWidth / 2);
+              palco.scrollTop = Math.max(0, fy * w.height - palco.clientHeight / 2);
+            } else { palco.scrollLeft = 0; palco.scrollTop = 0; }
+          } catch (e) { /* nada */ }
+        });
+        palco.appendChild(fig);
+      }
+    });
+  }
+  visor.fecha = function () { visorFecha(); };
+  visor.aberto = function () { return VIS.aberto; };
+  visor.leva = visorLeva;
+  visor.foto = visorFoto;
+  visor.sinal = sinalMaior;
+  /** o botão de ver maior no canto (36 px à vista, 44 de toque) */
+  visor.botao = function (rotulo, fn) {
+    return h('button', { type: 'button', class: 'vm-bt', 'aria-label': rotulo || 'Ver maior', title: rotulo || 'Ver maior', onclick: function (ev) { ev.stopPropagation(); fn(this); } }, sinalMaior());
+  };
+
   // ---------- rotas ----------
   /** escreve o # de uma rota com o foco (sem repetir a unidade da própria rota) */
   function montaHash(r, foco) {
@@ -141,15 +375,22 @@
       ev.preventDefault();
       var alvo = ev.detail && ev.detail.rota ? String(ev.detail.rota) : '#/trilha';
       var r = A.lerRota(alvo);
-      var hash = /[?&](no|u|anos|dom)=/.test(alvo) ? alvo : montaHash(r, A.foco);
-      if (g.location.hash === hash) trata();
-      else g.location.hash = hash;
+      var vai = function () {
+        var hash = /[?&](no|u|anos|dom)=/.test(alvo) ? alvo : montaHash(r, A.foco);
+        if (g.location.hash === hash) trata();
+        else g.location.hash = hash;
+      };
+      // com o visor aberto, ele fecha primeiro (e tira a entrada dele do histórico); a troca de tela vem depois
+      if (VIS.aberto || VIS.ignora) { if (VIS.aberto) visorFecha({ depois: vai, semFoco: true }); else { var d0 = VIS.depois; VIS.depois = function () { if (d0) d0(); vai(); }; } return; }
+      vai();
     } catch (e) { /* sem cancelar, o base.js troca o # sozinho */ }
   });
   // o foco mudou em algum modo: reescreve o # sem entrar no histórico
   g.addEventListener('aprendiz:foco', function (ev) {
     try {
       if (!est.rota || (ev.detail && ev.detail.origem === 'rota')) return;
+      // com o visor aberto, a entrada de cima é a dele: o # da tela é reescrito quando ele fechar
+      if (VIS.aberto || VIS.ignora) { VIS.focoPend = true; return; }
       var hash = montaHash(est.rota, A.foco);
       if (hash !== g.location.hash) g.history.replaceState(g.history.state, '', hash);
     } catch (e) { /* nada */ }
@@ -240,6 +481,8 @@
     var ehU = noPainel(r);
     if (ehU && !r.partes[0]) { g.location.replace(r.modo === 'p' ? '#/atlas' : '#/trilha'); return; }
     est.vez = (est.vez || 0) + 1;   // trocou de tela (a busca aberta não volta a rolagem de antes)
+    // a tela trocou com o visor aberto (um link de fora do app.js): ele fecha, sem voltar no histórico
+    if (VIS.aberto) visorFecha({ semHistoria: true, semFoco: true });
     est.rota = r;
     html.setAttribute('data-modo', r.modo);
     fechaSobretela(true);
@@ -848,6 +1091,8 @@
   var gAgora = 0;
   doc.addEventListener('keydown', function (ev) {
     try {
+      // com o visor aberto, o Esc é dele e os atalhos do app esperam
+      if (VIS.aberto) { if (ev.key === 'Escape' && !ev.defaultPrevented) { ev.preventDefault(); visorFecha(); } return; }
       if (ev.defaultPrevented || ev.ctrlKey || ev.metaKey || ev.altKey) return;
       if (ev.key === 'Escape') {
         if (SOB) { fechaSobretela(); return; }
@@ -942,6 +1187,8 @@
     ladoALado: ladoALado,
     sobretela: sobretela,
     fechaSobretela: fechaSobretela,
+    /** ver maior: visor({ titulo, montar(palco, fecha), aoFechar, origem, de, classe, acoes }); visor.leva, visor.foto */
+    visor: visor,
     tema: temaResolvido,
     /** as unidades que aparecem para a pessoa (a de exemplo só com ?exemplo=1), na ordem da trilha */
     unidades: function () {
@@ -983,6 +1230,7 @@
   };
   A.sobretela = sobretela;
   A.fechaSobretela = fechaSobretela;
+  A.visor = visor;
   A.cronometro = { inicia: iniciaCron, para: paraCron, ativo: function () { return !!CRON.inicio; }, FASES: FASES };
 
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', liga); else liga();

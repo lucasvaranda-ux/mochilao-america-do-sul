@@ -150,7 +150,8 @@
         if (!fantasma) {
           try { li.setPointerCapture(ev.pointerId); } catch (x) {}
           fantasma = h('div', { class: 'pc-pot-fantasma', 'aria-hidden': 'true' }, e.t);
-          document.body.appendChild(fantasma);
+          // dentro do visor (um dialog, por cima de tudo), o fantasma vai com ele; senão ficaria atrás
+          (li.closest('dialog') || document.body).appendChild(fantasma);
           li.classList.add('pc-pot-pego');
         }
         fantasma.style.setProperty('transform', 'translate(' + (ev.clientX + 8) + 'px,' + (ev.clientY + 8) + 'px)');

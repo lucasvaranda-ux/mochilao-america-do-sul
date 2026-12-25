@@ -315,19 +315,23 @@
   function cartaFilme(f, opcoes) {
     opcoes = opcoes || {};
     var ondeEl = h('div', { class: 'onde-caixa' }, h('p', { class: 'pequeno fraco' }, 'Procurando onde assistir…'));
-    var capaEl = h('div', { class: 'midia-capa' }, cartaz(f, null, opcoes.dominio));
+    var ref = { el: estadoCasa(f, 'filme') };
+    var caixa = h('div', { class: 'midia midia-filme' + (opcoes.grande ? ' grande' : '') });
+    // a ficha pequena abre a grande no visor (pelo cartaz ou pelo título)
+    var abre = opcoes.grande ? null : fichaMaior(f, 'filme', opcoes, caixa, ref);
+    var capaEl = abre ? capaBotao(cartaz(f, null, opcoes.dominio), f, abre) : h('div', { class: 'midia-capa' }, cartaz(f, null, opcoes.dominio));
     carregaFO().then(function (d) {
       var fo = itemFO(d, f.imdb);
       U.limpa(ondeEl); ondeEl.appendChild(ondeAssistir(fo, d));
-      if (fo && cartazOk(fo.cartaz || fo.local)) { U.limpa(capaEl); capaEl.appendChild(cartaz(f, fo, opcoes.dominio)); }
+      if (fo && cartazOk(fo.cartaz || fo.local)) { var velho = capaEl.querySelector('.cartaz'); if (velho) capaEl.replaceChild(cartaz(f, fo, opcoes.dominio), velho); }
     });
     var cena = f.cena || {};
     var ficha = [f.ano, f.direcao, f.minutos ? f.minutos + ' min' : null].filter(Boolean).join(' · ');
-    return h('div', { class: 'midia midia-filme' + (opcoes.grande ? ' grande' : '') },
-      capaEl,
+    caixa.appendChild(capaEl);
+    caixa.appendChild(
       h('div', { class: 'midia-corpo' },
         h('p', { class: 'k' }, 'Filme'),
-        h(opcoes.grande ? 'h2' : 'h3', { class: 'midia-t' }, txt(f.titulo)),
+        abre ? tituloBotao('h3', f, abre) : h(opcoes.grande ? 'h2' : 'h3', { class: 'midia-t' }, txt(f.titulo)),
         f.titulo_original && f.titulo_original !== f.titulo ? h('p', { class: 'pequeno fraco' }, txt(f.titulo_original)) : null,
         h('p', { class: 'pequeno' }, ficha),
         f.aviso ? h('p', { class: 'pequeno aviso' }, 'Aviso: ' + txt(f.aviso)) : null,
@@ -337,8 +341,9 @@
           cena.versao ? h('p', { class: 'pequeno fraco' }, 'Na ' + txt(cena.versao) + '.') : null) : null,
         grau(f, A.app && A.app.atlas ? A.app.atlas() : null),
         ondeEl,
-        estadoCasa(f, 'filme'),
+        ref.el,
         opcoes.semLink ? null : h('p', { class: 'pequeno' }, h('a', { href: '#/casa?item=' + f.id, 'data-ir': 'casa?item=' + f.id }, 'Abrir na Lição de casa'))));
+    return caixa;
   }
   function cartaLivro(l, opcoes) {
     opcoes = opcoes || {};
@@ -346,11 +351,15 @@
     var edTxt = [ed.editora, ed.tradutor ? 'tradução de ' + ed.tradutor : null, ed.ano ? String(ed.ano) : null, ed.isbn ? 'ISBN ' + ed.isbn : null].filter(Boolean).join(' · ');
     var livre = l.texto_livre || {};
     var vozes = A.app && A.app.atlas && A.app.atlas() ? A.app.atlas().vozes : null;
-    return h('div', { class: 'midia midia-livro' + (opcoes.grande ? ' grande' : '') },
-      h('div', { class: 'midia-capa' }, capa(l, opcoes.dominio)),
+    var ref = { el: estadoCasa(l, 'livro') };
+    var caixa = h('div', { class: 'midia midia-livro' + (opcoes.grande ? ' grande' : '') });
+    var abre = opcoes.grande ? null : fichaMaior(l, 'livro', opcoes, caixa, ref);
+    var capaEl = abre ? capaBotao(capa(l, opcoes.dominio), l, abre) : h('div', { class: 'midia-capa' }, capa(l, opcoes.dominio));
+    caixa.appendChild(capaEl);
+    caixa.appendChild(
       h('div', { class: 'midia-corpo' },
         h('p', { class: 'k' }, 'Livro'),
-        h(opcoes.grande ? 'h2' : 'h3', { class: 'midia-t' }, txt(l.titulo)),
+        abre ? tituloBotao('h3', l, abre) : h(opcoes.grande ? 'h2' : 'h3', { class: 'midia-t' }, txt(l.titulo)),
         h('p', { class: 'pequeno' }, txt(l.autor) + (l.titulo_original && l.titulo_original !== l.titulo ? ' · ' + txt(l.titulo_original) : '')),
         h('div', { class: 'cena' },
           h('p', { class: 'cena-t' }, 'O trecho: ' + txt(l.trecho) + (l.minutos ? ' · cerca de ' + l.minutos + ' min' : '')),
@@ -359,8 +368,9 @@
         livre.url ? h('p', { class: 'pequeno' }, 'Texto livre: ', U.link(txt(livre.situacao) || 'abrir', livre.url)) : null,
         l.voz && l.voz !== 'neutra' && vozes && vozes[l.voz] ? h('span', { class: 'selo' }, vozes[l.voz]) : null,
         grau(l, A.app && A.app.atlas ? A.app.atlas() : null),
-        estadoCasa(l, 'livro'),
+        ref.el,
         opcoes.semLink ? null : h('p', { class: 'pequeno' }, h('a', { href: '#/casa?item=' + l.id, 'data-ir': 'casa?item=' + l.id }, 'Abrir na Lição de casa'))));
+    return caixa;
   }
 
   // ---------- vídeo: cartão nosso, iframe só depois do toque ----------
@@ -425,15 +435,100 @@
     if (im.modificada) partes.push(h('span', null, ' · ' + txt(im.modificada)));
     return h('span', { class: 'credito' }, partes);
   }
+  // a coluna larga do computador pede a de 1280 (antes, 720px fazia a página ficar com a de 640 esticada)
+  var SIZES = '(min-width: 1100px) min(1100px, 60vw), 100vw';
   function foto(im, opcoes) {
     if (!im || !U.idOk(im.arquivo)) return null;
     opcoes = opcoes || {};
     var w = +im.largura || 1280, hh = +im.altura || Math.round(w * 0.66);
     var img = h('img', {
       src: srcImg(im.arquivo, 640), srcset: srcImg(im.arquivo, 640) + ' 640w, ' + srcImg(im.arquivo, 1280) + ' 1280w',
-      sizes: '(min-width: 1100px) 720px, 100vw', width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async'
+      sizes: SIZES, width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async'
     });
-    return h('figure', { class: 'bl-foto' }, opcoes.dentro || img, h('figcaption', null, im.legenda ? h('span', { class: 'legenda' }, txt(im.legenda)) : null, credito(im)));
+    if (opcoes.classeImg) img.classList.add(opcoes.classeImg);
+    var fig = h('figure', { class: 'bl-foto' });
+    fig.appendChild(opcoes.dentro || fotoAbre(im, img, fig));
+    fig.appendChild(h('figcaption', null, im.legenda ? h('span', { class: 'legenda' }, txt(im.legenda)) : null, credito(im)));
+    return fig;
+  }
+
+  // ---------- ver maior (o visor da casca, A.visor em app.js) ----------
+  function V() { return typeof A.visor === 'function' && A.visor.leva && A.visor.foto ? A.visor : null; }
+  /** a imagem vira um botão: tocar abre a de 1280 inteira no visor, com legenda e crédito (os links ficam fora do botão) */
+  function fotoAbre(im, img, fig) {
+    var v = V();
+    if (!v) return img;
+    var bt = h('button', { type: 'button', class: 'foto-abre', 'aria-label': 'Ver maior: ' + (txt(im.alt) || txt(im.legenda) || 'imagem') },
+      img, h('span', { class: 'vm-sinal', 'aria-hidden': 'true' }, v.sinal()));
+    bt.addEventListener('click', function () {
+      try { v.foto({ src: srcImg(im.arquivo, 1280), largura: +im.largura || 1280, altura: +im.altura || 860, alt: im.alt, legenda: im.legenda, credito: credito(im), origem: bt, de: fig || bt }); } catch (e) { /* nada */ }
+    });
+    return bt;
+  }
+  /** o título do visor: o do bloco, senão o da sessão ou da seção em que ele está */
+  function tituloPerto(el, t) {
+    if (t) return txt(t);
+    try {
+      var s = el.closest('.bl-verbete, section, article');
+      var x = s && s.querySelector('h2, h3');
+      return x ? x.textContent.trim() : 'Ver maior';
+    } catch (e) { return 'Ver maior'; }
+  }
+  /** "Ver maior" do "Olhe de perto": no canto do quadro; o visor leva o quadro (com os pontos) e a fala */
+  function olheMaior(quadro, fala, de) {
+    var v = V();
+    if (!v) return;
+    quadro.appendChild(v.botao('Ver maior: olhe de perto', function (bt) {
+      // no visor, a imagem de 1280 (a página pode ter pedido a de 640); ao fechar, volta a escolha da página
+      var img = quadro.querySelector('img'), antes = img ? img.getAttribute('sizes') : null;
+      v.leva([quadro, fala], {
+        titulo: 'Olhe de perto', origem: bt, de: de || quadro, classe: 'visor-de-olhe',
+        aoAbrir: function () { if (img) img.setAttribute('sizes', '1280px'); },
+        aoFechar: function () { if (img && antes) img.setAttribute('sizes', antes); }
+      });
+    }));
+  }
+  /** a linha de cima de uma peça, com "Ver maior": leva a peça já montada para o visor e a devolve ao fechar (a peça se
+      redesenha pela largura, U.aoMedir). A tabela das lentes tem a tela cheia dela. Some se a peça ficar vazia. */
+  function pecaTopo(nome, alvo, caixa, titulo, pronta) {
+    var v = V();
+    if (!v || nome === 'tabela-lentes') return null;
+    var bt = h('button', { type: 'button', class: 'bt bt-p vm-peca' }, v.sinal(), h('span', null, 'Ver maior'));
+    var topo = h('div', { class: 'bl-peca-topo' }, bt);
+    bt.addEventListener('click', function () {
+      try { if (!alvo.classList.contains('vazia')) v.leva([alvo], { titulo: tituloPerto(caixa, titulo), origem: bt, de: caixa, classe: 'visor-de-peca' }); } catch (e) { /* nada */ }
+    });
+    if (pronta && typeof pronta.then === 'function') pronta.then(function () { if (alvo.classList.contains('vazia')) topo.hidden = true; }, function () { /* nada */ });
+    return topo;
+  }
+  /** a ficha pequena (de filme ou de livro) abre a grande no visor; ao fechar, o "Para ver · Vendo · Visto" da página
+      é refeito, para mostrar o que mudou lá */
+  function fichaMaior(item, tipo, opcoes, caixa, ref) {
+    var v = V();
+    if (!v) return null;
+    return function (bt) {
+      try {
+        v({
+          titulo: txt(item.titulo), origem: bt, de: caixa, classe: 'visor-de-ficha',
+          montar: function (palco) { palco.appendChild(tipo === 'livro' ? cartaLivro(item, { grande: true, dominio: opcoes.dominio, semLink: opcoes.semLink }) : cartaFilme(item, { grande: true, dominio: opcoes.dominio, semLink: opcoes.semLink })); },
+          aoFechar: function () {
+            try { var novo = estadoCasa(item, tipo); if (ref.el && ref.el.parentNode) ref.el.parentNode.replaceChild(novo, ref.el); ref.el = novo; } catch (e) { /* nada */ }
+          }
+        });
+      } catch (e) { /* nada */ }
+    };
+  }
+  /** o cartaz ou a capa como botão de ver maior; o título também */
+  function capaBotao(conteudo, item, abre) {
+    var bt = h('button', { type: 'button', class: 'midia-capa midia-abre', 'aria-label': 'Ver maior: ' + txt(item.titulo) }, conteudo,
+      h('span', { class: 'midia-abre-r', 'aria-hidden': 'true' }, V().sinal(), 'Ver maior'));
+    bt.addEventListener('click', function () { abre(bt); });
+    return bt;
+  }
+  function tituloBotao(tag, item, abre) {
+    var bt = h('button', { type: 'button', class: 'midia-t-bt', 'aria-label': 'Ver maior: ' + txt(item.titulo) }, txt(item.titulo));
+    bt.addEventListener('click', function () { abre(bt); });
+    return h(tag, { class: 'midia-t' }, bt);
   }
 
   // ---------- traço de conexão ----------
@@ -539,7 +634,7 @@
       if (!im || !U.idOk(im.arquivo) || !Array.isArray(b.pontos) || !b.pontos.length) return BLOCOS.foto({ img: b.img }, C);
       var w = +im.largura || 1280, hh = +im.altura || 860;
       var quadro = h('div', { class: 'olhe-quadro' },
-        h('img', { src: srcImg(im.arquivo, 1280), srcset: srcImg(im.arquivo, 640) + ' 640w, ' + srcImg(im.arquivo, 1280) + ' 1280w', sizes: '(min-width: 1100px) 720px, 100vw', width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async' }));
+        h('img', { src: srcImg(im.arquivo, 1280), srcset: srcImg(im.arquivo, 640) + ' 640w, ' + srcImg(im.arquivo, 1280) + ' 1280w', sizes: SIZES, width: String(w), height: String(hh), alt: txt(im.alt), loading: 'lazy', decoding: 'async' }));
       var fala = h('div', { class: 'olhe-fala', 'aria-live': 'polite' }, h('p', { class: 'pequeno fraco' }, 'Toque nos pontos numerados para olhar de perto.'));
       var lista = h('ol', { class: 'olhe-lista' });
       var bts = [];
@@ -560,13 +655,19 @@
         bts.push([pt, li]);
       });
       var fig = foto(im, { dentro: quadro });
-      return h('div', { class: 'bl-olhe' }, h('p', { class: 'k' }, 'Olhe de perto'), fig, fala, lista);
+      var caixaO = h('div', { class: 'bl-olhe' }, h('p', { class: 'k' }, 'Olhe de perto'), fig, fala, lista);
+      olheMaior(quadro, fala, caixaO);
+      return caixaO;
     },
     peca: function (b, C) {
       var el = h('div', { class: 'bl-peca-alvo' });
-      A.vigiaPeca(el, b.peca, b.args || {}, { atlas: C.atlas, unidade: C.u });
-      return h('div', { class: 'bl-peca' }, el,
-        b.descricao ? h('details', { class: 'pc-texto' }, h('summary', null, 'Em texto'), h('p', null, txt(b.descricao))) : null);
+      var pr = A.vigiaPeca(el, b.peca, b.args || {}, { atlas: C.atlas, unidade: C.u });
+      var caixa = h('div', { class: 'bl-peca' });
+      var topo = pecaTopo(b.peca, el, caixa, b.titulo || (b.args && b.args.titulo), pr);
+      if (topo) caixa.appendChild(topo);
+      caixa.appendChild(el);
+      if (b.descricao) caixa.appendChild(h('details', { class: 'pc-texto' }, h('summary', null, 'Em texto'), h('p', null, txt(b.descricao))));
+      return caixa;
     },
     citacao: function (b, C) {
       var f = fonteDe(C.u, b.fonte);
@@ -772,6 +873,8 @@
     var caixa = h('div', { class: 'bl-peca' }, alvo,
       x.descricao ? h('details', { class: 'pc-texto' }, h('summary', null, 'Em texto'), h('p', null, txt(x.descricao))) : null);
     var pr = A.vigiaPeca(alvo, x.peca, x.args || {}, { atlas: CV.atlas, verbete: CV.verbete, unidade: CV.u });
+    var topo = pecaTopo(x.peca, alvo, caixa, x.titulo || (x.args && x.args.titulo), pr);
+    if (topo) caixa.insertBefore(topo, alvo);
     // peça que não monta: o quadro some e a descrição fica aberta, como texto
     if (pr && typeof pr.then === 'function') pr.then(function () { if (alvo.classList.contains('vazia')) { var d = caixa.querySelector('details'); if (d) d.open = true; } }, function () { /* nada */ });
     return caixa;
@@ -1299,6 +1402,7 @@
     grau: grau, linkFonte: linkFonte, afirmacao: afirmacao, campo: campo,
     cartaz: cartaz, capa: capa, cartaFilme: cartaFilme, cartaLivro: cartaLivro, ondeAssistir: ondeAssistir, carregaFO: carregaFO, itemFO: itemFO,
     estadoCasa: estadoCasa, debate: debate, cartaoVideo: cartaoVideo, foto: foto, credito: credito, traco: traco, conexaoCartao: conexaoCartao,
+    fotoAbre: fotoAbre, olheMaior: olheMaior, pecaTopo: pecaTopo, SIZES: SIZES,
     nomeNo: nomeNo, comPrep: comPrep, oQueLiga: oQueLiga, dataBR: dataBR, frenteCartao: frenteCartao, cartoesDa: cartoesDa, por: por
   };
 })();

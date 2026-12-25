@@ -32,7 +32,13 @@
 // escondida, "Fechar" volta ao mesmo ponto da rolagem); a folha do Mais de borda a borda; a Legenda do Atlas inteira na
 // tela; "Comparar com…" inteiro numa segunda linha; e, a 1.440 px, a faixa dos anos só na Trilha e no Atlas.
 //
-// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes,volta4,verbetes,iphone]
+// N (ver maior, 25/12/2026; --so=visor): o visor (A.visor) a 390 e 1.440, claro e escuro: a foto do verbete na tela inteira
+// (celular) ou numa janela de até 1.200 (computador), com a de 1280, legenda e crédito; "Fechar", Esc e o Voltar fecham sem
+// mexer no endereço, na rolagem nem no histórico; o tamanho real; a peça levada ao visor (o mesmo nó, mais de 1.000 de
+// largura) e devolvida, redesenhada; a página parada e o painel aberto; o mapa da margem, com + e −, e "Abrir no Atlas"; a
+// tocha e o "Olhe de perto" da U1; a ficha de filme com "Visto"; e o botão em toda foto e toda peça das páginas abertas.
+//
+// Uso: node scripts/aprendiz.pw.mjs [--sem-capturas] [--so=modos,trilha,unidade,u34,brincar,outros,banco,offline,caderno,sessoes,volta4,verbetes,iphone,visor]
 // Capturas (PNG reduzidos, até 30) em docs/aprendiz/capturas/v3/, as da seção K (até 24) em v4/ e as da L (até 16) em
 // volta4/. Sai com código 1 se algo falhar.
 import { createRequire } from 'node:module';
@@ -1587,6 +1593,251 @@ if (faz('iphone')) await seguro('iphone', async () => {
       await A.fecha();
     }
     ok(!ruins.length, '1.440 px: a faixa dos anos aparece na Trilha (a U30 acende o trecho) e no Atlas, e some no Revisar, no Caderno, na Lição de casa, no Sobre e no Brincar' + (ruins.length ? ' (' + ruins.join('; ') + ')' : ''));
+  }
+});
+
+// =====================================================================================================================
+if (faz('visor')) await seguro('visor', async () => {
+  secao('N. Ver maior: o visor para fotos, peças, o "Olhe de perto", o mapa da margem e as fichas de filme e livro');
+  const comV = id => ATLAS.nos.some(n => n.id === id && n.verbete);
+  const PT = comV('hecate') ? 'hecate' : (ATLAS.nos.find(n => n.verbete) || {}).id;
+  const U1 = porId['u01-mao-na-parede'] ? 'u01-mao-na-parede' : UNIDADES[0].id;
+  const toca = async (A, sel, movel) => {
+    await A.p.evaluate(s => { const e = document.querySelector(s); if (e) e.scrollIntoView({ block: 'center' }); }, sel);
+    await A.p.waitForTimeout(250);
+    if (movel) await A.p.tap(sel); else await A.p.click(sel);
+  };
+  const visorInfo = p => p.evaluate(() => {
+    const d = document.querySelector('dialog.visor');
+    if (!d) return { aberto: false, r: [], sw: 0, cw: 0, t: '' };
+    const r = d.getBoundingClientRect(), pal = d.querySelector('.visor-palco');
+    return { aberto: d.open, r: [r.left, r.top, r.right, r.bottom].map(Math.round), sw: pal.scrollWidth, cw: pal.clientWidth, t: (document.getElementById('visor-t') || {}).textContent || '', html: document.documentElement.classList.contains('visor-aberto') };
+  });
+  const tras = p => p.evaluate(() => ({ y: Math.round(scrollY), py: Math.round(document.getElementById('painel').scrollTop), hash: location.hash, painel: !document.getElementById('painel').hidden, aberto: !!(document.querySelector('dialog.visor') || {}).open, html: document.documentElement.classList.contains('visor-aberto'), hl: history.length }));
+
+  // 1. a foto do verbete: no celular, a tela inteira; no computador, uma janela de até 1.200 no meio. A de 1280, inteira,
+  //    com legenda e crédito. "Fechar", Esc e o Voltar do navegador fecham; o endereço e a rolagem ficam como estavam.
+  for (const largura of [390, 1440]) for (const tema of ['claro', 'escuro']) {
+    const movel = largura < 600;
+    const A = await abre('#/p/' + PT, { largura, tema, movel });
+    await prontoPonto(A.p, PT);
+    await A.p.evaluate(() => { const b = document.querySelector('#modo-ponto .foto-abre'); if (b) b.scrollIntoView({ block: 'center' }); });
+    await A.p.waitForTimeout(500);
+    if (!ok(await conta(A.p, '#modo-ponto .foto-abre') > 0, largura + ' px, ' + tema + ': a foto do verbete é um botão de ver maior')) { await A.fecha(); continue; }
+    const t0 = await tras(A.p);
+    const ruins = [];
+    let v1 = null, f1 = null;
+    for (const modo of ['Fechar', 'Esc', 'Voltar']) {
+      if (movel) await A.p.tap('#modo-ponto .foto-abre'); else await A.p.click('#modo-ponto .foto-abre');
+      await A.p.waitForTimeout(700);
+      const v = await visorInfo(A.p);
+      const f = await A.p.evaluate(() => { const d = document.querySelector('dialog.visor'), i = d && d.querySelector('.visor-foto img'); return { src: i ? (i.currentSrc || i.src) : '', leg: !!(d && d.querySelector('.visor-foto figcaption .legenda')), cred: !!(d && d.querySelector('.visor-foto figcaption .credito a')), foco: document.activeElement && document.activeElement.classList.contains('visor-fecha') }; });
+      if (!v1) { v1 = v; f1 = f; }
+      if (!v.aberto || !v.html) ruins.push(modo + ': o visor não abriu');
+      if (modo === 'Fechar' && largura === 1440 && tema === 'claro') await captura(A.p, 'visor-foto-1440-claro');
+      if (modo === 'Fechar') await A.p.click('.visor-fecha');
+      else if (modo === 'Esc') await A.p.keyboard.press('Escape');
+      else await A.p.goBack();
+      await A.p.waitForTimeout(800);
+      const t = await tras(A.p);
+      if (t.aberto || t.html) ruins.push(modo + ': o visor não fechou');
+      if (!t.hash.startsWith('#/p/' + PT) || !t.painel) ruins.push(modo + ': saiu do verbete (' + t.hash + ')');
+      if (Math.abs(t.y - t0.y) > 1 || Math.abs(t.py - t0.py) > 1) ruins.push(modo + ': a rolagem mudou (' + t.y + '/' + t.py + ' de ' + t0.y + '/' + t0.py + ')');
+      // a entrada do visor fica como "adiante" depois do Voltar (o navegador guarda); abrir de novo a troca, não empilha
+      if (t.hl > t0.hl + 1) ruins.push(modo + ': o histórico cresceu para ' + t.hl + ' entradas (eram ' + t0.hl + ')');
+    }
+    const lugarOk = movel ? v1.r.join() === '0,0,390,844' : (v1.r[2] - v1.r[0] <= 1200 && v1.r[2] - v1.r[0] >= 1000 && Math.abs(v1.r[0] - (1440 - v1.r[2])) <= 2 && v1.r[1] > 0);
+    ok(v1.aberto && lugarOk && /-1280\.webp$/.test(f1.src) && f1.leg && f1.cred && f1.foco && v1.sw <= v1.cw, largura + ' px, ' + tema + ': tocar na foto abre o visor ' + (movel ? 'na tela inteira (0 a 390, do topo até embaixo)' : 'no meio, com até 1.200 de largura') + ', com a de 1280, legenda, crédito e o foco em "Fechar", sem rolar de lado (' + v1.r.join(',') + ', ' + (f1.src.split('/').pop() || 'sem imagem') + ')');
+    ok(!ruins.length, largura + ' px, ' + tema + ': "Fechar", Esc e o Voltar do navegador fecham o visor; o endereço, a rolagem e o histórico ficam como estavam' + (ruins.length ? ' (' + ruins.slice(0, 3).join('; ') + ')' : ''));
+    ok(!A.erros.length && !A.fora.length, largura + ' px, ' + tema + ': a foto no visor sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+  // tocar na imagem do visor alterna entre inteira e o tamanho real (rola dentro do visor, não a página)
+  {
+    const A = await abre('#/p/' + PT, { largura: 1440 });
+    await prontoPonto(A.p, PT);
+    await toca(A, '#modo-ponto .foto-abre', false);
+    await A.p.waitForTimeout(700);
+    const w0 = await A.p.evaluate(() => Math.round(document.querySelector('dialog.visor .visor-foto img').getBoundingClientRect().width));
+    await A.p.click('dialog.visor .visor-foto-q');
+    await A.p.waitForTimeout(400);
+    const r = await A.p.evaluate(() => { const d = document.querySelector('dialog.visor'), i = d.querySelector('.visor-foto img'), pal = d.querySelector('.visor-palco'); return { w: Math.round(i.getBoundingClientRect().width), nat: i.naturalWidth, rola: pal.scrollHeight > pal.clientHeight, pr: d.querySelector('.visor-foto-q').getAttribute('aria-pressed'), y: scrollY }; });
+    ok(r.pr === 'true' && r.w === r.nat && r.w > w0 && r.rola && r.y === 0, 'no visor, tocar na foto passa para o tamanho real (' + w0 + ' → ' + r.w + ' px) e quem rola é o visor');
+    await A.fecha();
+  }
+
+  // 2. a peça do verbete, a 1.440: vai para o visor (o mesmo nó) com mais de 1.000 de largura e volta para a coluna,
+  //    redesenhada; com o visor aberto, o Esc fecha só ele e a página de trás não rola
+  {
+    const A = await abre('#/p/' + PT, { largura: 1440 });
+    await prontoPonto(A.p, PT);
+    const tem = await A.p.evaluate(() => {
+      const b = [...document.querySelectorAll('#modo-ponto .bl-peca')].find(x => x.querySelector('.bl-peca-topo:not([hidden]) .vm-peca'));
+      if (!b) return false;
+      b.scrollIntoView({ block: 'center' }); window.__alvo = b.querySelector('.bl-peca-alvo'); window.__bt = b.querySelector('.vm-peca');
+      return true;
+    });
+    if (ok(tem, '1.440 px: o verbete tem uma peça com "Ver maior"')) {
+      try { await A.p.waitForFunction(() => window.__alvo && !window.__alvo.classList.contains('carregando') && window.__alvo.querySelector('svg'), null, { timeout: 8000 }); } catch { /* conta abaixo */ }
+      const largSvg = () => A.p.evaluate(() => Math.max(0, ...[...window.__alvo.querySelectorAll('svg')].map(s => Math.round(s.getBoundingClientRect().width))));
+      const w0 = await A.p.evaluate(() => Math.round(window.__alvo.getBoundingClientRect().width)), s0 = await largSvg();
+      const t0 = await tras(A.p);
+      await A.p.evaluate(() => window.__bt.click());
+      await A.p.waitForTimeout(900);
+      const v = await visorInfo(A.p);
+      const dentro = await A.p.evaluate(() => ({ mesmo: !!document.querySelector('dialog.visor .visor-palco') && window.__alvo.parentNode === document.querySelector('dialog.visor .visor-palco'), w: Math.round(window.__alvo.getBoundingClientRect().width), lugar: document.querySelectorAll('#modo-ponto .visor-lugar').length, ids: [...document.querySelectorAll('[id]')].map(e => e.id).filter((x, i, l) => l.indexOf(x) !== i).length }));
+      const s1 = await largSvg();
+      ok(v.aberto && v.r[2] - v.r[0] <= 1200 && dentro.mesmo && dentro.w > 1000 && s1 > 1000 && dentro.lugar === 1 && !dentro.ids, '1.440 px: "Ver maior" leva a própria peça para o visor (' + (v.r[2] - v.r[0]) + ' de largura), onde ela se redesenha com ' + dentro.w + ' px (desenho de ' + s1 + '), deixando o lugar dela guardado na página, sem ids repetidos');
+      await captura(A.p, 'visor-peca-1440-claro');
+      await A.p.mouse.move(720, 450); await A.p.mouse.wheel(0, 900); await A.p.waitForTimeout(250);
+      await A.p.mouse.move(40, 500); await A.p.mouse.wheel(0, 900); await A.p.waitForTimeout(250);
+      const meio = await tras(A.p);
+      await A.p.keyboard.press('Escape');
+      await A.p.waitForTimeout(900);
+      const t = await tras(A.p);
+      const volta = await A.p.evaluate(() => ({ casa: !!window.__alvo.closest('#modo-ponto .bl-peca'), w: Math.round(window.__alvo.getBoundingClientRect().width), lugar: document.querySelectorAll('.visor-lugar').length, foco: document.activeElement === window.__bt }));
+      const s2 = await largSvg();
+      ok(meio.y === t0.y && meio.py === t0.py, 'com o visor aberto, a roda do mouse não rola a página de trás (painel em ' + meio.py + ', era ' + t0.py + ')');
+      ok(!t.aberto && t.painel && t.hash.startsWith('#/p/' + PT) && volta.casa && Math.abs(volta.w - w0) <= 2 && Math.abs(s2 - s0) <= 2 && !volta.lugar && volta.foco, 'o Esc fecha só o visor: o painel do ponto continua e a peça volta ao bloco (o mesmo nó), redesenhada na largura da coluna (' + volta.w + ' px, desenho de ' + s2 + '; antes ' + w0 + '/' + s0 + '), com o foco no botão');
+    }
+    ok(!A.erros.length && !A.fora.length, '1.440 px: a peça no visor sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+
+  // 3. o mapa pequeno da margem abre o mapa grande, com + e −, sem sair do verbete; "Abrir no Atlas" leva ao Atlas com o
+  //    ponto aceso
+  for (const largura of [390, 1440]) {
+    const movel = largura < 600, tema = movel ? 'escuro' : 'claro';
+    const A = await abre('#/p/' + PT, { largura, tema, movel });
+    await prontoPonto(A.p, PT);
+    await A.p.evaluate(() => { const m = document.querySelector('#modo-ponto .pt-mg-mapa-c'); if (m) m.scrollIntoView({ block: 'center' }); });
+    try { await A.p.waitForFunction(() => document.querySelector('#modo-ponto .pt-mg-mapa .mm-palco svg'), null, { timeout: 8000 }); } catch { /* conta abaixo */ }
+    await A.p.waitForTimeout(300);
+    const pos = await A.p.evaluate(() => { const m = document.querySelector('#modo-ponto .pt-mg-mapa .mm-palco'); if (!m) return null; const r = m.getBoundingClientRect(); return [Math.round(r.left + r.width * 0.3), Math.round(r.top + r.height * 0.6)]; });
+    const sinal = await conta(A.p, '#modo-ponto .pt-mg-mapa-c .vm-bt');
+    if (!ok(pos && sinal === 1, largura + ' px: o mapa pequeno da margem tem o sinal de ampliar no canto')) { await A.fecha(); continue; }
+    const h0 = await A.p.evaluate(() => location.hash);
+    if (movel) await A.p.touchscreen.tap(pos[0], pos[1]); else await A.p.mouse.click(pos[0], pos[1]);
+    await A.p.waitForTimeout(1200);
+    const v = await visorInfo(A.p);
+    const m = await A.p.evaluate(() => { const d = document.querySelector('dialog.visor'), mm = d && d.querySelector('.visor-mapa .mm'); return { zoom: d ? d.querySelectorAll('.visor-mapa .mm-ctrl button').length : 0, w: mm ? Math.round(mm.getBoundingClientRect().width) : 0, h: mm ? Math.round(mm.getBoundingClientRect().height) : 0, acoes: d ? [...d.querySelectorAll('.visor-pe .bt')].map(b => b.textContent.trim()) : [], hash: location.hash }; });
+    ok(v.aberto && m.zoom === 2 && m.w >= (movel ? 340 : 1000) && m.h >= 260 && m.hash === h0 && v.sw <= v.cw && m.acoes.includes('Abrir no Atlas'), largura + ' px, ' + tema + ': tocar no mapa pequeno abre o mapa grande com + e − (' + m.w + ' × ' + m.h + '), e o endereço não muda para o Atlas (' + m.hash + ')');
+    if (movel) await captura(A.p, 'visor-mapa-390-escuro');
+    const zoom0 = await conta(A.p, 'dialog.visor .visor-mapa .mm-palco svg');
+    if (movel) await A.p.tap('dialog.visor .mm-ctrl button'); else await A.p.click('dialog.visor .mm-ctrl button');
+    await A.p.waitForTimeout(500);
+    if (movel) await A.p.tap('dialog.visor .visor-pe .bt.pri'); else await A.p.click('dialog.visor .visor-pe .bt.pri');
+    await A.p.waitForTimeout(1500);
+    const at = await A.p.evaluate(() => ({ hash: location.hash, no: APRENDIZ.foco.no, aberto: !!(document.querySelector('dialog.visor') || {}).open, atlas: !!document.getElementById('modo-atlas') && !document.getElementById('modo-atlas').hidden }));
+    ok(!at.aberto && /^#\/atlas/.test(at.hash) && /[?&]no=/.test(at.hash) && at.no === PT && at.atlas, largura + ' px: "Abrir no Atlas" fecha o visor e leva ao Atlas com o ponto aceso (' + at.hash + ')');
+    await A.p.goBack();
+    await A.p.waitForTimeout(1200);
+    const vol = await tras(A.p);
+    ok(vol.hash.startsWith('#/p/' + PT) && vol.painel && !vol.aberto, largura + ' px: do Atlas, o Voltar volta ao verbete (a entrada do visor não fica no caminho)');
+    ok(!A.erros.length && !A.fora.length && zoom0 === 1, largura + ' px: o mapa grande sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+
+  // 4. a cena da tocha (U1, sessão 4): "Ver maior"; no visor os botões dela respondem e o que mudou fica na página.
+  //    "Olhe de perto" abre a imagem grande com os pontos numerados.
+  for (const largura of [390, 1440]) {
+    const movel = largura < 600;
+    const A = await abre('#/u/' + U1 + '/s4', { largura, movel });
+    await pronto(A.p, 'unidade');
+    const temT = await conta(A.p, '.bl-p-tocha .bl-peca-topo .vm-peca');
+    if (ok(temT === 1, largura + ' px: a cena da tocha tem "Ver maior"')) {
+      await A.p.evaluate(() => { const a = document.querySelector('.bl-p-tocha .bl-peca-alvo'); a.scrollIntoView({ block: 'center' }); window.__alvo = a; });
+      try { await A.p.waitForFunction(() => window.__alvo.querySelectorAll('button[aria-pressed="false"]').length > 0, null, { timeout: 8000 }); } catch { /* conta abaixo */ }
+      await toca(A, '.bl-p-tocha .vm-peca', movel);
+      await A.p.waitForTimeout(900);
+      const alvoBt = await A.p.evaluate(() => { const b = [...document.querySelectorAll('dialog.visor .bl-peca-alvo button[aria-pressed="false"]')][0]; if (!b) return null; b.setAttribute('data-pw', '1'); b.scrollIntoView({ block: 'center' }); return b.textContent.trim(); });
+      if (alvoBt) { if (movel) await A.p.tap('dialog.visor [data-pw="1"]'); else await A.p.click('dialog.visor [data-pw="1"]'); }
+      await A.p.waitForTimeout(400);
+      const dentro = await A.p.evaluate(() => { const b = document.querySelector('[data-pw="1"]'), pal = document.querySelector('dialog.visor .visor-palco'); return { pr: b && b.getAttribute('aria-pressed'), mesmo: window.__alvo.parentNode === pal, sw: pal.scrollWidth, cw: pal.clientWidth }; });
+      if (largura === 1440) await captura(A.p, 'visor-tocha-1440-claro');
+      if (movel) await A.p.tap('.visor-fecha'); else await A.p.click('.visor-fecha');
+      await A.p.waitForTimeout(700);
+      // a cena se redesenha na largura da sessão (os botões nascem de novo): procura pelo nome
+      const fora = await A.p.evaluate(t => { const b = [...window.__alvo.querySelectorAll('button')].find(x => x.textContent.trim() === t); return { pr: b && b.getAttribute('aria-pressed'), casa: !!window.__alvo.closest('.bl-p-tocha') }; }, alvoBt);
+      ok(alvoBt && dentro.mesmo && dentro.pr === 'true' && dentro.sw <= dentro.cw && fora.casa && fora.pr === 'true', largura + ' px: no visor, o botão "' + alvoBt + '" da tocha responde, e ao fechar a cena volta à sessão com a mesma escolha');
+    }
+    const np = (porId[U1] && (le('aprendiz/dados/u/' + U1 + '.json').sessoes.find(s => s.id === 's4') || { blocos: [] }).blocos.find(b => b.t === 'olhe') || {}).pontos;
+    if (np && np.length) {
+      await toca(A, '.bl-olhe .olhe-quadro .vm-bt', movel);
+      await A.p.waitForTimeout(900);
+      const o = await A.p.evaluate(() => { const d = document.querySelector('dialog.visor'), q = d && d.querySelector('.visor-palco > .olhe-quadro'), i = q && q.querySelector('img'); return { pts: q ? q.querySelectorAll('.olhe-pt').length : 0, src: i ? (i.currentSrc || i.src) : '', w: i ? Math.round(i.getBoundingClientRect().width) : 0, fala: !!(d && d.querySelector('.visor-palco > .olhe-fala')), bt: q ? getComputedStyle(q.querySelector('.vm-bt')).display : '' }; });
+      const pt = await A.p.evaluate(() => { const b = document.querySelector('dialog.visor .olhe-pt:nth-of-type(2)') || document.querySelector('dialog.visor .olhe-pt'); const r = b.getBoundingClientRect(); return [Math.round(r.left + r.width / 2), Math.round(r.top + r.height / 2)]; });
+      if (movel) await A.p.touchscreen.tap(pt[0], pt[1]); else await A.p.mouse.click(pt[0], pt[1]);
+      await A.p.waitForTimeout(300);
+      const fala = await A.p.evaluate(() => document.querySelector('dialog.visor .olhe-fala').textContent);
+      await A.p.keyboard.press('Escape');
+      await A.p.waitForTimeout(700);
+      const volta = await A.p.evaluate(() => !!document.querySelector('.bl-olhe .bl-foto > .olhe-quadro') && !!document.querySelector('.bl-olhe > .olhe-fala') && !document.querySelector('.visor-lugar'));
+      ok(o.pts === np.length && /-1280\.webp$/.test(o.src) && o.w > (movel ? 300 : 560) && o.fala && o.bt === 'none' && /^\d\. /.test(fala.trim()) && volta, largura + ' px: "Olhe de perto" abre a imagem grande (' + o.w + ' px) com os ' + np.length + ' pontos, que respondem no visor, e volta ao lugar ao fechar');
+    }
+    ok(!A.erros.length && !A.fora.length, largura + ' px: a unidade com o visor sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+
+  // 5. a ficha de filme da U1 (sessão 6): o cartaz abre a ficha grande; "Visto" marcado no visor aparece na da página
+  for (const largura of [390, 1440]) {
+    const movel = largura < 600;
+    const A = await abre('#/u/' + U1 + '/s6', { largura, movel, tema: movel ? 'claro' : 'escuro' });
+    await pronto(A.p, 'unidade');
+    if (ok(await conta(A.p, '.midia-filme .midia-abre') > 0 && await conta(A.p, '.midia-livro .midia-abre') > 0, largura + ' px: o cartaz e a capa das fichas da sessão 6 abrem maior')) {
+      await toca(A, '.midia-filme .midia-abre', movel);
+      await A.p.waitForTimeout(800);
+      const v = await visorInfo(A.p);
+      const g = await conta(A.p, 'dialog.visor .midia-filme.grande');
+      const vis = await A.p.evaluate(() => { const b = [...document.querySelectorAll('dialog.visor .estado-casa button')].find(x => x.textContent === 'Visto'); if (b) { b.setAttribute('data-pw', 'visto'); b.scrollIntoView({ block: 'center' }); } return !!b; });
+      if (vis) { if (movel) await A.p.tap('dialog.visor [data-pw="visto"]'); else await A.p.click('dialog.visor [data-pw="visto"]'); }
+      await A.p.waitForTimeout(300);
+      if (movel) await A.p.tap('.visor-fecha'); else await A.p.click('.visor-fecha');
+      await A.p.waitForTimeout(700);
+      const pg = await A.p.evaluate(() => { const b = [...document.querySelector('.midia-filme').querySelectorAll('.estado-casa button')].find(x => x.textContent === 'Visto'); return b && b.getAttribute('aria-pressed'); });
+      ok(v.aberto && g === 1 && vis && pg === 'true' && v.sw <= v.cw, largura + ' px: tocar no cartaz abre a ficha grande; "Visto" marcado no visor aparece na ficha da página ao fechar');
+      await toca(A, '.midia-livro .midia-t-bt', movel);
+      await A.p.waitForTimeout(700);
+      ok(await conta(A.p, 'dialog.visor .midia-livro.grande') === 1, largura + ' px: o título do livro também abre a ficha grande');
+      await A.p.keyboard.press('Escape');
+      await A.p.waitForTimeout(500);
+    }
+    ok(!A.erros.length && !A.fora.length, largura + ' px: as fichas no visor sem erro e sem pedido a terceiros' + (A.erros.length ? ' (' + A.erros[0] + ')' : ''));
+    await A.fecha();
+  }
+
+  // 6. em cada página aberta, toda foto e toda peça (menos a tabela das lentes e a que ficou vazia) têm o ver maior
+  {
+    const PAGS = UNIDADES.find(u => u.id === U1).sessoes.map(s => '#/u/' + U1 + '/' + s.id).concat(['#/p/' + PT, '#/p/boitata'].filter(r => comV(r.slice(4))));
+    const u34 = UNIDADES.find(u => u.id === 'u34-boyer');
+    if (u34) PAGS.push('#/u/u34-boyer/' + u34.sessoes[u34.sessoes.length - 1].id);
+    const sem = [];
+    let nf = 0, np = 0, ntl = 0;
+    const errosP = [];
+    for (const rota of PAGS) {
+      const A = await abre(rota, { largura: 1440 });
+      if (/^#\/p\//.test(rota)) await prontoPonto(A.p, rota.slice(4)); else await pronto(A.p, 'unidade');
+      await A.p.evaluate(async () => { for (const e of document.querySelectorAll('section.modo:not([hidden]) .bl-peca-alvo')) { e.scrollIntoView({ block: 'center' }); await new Promise(r => setTimeout(r, 120)); } });
+      try { await A.p.waitForFunction(() => !document.querySelector('section.modo:not([hidden]) .bl-peca-alvo.carregando'), null, { timeout: 6000 }); } catch { /* conta abaixo */ }
+      await A.p.waitForTimeout(200);
+      const r = await A.p.evaluate(() => {
+        const raiz = document.getElementById('painel'), out = { f: 0, p: 0, tl: 0, sem: [] };
+        for (const f of raiz.querySelectorAll('.bl-foto')) { out.f++; if (!f.querySelector(':scope > .foto-abre') && !f.querySelector(':scope > .olhe-quadro > .vm-bt')) out.sem.push('foto ' + ((f.querySelector('img') || {}).alt || '').slice(0, 30)); }
+        for (const b of raiz.querySelectorAll('.bl-peca')) {
+          const a = b.querySelector('.bl-peca-alvo'), nome = a && a.getAttribute('data-peca'), topo = b.querySelector(':scope > .bl-peca-topo');
+          if (nome === 'tabela-lentes') { out.tl++; if (topo) out.sem.push('a tabela das lentes ganhou "Ver maior"'); continue; }
+          if (a && a.classList.contains('vazia')) { if (topo && !topo.hidden) out.sem.push('peça vazia ' + nome + ' com "Ver maior"'); continue; }
+          out.p++; if (!topo || topo.hidden || !topo.querySelector('.vm-peca')) out.sem.push('peça ' + nome);
+        }
+        return out;
+      });
+      nf += r.f; np += r.p; ntl += r.tl;
+      for (const x of r.sem) sem.push(rota + ': ' + x);
+      if (A.erros.length || A.fora.length) errosP.push(rota + ': ' + (A.erros[0] || A.fora[0]));
+      await A.fecha();
+    }
+    ok(!sem.length && nf > 3 && np > 3 && (!u34 || ntl === 1), 'em ' + PAGS.length + ' páginas (as sessões da U1, o verbete, a última da U34), as ' + nf + ' fotos e as ' + np + ' peças têm o botão de ver maior; a tabela das lentes fica só com a tela cheia dela' + (sem.length ? ' (' + sem.slice(0, 3).join('; ') + ')' : ''));
+    ok(!errosP.length, 'as páginas com o ver maior sem erro e sem pedido a terceiros' + (errosP.length ? ' (' + errosP[0] + ')' : ''));
   }
 });
 

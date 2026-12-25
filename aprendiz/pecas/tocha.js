@@ -252,7 +252,8 @@
     function poeBotoes() {
       U.limpa(ctl);
       var L = alvos();
-      botoes = U.botoes(L.map(function (a) { return { id: a.id, rotulo: a.rotulo }; }), L[0].id, function (idA) {
+      // redesenhar (girar o celular, abrir maior no visor) mantém a escolha de antes
+      botoes = U.botoes(L.map(function (a) { return { id: a.id, rotulo: a.rotulo }; }), (L[passoAtual] || L[0]).id, function (idA) {
         var k = 0; L.forEach(function (a, i) { if (a.id === idA) k = i; });
         vaiPara(k);
       }, 'Onde pôr a luz');

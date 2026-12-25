@@ -267,7 +267,8 @@
         if (!ini || ev.pointerId !== ini.p) return;
         if (!fantasma && Math.hypot(ev.clientX - ini.x, ev.clientY - ini.y) > 6) {
           fantasma = h('div', { class: 'pc-dev-fantasma', 'aria-hidden': 'true' }, b.querySelector('.pc-dev-ficha-n').textContent);
-          document.body.appendChild(fantasma);
+          // dentro do visor (um dialog, por cima de tudo), o fantasma vai com ele; senão ficaria atrás
+          (b.closest('dialog') || document.body).appendChild(fantasma);
           raiz.classList.add('pc-dev-arrastando');
         }
         if (fantasma) {

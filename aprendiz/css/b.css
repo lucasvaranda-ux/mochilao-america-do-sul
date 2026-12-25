@@ -698,3 +698,101 @@ ul.sb-tracos { list-style: none; padding: 0; }
 .jv-u .glifo { fill: var(--acento); }
 .jv-r { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 @media (min-width: 1100px) { .cd-viagens { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---------- Ver maior: o visor (A.visor, em app.js) ----------
+   Uma janela só. No celular, a tela inteira, com a área segura do iPhone; a partir de 900 px, uma janela larga no
+   meio. O palco rola sozinho (a página de trás fica parada); a peça levada para ele se redesenha na largura dele
+   (U.aoMedir). Sem container-type no palco: ele viraria a caixa das peças "fixed" (o fantasma de arrastar). Só tokens. */
+dialog.visor {
+  position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; height: 100dvh; max-height: none; margin: 0; padding: 0;
+  border: 0; border-radius: 0; background: var(--fundo); color: var(--tinta); overflow: hidden;
+}
+dialog.visor:not([open]) { display: none; }
+dialog.visor::backdrop { background: var(--veu); }
+dialog.visor.visor-sem { z-index: 200; }
+.visor-caixa {
+  display: flex; flex-direction: column; width: 100%; height: 100%; min-width: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+.visor-topo { flex: none; display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 8px var(--gut); border-bottom: 1px solid var(--linha); background: var(--fundo); }
+.visor-t { flex: 1 1 auto; min-width: 0; margin: 0; font-size: 19px; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.visor-fecha { flex: none; min-height: 44px; padding: 0 14px 0 12px; }
+.visor-fecha svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.visor-palco {
+  flex: 1 1 auto; min-height: 0; min-width: 0; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+  padding: 16px var(--gut) 24px;
+}
+.visor-palco:focus { outline: none; }
+.visor-palco > .peca, .visor-palco > .bl-peca-alvo { margin: 0; }
+.visor-pe { flex: none; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding: 10px var(--gut); border-top: 1px solid var(--linha); background: var(--s1); }
+.visor-pe .bt { flex: 1 1 auto; }
+html.visor-aberto, html.visor-aberto body { overflow: hidden; }
+.visor-lugar { border-radius: var(--raio); background: var(--s2); }
+@media (min-width: 900px) {
+  dialog.visor {
+    inset: 0; margin: auto; width: min(1200px, 92vw); height: min(90dvh, 960px);
+    border: 1px solid var(--linha); border-radius: var(--raio); box-shadow: 0 24px 80px rgba(0, 0, 0, .35);
+  }
+  .visor-caixa { padding: 0; }
+  .visor-topo, .visor-palco, .visor-pe { padding-left: 24px; padding-right: 24px; }
+  .visor-palco { padding-top: 20px; padding-bottom: 28px; }
+  .visor-pe .bt { flex: none; }
+}
+
+/* a foto no visor: inteira; tocar alterna para o tamanho real, rolando dentro do palco */
+.visor-foto { margin: 0; }
+.visor-foto-q { display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; background: none; cursor: zoom-in; }
+.visor-foto-q img {
+  display: block; margin: 0 auto; width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - 240px);
+  border-radius: 10px; background: var(--s2); object-fit: contain;
+}
+@media (min-width: 900px) { .visor-foto-q img { max-height: calc(min(90dvh, 960px) - 250px); } }
+.visor-foto.real .visor-foto-q { width: max-content; cursor: zoom-out; }
+.visor-foto.real .visor-foto-q img { max-width: none; max-height: none; }
+.visor-foto figcaption { max-width: 72ch; margin: 12px auto 0; font-size: 14px; color: var(--tinta2); line-height: 1.5; }
+.visor-foto.real figcaption { margin-left: 0; }
+.visor-foto .legenda { display: block; color: var(--tinta); font-size: 15px; margin-bottom: 4px; }
+
+/* o "Olhe de perto" no visor: o quadro cresce até a altura que cabe, com os pontos no mesmo lugar */
+.visor-palco > .olhe-quadro { width: fit-content; max-width: 100%; margin: 0 auto; }
+.visor-palco > .olhe-quadro img { width: auto; max-width: 100%; max-height: calc(100dvh - 300px); }
+@media (min-width: 900px) { .visor-palco > .olhe-quadro img { max-height: calc(min(90dvh, 960px) - 250px); } }
+.visor-palco > .olhe-fala { max-width: 72ch; margin: 14px auto 0; }
+.visor-palco .olhe-quadro .vm-bt { display: none; }
+
+/* o mapa grande do ponto */
+.visor-mapa-q { margin: 0 0 10px; display: flex; align-items: center; gap: 6px; }
+.visor-mapa-q .glifo { fill: var(--acento); flex: none; }
+.visor-mapa.peca { margin: 0; }
+
+/* a ficha grande de filme ou de livro */
+.visor-de-ficha .visor-palco > .midia { max-width: 1000px; margin: 0 auto; }
+
+/* o sinal de ampliar e os botões que abrem o visor */
+.vm-ic { display: block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.vm-sinal, .vm-bt {
+  position: absolute; top: 8px; right: 8px; z-index: 2; display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; padding: 0; border: 1px solid var(--linha); border-radius: 999px; background: var(--s1); color: var(--tinta);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, .18);
+}
+.vm-sinal { pointer-events: none; }
+.vm-bt::before { content: ''; position: absolute; inset: -4px; }
+.vm-bt:hover { border-color: var(--tinta2); }
+.foto-abre { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; background: none; color: inherit; cursor: zoom-in; text-align: inherit; }
+.foto-abre:hover .vm-sinal, .foto-abre:focus-visible .vm-sinal { border-color: var(--tinta2); }
+.bl-peca-topo { display: flex; justify-content: flex-end; margin: 0 0 6px; }
+.vm-peca { gap: 6px; }
+.vm-peca .vm-ic { width: 16px; height: 16px; }
+.midia-abre { position: relative; display: flex; flex-direction: column; gap: 6px; width: 100%; padding: 0; border: 0; border-radius: 8px; background: none; color: inherit; cursor: zoom-in; text-align: inherit; align-self: start; }
+.midia-abre-r { display: inline-flex; align-items: center; justify-content: center; gap: 4px; min-height: 28px; border: 1px solid var(--linha); border-radius: 999px; background: var(--s1); font-size: 12.5px; font-weight: 600; color: var(--tinta); }
+.midia-abre-r .vm-ic { width: 14px; height: 14px; }
+.midia-abre:hover .midia-abre-r, .midia-abre:focus-visible .midia-abre-r { border-color: var(--tinta2); }
+.midia-t-bt { display: inline; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.midia-t-bt:hover { text-decoration-color: currentColor; }
+.pt-mg-mapa-c { position: relative; max-width: 520px; cursor: zoom-in; }
+.pt-mg-mapa-c .vm-bt { top: 16px; }
+@media (prefers-reduced-motion: reduce) { .vm-bt, .foto-abre .vm-sinal { transition: none; } }
+@media (max-width: 899px) {
+  .visor-de-ficha .visor-palco > .midia { grid-template-columns: minmax(0, 1fr); }
+  .visor-de-ficha .visor-palco > .midia .midia-capa { width: min(220px, 62%); }
+}
