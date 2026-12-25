@@ -132,7 +132,10 @@
     var caixaInicial = caixaRecorte(recorteAtual);
 
     U.limpa(el);
-    var caixa = U.h('div', { class: 'mm' + (zoomOk ? ' mm-zoom' : '') });
+    // as rotas correm por CSS (.mm-mexe .mm-rota, em c.css): a animação morre junto com o elemento quando o mapa se
+    // redesenha. Antes era um animate() infinito por rota, que ficava vivo depois de a rota sair da página: cada quadro
+    // de arrasto deixava 49 rotas presas na memória, e o site inteiro ficava lento.
+    var caixa = U.h('div', { class: 'mm' + (zoomOk ? ' mm-zoom' : '') + (U.reduz ? '' : ' mm-mexe') });
     var palco = U.h('div', { class: 'mm-palco', tabindex: '0', role: 'group' });
     var dica = U.h('div', { class: 'mm-dica', hidden: true, 'aria-hidden': 'true' });
     var lista = U.h('div', { class: 'mm-lista', hidden: true, role: 'dialog', 'aria-label': 'Nós neste ponto' });
@@ -153,17 +156,30 @@
     }
 
     var W = 0, H = 0, vista = null, svg = null, camadas = null, desenhados = [], porDesenho = {}, grupos = [], cursor = null, realceId = null, antes = {}, visiveisIds = [];
-    var kMin = 0.2, kMax = 20, mexeu = false;
+    var kMin = 0.2, kMax = 20, mexeu = false, arcosDe = null;
 
-    function enquadraCaixa(c) {
+    function vistaDe(c) {
       var bw = Math.max(1, c[2] - c[0]), bh = Math.max(1, c[3] - c[1]);
       var k = Math.min(W / bw, H / bh);
-      vista = { k: k, x: (c[0] + c[2]) / 2 - W / (2 * k), y: (c[1] + c[3]) / 2 - H / (2 * k) };
+      return { k: k, x: (c[0] + c[2]) / 2 - W / (2 * k), y: (c[1] + c[3]) / 2 - H / (2 * k) };
+    }
+    function vistaBoa(v) { return !!v && isFinite(v.k) && v.k > 0 && isFinite(v.x) && isFinite(v.y); }
+    function enquadraCaixa(c) {
+      vista = vistaDe(c);
       limita();
     }
     function limita() {
+      if (!(W > 0 && H > 0)) return;
       kMin = Math.min(W / (MUNDO[2] - MUNDO[0]), H / (MUNDO[3] - MUNDO[1])) * 0.92;
+      if (!(isFinite(kMin) && kMin > 0)) kMin = 0.2;
       kMax = kMin * 18;
+      // uma conta que deu errado (NaN, infinito) nunca fica guardada na vista: volta ao recorte. Antes, um NaN de um
+      // gesto ficava preso, e o mapa desenhava todos os pontos num canto até a pessoa tocar num recorte.
+      if (!vistaBoa(vista)) {
+        try { vista = vistaDe(caixaRecorte(recorteAtual)); } catch (e) { vista = null; }
+        if (!vistaBoa(vista)) vista = { k: kMin, x: MUNDO[0], y: MUNDO[1] };
+        mexeu = false;
+      }
       vista.k = Math.max(kMin, Math.min(kMax, vista.k));
       var vw = W / vista.k, vh = H / vista.k;
       var mx = MUNDO[0] - vw * 0.25, Mx = MUNDO[2] + vw * 0.25 - vw, my = MUNDO[1] - vh * 0.25, My = MUNDO[3] + vh * 0.25 - vh;
@@ -186,8 +202,14 @@
     }
     function deTela(x, y) { return [vista.x + x / vista.k, vista.y + y / vista.k]; }
 
+    // o svg nasce uma vez; ao mudar de tamanho (girar a tela, a régua, o painel) só as medidas mudam
     function criaSvg() {
       var s = U.s;
+      if (svg && camadas && svg.parentNode === palco) {
+        svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+        camadas.mar.setAttribute('width', W); camadas.mar.setAttribute('height', H);
+        return;
+      }
       svg = s('svg', { class: 'mm-svg', width: W, height: H, viewBox: '0 0 ' + W + ' ' + H, 'aria-hidden': 'true', focusable: 'false' });
       var mar = s('rect', { class: 'mm-mar', x: 0, y: 0, width: W, height: H });
       var terra = s('g', { class: 'mm-terra-g' });
@@ -206,7 +228,15 @@
     function desenha() {
       if (!W || !vista) return;
       try {
+        if (!vistaBoa(vista)) limita();
+        if (!vistaBoa(vista)) return;
         var s = U.s;
+        // a fase do tracejado segue o relógio: a rota não pula para o começo a cada quadro de arrasto
+        var agora = (window.performance && performance.now) ? performance.now() : Date.now();
+        var faseRota = '-' + Math.round(agora % 1400) + 'ms', faseTrilha = '-' + Math.round(agora % 1200) + 'ms';
+        // os arcos do nó escolhido se desenham só quando ele muda (não a cada quadro de arrasto ou de roda)
+        var animaArcos = sel() !== arcosDe;
+        arcosDe = sel();
         camadas.terra.setAttribute('transform', 'translate(' + (-vista.x * vista.k).toFixed(2) + ' ' + (-vista.y * vista.k).toFixed(2) + ') scale(' + vista.k.toFixed(4) + ')');
         [camadas.rotas, camadas.arcos, camadas.pontos, camadas.rotulos].forEach(U.limpa);
         var escolhido = sel();
@@ -226,8 +256,8 @@
             var pts = c.rota.filter(function (p) { return isFinite(p[0]) && isFinite(p[1]); }).map(function (p) { return tela(U.projeta(p[0], p[1], proj)); });
             var on = escolhido && (c.de === escolhido || c.para === escolhido);
             var path = s('path', { class: 'mm-rota' + (on ? ' on' : (foco ? ' off' : '')), d: suave(pts), 'data-dominio': porId[c.de].dominio }, s('title', null, c.titulo || ''));
+            path.style.setProperty('animation-delay', faseRota);
             camadas.rotas.appendChild(path);
-            if (!U.reduz && path.animate) path.animate([{ strokeDashoffset: 0 }, { strokeDashoffset: -22 }], { duration: 1400, iterations: Infinity });
           } catch (e) { /* segue */ }
         });
         atlas.nos.forEach(function (n) {
@@ -235,16 +265,16 @@
           try {
             var pts = n.rota.filter(function (p) { return isFinite(p[0]) && isFinite(p[1]); }).map(function (p) { return tela(U.projeta(p[0], p[1], proj)); });
             var path = s('path', { class: 'mm-rota' + (n.id === escolhido ? ' on' : (foco ? ' off' : '')), d: suave(pts), 'data-dominio': n.dominio }, s('title', null, n.titulo));
+            path.style.setProperty('animation-delay', faseRota);
             camadas.rotas.appendChild(path);
-            if (!U.reduz && path.animate) path.animate([{ strokeDashoffset: 0 }, { strokeDashoffset: -22 }], { duration: 1400, iterations: Infinity });
           } catch (e) { /* segue */ }
         });
         // caminho ou fio
         if (trilha && trilha.length > 1) {
           var pc = trilha.map(function (id) { var b = base(porId[id]); return b ? tela(b) : null; }).filter(Boolean);
           var pth = s('path', { class: 'mm-trilha', d: suave(pc) });
+          pth.style.setProperty('animation-delay', faseTrilha);
           camadas.arcos.appendChild(pth);
-          if (!U.reduz && pth.animate) pth.animate([{ strokeDashoffset: 0 }, { strokeDashoffset: -26 }], { duration: 1200, iterations: Infinity });
         }
         // arcos do nó escolhido
         if (escolhido && porId[escolhido] && base(porId[escolhido])) {
@@ -258,7 +288,7 @@
               if (pts.length === 2 && Math.hypot(pts[1][0] - pts[0][0], pts[1][1] - pts[0][1]) < 3) return;
               var path = s('path', { class: 'mm-arco t-' + traco + (c.base === 'leitura' ? ' leit' : ''), d: suave(pts) }, s('title', null, (c.titulo || '') + ' (' + ((tipos[c.tipo] || {}).nome || c.tipo) + ')'));
               camadas.arcos.appendChild(path);
-              if (!U.reduz && path.animate && path.getTotalLength && (traco === 'cheia' || traco === 'cheia-dupla')) {
+              if (animaArcos && !U.reduz && path.animate && path.getTotalLength && (traco === 'cheia' || traco === 'cheia-dupla')) {
                 var len = path.getTotalLength();
                 path.style.setProperty('stroke-dasharray', len + ' ' + len);
                 var an = path.animate([{ strokeDashoffset: len }, { strokeDashoffset: 0 }], { duration: 800, easing: 'ease-out' });
@@ -324,7 +354,8 @@
           var umDom = Object.keys(doms).length === 1 ? Object.keys(doms)[0] : null;
           var rr = raioDe(g.itens.length);
           var algumApagado = g.itens.every(function (r) { return estado(r.n) === 1; });
-          var gg = s('g', { class: 'mm-grupo' + (algumApagado || (foco && !trilha) ? ' off' : ''), 'data-ids': g.itens.map(function (r) { return r.n.id; }).join(','), 'data-dominio': umDom || '' });
+          var novo = !g.itens.some(function (r) { return antes[r.n.id]; });
+          var gg = s('g', { class: 'mm-grupo' + (algumApagado || (foco && !trilha) ? ' off' : '') + (novo ? ' novo' : ''), 'data-ids': g.itens.map(function (r) { return r.n.id; }).join(','), 'data-dominio': umDom || '' });
           gg.appendChild(s('circle', { class: 'mm-grupo-c' + (umDom ? ' um' : ''), cx: g.x, cy: g.y, r: rr }));
           gg.appendChild(s('text', { class: 'mm-grupo-t', x: g.x, y: g.y + 4, 'text-anchor': 'middle' }, String(g.itens.length)));
           camadas.pontos.appendChild(gg);
@@ -418,7 +449,7 @@
     var quadro = 0;
     function agenda() { if (quadro) return; quadro = requestAnimationFrame(function () { quadro = 0; desenha(); }); }
     function zoomEm(f, px, py) {
-      if (!zoomOk || !vista) return;
+      if (!zoomOk || !vista || !isFinite(f) || f <= 0) return;
       mexeu = true;
       if (px == null) { px = W / 2; py = H / 2; }
       var b = deTela(px, py);
@@ -435,37 +466,81 @@
         zoomEm(Math.exp(-ev.deltaY * (ev.deltaMode ? 0.05 : 0.0016)), ev.clientX - r.left, ev.clientY - r.top);
       }, { passive: false });
     }
+    // Gestos. toques: os ponteiros na tela, pelo id ([x, y, tipo]). arr: o gesto em curso, um arrasto
+    // ({ id, x, y, vx, vy, moveu }) ou uma pinça ({ pinca, k, ids, mx, my, moveu }).
+    // Quando sai um dedo da pinça, o arrasto recomeça do dedo que ficou (antes o arrasto seguia com os números da
+    // pinça, que não tinha x nem y: a vista virava NaN, e no iPhone isso acontecia quase toda vez que se tirava um dedo
+    // antes do outro). Um terceiro dedo não muda nada; quando ele sai, a pinça segue.
     var toques = {}, arr = null;
+    function idDe(ev) { return String(ev.pointerId); }
+    function comecaArrasto(id, moveu) {
+      var t = toques[id];
+      arr = t && vistaBoa(vista) ? { id: id, x: t[0], y: t[1], vx: vista.x, vy: vista.y, moveu: !!moveu } : null;
+    }
+    function comecaPinca(a, b) {
+      var pa = toques[a], pb = toques[b];
+      if (!pa || !pb || !vistaBoa(vista)) { arr = null; return; }
+      arr = { pinca: Math.max(10, Math.hypot(pa[0] - pb[0], pa[1] - pb[1])), k: vista.k, ids: [a, b], mx: null, my: null, moveu: true };
+    }
     palco.addEventListener('pointerdown', function (ev) {
       if (ev.button && ev.button !== 0) return;
-      toques[ev.pointerId] = [ev.clientX, ev.clientY];
-      var ids = Object.keys(toques);
-      if (ids.length === 1) arr = { x: ev.clientX, y: ev.clientY, vx: vista ? vista.x : 0, vy: vista ? vista.y : 0, moveu: false };
-      else if (ids.length === 2 && zoomOk) { var a = toques[ids[0]], b = toques[ids[1]]; arr = { pinca: Math.hypot(a[0] - b[0], a[1] - b[1]), k: vista.k, moveu: true }; }
+      try {
+        var id = idDe(ev);
+        // um dedo que desce como o primeiro (isPrimary) quer dizer que não há outro do mesmo tipo na tela: o que ficou
+        // guardado é um toque perdido (o iPhone pode mandar o fim dele para um ponto que já saiu da página)
+        if (ev.isPrimary) Object.keys(toques).forEach(function (k) { if (toques[k][2] === ev.pointerType) delete toques[k]; });
+        toques[id] = [ev.clientX, ev.clientY, ev.pointerType];
+        // no toque, o palco fica com o dedo desde o começo: o ponto em que ele desceu é redesenhado a cada quadro, e
+        // os eventos seguintes não podem ir para um elemento que saiu da página
+        if (zoomOk && ev.pointerType !== 'mouse') { try { palco.setPointerCapture(ev.pointerId); } catch (e) { /* segue */ } }
+        var ids = Object.keys(toques);
+        if (ids.length === 1) comecaArrasto(id, false);
+        else if (zoomOk && (!arr || !arr.pinca)) comecaPinca(ids[0], ids[1]);
+        else if (arr) arr.moveu = true;
+      } catch (e) { arr = null; }
     });
     palco.addEventListener('pointermove', function (ev) {
-      if (!(ev.pointerId in toques)) { passa(ev); return; }
-      toques[ev.pointerId] = [ev.clientX, ev.clientY];
+      var id = idDe(ev);
+      if (!(id in toques)) { passa(ev); return; }
+      toques[id] = [ev.clientX, ev.clientY, ev.pointerType];
       if (!arr || !vista) return;
-      var ids = Object.keys(toques);
-      if (arr.pinca && ids.length === 2) {
-        var a = toques[ids[0]], b = toques[ids[1]], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-        var r = palco.getBoundingClientRect();
-        zoomEm(arr.k * d / Math.max(10, arr.pinca) / vista.k, (a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top);
-        return;
-      }
-      if (!zoomOk) return;
-      var dx = ev.clientX - arr.x, dy = ev.clientY - arr.y;
-      if (!arr.moveu && Math.hypot(dx, dy) < 5) return;
-      if (!arr.moveu) { try { palco.setPointerCapture(ev.pointerId); } catch (e) { /* segue */ } fechaLista(); }
-      arr.moveu = true; mexeu = true;
-      vista.x = arr.vx - dx / vista.k; vista.y = arr.vy - dy / vista.k;
-      limita(); agenda();
+      try {
+        if (arr.pinca) {
+          var a = toques[arr.ids[0]], b = toques[arr.ids[1]];
+          if (!a || !b) return;
+          var d = Math.hypot(a[0] - b[0], a[1] - b[1]), r = palco.getBoundingClientRect();
+          var mx = (a[0] + b[0]) / 2 - r.left, my = (a[1] + b[1]) / 2 - r.top;
+          // os dois dedos andando juntos também levam o mapa
+          if (arr.mx != null && vistaBoa(vista)) { vista.x -= (mx - arr.mx) / vista.k; vista.y -= (my - arr.my) / vista.k; }
+          arr.mx = mx; arr.my = my;
+          zoomEm(arr.k * d / arr.pinca / vista.k, mx, my);
+          return;
+        }
+        if (!zoomOk || arr.id !== id) return;
+        if (!isFinite(arr.x) || !isFinite(arr.vx)) { comecaArrasto(id, true); return; }
+        var dx = ev.clientX - arr.x, dy = ev.clientY - arr.y;
+        if (!arr.moveu && Math.hypot(dx, dy) < 5) return;
+        if (!arr.moveu) {
+          if (ev.pointerType === 'mouse') { try { palco.setPointerCapture(ev.pointerId); } catch (e) { /* segue */ } }
+          fechaLista(); dica.hidden = true; ultimo = null;
+        }
+        arr.moveu = true; mexeu = true;
+        vista.x = arr.vx - dx / vista.k; vista.y = arr.vy - dy / vista.k;
+        limita(); agenda();
+      } catch (e) { arr = null; }
     });
     function fim(ev) {
+      var id = idDe(ev);
+      if (!(id in toques)) return;
       var tinha = arr;
-      delete toques[ev.pointerId];
-      if (!Object.keys(toques).length) { arr = null; if (tinha && !tinha.moveu && ev.type === 'pointerup') toca(ev); }
+      delete toques[id];
+      var ids = Object.keys(toques);
+      if (!ids.length) { arr = null; if (tinha && !tinha.moveu && ev.type === 'pointerup') toca(ev); return; }
+      if (!tinha) return;
+      if (tinha.pinca) {
+        if (tinha.ids.indexOf(id) < 0) return;
+        if (ids.length >= 2 && zoomOk) comecaPinca(ids[0], ids[1]); else comecaArrasto(ids[0], true);
+      } else if (tinha.id === id) comecaArrasto(ids[0], true);
     }
     palco.addEventListener('pointerup', fim);
     palco.addEventListener('pointercancel', fim);
@@ -596,15 +671,23 @@
       grupos.forEach(function (g) { if (g.el) g.el.classList.toggle('realce', !!id && g.itens.some(function (r) { return r.n.id === id; })); });
     }
 
+    function alturaPedida() {
+      var a = NaN;
+      try { a = +ctx.altura(); } catch (e) { /* segue */ }
+      return isFinite(a) ? Math.max(180, Math.round(a)) : (H || 360);
+    }
     var medidor = U.aoMedir(caixa, function (w) {
-      var primeira = !W;
-      W = w;
-      if (primeira || !mexeu) caixaInicial = caixaRecorte(recorteAtual);
-      var bw = caixaInicial[2] - caixaInicial[0], bh = caixaInicial[3] - caixaInicial[1];
-      H = typeof ctx.altura === 'function' ? Math.max(180, ctx.altura()) : Math.round(Math.max(200, Math.min(560, W * bh / bw)));
-      criaSvg();
-      if (primeira || !vista || !mexeu) { enquadraCaixa(caixaInicial); mostraNo(sel()); } else limita();
-      desenha();
+      try {
+        var primeira = !W;
+        W = w;
+        if (primeira || !mexeu) caixaInicial = caixaRecorte(recorteAtual);
+        var bw = caixaInicial[2] - caixaInicial[0], bh = caixaInicial[3] - caixaInicial[1];
+        H = typeof ctx.altura === 'function' ? alturaPedida() : Math.round(Math.max(200, Math.min(560, W * bh / bw)));
+        if (!isFinite(H) || H <= 0) H = 360;
+        criaSvg();
+        if (primeira || !vistaBoa(vista) || !mexeu) { enquadraCaixa(caixaInicial); mostraNo(sel()); } else limita();
+        desenha();
+      } catch (e) { if (window.console) console.warn('mapa-mundo:', e && e.message); }
     });
     return {
       redesenha: agenda,
@@ -619,12 +702,14 @@
       fio: function (id) { fio = null; fios.forEach(function (f) { if (f.id === id) fio = f; }); agenda(); },
       redimensiona: function () {
         if (!W) return;
-        H = typeof ctx.altura === 'function' ? Math.max(180, ctx.altura()) : H;
-        criaSvg();
-        if (!mexeu) { caixaInicial = caixaRecorte(recorteAtual); enquadraCaixa(caixaInicial); mostraNo(sel()); } else limita();
-        desenha();
+        try {
+          if (typeof ctx.altura === 'function') H = alturaPedida();
+          criaSvg();
+          if (!mexeu) { caixaInicial = caixaRecorte(recorteAtual); enquadraCaixa(caixaInicial); mostraNo(sel()); } else limita();
+          desenha();
+        } catch (e) { if (window.console) console.warn('mapa-mundo:', e && e.message); }
       },
-      parar: function () { medidor.parar(); if (quadro) cancelAnimationFrame(quadro); }
+      parar: function () { medidor.parar(); if (quadro) cancelAnimationFrame(quadro); quadro = 0; toques = {}; arr = null; }
     };
   }
 })();
