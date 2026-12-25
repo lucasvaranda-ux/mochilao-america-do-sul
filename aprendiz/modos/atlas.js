@@ -57,7 +57,7 @@
   APRENDIZ.modo('atlas', {
     montar: function (el, ctx) {
       garanteCss();
-      if (ST) pausa();
+      if (ST) { pausa(); desliga(ST); }
       ST = { el: el, rota: ctx && ctx.rota ? ctx.rota : { modo: 'atlas', partes: [], q: {} }, ctrls: {}, montando: {}, ativo: true };
       carrega(ctx && ctx.atlas);
     },
@@ -70,22 +70,34 @@
     desmontar: function () { pausa(); }
   });
 
+  // os vigias de tamanho e as peças de um atlas que vai ser refeito param antes: senão seguem medindo elementos que já
+  // saíram da página (e liam o ST novo, ainda sem as alturas)
+  function desliga(st) {
+    if (!st) return;
+    try { if (st.ro) st.ro.disconnect(); } catch (e) { /* segue */ }
+    try { if (st.medidor) st.medidor.parar(); } catch (e) { /* segue */ }
+    Object.keys(st.ctrls || {}).forEach(function (k) { try { if (st.ctrls[k] && st.ctrls[k].parar) st.ctrls[k].parar(); } catch (e) { /* segue */ } });
+    st.ro = null; st.medidor = null; st.ctrls = {}; st.montando = {};
+    st.gen = (st.gen || 0) + 1;
+  }
+
   // ---------- carga ----------
   function carrega(atlas) {
     var el = ST.el;
+    desliga(ST);
     U.limpa(el);
     el.appendChild(h('h1', { class: 'so-leitor', text: 'Atlas' }));
     el.appendChild(h('p', { class: 'at-carregando fraco', text: 'Abrindo o atlas…' }));
-    var meu = ST;
+    var meu = ST, gen = ST.gen;
     Promise.all([
       atlas ? Promise.resolve(atlas) : A.dados('atlas'),
       A.dados('conexoes').catch(function () { return { conexoes: [], fios: [], tipos: null }; }),
       A.dados('mundo').catch(function () { return null; })
     ]).then(function (r) {
-      if (ST !== meu) return;
+      if (ST !== meu || ST.gen !== gen) return;
       try { constroi(r[0], r[1] || {}, r[2]); ST.pronto = true; ativa(); aplicaRota(); }
       catch (e) { falhou(e); }
-    }, function (e) { if (ST === meu) falhou(e); });
+    }, function (e) { if (ST === meu && ST.gen === gen) falhou(e); });
   }
   function falhou(e) {
     if (window.console) console.warn('atlas:', e);
@@ -234,20 +246,25 @@
     ST.p = { mapa: pMapa, fios: pFios, tempo: pTempo };
 
     // altura dos quadros: redesenha quando muda
+    var meu = ST;
+    ST.alturas = {};
     if ('ResizeObserver' in window) {
       ST.ro = new ResizeObserver(function (es) {
+        if (ST !== meu || !meu.alturas) return;
         es.forEach(function (e) {
-          var v = e.target.getAttribute('data-corpo'), alt = Math.round(e.contentRect.height);
-          if (!v || Math.abs(alt - (ST.alturas[v] || 0)) < 3) return;
-          ST.alturas[v] = alt;
-          var c2 = ST.ctrls[v];
-          if (c2 && c2.redimensiona) c2.redimensiona(); else if (c2 && c2.redesenha) c2.redesenha();
+          try {
+            var v = e.target.getAttribute('data-corpo'), alt = Math.round(e.contentRect.height);
+            if (!v || Math.abs(alt - (meu.alturas[v] || 0)) < 3) return;
+            meu.alturas[v] = alt;
+            var c2 = meu.ctrls[v];
+            if (c2 && c2.redimensiona) c2.redimensiona(); else if (c2 && c2.redesenha) c2.redesenha();
+          } catch (er) { /* segue */ }
         });
       });
-      ST.alturas = {};
       [pMapa, pFios].forEach(function (p) { ST.ro.observe(p.corpo); });
     }
     ST.medidor = U.aoMedir(raiz, function (w) {
+      if (ST !== meu) return;
       var lay = w >= 1100 ? 'tres' : (w >= 760 ? 'dois' : 'um');
       if (lay !== ST.lay) { ST.lay = lay; raiz.setAttribute('data-lay', lay); aplicaRota(); }
     });
@@ -353,18 +370,19 @@
   }
   function monta(v, peca, alvo, args) {
     ST.montando[v] = true;
-    var meu = ST;
+    var meu = ST, gen = ST.gen;
+    function velho() { return ST !== meu || ST.gen !== gen; }
     A.carregaPeca(peca).then(function (fn) {
-      if (ST !== meu) return null;
+      if (velho()) return null;
       U.limpa(alvo);
       return fn(alvo, ligacoes(v), U, args);
     }).then(function (ctrl) {
-      if (ST !== meu) return;
+      if (velho()) { try { if (ctrl && ctrl.parar) ctrl.parar(); } catch (e) { /* segue */ } return; }
       ST.montando[v] = false;
       if (ctrl) ST.ctrls[v] = ctrl;
       else if (!alvo.firstChild) alvo.appendChild(h('p', { class: 'fraco', text: 'Nada para mostrar aqui ainda.' }));
     }, function (e) {
-      if (ST !== meu) return;
+      if (velho()) return;
       ST.montando[v] = false;
       if (window.console) console.warn('atlas, ' + peca + ':', e && e.message);
       U.limpa(alvo);

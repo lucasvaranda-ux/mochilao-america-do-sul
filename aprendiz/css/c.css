@@ -167,11 +167,19 @@
 .mm-trilha { fill: none; stroke: var(--tinta); stroke-width: 2.6; stroke-dasharray: 9 4; stroke-linecap: round; }
 .mm-arco { fill: none; stroke: var(--tinta); stroke-width: 2; opacity: .9; }
 .mm-arco.leit { opacity: .65; }
+/* as rotas correm por CSS (a animação morre com o elemento quando o mapa se redesenha); a peça põe .mm-mexe quando
+   não há movimento reduzido e um animation-delay negativo pelo relógio, para o tracejado não pular a cada quadro */
+@media (prefers-reduced-motion: no-preference) {
+  .mm-mexe .mm-rota { animation: mm-corre 1.4s linear infinite; }
+  .mm-mexe .mm-trilha { animation: mm-corre-t 1.2s linear infinite; }
+}
+@keyframes mm-corre { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -22; } }
+@keyframes mm-corre-t { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -26; } }
 .mm-grupo-c { fill: var(--s1); stroke: var(--tinta2); stroke-width: 1.6; }
 .mm-grupo-c.um { stroke: var(--acento); stroke-width: 2.2; }
 .mm-grupo-t { font: 700 11px var(--sem); fill: var(--tinta); pointer-events: none; }
 .mm-rot { font-size: 11.5px; }
-.mm-no.novo, .mm-grupo { animation: mm-entra .35s ease-out; transform-box: fill-box; transform-origin: center; }
+.mm-no.novo, .mm-grupo.novo { animation: mm-entra .35s ease-out; transform-box: fill-box; transform-origin: center; }
 @keyframes mm-entra { from { opacity: 0; } to { opacity: 1; } }
 .mm-lista { position: absolute; z-index: 7; width: 264px; max-height: 280px; overflow: auto; padding: 10px 10px 8px; border-radius: 12px; background: var(--s1); border: 1px solid var(--linha); box-shadow: var(--sombra); }
 .mm-lista-t { margin: 0 28px 6px 4px; font-weight: 700; font-size: 14px; }
