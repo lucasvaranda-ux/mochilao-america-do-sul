@@ -123,7 +123,7 @@
      "titulo": "1912 a 1936: Cambridge e a pergunta de Hilbert",
      "texto": [
       "Alan Mathison Turing nasceu em Londres em 23 de junho de 1912. Estudou matemática no King's College, em Cambridge, e foi eleito membro da casa em 1935.",
-      "Naquele ano, nas aulas de Max Newman, ouviu falar de duas coisas. Uma era a prova de Gödel, de 1931: os sistemas de lógica fortes o bastante para conter a aritmética são incompletos. A outra era o problema da decisão, de Hilbert: existe um método que diga, para qualquer frase da matemática, se ela pode ser provada? O difícil era dizer com exatidão o que é um método. Turing trabalhou sozinho nisso por um ano, até abril de 1936."
+      "Naquele ano, nas aulas de Max Newman, ouviu falar de duas coisas. Uma era a prova de Gödel, de 1931: os sistemas de lógica fortes o bastante para conter a aritmética são incompletos, isto é, há frases que eles não conseguem provar nem negar. A outra era o problema da decisão, de Hilbert: existe um método que diga, para qualquer frase da matemática, se ela pode ser provada? O difícil era dizer com exatidão o que é um método. Turing trabalhou sozinho nisso por um ano, até abril de 1936."
      ],
      "afirma": [
       "t1"
@@ -135,7 +135,7 @@
      "titulo": "1939 a 1945: Bletchley Park",
      "texto": [
       "Turing fez o doutorado em Princeton, com Alonzo Church, e voltou em 1938. Quando a guerra começou, em setembro de 1939, foi para Bletchley Park, a mansão onde funcionava a escola de códigos e cifras do governo britânico. Lá ficou sabendo do que os poloneses tinham feito com a Enigma.",
-      "Turing pensou numa máquina que não dependia das brechas que os poloneses usavam. Ela partia de um trecho que se supunha estar na mensagem e descartava, aos milhares, as posições da Enigma que não davam aquele trecho. Gordon Welchman somou a ela um quadro de fios em diagonal, e o engenheiro Harold Keen a construiu. As primeiras bombas, como foram chamadas, chegaram em agosto de 1940. Turing virou a principal figura científica da casa e respondeu pela leitura das mensagens dos submarinos alemães."
+      "A máquina polonesa explorava o jeito como os alemães anunciavam, no começo de cada mensagem, a posição inicial dos rotores, e os alemães podiam mudar esse jeito a qualquer hora. Turing pensou numa máquina que não dependia disso. Ela partia de um trecho que se supunha estar na mensagem e descartava, aos milhares, as posições da Enigma que não davam aquele trecho. Gordon Welchman somou a ela um quadro de fios em diagonal, e o engenheiro Harold Keen a construiu. As primeiras bombas, como foram chamadas, chegaram em agosto de 1940. Turing virou a principal figura científica da casa e respondeu pela leitura das mensagens dos submarinos alemães."
      ],
      "afirma": [
       "t1",
@@ -160,7 +160,7 @@
      "id": "b5",
      "titulo": "1952 a 1954: a condenação e a morte",
      "texto": [
-      "Em 1952, Turing admitiu uma relação sexual com um rapaz de Manchester. Relações entre homens eram crime no Reino Unido. Em 31 de março de 1952, foi condenado por atentado grave ao pudor, como a lei dizia. Para não ir para a prisão, teve de aceitar injeções de estrogênio, um hormônio, para apagar o desejo sexual. Perdeu o acesso ao trabalho secreto, mas continuou a pesquisar.",
+      "Em 1952, Turing admitiu uma relação sexual com um rapaz de Manchester. Na época, relações sexuais entre homens eram crime no Reino Unido. Em 31 de março de 1952, foi condenado por atentado grave ao pudor, como a lei dizia. Para não ir para a prisão, teve de aceitar injeções de estrogênio, um hormônio, para apagar o desejo sexual: o que hoje se chama castração química. Perdeu o acesso ao trabalho secreto, mas continuou a pesquisar.",
       "Turing morreu em casa, em Wilmslow, em 7 de junho de 1954, aos 41 anos."
      ],
      "afirma": [
@@ -223,7 +223,7 @@
      "titulo": "A máquina universal e o que não se calcula",
      "texto": [
       "Turing mostrou que dá para inventar uma única máquina que faz o trabalho de qualquer outra: basta escrever, no começo da fita, a descrição da outra máquina. É a máquina universal. Para o biógrafo Andrew Hodges, ela é o que hoje chamamos de computador, em que os programas também são dados, que outros programas leem.",
-      "Com a mesma ideia, Turing provou que há perguntas que nenhuma máquina resolve. O problema da decisão de Hilbert não tem solução: não existe um método geral que diga o que pode ser provado. Alonzo Church, em Princeton, tinha chegado a conclusões parecidas por outro caminho."
+      "Com a mesma ideia, Turing provou que há perguntas que nenhuma máquina resolve. Por exemplo, não há um processo geral que olhe a descrição de qualquer máquina e diga se ela vai seguir escrevendo algarismos sem fim ou se, em algum momento, vai parar de escrever. Daí ele tirou que o problema da decisão de Hilbert não tem solução: não existe um método geral que diga o que pode ser provado. Alonzo Church, em Princeton, tinha chegado a conclusões parecidas por outro caminho."
      ],
      "afirma": [
       "t3",
@@ -294,7 +294,7 @@
        },
        {
         "nome": "David Hilbert",
-        "linha": "Matemático alemão. Perguntou se há um método que decida, para cada frase, se ela pode ser provada.",
+        "linha": "Matemático. Perguntou se há um método que decida, para cada frase da matemática, se ela pode ser provada.",
         "afirma": "t1"
        },
        {
@@ -328,7 +328,7 @@
        },
        {
         "nome": "Gordon Welchman",
-        "linha": "Matemático de Cambridge. Inventou o quadro em diagonal, que deixou a bomba britânica muito mais rápida.",
+        "linha": "Matemático de Cambridge. Inventou o quadro em diagonal, que reduziu de milhares para poucas as posições que a bomba deixava para testar.",
         "afirma": "t5"
        },
        {
@@ -357,7 +357,7 @@
        },
        {
         "nome": "Andrew Hodges",
-        "linha": "Matemático e biógrafo de Turing. Escreveu Alan Turing: o enigma, de 1983.",
+        "linha": "Biógrafo de Turing. Escreveu Alan Turing: o enigma, de 1983, e o verbete sobre ele na Stanford Encyclopedia of Philosophy.",
         "afirma": "t4"
        }
       ]
@@ -369,7 +369,7 @@
      "id": "b11",
      "titulo": "Quem quebrou a Enigma",
      "texto": [
-      "A Enigma era uma máquina de cifra com rotores e um painel de fios, que os alemães achavam impossível de quebrar. Em 1932, o escritório de cifras da Polônia contratou três matemáticos: Marian Rejewski, Jerzy Różycki e Henryk Zygalski. Com documentos que um funcionário alemão vendeu à França, Rejewski descobriu a fiação dos rotores. Os poloneses construíram cópias da Enigma e uma máquina para testar posições, a bomba. Zygalski inventou folhas perfuradas para comparar as mensagens.",
+      "A Enigma era uma máquina de cifra com rotores e um painel de fios, que os alemães achavam impossível de quebrar. Em 1932, o escritório de cifras da Polônia contratou três matemáticos: Marian Rejewski, Jerzy Różycki e Henryk Zygalski. Com a ajuda de documentos que um funcionário alemão vendeu ao serviço secreto francês, Rejewski descobriu a fiação dos rotores. Os poloneses construíram cópias da Enigma e uma máquina para testar posições, a bomba. Zygalski inventou folhas perfuradas para comparar as mensagens.",
       "Em 25 e 26 de julho de 1939, com a invasão alemã à vista, os poloneses mostraram tudo a franceses e britânicos. Em Bletchley, a bomba redesenhada por Turing e Welchman foi feita em série: cerca de 210 durante a guerra, operadas por mulheres do serviço naval, as Wrens. No começo de 1942, umas 39 mil mensagens eram decifradas por mês, graças às bombas."
      ],
      "afirma": [
@@ -442,7 +442,7 @@
      "id": "b14",
      "titulo": "Como ele morreu",
      "texto": [
-      "Turing morreu envenenado por cianeto. O inquérito, em 9 de junho de 1954, concluiu que ele tirou a própria vida. O biógrafo Andrew Hodges acha que essa é a explicação mais provável: Turing tinha falado em suicídio, e pode ter arranjado tudo para que quem quisesse acreditasse num acidente com as experiências de química que fazia em casa.",
+      "Turing morreu envenenado por cianeto. O inquérito, em 9 de junho de 1954, concluiu que ele tirou a própria vida. O biógrafo Andrew Hodges acha que essa é a explicação mais provável: Turing tinha falado em suicídio, e pode ter arranjado tudo para que quem quisesse acreditasse num acidente, por causa do gosto dele por experiências de química.",
       "A mãe dele nunca aceitou o veredito e acreditava num acidente com os produtos guardados sem cuidado. O filósofo Jack Copeland diz que as provas combinam mais com um acidente, pela inalação dos vapores de cianeto. E John Dawson acha que nem um assassinato pode ser excluído, por causa das pressões do trabalho secreto que Turing fazia."
      ],
      "afirma": [
@@ -478,7 +478,7 @@
   {
    "id": "t2",
    "tipo": "fato",
-   "texto": "O artigo Sobre os números computáveis foi recebido pela Sociedade Matemática de Londres em 28 de maio de 1936. Nele, Turing compara um homem que calcula a uma máquina capaz só de um número finito de condições, que ele chama de configurações; a justificativa é que a memória humana é necessariamente limitada. A máquina recebe uma fita dividida em casas, cada uma com um símbolo; a cada momento há uma só casa sob leitura, e o que a máquina faz depende só da configuração e do símbolo lido: pode escrever, apagar e andar uma casa para a direita ou para a esquerda. O primeiro exemplo é uma máquina de quatro configurações, b, c, e e f, que calcula a sequência 0 1 0 1: em b, escreve 0, anda para a direita e vai para c; em c, anda para a direita e vai para e; em e, escreve 1, anda para a direita e vai para f; em f, anda para a direita e volta a b.",
+   "texto": "O artigo Sobre os números computáveis foi recebido pela Sociedade Matemática de Londres em 28 de maio de 1936. Nele, Turing compara um homem que calcula a uma máquina capaz só de um número finito de condições, que ele chama de configurações; a justificativa é que a memória humana é necessariamente limitada. A máquina recebe uma fita dividida em casas, cada uma capaz de ter um símbolo; a cada momento há uma só casa sob leitura, e o que a máquina faz depende só da configuração e do símbolo lido: pode escrever, apagar e andar uma casa para a direita ou para a esquerda. O primeiro exemplo é uma máquina de quatro configurações, b, c, e e f, que calcula a sequência 0 1 0 1: em b, escreve 0, anda para a direita e vai para c; em c, anda para a direita e vai para e; em e, escreve 1, anda para a direita e vai para f; em f, anda para a direita e volta a b.",
    "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
@@ -488,7 +488,7 @@
   {
    "id": "t3",
    "tipo": "fato",
-   "texto": "No mesmo artigo, Turing escreve que é possível inventar uma única máquina capaz de calcular qualquer sequência computável, se receber no começo da fita a descrição de outra máquina, e mostra que o problema da decisão de Hilbert não pode ter solução. Ele cita Alonzo Church, que tinha introduzido uma ideia de calculabilidade efetiva equivalente à computabilidade dele, mas definida de outro jeito, e chegado a conclusões parecidas sobre o problema da decisão.",
+   "texto": "No mesmo artigo, Turing escreve que é possível inventar uma única máquina capaz de calcular qualquer sequência computável, se receber no começo da fita a descrição de outra máquina. Mostra também que não há um processo geral que diga, pela descrição de uma máquina, se ela vai escrever algarismos sem fim ou se vai parar de escrever (a máquina que trava, ou que segue andando sem escrever mais algarismos, ele chama de circular), e que o problema da decisão de Hilbert não pode ter solução. Ele cita Alonzo Church, que tinha introduzido uma ideia de calculabilidade efetiva equivalente à computabilidade dele, mas definida de outro jeito, e chegado a conclusões parecidas sobre o problema da decisão.",
    "fonte": "s2",
    "certeza": "alta",
    "ressalva": "",
@@ -508,7 +508,7 @@
   {
    "id": "t5",
    "tipo": "fato",
-   "texto": "Em 1932, o escritório de cifras da Polônia contratou três matemáticos, Marian Rejewski, Jerzy Rozycki e Henryk Zygalski, para atacar a Enigma, máquina de cifra alemã de rotores e painel de fios que os alemães julgavam inquebrável. Com documentos que o funcionário alemão Hans-Thilo Schmidt vendeu ao serviço francês, Rejewski descobriu a fiação dos rotores; os poloneses fizeram cópias da Enigma e a máquina chamada bomba, e Zygalski criou folhas perfuradas para comparar indicadores. Em 25 e 26 de julho de 1939, os poloneses mostraram o segredo a franceses e britânicos. Turing e Gordon Welchman chegaram no começo de setembro de 1939 a Bletchley Park, mansão vitoriana que era a nova sede da escola de códigos e cifras do governo britânico, e foram informados do trabalho polonês. A máquina de Turing partia de um texto que se supunha estar na mensagem e descartava as posições que não o davam; Welchman criou o quadro diagonal; o engenheiro Harold Keen, da British Tabulating Machines, as construiu. As primeiras máquinas operacionais chegaram em agosto de 1940, e cerca de 210 bombas foram feitas durante a guerra, operadas por mulheres do serviço naval, as Wrens.",
+   "texto": "Em 1932, o escritório de cifras da Polônia contratou três matemáticos, Marian Rejewski, Jerzy Rozycki e Henryk Zygalski, para atacar a Enigma, máquina de cifra alemã de rotores e painel de fios que os alemães julgavam inquebrável. Com a ajuda de documentos que o funcionário alemão Hans-Thilo Schmidt vendeu ao serviço francês (eles não traziam a fiação dos rotores), Rejewski descobriu a fiação; os poloneses fizeram cópias da Enigma e a máquina chamada bomba, e Zygalski criou folhas perfuradas para comparar indicadores. Em 25 e 26 de julho de 1939, os poloneses mostraram o segredo a franceses e britânicos. Turing e Gordon Welchman chegaram no começo de setembro de 1939 a Bletchley Park, mansão vitoriana que era a nova sede da escola de códigos e cifras do governo britânico, e foram informados do trabalho polonês. A bomba polonesa procurava coincidências nos indicadores, a parte da mensagem que anunciava a posição inicial, e os alemães podiam mudar os indicadores. A máquina de Turing não dependia deles: partia de um texto que se supunha estar na mensagem e descartava, aos milhares, as posições que não o davam; Welchman criou o quadro diagonal, que reduziu as posições possíveis de milhares para poucas; o engenheiro Harold Keen, da British Tabulating Machines, as construiu. As primeiras máquinas operacionais chegaram em agosto de 1940, e cerca de 210 bombas foram feitas durante a guerra, operadas por mulheres do serviço naval, as Wrens.",
    "fonte": "s3",
    "certeza": "alta",
    "ressalva": "",
@@ -548,7 +548,7 @@
   {
    "id": "t11",
    "tipo": "fato",
-   "texto": "Alan Turing, matemático, decifrador de códigos da Segunda Guerra e pioneiro da computação, é o exemplo mais lembrado de um homem gay submetido a tratamento, no caso dele hormonal, que pesou muito no declínio e na morte dele em 1954. Em 2009, o primeiro-ministro britânico Gordon Brown fez um pedido de desculpas inequívoco pelo tratamento dado a Turing, condenado em 1952 por atentado grave ao pudor (gross indecency).",
+   "texto": "Em 2009, o primeiro-ministro britânico Gordon Brown fez um pedido de desculpas inequívoco pelo tratamento dado a Turing, condenado em 1952 por atentado grave ao pudor (gross indecency). O artigo lembra Turing, matemático, decifrador de códigos da Segunda Guerra e pioneiro da computação, como o exemplo mais conhecido de homem gay submetido a um tratamento para mudar o desejo, no caso dele hormonal.",
    "fonte": "s6",
    "certeza": "alta",
    "ressalva": "",
@@ -779,5 +779,5 @@
    "visto_em": "2026-12-25"
   }
  ],
- "sobre": "Lote g17db, 25/12/2026. Os três artigos de Turing (1936, 1950, 1952) foram lidos em cópias no Internet Archive; os verbetes de Hodges, Copeland e De Mol, na SEP; a história da bomba, no livreto da NSA. O artigo da Medical History foi lido pela API da Europe PMC (www.ebi.ac.uk); ele diz que o perdão real foi em 2012, mas foi em 24 de dezembro de 2013, por isso dele só se usou o pedido de desculpas. O Turing Archive do King's College, o site de Hodges (turing.org.uk), o gov.uk, o Banco da Inglaterra e o site de Bletchley Park não abriram nesta sessão (hosts fora da rede permitida): por isso a condenação com data, o perdão, a nota de 50 libras e o inquérito ficaram em media, pela Wikipedia. Imagem: o retrato aos 16 anos, do Commons; uma segunda imagem (a bomba reconstruída em Bletchley) não foi buscada, para não forçar o Commons, que respondeu 429 várias vezes nesta sessão."
+ "sobre": "Lote g17db, 25/12/2026. Os três artigos de Turing (1936, 1950, 1952) foram lidos em cópias no Internet Archive; os verbetes de Hodges, Copeland e De Mol, na SEP; a história da bomba, no livreto da NSA. O artigo da Medical History foi lido pela API da Europe PMC (www.ebi.ac.uk); ele diz que o perdão real foi em 2012, mas foi em 24 de dezembro de 2013, por isso dele só se usou o pedido de desculpas. O Turing Archive do King's College, o site de Hodges (turing.org.uk), o gov.uk, o Banco da Inglaterra e o site de Bletchley Park não abriram nesta sessão (hosts fora da rede permitida): por isso a condenação com data, o perdão, a nota de 50 libras e o inquérito ficaram em media, pela Wikipedia. Imagem: o retrato aos 16 anos, do Commons; uma segunda imagem (a bomba reconstruída em Bletchley) não foi buscada, para não forçar o Commons, que respondeu 429 várias vezes nesta sessão. Conferência (25/12/2026): os três artigos de Turing, os verbetes de Hodges, Copeland e De Mol na SEP, o livreto da NSA e o artigo da Medical History foram reabertos. Corrigido: a máquina de Turing contra a bomba polonesa (os indicadores, não \"brechas\"), os documentos de Schmidt (sem a fiação), Hilbert e Hodges sem o que as fontes não dizem, \"em casa\" tirado do que Hodges escreve. Da Medical History saiu a frase de que o tratamento pesou na morte dele, que é leitura do autor e que o verbete de Hodges não sustenta. Acrescentado: um exemplo do que nenhuma máquina resolve (seção 8 do artigo de 1936) e a explicação de \"incompleto\"."
 }
