@@ -667,7 +667,7 @@ export function confere(T, opc = {}) {
     if (!(V.revisao_externa === null || (V.revisao_externa && typeof V.revisao_externa.pendente === 'boolean' && str(V.revisao_externa.texto)))) r.E(q + ': revisao_externa é null ou { pendente, texto }');
     else if (V.revisao_externa && V.revisao_externa.pendente && !/^Ainda não lida por .+\.$/.test(V.revisao_externa.texto)) r.E(q + ': o selo diz "Ainda não lida por <quem>." (com ponto final)');
     if ((viva && fe) || V.molde === 'povo') if (!V.revisao_externa) r.E(q + ': ' + (V.molde === 'povo' ? 'povo' : 'fé viva') + ' sai com o selo { "pendente": true, "texto": "Ainda não lida por ..." }');
-    if (li && li.g === 'G11' && n && n.dominio === 'fe' && !(V.revisao_externa && /terreiro/.test(V.revisao_externa.texto || ''))) r.A(q + ': no G11 afro-brasileiro o selo é "Ainda não lida por alguém de terreiro." (se o ponto for da África, diga o leitor certo)');
+    if (li && li.g === 'G11' && n && n.dominio === 'fe' && !/^africa/.test(n.regiao || '') && !(V.revisao_externa && /terreiro/.test(V.revisao_externa.texto || ''))) r.A(q + ': no G11 afro-brasileiro o selo é "Ainda não lida por alguém de terreiro." (se o ponto for da África, diga o leitor certo)');
 
     const P = { ...conferePartes(V, r, q, { fe: fe && (viva || refeita) }), lista: V, semFigura: SEM_FIGURA.includes(V.no) };
     contagens.afirmacoes += (V.afirmacoes || []).length; contagens.cartoes += (V.cartoes || []).length;
