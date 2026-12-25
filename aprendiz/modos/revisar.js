@@ -59,10 +59,14 @@
       .concat(ps.map(function (p) { return A.dados('v/' + p).then(function (d) { S.pontos[p] = d; }, function () { S.pontos[p] = null; }); })));
   }
 
+  /** nenhum cartão guardado ainda (a primeira vez): a tela explica, em vez de mostrar gráfico, limite e teclas sem dado */
+  function semCartoes() { try { return Object.keys(G().cartoes() || {}).length === 0; } catch (e) { return true; } }
+
   function colFila() {
     var R = A.revisao, col = h('aside', { class: 'rv-fila', 'aria-label': 'A fila de hoje' });
     var tot = S.fila.length;
     col.appendChild(h('h1', null, 'Revisar'));
+    if (semCartoes()) return col;
     col.appendChild(h('p', { class: 'rv-hoje num' }, tot ? 'Hoje: ' + Math.min(S.i + (S.i < tot ? 1 : 0), tot) + ' de ' + tot : 'Hoje: nada'));
     var barra = h('div', { class: 'rv-barra', 'aria-hidden': 'true' });
     S.fila.forEach(function (k, j) { barra.appendChild(h('span', { class: 'rv-b' + (j < S.i ? ' feito' : j === S.i ? ' agora' : '') })); });
@@ -182,14 +186,74 @@
     desenha(true);
   }
 
+  // ---------- a primeira vez: o que são os cartões, com um de exemplo ----------
+  // O exemplo é um cartão de verdade da primeira unidade (uma pergunta), só para mostrar: virar não conta na revisão.
+  var EXEMPLO = { pronto: false, def: null };
+  function pegaExemplo() {
+    if (EXEMPLO.pronto || EXEMPLO.pedindo) return;
+    var us = app().unidades ? app().unidades() : [];
+    var u = us[0];
+    if (!u || !A.dados) { EXEMPLO.pronto = true; return; }
+    EXEMPLO.pedindo = true;
+    A.dados('u/' + u.id).then(function (d) {
+      var ks = ((d && d.cartoes) || []).filter(function (c) { return c && c.tipo === 'pergunta' && c.frente && c.verso; });
+      ks.sort(function (a, b) { return txt(a.verso).length - txt(b.verso).length; });
+      EXEMPLO.def = ks[0] ? { frente: txt(ks[0].frente), verso: txt(ks[0].verso), de: txt(d.curto || d.titulo), dominio: d.dominio } : null;
+      EXEMPLO.pronto = true; EXEMPLO.pedindo = false;
+      if (S.el && !S.el.hidden && semCartoes()) desenha(false);
+    }, function () { EXEMPLO.pronto = true; EXEMPLO.pedindo = false; if (S.el && !S.el.hidden && semCartoes()) desenha(false); });
+  }
+  function colExplica() {
+    var col = h('section', { class: 'rv-centro rv-ola', 'aria-labelledby': 'rv-ola-t' });
+    col.appendChild(h('h2', { id: 'rv-ola-t' }, 'Ainda não há cartões'));
+    // os cartões entram no fim de uma unidade (ou quando a pessoa pede, no bloco dos cartões) e ao marcar um ponto como lido
+    col.appendChild(h('p', null, 'Quando você termina uma unidade ou marca um ponto do atlas como lido, o Aprendiz guarda perguntas curtas sobre o que você leu. Elas voltam aqui em 1, 3, 7, 21, 60, 180 e 365 dias, para você não esquecer.'));
+    // os degraus, desenhados: cada vez que você lembra, o cartão sobe um
+    var ints = (A.revisao && A.revisao.INTERVALOS) || [1, 3, 7, 21, 60, 180, 365];
+    var ol = h('ol', { class: 'rv-degraus', 'aria-label': 'Os degraus: depois de quantos dias o cartão volta' });
+    ints.forEach(function (d) { ol.appendChild(h('li', null, h('strong', { class: 'num' }, String(d)), h('span', { class: 'pequeno' }, d === 1 ? 'dia' : 'dias'))); });
+    col.appendChild(ol);
+    col.appendChild(h('p', null, 'Você vira o cartão e diz como foi. Lembrei: ele sobe um degrau. Quase: fica no mesmo. Esqueci: volta amanhã.'));
+    col.appendChild(h('div', { class: 'rv-bts rv-ola-bts' },
+      h('a', { class: 'bt pri', href: '#/trilha', 'data-ir': 'trilha' }, 'Começar pela trilha'),
+      h('button', { type: 'button', class: 'bt', onclick: function () { try { if (app().abreBusca) app().abreBusca(); } catch (e) { /* nada */ } } }, 'Procurar um nome')));
+    return col;
+  }
+  function colExemplo() {
+    pegaExemplo();
+    var col = h('aside', { class: 'rv-exemplo', 'aria-label': 'Um cartão de exemplo' });
+    var d = EXEMPLO.def;
+    if (!EXEMPLO.pronto) { col.appendChild(h('p', { class: 'carregando-app' }, 'Carregando o exemplo…')); return col; }
+    var frente = d ? d.frente : 'Uma pergunta curta sobre o que você leu.';
+    var resp = d ? d.verso : 'A resposta, para você ver se lembrou.';
+    var card = h('article', { class: 'rv-cartao rv-ex-cartao cartao', 'data-dominio': d && d.dominio ? d.dominio : null });
+    card.appendChild(h('p', { class: 'k' }, d && d.dominio ? U.glifo(d.dominio) : null, d && d.dominio ? ' ' : null, 'Exemplo' + (d && d.de ? ' · ' + d.de : '')));
+    card.appendChild(h('p', { class: 'rv-q' }, frente));
+    var verso = h('div', { class: 'rv-verso', id: 'rv-ex-verso', hidden: true }, h('p', { class: 'rv-r' }, resp));
+    card.appendChild(verso);
+    var bt = h('button', { type: 'button', class: 'bt pri rv-ex-virar', 'aria-controls': 'rv-ex-verso', 'aria-expanded': 'false' }, 'Virar');
+    bt.addEventListener('click', function () {
+      try {
+        var abre = verso.hidden;
+        verso.hidden = !abre;
+        bt.setAttribute('aria-expanded', abre ? 'true' : 'false');
+        bt.textContent = abre ? 'Virar de volta' : 'Virar';
+      } catch (e) { /* nada */ }
+    });
+    card.appendChild(h('div', { class: 'rv-bts' }, bt));
+    card.appendChild(h('p', { class: 'pequeno fraco' }, 'Só um exemplo: virar aqui não conta na revisão. Nos cartões de verdade, depois de virar, você diz se esqueceu, quase lembrou ou lembrou.'));
+    col.appendChild(card);
+    return col;
+  }
+
   function colCartao() {
     var col = h('section', { class: 'rv-centro', 'aria-label': 'O cartão' });
     var k = S.fila[S.i];
     if (!S.fila.length) {
-      var tem = Object.keys(G().cartoes()).length;
+      if (semCartoes()) return colExplica();
       col.appendChild(h('div', { class: 'rv-vazio cartao' },
-        h('h2', null, tem ? 'Nada para rever hoje' : 'Ainda não há cartões'),
-        h('p', null, tem ? 'Os próximos aparecem nos dias marcados ao lado.' : 'Os cartões entram quando você termina uma unidade (ou pede no fim dela) e quando marca um ponto do atlas como lido. Eles voltam em 1, 3, 7, 21, 60, 180 e 365 dias.'),
+        h('h2', null, 'Nada para rever hoje'),
+        h('p', null, 'Os próximos aparecem nos dias marcados ao lado.'),
         h('a', { class: 'bt', href: '#/trilha', 'data-ir': 'trilha' }, 'Ir para a trilha')));
       return col;
     }
@@ -254,6 +318,8 @@
     U.limpa(el);
     var k = S.fila[S.i], u = k ? fonteDe(k) : null;
     var def = u && k ? por(u.cartoes, origem(k).kid) : null;
+    // sem nenhum cartão guardado: o título, a explicação e um cartão de exemplo (no computador, lado a lado)
+    if (!S.fila.length && semCartoes()) { el.appendChild(h('div', { class: 'rv-grade vazia' }, colFila(), colCartao(), colExemplo())); return; }
     el.appendChild(h('div', { class: 'rv-grade' }, colFila(), colCartao(), def ? contexto(k, def, u) : h('aside', { class: 'rv-contexto' })));
     if (focar) {
       var b = el.querySelector('.rv-cartao') || el.querySelector('.rv-centro .bt');

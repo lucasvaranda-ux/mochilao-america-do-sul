@@ -11,6 +11,8 @@
 // (evento "aprendiz:acende", { unidade }).
 // A trilha é um caminho sugerido, não obrigatório: "Hoje" também oferece "ou entre por onde quiser" (a busca e três
 // pontos do atlas com verbete), e um ponto lido fora de ordem conta no progresso da unidade que o usa.
+// Na primeira vez (aparelho vazio), uma abertura vem antes de tudo: o que é o Aprendiz, três portas (seguir a trilha,
+// procurar um nome, passear no atlas) e o que quer dizer cada palavra (A.app.palavras), até "Não mostrar mais".
 (function () {
   'use strict';
   if (!window.APRENDIZ) return;
@@ -126,22 +128,96 @@
       ol);
   }
 
+  // ---------- a primeira vez: o que é o Aprendiz, por onde começar e o que quer dizer cada palavra ----------
+  // Aparece só com o aparelho vazio (nenhuma sessão feita, nenhum ponto aberto) e até a pessoa tocar em "Não mostrar mais".
+  function temAlgo(o) { return !!o && typeof o === 'object' && Object.keys(o).length > 0; }
+  function primeiraVez() {
+    try {
+      if (G().ui('abertura') === false) return false;
+      var f = G().feitas() || {};
+      var fez = Object.keys(f).some(function (k) { return f[k] && Array.isArray(f[k].sessoes) && f[k].sessoes.length > 0; });
+      return !fez && !temAlgo(G().pontos ? G().pontos() : {});
+    } catch (e) { return false; }
+  }
+  function icone(nome) {
+    var p = {
+      trilha: [U.s('path', { d: 'M5 19c3-1 4-4 7-4s4-3 7-4', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round' }), U.s('circle', { cx: 5, cy: 19, r: 2, fill: 'currentColor' }), U.s('path', { d: 'm15 8 4 3-4 3', fill: 'none', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' })],
+      busca: [U.s('circle', { cx: 11, cy: 11, r: 6.5, fill: 'none', stroke: 'currentColor', 'stroke-width': 2 }), U.s('path', { d: 'm16 16 4.5 4.5', stroke: 'currentColor', 'stroke-width': 2, 'stroke-linecap': 'round' })],
+      atlas: [U.s('circle', { cx: 12, cy: 12, r: 8, fill: 'none', stroke: 'currentColor', 'stroke-width': 2 }), U.s('path', { d: 'M4 12h16M12 4c2.5 2.4 3.5 5 3.5 8s-1 5.6-3.5 8c-2.5-2.4-3.5-5-3.5-8s1-5.6 3.5-8z', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6 })]
+    }[nome] || [];
+    return U.s('svg', { class: 'tr-ola-ic', viewBox: '0 0 24 24', 'aria-hidden': 'true', focusable: 'false' }, p);
+  }
+  function porta(tag, attrs, ic, titulo, sub) {
+    attrs.class = 'tr-ola-porta';
+    return h(tag, attrs, icone(ic), h('span', { class: 'tr-ola-pt' }, h('strong', null, titulo), h('span', { class: 'pequeno' }, sub)));
+  }
+  function abertura(atlas, lista) {
+    var us = app().unidades ? app().unidades() : lista;
+    var px = proxima(lista);
+    var pri = px ? px.u : us[0];
+    var alvo = px ? '#/u/' + px.u.id + '/' + px.s.id : (pri ? '#/u/' + pri.id : '#/trilha');
+    var nPontos = (atlas.nos || []).length;
+    var box = h('section', { class: 'tr-ola', 'aria-label': 'Por onde começar' });
+    box.appendChild(h('p', { class: 'k' }, 'Primeira vez no Aprendiz'));
+    box.appendChild(h('p', { class: 'tr-ola-frase' }, 'Filosofia, fé, arte e história no mesmo mapa. Você estuda em partes de 15 a 30 minutos, no seu ritmo.'));
+    var portas = h('div', { class: 'tr-ola-portas' });
+    portas.appendChild(porta('a', { href: alvo, 'data-ir': alvo }, 'trilha', 'Seguir a trilha',
+      us.length + ' unidades em ordem' + (pri ? '. Começa por ' + txt(pri.titulo) + '.' : '.')));
+    portas.appendChild(porta('button', { type: 'button', onclick: function () { try { if (app().abreBusca) app().abreBusca(); } catch (e) { /* nada */ } } }, 'busca', 'Procurar um nome',
+      'Um deus, um povo, uma história.'));
+    portas.appendChild(porta('a', { href: '#/atlas', 'data-ir': 'atlas' }, 'atlas', 'Passear no atlas',
+      'O mapa e a linha do tempo, com ' + U.int(nPontos) + ' pontos.'));
+    box.appendChild(portas);
+    var pe = h('div', { class: 'tr-ola-pe' });
+    if (app().listaPalavras) {
+      var det = h('details', { class: 'tr-ola-palavras' }, h('summary', null, 'O que quer dizer cada palavra'), app().listaPalavras());
+      pe.appendChild(det);
+    }
+    pe.appendChild(h('button', { type: 'button', class: 'link-bt tr-ola-fecha', onclick: function () {
+      try { G().ui('abertura', false); } catch (e) { /* nada */ }
+      try {
+        var foco = box.parentNode && box.parentNode.querySelector('#tr-volta-t');
+        box.remove();
+        U.anuncia('A abertura não aparece mais. As palavras continuam em Mais, Como funciona.');
+        if (foco) foco.focus({ preventScroll: true });
+      } catch (e) { /* nada */ }
+    } }, 'Não mostrar mais'));
+    box.appendChild(pe);
+    return box;
+  }
+
+  /** "Sessão 1 de 7: A porta · 15 min" (o tipo só aparece quando diz algo além do título) */
+  function linhaSessao(px, tipos) {
+    var norm = function (t) { return txt(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); };
+    var tipo = txt(tipos[px.s.tipo] || px.s.tipo);
+    var partes = ['Sessão ' + (px.i + 1) + ' de ' + px.u.sessoes.length + ': ' + txt(px.s.titulo)];
+    if (tipo && norm(tipo) !== norm(px.s.titulo)) partes.push(tipo);
+    if (px.s.minutos) partes.push(px.s.minutos + ' min');
+    return partes.join(' · ');
+  }
+
   function colHoje(atlas, lista) {
     var col = h('aside', { class: 'tr-hoje', 'aria-labelledby': 'tr-hoje-t' }, h('h2', { id: 'tr-hoje-t' }, 'Hoje'));
+    // os cartões de hoje (o cronômetro só faz sentido com eles: os 5 primeiros minutos são de cartões)
+    var R = A.revisao, filaHoje = [];
+    try { if (R) filaHoje = R.fila(G().cartoes(), U.hoje(), { teto: G().ui('teto') || R.TETO }).fila || []; } catch (e) { filaHoje = []; }
     // próxima sessão
     var px = proxima(lista);
     if (px) {
       var dom = app().dominio ? app().dominio(px.u.dominio) : null;
       var tipos = atlas.tipos_sessao || {};
+      var ir = '#/u/' + px.u.id + '/' + px.s.id;
+      var cron = A.cronometro && !A.cronometro.ativo() && filaHoje.length > 0;
       col.appendChild(h('div', { class: 'cartao tr-prox', 'data-dominio': px.u.dominio, 'data-era': px.u.era || null },
         h('p', { class: 'k' }, 'Próxima sessão'),
         h('p', { class: 'tr-dom' }, U.glifo(px.u.dominio), h('span', null, (dom ? dom.nome + ' · ' : '') + (px.u.exemplo ? 'Exemplo' : 'Unidade ' + px.u.n + (px.u.volta ? ' · volta ' + px.u.volta : '')))),
-        h('h3', null, txt(px.u.titulo)),
-        h('p', null, 'Sessão ' + (px.i + 1) + ' de ' + px.u.sessoes.length + ': ' + txt(px.s.titulo) + ' · ' + (tipos[px.s.tipo] || px.s.tipo) + (px.s.minutos ? ' · ' + px.s.minutos + ' min' : '')),
+        h('h3', null, h('a', { class: 'tr-prox-a', href: ir, 'data-ir': ir }, txt(px.u.titulo))),
+        px.u.pergunta ? h('p', { class: 'tr-prox-perg' }, txt(px.u.pergunta)) : null,
+        h('p', null, linhaSessao(px, tipos)),
         h('div', { class: 'tr-acoes' },
-          h('a', { class: 'bt pri', href: '#/u/' + px.u.id + '/' + px.s.id, 'data-ir': '#/u/' + px.u.id + '/' + px.s.id }, 'Começar'),
-          A.cronometro && !A.cronometro.ativo() ? h('button', { type: 'button', class: 'bt', onclick: function () { A.cronometro.inicia(); A.ir('#/revisar'); } }, 'Com cronômetro') : null),
-        A.cronometro && !A.cronometro.ativo() ? h('p', { class: 'pequeno fraco' }, 'Com cronômetro: 5 min de cartões, 15 de unidade, 10 para fixar.') : null));
+          h('a', { class: 'bt pri', href: ir, 'data-ir': ir }, 'Começar'),
+          cron ? h('button', { type: 'button', class: 'bt', onclick: function () { A.cronometro.inicia(); A.ir('#/revisar'); } }, 'Com cronômetro') : null),
+        cron ? h('p', { class: 'pequeno fraco' }, 'Com cronômetro: 5 min de cartões, 15 de unidade, 10 para fixar.') : null));
     } else {
       var algumaPronta = lista.some(pronta);
       col.appendChild(h('div', { class: 'cartao tr-prox' },
@@ -162,11 +238,9 @@
       col.appendChild(h('p', { class: 'tr-linha' }, h('a', { href: ult.rota, 'data-ir': ult.rota }, 'Continuar: ' + rot + ' →')));
     }
     // cartões
-    var R = A.revisao;
     if (R) {
-      var f = R.fila(G().cartoes(), U.hoje(), { teto: G().ui('teto') || R.TETO });
-      col.appendChild(h('p', { class: 'tr-linha' }, f.fila.length
-        ? h('a', { href: '#/revisar', 'data-ir': 'revisar' }, f.fila.length + (f.fila.length === 1 ? ' cartão para rever →' : ' cartões para rever →'))
+      col.appendChild(h('p', { class: 'tr-linha' }, filaHoje.length
+        ? h('a', { href: '#/revisar', 'data-ir': 'revisar' }, filaHoje.length + (filaHoje.length === 1 ? ' cartão para rever →' : ' cartões para rever →'))
         : h('span', { class: 'fraco' }, Object.keys(G().cartoes()).length ? 'Nenhum cartão para hoje.' : 'Os cartões entram quando você termina uma unidade ou marca um ponto como lido.')));
     }
     // lição de casa
@@ -437,6 +511,7 @@
     });
     cam.appendChild(h('p', { class: 'pequeno fraco tr-nota' }, '✓ feita · ◐ começada · ○ pronta · · em preparo. Ao lado, o ano da âncora. Nada fica trancado: a trilha só sugere o próximo passo.'));
 
+    if (primeiraVez()) { try { el.appendChild(abertura(atlas, lista)); } catch (e) { if (window.console) console.warn('trilha: abertura', e); } }
     el.appendChild(h('div', { class: 'tr-grade' }, cam, colVolta(vSel, voltas, abertas, lista, atlas, aberta), colHoje(atlas, lista)));
   }
 

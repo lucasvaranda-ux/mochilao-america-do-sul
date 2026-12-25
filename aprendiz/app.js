@@ -1070,16 +1070,38 @@
     }, { rotulo: 'Ler sem internet', largura: '340px' });
   }
 
+  // ---------- as palavras do Aprendiz (a abertura da Trilha e o topo do Sobre) ----------
+  var PALAVRAS = [
+    { t: 'Volta', d: 'Uma das quatro etapas da trilha. Cada uma faz uma pergunta nova.' },
+    { t: 'Unidade', d: 'Um tema, com 5 a 7 sessões.' },
+    { t: 'Sessão', d: 'Uma parte de 15 a 30 minutos.' },
+    { t: 'Ponto', d: 'Um lugar do mapa: um deus, um povo, uma ideia, um fato. O Atlas também chama de nó.' },
+    { t: 'Ligação ou fio', d: 'O que liga dois pontos.' },
+    { t: 'Página de estudo', d: 'O texto de um ponto. Também se chama verbete.' },
+    { t: 'Cartões', d: 'Perguntas curtas que voltam no Revisar, para você não esquecer.' }
+  ];
+  /** as palavras numa lista de definições (dl.palavras), pronta para pôr na página */
+  function listaPalavras() {
+    var dl = h('dl', { class: 'palavras' });
+    PALAVRAS.forEach(function (p) {
+      try { dl.appendChild(h('div', { class: 'palavra' }, h('dt', null, p.t), h('dd', null, p.d))); } catch (e) { /* nada */ }
+    });
+    return dl;
+  }
+
   // ---------- menu "Mais" ----------
+  // "Como funciona" primeiro. No computador, Lição de casa e Caderno já estão no topo e saem daqui.
   function menuMais(bt) {
     sobretela(bt, function (el, fecha) {
       function item(rotulo, fn, extra) { el.appendChild(h('button', { type: 'button', class: 'sob-item', role: 'menuitem', onclick: function () { fecha(); fn(); } }, rotulo, extra ? h('span', { class: 'fraco pequeno' }, ' ' + extra) : null)); }
-      item('Lição de casa', function () { A.ir('casa'); }, 'filmes e livros');
-      item('Caderno', function () { A.ir('caderno'); }, 'notas, exportar e importar');
+      item('Como funciona', function () { A.ir('sobre'); }, 'o que é o Aprendiz e cada palavra');
+      if (!ehComputador()) {
+        item('Lição de casa', function () { A.ir('casa'); }, 'filmes e livros');
+        item('Caderno', function () { A.ir('caderno'); }, 'notas, exportar e importar');
+      }
       if (CRON.inicio) item('Parar o cronômetro', function () { paraCron(true); });
-      else item('Começar 30 minutos com cronômetro', function () { iniciaCron(); }, '5 · 15 · 10');
-      item('Ler sem internet', function () { menuGuardar(bt); }, 'guardar a trilha');
-      item('Sobre o Aprendiz', function () { A.ir('sobre'); }, 'como ele confere, o que falta');
+      else item('Estudar 30 minutos com relógio', function () { iniciaCron(); }, '5 de cartões, 15 de leitura, 10 para fixar');
+      item('Guardar para ler sem internet', function () { menuGuardar(bt); }, 'a trilha e os pontos que abri');
       el.appendChild(h('div', { class: 'sob-sep', role: 'separator' }));
       el.appendChild(h('p', { class: 'sob-tit' }, 'Tema'));
       var atual = temaGuardado();
@@ -1211,6 +1233,10 @@
     fechaPainel: fechaUnidade,
     /** abre a busca do topo (no celular, por cima), com um texto já escrito se vier */
     abreBusca: abreBusca,
+    /** o glossário curto: [{ t: palavra, d: o que quer dizer }], na ordem em que a pessoa encontra cada uma */
+    palavras: PALAVRAS,
+    /** as palavras numa dl.palavras (a abertura da Trilha e o topo do Sobre usam) */
+    listaPalavras: listaPalavras,
     /** vai ao ponto: com verbete, a página dele (#/p/<id>); sem verbete, o atlas com o ponto em foco */
     estudar: estudar,
     /** o tipo de um ponto para mostrar (nó do atlas ou item da busca): { molde, rotulo, tamanho, tempo } */

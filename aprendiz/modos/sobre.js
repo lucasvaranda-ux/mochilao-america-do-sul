@@ -1,4 +1,5 @@
-// Aprendiz: Sobre (#/sobre). As leituras assumidas, como o Aprendiz confere (graus, tipos de
+// Aprendiz: Sobre (#/sobre), que o Mais chama de "Como funciona". No topo, as palavras do Aprendiz
+// (A.app.palavras). Depois, as leituras assumidas, como o Aprendiz confere (graus, tipos de
 // afirmação, traços das conexões), o que ele ainda não cobre, o que fica no aparelho, e os créditos
 // (imagens, mapa, letras). No computador: índice, texto e créditos lado a lado.
 (function () {
@@ -12,6 +13,7 @@
   function cada(l, fn) { (l || []).forEach(function (x, i) { try { fn(x, i); } catch (e) { /* nada */ } }); }
 
   var SECOES = [
+    ['palavras', 'As palavras do Aprendiz'],
     ['o-que-e', 'O que é'],
     ['leituras', 'Leituras assumidas'],
     ['confere', 'Como o Aprendiz confere'],
@@ -53,6 +55,13 @@
     var col = h('article', { class: 'sb-texto leitura-col' });
     col.appendChild(h('p', { class: 'k' }, 'Sobre'));
     col.appendChild(h('h1', null, 'Um atlas com uma trilha por cima'));
+    // "Como funciona" (no Mais) cai aqui: primeiro uma explicação curta de cada palavra, depois o resto
+    if (app().listaPalavras) {
+      col.appendChild(sec('palavras', 'As palavras do Aprendiz', [
+        h('p', null, 'O atlas é o mapa de tudo. A trilha é um caminho sugerido por cima dele. Nada fica trancado: você pode seguir a trilha ou entrar por qualquer nome.'),
+        app().listaPalavras()
+      ]));
+    }
     col.appendChild(sec('o-que-e', 'O que é', [
       h('p', null, 'O Aprendiz junta filosofia, fé, arte, história, línguas e lugares no mesmo mapa. O atlas mostra quando, onde e o quê. A trilha sugere uma ordem, em voltas. Os fios ligam uma coisa à outra.'),
       h('p', null, 'A trilha anda em espiral. ' + (voltas[0] ? 'A volta 1, "' + txt(voltas[0].titulo) + '", entrega o mapa inteiro cedo, com ' + (voltas[0].unidades || []).length + ' unidades.' : '') + ' As voltas seguintes voltam aos mesmos lugares com outras perguntas. O preço: a volta 1 é rasa de propósito.'),

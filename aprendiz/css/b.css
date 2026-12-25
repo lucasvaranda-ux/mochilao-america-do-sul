@@ -44,6 +44,8 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
 .ic-bt[aria-expanded="true"], .ic-bt[aria-pressed="true"] { background: var(--s2); }
 .conta { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--tinta); color: var(--fundo); font-size: 12px; font-weight: 700; line-height: 1; }
 #bt-guardar { display: none; }
+/* no celular o tema fica dentro do Mais: o topo guarda lugar para a busca e o Mais */
+@media (max-width: 899px) { #bt-tema { display: none; } }
 @media (min-width: 900px) {
   #topo { padding: 0 max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left)); gap: 12px; }
   #destinos { display: flex; gap: 2px; margin-left: 10px; }
@@ -267,8 +269,48 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
   .tr-cartoes { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
   .tr-depois { display: none; }
 }
+/* a primeira vez (trilha.js, abertura): a frase, as três portas e o que quer dizer cada palavra. No celular as portas
+   ficam uma embaixo da outra; a partir de 900 px, lado a lado na largura inteira, acima das colunas da Trilha. */
+.tr-ola { margin: 0 0 24px; padding: 18px 16px 12px; background: var(--s1); border: 1px solid var(--linha); border-radius: var(--raio); box-shadow: var(--sombra); }
+.tr-ola-frase { font-family: var(--serifa); font-size: clamp(20px, 2.4vw, 26px); line-height: 1.3; margin: 0 0 14px; max-width: 44ch; }
+.tr-ola-portas { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+.tr-ola-porta {
+  display: flex; align-items: flex-start; gap: 12px; width: 100%; min-height: 64px; padding: 14px; margin: 0;
+  border: 1px solid var(--linha); border-radius: 12px; background: var(--fundo); color: var(--tinta);
+  font: inherit; text-align: left; text-decoration: none; cursor: pointer;
+}
+.tr-ola-porta:hover { border-color: var(--tinta2); }
+.tr-ola-ic { width: 26px; height: 26px; flex: none; margin-top: 1px; }
+.tr-ola-pt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.tr-ola-pt strong { font-family: var(--serifa); font-size: 19px; font-weight: 600; line-height: 1.2; }
+.tr-ola-pt .pequeno { color: var(--tinta2); line-height: 1.4; }
+.tr-ola-pe { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0 16px; margin-top: 8px; }
+.tr-ola-palavras { flex: 1 1 260px; min-width: 0; }
+.tr-ola-palavras > summary { min-height: var(--toque); display: flex; align-items: center; gap: 6px; font-weight: 600; cursor: pointer; list-style: none; }
+.tr-ola-palavras > summary::-webkit-details-marker { display: none; }
+.tr-ola-palavras > summary::after { content: '▾'; color: var(--tinta2); }
+.tr-ola-palavras[open] > summary::after { content: '▴'; }
+.tr-ola-fecha { min-height: var(--toque); color: var(--tinta2); }
+/* as palavras (a abertura e o topo do Sobre) */
+.palavras { display: grid; gap: 6px 16px; margin: 4px 0 10px; grid-template-columns: minmax(0, 1fr); }
+.palavra { padding: 6px 0 6px 12px; border-left: 3px solid var(--linha); min-width: 0; }
+.palavra dt { font-weight: 700; }
+.palavra dd { margin: 2px 0 0; color: var(--tinta2); font-size: 15px; line-height: 1.45; }
+@media (min-width: 640px) { .palavras { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 900px) {
+  .tr-ola { padding: 22px 24px 12px; }
+  .tr-ola-portas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .tr-ola-porta { min-height: 92px; padding: 16px 18px; }
+}
+@media (min-width: 1280px) { .tr-ola .palavras { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* "Próxima sessão": o título abre a sessão; a pergunta da unidade logo abaixo */
+.tr-prox-a { color: inherit; text-decoration: underline; text-decoration-color: var(--linha); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.tr-prox-a:hover { text-decoration-color: currentColor; }
+.tr-prox-perg { font-family: var(--serifa); font-style: italic; font-size: 17px; line-height: 1.4; color: var(--tinta2); margin: 0 0 8px; }
+
 /* com a unidade aberta ao lado: só a lista */
 @media (min-width: 1100px) {
+  html.com-painel .tr-ola { display: none; }
   html.com-painel .tr-grade { display: block; }
   html.com-painel .tr-caminho { display: block; position: static; max-height: none; }
   html.com-painel .tr-volta, html.com-painel .tr-hoje { display: none; }
@@ -603,6 +645,25 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
   .rv-cartao { margin-top: 40px; padding: 32px; min-height: 360px; }
 }
 
+/* Revisar na primeira vez (nenhum cartão guardado): o título, a explicação e um cartão de exemplo. No computador, a
+   explicação de um lado e o exemplo do outro, na largura inteira. */
+.rv-grade.vazia { grid-template-areas: "fila" "centro" "ex"; gap: 12px; }
+.rv-exemplo { grid-area: ex; min-width: 0; }
+.rv-ola h2 { font-size: 24px; margin: 10px 0 8px; }
+.rv-ola p { max-width: 58ch; }
+.rv-ola-bts { margin-top: 14px; }
+.rv-degraus { list-style: none; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; max-width: 440px; padding: 0; margin: 12px 0 14px; }
+.rv-degraus li { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 0; padding: 6px 2px; border: 1px solid var(--linha); border-radius: 10px; background: var(--s1); }
+.rv-degraus strong { font-family: var(--serifa); font-size: 20px; line-height: 1; }
+.rv-degraus .pequeno { color: var(--tinta2); }
+.rv-cartao.rv-ex-cartao { margin: 0; min-height: 0; max-width: none; }
+.rv-ex-cartao .rv-bts { margin-top: 4px; }
+@media (min-width: 900px) {
+  .rv-grade.vazia { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "fila ex" "centro ex"; gap: 4px 40px; align-items: start; }
+  .rv-grade.vazia .rv-fila { position: static; }
+  .rv-cartao.rv-ex-cartao { margin: 0; padding: 28px; min-height: 0; }
+}
+
 /* ---------- Caderno ---------- */
 .cd-grade { display: grid; gap: 22px; grid-template-columns: minmax(0, 1fr); }
 .cd-nav h1 { margin-bottom: 10px; }
@@ -654,6 +715,7 @@ blockquote.minha p { margin: 0; white-space: pre-wrap; }
   html.com-painel .rv-grade { grid-template-columns: minmax(0, 1fr); grid-template-areas: "centro" "contexto" "fila"; }
   html.com-painel .rv-fila, html.com-painel .rv-contexto { position: static; }
   html.com-painel .rv-cartao { margin-top: 12px; padding: 20px; min-height: 0; }
+  html.com-painel .rv-grade.vazia { grid-template-areas: "fila" "centro" "ex"; }
 }
 
 /* ---------- Sobre ---------- */
